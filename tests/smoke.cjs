@@ -1,0 +1,46 @@
+// Run from repo root: node tests/smoke.cjs
+const fs=require('node:fs');
+const html=fs.readFileSync('index.html','utf8');
+const data=fs.readFileSync('data/daily-life.js','utf8');
+const sw=fs.readFileSync('sw.js','utf8');
+const script=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)][0][1];
+new Function(sw);
+const nodes=new Map(),handlers={};
+const classList={toggle(){},remove(){},contains(){return false}};
+const node=()=>({value:'',innerHTML:'',classList,setAttribute(){},querySelectorAll(){return []},focus(){},scrollIntoView(){},setSelectionRange(){}});
+const document={querySelector(k){if(!nodes.has(k))nodes.set(k,node());return nodes.get(k)},body:{classList},addEventListener(k,fn){handlers[k]=fn}};
+const memory=new Map([['inaba-log-v01',JSON.stringify({date:'2011-05-26',level:25,quest:{6:'Completed',18:'Accepted'},slots:{'2011-05-26':{Afternoon:{task:'Test',done:true}}}})]]);
+const localStorage={getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v)};
+const window={scrollTo(){}};
+const run=new Function('document','localStorage','window',data+'\n'+script+`
+return {get state(){return state},go,render,shiftDay,answerPage,calendar,todayAnswers,questPage,answerRows,weatherFor,sections,schoolAnswers,quests,dailyWeather,setDate(d){state.date=d;render()},setQuery(v){answerQuery=v;render()},setMode(v){answerMode=v;render()},setFuture(v){answerFuture=v;render()},setTab(t){questTab=t;render()}}`);
+const a=run(document,localStorage,window),output=()=>document.querySelector('#main').innerHTML;
+const checks=[];const check=(name,v)=>checks.push({name,ok:!!v});
+check('initial date',a.state.date==='2011-05-26');
+check('saved level',a.state.level===25);
+check('quest preservation',a.state.quest[6]==='Completed');
+check('planner preservation',a.state.slots['2011-05-26'].Afternoon.done);
+check('Today answer shown',output().includes('Attendance logs'));
+check('Today weather',output().includes('Cloudy afternoon'));
+a.go('Answers');check('Answers navigation',output().includes('Answer finder'));
+a.setMode('Today');check('today filter',output().includes('Attendance logs')&&!output().includes('Balance beam'));
+a.setMode('Through today');a.setQuery('Brain freeze');check('future hidden',!output().includes('Sphenopalatine'));
+a.setFuture(true);check('future opt-in',output().includes('Sphenopalatine'));
+a.go('Calendar');check('calendar date navigation',output().includes('data-date="2011-05-01"'));
+a.setDate('2011-09-01');check('September calendar',output().includes('data-date="2011-09-30"'));
+a.setDate('2012-03-20');check('March calendar',output().includes('data-date="2012-03-20"'));
+a.go('Today');check('later date no stale Bathhouse objectives',!output().includes('Rescue Kanji'));
+a.setDate('2011-04-11');a.shiftDay(-1);check('earliest date bounded',a.state.date==='2011-04-11');
+a.shiftDay(1);check('next day',a.state.date==='2011-04-12');
+a.setDate('2011-05-26');a.go('Quests');check('quests still rendered',output().includes('Quest journal'));
+a.setTab('Completed');check('completed quest still displayed',output().includes('Ritz Wire'));
+for(const p of Object.values(a.sections).flat()){a.go(p);check('render '+p,output().length>100&&!output().includes('undefined</h1>'))}
+check('all 69 quest IDs',a.quests.length===69&&a.quests.every((q,i)=>q[0]===i+1));
+check('all 118 answers unique',a.schoolAnswers.length===118&&new Set(a.schoolAnswers.map(x=>x.slice(0,3).join('|'))).size===118);
+check('310 weather date entries',Object.keys(a.dailyWeather).length===310);
+check('offline data cached',sw.includes('./data/daily-life.js'));
+a.setDate('2011-08-28');a.go('Today');check('homework displayed',output().includes('Platypus venom')&&output().includes('Male'));
+a.setDate('2011-06-08');a.go('Today');check('June answer displayed',output().includes('Balance beam'));
+const failed=checks.filter(x=>!x.ok);
+console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
+if(failed.length)throw Error('Smoke tests failed');
