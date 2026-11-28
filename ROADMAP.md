@@ -39,6 +39,13 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - [ ] Complete skill source database, skill-card locations and recipe-specific inheritance chains
 - [ ] Classroom, exam and social link answers remain upcoming
 
+## v0.4.4 — Complete quest journal
+- [x] All 69 Golden quest IDs, dates, locations, concise objectives and rewards
+- [x] Follow-up prerequisites, manually tracked unlock conditions, selected deadlines and status filters
+- [x] Daily quest radar and searchable material/enemy names
+- [x] Preserve existing quest status IDs and local storage key
+- [ ] Verify dates and edge cases in game; browser/device smoke test; update static Lite guide
+
 ## v0.5 — Combat, quests and reference data
 - [ ] Verify existing enemy affinities and bosses against Golden-specific sources
 - [ ] Complete dungeon/floor enemy lists; full affinities and material drops
