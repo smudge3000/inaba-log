@@ -1,5 +1,5 @@
-const CACHE='inaba-web-v054-personal-access-1';
-const ASSETS=['./','./index.html','./data/daily-life.js','./app/strategist.js','./lite.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='inaba-web-v055-expansion-1';
+const ASSETS=['./','./index.html','./data/daily-life.js','./data/expansion.js','./app/strategist.js','./lite.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 const base=new URL(self.registration.scope);
 const allowed=new Set(ASSETS.map(p=>new URL(p,base).href));
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
