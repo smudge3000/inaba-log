@@ -10,7 +10,7 @@ const nodes=new Map(),handlers={};
 const classList={toggle(){},remove(){},contains(){return false}};
 const node=()=>({value:'',innerHTML:'',classList,setAttribute(){},querySelectorAll(){return []},focus(){},scrollIntoView(){},setSelectionRange(){}});
 const document={querySelector(k){if(!nodes.has(k))nodes.set(k,node());return nodes.get(k)},body:{classList},addEventListener(k,fn){handlers[k]=fn}};
-const memory=new Map([['inaba-log-v01',JSON.stringify({date:'2011-05-26',level:25,quest:{6:'Completed',18:'Accepted'},slots:{'2011-05-26':{Afternoon:{task:'Test',done:true}}}})]]);
+const memory=new Map([['inaba-log-v01',JSON.stringify({date:'2011-05-26',level:25,roster:[{name:'Test Persona',level:15,favorite:true}],quest:{6:'Completed',18:'Accepted'},slots:{'2011-05-26':{Afternoon:{task:'Test',done:true}}}})]]);
 const localStorage={getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v)};
 const window={scrollTo(){}};
 const run=new Function('document','localStorage','window',data+'\n'+strategist+'\n'+script+`
@@ -60,6 +60,6 @@ handlers.click({target:{closest(){return {dataset:{act:'addjournal'}}}}});
 check('journal safely rendered',output().includes('First memory &lt;test&gt;')&&a.state.journal[0].date==='2011-05-27');
 check('journal persisted',JSON.parse(memory.get('inaba-log-v01')).journal[0].text==='First memory <test>');
 check('strategist offline cached',sw.includes('./app/strategist.js'));
-const failed=checks.filter(x=>!x.ok);
+const oldSaved=memory.get('inaba-log-v01');memory.clear();const fresh=run(document,localStorage,window);check('new visitor starts clean',fresh.state.date==='2011-04-11'&&fresh.state.level===1&&fresh.state.roster.length===0&&Object.keys(fresh.state.quest).length===0&&Object.values(fresh.state.links).every(n=>n===0));check('new visitor has no journal or inventory',fresh.state.journal.length===0&&Object.keys(fresh.state.inventory).length===0);fresh.go('Personas');check('empty roster page renders',output().includes('Roster coverage'));fresh.go('Preparation');check('empty inventory renders',output().includes('Unknown'));memory.set('inaba-log-v01',oldSaved);const restored=run(document,localStorage,window);check('existing save restored unchanged',restored.state.level===25&&restored.state.quest[6]==='Completed'&&restored.state.journal.length===1);check('personal fallback removed',!html.includes('last reported save:'));check('project path cache constrained',sw.includes('self.registration.scope')&&sw.includes('allowed.has(u.href)'));const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');

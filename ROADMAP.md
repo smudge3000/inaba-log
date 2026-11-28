@@ -64,6 +64,15 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - [x] Offline module caching and 58 passing simulated-DOM checks
 - [ ] Actual desktop/mobile browser testing; deeper content-dependent recommendations
 
+## v0.5.3 — Public GitHub Pages preparation
+- [x] Clean independent default playthrough; remove personal static snapshots
+- [x] Preserve same-origin browser saves and JSON transfer compatibility
+- [x] Explain local-only storage, backup privacy and shared-device limitations
+- [x] Static Pages configuration, relative asset paths, scoped service worker cache and ignored local save exports
+- [x] 65 simulated-browser checks passed
+- [ ] Owner enables Pages in repository settings (main / root), tests actual browser and imports private backup
+- [ ] Retire Netlify only after confirming transfer; prior commit history is not scrubbed
+
 ## Next — Complete daily calendar
 - [ ] Every date: free/restricted time, invitations, activities, availability, weather where known, fridge, shopping, fusion forecast and deadlines
 - [ ] Cross-link relevant answers, quest radar, books and special opportunities
