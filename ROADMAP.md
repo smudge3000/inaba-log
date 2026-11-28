@@ -73,6 +73,17 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - [ ] Owner enables Pages in repository settings (main / root), tests actual browser and imports private backup
 - [ ] Retire Netlify only after confirming transfer; prior commit history is not scrubbed
 
+## v0.5.4 — Personal access
+- [x] No-index directives and private backup transfer instructions
+
+## v0.5.5 — July calendar, social directory and third dungeon
+- [x] All July dates with weather, free-time restrictions and key event flags
+- [x] 23-link directory, usual weekly availability, prerequisite and Arcana checks, fixed Jester dates
+- [x] Calendar and Today integration; respect known restrictions in planner
+- [x] Third dungeon: 25 enemy records with floors and selected affinities; spoiler-gated boss advice and search
+- [x] Source notes; 80 passing simulated regression checks
+- [ ] In-game and real browser verification; complete remaining calendar, dialogue choices, drops and later dungeons
+
 ## Next — Complete daily calendar
 - [ ] Every date: free/restricted time, invitations, activities, availability, weather where known, fridge, shopping, fusion forecast and deadlines
 - [ ] Cross-link relevant answers, quest radar, books and special opportunities
@@ -113,4 +124,4 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - [ ] Document sources, coverage limits and changelog
 
 ## Development workflow
-Use feature branches and pull requests. Keep production on main. Verify Netlify deploy status after merging; test on a phone and desktop. Preserve local saves and offer export before migrations. Keep repository and visitor access settings private unless the owner requests otherwise. Avoid claiming full game-data coverage until verified.
+Use feature branches and pull requests. Keep production on main. Use GitHub Pages from main; test on a phone and desktop. Do not initiate Netlify deployments. Preserve local saves and offer export before migrations. Keep repository and visitor access settings private unless the owner requests otherwise. Avoid claiming full game-data coverage until verified.
