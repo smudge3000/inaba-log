@@ -22,6 +22,15 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - [ ] Broader encounter readiness and full recipe data, including special and triangle fusion
 - [ ] Classroom, exam and social-link answer finder
 
+## v0.4.2 — Persona progression guide
+- [x] Curated role-based recommendations for all ten level brackets (32 picks)
+- [x] Default to player level bracket; older brackets accessible; future brackets opt-in
+- [x] Ownership, favorite, level and selected fusion-unlock checks
+- [x] Connect supported targets to reverse fusion; external recipes for others
+- [ ] Verify all links and actual browser rendering on desktop and mobile
+- [ ] Complete in-app recipe coverage and skill-level milestones
+- [ ] Classroom/exam answer database remains next major data milestone
+
 ## v0.5 — Combat, quests and reference data
 - [ ] Verify existing enemy affinities and bosses against Golden-specific sources
 - [ ] Complete dungeon/floor enemy lists; full affinities and material drops
