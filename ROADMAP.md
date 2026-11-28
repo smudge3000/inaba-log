@@ -1,0 +1,43 @@
+# Inaba Log — development roadmap
+
+Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
+
+## v0.4 — Daily companion (first increment)
+- [x] Previous/next in-game day navigation, bounded to supported dates
+- [x] Afternoon and evening plans saved per date
+- [x] Time slot completion tracker
+- [x] Combat search compatibility fix
+- [x] Preserve existing local storage key and JSON backup format
+- [x] JavaScript syntax and mocked-DOM smoke tests: planner, date isolation, persistence, combat/global search
+- [ ] Real desktop browser and iPhone verification (local browser navigation blocked in test environment)
+- [ ] Extend daily calendar beyond June with verified weather and availability
+- [ ] Classroom/exam and social link dialogue answers, verified for Golden
+- [ ] Daily missable reminders and conditional activity recommendations
+
+## v0.5 — Combat, quests and reference data
+- [ ] Verify existing enemy affinities and bosses against Golden-specific sources
+- [ ] Complete dungeon/floor enemy lists; full affinities and material drops
+- [ ] Filter by dungeon, floor, element, and enemy name
+- [ ] Boss checklists, party composition and HP/SP guides
+- [ ] Quest prerequisites, rewards, deadlines; book tracker; social link schedule
+
+## v0.6 — Velvet Room
+- [ ] Persona database with levels, affinities, skills and inheritance
+- [ ] Fusion calculator (test Golden-specific formulas and special recipes)
+- [ ] Build recommendations and favorite Persona tracking
+- [ ] Margaret's requests tracker, gated by progress
+
+## v0.7–0.8 — Personalization and sync
+- [ ] Customizable dashboard; smarter daily planner
+- [ ] Multiple playthrough profiles and explicit migration/backup
+- [ ] Optional authenticated cross-device synchronization with offline conflict handling
+- [ ] Progress-aware spoiler filters (no future story reveals by default)
+
+## v0.9–1.0 — Design and quality
+- [ ] P4G-inspired original visual identity, elemental icons and accessible colors
+- [ ] Mobile-first combat interface, responsive tables and dark mode
+- [ ] Keyboard, screen reader, contrast, touch and offline tests
+- [ ] Document sources, coverage limits and changelog
+
+## Development workflow
+Use feature branches and pull requests. Keep production on main. Verify Netlify deploy status after merging; test on a phone and desktop. Preserve local saves and offer export before migrations. Keep repository and visitor access settings private unless the owner requests otherwise. Avoid claiming full game-data coverage until verified.
