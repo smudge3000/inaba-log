@@ -1,4 +1,4 @@
-const CACHE='inaba-web-v053-public-pages-1';
+const CACHE='inaba-web-v054-personal-access-1';
 const ASSETS=['./','./index.html','./data/daily-life.js','./app/strategist.js','./lite.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 const base=new URL(self.registration.scope);
 const allowed=new Set(ASSETS.map(p=>new URL(p,base).href));
