@@ -56,7 +56,15 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - [ ] Real mobile and desktop browser checks; verify weather and answer discrepancies against game
 - [ ] Refactor remaining data and logic; static Lite guide still older
 
-## v0.5.2 — Complete daily calendar
+## v0.5.2 — Strategist dashboard (interim UX release)
+- [x] Daily briefing derived from existing dates, quest statuses, tracked stats and skills
+- [x] Six quick-access modes; date-specific preparation checklist and material radar
+- [x] Roster coverage from recorded skills, not assumed builds
+- [x] Non-destructive planner suggestions and local journey journal
+- [x] Offline module caching and 58 passing simulated-DOM checks
+- [ ] Actual desktop/mobile browser testing; deeper content-dependent recommendations
+
+## Next — Complete daily calendar
 - [ ] Every date: free/restricted time, invitations, activities, availability, weather where known, fridge, shopping, fusion forecast and deadlines
 - [ ] Cross-link relevant answers, quest radar, books and special opportunities
 - [ ] Distinguish unknown from unavailable and conditional events
