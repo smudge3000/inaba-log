@@ -31,6 +31,14 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - [ ] Complete in-app recipe coverage and skill-level milestones
 - [ ] Classroom/exam answer database remains next major data milestone
 
+## v0.4.3 — Skill coach
+- [x] Six early-game Persona profiles with natural skill milestones and suggested additions
+- [x] Inheritance category checker for 67 skills; explain skill-card alternatives
+- [x] Manually record actual skills per roster member and identify potential donors
+- [ ] Verify in browser and on phone
+- [ ] Complete skill source database, skill-card locations and recipe-specific inheritance chains
+- [ ] Classroom, exam and social link answers remain upcoming
+
 ## v0.5 — Combat, quests and reference data
 - [ ] Verify existing enemy affinities and bosses against Golden-specific sources
 - [ ] Complete dungeon/floor enemy lists; full affinities and material drops
