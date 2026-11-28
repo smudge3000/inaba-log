@@ -4,6 +4,8 @@ Inaba Log is an unofficial fan-made Persona 4 Golden companion. Data entries are
 
 ## Daily life (v0.5.1)
 - Classroom and exam answers, dates, option numbers, and Knowledge checkpoints: [RPG Site](https://www.rpgsite.net/feature/9825-persona-4-golden-answers-school-class-quiz-classroom-test-and-exam-questions-and-solutions), cross-checked with [Push Square](https://www.pushsquare.com/guides/persona-4-golden-exam-answers-all-school-and-test-questions-answered). Question topics are paraphrases. Knowledge ranks are advisory; guides can differ on top-rank thresholds.
+- Optional summer homework quiz answers (Aug 28–29): [TenSquare3, GameFAQs August guide](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/august). Conditional on participation.
+- December 21 answer: RPG Site and Push Square agree on VII; some other guides differ. Confirm in game.
 - Cooking dates, dishes and option numbers: [TenSquare3, GameFAQs boxed lunches](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/boxed-lunches-bento-box). Conditional on ingredients and dungeon completion.
 - Afternoon and evening weather: [TenSquare3, GameFAQs daily weather forecast](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/daily-weather-forecast). Dates with no forecast or later dates remain unknown. The [Megami Tensei Wiki Golden calendar](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) is an additional reference and notes potential discrepancies and conditional availability.
 - Existing quest records: Golden quest guides referenced in the Quest journal; migrated unchanged in v0.5.1, individual conditions need in-game review.
