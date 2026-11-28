@@ -1307,6 +1307,22 @@ const schoolAnswers=[
   "Gakumon no Susume"
  ],
  [
+  "2011-08-28",
+  "Homework",
+  1,
+  1,
+  "Male",
+  "Platypus venom"
+ ],
+ [
+  "2011-08-29",
+  "Homework",
+  1,
+  2,
+  "It stopped raining by then",
+  "Art homework weather"
+ ],
+ [
   "2011-09-01",
   "Classroom",
   1,
