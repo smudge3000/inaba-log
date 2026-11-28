@@ -14,6 +14,14 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - [ ] Classroom/exam and social link dialogue answers, verified for Golden
 - [ ] Daily missable reminders and conditional activity recommendations
 
+## v0.4.1 — Readiness and reverse fusion starter
+- [x] Bathhouse level readiness with advisory range
+- [x] Reverse lookup for six early-game targets (19 normal-fusion recipes)
+- [x] Roster ingredient matching, owned-only filter, favorite warnings, player-level gate
+- [x] Links to Golden-specific full fusion reference
+- [ ] Broader encounter readiness and full recipe data, including special and triangle fusion
+- [ ] Classroom, exam and social-link answer finder
+
 ## v0.5 — Combat, quests and reference data
 - [ ] Verify existing enemy affinities and bosses against Golden-specific sources
 - [ ] Complete dungeon/floor enemy lists; full affinities and material drops
