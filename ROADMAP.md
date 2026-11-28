@@ -46,18 +46,42 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - [x] Preserve existing quest status IDs and local storage key
 - [ ] Verify dates and edge cases in game; browser/device smoke test; update static Lite guide
 
-## v0.5 — Combat, quests and reference data
-- [ ] Verify existing enemy affinities and bosses against Golden-specific sources
-- [ ] Complete dungeon/floor enemy lists; full affinities and material drops
-- [ ] Filter by dungeon, floor, element, and enemy name
-- [ ] Boss checklists, party composition and HP/SP guides
-- [ ] Quest prerequisites, rewards, deadlines; book tracker; social link schedule
+## v0.5.0–0.5.1 — Comprehensive expansion: daily-life foundation
+- [x] Separate daily-life/quest data from app logic, preserve original save schema
+- [x] Index 51 classroom questions, 42 exam questions, 23 cooking solutions and 2 optional summer homework questions
+- [x] Answers page: date and category filters, topic search, optional reveal, Today integration, exam Knowledge reminders
+- [x] Calendar navigation Apr 11 2011–Mar 20 2012; 310 forecast entries through Feb 14, with unknown days explicitly labeled
+- [x] Source documentation and reproducible 41-check mocked-DOM regression suite (node tests/smoke.cjs)
+- [x] Cache daily-life dataset for offline use
+- [ ] Real mobile and desktop browser checks; verify weather and answer discrepancies against game
+- [ ] Refactor remaining data and logic; static Lite guide still older
 
-## v0.6 — Velvet Room
-- [ ] Persona database with levels, affinities, skills and inheritance
-- [ ] Fusion calculator (test Golden-specific formulas and special recipes)
-- [ ] Build recommendations and favorite Persona tracking
-- [ ] Margaret's requests tracker, gated by progress
+## v0.5.2 — Complete daily calendar
+- [ ] Every date: free/restricted time, invitations, activities, availability, weather where known, fridge, shopping, fusion forecast and deadlines
+- [ ] Cross-link relevant answers, quest radar, books and special opportunities
+- [ ] Distinguish unknown from unavailable and conditional events
+
+## v0.5.3 — Social links
+- [ ] All arcs: unlocks, requirements, availability, ranks, dialogue choices, romance/friendship, rank-up rewards
+- [ ] Track readiness manually and show matching Arcana Personas
+- [ ] Spoiler-gated story decisions and deadline warnings
+
+## v0.5.4 — TV World
+- [ ] Full dungeon, floor, Shadow, affinity, drop and boss data; validate against Golden
+- [ ] Recommended levels, party, Persona coverage, supplies and combat preparation
+- [ ] Farming mode, quest-material cross-links, equipment unlocks
+
+## v0.5.5 — Daily-life reference
+- [ ] Books, jobs, activities, shopping, weapons/armor/accessories, consumables and materials
+- [ ] Fishing, gardening, bugs, cinema, scooter, achievements and Shuffle Time
+- [ ] Do-not-sell warnings and unlock conditions
+
+## v0.6 — Complete Velvet Room
+- [ ] Verify upstream dataset licenses and source provenance before importing
+- [ ] Full compendium, skill data, natural learners, skill cards and acquisition
+- [ ] Forward, reverse, special and triangle fusion, skill-specific chains
+- [ ] Eight-slot build planner, roster coverage and skill replacement suggestions
+- [ ] Favorite-safe fusion and compendium tracking
 
 ## v0.7–0.8 — Personalization and sync
 - [ ] Customizable dashboard; smarter daily planner
