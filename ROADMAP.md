@@ -210,4 +210,4 @@ Planning note: current app data is a small curated starter set (9 Persona index 
 - [ ] Add complete normal and fixed-special recipes, fusion validation and detailed availability gates
 - [ ] Run smoke tests and real desktop/iPhone/offline checks
 
-Implementation note: this is a functioning first searchable slice, not a claim of complete compendium coverage. Unknown skill and recipe fields remain unfilled rather than guessed.
+Implementation note: this is a functioning first searchable slice, not a claim of complete compendium coverage. Unknown skill and recipe fields remain unfilled rather than guessed. An isolated mocked-browser check exercised the new index's data count, default spoiler gate, reveal state, profile rendering and full-slice count (5/5 passed); the complete repository smoke suite and real-device checks have not yet been run.
