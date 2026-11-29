@@ -276,7 +276,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -624,7 +623,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -966,7 +964,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -1115,7 +1112,7 @@ const personaIndexData = [
           "gamefaqs-p4g-dungeons",
           "megatenwiki-p4g-persona-list",
           "gameriv-p4g-persona-list",
-          "mtwildwood-p4g-persona-profiles"
+          "megatenwiki-p4g-individual-persona-profiles"
         ],
         "status": "source_disagreement",
         "lastChecked": "2026-11-29"
@@ -1326,7 +1323,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -1335,7 +1331,8 @@ const personaIndexData = [
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
       "privespa-p4g-inheritance",
-      "atwiki-p4g-inheritance"
+      "atwiki-p4g-inheritance",
+      "megatenwiki-p4g-individual-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -1347,7 +1344,7 @@ const personaIndexData = [
       {
         "field": "shuffleTimeLocations",
         "status": "source_disagreement",
-        "note": "Acquisition source conflict: the GameFAQs dungeon pool and GameRiv aggregate list include Marukyu Striptease, while the Megami Tensei Wiki individual P4G profile lists both Steamy Bathhouse and Marukyu Striptease. The local Shuffle Time pool retains the GameFAQs dungeon-table entry; the additional location remains an explicit alternate source claim."
+        "note": "Megami Tensei Wiki's aggregate and individual P4G profile pages list Steamy Bathhouse and Marukyu Striptease, while GameFAQs and GameRiv's aggregate acquisition lists include Marukyu Striptease only. Keep the extra Steamy Bathhouse claim visible as a source disagreement."
       }
     ],
     "lastChecked": "2026-11-29",
@@ -1667,7 +1664,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -1821,7 +1817,8 @@ const personaIndexData = [
           "gameriv-p4g-persona-list",
           "privespa-p4g-fusion-guide",
           "zoel-gamefaqs-p4g-guide",
-          "thegamer-p4g-special-fusion-guide"
+          "thegamer-p4g-special-fusion-guide",
+          "attackofthefanboy-p4g-black-frost-guide"
         ],
         "status": "source_reviewed_fixed_special_fusion",
         "lastChecked": "2026-11-29"
@@ -1841,11 +1838,11 @@ const personaIndexData = [
           "velvetcalc-p4g-compendium",
           "privespa-p4g-fusion-guide",
           "zoel-gamefaqs-p4g-guide",
-          "thegamer-p4g-special-fusion-guide"
+          "attackofthefanboy-p4g-black-frost-guide"
         ],
         "status": "source_disagreement",
         "lastChecked": "2026-11-29",
-        "note": "The fixed special-fusion method is confirmed, but guides disagree on its earliest availability date (July 10 versus July 20)."
+        "note": "Sources disagree on the earliest availability of Star/Pentagon Spread: Attack of the Fanboy says after July 10, while Zoel's guide places it on July 20; Privespa confirms later unlocking without a date."
       }
     },
     "specialIngredients": [
@@ -2024,9 +2021,9 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [
-      "Requires Star/Pentagon Spread (five-Persona special fusion) to be available. Guides disagree on whether the earliest unlock is July 10 or July 20; see SOURCES.md."
+      "Requires Star/Pentagon Spread (five-Persona special fusion). Attack of the Fanboy says Pentagon Fusions are available after July 10; Zoel's guide places Star Fusion availability on July 20. The earliest date remains disputed."
     ],
-    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The required special-fusion method and its disputed earliest availability date are listed below.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The required Star/Pentagon Spread method is a later unlock; published guides disagree on its earliest availability date.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -2040,7 +2037,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -2050,7 +2046,8 @@ const personaIndexData = [
       "velvetcalc-p4g-compendium",
       "privespa-p4g-fusion-guide",
       "zoel-gamefaqs-p4g-guide",
-      "thegamer-p4g-special-fusion-guide"
+      "thegamer-p4g-special-fusion-guide",
+      "attackofthefanboy-p4g-black-frost-guide"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -2062,7 +2059,7 @@ const personaIndexData = [
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 38,
       "status": "source_reviewed_fixed_special_fusion",
-      "notes": "Requires Star/Pentagon Spread (five-Persona special fusion) to be available. Guides disagree on whether the earliest unlock is July 10 or July 20; see SOURCES.md. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The required Star/Pentagon Spread method is a later unlock; published guides disagree on its earliest availability date."
     },
     "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
     "unlockConditionStatus": "source_disagreement",
@@ -2344,7 +2341,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -2665,7 +2661,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -2998,7 +2993,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -3330,7 +3324,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -3646,7 +3639,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -3979,7 +3971,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -4305,7 +4296,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -4637,7 +4627,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -4970,7 +4959,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -5303,7 +5291,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -5625,7 +5612,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -5946,7 +5932,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -6280,7 +6265,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -6598,7 +6582,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -6916,7 +6899,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -7245,7 +7227,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -7589,7 +7570,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -7922,7 +7902,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -8268,7 +8247,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -8601,7 +8579,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -8748,7 +8725,7 @@ const personaIndexData = [
           "gamefaqs-p4g-dungeons",
           "megatenwiki-p4g-persona-list",
           "gameriv-p4g-persona-list",
-          "mtwildwood-p4g-persona-profiles"
+          "megatenwiki-p4g-individual-persona-profiles"
         ],
         "status": "source_disagreement",
         "lastChecked": "2026-11-29"
@@ -8930,21 +8907,21 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "megatenwiki-p4g-individual-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
       {
         "field": "shuffleTimeLocations",
         "status": "source_disagreement",
-        "note": "Acquisition source conflict: the GameFAQs dungeon pool and GameRiv aggregate list include Marukyu Striptease, while the Megami Tensei Wiki individual P4G profile lists both Steamy Bathhouse and Marukyu Striptease. The local Shuffle Time pool retains the GameFAQs dungeon-table entry; the additional location remains an explicit alternate source claim."
+        "note": "Megami Tensei Wiki's aggregate and individual P4G profile pages list Steamy Bathhouse and Marukyu Striptease, while GameFAQs and GameRiv's aggregate acquisition lists include Marukyu Striptease only. Keep the extra Steamy Bathhouse claim visible as a source disagreement."
       }
     ],
     "lastChecked": "2026-11-29",
@@ -9269,7 +9246,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -9599,7 +9575,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -9927,7 +9902,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -10238,7 +10212,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -10547,7 +10520,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -10876,7 +10848,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -11201,7 +11172,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -11514,7 +11484,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -11827,7 +11796,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -12143,7 +12111,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -12474,7 +12441,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -12802,7 +12768,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -13147,7 +13112,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -13479,7 +13443,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -13807,7 +13770,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -14129,7 +14091,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -14448,7 +14409,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -14815,7 +14775,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -15140,7 +15099,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -15458,7 +15416,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -15775,7 +15732,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -16096,7 +16052,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -16417,7 +16372,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -16745,7 +16699,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -17078,7 +17031,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -17408,7 +17360,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -17733,7 +17684,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -18079,7 +18029,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -18421,7 +18370,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -18741,7 +18689,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -19104,7 +19051,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -19459,7 +19405,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -19795,7 +19740,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -20127,7 +20071,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -20431,7 +20374,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -20751,7 +20693,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -21083,7 +21024,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -21414,7 +21354,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -21741,7 +21680,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -22070,7 +22008,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -22387,7 +22324,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -22707,7 +22643,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -23064,7 +22999,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -23421,7 +23355,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -23762,7 +23695,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -24097,7 +24029,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -24444,7 +24375,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -24625,9 +24555,9 @@ const personaIndexData = [
           "zoel-gamefaqs-p4g-guide",
           "progameguides-p4g-margaret-guide"
         ],
-        "status": "source_disagreement",
+        "status": "cross_checked",
         "lastChecked": "2026-11-29",
-        "note": "The fixed special-fusion method is confirmed, but guides disagree on its earliest availability date (July 10 versus July 20)."
+        "note": "Cross Spread is confirmed as a later-unlocked special fusion method; Pro Game Guides and Zoel both place its introduction on July 20, while Privespa confirms later unlocking without a date."
       }
     },
     "specialIngredients": [
@@ -24810,9 +24740,9 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [
-      "Requires Cross Spread (four-Persona special fusion) to be available. Guides disagree on whether the earliest unlock is July 10 or July 20; see SOURCES.md."
+      "Requires Cross Spread (four-Persona special fusion). Pro Game Guides and Zoel place its introduction on July 20; Privespa confirms that special spreads unlock later but does not give a date."
     ],
-    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The required special-fusion method and its disputed earliest availability date are listed below.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The required Cross Spread method is a later unlock; its introduction is placed on July 20 by two P4G guides.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -24826,7 +24756,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -24856,10 +24785,10 @@ const personaIndexData = [
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 32,
       "status": "source_reviewed_fixed_special_fusion",
-      "notes": "Requires Cross Spread (four-Persona special fusion) to be available. Guides disagree on whether the earliest unlock is July 10 or July 20; see SOURCES.md. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The required Cross Spread method is a later unlock; its introduction is placed on July 20 by two P4G guides."
     },
     "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
-    "unlockConditionStatus": "source_disagreement",
+    "unlockConditionStatus": "source_reviewed",
     "storyPrerequisiteStatus": "special_fusion_method_unlock",
     "specialFusionMethod": "cross_spread"
   },
@@ -25170,7 +25099,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -25537,7 +25465,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -25871,7 +25798,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -26211,7 +26137,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -26359,7 +26284,7 @@ const personaIndexData = [
           "gamefaqs-p4g-dungeons",
           "megatenwiki-p4g-persona-list",
           "gameriv-p4g-persona-list",
-          "mtwildwood-p4g-persona-profiles"
+          "megatenwiki-p4g-individual-persona-profiles"
         ],
         "status": "source_disagreement",
         "lastChecked": "2026-11-29"
@@ -26542,21 +26467,21 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "megatenwiki-p4g-individual-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
       {
         "field": "shuffleTimeLocations",
         "status": "source_disagreement",
-        "note": "Acquisition source conflict: the Megami Tensei Wiki's aggregate Persona list labels this result Fusion-only, while its individual P4G profile lists Steamy Bathhouse and Marukyu Striptease; the local Shuffle Time pool also lists both. Preserve the profile-level detail and aggregate-list alternative rather than silently flattening the conflict."
+        "note": "The Megami Tensei Wiki aggregate Persona list and GameRiv list this profile as Fusion-only, while the current GameFAQs dungeon-pool data lists Steamy Bathhouse and Marukyu Striptease. No P4G individual profile page was found to settle the conflict; retain both claims and do not treat either route as universal."
       }
     ],
     "lastChecked": "2026-11-29",
@@ -26881,7 +26806,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -27228,7 +27152,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -27572,7 +27495,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -27940,7 +27862,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -28271,7 +28192,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -28602,7 +28522,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -28929,7 +28848,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -29248,7 +29166,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -29570,7 +29487,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
@@ -29904,7 +29820,6 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
