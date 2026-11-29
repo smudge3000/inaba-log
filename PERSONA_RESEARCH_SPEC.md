@@ -8,7 +8,7 @@
 **Fusion scope:** Normal two-Persona fusion and fixed special fusion  
 **Spoiler policy:** Future content hidden by default
 
-This document defines the agreed scope and data requirements. It is a planning artifact, not a claim that the complete database has already been collected or verified.
+This document defines the agreed scope and data requirements. Section 11 records the current implementation and verification status; the all-205 Persona compendium remains a longer-term target.
 
 ## 1. Product goals
 
@@ -186,16 +186,19 @@ Use at least two independent sources for high-impact mechanics or disputed data 
 
 ## 11. Current repository baseline
 
-The existing app already has a small curated Velvet Room feature, not a complete compendium:
-- personaData currently contains 9 curated Persona entries.
-- The current fusion recipe map is a limited starter set.
-- skillProfiles and skillCategories support a small set of build/inheritance coaching.
-- The existing Persona UI has Roster, Builds, Fusion and Levels tabs.
-- app/coverage.js already reports Persona compendium, fusion and skills/inheritance as partial coverage.
-- The existing coverage test expects 17 content areas; preserve that count unless the test and UI are intentionally updated together.
+The app retains its original curated Velvet Room recommendations and now includes a separate full research dataset for the base-level 1–40 milestone:
 
-Do not overwrite these working features. Extend them incrementally after the research data has been verified. Do not claim the existing index contains all 205 Personas.
+- personaData still contains 9 curated Persona recommendations used by existing build guidance; do not overwrite the user's roster or these editorial picks.
+- data/persona-index.js contains all 90 Golden Personas with base levels 1–40 inclusive. Each profile includes five stats, seven affinities, starting/natural skills and learn levels, inheritance type/categories, acquisition methods, Shuffle Time pools, protagonist fusion-level gate, Social Link/story notes, spoiler metadata, editorial guidance and field-level provenance.
+- data/persona-skills.js contains 183 distinct natural skill definitions with categories/elements, effects, targets, costs, skill-card notes and inheritance compatibility.
+- data/persona-fusion.js contains 6,160 normal two-Persona recipes across 88 normal-fusion results, two fixed special recipes, and a 205-entry ingredient catalog. Out-of-range ingredient records are summary-only. Triangle Spread remains deferred.
+- Source status is explicit: 77 inheritance profiles cross-checked, nine provisional due to the missing Ailment row in the main P4G chart, and four source disagreements documented. One skill-name terminology disagreement and one fusion recipe-count disagreement are also recorded.
+- All 90 full profiles and all 205 ingredient identities remain hidden until explicit encounter confirmation. Count-only reveal does not bypass identity confirmation.
+- Combined PR #28 includes the Daily-life Quick Reference and Persona 1–40 work. It remains draft and unmerged; main remains v0.7.7. The working branch is v0.7.9 and GitHub Pages is the only deployment target.
+- The Persona 1–40 milestone is complete on the feature branch. GitHub Actions passed 386/386 checks on the current PR head, including data integrity, spoiler masking and offline asset checks. Known source disagreements and provisional records remain explicit in the dataset and SOURCES.md; they are not silently treated as verified.
 
+Do not overwrite the working curated recommendations or personal roster. Keep reference profiles, fusion ingredients and personal progress separate. Do not claim the all-205 compendium is complete.
+ 
 ## 12. Phased work plan
 
 1. **Audit and schema:** reconcile current arrays, stable IDs, save fields and existing recipes; finalize a normalized, provenance-aware format without changing the local save schema.
@@ -224,4 +227,4 @@ Do not overwrite these working features. Extend them incrementally after the res
 
 ## 14. Explicit non-goals for this planning phase
 
-This specification does not claim that the 205 Persona dataset or the 1–40 milestone has already been imported, verified or implemented. The current 20-entry level 22–30 index is only a partial starter dataset, not completion of the new range. This document update does not change the website UI, add unverified Persona recommendations, or modify the user's save data. Those are later tasks after research and schema review.
+This specification does not claim that the 205 Persona dataset or the 1–40 milestone has already been imported, verified or implemented. The current 90-entry base-level 1–40 index is a structured first pass with stats, affinities, 598 natural learnset rows, 183 skill definitions with effects/costs/targets/inheritance categories, source-cross-checked inheritance rules (with one provisional Ailment row), source-backed acquisition methods/locations/fusion-level gates, 6,160 normal fusion recipes across 88 in-range results, two fixed special recipes and a 205-entry ingredient catalog. Remaining acceptance work is focused on field-by-field source review, resolving or documenting acquisition discrepancies, checking the complete fusion matrix against live calculators and running the full spoiler/regression suite. This document update does not change the website UI, add unverified Persona recommendations, or modify the user's save data. Those are later tasks after research and schema review.
