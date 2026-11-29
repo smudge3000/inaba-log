@@ -264,8 +264,8 @@ Do not overwrite the working curated recommendations or personal roster. Keep re
 ### Current candidate verification snapshot (2026-11-29)
 
 - Published main remains v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143.
-- Existing candidate branch: `audit/persona-acquisition-spoiler-guard-2026-11-29`; PR #33 remains open and unmerged. The last inspected documentation checkpoint is 8e3b8029452780ffd894ef4796b332264d468641; recheck the live PR HEAD before the next stage.
-- Last successful code test: GitHub Actions run 46319904450, 469/469 on code HEAD 963c184171b5c1ddaa291d534d6d2c083b302c15. Documentation-only run 46321860589 failed 468/469 because an unconfirmed late-game dungeon name appeared in README; correction and rerun are pending.
+- Existing candidate branch: `audit/persona-acquisition-spoiler-guard-2026-11-29`; PR #33 remains open and unmerged. The last verified checkpoint HEAD is e381d88147a4110f5272e3d1634487b089d4dbde; recheck the live PR HEAD before the next stage.
+- Latest verified GitHub Actions run: 46322017069, 469/469 on checkpoint HEAD e381d88147a4110f5272e3d1634487b089d4dbde. The preceding docs-only run 46321860589 failed 468/469 due to one README spoiler-name leak; neutral wording fixed it.
 - Manual candidate mobile/browser visual QA remains outstanding. The v0.8.0 candidate is not merged or live; GitHub Pages deployment remains unauthorized.
 - The source audit for skill-card acquisition and worked inheritance routes is a research checkpoint only. No card or chain dataset has been added. Preserve the nine provisional Ailment profiles, four disputed Support profiles, skill-name disagreement, 241-versus-240 count disagreement and Triangle Spread as outstanding priorities.
 
