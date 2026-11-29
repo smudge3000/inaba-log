@@ -59,9 +59,9 @@ Changes should be made on feature branches and submitted as pull requests target
 
 ## Latest repository update (2026-11-29)
 
-PR [#28](https://github.com/smudge3000/p0gger0n1/pull/28) merged into `main` as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`, publishing the Daily-life Quick Reference and the completed Persona base-level 1–40 research milestone. The app is v0.7.9 with service-worker cache `inaba-web-v079-persona-1-40-complete-1`. Main-branch GitHub Actions smoke tests passed **386/386** (run 46297433734), and the GitHub Pages build/deployment succeeded (run 46297433487). No real-browser visual inspection is claimed.
+PR [#28](https://github.com/smudge3000/p0gger0n1/pull/28) merged into `main` as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`, publishing the Daily-life Quick Reference and the core Persona base-level 1–40 data foundation. The app is v0.7.9 with service-worker cache `inaba-web-v079-persona-1-40-complete-1`. Main-branch GitHub Actions smoke tests passed **386/386** (run 46297433734), and the GitHub Pages build/deployment succeeded (run 46297433487). No real-browser visual inspection is claimed.
 
-## June/July source research follow-up (2026-11-29)
+## Historical source research note — June/July (2026-11-29)
 
 The June/July accuracy review has been extended to distinguish actual schedule gates from point bonuses and route-dependent invitations. New source checks confirm that the July 15 Strength-Arcana phone trigger has conflicting published rank conditions across club variants and walkthrough routes; no universal rank threshold is safe to encode. Matching-Arcana Personas improve relationship points but are not themselves an availability gate. The July 12 evening-weather disagreement remains unresolved. Calendar-matrix markers, daily walkthrough candidates, and weekly schedule estimates remain separate evidence types. No app code, calendar data, save format, version, or service-worker cache changed in this research-only follow-up. See SOURCES.md and AI_WORKING_README.md for the source-by-source findings and remaining checks.
 
@@ -84,11 +84,11 @@ App version: v0.7.4. Service-worker cache: inaba-web-v074-june-july-availability
 Neoseeker is the default route-oriented day-by-day walkthrough; Zoel's GameFAQs guide is a second opinion for chronological details and alternate availability. Keep their candidate lists distinct. Neither guide is universally authoritative, and a guide-listed candidate is not a guaranteed appearance. The Golden calendar remains supporting evidence for weather, fixed events and its separate guidebook-derived availability matrix; SAMURAI GAMERS is a compact supplementary cross-check. Investigate disagreements further only when they affect a deadline, missable, unlock, prerequisite or major planning decision. Otherwise document the difference and check in-game. In-game observation takes precedence. See SOURCES.md for the May review and source roles.
 
 
-## August/September calendar expansion (2026-11-29)
+## Historical calendar expansion note — August/September (2026-11-29)
 
 The August and September 2011 daybooks now cover all 61 dates with three-period weather, day/night candidate lists, free-time restrictions, fixed events, route/quest conditions and per-date source notes. Neoseeker supplies the default route-oriented candidate lists; Zoel is a distinct chronological second opinion; the Golden calendar supports weather, fixed events and its separate availability matrix. Candidate lists are not guaranteed appearances. The August homework branch, summer schedule branch, festival book route, September dungeon-clear conditions, invitation differences and weather discrepancies remain explicitly conditional or disputed. Source review is not in-game confirmation. The latest confirmed playthrough checkpoint remains May 23, 2011.
 
-Detailed datebook coverage now spans May 23–September 30, 2011. The next planned pair is October + November, but do not begin it until the user accepts August/September and explicitly authorizes continuing.
+Detailed datebook coverage later expanded through November 30, 2011; this section is a historical checkpoint. December–January remains a future calendar pair requiring separate explicit authorization and is not the next project task.
 
 ## Calendar accuracy workflow (2026-11-29)
 
@@ -110,7 +110,7 @@ Current detailed coverage: May 23–September 30, 2011. Next pair: October + Nov
 - The user does not inspect calendar pages for accuracy because they may contain spoilers. The assistant is responsible for research and accuracy checks.
 - Every future two-month pair must trigger a full cumulative audit from May 23 through the newest month.
 - The user also wants every repository update explained in plain language: what changed, why it matters, what they will notice, and what remains uncertain.
-- Next pair: December + January, pending explicit user authorization.
+- December + January remains a future calendar pair pending separate explicit authorization; it is not the next project task.
 - PR #26 has since been merged and published to GitHub Pages; see the publication record below. The current follow-up is PR #28, which proposes the Daily-life Quick Reference as v0.7.8. It is not merged or live.
 
 
