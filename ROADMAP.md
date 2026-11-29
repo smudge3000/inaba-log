@@ -229,3 +229,15 @@ Implementation note: this is a functioning first searchable slice, not a claim o
 - [ ] Continue auditing exact day-by-day NPC availability against in-game checks; schedule tables differ and can depend on job / dungeon / rank state
 
 Implementation note: the May 23–31 activity index is now a functioning first detailed calendar slice. Social Link lists are explicitly labelled schedule candidates, not guaranteed spawns. The user's current playthrough has not rescued Kanji, so the May 24 and May 31 cooking events and May 29 Kanji-gated special invite are marked conditional / unavailable until that prerequisite is met. No save migration was introduced.
+
+
+## 2026-11-28 — May calendar verification audit (v0.6.6)
+- [x] Add per-date verification metadata for all nine May 23–31 records
+- [x] Display weather / fixed-event confidence separately from Social Link candidate confidence
+- [x] Explicitly label date-specific Social Link lists as under review, not guaranteed appearances
+- [x] Correct the May 24 timeline anchor and distinguish the separate May 29 invitation opportunities
+- [x] Refresh offline cache and add regression checks for the audit layer
+- [ ] Complete exact Arcana-to-character/day-night matrix reconciliation and in-game spot checks
+- [ ] Run the Node smoke suite locally and verify the updated calendar on a real iPhone, desktop and offline
+
+Implementation note: this update improves provenance and makes uncertainty visible. It does not claim that the May date-specific Social Link matrix is fully reconciled. No save migration or story content was added; the existing seven-day spoiler gate remains unchanged.

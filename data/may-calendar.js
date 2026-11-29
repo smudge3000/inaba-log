@@ -8,9 +8,17 @@ const mayCalendarSources = {
   keyDates: "playstationtrophies-key-dates",
   boxedLunches: "tensquare3-boxed-lunches"
 };
+const mayCalendarVerification = {
+  weather: "cross-checked",
+  dailyEvents: "cross-checked",
+  socialLinks: "review",
+  sources: ["goldenCalendar","samuraiMay","zoelWalkthrough","socialActivities","keyDates"],
+  note: "The published date-specific availability matrix has not yet been fully reconciled with every character in these candidate lists. Treat Social Link entries as leads, not guaranteed appearances."
+};
 const mayCalendarData = {
   "2011-05-23": {
     weekday:"Monday", weather:["Rain","Cloudy","Cloudy"], freeTime:{day:"Available",night:"Available"}, fox:"Normal",
+    verification: mayCalendarVerification,
     dayLinks:[
       ["Yosuke","Junes","Usual Sunday/Monday availability; check rank and current story state."],
       ["Chie","School roof","Schedule candidate; school availability can vary."],
@@ -29,6 +37,7 @@ const mayCalendarData = {
   },
   "2011-05-24": {
     weekday:"Tuesday", weather:["Cloudy","Clear","Clear"], freeTime:{day:"Available",night:"Available"}, fox:"Bad",
+    verification: mayCalendarVerification,
     dayLinks:[
       ["Chie","School roof","Schedule candidate."],["Yukiko","School lobby","Schedule candidate."],
       ["Strength club","Sports club","Requires club membership; Daisuke/Kou route."],
@@ -44,6 +53,7 @@ const mayCalendarData = {
   },
   "2011-05-25": {
     weekday:"Wednesday", weather:["Clear","Clear","Clear"], freeTime:{day:"Available",night:"Available"}, fox:"Normal",
+    verification: mayCalendarVerification,
     dayLinks:[
       ["Yukiko","School lobby","Schedule candidate."],["Strength club","Sports club","Requires club membership."],
       ["Ai","School lobby","Moon link; requires the school-lobby introduction / prerequisites."],
@@ -60,6 +70,7 @@ const mayCalendarData = {
   },
   "2011-05-26": {
     weekday:"Thursday", weather:["Cloudy","Cloudy","Cloudy"], freeTime:{day:"Available",night:"Available"}, fox:"Good",
+    verification: mayCalendarVerification,
     dayLinks:[
       ["Yosuke","School 2F","Schedule candidate; school location."],["Chie","School roof","Schedule candidate."],
       ["Yukiko","School lobby","Schedule candidate."],["Ai","School lobby","Moon link; depends on introduction and rank."],
@@ -75,6 +86,7 @@ const mayCalendarData = {
   },
   "2011-05-27": {
     weekday:"Friday", weather:["Cloudy","Cloudy","Cloudy"], freeTime:{day:"Available",night:"Available"}, fox:"Normal",
+    verification: mayCalendarVerification,
     dayLinks:[
       ["Ai","School lobby","Moon link; school schedule."],["Eri","Bus stop","Temperance link; day-care job required."],
       ["Margaret","Velvet Room","Requires Empress link unlocked."],["Fox","Tatsuhime Shrine","Fox request activity."],
@@ -88,6 +100,7 @@ const mayCalendarData = {
   },
   "2011-05-28": {
     weekday:"Saturday", weather:["Rain","Clear","Clear"], freeTime:{day:"Available",night:"Available"}, fox:"Bad",
+    verification: mayCalendarVerification,
     dayLinks:[
       ["Yosuke","School 2F","Schedule candidate."],["Chie","School roof","Schedule candidate."],
       ["Yukiko","School lobby","Schedule candidate."],["Eri","Bus stop","Temperance/day-care route."],
@@ -103,6 +116,7 @@ const mayCalendarData = {
   },
   "2011-05-29": {
     weekday:"Sunday", weather:["Cloudy","Cloudy","Cloudy"], freeTime:{day:"Available",night:"Available"}, fox:"Normal",
+    verification: mayCalendarVerification,
     dayLinks:[
       ["Yosuke","Junes","Schedule candidate."],["Margaret","Velvet Room","Requires Empress link unlocked."],
       ["Fox","Tatsuhime Shrine","Fox request activity."],["Strength club","Telephone / invitation","Only if the May 28 invitation was received and accepted."]
@@ -117,6 +131,7 @@ const mayCalendarData = {
   },
   "2011-05-30": {
     weekday:"Monday", weather:["Cloudy","Cloudy","Cloudy"], freeTime:{day:"Available",night:"Available"}, fox:"Good",
+    verification: mayCalendarVerification,
     dayLinks:[
       ["Yosuke","School 2F","Magician link; a rank-up is listed as possible on this date."],
       ["Chie","School roof","Schedule candidate."],["Yukiko","School lobby","Schedule candidate."],
@@ -133,6 +148,7 @@ const mayCalendarData = {
   },
   "2011-05-31": {
     weekday:"Tuesday", weather:["Cloudy","Cloudy","Cloudy"], freeTime:{day:"Available",night:"Available"}, fox:"Normal",
+    verification: mayCalendarVerification,
     dayLinks:[
       ["Chie","School roof","Schedule candidate."],["Yukiko","School lobby","Schedule candidate."],
       ["Strength club","Sports club","Requires club membership."],["Sun club","Drama or Music club","Requires club membership."],
