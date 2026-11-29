@@ -427,3 +427,18 @@ Implementation note: this update corrects and clarifies static July daybook data
 - [ ] No new Pages deployment or visual inspection is claimed for this documentation-only change. The user reports that the live app works on mobile.
 - [ ] June/July in-game verification and user acceptance remain outstanding. Do not start August + September until the user explicitly accepts June/July accuracy.
 
+
+
+## 2026-11-29 — June/July prerequisite and route-condition research follow-up
+
+- [x] Re-check the July 15 phone trigger and July 17 conditional event against the older day-by-day walkthrough, the newer optional-events tables, an independent full walkthrough, and a trophy guide.
+- [x] Record that the published rank gates conflict: one older route walkthrough reports a rank 3–4 window; the newer optional-events tables report different conditions for the two club variants; two other references independently report a rank 5–6 exclusion for one variant. Do not encode a universal threshold.
+- [x] Clarify that a matching-Arcana Persona increases relationship points; it is not itself proof of schedule availability or a required unlock for an ordinary meeting.
+- [x] Re-document the Golden calendar matrix semantics: Varies and Ride depend on current-dungeon completion; Phone 1 refusal can remove that day's link activity; weather, school holidays, jobs, rank, story state, and prior daytime events can change availability.
+- [x] Reconfirm the July 12 weather split: the detailed Golden calendar and TenSquare3 forecast support an afternoon storm and cloudy evening, while the SAMURAI GAMERS monthly walkthrough lists evening rain. Keep the current two-source value provisional and retain the disagreement.
+- [x] Keep Neoseeker date-specific Daytime/Night Meetings candidates separate from Zoel's general day-by-day availability lists and the guidebook-derived matrix. Their scopes are not interchangeable, and none is a guaranteed roster.
+- [ ] Complete the exact date-by-date prerequisite map for all June/July candidates, including job acceptance, rank windows, unlock conditions, story restrictions, and dungeon-clear exceptions where sources can establish them.
+- [ ] Resolve July 12 evening weather and July 15 route-specific eligibility in game if/when the playthrough reaches those dates. The current May 23 checkpoint makes those observations unavailable now.
+- [ ] Obtain the user's explicit June/July accuracy acceptance before beginning August + September.
+
+Implementation note: source/documentation research only. No application code, calendar data, save schema, local-storage key, JSON backup format, app version, or service-worker cache changed. Do not claim in-game confirmation or visual QA from these source checks.

@@ -613,3 +613,35 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 - June/July source review remains complete to the documented scope but is not in-game confirmation. The July 12 evening-weather disagreement, July 15 route-specific invitation eligibility, and other save-dependent prerequisites remain unresolved where documented. Do not begin August/September until the user explicitly accepts June/July accuracy.
 - This merge authorizes PR #23 only. Continue to leave future PRs unmerged unless the user explicitly authorizes the specific merge.
 
+
+
+## 32. June/July prerequisite and route-condition research follow-up (2026-11-29)
+
+### New source findings
+
+- July 15 trigger: entering the bedroom on July 15 can produce the phone invitation for the conditional July 17 event. The accepted July 17 activity and its study/day-off records are one event, not two separate slots; the book opportunity remains attached.
+- July 15 eligibility is still disputed. Zoel's older route walkthrough reports a narrow rank 3–4 condition. TenSquare3's newer optional-events tables give two different conditions for the two Strength club variants (one below rank 10; the other below rank 4 or above rank 7). KADFC and PlayStationTrophies independently report a rank 5–6 exclusion for one variant. These sources do not support one universal threshold. Do not add a hard rank gate or expose character identities.
+- Matching-Arcana Personas increase relationship points; they do not by themselves unlock an appearance or guarantee a rank-up. KADFC says the Persona needs to be in inventory, not equipped, for its expected bonus. Treat matching Persona as a point modifier, separate from date/slot eligibility.
+- The Golden calendar legend defines Varies as dependent on clearing the current dungeon, Ride as a dungeon-clear-dependent scooter activity rather than a normal Social Link meeting, and Phone 1 as a call whose refusal blocks that day's link activity. It also warns that jobs and dungeon-clear state alter availability. Rain restricts most outdoor links, with Hermit and Sun listed as exceptions.
+- Neoseeker's daily Daytime Meetings / Night Meetings arrays, Zoel's general day-by-day available-link lists, and the Golden calendar matrix have different scopes. Keep them separate. The matrix's Day/Night/Varies/Study/Phone1/Phone2/Junes/Ride/Special markers are not a direct exhaustive roster; do not force ambiguous cells into the walkthrough arrays.
+- July 12 weather remains two-source cloudy evening versus one-source rain evening. Current data follows the two-source match provisionally; in-game verification remains outstanding.
+- June 25 weather remains reconciled. The July 2 weekday discrepancy and July 16 matrix-only Study marker remain documented.
+
+### Remaining work and limits
+
+- Continue the date-by-date prerequisite audit for all 61 June/July records: exact rank windows, unlock prerequisites, accepted jobs, weather/location restrictions, prior relationship points, matching-Persona point bonus, phone/invitation state, fixed story events, and current-dungeon completion. Only encode a condition when the source establishes it for that date and route.
+- Keep daily candidate lists labelled as source-supported opportunities, not guaranteed appearances or rank-ups. Do not automatically union Neoseeker, Zoel, and matrix entries.
+- July 12 evening weather and July 15 route-specific eligibility still require in-game confirmation if/when the playthrough reaches those dates. Current confirmed checkpoint is May 23, 2011; do not ask the user to verify future dates now.
+- June/July user acceptance is still required before August + September. No calendar expansion is authorized yet.
+- This follow-up is source/documentation research only. No app code, calendar data, save schema, local-storage key, JSON backup format, app version, or service-worker cache changed. Keep v0.7.3 and inaba-web-v073-july-study-invitation-qa-1 unchanged.
+
+### Source references added
+
+- Zoel — [Persona 4 Golden Guide and Walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387)
+- TenSquare3 — [Social Links: Optional Events](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses)
+- KADFC — [Persona 4 Golden Walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/65282)
+- [PlayStationTrophies — Persona 4 Golden Trophy Guide](https://www.playstationtrophies.org/game/persona-4-golden-v0/guide/)
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden)
+- [GameFAQs — Social Links guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/social-links)
+- TenSquare3 — [Daily Weather Forecast](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/daily-weather-forecast)
+- SAMURAI GAMERS — [July walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-july-walkthrough/)
