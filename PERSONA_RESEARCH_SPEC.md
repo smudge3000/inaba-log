@@ -43,8 +43,11 @@ Owned-only fusion and availability recommendations require the actual local rost
 ### Deferred
 - Triangle Spread / three-Persona fusion.
 - Other advanced or New Game+ fusion systems.
-- Full skill-card acquisition catalogue, Shuffle Time sourcing and complete eight-slot optimization, unless verified as a later phase.
+- Full skill-card acquisition catalogue and recipe-specific inherited-skill chains; the current skill catalogue has no card-location fields and normal recipes are ingredient pairs only.
+- Complete eight-slot inheritance optimization.
 - Personal owned-only fusion routing until a current roster/compendium is supplied.
+
+Shuffle Time routes are part of the 1–40 acquisition audit. A missing pool must be classified as a starting, fusion-only or unresolved source-disagreement case; an empty list alone is not evidence that no route exists.
 
 Do not describe the first release as covering all fusion mechanics. It covers normal and fixed special fusion; Triangle Spread is explicitly deferred.
 
@@ -94,7 +97,7 @@ Each recipe should include:
 - Social Link or other unlock requirements
 - Whether the recipe is valid in Persona 4 Golden
 - Whether ingredients are obtainable at the current story stage
-- Candidate inherited skills, clearly distinguished from guaranteed inheritance
+- Candidate inherited skills, clearly distinguished from guaranteed inheritance (deferred in the current recipe matrix; do not imply the ingredient-pair list contains an inheritance plan)
 - Source IDs, verification status and discrepancy notes
 
 For normal fusion, retain the Arcana chart and level-selection rule as separate mechanics. Same-Arcana fusion uses its own level-selection behavior. Fixed special fusions bypass the normal Arcana chart and require their named ingredient set. Validate all recipe results against a P4G-specific calculator and an independent source where possible.
@@ -107,10 +110,11 @@ Story availability and fusion eligibility are separate concepts. Each Persona/re
 - Earliest known in-game date or story phase
 - Dungeon / rescue / story prerequisite
 - Protagonist level requirement
-- Social Link Arcana and rank requirement
-- Special unlock condition
+- Social Link Arcana and rank requirement, or an explicit review status explaining that no Persona-specific gate was found in consulted sources
+- Story prerequisite, or an explicit route-dependent / not-found / unknown status
+- Special unlock condition, including required fusion spread and any source disagreement
 - Spoiler tier
-- Confidence / verification status
+- Confidence / verification status and source IDs for each prerequisite review
 
 Suggested spoiler tiers:
 - current: safe for the current progression window
@@ -118,6 +122,8 @@ Suggested spoiler tiers:
 - major: reveals a major story-related Persona, unlock or plot association; strongly gated
 
 Do not use base level as a proxy for spoiler severity. A low-level Persona can still have a story-specific unlock. Future content must not leak into default search results, progression recommendations or previews. Explicit user reveal should be required.
+
+A null Social Link requirement or empty story/unlock array must never be interpreted as proof that no requirement exists. Every profile must include a prerequisite-review status, source IDs and last-checked date. Use explicit values such as `no_persona_specific_gate_found_in_consulted_sources`, `route_dependent`, `required_spread_unlock`, `source_disagreement`, or `unknown`. Keep route-dependent dungeon/ingredient access separate from Persona-specific hard gates.
 
 The existing app uses a seven-in-game-day spoiler boundary for calendar details. Preserve existing behavior and treat Persona spoiler controls as an additional data-level gate, not a replacement.
 
@@ -190,12 +196,16 @@ The app retains its original curated Velvet Room recommendations and now include
 
 - personaData still contains 9 curated Persona recommendations used by existing build guidance; do not overwrite the user's roster or these editorial picks.
 - data/persona-index.js contains all 90 Golden Personas with base levels 1–40 inclusive. Each profile includes five stats, seven affinities, starting/natural skills and learn levels, inheritance type/categories, acquisition methods, Shuffle Time pools, protagonist fusion-level gate, Social Link/story notes, spoiler metadata, editorial guidance and field-level provenance.
-- data/persona-skills.js contains 183 distinct natural skill definitions with categories/elements, effects, targets, costs, skill-card notes and inheritance compatibility.
+- data/persona-skills.js contains 183 distinct natural skill definitions with categories/elements, effects, targets, costs and inheritance compatibility. Skill-card locations are not indexed in this release.
+- The current normal fusion recipe matrix stores ingredient pairs, not recipe-specific inherited-skill chains; that deeper planning layer remains deferred.
 - data/persona-fusion.js contains 6,160 normal two-Persona recipes across 88 normal-fusion results, two fixed special recipes, and a 205-entry ingredient catalog. Out-of-range ingredient records are summary-only. Triangle Spread remains deferred.
 - Source status is explicit: 77 inheritance profiles cross-checked, nine provisional due to the missing Ailment row in the main P4G chart, and four source disagreements documented. One skill-name terminology disagreement and one fusion recipe-count disagreement are also recorded.
 - All 90 full profiles and all 205 ingredient identities remain hidden until explicit encounter confirmation. Count-only reveal does not bypass identity confirmation.
-- Combined PR #28 was merged into main as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. Main is v0.7.9 and GitHub Pages deployment run 46297192089 succeeded.
-- The Persona 1–40 milestone is complete and published. Main-branch GitHub Actions passed 386/386 checks (run 46297192168), including data integrity, spoiler masking and offline asset checks. Known source disagreements and provisional records remain explicit in the dataset and SOURCES.md; they are not silently treated as verified.
+- Combined PR #28 was merged into main as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. Main is v0.7.9; GitHub Pages deployment run 46297433487 succeeded and main smoke run 46297433734 passed 386/386.
+- The 1–40 profiles, skill catalogue and fusion matrix are integrated and published in v0.7.9, but the acceptance gate is not yet considered fully satisfied. The focused acquisition/prerequisite audit is being added on a GitHub feature branch; main remains unchanged until an authorized merge.
+- The current audit has identified 74 cross-checked Shuffle Time pools, one acquisition-source disagreement and 15 no-pool records whose starting/fusion-only routes are now classified. Two fixed special recipes require explicit spread-unlock metadata. PR #32 is open and the latest implementation-head smoke run passed 393/393 (run 46301760729); this branch is not live.
+- Main-branch GitHub Actions passed 386/386 checks (run 46297433734), and GitHub Pages deployment run 46297433487 succeeded. The new branch must pass its own tests before PR review; no new deployment is claimed.
+- Skill-card locations and recipe-specific inherited-skill chains remain deferred, not falsely represented as complete.
 
 Do not overwrite the working curated recommendations or personal roster. Keep reference profiles, fusion ingredients and personal progress separate. Do not claim the all-205 compendium is complete.
  
@@ -217,6 +227,9 @@ Do not overwrite the working curated recommendations or personal roster. Keep re
 - All included names, levels, stats, affinities and skills have traceable provenance.
 - Every Persona with P4G base level 1–40 inclusive is present, with the expected roster count independently cross-checked.
 - Every in-range profile has complete, traceable stats, affinities, initial and natural skills/learn levels, inheritance, acquisition/availability and spoiler metadata; unknowns and conflicts remain explicit.
+- Every profile explicitly reviews Social Link, story and additional unlock prerequisites. Empty arrays/nulls are permitted only when paired with a sourced status that distinguishes not-found, route-dependent, not-applicable and disputed cases.
+- Shuffle Time coverage is explicitly classified: 74 pools cross-checked, one pool/source disagreement retained, and 15 no-pool profiles classified by their documented starting or fusion-only route.
+- Fixed special-fusion records include their required spread and unlock status; exact unlock-date disagreements are not collapsed into a guessed date.
 - Every valid normal recipe and fixed special recipe producing an in-range result is indexed and validated, including required out-of-range ingredient records where applicable.
 - All recipes are discoverable; practical options are highlighted rather than substituted for completeness.
 - Unknown values are explicit and never defaulted to neutral.

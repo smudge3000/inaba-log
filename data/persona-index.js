@@ -106,10 +106,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_reviewed_route_is_not_shuffle_time",
+        "lastChecked": "2026-11-29",
+        "note": "Starting Persona route; no Shuffle Time pool is expected."
       },
       "fusion": {
         "sourceIds": [
@@ -249,7 +252,7 @@ const personaIndexData = [
     "minProtagonistLevel": 1,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_starting_persona",
     "acquisitionMethods": [
       "starting_persona",
       "normal_fusion"
@@ -257,7 +260,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -287,8 +290,37 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 1,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "source_reviewed_route_is_not_shuffle_time",
+      "notes": "Starting Persona; no Shuffle Time pool is listed. Normal fusion is also available."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "starting_persona",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -402,10 +434,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -561,7 +596,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Yukiko's Castle",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -569,7 +604,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -613,8 +648,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 7,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -733,10 +797,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -888,7 +955,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -896,7 +963,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -928,8 +995,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 13,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -1048,10 +1144,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -1211,7 +1310,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -1219,7 +1318,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -1257,8 +1356,37 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 21,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -1377,10 +1505,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -1532,7 +1663,7 @@ const personaIndexData = [
       "Void Quest"
     ],
     "earliestShuffleDungeon": "Void Quest",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -1540,7 +1671,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -1572,8 +1703,37 @@ const personaIndexData = [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 31,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -1697,10 +1857,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_reviewed_route_is_not_shuffle_time",
+        "lastChecked": "2026-11-29",
+        "note": "Fixed special-fusion-only route; no Shuffle Time pool is expected. Required spread unlock is recorded separately."
       },
       "fusion": {
         "sourceIds": [
@@ -1888,14 +2051,29 @@ const personaIndexData = [
     "minProtagonistLevel": 38,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_fixed_special_fusion",
     "acquisitionMethods": [
       "fixed_special_fusion"
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
-    "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "unlockConditions": [
+      {
+        "type": "fusion_spread",
+        "spread": "Five-Persona (Star/Pentagon)",
+        "required": true,
+        "status": "source_date_disagreement",
+        "note": "This fixed recipe requires the named special-fusion spread to be unlocked in the Velvet Room. P4G-specific guides agree on the spread requirement but disagree on the exact unlock date; no date is hard-coded.",
+        "sourceIds": [
+          "rpgsite-p4g-margaret-fusion-guide",
+          "gamefaqs-p4g-zoel-walkthrough",
+          "gamefaqs-p4g-hurricanehaon-empress-guide",
+          "attackofthefanboy-p4g-cross-fusion-guide",
+          "p4g-fusion-chart-special-spreads"
+        ]
+      }
+    ],
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -1924,8 +2102,40 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 38,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "source_reviewed_route_is_not_shuffle_time",
+      "notes": "Fixed special fusion only; no Shuffle Time pool is listed. The required spread unlock and result-level gate are recorded separately."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "special_spread_unlock_is_recorded_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "required_special_fusion_spread_unlock_date_disputed",
+        "sourceIds": [
+          "rpgsite-p4g-margaret-fusion-guide",
+          "gamefaqs-p4g-zoel-walkthrough",
+          "gamefaqs-p4g-hurricanehaon-empress-guide",
+          "attackofthefanboy-p4g-cross-fusion-guide",
+          "p4g-fusion-chart-special-spreads"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "This fixed recipe requires the named special-fusion spread to be unlocked in the Velvet Room. P4G-specific guides agree on the spread requirement but disagree on the exact unlock date; no date is hard-coded."
+      }
     }
   },
   {
@@ -2034,10 +2244,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -2174,7 +2387,7 @@ const personaIndexData = [
       "Yukiko's Castle"
     ],
     "earliestShuffleDungeon": "Yukiko's Castle",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -2182,7 +2395,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -2214,8 +2427,37 @@ const personaIndexData = [
         "Yukiko's Castle"
       ],
       "fusionMinimumProtagonistLevel": 2,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -2329,10 +2571,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -2482,7 +2727,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Yukiko's Castle",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -2490,7 +2735,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -2523,8 +2768,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 8,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -2643,10 +2917,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -2802,7 +3079,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -2810,7 +3087,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -2842,8 +3119,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 16,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -2962,10 +3268,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -3121,7 +3430,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -3129,7 +3438,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -3161,8 +3470,37 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 25,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -3276,10 +3614,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -3424,7 +3765,7 @@ const personaIndexData = [
       "Void Quest"
     ],
     "earliestShuffleDungeon": "Void Quest",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -3432,7 +3773,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -3464,8 +3805,37 @@ const personaIndexData = [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 32,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -3584,10 +3954,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -3744,7 +4117,7 @@ const personaIndexData = [
       "Secret Laboratory"
     ],
     "earliestShuffleDungeon": "Void Quest",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -3752,7 +4125,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -3791,8 +4164,37 @@ const personaIndexData = [
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 39,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -3906,10 +4308,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -4057,7 +4462,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -4065,7 +4470,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -4097,8 +4502,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 11,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -4217,10 +4651,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -4376,7 +4813,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -4384,7 +4821,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -4417,8 +4854,37 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 17,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -4537,10 +5003,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -4696,7 +5165,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -4704,7 +5173,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -4736,8 +5205,37 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 22,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -4856,10 +5354,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -5016,7 +5517,7 @@ const personaIndexData = [
       "Void Quest"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -5024,7 +5525,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -5062,8 +5563,37 @@ const personaIndexData = [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 29,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -5177,10 +5707,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -5325,7 +5858,7 @@ const personaIndexData = [
       "Secret Laboratory"
     ],
     "earliestShuffleDungeon": "Void Quest",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -5333,7 +5866,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -5366,8 +5899,37 @@ const personaIndexData = [
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 37,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -5481,10 +6043,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -5633,7 +6198,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Yukiko's Castle",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -5641,7 +6206,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -5674,8 +6239,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 9,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -5794,10 +6388,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -5954,7 +6551,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -5962,7 +6559,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -5995,8 +6592,37 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 18,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -6110,10 +6736,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -6259,7 +6888,7 @@ const personaIndexData = [
       "Void Quest"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -6267,7 +6896,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -6300,8 +6929,37 @@ const personaIndexData = [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 26,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -6415,10 +7073,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -6564,7 +7225,7 @@ const personaIndexData = [
       "Secret Laboratory"
     ],
     "earliestShuffleDungeon": "Void Quest",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -6572,7 +7233,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -6605,8 +7266,37 @@ const personaIndexData = [
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 34,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -6725,10 +7415,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -6880,7 +7573,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -6888,7 +7581,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -6920,8 +7613,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 12,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -7045,10 +7767,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -7211,7 +7936,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -7219,7 +7944,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -7251,8 +7976,37 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 22,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -7371,10 +8125,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -7531,7 +8288,7 @@ const personaIndexData = [
       "Secret Laboratory"
     ],
     "earliestShuffleDungeon": "Void Quest",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -7539,7 +8296,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -7572,8 +8329,37 @@ const personaIndexData = [
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 34,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -7697,10 +8483,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -7864,7 +8653,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Yukiko's Castle",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -7872,7 +8661,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -7905,8 +8694,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 7,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -8025,10 +8843,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -8184,7 +9005,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -8192,7 +9013,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -8224,8 +9045,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 15,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -8344,10 +9194,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -8499,7 +9352,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -8507,7 +9360,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -8539,8 +9392,37 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 21,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -8659,10 +9541,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -8819,7 +9704,7 @@ const personaIndexData = [
       "Void Quest"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -8827,7 +9712,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -8860,8 +9745,37 @@ const personaIndexData = [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 29,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -8980,10 +9894,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -9136,7 +10053,7 @@ const personaIndexData = [
       "Secret Laboratory"
     ],
     "earliestShuffleDungeon": "Void Quest",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -9144,7 +10061,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -9177,8 +10094,37 @@ const personaIndexData = [
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 36,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -9297,10 +10243,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_reviewed_route_is_not_shuffle_time",
+        "lastChecked": "2026-11-29",
+        "note": "The P4G compendium sources list this in-range result as normal-fusion-only; no Shuffle Time pool is listed. Ingredient access remains route-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -9454,14 +10403,14 @@ const personaIndexData = [
     "minProtagonistLevel": 25,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_normal_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -9490,8 +10439,37 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 25,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "source_reviewed_route_is_not_shuffle_time",
+      "notes": "Normal fusion only in the consulted P4G compendium sources; no Shuffle Time pool is listed. Ingredient availability is route-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -9605,10 +10583,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_reviewed_route_is_not_shuffle_time",
+        "lastChecked": "2026-11-29",
+        "note": "The P4G compendium sources list this in-range result as normal-fusion-only; no Shuffle Time pool is listed. Ingredient access remains route-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -9754,14 +10735,14 @@ const personaIndexData = [
     "minProtagonistLevel": 33,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_normal_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -9790,8 +10771,37 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 33,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "source_reviewed_route_is_not_shuffle_time",
+      "notes": "Normal fusion only in the consulted P4G compendium sources; no Shuffle Time pool is listed. Ingredient availability is route-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -9905,10 +10915,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -10049,7 +11062,7 @@ const personaIndexData = [
       "Yukiko's Castle"
     ],
     "earliestShuffleDungeon": "Yukiko's Castle",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -10057,7 +11070,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -10089,8 +11102,37 @@ const personaIndexData = [
         "Yukiko's Castle"
       ],
       "fusionMinimumProtagonistLevel": 2,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -10209,10 +11251,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -10365,7 +11410,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Yukiko's Castle",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -10373,7 +11418,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -10406,8 +11451,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 6,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -10526,10 +11600,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -10677,7 +11754,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -10685,7 +11762,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -10717,8 +11794,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 12,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -10832,10 +11938,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -10977,7 +12086,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -10985,7 +12094,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -11018,8 +12127,37 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 18,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -11133,10 +12271,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -11277,7 +12418,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -11285,7 +12426,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -11317,8 +12458,37 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 25,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -11432,10 +12602,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -11580,7 +12753,7 @@ const personaIndexData = [
       "Yukiko's Castle"
     ],
     "earliestShuffleDungeon": "Yukiko's Castle",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -11588,7 +12761,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -11620,8 +12793,37 @@ const personaIndexData = [
         "Yukiko's Castle"
       ],
       "fusionMinimumProtagonistLevel": 4,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -11740,10 +12942,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -11898,7 +13103,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -11906,7 +13111,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -11938,8 +13143,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 11,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -12058,10 +13292,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -12213,7 +13450,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -12221,7 +13458,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -12254,8 +13491,37 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 19,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -12379,10 +13645,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -12545,7 +13814,7 @@ const personaIndexData = [
       "Void Quest"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -12553,7 +13822,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -12586,8 +13855,37 @@ const personaIndexData = [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 27,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -12706,10 +14004,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -12864,7 +14165,7 @@ const personaIndexData = [
       "Void Quest"
     ],
     "earliestShuffleDungeon": "Void Quest",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -12872,7 +14173,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -12904,8 +14205,37 @@ const personaIndexData = [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 33,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -13024,10 +14354,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -13179,7 +14512,7 @@ const personaIndexData = [
       "Secret Laboratory"
     ],
     "earliestShuffleDungeon": "Void Quest",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -13187,7 +14520,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Elemental offense",
@@ -13220,8 +14553,37 @@ const personaIndexData = [
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 38,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -13335,10 +14697,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -13488,7 +14853,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Yukiko's Castle",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -13496,7 +14861,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -13529,8 +14894,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 6,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -13644,10 +15038,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -13794,7 +15191,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -13802,7 +15199,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Physical offense",
@@ -13841,8 +15238,37 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 17,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -13961,10 +15387,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -14125,7 +15554,7 @@ const personaIndexData = [
       "Void Quest"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -14133,7 +15562,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -14172,8 +15601,37 @@ const personaIndexData = [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 26,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -14287,10 +15745,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -14435,7 +15896,7 @@ const personaIndexData = [
       "Void Quest"
     ],
     "earliestShuffleDungeon": "Void Quest",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -14443,7 +15904,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -14475,8 +15936,37 @@ const personaIndexData = [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 33,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -14590,10 +16080,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_reviewed_route_is_not_shuffle_time",
+        "lastChecked": "2026-11-29",
+        "note": "The P4G compendium sources list this in-range result as normal-fusion-only; no Shuffle Time pool is listed. Ingredient access remains route-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -14736,14 +16229,14 @@ const personaIndexData = [
     "minProtagonistLevel": 35,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_normal_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -14772,8 +16265,37 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 35,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "source_reviewed_route_is_not_shuffle_time",
+      "notes": "Normal fusion only in the consulted P4G compendium sources; no Shuffle Time pool is listed. Ingredient availability is route-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -14887,10 +16409,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -15035,7 +16560,7 @@ const personaIndexData = [
       "Yukiko's Castle"
     ],
     "earliestShuffleDungeon": "Yukiko's Castle",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -15043,7 +16568,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -15075,8 +16600,37 @@ const personaIndexData = [
         "Yukiko's Castle"
       ],
       "fusionMinimumProtagonistLevel": 5,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -15190,10 +16744,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -15343,7 +16900,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Yukiko's Castle",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -15351,7 +16908,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -15384,8 +16941,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 8,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -15499,10 +17085,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -15651,7 +17240,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -15659,7 +17248,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -15691,8 +17280,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 14,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -15811,10 +17429,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -15966,7 +17587,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -15974,7 +17595,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -16006,8 +17627,37 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 23,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -16126,10 +17776,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -16286,7 +17939,7 @@ const personaIndexData = [
       "Void Quest"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -16294,7 +17947,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -16327,8 +17980,37 @@ const personaIndexData = [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 28,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -16447,10 +18129,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -16603,7 +18288,7 @@ const personaIndexData = [
       "Void Quest"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -16611,7 +18296,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -16644,8 +18329,37 @@ const personaIndexData = [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 30,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -16764,10 +18478,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -16915,7 +18632,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -16923,7 +18640,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -16955,8 +18672,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 15,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -17070,10 +18816,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -17225,7 +18974,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -17233,7 +18982,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -17276,8 +19025,37 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 22,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -17396,10 +19174,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -17552,7 +19333,7 @@ const personaIndexData = [
       "Void Quest"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -17560,7 +19341,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -17593,8 +19374,37 @@ const personaIndexData = [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 27,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -17708,10 +19518,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -17859,7 +19672,7 @@ const personaIndexData = [
       "Secret Laboratory"
     ],
     "earliestShuffleDungeon": "Void Quest",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -17867,7 +19680,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -17906,8 +19719,37 @@ const personaIndexData = [
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 39,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -18026,10 +19868,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -18186,7 +20031,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Yukiko's Castle",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -18194,7 +20039,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -18233,8 +20078,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 9,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -18353,10 +20227,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -18522,7 +20399,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -18530,7 +20407,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -18568,8 +20445,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 14,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -18688,10 +20594,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -18843,7 +20752,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -18851,7 +20760,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -18883,8 +20792,37 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 24,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -19003,10 +20941,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -19162,7 +21103,7 @@ const personaIndexData = [
       "Secret Laboratory"
     ],
     "earliestShuffleDungeon": "Void Quest",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -19170,7 +21111,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -19203,8 +21144,37 @@ const personaIndexData = [
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 36,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -19313,10 +21283,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -19453,7 +21426,7 @@ const personaIndexData = [
       "Yukiko's Castle"
     ],
     "earliestShuffleDungeon": "Yukiko's Castle",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -19461,7 +21434,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -19493,8 +21466,37 @@ const personaIndexData = [
         "Yukiko's Castle"
       ],
       "fusionMinimumProtagonistLevel": 4,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -19608,10 +21610,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -19760,7 +21765,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -19768,7 +21773,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -19800,8 +21805,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 11,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -19920,10 +21954,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -20079,7 +22116,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -20087,7 +22124,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -20119,8 +22156,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 16,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -20239,10 +22305,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -20397,7 +22466,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -20405,7 +22474,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -20437,8 +22506,37 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 23,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -20557,10 +22655,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -20711,7 +22812,7 @@ const personaIndexData = [
       "Void Quest"
     ],
     "earliestShuffleDungeon": "Void Quest",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -20719,7 +22820,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -20751,8 +22852,37 @@ const personaIndexData = [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 31,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -20871,10 +23001,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -21027,7 +23160,7 @@ const personaIndexData = [
       "Secret Laboratory"
     ],
     "earliestShuffleDungeon": "Void Quest",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -21035,7 +23168,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -21068,8 +23201,37 @@ const personaIndexData = [
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 40,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -21183,10 +23345,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -21331,7 +23496,7 @@ const personaIndexData = [
       "Yukiko's Castle"
     ],
     "earliestShuffleDungeon": "Yukiko's Castle",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -21339,7 +23504,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -21371,8 +23536,37 @@ const personaIndexData = [
         "Yukiko's Castle"
       ],
       "fusionMinimumProtagonistLevel": 3,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -21486,10 +23680,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -21638,7 +23835,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Yukiko's Castle",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -21646,7 +23843,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -21679,8 +23876,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 10,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -21799,10 +24025,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -21959,7 +24188,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -21967,7 +24196,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -22006,8 +24235,37 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 19,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -22121,10 +24379,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -22278,7 +24539,7 @@ const personaIndexData = [
       "Void Quest"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -22286,7 +24547,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -22325,8 +24586,37 @@ const personaIndexData = [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 28,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -22445,10 +24735,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -22604,7 +24897,7 @@ const personaIndexData = [
       "Secret Laboratory"
     ],
     "earliestShuffleDungeon": "Void Quest",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -22612,7 +24905,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -22645,8 +24938,37 @@ const personaIndexData = [
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 37,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -22765,10 +25087,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_reviewed_route_is_not_shuffle_time",
+        "lastChecked": "2026-11-29",
+        "note": "The P4G compendium sources list this in-range result as normal-fusion-only; no Shuffle Time pool is listed. Ingredient access remains route-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -22922,14 +25247,14 @@ const personaIndexData = [
     "minProtagonistLevel": 35,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_normal_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -22958,8 +25283,37 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 35,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "source_reviewed_route_is_not_shuffle_time",
+      "notes": "Normal fusion only in the consulted P4G compendium sources; no Shuffle Time pool is listed. Ingredient availability is route-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -23078,10 +25432,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -23247,7 +25604,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -23255,7 +25612,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -23293,8 +25650,37 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 24,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -23413,10 +25799,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_reviewed_route_is_not_shuffle_time",
+        "lastChecked": "2026-11-29",
+        "note": "Fixed special-fusion-only route; no Shuffle Time pool is expected. Required spread unlock is recorded separately."
       },
       "fusion": {
         "sourceIds": [
@@ -23606,14 +25995,29 @@ const personaIndexData = [
     "minProtagonistLevel": 32,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_fixed_special_fusion",
     "acquisitionMethods": [
       "fixed_special_fusion"
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
-    "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "unlockConditions": [
+      {
+        "type": "fusion_spread",
+        "spread": "Cross (four-Persona)",
+        "required": true,
+        "status": "source_date_disagreement",
+        "note": "This fixed recipe requires the named special-fusion spread to be unlocked in the Velvet Room. P4G-specific guides agree on the spread requirement but disagree on the exact unlock date; no date is hard-coded.",
+        "sourceIds": [
+          "rpgsite-p4g-margaret-fusion-guide",
+          "gamefaqs-p4g-zoel-walkthrough",
+          "gamefaqs-p4g-hurricanehaon-empress-guide",
+          "attackofthefanboy-p4g-cross-fusion-guide",
+          "p4g-fusion-chart-special-spreads"
+        ]
+      }
+    ],
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -23648,8 +26052,40 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 32,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "source_reviewed_route_is_not_shuffle_time",
+      "notes": "Fixed special fusion only; no Shuffle Time pool is listed. The required spread unlock and result-level gate are recorded separately."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "special_spread_unlock_is_recorded_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "required_special_fusion_spread_unlock_date_disputed",
+        "sourceIds": [
+          "rpgsite-p4g-margaret-fusion-guide",
+          "gamefaqs-p4g-zoel-walkthrough",
+          "gamefaqs-p4g-hurricanehaon-empress-guide",
+          "attackofthefanboy-p4g-cross-fusion-guide",
+          "p4g-fusion-chart-special-spreads"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "This fixed recipe requires the named special-fusion spread to be unlocked in the Velvet Room. P4G-specific guides agree on the spread requirement but disagree on the exact unlock date; no date is hard-coded."
+      }
     }
   },
   {
@@ -23768,10 +26204,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -23930,7 +26369,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -23938,7 +26377,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -23977,8 +26416,37 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 20,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -24097,10 +26565,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -24261,7 +26732,7 @@ const personaIndexData = [
       "Void Quest"
     ],
     "earliestShuffleDungeon": "Marukyu Striptease",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -24269,7 +26740,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -24308,8 +26779,37 @@ const personaIndexData = [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 27,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -24423,10 +26923,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -24580,7 +27083,7 @@ const personaIndexData = [
       "Secret Laboratory"
     ],
     "earliestShuffleDungeon": "Void Quest",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -24588,7 +27091,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -24627,8 +27130,37 @@ const personaIndexData = [
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 34,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -24747,10 +27279,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -24907,7 +27442,7 @@ const personaIndexData = [
       "Steamy Bathhouse"
     ],
     "earliestShuffleDungeon": "Yukiko's Castle",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -24915,7 +27450,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -24948,8 +27483,37 @@ const personaIndexData = [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 10,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -25068,10 +27632,14 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "megatenwiki-p4g-persona-profile"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "The detailed P4G profile lists Steamy Bathhouse and Marukyu Striptease as Shuffle Time locations, while the general P4G Persona list and GameRiv acquisition table list Fusion only. Preserve the candidate pool as disputed."
       },
       "fusion": {
         "sourceIds": [
@@ -25224,7 +27792,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "source_disagreement",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -25232,7 +27800,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Fast utility",
@@ -25253,7 +27821,13 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart"
     ],
     "sourceConflicts": [],
-    "disagreements": [],
+    "disagreements": [
+      {
+        "field": "Shuffle Time acquisition",
+        "status": "source_disagreement",
+        "note": "A detailed P4G profile lists Steamy Bathhouse and Marukyu Striptease; the general P4G compendium list and GameRiv list Fusion only. Keep the candidate pool visible as disputed pending in-game verification."
+      }
+    ],
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
@@ -25265,8 +27839,37 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 20,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "source_disagreement",
+      "notes": "Source disagreement: a detailed P4G profile lists the two candidate Shuffle Time locations, while the general compendium list and an independent guide list Fusion only. Treat the pool as disputed, not confirmed."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -25385,10 +27988,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -25544,7 +28150,7 @@ const personaIndexData = [
       "Void Quest"
     ],
     "earliestShuffleDungeon": "Void Quest",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -25552,7 +28158,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -25584,8 +28190,37 @@ const personaIndexData = [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 31,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -25704,10 +28339,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Shuffle Time locations cross-checked against P4G compendium/dungeon references. Dungeon access remains story-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -25874,7 +28512,7 @@ const personaIndexData = [
       "Secret Laboratory"
     ],
     "earliestShuffleDungeon": "Void Quest",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "cross_checked_in_p4g_compendium_and_dungeon_sources",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -25882,7 +28520,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No Persona-specific Social Link or story gate was found in the consulted P4G compendium sources. Dungeon and ingredient access remains route-dependent; special spread unlocks are recorded separately.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -25921,8 +28559,37 @@ const personaIndexData = [
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 40,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "cross_checked",
+      "notes": "Available through Shuffle Time in the listed dungeons and through normal fusion. Dungeon access remains story-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "dungeon_access_is_story_dependent_and_tracked_separately",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -26041,10 +28708,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_reviewed_route_is_not_shuffle_time",
+        "lastChecked": "2026-11-29",
+        "note": "The P4G compendium sources list this in-range result as normal-fusion-only; no Shuffle Time pool is listed. Ingredient access remains route-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -26199,14 +28869,14 @@ const personaIndexData = [
     "minProtagonistLevel": 18,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_normal_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included.",
+    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. No additional Persona-specific story or Social Link gate was found in the consulted sources. Triangle Spread is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -26241,8 +28911,37 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 18,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
+      "status": "source_reviewed_route_is_not_shuffle_time",
+      "notes": "Normal fusion only in the consulted P4G compendium sources; no Shuffle Time pool is listed. Ingredient availability is route-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -26361,10 +29060,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_reviewed_route_is_not_shuffle_time",
+        "lastChecked": "2026-11-29",
+        "note": "The P4G compendium sources list this in-range result as normal-fusion-only; no Shuffle Time pool is listed. Ingredient access remains route-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -26522,14 +29224,14 @@ const personaIndexData = [
     "minProtagonistLevel": 24,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_normal_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included.",
+    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. No additional Persona-specific story or Social Link gate was found in the consulted sources. Triangle Spread is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -26564,8 +29266,37 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 24,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
+      "status": "source_reviewed_route_is_not_shuffle_time",
+      "notes": "Normal fusion only in the consulted P4G compendium sources; no Shuffle Time pool is listed. Ingredient availability is route-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -26679,10 +29410,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_reviewed_route_is_not_shuffle_time",
+        "lastChecked": "2026-11-29",
+        "note": "The P4G compendium sources list this in-range result as normal-fusion-only; no Shuffle Time pool is listed. Ingredient access remains route-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -26829,14 +29563,14 @@ const personaIndexData = [
     "minProtagonistLevel": 31,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_normal_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included.",
+    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. No additional Persona-specific story or Social Link gate was found in the consulted sources. Triangle Spread is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -26865,8 +29599,37 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 31,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
+      "status": "source_reviewed_route_is_not_shuffle_time",
+      "notes": "Normal fusion only in the consulted P4G compendium sources; no Shuffle Time pool is listed. Ingredient availability is route-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -26985,10 +29748,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_reviewed_route_is_not_shuffle_time",
+        "lastChecked": "2026-11-29",
+        "note": "The P4G compendium sources list this in-range result as normal-fusion-only; no Shuffle Time pool is listed. Ingredient access remains route-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -27138,14 +29904,14 @@ const personaIndexData = [
     "minProtagonistLevel": 37,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_normal_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included.",
+    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. No additional Persona-specific story or Social Link gate was found in the consulted sources. Triangle Spread is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -27174,8 +29940,37 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 37,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
+      "status": "source_reviewed_route_is_not_shuffle_time",
+      "notes": "Normal fusion only in the consulted P4G compendium sources; no Shuffle Time pool is listed. Ingredient availability is route-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -27294,10 +30089,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_reviewed_route_is_not_shuffle_time",
+        "lastChecked": "2026-11-29",
+        "note": "The P4G compendium sources list this in-range result as normal-fusion-only; no Shuffle Time pool is listed. Ingredient access remains route-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -27443,14 +30241,14 @@ const personaIndexData = [
     "minProtagonistLevel": 20,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_normal_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included.",
+    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. No additional Persona-specific story or Social Link gate was found in the consulted sources. Triangle Spread is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -27479,8 +30277,37 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 20,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
+      "status": "source_reviewed_route_is_not_shuffle_time",
+      "notes": "Normal fusion only in the consulted P4G compendium sources; no Shuffle Time pool is listed. Ingredient availability is route-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -27594,10 +30421,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_reviewed_route_is_not_shuffle_time",
+        "lastChecked": "2026-11-29",
+        "note": "The P4G compendium sources list this in-range result as normal-fusion-only; no Shuffle Time pool is listed. Ingredient access remains route-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -27740,14 +30570,14 @@ const personaIndexData = [
     "minProtagonistLevel": 27,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_normal_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included.",
+    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. No additional Persona-specific story or Social Link gate was found in the consulted sources. Triangle Spread is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -27776,8 +30606,37 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 27,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
+      "status": "source_reviewed_route_is_not_shuffle_time",
+      "notes": "Normal fusion only in the consulted P4G compendium sources; no Shuffle Time pool is listed. Ingredient availability is route-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -27891,10 +30750,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_reviewed_route_is_not_shuffle_time",
+        "lastChecked": "2026-11-29",
+        "note": "The P4G compendium sources list this in-range result as normal-fusion-only; no Shuffle Time pool is listed. Ingredient access remains route-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -28040,14 +30902,14 @@ const personaIndexData = [
     "minProtagonistLevel": 34,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_normal_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included.",
+    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. No additional Persona-specific story or Social Link gate was found in the consulted sources. Triangle Spread is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Physical offense",
@@ -28076,8 +30938,37 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 34,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
+      "status": "source_reviewed_route_is_not_shuffle_time",
+      "notes": "Normal fusion only in the consulted P4G compendium sources; no Shuffle Time pool is listed. Ingredient availability is route-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   },
   {
@@ -28196,10 +31087,13 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_reviewed_route_is_not_shuffle_time",
+        "lastChecked": "2026-11-29",
+        "note": "The P4G compendium sources list this in-range result as normal-fusion-only; no Shuffle Time pool is listed. Ingredient access remains route-dependent."
       },
       "fusion": {
         "sourceIds": [
@@ -28352,14 +31246,14 @@ const personaIndexData = [
     "minProtagonistLevel": 40,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_normal_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included.",
+    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. No additional Persona-specific story or Social Link gate was found in the consulted sources. Triangle Spread is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -28388,8 +31282,37 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 40,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
+      "status": "source_reviewed_route_is_not_shuffle_time",
+      "notes": "Normal fusion only in the consulted P4G compendium sources; no Shuffle Time pool is listed. Ingredient availability is route-dependent."
+    },
+    "prerequisiteReview": {
+      "socialLink": {
+        "status": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29"
+      },
+      "story": {
+        "status": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-acquisition",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included."
+      },
+      "unlock": {
+        "status": "no_additional_persona_specific_unlock_found_in_consulted_sources",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-persona-compendium"
+        ],
+        "lastChecked": "2026-11-29",
+        "note": "No additional Persona-specific unlock beyond the recorded acquisition route and applicable fusion-level gate was found in the consulted P4G sources."
+      }
     }
   }
 ];

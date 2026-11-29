@@ -4,6 +4,26 @@
 >
 > Read this file in full at the beginning of every repository editing session, before proposing or making changes. Then inspect the current repository state and the specific files relevant to the task. This document is a durable checklist, not a substitute for inspecting the code.
 
+## Authoritative current state (2026-11-29)
+
+This section supersedes older handoff snapshots and historical PR notes below. Always recheck GitHub before acting.
+
+- Latest `main` commit: `3739880e9645c2cbcaec81e757d013f4bbcf3143`.
+- PR #28 was squash-merged as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`.
+- Published app: v0.7.9; service-worker cache: `inaba-web-v079-persona-1-40-complete-1`.
+- GitHub Pages deployment run `46297433487` succeeded. Main smoke run `46297433734` succeeded (386/386).
+- Current research branch: `feat/persona-acquisition-prerequisite-audit`; PR #32 is open; proposed app version v0.8.0 and cache `inaba-web-v080-persona-acquisition-prerequisite-audit-1`. Latest implementation-head smoke run 46301760729 passed 393/393. This branch is not merged or live. Never merge without explicit user authorization.
+- The 90-profile Persona 1–40 dataset is integrated, but its acquisition/prerequisite acceptance audit remains open. Current findings: 74 Shuffle Time pools cross-checked, one acquisition-source disagreement, 15 no-pool profiles classified as one starting route, 12 normal-fusion-only routes and two fixed-special-only routes. The two special recipes require separate spread-unlock conditions; sources disagree on the exact unlock date.
+- Every profile now receives explicit review status for Social Link, story/route and additional unlock prerequisites. A null requirement or empty array is not proof of absence.
+- Nine inheritance profiles remain provisional; four profile-level disagreements, one skill-name terminology disagreement and one fusion recipe-count disagreement remain explicit. Do not guess or suppress them.
+- Skill-card locations and recipe-specific inherited-skill chains are not indexed; they remain deferred. Triangle Spread remains excluded.
+- Next priority is to complete and validate the Persona acquisition/prerequisite audit. Fishing and bug-catching may begin only after the 1–40 acceptance gate is satisfied and merged.
+- The latest explicitly confirmed in-game date remains May 23, 2011. Never infer later progress or ask the user to inspect future calendar details. Do not begin December–January calendar research without separate explicit authorization.
+- The user deleted the Inaba Log project from Netlify. Do not invoke, open, configure, recreate, re-enable or depend on Netlify. Older Netlify App/preview references in historical sections are obsolete and superseded.
+- The smoke suite uses a mocked DOM. No independent mobile, desktop, offline or real-browser visual inspection is claimed.
+- No local-storage key, save schema, top-level save field, stable ID, JSON backup compatibility, personal roster or playthrough progress was changed by this audit branch.
+
+
 ## 1. Project identity and source of truth
 
 - Project: **Inaba Log**, an unofficial, spoiler-conscious Persona 4 Golden companion.
@@ -11,7 +31,7 @@
 - Live site: https://smudge3000.github.io/p0gger0n1/
 - Default branch: `main`.
 - Hosting: **GitHub Pages only**.
-- Do not use Netlify, Netlify previews, or introduce a separate preview-hosting service.
+- The user deleted the Inaba Log Netlify project on 2026-11-29. Do not use, recreate, re-enable or depend on Netlify, Netlify previews, deployments, workflows or integrations. GitHub Pages is the only production host.
 - The current repository contents, Git history, tests, and documented source files are authoritative. Conversation summaries and old handoff prompts are context only and may be stale.
 - `README.md` is the user-facing project overview. This file is the assistant's working protocol; it does not replace `ROADMAP.md`, `SOURCES.md`, or subject-specific specifications.
 
@@ -886,9 +906,9 @@ The cumulative audit corrected these quest records in `data/daily-life.js`:
 - Plain-language changelog is now a permanent user preference for every future repository update.
 
 
-### Existing repository integration notice
+### Historical repository integration notice (superseded)
 
-PR #26 received an automatic “Deploy Preview ready” comment from the repository's pre-existing `netlify[bot]` GitHub App. This was triggered by the existing repository integration. The assistant did not open the Netlify link, use the preview, or configure Netlify. GitHub Pages remains the only intended production host. If the user wants the automatic preview notification prevented on future PRs, ask before changing repository integrations or GitHub App settings.
+Earlier PRs received automatic preview notifications from a Netlify GitHub App. The user subsequently deleted the Inaba Log project from Netlify on 2026-11-29. Treat this old integration note as historical only. Do not open old preview links, recreate the project, or re-enable any Netlify connection.
 
 
 ## 2026-11-29 — Authoritative Persona 1–40 priority and current handoff
@@ -932,7 +952,7 @@ This addendum supersedes older forward-looking Persona ranges, research prioriti
 
 ### Historical next-chat task (superseded)
 
-This earlier handoff predates PR #28 and is retained as history. For the current next-chat task, follow the latest **2026-11-29 — Daily-life Quick Reference feature PR #28** section at the end of this file.
+This earlier handoff predates PR #28 and is retained as history. For the current next-chat task, follow the authoritative state at the top of this file and Section 14, the current Persona acquisition/prerequisite audit handoff.
 
 
 ## 2026-11-29 — Daily-life Quick Reference feature PR #28
@@ -987,19 +1007,51 @@ This earlier handoff predates PR #28 and is retained as history. For the current
 4. Do not begin fishing/bug-catching tracker work until Persona 1–40 is fully researched, validated, integrated and documented. Do not begin December + January calendar research without explicit authorization.
 5. Latest confirmed in-game checkpoint remains **May 23, 2011**. Never infer later progress or expose unconfirmed identities.
 
-## 13. Current Persona research and publication status (2026-11-29)
+## 13. Historical Persona integration snapshot (2026-11-29; superseded by the authoritative state above and Section 14)
 
 - Feature merge: PR #28 (Daily-life Quick Reference + Persona 1–40) was squash-merged as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`. The current source of truth is `main`.
 - App version: v0.7.9. Service-worker cache: `inaba-web-v079-persona-1-40-complete-1`.
-- GitHub Pages deployment run 46297192089 completed successfully. Main-branch GitHub Actions smoke run 46297192168 passed **386/386**.
+- GitHub Pages deployment run 46297433487 completed successfully. Main-branch GitHub Actions smoke run 46297433734 passed **386/386**.
 - data/persona-index.js contains 90 full base-level 1–40 profiles and 598 natural skill progression rows. Each profile has five stats, seven affinities, inheritance type/categories, acquisition methods, Shuffle Time pools, protagonist-level gate, Social Link/story notes, editorial guidance, spoiler tier and field-level provenance.
-- data/persona-skills.js contains 183 distinct natural skill definitions with categories/elements, effects, targets, costs, skill-card notes and inheritance compatibility.
+- data/persona-skills.js contains 183 natural skill definitions with categories/elements, effects, targets, costs and inheritance compatibility. Skill-card location data is not indexed.
 - data/persona-fusion.js contains 6,160 normal two-Persona recipes across 88 normal-fusion results, two fixed special recipes, and a 205-entry ingredient catalog. Out-of-range ingredient records are summary-only. Triangle Spread is deferred.
 - Source review: 77 inheritance profiles cross-checked, nine provisional because of a missing Ailment row in the main P4G chart, and four source disagreements retained in profile data. One skill-name terminology disagreement and one fusion recipe-count disagreement are explicitly surfaced. The Megaten Fusion Tool 23×23 Golden fusion chart is excluded from recipe generation because it differs from ArcanaFuse's current 24×24 chart.
-- Acquisition coverage: 75 profiles have listed Shuffle Time pools, 88 are normal-fusion eligible, two are fixed special-fusion-only, and one is the starting Persona. Method counts overlap. All result fusion-level gates equal the Persona's base level.
+- Historical acquisition coverage counted 75 listed Shuffle Time pools, 88 normal-fusion-eligible profiles, two fixed-special-only profiles and one starting Persona (method counts overlap). The subsequent audit classifies 74 pools as cross-checked, one as disputed and the 15 no-pool records as one starting, 12 normal-fusion-only and two fixed-special-only routes.
 - Spoiler protection: all 90 full profiles and all 205 ingredient identities remain masked until explicit encounter confirmation. The count-only future reveal does not bypass identity confirmation. Source data remains public and is not encrypted.
 - No local save key, schema, stable ID, JSON backup format, personal roster or playthrough progress changed.
 - No real-browser visual inspection was performed; automated tests use the mocked DOM. Do not claim mobile/desktop visual QA.
-- Next project priority: fishing and bug-catching tracker. Do not begin December/January datebook expansion without separate authorization.
+- This historical snapshot's next-step note is superseded: finish the Persona acquisition/prerequisite acceptance audit before starting fishing and bug-catching. Do not begin December/January datebook expansion without separate authorization.
 - GitHub Pages only. No Netlify workflows, previews or deployments.
 
+
+
+## 14. Persona acquisition/prerequisite audit — current branch handoff (2026-11-29)
+
+### Branch and release state
+- Branch: `feat/persona-acquisition-prerequisite-audit`.
+- Base: latest `main` commit `3739880e9645c2cbcaec81e757d013f4bbcf3143`.
+- PR #28 remains merged; PR #32 is open on this feature branch and is not live.
+- Proposed app version: v0.8.0. Proposed service-worker cache: `inaba-web-v080-persona-acquisition-prerequisite-audit-1`.
+- Changed implementation areas: `data/persona-index.js`, `data/persona-fusion.js`, `index.html`, `sw.js`, and `tests/smoke.cjs`. Documentation updates: `README.md`, `ROADMAP.md`, `SOURCES.md`, `PERSONA_RESEARCH_SPEC.md`, and this file.
+- Do not merge until the user explicitly authorizes it. After approval, verify PR checks, merge status, main smoke tests and GitHub Pages deployment before calling it live.
+
+### Acquisition and prerequisite findings
+- 90 profiles remain in the base-level 1–40 range.
+- 75 records contain a Shuffle Time pool candidate. 74 are cross-checked against P4G compendium/dungeon references; one has a conflicting detailed-profile versus general-index route and remains marked as a source disagreement.
+- 15 records have no Shuffle Time pool: one starting Persona, 12 normal-fusion-only and two fixed-special-fusion-only. These are classified as expected routes, not missing data.
+- The two fixed special recipes now record the required four-Persona Cross and five-Persona Star/Pentagon spread unlocks. P4G sources disagree on the exact unlock date; the data does not hard-code or display a disputed date.
+- Every profile has a `prerequisiteReview` object with separate Social Link, story/route and additional-unlock statuses, source IDs and last-checked dates. `socialLinkRequirement` remains null and `storyPrerequisites` remains empty where no Persona-specific gate was found; those states are explicitly qualified and must not be interpreted as proof of no route dependency.
+- The UI shows prerequisite and acquisition status only after explicit encounter confirmation. The seven-day future-detail boundary remains separate. Do not weaken identity masking.
+
+### Remaining uncertainty and deferred work
+- 77 inheritance profiles cross-checked; nine provisional; four source disagreements. Preserve all four disagreements and the skill terminology and fusion recipe-count conflicts.
+- Skill-card locations are not part of the 183-skill catalogue.
+- The 6,160 normal recipes are ingredient pairs only. Recipe-specific inherited-skill chains and complete eight-slot optimization remain deferred.
+- Triangle Spread remains excluded.
+- These deferred layers do not invalidate the first 1–40 acceptance once acquisition routes, prerequisite statuses, fusion spreads, provenance and regression coverage are complete and explicitly labelled.
+
+### Acceptance decision and next project sequence
+- The 1–40 dataset is integrated, but it is not considered fully accepted until this branch's acquisition/prerequisite fields, spread-unlock requirements, visible source disagreement, docs and regression tests pass.
+- Once accepted and merged: fishing and bug-catching tracker, then gardening/harvest planner, shopping/item guide, connected search improvements, remaining Persona levels and optional collections.
+- Do not start December–January calendar expansion without separate explicit authorization.
+- Preserve the local-storage key `inaba-log-v01`, save schema, top-level fields, stable IDs, JSON backup/restore compatibility and all personal progress.

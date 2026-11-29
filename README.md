@@ -32,15 +32,17 @@ The app masks unconfirmed character and story-related identities across rendered
 
 ## Persona research progress (2026-11-29)
 
-The base-level 1–40 milestone is complete in the combined feature branch: **90 full Persona profiles**, **598 natural skill progression rows**, **183 skill definitions**, **6,160 normal two-Persona recipes**, **two fixed special recipes**, and a **205-entry ingredient index**. All in-range profiles include five stats, seven affinities, inheritance categories, acquisition methods, Shuffle Time pools, protagonist-level gates, source provenance and spoiler metadata.
+The v0.7.9 release integrates the first full base-level 1–40 dataset: **90 Persona profiles**, **598 natural skill progression rows**, **183 skill definitions**, **6,160 normal two-Persona recipes**, **two fixed special recipes**, and a **205-entry ingredient index**. The profiles include five stats, seven affinities, inheritance categories, acquisition methods, Shuffle Time candidates, protagonist fusion-level gates, source provenance and spoiler metadata.
 
-Source disagreements are not hidden: 77 inheritance profiles are cross-checked, nine are provisional, four profile-level source disagreements are recorded, one skill-name terminology disagreement is documented, and one recipe-count disagreement is shown in the fusion UI. The remaining 115 Personas are ingredient summaries only; the all-205 full compendium is a later milestone. Triangle Spread remains deferred.
+The Persona 1–40 dataset is integrated, but its acceptance gate is **still under focused acquisition/prerequisite audit**. The audit has classified 74 Shuffle Time pools as cross-checked, retained one source disagreement, and identified 15 no-pool records whose starting/fusion-only routes are expected. The two fixed special recipes also require explicit spread-unlock metadata. Null Social Link requirements and empty story/unlock arrays must not be treated as proof that no gate exists; the audit records explicit review statuses and source provenance.
 
-All 90 profiles and all 205 ingredient identities remain behind encounter confirmation. The seven-day future-detail boundary is independent. The combined GitHub PR #28 also contains the Daily-life Quick Reference. It is merged into main as c7ecb57, the GitHub Pages deployment succeeded, and the main-branch automated smoke suite passed 386/386. Fishing and bug-catching are now the next research priority.
+Other unresolved research remains visible: 77 inheritance profiles are cross-checked, nine are provisional, four profile-level source disagreements are recorded, one skill-name terminology disagreement is documented, and one recipe-count disagreement is shown in the fusion UI. Skill-card locations and recipe-specific inherited-skill chains are not indexed yet; they remain deferred. The remaining 115 Personas are ingredient summaries only; the all-205 full compendium is a later milestone. Triangle Spread remains deferred.
+
+All 90 profiles and all 205 ingredient identities remain behind encounter confirmation. The seven-day future-detail boundary is independent. PR #28 also contains the Daily-life Quick Reference and is merged into main as c7ecb57. Main remains v0.7.9 with a successful GitHub Pages deployment and a 386/386 main-branch smoke suite. The next feature priority is to finish and validate the Persona acquisition/prerequisite audit; fishing and bug-catching follow only after that acceptance gate is satisfied.
 
 ## Development
 
-- Production hosting: GitHub Pages from main. GitHub Actions runs regression tests. No Netlify workflow, preview or deployment is part of this project.
+- Production hosting: GitHub Pages from main. GitHub Actions runs regression tests. The user deleted the Inaba Log Netlify project; do not use, recreate or depend on Netlify previews, deployments or workflows.
 - App code and UI: index.html.
 - Data: data/; offline cache: sw.js.
 - Development status: ROADMAP.md.
@@ -51,9 +53,11 @@ All 90 profiles and all 205 ingredient identities remain behind encounter confir
 Changes should be made on feature branches and submitted as pull requests targeting main. Preserve the existing local save key and JSON backup format. After every GitHub update, the assistant must provide a fresh, copy-ready continuation prompt for the next chat; this requirement is recorded in AI_WORKING_README.md.
 
 
-## Latest repository update (2026-11-29)
+## Latest published release (2026-11-29)
 
-PR [#28](https://github.com/smudge3000/p0gger0n1/pull/28) merged into `main` as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`, publishing the Daily-life Quick Reference and the completed Persona base-level 1–40 research milestone. The app is v0.7.9 with service-worker cache `inaba-web-v079-persona-1-40-complete-1`. Main-branch GitHub Actions smoke tests passed **386/386** (run 46297192168), and the GitHub Pages build/deployment succeeded (run 46297192089). No real-browser visual inspection is claimed.
+PR [#28](https://github.com/smudge3000/p0gger0n1/pull/28) merged into `main` as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`, publishing the Daily-life Quick Reference and the integrated Persona base-level 1–40 dataset. The Persona acquisition/prerequisite acceptance audit remains open; the integration should not be described as fully researched until that audit is complete. The published app is v0.7.9 with service-worker cache `inaba-web-v079-persona-1-40-complete-1`. Main-branch GitHub Actions smoke tests passed **386/386** (run 46297433734), and the GitHub Pages build/deployment succeeded (run 46297433487). No real-browser visual inspection is claimed.
+
+PR [#32](https://github.com/smudge3000/p0gger0n1/pull/32) is open from `feat/persona-acquisition-prerequisite-audit`. It proposes v0.8.0 with explicit Persona acquisition/prerequisite statuses, special-fusion spread requirements, visible source disagreements and new regression tests. The latest implementation-head smoke run passed **393/393** (run 46301760729). It is not merged or live. Keep main at v0.7.9 until the user authorizes the PR merge and GitHub Pages deployment is verified.
 
 ## June/July source research follow-up (2026-11-29)
 
@@ -105,16 +109,16 @@ Current detailed coverage: May 23–September 30, 2011. Next pair: October + Nov
 - Every future two-month pair must trigger a full cumulative audit from May 23 through the newest month.
 - The user also wants every repository update explained in plain language: what changed, why it matters, what they will notice, and what remains uncertain.
 - Next pair: December + January, pending explicit user authorization.
-- PR #26 has since been merged and published to GitHub Pages; see the publication record below. The current follow-up is PR #28, which proposes the Daily-life Quick Reference as v0.7.8. It is not merged or live.
+- Historical note: PR #26 was merged and published; PR #28 was the follow-up at the time. PR #28 was subsequently merged as v0.7.9. The current follow-up is PR #32, the Persona acquisition/prerequisite audit; see the current release status above.
 
 
-## Latest repository update (2026-11-29)
+## Historical repository update after PR #26 (2026-11-29; superseded)
 
-PR [#26](https://github.com/smudge3000/p0gger0n1/pull/26) was merged into `main` as `8c3b630f7f7178dcace2d175a479175b1dd47f46`. It publishes the October/November daybook and cumulative May–November audit, and resets the next Persona research milestone to every Persona with base level 1–40 inclusive, ahead of fishing/bug-catching. The research specification, roadmap and AI handoff define the required profile, source, spoiler and fusion coverage. **The 1–40 data itself is not yet complete and is not claimed to be present.** GitHub Pages deployment run [46290962813](https://github.com/smudge3000/p0gger0n1/actions/runs/46290962813) completed successfully; the live page was not independently visually inspected in this session.
+PR [#26](https://github.com/smudge3000/p0gger0n1/pull/26) was merged into `main` as `8c3b630f7f7178dcace2d175a479175b1dd47f46`. It published the October/November daybook and cumulative May–November audit, and set the next Persona research milestone to every Persona with base level 1–40 inclusive. At that historical point, the 1–40 data was not yet complete. It was later integrated by PR #28; the current acquisition/prerequisite acceptance audit is PR #32. GitHub Pages deployment run [46290962813](https://github.com/smudge3000/p0gger0n1/actions/runs/46290962813) completed successfully; the live page was not independently visually inspected in that session.
 
 
-## Latest repository update — Daily-life Quick Reference (2026-11-29)
+## Historical pre-merge snapshot — Daily-life Quick Reference / PR #28 (2026-11-29; superseded)
 
-PR [#28](https://github.com/smudge3000/p0gger0n1/pull/28) is open on `feat/daily-life-quick-reference`. It proposes a new Daily Life Quick Reference screen that consolidates the current date's weather and time-slot status, verified no-slot checks, time-consuming activity reminders, cooking opportunities, the existing book radar, shopping links, errands by area, and upcoming deadline reminders. It reuses existing app data and preserves the seven-day future-detail boundary and rendered-output identity guard.
+At the time of this snapshot, PR [#28](https://github.com/smudge3000/p0gger0n1/pull/28) was open on `feat/daily-life-quick-reference`. It proposed a new Daily Life Quick Reference screen that consolidated the current date's weather and time-slot status, verified no-slot checks, time-consuming activity reminders, cooking opportunities, the existing book radar, shopping links, errands by area, and upcoming deadline reminders. It reused existing app data and preserved the seven-day future-detail boundary and rendered-output identity guard.
 
-The branch app label is v0.7.8 with service-worker cache `inaba-web-v078-daily-life-quick-reference-1`. The production `main` branch remains v0.7.7 until PR #28 is explicitly authorized and merged. No save key, save schema, JSON backup format, stable ID, or personal progress data is changed. Full shop stock, TV-shopping offers, vending-machine rotations and all item prices remain incomplete. Persona base-level 1–40 research is next after this Quick Reference; fishing/bug-catching tracker work remains blocked until that Persona milestone is complete. The feature code/test head `658af112284cde7cb55885cb818e3e5459c4633a` passed **365/365** native Node smoke checks (GitHub Actions run [46292262405](https://github.com/smudge3000/p0gger0n1/actions/runs/46292262405)). Later handoff-only documentation syncs do not change application code; check the latest PR status before merge. No live deployment or real-browser visual inspection is claimed for this open PR.
+Historical pre-merge branch label: v0.7.8 with cache `inaba-web-v078-daily-life-quick-reference-1`; main was v0.7.7 at that time. PR #28 was later authorized, merged and published as v0.7.9. No save key, save schema, JSON backup format, stable ID, or personal progress data was changed. Full shop stock, TV-shopping offers, vending-machine rotations and all item prices remain incomplete. Persona base-level 1–40 research was subsequently integrated by PR #28; the current follow-up is the acquisition/prerequisite audit in PR #32. The feature code/test head `658af112284cde7cb55885cb818e3e5459c4633a` passed **365/365** native Node smoke checks (GitHub Actions run [46292262405](https://github.com/smudge3000/p0gger0n1/actions/runs/46292262405)). No live deployment or real-browser visual inspection was claimed for that pre-merge snapshot.
