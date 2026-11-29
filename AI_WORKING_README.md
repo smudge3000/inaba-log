@@ -61,7 +61,7 @@ Never claim a test, browser check, deployment, or merge succeeded unless the rel
 - Do not weaken spoiler controls to improve database completeness or convenience.
 - When in doubt, leave it out. The user's confirmed playthrough knowledge is the authority.
 
-### Implemented project-wide display safeguards (v0.6.9 work)
+### Implemented project-wide display safeguards (v0.7.0)
 
 - `spoilerIdentityCatalog()` gathers identities from the Social Link directory, daybook activity records, Persona datasets, fusion references, enemy datasets, and named encounter/location records.
 - `identityIsConfirmed()` permits an identity only when it is manually listed in `state.reveal.confirmedIdentities`, the user has recorded a Social Link rank above zero for its Arcana, the Persona is present in the user's roster, or the matching encounter is marked Seen. These are explicit player-entered records; never infer them from the calendar date or player level.
