@@ -61,7 +61,7 @@ const mayCalendarData = {
       ["Sun club","Drama or Music club","Requires club membership."],["Margaret","Velvet Room","Requires Empress link unlocked."],
       ["Fox","Tatsuhime Shrine","Fox request activity."]
     ],
-    nightLinks:[["Nanako","Dojima residence","Justice link."],["Adachi","South Shopping District","Jester availability is rank-dependent; this date is a listed schedule opportunity."],["Sayoko","Hospital","Devil route begins through the Hospital Janitor job; accept the job first."]],
+    nightLinks:[["Nanako","Dojima residence","Justice link."],["Adachi","South Shopping District","Jester is listed as a nighttime opportunity on this date; exact timing remains rank-dependent."],["Sayoko","Hospital","Devil route begins through the Hospital Janitor job; accept the job first."]],
     interactions:[
       ["New night jobs posted","After school · Shopping District bulletin board","Available","Apply for Hospital Janitor (Devil) and Tutor (Tower). The Origami Crane Folder is also listed among the new jobs."],
       ["Ai day-off invitation","After school / phone","Conditional","A day-off invitation from Ai is listed for this date; it depends on the relevant introduction and whether the invitation is received."],
@@ -95,7 +95,6 @@ const mayCalendarData = {
     nightLinks:[["Nanako","Dojima residence","Justice link."],["Sayoko","Hospital","Requires Hospital Janitor job and sufficient shifts."],["Adachi","South Shopping District","Jester is a rank-dependent night opportunity in the Golden calendar matrix; confirm your current rank’s window in-game."],["Shu","Tutor route","Requires Tutor job; schedule table lists a night opportunity."]],
     eveningHangouts:[["Ayane","Shopping District","Optional evening hangout; listed separately from regular Social Link availability."]],
     interactions:[
-      ["Evening hangout · Ayane","Evening","Conditional","An optional Sun-character evening hangout is listed for this date; club route and prior progress can affect it."]
     ],
     priorities:["Check Adachi if you are pursuing Jester; the date is specifically listed, but his rank controls the time window."]
   },
@@ -111,7 +110,7 @@ const mayCalendarData = {
     nightLinks:[["Dojima","Dojima residence","Hierophant link."],["Shu","Tutor route","Requires Tutor job."]],
     interactions:[
       ["Fusion forecast · King Frost","Velvet Room","Conditional","Fuse King Frost to receive Growth 1."],
-      ["Daisuke phone call","Evening at home","Conditional","A call may invite you to spend the next day with the Strength club. Accept if offered and you want the May 29 event / Witch Detective book. The call is not guaranteed; it may not occur at higher Strength ranks."]
+      ["Daisuke phone call","Evening at home","Conditional","A call may invite you to spend the next day with the Strength club. Accept if offered and you want the May 29 event / Witch Detective book. The call is conditional and will not trigger if the Strength link is already above rank 4."]
     ],
     priorities:["If Daisuke calls, accept the invitation if you want the optional May 29 event and book opportunity."]
   },
