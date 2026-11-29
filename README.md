@@ -61,7 +61,7 @@ The Social Links directory also records unlock/job requirements and usual weekly
 
 The June/July source reconciliation now also corrects the Social Links directory's weekly status helper:
 
-- School break from July 27 through August 31 is shown for the four school-dependent links whose progression is suspended during that break. The July 26 date-specific opportunity remains separately indexed.
+- School break is shown for Strength, Moon, and Hanged Man from July 26 through August 31, and for Sun from July 27 through August 31. This preserves the July 26 date-specific Sun opportunity before the break takes effect for that route.
 - The July 18 public holiday is treated as a valid holiday exception for the Sunday/holiday-only Death link.
 - Calendar slots marked conditional on dungeon-clear state are no longer labelled as simply possible today.
 - The underlying datebook candidates remain source-attributed and conditional; these changes do not claim exact NPC appearances or rank-up guarantees.

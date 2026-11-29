@@ -664,7 +664,7 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 
 - Reconfirmed the 61 June/July daytime/nighttime candidate arrays against their Neoseeker source sections. These arrays remain source-specific walkthrough candidates, not exhaustive or guaranteed NPC schedules. Zoel's day-by-day route lists, TenSquare3's optimized social-activity dates, and the Golden calendar matrix have different scopes and must remain separate.
 - The guidebook-derived matrix itself warns that its dates may contain errors and that availability depends on jobs and current-dungeon state. It contains a June 20 Hanged Man unlock marker and an earlier June 1 marker that conflict with the walkthrough descriptions. The walkthroughs describe a multi-contact introduction beginning in early June, requiring three contacts and Understanding Rank 3; a route-specific first-rank event occurs later. Keep first introduction, later contacts, activation, and first rank-up distinct. Do not encode one universal activation date.
-- The July 26 school-break note suspends Strength, Sun, Moon, and Hanged Man progression until school reopens. Because the July 26 daily route list still includes a Sun daytime opportunity, the weekly helper applies the school-break status from July 27 through August 31; July 26 remains represented by its date-specific candidate list.
+- The July 26 school-break note suspends Strength, Sun, Moon, and Hanged Man progression until school reopens. Because the July 26 daily route list still includes a Sun daytime opportunity, the weekly helper applies the school-break status from July 26 through August 31 for Strength, Moon, and Hanged Man, and from July 27 through August 31 for Sun; the July 26 Sun opportunity remains separately available.
 - July 18 is Ocean Day. The source walkthrough lists a Death-Arcana daytime opportunity that day, so the Sunday/holiday-only schedule must include the public-holiday exception.
 - July 12 evening weather remains two-source cloudy versus one-source rain. Keep the current two-source value provisional.
 - July 15 invitation rank thresholds remain route-specific and contradictory. Do not add a universal rank gate.
@@ -674,7 +674,7 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 ### v0.7.4 implementation
 
 - Updated linkStatus() in data/expansion.js:
-  - School-break restriction for Strength, Sun, Moon, and Hanged Man from July 27 through August 31.
+  - School-break restriction for Strength, Moon, and Hanged Man from July 26 through August 31, and Sun from July 27 through August 31.
   - July 18 public-holiday exception for Death.
   - Conditional dungeon-clear slots display Conditional: dungeon-clear state instead of a plain possible-today status. The Jester fixed-date path uses the same conditional label.
 - Added regression tests for all four school-break links, August 31 / September 1 boundary, July 26 exception, July 18 holiday availability, and a conditional July slot.
