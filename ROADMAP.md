@@ -317,7 +317,7 @@ Implementation note: this follow-up adds source-route examples, not guaranteed a
 - [ ] Keep conflicting references visible in SOURCES.md; do not claim full in-game verification.
 
 
-## 2026-11-29 — Project-wide spoiler protection and June/July daily availability
+## v0.7.0 — Project-wide spoiler protection and date-specific daily meetings (2026-11-29)
 
 - [x] Add a central rendered-output identity mask across the primary application routes while keeping Arcana categories visible.
 - [x] Add explicit identity confirmation in My Save using the existing optional reveal object; preserve the existing save key, top-level schema, and backup format.
@@ -330,7 +330,7 @@ Implementation note: this follow-up adds source-route examples, not guaranteed a
 - [x] Update Plan, Calendar, and Social Links views to distinguish daily walkthrough candidates from weekly schedule estimates.
 - [x] Add Neoseeker and GameFAQs daily walkthrough provenance and document the apparent alignment/data anomaly in the community-maintained calendar matrix.
 - [x] Update live coverage counts, README, AI working handoff, SOURCES, and offline data references.
-- [x] Native GitHub Actions smoke suite: 244/244 checks passed on the latest verified run.
+- [x] Native GitHub Actions smoke suite: 244/244 checks passed on the previous verified head; rerun after this data/UI update.
 - [ ] Continue date-by-date review of rank, job, weather, invitation, dungeon-clear, and fixed-event prerequisites; source lists remain conditional, not guaranteed.
 - [ ] Verify remaining optional hangout and invitation discrepancies in-game where possible.
 - [ ] Real iPhone, desktop browser, offline, and live GitHub Pages visual checks remain outstanding.
