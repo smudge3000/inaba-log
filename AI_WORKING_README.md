@@ -71,7 +71,7 @@ Never claim a test, browser check, deployment, or merge succeeded unless the rel
 - Combat hides enemy names, weaknesses, and notes until the corresponding existing `state.seen` entry is checked. The floor reference shows only floors up to the manually tracked `state.floor`.
 - The seven-day future-detail boundary remains independent. Confirming an identity does not bypass it.
 - This is a normal-use UI safeguard, not encryption. The project is static and public; the raw repository files and client-side data can still be inspected deliberately. Do not claim otherwise.
-- Regression tests must cover dashboard, Plan, Social Links, Calendar (including explicit future reveal), global search, Combat, Bosses, Persona index, Sources, and Missables. Test visible text, accessible labels, and active link destinations; internal `data-*` attributes may retain stable lookup keys for backward-compatible state handling.
+- Regression tests cover all primary application sections, including dashboard/Plan, Social Links, Calendar (including explicit future reveal), global search, Answers, Attributes, Quests, Books & jobs, Locations, Skills, Inventory, Tier lists, Coverage, My journey, every Persona subview, Combat, Bosses, Sources, Missables, My Save, the legacy lite page, and public documentation/test fixtures. Test visible text, accessible labels, and active link destinations; internal `data-*` attributes may retain stable lookup keys for backward-compatible state handling.
 
 
 ## 4. Current authorized work and playthrough context
