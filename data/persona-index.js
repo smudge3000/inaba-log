@@ -15,13 +15,13 @@ const personaIndexData = [
       2
     ],
     "aff": {
-      "Electric": "resist",
-      "Wind": "weak",
-      "Dark": "null",
       "Physical": "normal",
       "Fire": "normal",
       "Ice": "normal",
-      "Light": "normal"
+      "Electric": "resist",
+      "Wind": "weak",
+      "Light": "normal",
+      "Dark": "null"
     },
     "learnset": [
       {
@@ -129,36 +129,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "ele",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "win",
-        "spe"
+        "Wind"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 2400,
-        "win": 0,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Izanagi",
     "aliases": [],
@@ -296,10 +286,8 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 1,
-      "socialLinkUnlock": null,
-      "storyGate": "Initial acquisition; fusion is also listed.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "not_listed_in_consulted_dungeon_tables",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -317,9 +305,9 @@ const personaIndexData = [
       4
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "weak",
       "Ice": "resist",
-      "Physical": "normal",
       "Electric": "normal",
       "Wind": "normal",
       "Light": "normal",
@@ -436,36 +424,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "dar",
-        "alm",
-        "ail",
-        "sup",
-        "spe"
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "lig",
-        "rec"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 50,
-        "ice": 50,
-        "ele": 50,
-        "win": 50,
-        "lig": 0,
-        "dar": 150,
-        "alm": 80,
-        "ail": 530,
-        "rec": 0,
-        "sup": 100,
-        "spe": 100
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "provisional_single_source",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Yomotsu-Shikome",
     "aliases": [
@@ -625,18 +603,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Yukiko's Castle",
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 7,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -778,36 +754,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "lig",
-        "dar",
-        "alm",
-        "rec",
-        "sup"
+        "Physical",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "ail",
-        "spe"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Ailment"
       ],
-      "weights": {
-        "phy": 2400,
-        "fir": 0,
-        "ice": 0,
-        "ele": 0,
-        "win": 0,
-        "lig": 100,
-        "dar": 100,
-        "alm": 130,
-        "ail": 0,
-        "rec": 200,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Obariyon",
     "aliases": [],
@@ -952,17 +918,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 13,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -980,13 +944,13 @@ const personaIndexData = [
       11
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "resist",
       "Ice": "resist",
-      "Light": "weak",
-      "Dark": "resist",
-      "Physical": "normal",
       "Electric": "normal",
-      "Wind": "normal"
+      "Wind": "normal",
+      "Light": "weak",
+      "Dark": "resist"
     },
     "learnset": [
       {
@@ -1104,36 +1068,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "dar",
-        "alm",
-        "ail",
-        "sup",
-        "spe"
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "lig",
-        "rec"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 50,
-        "ice": 50,
-        "ele": 50,
-        "win": 50,
-        "lig": 0,
-        "dar": 150,
-        "alm": 80,
-        "ail": 530,
-        "rec": 0,
-        "sup": 100,
-        "spe": 100
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "provisional_single_source",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Legion",
     "aliases": [],
@@ -1292,18 +1246,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
-        "Steamy Bathhouse",
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 21,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -1322,11 +1273,11 @@ const personaIndexData = [
     ],
     "aff": {
       "Physical": "resist",
-      "Wind": "null",
-      "Light": "weak",
       "Fire": "normal",
       "Ice": "normal",
       "Electric": "normal",
+      "Wind": "null",
+      "Light": "weak",
       "Dark": "normal"
     },
     "learnset": [
@@ -1445,36 +1396,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "lig",
-        "dar",
-        "alm",
-        "rec",
-        "sup"
+        "Physical",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "ail",
-        "spe"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Ailment"
       ],
-      "weights": {
-        "phy": 2400,
-        "fir": 0,
-        "ice": 0,
-        "ele": 0,
-        "win": 0,
-        "lig": 100,
-        "dar": 100,
-        "alm": 130,
-        "ail": 0,
-        "rec": 200,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Ose",
     "aliases": [],
@@ -1619,17 +1560,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 31,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -1647,13 +1586,13 @@ const personaIndexData = [
       22
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "drain",
       "Ice": "drain",
-      "Dark": "repel",
-      "Physical": "normal",
       "Electric": "normal",
       "Wind": "normal",
-      "Light": "normal"
+      "Light": "normal",
+      "Dark": "repel"
     },
     "learnset": [
       {
@@ -1790,36 +1729,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "dar",
-        "alm",
-        "ail",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Dark",
+        "Ailment",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "lig",
-        "rec",
-        "spe"
+        "Light",
+        "Recovery"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 250,
-        "ice": 250,
-        "ele": 250,
-        "win": 250,
-        "lig": 0,
-        "dar": 1950,
-        "alm": 100,
-        "ail": 200,
-        "rec": 0,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Black Frost",
     "aliases": [],
@@ -1989,10 +1918,8 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 38,
-      "socialLinkUnlock": null,
-      "storyGate": "Fusion-only acquisition.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "not_listed_in_consulted_dungeon_tables",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -2010,11 +1937,11 @@ const personaIndexData = [
       2
     ],
     "aff": {
-      "Fire": "weak",
-      "Wind": "resist",
       "Physical": "normal",
+      "Fire": "weak",
       "Ice": "normal",
       "Electric": "normal",
+      "Wind": "resist",
       "Light": "normal",
       "Dark": "normal"
     },
@@ -2124,36 +2051,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "dar",
-        "spe"
+        "Physical",
+        "Dark"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 300,
-        "ice": 300,
-        "ele": 300,
-        "win": 300,
-        "lig": 200,
-        "dar": 0,
-        "alm": 200,
-        "ail": 50,
-        "rec": 2000,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Pixie",
     "aliases": [],
@@ -2283,17 +2200,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Yukiko's Castle"
       ],
       "fusionMinimumProtagonistLevel": 2,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -2311,9 +2226,9 @@ const personaIndexData = [
       4
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "resist",
       "Ice": "weak",
-      "Physical": "normal",
       "Electric": "normal",
       "Wind": "normal",
       "Light": "normal",
@@ -2430,36 +2345,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "ice",
-        "spe"
+        "Ice"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 2400,
-        "ice": 0,
-        "ele": 100,
-        "win": 100,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Orobas",
     "aliases": [],
@@ -2602,18 +2507,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Yukiko's Castle",
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 8,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -2631,9 +2534,9 @@ const personaIndexData = [
       8
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "weak",
       "Ice": "null",
-      "Physical": "normal",
       "Electric": "normal",
       "Wind": "normal",
       "Light": "normal",
@@ -2755,36 +2658,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "spe"
+        "Fire"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 0,
-        "ice": 2400,
-        "ele": 100,
-        "win": 100,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Jack Frost",
     "aliases": [],
@@ -2933,17 +2826,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 16,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -2961,9 +2852,9 @@ const personaIndexData = [
       15
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "null",
       "Ice": "weak",
-      "Physical": "normal",
       "Electric": "normal",
       "Wind": "normal",
       "Light": "normal",
@@ -3085,36 +2976,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "ice",
-        "spe"
+        "Ice"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 2400,
-        "ice": 0,
-        "ele": 100,
-        "win": 100,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Hua Po",
     "aliases": [],
@@ -3263,17 +3144,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 25,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -3291,9 +3170,9 @@ const personaIndexData = [
       20
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "drain",
       "Ice": "weak",
-      "Physical": "normal",
       "Electric": "normal",
       "Wind": "normal",
       "Light": "normal",
@@ -3410,36 +3289,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "ice",
-        "spe"
+        "Ice"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 2400,
-        "ice": 0,
-        "ele": 100,
-        "win": 100,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Pyro Jack",
     "aliases": [],
@@ -3577,17 +3446,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 32,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -3605,8 +3472,8 @@ const personaIndexData = [
       21
     ],
     "aff": {
-      "Fire": "repel",
       "Physical": "normal",
+      "Fire": "repel",
       "Ice": "normal",
       "Electric": "normal",
       "Wind": "normal",
@@ -3729,36 +3596,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "ice",
-        "spe"
+        "Ice"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 2400,
-        "ice": 0,
-        "ele": 100,
-        "win": 100,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Dis",
     "aliases": [],
@@ -3922,18 +3779,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Void Quest",
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 39,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -3951,11 +3806,11 @@ const personaIndexData = [
       10
     ],
     "aff": {
-      "Ice": "resist",
-      "Wind": "weak",
       "Physical": "normal",
       "Fire": "normal",
+      "Ice": "resist",
       "Electric": "normal",
+      "Wind": "weak",
       "Light": "normal",
       "Dark": "normal"
     },
@@ -4070,36 +3925,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "dar",
-        "spe"
+        "Physical",
+        "Dark"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 300,
-        "ice": 300,
-        "ele": 300,
-        "win": 300,
-        "lig": 200,
-        "dar": 0,
-        "alm": 200,
-        "ail": 50,
-        "rec": 2000,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Saki Mitama",
     "aliases": [],
@@ -4240,17 +4085,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 11,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -4268,11 +4111,11 @@ const personaIndexData = [
       10
     ],
     "aff": {
-      "Ice": "null",
-      "Wind": "weak",
       "Physical": "normal",
       "Fire": "normal",
+      "Ice": "null",
       "Electric": "normal",
+      "Wind": "weak",
       "Light": "normal",
       "Dark": "normal"
     },
@@ -4392,36 +4235,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "dar",
-        "spe"
+        "Physical",
+        "Dark"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 300,
-        "ice": 300,
-        "ele": 300,
-        "win": 300,
-        "lig": 200,
-        "dar": 0,
-        "alm": 200,
-        "ail": 50,
-        "rec": 2000,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Sarasvati",
     "aliases": [],
@@ -4570,18 +4403,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Steamy Bathhouse",
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 17,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -4599,10 +4430,10 @@ const personaIndexData = [
       13
     ],
     "aff": {
-      "Ice": "weak",
-      "Electric": "null",
       "Physical": "normal",
       "Fire": "normal",
+      "Ice": "weak",
+      "Electric": "null",
       "Wind": "normal",
       "Light": "normal",
       "Dark": "normal"
@@ -4723,36 +4554,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "ele",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "win",
-        "spe"
+        "Wind"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 2400,
-        "win": 0,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "High Pixie",
     "aliases": [],
@@ -4901,17 +4722,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 22,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -4929,13 +4748,13 @@ const personaIndexData = [
       21
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "weak",
       "Ice": "drain",
-      "Dark": "weak",
-      "Physical": "normal",
       "Electric": "normal",
       "Wind": "normal",
-      "Light": "normal"
+      "Light": "normal",
+      "Dark": "weak"
     },
     "learnset": [
       {
@@ -5066,36 +4885,26 @@ const personaIndexData = [
     ],
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "spe"
+        "Fire"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 0,
-        "ice": 2400,
-        "ele": 100,
-        "win": 100,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Ganga",
     "aliases": [],
@@ -5244,18 +5053,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Marukyu Striptease",
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 29,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -5273,9 +5080,9 @@ const personaIndexData = [
       27
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "weak",
       "Ice": "null",
-      "Physical": "normal",
       "Electric": "normal",
       "Wind": "normal",
       "Light": "normal",
@@ -5392,36 +5199,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "dar",
-        "spe"
+        "Physical",
+        "Dark"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 300,
-        "ice": 300,
-        "ele": 300,
-        "win": 300,
-        "lig": 200,
-        "dar": 0,
-        "alm": 200,
-        "ail": 50,
-        "rec": 2000,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Parvati",
     "aliases": [],
@@ -5559,18 +5356,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Void Quest",
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 37,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -5588,10 +5383,10 @@ const personaIndexData = [
       5
     ],
     "aff": {
-      "Fire": "null",
-      "Electric": "weak",
       "Physical": "normal",
+      "Fire": "null",
       "Ice": "normal",
+      "Electric": "weak",
       "Wind": "normal",
       "Light": "normal",
       "Dark": "normal"
@@ -5707,36 +5502,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "dar",
-        "spe"
+        "Physical",
+        "Dark"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 300,
-        "ice": 300,
-        "ele": 300,
-        "win": 300,
-        "lig": 200,
-        "dar": 0,
-        "alm": 200,
-        "ail": 50,
-        "rec": 2000,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Senri",
     "aliases": [],
@@ -5878,18 +5663,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Yukiko's Castle",
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 9,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -5907,10 +5690,10 @@ const personaIndexData = [
       10
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "weak",
       "Ice": "null",
       "Electric": "resist",
-      "Physical": "normal",
       "Wind": "normal",
       "Light": "normal",
       "Dark": "normal"
@@ -6031,36 +5814,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "spe"
+        "Fire"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 0,
-        "ice": 2400,
-        "ele": 100,
-        "win": 100,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Yaksini",
     "aliases": [],
@@ -6210,18 +5983,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Steamy Bathhouse",
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 18,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -6239,9 +6010,9 @@ const personaIndexData = [
       16
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "weak",
       "Ice": "null",
-      "Physical": "normal",
       "Electric": "normal",
       "Wind": "normal",
       "Light": "normal",
@@ -6358,36 +6129,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "spe"
+        "Fire"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 0,
-        "ice": 2400,
-        "ele": 100,
-        "win": 100,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Titania",
     "aliases": [],
@@ -6526,18 +6287,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Marukyu Striptease",
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 26,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -6555,12 +6314,12 @@ const personaIndexData = [
       19
     ],
     "aff": {
-      "Ice": "null",
-      "Light": "weak",
       "Physical": "normal",
       "Fire": "normal",
+      "Ice": "null",
       "Electric": "normal",
       "Wind": "normal",
+      "Light": "weak",
       "Dark": "normal"
     },
     "learnset": [
@@ -6674,36 +6433,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "spe"
+        "Fire"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 0,
-        "ice": 2400,
-        "ele": 100,
-        "win": 100,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Gorgon",
     "aliases": [],
@@ -6842,18 +6591,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Void Quest",
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 34,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -6871,11 +6618,11 @@ const personaIndexData = [
       5
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "resist",
+      "Ice": "normal",
       "Electric": "null",
       "Wind": "weak",
-      "Physical": "normal",
-      "Ice": "normal",
       "Light": "normal",
       "Dark": "normal"
     },
@@ -6995,36 +6742,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "ele",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "win",
-        "spe"
+        "Wind"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 2400,
-        "win": 0,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Oberon",
     "aliases": [],
@@ -7169,17 +6906,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 12,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -7197,9 +6932,9 @@ const personaIndexData = [
       12
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "weak",
       "Ice": "drain",
-      "Physical": "normal",
       "Electric": "normal",
       "Wind": "normal",
       "Light": "normal",
@@ -7326,36 +7061,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "spe"
+        "Fire"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 0,
-        "ice": 2400,
-        "ele": 100,
-        "win": 100,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "King Frost",
     "aliases": [],
@@ -7511,17 +7236,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 22,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -7539,10 +7262,10 @@ const personaIndexData = [
       16
     ],
     "aff": {
-      "Fire": "weak",
-      "Electric": "null",
       "Physical": "normal",
+      "Fire": "weak",
       "Ice": "normal",
+      "Electric": "null",
       "Wind": "normal",
       "Light": "normal",
       "Dark": "normal"
@@ -7663,36 +7386,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "ele",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "win",
-        "spe"
+        "Wind"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 2400,
-        "win": 0,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Setanta",
     "aliases": [],
@@ -7842,18 +7555,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Void Quest",
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 34,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -7871,10 +7582,10 @@ const personaIndexData = [
       6
     ],
     "aff": {
-      "Ice": "weak",
-      "Electric": "resist",
       "Physical": "normal",
       "Fire": "normal",
+      "Ice": "weak",
+      "Electric": "resist",
       "Wind": "normal",
       "Light": "normal",
       "Dark": "normal"
@@ -8000,36 +7711,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "ele",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "win",
-        "spe"
+        "Wind"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 2400,
-        "win": 0,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Omoikane",
     "aliases": [],
@@ -8186,18 +7887,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Yukiko's Castle",
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 7,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -8215,11 +7914,11 @@ const personaIndexData = [
       9
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "weak",
+      "Ice": "normal",
       "Electric": "resist",
       "Wind": "null",
-      "Physical": "normal",
-      "Ice": "normal",
       "Light": "normal",
       "Dark": "normal"
     },
@@ -8339,36 +8038,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "ele",
-        "spe"
+        "Electric"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 0,
-        "win": 2400,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Anzu",
     "aliases": [],
@@ -8517,17 +8206,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 15,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -8545,13 +8232,13 @@ const personaIndexData = [
       11
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "weak",
       "Ice": "resist",
       "Electric": "null",
-      "Dark": "weak",
-      "Physical": "normal",
       "Wind": "normal",
-      "Light": "normal"
+      "Light": "normal",
+      "Dark": "weak"
     },
     "learnset": [
       {
@@ -8669,36 +8356,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "ele",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "win",
-        "spe"
+        "Wind"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 2400,
-        "win": 0,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Shiisaa",
     "aliases": [],
@@ -8843,18 +8520,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
-        "Steamy Bathhouse",
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 21,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -8872,13 +8546,13 @@ const personaIndexData = [
       14
     ],
     "aff": {
-      "Ice": "null",
-      "Wind": "weak",
-      "Dark": "weak",
       "Physical": "normal",
       "Fire": "normal",
+      "Ice": "null",
       "Electric": "normal",
-      "Light": "normal"
+      "Wind": "weak",
+      "Light": "normal",
+      "Dark": "weak"
     },
     "learnset": [
       {
@@ -8996,36 +8670,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "ele",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "win",
-        "spe"
+        "Wind"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 2400,
-        "win": 0,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Unicorn",
     "aliases": [],
@@ -9175,18 +8839,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Marukyu Striptease",
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 29,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -9204,11 +8866,11 @@ const personaIndexData = [
       21
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "null",
       "Ice": "weak",
-      "Wind": "resist",
-      "Physical": "normal",
       "Electric": "normal",
+      "Wind": "resist",
       "Light": "normal",
       "Dark": "normal"
     },
@@ -9328,36 +8990,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "lig",
-        "dar",
-        "alm",
-        "rec",
-        "sup"
+        "Physical",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "ail",
-        "spe"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Ailment"
       ],
-      "weights": {
-        "phy": 2400,
-        "fir": 0,
-        "ice": 0,
-        "ele": 0,
-        "win": 0,
-        "lig": 100,
-        "dar": 100,
-        "alm": 130,
-        "ail": 0,
-        "rec": 200,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Flauros",
     "aliases": [],
@@ -9503,18 +9155,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Void Quest",
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 36,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -9532,11 +9182,11 @@ const personaIndexData = [
       14
     ],
     "aff": {
-      "Electric": "null",
-      "Wind": "weak",
       "Physical": "normal",
       "Fire": "normal",
       "Ice": "normal",
+      "Electric": "null",
+      "Wind": "weak",
       "Light": "normal",
       "Dark": "normal"
     },
@@ -9656,36 +9306,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "ele",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "win",
-        "spe"
+        "Wind"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 2400,
-        "win": 0,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Queen Mab",
     "aliases": [],
@@ -9835,10 +9475,8 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 25,
-      "socialLinkUnlock": null,
-      "storyGate": "Fusion-only acquisition.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "not_listed_in_consulted_dungeon_tables",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -9856,9 +9494,9 @@ const personaIndexData = [
       19
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "weak",
       "Ice": "drain",
-      "Physical": "normal",
       "Electric": "normal",
       "Wind": "normal",
       "Light": "normal",
@@ -9975,36 +9613,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "dar",
-        "spe"
+        "Physical",
+        "Dark"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 300,
-        "ice": 300,
-        "ele": 300,
-        "win": 300,
-        "lig": 200,
-        "dar": 0,
-        "alm": 200,
-        "ail": 50,
-        "rec": 2000,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Undine",
     "aliases": [],
@@ -10146,10 +9774,8 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 33,
-      "socialLinkUnlock": null,
-      "storyGate": "Fusion-only acquisition.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "not_listed_in_consulted_dungeon_tables",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -10286,36 +9912,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "lig",
-        "dar",
-        "alm",
-        "rec",
-        "sup"
+        "Physical",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "ail",
-        "spe"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Ailment"
       ],
-      "weights": {
-        "phy": 2400,
-        "fir": 0,
-        "ice": 0,
-        "ele": 0,
-        "win": 0,
-        "lig": 100,
-        "dar": 100,
-        "alm": 130,
-        "ail": 0,
-        "rec": 200,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Slime",
     "aliases": [],
@@ -10449,17 +10065,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Yukiko's Castle"
       ],
       "fusionMinimumProtagonistLevel": 2,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -10477,10 +10091,10 @@ const personaIndexData = [
       4
     ],
     "aff": {
-      "Fire": "resist",
-      "Electric": "weak",
       "Physical": "normal",
+      "Fire": "resist",
       "Ice": "normal",
+      "Electric": "weak",
       "Wind": "normal",
       "Light": "normal",
       "Dark": "normal"
@@ -10601,36 +10215,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "lig",
-        "dar",
-        "alm",
-        "rec",
-        "sup"
+        "Physical",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "ail",
-        "spe"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Ailment"
       ],
-      "weights": {
-        "phy": 2400,
-        "fir": 0,
-        "ice": 0,
-        "ele": 0,
-        "win": 0,
-        "lig": 100,
-        "dar": 100,
-        "alm": 130,
-        "ail": 0,
-        "rec": 200,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Nata Taishi",
     "aliases": [],
@@ -10776,18 +10380,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Yukiko's Castle",
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 6,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -10806,12 +10408,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Physical": "resist",
-      "Light": "weak",
-      "Dark": "null",
       "Fire": "normal",
       "Ice": "normal",
       "Electric": "normal",
-      "Wind": "normal"
+      "Wind": "normal",
+      "Light": "weak",
+      "Dark": "null"
     },
     "learnset": [
       {
@@ -10929,36 +10531,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "lig",
-        "dar",
-        "alm",
-        "rec",
-        "sup"
+        "Physical",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "ail",
-        "spe"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Ailment"
       ],
-      "weights": {
-        "phy": 2400,
-        "fir": 0,
-        "ice": 0,
-        "ele": 0,
-        "win": 0,
-        "lig": 100,
-        "dar": 100,
-        "alm": 130,
-        "ail": 0,
-        "rec": 200,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Eligor",
     "aliases": [],
@@ -11099,17 +10691,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 12,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -11128,9 +10718,9 @@ const personaIndexData = [
     ],
     "aff": {
       "Physical": "resist",
-      "Electric": "weak",
       "Fire": "normal",
       "Ice": "normal",
+      "Electric": "weak",
       "Wind": "normal",
       "Light": "normal",
       "Dark": "normal"
@@ -11246,36 +10836,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "lig",
-        "dar",
-        "alm",
-        "rec",
-        "sup"
+        "Physical",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "ail",
-        "spe"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Ailment"
       ],
-      "weights": {
-        "phy": 2400,
-        "fir": 0,
-        "ice": 0,
-        "ele": 0,
-        "win": 0,
-        "lig": 100,
-        "dar": 100,
-        "alm": 130,
-        "ail": 0,
-        "rec": 200,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Ara Mitama",
     "aliases": [],
@@ -11410,18 +10990,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Steamy Bathhouse",
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 18,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -11440,11 +11018,11 @@ const personaIndexData = [
     ],
     "aff": {
       "Physical": "resist",
-      "Wind": "weak",
-      "Light": "null",
       "Fire": "normal",
       "Ice": "normal",
       "Electric": "normal",
+      "Wind": "weak",
+      "Light": "null",
       "Dark": "normal"
     },
     "learnset": [
@@ -11558,36 +11136,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "lig",
-        "dar",
-        "alm",
-        "rec",
-        "sup"
+        "Physical",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "ail",
-        "spe"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Ailment"
       ],
-      "weights": {
-        "phy": 2400,
-        "fir": 0,
-        "ice": 0,
-        "ele": 0,
-        "win": 0,
-        "lig": 100,
-        "dar": 100,
-        "alm": 130,
-        "ail": 0,
-        "rec": 200,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Ares",
     "aliases": [],
@@ -11721,17 +11289,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 25,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -11749,13 +11315,13 @@ const personaIndexData = [
       3
     ],
     "aff": {
-      "Wind": "resist",
-      "Light": "resist",
-      "Dark": "weak",
       "Physical": "normal",
       "Fire": "normal",
       "Ice": "normal",
-      "Electric": "normal"
+      "Electric": "normal",
+      "Wind": "resist",
+      "Light": "resist",
+      "Dark": "weak"
     },
     "learnset": [
       {
@@ -11868,36 +11434,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "ele",
-        "spe"
+        "Electric"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 0,
-        "win": 2400,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Angel",
     "aliases": [],
@@ -12035,17 +11591,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Yukiko's Castle"
       ],
       "fusionMinimumProtagonistLevel": 4,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -12063,13 +11617,13 @@ const personaIndexData = [
       9
     ],
     "aff": {
-      "Light": "null",
-      "Dark": "weak",
       "Physical": "normal",
       "Fire": "normal",
       "Ice": "normal",
       "Electric": "normal",
-      "Wind": "normal"
+      "Wind": "normal",
+      "Light": "null",
+      "Dark": "weak"
     },
     "learnset": [
       {
@@ -12187,36 +11741,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "alm",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "dar",
-        "ail",
-        "spe"
+        "Dark",
+        "Ailment"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 250,
-        "ice": 250,
-        "ele": 250,
-        "win": 250,
-        "lig": 1950,
-        "dar": 0,
-        "alm": 200,
-        "ail": 0,
-        "rec": 700,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Archangel",
     "aliases": [],
@@ -12364,17 +11908,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 11,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -12392,13 +11934,13 @@ const personaIndexData = [
       10
     ],
     "aff": {
-      "Light": "null",
-      "Dark": "weak",
       "Physical": "normal",
       "Fire": "normal",
       "Ice": "normal",
       "Electric": "normal",
-      "Wind": "normal"
+      "Wind": "normal",
+      "Light": "null",
+      "Dark": "weak"
     },
     "learnset": [
       {
@@ -12516,36 +12058,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "alm",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "dar",
-        "ail",
-        "spe"
+        "Dark",
+        "Ailment"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 250,
-        "ice": 250,
-        "ele": 250,
-        "win": 250,
-        "lig": 1950,
-        "dar": 0,
-        "alm": 200,
-        "ail": 0,
-        "rec": 700,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Principality",
     "aliases": [],
@@ -12690,18 +12222,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Steamy Bathhouse",
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 19,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -12719,13 +12249,13 @@ const personaIndexData = [
       19
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "resist",
+      "Ice": "normal",
       "Electric": "weak",
       "Wind": "null",
-      "Dark": "weak",
-      "Physical": "normal",
-      "Ice": "normal",
-      "Light": "normal"
+      "Light": "normal",
+      "Dark": "weak"
     },
     "learnset": [
       {
@@ -12848,36 +12378,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "alm",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "dar",
-        "ail",
-        "spe"
+        "Dark",
+        "Ailment"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 250,
-        "ice": 250,
-        "ele": 250,
-        "win": 250,
-        "lig": 1950,
-        "dar": 0,
-        "alm": 200,
-        "ail": 0,
-        "rec": 700,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Power",
     "aliases": [],
@@ -13033,18 +12553,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Marukyu Striptease",
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 27,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -13062,13 +12580,13 @@ const personaIndexData = [
       15
     ],
     "aff": {
-      "Ice": "weak",
-      "Electric": "null",
-      "Light": "null",
-      "Dark": "weak",
       "Physical": "normal",
       "Fire": "normal",
-      "Wind": "normal"
+      "Ice": "weak",
+      "Electric": "null",
+      "Wind": "normal",
+      "Light": "null",
+      "Dark": "weak"
     },
     "learnset": [
       {
@@ -13186,36 +12704,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "alm",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "dar",
-        "ail",
-        "spe"
+        "Dark",
+        "Ailment"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 250,
-        "ice": 250,
-        "ele": 250,
-        "win": 250,
-        "lig": 1950,
-        "dar": 0,
-        "alm": 200,
-        "ail": 0,
-        "rec": 700,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Virtue",
     "aliases": [],
@@ -13363,17 +12871,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 33,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -13391,13 +12897,13 @@ const personaIndexData = [
       18
     ],
     "aff": {
+      "Physical": "normal",
+      "Fire": "normal",
+      "Ice": "normal",
       "Electric": "null",
       "Wind": "weak",
       "Light": "repel",
-      "Dark": "weak",
-      "Physical": "normal",
-      "Fire": "normal",
-      "Ice": "normal"
+      "Dark": "weak"
     },
     "learnset": [
       {
@@ -13515,36 +13021,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "alm",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "dar",
-        "ail",
-        "spe"
+        "Dark",
+        "Ailment"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 250,
-        "ice": 250,
-        "ele": 250,
-        "win": 250,
-        "lig": 1950,
-        "dar": 0,
-        "alm": 200,
-        "ail": 0,
-        "rec": 700,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Dominion",
     "aliases": [],
@@ -13689,18 +13185,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Void Quest",
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 38,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -13718,13 +13212,13 @@ const personaIndexData = [
       3
     ],
     "aff": {
-      "Ice": "resist",
-      "Electric": "weak",
-      "Dark": "null",
       "Physical": "normal",
       "Fire": "normal",
+      "Ice": "resist",
+      "Electric": "weak",
       "Wind": "normal",
-      "Light": "normal"
+      "Light": "normal",
+      "Dark": "null"
     },
     "learnset": [
       {
@@ -13837,36 +13331,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "spe"
+        "Fire"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 0,
-        "ice": 2400,
-        "ele": 100,
-        "win": 100,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Forneus",
     "aliases": [],
@@ -14009,18 +13493,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Yukiko's Castle",
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 6,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -14038,13 +13520,13 @@ const personaIndexData = [
       10
     ],
     "aff": {
-      "Fire": "resist",
-      "Light": "weak",
-      "Dark": "null",
       "Physical": "normal",
+      "Fire": "resist",
       "Ice": "normal",
       "Electric": "normal",
-      "Wind": "normal"
+      "Wind": "normal",
+      "Light": "weak",
+      "Dark": "null"
     },
     "learnset": [
       {
@@ -14157,36 +13639,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "dar",
-        "alm",
-        "ail",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Dark",
+        "Ailment",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "lig",
-        "rec",
-        "spe"
+        "Light",
+        "Recovery"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 250,
-        "ice": 250,
-        "ele": 250,
-        "win": 250,
-        "lig": 0,
-        "dar": 1950,
-        "alm": 100,
-        "ail": 200,
-        "rec": 0,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Ippon-Datara",
     "aliases": [
@@ -14332,18 +13804,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Steamy Bathhouse",
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 17,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -14361,13 +13831,13 @@ const personaIndexData = [
       14
     ],
     "aff": {
-      "Fire": "resist",
-      "Electric": "resist",
-      "Dark": "null",
       "Physical": "normal",
+      "Fire": "resist",
       "Ice": "normal",
+      "Electric": "resist",
       "Wind": "normal",
-      "Light": "normal"
+      "Light": "normal",
+      "Dark": "null"
     },
     "learnset": [
       {
@@ -14485,36 +13955,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "dar",
-        "alm",
-        "ail",
-        "sup",
-        "spe"
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "lig",
-        "rec"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 50,
-        "ice": 50,
-        "ele": 50,
-        "win": 50,
-        "lig": 0,
-        "dar": 150,
-        "alm": 80,
-        "ail": 530,
-        "rec": 0,
-        "sup": 100,
-        "spe": 100
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "provisional_single_source",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Lamia",
     "aliases": [],
@@ -14674,18 +14134,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Marukyu Striptease",
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 26,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -14703,10 +14161,10 @@ const personaIndexData = [
       18
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "resist",
       "Ice": "weak",
       "Electric": "repel",
-      "Physical": "normal",
       "Wind": "normal",
       "Light": "normal",
       "Dark": "normal"
@@ -14822,36 +14280,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "ele",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "win",
-        "spe"
+        "Wind"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 2400,
-        "win": 0,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Mothman",
     "aliases": [],
@@ -14989,17 +14437,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 33,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -15017,11 +14463,11 @@ const personaIndexData = [
       22
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "null",
+      "Ice": "normal",
       "Electric": "weak",
       "Wind": "null",
-      "Physical": "normal",
-      "Ice": "normal",
       "Light": "normal",
       "Dark": "normal"
     },
@@ -15136,36 +14582,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "ele",
-        "spe"
+        "Electric"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 0,
-        "win": 2400,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Fortuna",
     "aliases": [],
@@ -15304,10 +14740,8 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 35,
-      "socialLinkUnlock": null,
-      "storyGate": "Fusion-only acquisition.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "not_listed_in_consulted_dungeon_tables",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -15325,11 +14759,11 @@ const personaIndexData = [
       3
     ],
     "aff": {
-      "Electric": "weak",
-      "Wind": "resist",
       "Physical": "normal",
       "Fire": "normal",
       "Ice": "normal",
+      "Electric": "weak",
+      "Wind": "resist",
       "Light": "normal",
       "Dark": "normal"
     },
@@ -15444,36 +14878,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "ele",
-        "spe"
+        "Electric"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 0,
-        "win": 2400,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Sandman",
     "aliases": [],
@@ -15611,17 +15035,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Yukiko's Castle"
       ],
       "fusionMinimumProtagonistLevel": 5,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -15639,11 +15061,11 @@ const personaIndexData = [
       5
     ],
     "aff": {
-      "Ice": "resist",
-      "Wind": "weak",
       "Physical": "normal",
       "Fire": "normal",
+      "Ice": "resist",
       "Electric": "normal",
+      "Wind": "weak",
       "Light": "normal",
       "Dark": "normal"
     },
@@ -15758,36 +15180,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "spe"
+        "Fire"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 0,
-        "ice": 2400,
-        "ele": 100,
-        "win": 100,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Valkyrie",
     "aliases": [],
@@ -15930,18 +15342,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Yukiko's Castle",
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 8,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -15959,10 +15369,10 @@ const personaIndexData = [
       6
     ],
     "aff": {
-      "Ice": "weak",
-      "Electric": "resist",
       "Physical": "normal",
       "Fire": "normal",
+      "Ice": "weak",
+      "Electric": "resist",
       "Wind": "normal",
       "Light": "normal",
       "Dark": "normal"
@@ -16078,36 +15488,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "ele",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "win",
-        "spe"
+        "Wind"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 2400,
-        "win": 0,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Titan",
     "aliases": [],
@@ -16249,17 +15649,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 14,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -16278,8 +15676,8 @@ const personaIndexData = [
     ],
     "aff": {
       "Physical": "resist",
-      "Ice": "weak",
       "Fire": "normal",
+      "Ice": "weak",
       "Electric": "normal",
       "Wind": "normal",
       "Light": "normal",
@@ -16401,36 +15799,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "lig",
-        "dar",
-        "alm",
-        "rec",
-        "sup"
+        "Physical",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "ail",
-        "spe"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Ailment"
       ],
-      "weights": {
-        "phy": 2400,
-        "fir": 0,
-        "ice": 0,
-        "ele": 0,
-        "win": 0,
-        "lig": 100,
-        "dar": 100,
-        "alm": 130,
-        "ail": 0,
-        "rec": 200,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Rakshasa",
     "aliases": [],
@@ -16575,17 +15963,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 23,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -16603,11 +15989,11 @@ const personaIndexData = [
       21
     ],
     "aff": {
-      "Electric": "weak",
-      "Wind": "null",
       "Physical": "normal",
       "Fire": "normal",
       "Ice": "normal",
+      "Electric": "weak",
+      "Wind": "null",
       "Light": "normal",
       "Dark": "normal"
     },
@@ -16727,36 +16113,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "ele",
-        "spe"
+        "Electric"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 0,
-        "win": 2400,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Kusi Mitama",
     "aliases": [],
@@ -16906,18 +16282,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Marukyu Striptease",
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 28,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -17059,36 +16433,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "lig",
-        "dar",
-        "alm",
-        "rec",
-        "sup"
+        "Physical",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "ail",
-        "spe"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Ailment"
       ],
-      "weights": {
-        "phy": 2400,
-        "fir": 0,
-        "ice": 0,
-        "ele": 0,
-        "win": 0,
-        "lig": 100,
-        "dar": 100,
-        "alm": 130,
-        "ail": 0,
-        "rec": 200,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Oni",
     "aliases": [],
@@ -17234,18 +16598,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Marukyu Striptease",
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 30,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -17263,11 +16625,11 @@ const personaIndexData = [
       9
     ],
     "aff": {
-      "Fire": "null",
-      "Wind": "weak",
       "Physical": "normal",
+      "Fire": "null",
       "Ice": "normal",
       "Electric": "normal",
+      "Wind": "weak",
       "Light": "normal",
       "Dark": "normal"
     },
@@ -17387,36 +16749,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "lig",
-        "dar",
-        "alm",
-        "rec",
-        "sup"
+        "Physical",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "ail",
-        "spe"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Ailment"
       ],
-      "weights": {
-        "phy": 2400,
-        "fir": 0,
-        "ice": 0,
-        "ele": 0,
-        "win": 0,
-        "lig": 100,
-        "dar": 100,
-        "alm": 130,
-        "ail": 0,
-        "rec": 200,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Berith",
     "aliases": [],
@@ -17557,17 +16909,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 15,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -17585,13 +16935,13 @@ const personaIndexData = [
       10
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "weak",
       "Ice": "resist",
-      "Dark": "null",
-      "Physical": "normal",
       "Electric": "normal",
       "Wind": "normal",
-      "Light": "normal"
+      "Light": "normal",
+      "Dark": "null"
     },
     "learnset": [
       {
@@ -17704,36 +17054,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "dar",
-        "alm",
-        "ail",
-        "sup",
-        "spe"
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "lig",
-        "rec"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 50,
-        "ice": 50,
-        "ele": 50,
-        "win": 50,
-        "lig": 0,
-        "dar": 150,
-        "alm": 80,
-        "ail": 530,
-        "rec": 0,
-        "sup": 100,
-        "spe": 100
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "provisional_single_source",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Ikusa",
     "aliases": [
@@ -17888,17 +17228,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 22,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -17916,13 +17254,13 @@ const personaIndexData = [
       16
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "null",
       "Ice": "weak",
+      "Electric": "normal",
       "Wind": "resist",
       "Light": "weak",
-      "Dark": "null",
-      "Physical": "normal",
-      "Electric": "normal"
+      "Dark": "null"
     },
     "learnset": [
       {
@@ -18040,36 +17378,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "ice",
-        "spe"
+        "Ice"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 2400,
-        "ice": 0,
-        "ele": 100,
-        "win": 100,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Makami",
     "aliases": [],
@@ -18215,18 +17543,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Marukyu Striptease",
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 27,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -18244,9 +17570,9 @@ const personaIndexData = [
       18
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "null",
       "Ice": "weak",
-      "Physical": "normal",
       "Electric": "normal",
       "Wind": "normal",
       "Light": "normal",
@@ -18363,36 +17689,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "ice",
-        "spe"
+        "Ice"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 2400,
-        "ice": 0,
-        "ele": 100,
-        "win": 100,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Orthrus",
     "aliases": [
@@ -18539,18 +17855,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Void Quest",
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 39,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -18568,12 +17882,12 @@ const personaIndexData = [
       5
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "weak",
       "Ice": "null",
-      "Light": "weak",
-      "Physical": "normal",
       "Electric": "normal",
       "Wind": "normal",
+      "Light": "weak",
       "Dark": "normal"
     },
     "learnset": [
@@ -18692,36 +18006,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "dar",
-        "alm",
-        "ail",
-        "sup",
-        "spe"
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "lig",
-        "rec"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 50,
-        "ice": 50,
-        "ele": 50,
-        "win": 50,
-        "lig": 0,
-        "dar": 150,
-        "alm": 80,
-        "ail": 530,
-        "rec": 0,
-        "sup": 100,
-        "spe": 100
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "provisional_single_source",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Ghoul",
     "aliases": [],
@@ -18877,18 +18181,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Yukiko's Castle",
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 9,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -18906,9 +18208,9 @@ const personaIndexData = [
       9
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "weak",
       "Ice": "null",
-      "Physical": "normal",
       "Electric": "normal",
       "Wind": "normal",
       "Light": "normal",
@@ -19030,35 +18332,25 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup",
-        "spe"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [],
-      "weights": {
-        "phy": 250,
-        "fir": 200,
-        "ice": 200,
-        "ele": 200,
-        "win": 200,
-        "lig": 200,
-        "dar": 80,
-        "alm": 100,
-        "ail": 80,
-        "rec": 530,
-        "sup": 2000,
-        "spe": 100
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "source_disagreement",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Mokoi",
     "aliases": [],
@@ -19224,17 +18516,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 14,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -19252,13 +18542,13 @@ const personaIndexData = [
       11
     ],
     "aff": {
-      "Fire": "weak",
-      "Dark": "repel",
       "Physical": "normal",
+      "Fire": "weak",
       "Ice": "normal",
       "Electric": "normal",
       "Wind": "normal",
-      "Light": "normal"
+      "Light": "normal",
+      "Dark": "repel"
     },
     "learnset": [
       {
@@ -19376,36 +18666,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "lig",
-        "dar",
-        "alm",
-        "rec",
-        "sup"
+        "Physical",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "ail",
-        "spe"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Ailment"
       ],
-      "weights": {
-        "phy": 2400,
-        "fir": 0,
-        "ice": 0,
-        "ele": 0,
-        "win": 0,
-        "lig": 100,
-        "dar": 100,
-        "alm": 130,
-        "ail": 0,
-        "rec": 200,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Matador",
     "aliases": [],
@@ -19550,17 +18830,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 24,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -19578,13 +18856,13 @@ const personaIndexData = [
       18
     ],
     "aff": {
+      "Physical": "normal",
+      "Fire": "normal",
       "Ice": "resist",
       "Electric": "null",
       "Wind": "weak",
-      "Dark": "null",
-      "Physical": "normal",
-      "Fire": "normal",
-      "Light": "normal"
+      "Light": "normal",
+      "Dark": "null"
     },
     "learnset": [
       {
@@ -19702,36 +18980,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "dar",
-        "alm",
-        "ail",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Dark",
+        "Ailment",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "lig",
-        "rec",
-        "spe"
+        "Light",
+        "Recovery"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 250,
-        "ice": 250,
-        "ele": 250,
-        "win": 250,
-        "lig": 0,
-        "dar": 1950,
-        "alm": 100,
-        "ail": 200,
-        "rec": 0,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Samael",
     "aliases": [],
@@ -19880,18 +19148,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Void Quest",
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 36,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -19909,8 +19175,8 @@ const personaIndexData = [
       3
     ],
     "aff": {
-      "Fire": "weak",
       "Physical": "normal",
+      "Fire": "weak",
       "Ice": "normal",
       "Electric": "normal",
       "Wind": "normal",
@@ -20023,36 +19289,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "dar",
-        "spe"
+        "Physical",
+        "Dark"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 300,
-        "ice": 300,
-        "ele": 300,
-        "win": 300,
-        "lig": 200,
-        "dar": 0,
-        "alm": 200,
-        "ail": 50,
-        "rec": 2000,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Apsaras",
     "aliases": [],
@@ -20182,17 +19438,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Yukiko's Castle"
       ],
       "fusionMinimumProtagonistLevel": 4,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -20210,11 +19464,11 @@ const personaIndexData = [
       7
     ],
     "aff": {
-      "Electric": "weak",
-      "Wind": "resist",
       "Physical": "normal",
       "Fire": "normal",
       "Ice": "normal",
+      "Electric": "weak",
+      "Wind": "resist",
       "Light": "normal",
       "Dark": "normal"
     },
@@ -20329,36 +19583,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "ele",
-        "spe"
+        "Electric"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 0,
-        "win": 2400,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Sylph",
     "aliases": [],
@@ -20500,17 +19744,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 11,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -20528,11 +19770,11 @@ const personaIndexData = [
       7
     ],
     "aff": {
-      "Electric": "null",
-      "Wind": "weak",
       "Physical": "normal",
       "Fire": "normal",
       "Ice": "normal",
+      "Electric": "null",
+      "Wind": "weak",
       "Light": "normal",
       "Dark": "normal"
     },
@@ -20652,36 +19894,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "ele",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "win",
-        "spe"
+        "Wind"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 2400,
-        "win": 0,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Xiezhai",
     "aliases": [],
@@ -20830,17 +20062,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 16,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -20858,11 +20088,11 @@ const personaIndexData = [
       16
     ],
     "aff": {
-      "Electric": "weak",
-      "Wind": "null",
       "Physical": "normal",
       "Fire": "normal",
       "Ice": "normal",
+      "Electric": "weak",
+      "Wind": "null",
       "Light": "normal",
       "Dark": "normal"
     },
@@ -20982,36 +20212,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "dar",
-        "spe"
+        "Physical",
+        "Dark"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 300,
-        "ice": 300,
-        "ele": 300,
-        "win": 300,
-        "lig": 200,
-        "dar": 0,
-        "alm": 200,
-        "ail": 50,
-        "rec": 2000,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Nigi Mitama",
     "aliases": [],
@@ -21159,17 +20379,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 23,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -21187,12 +20405,12 @@ const personaIndexData = [
       15
     ],
     "aff": {
-      "Ice": "null",
-      "Electric": "weak",
-      "Light": "null",
       "Physical": "normal",
       "Fire": "normal",
+      "Ice": "null",
+      "Electric": "weak",
       "Wind": "normal",
+      "Light": "null",
       "Dark": "normal"
     },
     "learnset": [
@@ -21311,36 +20529,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "alm",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "dar",
-        "ail",
-        "spe"
+        "Dark",
+        "Ailment"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 250,
-        "ice": 250,
-        "ele": 250,
-        "win": 250,
-        "lig": 1950,
-        "dar": 0,
-        "alm": 200,
-        "ail": 0,
-        "rec": 700,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Mithra",
     "aliases": [],
@@ -21484,17 +20692,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 31,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -21512,10 +20718,10 @@ const personaIndexData = [
       21
     ],
     "aff": {
-      "Ice": "null",
-      "Electric": "weak",
       "Physical": "normal",
       "Fire": "normal",
+      "Ice": "null",
+      "Electric": "weak",
       "Wind": "normal",
       "Light": "normal",
       "Dark": "normal"
@@ -21636,36 +20842,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "spe"
+        "Fire"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 0,
-        "ice": 2400,
-        "ele": 100,
-        "win": 100,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Genbu",
     "aliases": [],
@@ -21811,18 +21007,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Void Quest",
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 40,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -21840,9 +21034,9 @@ const personaIndexData = [
       2
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "resist",
       "Ice": "weak",
-      "Physical": "normal",
       "Electric": "normal",
       "Wind": "normal",
       "Light": "normal",
@@ -21959,36 +21153,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "ice",
-        "spe"
+        "Ice"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 2400,
-        "ice": 0,
-        "ele": 100,
-        "win": 100,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Ukobach",
     "aliases": [],
@@ -22126,17 +21310,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Yukiko's Castle"
       ],
       "fusionMinimumProtagonistLevel": 3,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -22154,13 +21336,13 @@ const personaIndexData = [
       8
     ],
     "aff": {
-      "Light": "weak",
-      "Dark": "resist",
       "Physical": "normal",
       "Fire": "normal",
       "Ice": "normal",
       "Electric": "normal",
-      "Wind": "normal"
+      "Wind": "normal",
+      "Light": "weak",
+      "Dark": "resist"
     },
     "learnset": [
       {
@@ -22273,36 +21455,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "dar",
-        "alm",
-        "ail",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Dark",
+        "Ailment",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "lig",
-        "rec",
-        "spe"
+        "Light",
+        "Recovery"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 250,
-        "ice": 250,
-        "ele": 250,
-        "win": 250,
-        "lig": 0,
-        "dar": 1950,
-        "alm": 100,
-        "ail": 200,
-        "rec": 0,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Lilim",
     "aliases": [],
@@ -22444,18 +21616,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Yukiko's Castle",
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 10,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -22473,13 +21643,13 @@ const personaIndexData = [
       11
     ],
     "aff": {
-      "Fire": "weak",
-      "Wind": "resist",
-      "Dark": "resist",
       "Physical": "normal",
+      "Fire": "weak",
       "Ice": "normal",
       "Electric": "normal",
-      "Light": "normal"
+      "Wind": "resist",
+      "Light": "normal",
+      "Dark": "resist"
     },
     "learnset": [
       {
@@ -22597,36 +21767,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "dar",
-        "alm",
-        "ail",
-        "sup",
-        "spe"
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "lig",
-        "rec"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 50,
-        "ice": 50,
-        "ele": 50,
-        "win": 50,
-        "lig": 0,
-        "dar": 150,
-        "alm": 80,
-        "ail": 530,
-        "rec": 0,
-        "sup": 100,
-        "spe": 100
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "provisional_single_source",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Vetala",
     "aliases": [],
@@ -22782,18 +21942,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Steamy Bathhouse",
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 19,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -22811,13 +21969,13 @@ const personaIndexData = [
       17
     ],
     "aff": {
-      "Fire": "null",
-      "Light": "weak",
-      "Dark": "null",
       "Physical": "normal",
+      "Fire": "null",
       "Ice": "normal",
       "Electric": "normal",
-      "Wind": "normal"
+      "Wind": "normal",
+      "Light": "weak",
+      "Dark": "null"
     },
     "learnset": [
       {
@@ -22930,36 +22088,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "dar",
-        "alm",
-        "ail",
-        "sup",
-        "spe"
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "lig",
-        "rec"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 50,
-        "ice": 50,
-        "ele": 50,
-        "win": 50,
-        "lig": 0,
-        "dar": 150,
-        "alm": 80,
-        "ail": 530,
-        "rec": 0,
-        "sup": 100,
-        "spe": 100
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "provisional_single_source",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Incubus",
     "aliases": [],
@@ -23112,18 +22260,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Marukyu Striptease",
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 28,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -23141,12 +22287,12 @@ const personaIndexData = [
       19
     ],
     "aff": {
-      "Ice": "repel",
-      "Light": "weak",
       "Physical": "normal",
       "Fire": "normal",
+      "Ice": "repel",
       "Electric": "normal",
       "Wind": "normal",
+      "Light": "weak",
       "Dark": "normal"
     },
     "learnset": [
@@ -23265,36 +22411,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "dar",
-        "alm",
-        "ail",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Dark",
+        "Ailment",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "lig",
-        "rec",
-        "spe"
+        "Light",
+        "Recovery"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 250,
-        "ice": 250,
-        "ele": 250,
-        "win": 250,
-        "lig": 0,
-        "dar": 1950,
-        "alm": 100,
-        "ail": 200,
-        "rec": 0,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Pazuzu",
     "aliases": [],
@@ -23443,18 +22579,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Void Quest",
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 37,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -23472,13 +22606,13 @@ const personaIndexData = [
       13
     ],
     "aff": {
-      "Dark": "repel",
       "Physical": "normal",
       "Fire": "normal",
       "Ice": "normal",
       "Electric": "normal",
       "Wind": "normal",
-      "Light": "normal"
+      "Light": "normal",
+      "Dark": "repel"
     },
     "learnset": [
       {
@@ -23596,36 +22730,25 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
-      "zeroWeightCategories": [
-        "spe"
-      ],
-      "weights": {
-        "phy": 50,
-        "fir": 250,
-        "ice": 250,
-        "ele": 250,
-        "win": 250,
-        "lig": 250,
-        "dar": 250,
-        "alm": 1980,
-        "ail": 130,
-        "rec": 50,
-        "sup": 50,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "zeroWeightCategories": [],
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Taotie",
     "aliases": [],
@@ -23776,10 +22899,8 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 35,
-      "socialLinkUnlock": null,
-      "storyGate": "Fusion-only acquisition.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "not_listed_in_consulted_dungeon_tables",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -23798,12 +22919,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Physical": "weak",
-      "Dark": "null",
       "Fire": "normal",
       "Ice": "normal",
       "Electric": "normal",
       "Wind": "normal",
-      "Light": "normal"
+      "Light": "normal",
+      "Dark": "null"
     },
     "learnset": [
       {
@@ -23921,35 +23042,25 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup",
-        "spe"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [],
-      "weights": {
-        "phy": 250,
-        "fir": 200,
-        "ice": 200,
-        "ele": 200,
-        "win": 200,
-        "lig": 200,
-        "dar": 80,
-        "alm": 100,
-        "ail": 80,
-        "rec": 530,
-        "sup": 2000,
-        "spe": 100
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "source_disagreement",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Kaiwan",
     "aliases": [],
@@ -24115,17 +23226,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 24,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -24144,12 +23253,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Physical": "resist",
+      "Fire": "normal",
+      "Ice": "normal",
       "Electric": "repel",
       "Wind": "weak",
       "Light": "null",
-      "Dark": "null",
-      "Fire": "normal",
-      "Ice": "normal"
+      "Dark": "null"
     },
     "learnset": [
       {
@@ -24280,35 +23389,25 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup",
-        "spe"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [],
-      "weights": {
-        "phy": 250,
-        "fir": 200,
-        "ice": 200,
-        "ele": 200,
-        "win": 200,
-        "lig": 200,
-        "dar": 80,
-        "alm": 100,
-        "ail": 80,
-        "rec": 530,
-        "sup": 2000,
-        "spe": 100
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "source_disagreement",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Neko Shogun",
     "aliases": [],
@@ -24488,10 +23587,8 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 32,
-      "socialLinkUnlock": null,
-      "storyGate": "Fusion-only acquisition.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "not_listed_in_consulted_dungeon_tables",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -24509,11 +23606,11 @@ const personaIndexData = [
       12
     ],
     "aff": {
-      "Electric": "null",
-      "Wind": "weak",
       "Physical": "normal",
       "Fire": "normal",
       "Ice": "normal",
+      "Electric": "null",
+      "Wind": "weak",
       "Light": "normal",
       "Dark": "normal"
     },
@@ -24633,36 +23730,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "dar",
-        "spe"
+        "Physical",
+        "Dark"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 300,
-        "ice": 300,
-        "ele": 300,
-        "win": 300,
-        "lig": 200,
-        "dar": 0,
-        "alm": 200,
-        "ail": 50,
-        "rec": 2000,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Andra",
     "aliases": [
@@ -24819,18 +23906,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Steamy Bathhouse",
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 20,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -24848,10 +23933,10 @@ const personaIndexData = [
       15
     ],
     "aff": {
-      "Ice": "weak",
-      "Electric": "repel",
       "Physical": "normal",
       "Fire": "normal",
+      "Ice": "weak",
+      "Electric": "repel",
       "Wind": "normal",
       "Light": "normal",
       "Dark": "normal"
@@ -24972,36 +24057,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "dar",
-        "alm",
-        "ail",
-        "sup",
-        "spe"
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "lig",
-        "rec"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 50,
-        "ice": 50,
-        "ele": 50,
-        "win": 50,
-        "lig": 0,
-        "dar": 150,
-        "alm": 80,
-        "ail": 530,
-        "rec": 0,
-        "sup": 100,
-        "spe": 100
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "provisional_single_source",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Nozuchi",
     "aliases": [],
@@ -25161,18 +24236,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Marukyu Striptease",
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 27,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -25190,11 +24263,11 @@ const personaIndexData = [
       15
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "weak",
       "Ice": "null",
       "Electric": "null",
       "Wind": "weak",
-      "Physical": "normal",
       "Light": "normal",
       "Dark": "normal"
     },
@@ -25309,36 +24382,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "spe"
+        "Fire"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 0,
-        "ice": 2400,
-        "ele": 100,
-        "win": 100,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Yamatano-Orochi",
     "aliases": [
@@ -25490,18 +24553,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Void Quest",
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 34,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -25519,11 +24580,11 @@ const personaIndexData = [
       7
     ],
     "aff": {
-      "Fire": "weak",
-      "Wind": "resist",
       "Physical": "normal",
+      "Fire": "weak",
       "Ice": "normal",
       "Electric": "normal",
+      "Wind": "resist",
       "Light": "normal",
       "Dark": "normal"
     },
@@ -25643,36 +24704,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "ele",
-        "spe"
+        "Electric"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 0,
-        "win": 2400,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Cu Sith",
     "aliases": [],
@@ -25822,18 +24873,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Yukiko's Castle",
         "Steamy Bathhouse"
       ],
       "fusionMinimumProtagonistLevel": 10,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -25851,10 +24900,10 @@ const personaIndexData = [
       14
     ],
     "aff": {
-      "Ice": "weak",
-      "Electric": "null",
       "Physical": "normal",
       "Fire": "normal",
+      "Ice": "weak",
+      "Electric": "null",
       "Wind": "normal",
       "Light": "normal",
       "Dark": "normal"
@@ -25975,36 +25024,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "ele",
-        "spe"
+        "Electric"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 0,
-        "win": 2400,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Phoenix",
     "aliases": [],
@@ -26150,14 +25189,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
-      "shuffleTimeLocations": [],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse",
+        "Marukyu Striptease"
+      ],
       "fusionMinimumProtagonistLevel": 20,
-      "socialLinkUnlock": null,
-      "storyGate": "Fusion-only acquisition.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -26175,9 +25216,9 @@ const personaIndexData = [
       18
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "drain",
       "Ice": "weak",
-      "Physical": "normal",
       "Electric": "normal",
       "Wind": "normal",
       "Light": "normal",
@@ -26299,36 +25340,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "ice",
-        "spe"
+        "Ice"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 2400,
-        "ice": 0,
-        "ele": 100,
-        "win": 100,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Gdon",
     "aliases": [],
@@ -26477,17 +25508,15 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Void Quest"
       ],
       "fusionMinimumProtagonistLevel": 31,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -26505,12 +25534,12 @@ const personaIndexData = [
       19
     ],
     "aff": {
-      "Ice": "weak",
-      "Wind": "resist",
-      "Light": "null",
       "Physical": "normal",
       "Fire": "normal",
+      "Ice": "weak",
       "Electric": "normal",
+      "Wind": "resist",
+      "Light": "null",
       "Dark": "normal"
     },
     "learnset": [
@@ -26629,35 +25658,25 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup",
-        "spe"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [],
-      "weights": {
-        "phy": 250,
-        "fir": 200,
-        "ice": 200,
-        "ele": 200,
-        "win": 200,
-        "lig": 200,
-        "dar": 80,
-        "alm": 100,
-        "ail": 80,
-        "rec": 530,
-        "sup": 2000,
-        "spe": 100
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "source_disagreement",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Yatagarasu",
     "aliases": [],
@@ -26824,18 +25843,16 @@ const personaIndexData = [
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
-        "Shuffle Time",
-        "Normal fusion"
+        "Normal fusion",
+        "Shuffle Time"
       ],
       "shuffleTimeLocations": [
         "Void Quest",
         "Secret Laboratory"
       ],
       "fusionMinimumProtagonistLevel": 40,
-      "socialLinkUnlock": null,
-      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "listed_in_gamefaqs_dungeon_pool",
+      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     }
   },
   {
@@ -26853,12 +25870,12 @@ const personaIndexData = [
       15
     ],
     "aff": {
-      "Electric": "weak",
-      "Wind": "null",
-      "Light": "null",
       "Physical": "normal",
       "Fire": "normal",
       "Ice": "normal",
+      "Electric": "weak",
+      "Wind": "null",
+      "Light": "null",
       "Dark": "normal"
     },
     "learnset": [
@@ -26977,36 +25994,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "lig",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "dar",
-        "spe"
+        "Physical",
+        "Dark"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 300,
-        "ice": 300,
-        "ele": 300,
-        "win": 300,
-        "lig": 200,
-        "dar": 0,
-        "alm": 200,
-        "ail": 50,
-        "rec": 2000,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Ame-no-Uzume",
     "aliases": [
@@ -27163,10 +26170,8 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 18,
-      "socialLinkUnlock": null,
-      "storyGate": "Fusion-only acquisition.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "not_listed_in_consulted_dungeon_tables",
+      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
     }
   },
   {
@@ -27185,10 +26190,10 @@ const personaIndexData = [
     ],
     "aff": {
       "Physical": "weak",
+      "Fire": "normal",
       "Ice": "resist",
       "Electric": "resist",
       "Wind": "resist",
-      "Fire": "normal",
       "Light": "normal",
       "Dark": "normal"
     },
@@ -27308,36 +26313,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "dar",
-        "alm",
-        "ail",
-        "sup",
-        "spe"
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "lig",
-        "rec"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 50,
-        "ice": 50,
-        "ele": 50,
-        "win": 50,
-        "lig": 0,
-        "dar": 150,
-        "alm": 80,
-        "ail": 530,
-        "rec": 0,
-        "sup": 100,
-        "spe": 100
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "provisional_single_source",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Narcissus",
     "aliases": [],
@@ -27497,10 +26492,8 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 24,
-      "socialLinkUnlock": null,
-      "storyGate": "Fusion-only acquisition.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "not_listed_in_consulted_dungeon_tables",
+      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
     }
   },
   {
@@ -27518,9 +26511,9 @@ const personaIndexData = [
       17
     ],
     "aff": {
+      "Physical": "normal",
       "Fire": "null",
       "Ice": "weak",
-      "Physical": "normal",
       "Electric": "normal",
       "Wind": "normal",
       "Light": "normal",
@@ -27637,36 +26630,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ele",
-        "win",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "ice",
-        "spe"
+        "Ice"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 2400,
-        "ice": 0,
-        "ele": 100,
-        "win": 100,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Sati",
     "aliases": [],
@@ -27809,10 +26792,8 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 31,
-      "socialLinkUnlock": null,
-      "storyGate": "Fusion-only acquisition.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "not_listed_in_consulted_dungeon_tables",
+      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
     }
   },
   {
@@ -27832,8 +26813,8 @@ const personaIndexData = [
     "aff": {
       "Physical": "resist",
       "Fire": "weak",
-      "Electric": "null",
       "Ice": "normal",
+      "Electric": "null",
       "Wind": "normal",
       "Light": "normal",
       "Dark": "normal"
@@ -27954,36 +26935,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "ele",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "win",
-        "spe"
+        "Wind"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 2400,
-        "win": 0,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Raja Naga",
     "aliases": [],
@@ -28129,10 +27100,8 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 37,
-      "socialLinkUnlock": null,
-      "storyGate": "Fusion-only acquisition.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "not_listed_in_consulted_dungeon_tables",
+      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
     }
   },
   {
@@ -28150,13 +27119,13 @@ const personaIndexData = [
       11
     ],
     "aff": {
-      "Wind": "resist",
-      "Light": "weak",
-      "Dark": "resist",
       "Physical": "normal",
       "Fire": "normal",
       "Ice": "normal",
-      "Electric": "normal"
+      "Electric": "normal",
+      "Wind": "resist",
+      "Light": "weak",
+      "Dark": "resist"
     },
     "learnset": [
       {
@@ -28274,36 +27243,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "lig",
-        "dar",
-        "alm",
-        "rec",
-        "sup"
+        "Physical",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "ail",
-        "spe"
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Ailment"
       ],
-      "weights": {
-        "phy": 2400,
-        "fir": 0,
-        "ice": 0,
-        "ele": 0,
-        "win": 0,
-        "lig": 100,
-        "dar": 100,
-        "alm": 130,
-        "ail": 0,
-        "rec": 200,
-        "sup": 370,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Gurr",
     "aliases": [],
@@ -28445,10 +27404,8 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 20,
-      "socialLinkUnlock": null,
-      "storyGate": "Fusion-only acquisition.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "not_listed_in_consulted_dungeon_tables",
+      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
     }
   },
   {
@@ -28467,12 +27424,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Physical": "resist",
-      "Electric": "resist",
-      "Light": "weak",
-      "Dark": "weak",
       "Fire": "normal",
       "Ice": "normal",
-      "Wind": "normal"
+      "Electric": "resist",
+      "Wind": "normal",
+      "Light": "weak",
+      "Dark": "weak"
     },
     "learnset": [
       {
@@ -28585,36 +27542,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "phy",
-        "fir",
-        "ice",
-        "ele",
-        "lig",
-        "dar",
-        "alm",
-        "ail",
-        "rec",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Almighty",
+        "Light",
+        "Dark",
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "win",
-        "spe"
+        "Wind"
       ],
-      "weights": {
-        "phy": 170,
-        "fir": 100,
-        "ice": 100,
-        "ele": 2400,
-        "win": 0,
-        "lig": 250,
-        "dar": 250,
-        "alm": 50,
-        "ail": 250,
-        "rec": 100,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Take-Minakata",
     "aliases": [],
@@ -28753,10 +27700,8 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 27,
-      "socialLinkUnlock": null,
-      "storyGate": "Fusion-only acquisition.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "not_listed_in_consulted_dungeon_tables",
+      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
     }
   },
   {
@@ -28774,13 +27719,13 @@ const personaIndexData = [
       15
     ],
     "aff": {
-      "Wind": "resist",
-      "Light": "weak",
-      "Dark": "null",
       "Physical": "normal",
       "Fire": "normal",
       "Ice": "normal",
-      "Electric": "normal"
+      "Electric": "normal",
+      "Wind": "resist",
+      "Light": "weak",
+      "Dark": "null"
     },
     "learnset": [
       {
@@ -28893,36 +27838,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "dar",
-        "alm",
-        "ail",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Dark",
+        "Ailment",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "lig",
-        "rec",
-        "spe"
+        "Light",
+        "Recovery"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 250,
-        "ice": 250,
-        "ele": 250,
-        "win": 250,
-        "lig": 0,
-        "dar": 1950,
-        "alm": 100,
-        "ail": 200,
-        "rec": 0,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Pale Rider",
     "aliases": [],
@@ -29064,10 +27999,8 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 34,
-      "socialLinkUnlock": null,
-      "storyGate": "Fusion-only acquisition.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "not_listed_in_consulted_dungeon_tables",
+      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
     }
   },
   {
@@ -29085,13 +28018,13 @@ const personaIndexData = [
       21
     ],
     "aff": {
-      "Wind": "resist",
-      "Light": "weak",
-      "Dark": "resist",
       "Physical": "normal",
       "Fire": "normal",
       "Ice": "normal",
-      "Electric": "normal"
+      "Electric": "normal",
+      "Wind": "resist",
+      "Light": "weak",
+      "Dark": "resist"
     },
     "learnset": [
       {
@@ -29209,36 +28142,26 @@ const personaIndexData = [
     },
     "inheritanceMatrix": {
       "nonzeroCategories": [
-        "fir",
-        "ice",
-        "ele",
-        "win",
-        "dar",
-        "alm",
-        "ail",
-        "sup"
+        "Physical",
+        "Fire",
+        "Ice",
+        "Electric",
+        "Wind",
+        "Almighty",
+        "Dark",
+        "Ailment",
+        "Support",
+        "Passive"
       ],
       "zeroWeightCategories": [
-        "phy",
-        "lig",
-        "rec",
-        "spe"
+        "Light",
+        "Recovery"
       ],
-      "weights": {
-        "phy": 0,
-        "fir": 250,
-        "ice": 250,
-        "ele": 250,
-        "win": 250,
-        "lig": 0,
-        "dar": 1950,
-        "alm": 100,
-        "ail": 200,
-        "rec": 0,
-        "sup": 100,
-        "spe": 0
-      },
-      "status": "source_indexed_pending_in_game_validation"
+      "sourceStatus": "cross_checked",
+      "sourceIds": [
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
+      ]
     },
     "canonicalName": "Loa",
     "aliases": [],
@@ -29387,10 +28310,8 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 40,
-      "socialLinkUnlock": null,
-      "storyGate": "Fusion-only acquisition.",
-      "verification": "single_source",
-      "source": "megatenwiki-p4g-persona-list"
+      "status": "not_listed_in_consulted_dungeon_tables",
+      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
     }
   }
 ];
