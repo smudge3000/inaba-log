@@ -14,6 +14,7 @@ const mayCalendar=fs.readFileSync('data/may-calendar.js','utf8');
 const juneCalendar=fs.readFileSync('data/june-calendar.js','utf8');
 const julyCalendar=fs.readFileSync('data/july-calendar.js','utf8');
 const augSepCalendar=fs.readFileSync('data/august-september-calendar.js','utf8');
+const octNovCalendar=fs.readFileSync('data/october-november-calendar.js','utf8');
 const lateCalendar=fs.readFileSync('data/late-calendar.js','utf8');
 const script=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)][0][1];
 new Function(sw);
@@ -24,8 +25,8 @@ const document={querySelector(k){if(!nodes.has(k))nodes.set(k,node());return nod
 const memory=new Map([['inaba-log-v01',JSON.stringify({date:'2011-05-26',level:25,roster:[{name:'Test Persona',level:15,favorite:true}],quest:{6:'Completed',18:'Accepted'},slots:{'2011-05-26':{Afternoon:{task:'Test',done:true}}}})]]);
 const localStorage={getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v)};
 const window={scrollTo(){}};
-const run=new Function('document','localStorage','window',data+'\n'+bathhouse+'\n'+personaIndex+'\n'+mayCalendar+'\n'+lateCalendar+'\n'+expansion+'\n'+juneCalendar+'\n'+julyCalendar+'\n'+augSepCalendar+'\n'+strategist+'\n'+coverage+'\n'+script+`
-return {get state(){return state},go,render,shiftDay,answerPage,calendar,todayAnswers,questPage,answerRows,weatherFor,sections,schoolAnswers,quests,dailyWeather,julyFacts,extraSchedule,books,spoilerFar,deadlineRows,coverageAudit,dateCoverageGaps,timelineNotes,timelineSlot,rankChoices,rankChoiceCard,linkDirectory,thirdShadows,bathhouseFloors,slotStatus,linkStatus,dungeonAvailable,strategistBrief,strategistCoverage,strategistFillPlan,strategistPrep,setPath,save,setDate(d){state.date=d;viewMonth='';calendarPreview='';render()},setQuery(v){answerQuery=v;render()},setMode(v){answerMode=v;render()},setFuture(v){answerFuture=v;render()},setTab(t){questTab=t;render()},setPersonaIndexReveal(v){personaIndexReveal=v;render()},mayCalendarData,juneCalendarData,julyCalendarData,augustCalendarData,septemberCalendarData,monthlyCalendarCard,spoilerIdentityCatalog,identityIsConfirmed,confirmIdentityByName,removeIdentityConfirmation,personaIndexData,personaData,bathhouseFloorGuide}`);
+const run=new Function('document','localStorage','window',data+'\n'+bathhouse+'\n'+personaIndex+'\n'+mayCalendar+'\n'+lateCalendar+'\n'+expansion+'\n'+juneCalendar+'\n'+julyCalendar+'\n' +augSepCalendar+'\n'+octNovCalendar+'\n'+strategist+'\n'+coverage+'\n'+script+`
+return {get state(){return state},go,render,shiftDay,answerPage,calendar,todayAnswers,questPage,answerRows,weatherFor,sections,schoolAnswers,quests,dailyWeather,julyFacts,extraSchedule,books,spoilerFar,deadlineRows,coverageAudit,dateCoverageGaps,timelineNotes,timelineSlot,rankChoices,rankChoiceCard,linkDirectory,thirdShadows,bathhouseFloors,slotStatus,linkStatus,dungeonAvailable,strategistBrief,strategistCoverage,strategistFillPlan,strategistPrep,setPath,save,setDate(d){state.date=d;viewMonth='';calendarPreview='';render()},setQuery(v){answerQuery=v;render()},setMode(v){answerMode=v;render()},setFuture(v){answerFuture=v;render()},setTab(t){questTab=t;render()},setPersonaIndexReveal(v){personaIndexReveal=v;render()},mayCalendarData,juneCalendarData,julyCalendarData,augustCalendarData,septemberCalendarData,octoberCalendarData,novemberCalendarData,monthlyCalendarCard,spoilerIdentityCatalog,identityIsConfirmed,confirmIdentityByName,removeIdentityConfirmation,personaIndexData,personaData,bathhouseFloorGuide}`);
 const a=run(document,localStorage,window),output=()=>document.querySelector('#main').innerHTML;
 const tab=(id,action='homeTab')=>handlers.click({target:{closest(sel){return sel==='button'?{dataset:{act:action,tab:id}}:null}}});
 const checks=[];const check=(name,v)=>checks.push({name,ok:!!v});
@@ -269,6 +270,49 @@ check('Death weekly estimate includes the July 18 public holiday',a.linkStatus(d
 const devilLink=a.linkDirectory.find(x=>x[0]==='Devil');
 a.setPath('links.Devil',1);
 check('conditional July slot is not labelled guaranteed available',a.linkStatus(devilLink,'2011-07-29')==='Conditional: dungeon-clear state');
+
+ // October/November expansion and cumulative May-November accuracy audit.
+ const octoberRows=Object.entries(b.octoberCalendarData),novemberRows=Object.entries(b.novemberCalendarData);
+ const allDaybookRows=[
+  ...Object.entries(b.mayCalendarData),...Object.entries(b.juneCalendarData),...Object.entries(b.julyCalendarData),
+  ...Object.entries(b.augustCalendarData),...Object.entries(b.septemberCalendarData),...octoberRows,...novemberRows
+ ];
+ check('October daybook has 31 dates and November has 30',octoberRows.length===31&&novemberRows.length===30);
+ check('May-November cumulative daybook contains 192 unique dates',allDaybookRows.length===192&&new Set(allDaybookRows.map(x=>x[0])).size===192);
+ check('May-November datebook weekdays match calendar dates',allDaybookRows.every(([d,x])=>x.weekday===new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{weekday:'long',timeZone:'UTC'})));
+ check('October/November records have three-period weather and time-slot fields',octoberRows.concat(novemberRows).every(([d,x])=>x.weather?.length===3&&x.freeTime?.day&&x.freeTime?.night&&x.verification?.dateNotes?.[d]));
+ const newPairRows=octoberRows.concat(novemberRows).map(([,x])=>x);
+ check('October/November candidate lists are Arcana-only, attributed and conditional',newPairRows.every(x=>x.availabilitySource?.includes('Neoseeker')&&[...(x.dayLinks||[]),...(x.nightLinks||[])].every(row=>a.linkDirectory.some(([arc])=>row[0]===arc+' Arcana')&&['Daytime','Nighttime'].includes(row[1])&&row[2].includes('not guaranteed'))));
+ check('October/November candidate lists have no within-slot duplicates',newPairRows.every(x=>['dayLinks','nightLinks'].every(k=>{const names=(x[k]||[]).map(row=>row[0]);return names.length===new Set(names).size})));
+ check('October/November source notes use the approved label vocabulary',newPairRows.every(x=>Object.values(x.verification.dateNotes).every(n=>n.labels.every(v=>['Both guides list it','Neoseeker only','Zoel only','Conditional','Guide disagreement','Check in-game'].includes(v)))));
+ check('October 5 and November 20 rescue deadlines are recorded',b.octoberCalendarData['2011-10-05'].missables?.some(x=>x.includes('rescue deadline'))&&b.novemberCalendarData['2011-11-20'].missables?.some(x=>x.includes('rescue deadline')));
+ check('October 31 Justice checkpoint and November 1 Jester checkpoint are recorded',b.octoberCalendarData['2011-10-31'].missables?.some(x=>x.includes('Justice Arcana'))&&b.novemberCalendarData['2011-11-01'].missables?.some(x=>x.includes('Jester Arcana')));
+ check('November 16 quest cutoff is recorded separately from Quest 53',b.novemberCalendarData['2011-11-16'].missables?.some(x=>x.includes('Quests 30, 35, 36, 43 and 52'))&&!b.novemberCalendarData['2011-11-16'].missables?.some(x=>x.includes('Quest 53')));
+ check('October 21 new route requirements are explicit and conditional',b.octoberCalendarData['2011-10-21'].interactions.some(x=>x[3].includes('Knowledge 5')&&x[3].includes('Courage 5')));
+ check('October 16 invitation is conditional on the earlier accepted call',b.octoberCalendarData['2011-10-16'].interactions.some(x=>x[3].includes('prior accepted invitation')));
+ check('November 22 invitation trigger is separate from the November 23 follow-up',b.novemberCalendarData['2011-11-22'].invitationTriggers?.length===1&&b.novemberCalendarData['2011-11-23'].invitationTriggers?.length===1);
+ check('Quest 46 remains September 28, not duplicated on October 12',b.quests.find(q=>q[0]===46)?.[2]==='2011-09-28'&&!b.octoberCalendarData['2011-10-12'].interactions.some(x=>x[3].includes('Quest 46 is available')));
+ check('Quest 48–50 dates remain October 8 and Quest 47 remains October 12', [48,49,50].every(id=>b.quests.find(q=>q[0]===id)?.[2]==='2011-10-08')&&b.quests.find(q=>q[0]===47)?.[2]==='2011-10-12');
+ check('Quest 53 only depends on Quest 52 and has no false November 16 expiry',b.quests.find(q=>q[0]===53)?.[6].join('|')==='52'&&!b.quests.find(q=>q[0]===53)?.[8]);
+ check('Quest 54 earliest date corrected to November 1 with Neoseeker disagreement retained',b.quests.find(q=>q[0]===54)?.[2]==='2011-11-01'&&b.novemberCalendarData['2011-11-03'].verification.dateNotes['2011-11-03'].labels.includes('Guide disagreement'));
+ check('Quest 55 prerequisite disagreement is visible without a false hard gate',b.quests.find(q=>q[0]===55)?.[6].length===0&&b.quests.find(q=>q[0]===55)?.[9].includes('Quest 42')&&b.quests.find(q=>q[0]===55)?.[9].includes('Quest 47'));
+ check('Quest 56 and 58 disputed prerequisites are not enforced as hard gates',b.quests.find(q=>q[0]===56)?.[6].length===0&&b.quests.find(q=>q[0]===58)?.[6].length===0);
+ check('Quest 57 reward corrected to Fire Signal',b.quests.find(q=>q[0]===57)?.[5]==='3 Fire Signal');
+ check('October/November exam answer records already exist',b.answerRows('2011-10-14').length>0&&b.answerRows('2011-11-28').length>0);
+ check('October/November overview and offline cache are integrated',html.includes("monthlyCalendarOverview('October',octoberCalendarData)")&&html.includes("monthlyCalendarOverview('November',novemberCalendarData)")&&html.includes('<script src="./data/october-november-calendar.js"></script>')&&sw.includes('./data/october-november-calendar.js')&&sw.includes('inaba-web-v077-october-november-daybooks-1'));
+ check('October/November are included in identity masking catalog',html.includes('septemberCalendarData,octoberCalendarData,novemberCalendarData'));
+ check('October/November detail cards render without named identities',(()=>{b.setDate('2011-10-21');const x=b.monthlyCalendarCard('2011-10-21');b.setDate('2011-11-22');const y=b.monthlyCalendarCard('2011-11-22');return x.includes('Daytime Social Link candidates')&&y.includes('Nighttime Social Link candidates')&&!b.linkDirectory.some(([arc,name])=>name&&(x+y).includes(name));})());
+ check('October/November source links are present in Sources screen',html.includes('https://www.neoseeker.com/p4golden/October')&&html.includes('https://www.neoseeker.com/p4golden/November')&&html.includes('https://www.rpgsite.net/feature/9890-persona-4-golden-quests-guide-complete-quest-walkthroughs-and-rewards'));
+ b.setDate('2011-05-23');b.go('Calendar');handlers.change({target:{id:'timelineMonth',value:'2011-10'}});
+ handlers.click({target:{closest(){return {dataset:{act:'calendarDate',date:'2011-10-21'}}}}});
+ check('October future date stays spoiler-gated at the May 23 checkpoint',output().includes('SPOILER ZONE')&&!output().includes('Knowledge 5 and Courage 5')&&!output().includes('Justice Arcana final progression checkpoint'));
+ handlers.change({target:{id:'timelineReveal',checked:true}});
+ handlers.click({target:{closest(){return {dataset:{act:'calendarDate',date:'2011-10-21'}}}}});
+ check('October detail appears only after explicit future reveal',output().includes('October daybook')&&output().includes('Knowledge 5')&&output().includes('Daytime Social Link candidates'));
+ handlers.change({target:{id:'timelineMonth',value:'2011-11'}});
+ check('November overview remains spoiler-gated when future reveal is reset',output().includes('future details hidden')&&!output().includes('Time-limited quest reminder'));
+ b.setDate('2011-05-23');b.go('Today');
+
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
