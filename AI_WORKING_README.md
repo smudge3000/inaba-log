@@ -933,3 +933,56 @@ This addendum supersedes older forward-looking Persona ranges, research prioriti
 ### Next-chat task
 
 Begin by reading this entire file, then `PERSONA_RESEARCH_SPEC.md`, `ROADMAP.md`, `SOURCES.md`, and the current `data/persona-index.js` / Persona implementation. Verify the live GitHub state and whether PR #26 has been merged/deployed. Then start the authorized work in priority order: Daily-life Quick Reference, followed by the canonical P4G Persona base-level 1–40 roster and profile research. Do not start fishing until the complete Persona 1–40 acceptance gate is met. Never assume the user has progressed beyond May 23, 2011, never expose unconfirmed identities, preserve local saves, and provide a fresh continuation prompt after every repository update.
+
+
+## 2026-11-29 — Daily-life Quick Reference feature PR #28
+
+### Branch and publication state
+
+- Repository: `smudge3000/p0gger0n1`; production branch: `main`; hosting: GitHub Pages only.
+- Main base for this feature: `32b55dc1671c068a02f8ea96010836a76d54f4ac` (PR #27 documentation publication commit).
+- Feature branch: `feat/daily-life-quick-reference`.
+- Pull request: [#28 — Add Daily-life Quick Reference](https://github.com/smudge3000/p0gger0n1/pull/28), targets `main`, open and unmerged. Never merge without the user's explicit authorization.
+- Feature code/test commit before this handoff-document sync: `30613fd7818e77337328bf1cfea9774f2313fbb3`. Subsequent commits update README, ROADMAP, SOURCES and this handoff. Consult the live PR #28 for the exact current branch head after any further documentation update.
+- Main/live baseline remains **v0.7.7**, cache `inaba-web-v077-october-november-daybooks-1`. The feature branch proposes **v0.7.8**, cache `inaba-web-v078-daily-life-quick-reference-1`.
+- PR #26 and PR #27 are both merged. PR #26 merge commit: `8c3b630f7f7178dcace2d175a479175b1dd47f46`. PR #27 merge commit: `32b55dc1671c068a02f8ea96010836a76d54f4ac`. Latest main smoke run 46291073149 passed; GitHub Pages run 46291072777 completed successfully. No independent live visual inspection was performed.
+
+### Quick Reference behavior
+
+- Added a dedicated **Quick Reference** screen to the Daily Life navigation and Today shortcuts.
+- It consolidates the current date's weather and time-slot status, no-slot checks, activities that consume a free-time period, weather advice, date-specific cooking answers, the existing book radar, shopping links, errands by area and upcoming deadline reminders.
+- It reuses existing app records and helper functions; no second copy of weather, answer, book or deadline data is introduced.
+- Free actions are kept separate from time-consuming activities. Planting/harvesting are not conflated with garden maintenance. Bug activity is described as conditional on access/weather and is not expanded into a tracker.
+- Rain guidance is advisory, not a blanket outdoor-activity restriction. The page directs the user to the date-specific Calendar and existing trackers for conditions.
+- Shopping limitations are explicit: complete store stock, TV-shopping offers, vending-machine rotations, every item price and all gardening stock are not yet indexed.
+- The screen adds no unconfirmed character identities or story outcomes. It is rendered through the existing `spoilerSafeHtml()` guard. Reminders reuse `deadlineRows()`, preserving the seven-day future-detail boundary.
+
+### Sources and confidence
+
+- ArcanaFuse's P4G Beginner's Guide (updated 2026-08-09; accessed 2026-11-29) supports the two free-time-period model, examples of no-slot bug catching and planting/harvesting, and the home TV weather forecast.
+- GameFAQs P4G Activities guide by Hurricanehaon (version 1.00, updated 2024-09-02; accessed 2026-11-29) supports bug catching, gardening, cooking, TV shopping, vending/capsule machines, fishing and optional-activity conditions. It distinguishes garden maintenance, which consumes time.
+- KADFC's Neoseeker walkthrough (accessed 2026-11-29) cross-checks common daily routines and no-slot errands.
+- Zoel/GameFAQs date-by-day walkthrough (accessed 2026-11-29) cross-checks TV shopping and date-specific activity notes. Public guides contain spoilers; only neutral activity categories are summarized in the app.
+- The sources do not provide a complete date-aware store inventory or deterministic availability for every save. Unknown stock and unlock conditions remain conditional.
+
+### Changed files
+
+- `index.html`: Quick Reference page, navigation and Today shortcut; app label v0.7.8.
+- `sw.js`: cache key updated to `inaba-web-v078-daily-life-quick-reference-1`; asset allowlist otherwise unchanged.
+- `tests/smoke.cjs`: new assertions for navigation, page sections, weather, cooking, rain advice, future reminder masking, identity masking, save preservation and version/cache consistency.
+- `README.md`, `ROADMAP.md`, `SOURCES.md`, `AI_WORKING_README.md`: same-PR user documentation, roadmap status, source provenance and handoff.
+
+### Save, spoiler and QA status
+
+- No local-storage key, top-level save field, save schema, stable ID, JSON backup/restore behavior or personal progress data changed.
+- No new user progress is added to public defaults or fixtures.
+- The targeted smoke assertions are added. Final native Node/GitHub Actions result is pending; do not claim the suite passes until the final PR-head run is observed.
+- No GitHub Pages deployment is claimed for PR #28. It is not merged. No real-browser, desktop, mobile, or offline visual inspection was performed in this session.
+
+### Next authorized work
+
+1. Check the live PR #28 head and its native Node smoke workflow. Review the full diff for syntax, spoiler leakage, save compatibility, source wording and cache/version consistency. Fix failures and recheck the final PR head.
+2. Keep PR #28 open until the user explicitly authorizes a merge. After an authorized merge, verify the main-branch smoke suite and GitHub Pages build/deployment before saying v0.7.8 is live.
+3. Once the Quick Reference update is complete, begin the canonical Persona 4 Golden base-level **1–40 inclusive** research milestone. Read `PERSONA_RESEARCH_SPEC.md` in full again before Persona work. Start with independent roster/count verification; do not assume the existing 20-entry 22–30 slice is complete.
+4. Do not begin fishing/bug-catching tracker work until Persona 1–40 is fully researched, validated, integrated and documented. Do not begin December + January calendar research without explicit authorization.
+5. Latest confirmed in-game checkpoint remains **May 23, 2011**. Never infer later progress or expose unconfirmed identities.
