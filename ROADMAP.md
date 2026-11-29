@@ -646,7 +646,7 @@ The two existing afternoon/evening plan fields continue to use the same `state.s
 - [x] Reuse existing May–November daybook, answer, book, quest, milestone and source-confidence records; mark missing data explicitly.
 - [x] Preserve encounter confirmation, the seven-day future-detail boundary, existing saved plan fields and save/backup compatibility.
 - [x] Add regression coverage for May–November daily-plan rendering, saved-plan/completion preservation, journal writing, missing-information labels, encounter filtering and the seven-day boundary.
-- [ ] Verify the latest branch-head Actions run 46325351644 on HEAD 0365e563af83cd5a10b2e78eb7100b35c053b14a; it was in progress at this documentation checkpoint.
+- [x] Verify Actions run 46325351644 on application-code checkpoint 0365e563af83cd5a10b2e78eb7100b35c053b14a: 487/487 passed. A subsequent documentation-only sync run 46325480774 also passed 487/487.
 
 
 Daily Plan progress-state details: personal activities are derived from the existing afternoon/evening saved plan slots and their completion checkboxes. Date-stamped notes reuse `state.journal`, with existing deletion controls. Upcoming reminders and quick errands are shown separately from guide candidates. Missing data distinguishes unindexed dates/categories, categories with no entries in the current daybook, and unverified source details. Shop-stock and job-shift coverage is partial. No absence from the index should be read as proof of no opportunity.
