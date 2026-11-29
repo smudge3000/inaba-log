@@ -315,3 +315,24 @@ Implementation note: this follow-up adds source-route examples, not guaranteed a
 - [ ] Verify daytime/nighttime restrictions, weather, fixed events, rank/job prerequisites, invitations and dungeon-clear conditions.
 - [ ] Reconcile optional hangouts, phone invitations and special day-off interactions without treating route examples as guaranteed appearances.
 - [ ] Keep conflicting references visible in SOURCES.md; do not claim full in-game verification.
+
+
+## 2026-11-29 — Project-wide spoiler protection and June/July daily availability
+
+- [x] Add a central rendered-output identity mask across the primary application routes while keeping Arcana categories visible.
+- [x] Add explicit identity confirmation in My Save using the existing optional reveal object; preserve the existing save key, top-level schema, and backup format.
+- [x] Gate boss and later-area guidance behind explicit reached flags; hide unseen enemy details and prevent hidden affinities from leaking through filters.
+- [x] Add external-guide confirmation to the legacy lite page and keep identity-bearing source destinations disabled until confirmation.
+- [x] Remove unconfirmed identities and personal progress from public documentation and named test fixtures; add a documentation spoiler regression assertion.
+- [x] Expand rendered-screen regression coverage to all primary application sections and all Persona subviews.
+- [x] Populate 30 June and 31 July date-specific daytime/nighttime Arcana candidate lists from the Neoseeker daily walkthroughs.
+- [x] Add separate July 12–17 study-activity records and preserve existing phone invitations, optional outings, day-off invitations, and trigger notes.
+- [x] Update Plan, Calendar, and Social Links views to distinguish daily walkthrough candidates from weekly schedule estimates.
+- [x] Add Neoseeker and GameFAQs daily walkthrough provenance and document the apparent alignment/data anomaly in the community-maintained calendar matrix.
+- [x] Update live coverage counts, README, AI working handoff, SOURCES, and offline data references.
+- [x] Native GitHub Actions smoke suite: 244/244 checks passed on the latest verified run.
+- [ ] Continue date-by-date review of rank, job, weather, invitation, dungeon-clear, and fixed-event prerequisites; source lists remain conditional, not guaranteed.
+- [ ] Verify remaining optional hangout and invitation discrepancies in-game where possible.
+- [ ] Real iPhone, desktop browser, offline, and live GitHub Pages visual checks remain outstanding.
+
+Implementation note: this update adds date-specific guide-listed candidate arrays, not a guarantee of NPC appearance or rank-up. The daily candidate source is a human-authored walkthrough; the community calendar matrix has at least one apparent alignment/data anomaly and is not treated as definitive where it conflicts. The Social Link directory retains weekly estimates and special-access notes separately. The project remains static/public, so UI masking is not encryption. No save migration or new top-level save field was introduced.
