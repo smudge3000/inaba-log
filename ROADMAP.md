@@ -6,18 +6,17 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 
 This is the authoritative forward-looking priority order. Older roadmap sections below record historical plans and may describe an earlier sequence.
 
-1. **Merge and publish combined PR #28:** Daily-life Quick Reference plus Persona base-level 1–40 research. The PR has user authorization to merge after completion; GitHub Actions smoke tests pass 386/386. Verify GitHub Pages deployment after merge.
-2. **Fishing and bug-catching tracker:** now unblocked by completion of the Persona 1–40 data milestone; begin after PR #28 is published.
-3. **Gardening and harvest planner.**
-4. **Shopping and item guide:** stock, exchanges, item uses, buy/keep/sell guidance and quest/material cross-links.
-5. **Search improvements and connected trackers:** expand search across indexed daily-life and reference data; connect quest, inventory, book, fish and bug progress where safe and useful.
-6. **Remaining Persona compendium:** extend beyond base level 40 toward the long-term 205-Persona target, with the same provenance and spoiler standards.
-7. **Optional activities and collections:** scooter trips, movies, dolls, collectibles, books and other optional systems.
-8. **December–January datebook expansion:** do not begin without separate user authorization.
+1. **Fishing and bug-catching tracker:** now unblocked by the completed and published Persona 1–40 milestone.
+2. **Gardening and harvest planner.**
+3. **Shopping and item guide:** stock, exchanges, item uses, buy/keep/sell guidance and quest/material cross-links.
+4. **Search improvements and connected trackers:** expand search across indexed daily-life and reference data; connect quest, inventory, book, fish and bug progress where safe and useful.
+5. **Remaining Persona compendium:** extend beyond base level 40 toward the long-term 205-Persona target, with the same provenance and spoiler standards.
+6. **Optional activities and collections:** scooter trips, movies, dolls, collectibles, books and other optional systems.
+7. **December–January datebook expansion:** do not begin without separate user authorization.
 
 ### Persona 1–40 acceptance gate
 
-**Status: Complete on feature branch.**
+**Status: Complete and published on main.**
 
 The 1–40 milestone includes 90 full profiles, 598 natural skill progression rows, 183 skill definitions, all five stats and seven affinities, inheritance types/categories, acquisition and Shuffle Time availability, protagonist fusion-level gates, spoiler metadata and field-level provenance. The full normal two-Persona matrix contains 6,160 recipes across 88 normal-fusion results, plus two fixed special recipes and a 205-entry ingredient index. Triangle Spread remains deferred. Nine provisional inheritance records, four profile-level source disagreements, one skill-name terminology disagreement and one fusion recipe-count disagreement are documented rather than guessed.
 

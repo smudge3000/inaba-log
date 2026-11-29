@@ -36,7 +36,7 @@ The base-level 1–40 milestone is complete in the combined feature branch: **90
 
 Source disagreements are not hidden: 77 inheritance profiles are cross-checked, nine are provisional, four profile-level source disagreements are recorded, one skill-name terminology disagreement is documented, and one recipe-count disagreement is shown in the fusion UI. The remaining 115 Personas are ingredient summaries only; the all-205 full compendium is a later milestone. Triangle Spread remains deferred.
 
-All 90 profiles and all 205 ingredient identities remain behind encounter confirmation. The seven-day future-detail boundary is independent. The combined GitHub PR #28 also contains the Daily-life Quick Reference. Its 386/386 automated smoke checks pass; it is awaiting merge and GitHub Pages deployment. Fishing and bug-catching are now the next research priority after publication.
+All 90 profiles and all 205 ingredient identities remain behind encounter confirmation. The seven-day future-detail boundary is independent. The combined GitHub PR #28 also contains the Daily-life Quick Reference. It is merged into main as c7ecb57, the GitHub Pages deployment succeeded, and the main-branch automated smoke suite passed 386/386. Fishing and bug-catching are now the next research priority.
 
 ## Development
 
@@ -53,7 +53,7 @@ Changes should be made on feature branches and submitted as pull requests target
 
 ## Latest repository update (2026-11-29)
 
-Combined PR [#28](https://github.com/smudge3000/p0gger0n1/pull/28) contains the Daily-life Quick Reference and the completed Persona base-level 1–40 research milestone. The branch is v0.7.9 with service-worker cache `inaba-web-v079-persona-1-40-complete-1`. GitHub Actions smoke tests passed **386/386** on the current PR head. The PR is ready for the user-authorized merge; `main` and the live GitHub Pages site remain v0.7.7 until merge and successful deployment. No real-browser visual inspection is claimed.
+PR [#28](https://github.com/smudge3000/p0gger0n1/pull/28) merged into `main` as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`, publishing the Daily-life Quick Reference and the completed Persona base-level 1–40 research milestone. The app is v0.7.9 with service-worker cache `inaba-web-v079-persona-1-40-complete-1`. Main-branch GitHub Actions smoke tests passed **386/386** (run 46297192168), and the GitHub Pages build/deployment succeeded (run 46297192089). No real-browser visual inspection is claimed.
 
 ## June/July source research follow-up (2026-11-29)
 

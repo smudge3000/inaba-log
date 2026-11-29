@@ -987,20 +987,19 @@ This earlier handoff predates PR #28 and is retained as history. For the current
 4. Do not begin fishing/bug-catching tracker work until Persona 1–40 is fully researched, validated, integrated and documented. Do not begin December + January calendar research without explicit authorization.
 5. Latest confirmed in-game checkpoint remains **May 23, 2011**. Never infer later progress or expose unconfirmed identities.
 
-## 13. Current Persona research branch status (2026-11-29)
+## 13. Current Persona research and publication status (2026-11-29)
 
-- Working branch: feat/daily-life-quick-reference. Combined PR #28 includes the Daily-life Quick Reference and the completed Persona 1–40 milestone. It is open and unmerged; the user explicitly authorized merging once the milestone and tests were complete.
-- Main remains v0.7.7. Working branch app version is v0.7.9 with service-worker cache inaba-web-v079-persona-1-40-complete-1.
+- Feature merge: PR #28 (Daily-life Quick Reference + Persona 1–40) was squash-merged as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`. The current source of truth is `main`.
+- App version: v0.7.9. Service-worker cache: `inaba-web-v079-persona-1-40-complete-1`.
+- GitHub Pages deployment run 46297192089 completed successfully. Main-branch GitHub Actions smoke run 46297192168 passed **386/386**.
 - data/persona-index.js contains 90 full base-level 1–40 profiles and 598 natural skill progression rows. Each profile has five stats, seven affinities, inheritance type/categories, acquisition methods, Shuffle Time pools, protagonist-level gate, Social Link/story notes, editorial guidance, spoiler tier and field-level provenance.
 - data/persona-skills.js contains 183 distinct natural skill definitions with categories/elements, effects, targets, costs, skill-card notes and inheritance compatibility.
 - data/persona-fusion.js contains 6,160 normal two-Persona recipes across 88 normal-fusion results, two fixed special recipes, and a 205-entry ingredient catalog. Out-of-range ingredient records are summary-only. Triangle Spread is deferred.
 - Source review: 77 inheritance profiles cross-checked, nine provisional because of a missing Ailment row in the main P4G chart, and four source disagreements retained in profile data. One skill-name terminology disagreement and one fusion recipe-count disagreement are explicitly surfaced. The Megaten Fusion Tool 23×23 Golden fusion chart is excluded from recipe generation because it differs from ArcanaFuse's current 24×24 chart.
 - Acquisition coverage: 75 profiles have listed Shuffle Time pools, 88 are normal-fusion eligible, two are fixed special-fusion-only, and one is the starting Persona. Method counts overlap. All result fusion-level gates equal the Persona's base level.
 - Spoiler protection: all 90 full profiles and all 205 ingredient identities remain masked until explicit encounter confirmation. The count-only future reveal does not bypass identity confirmation. Source data remains public and is not encrypted.
-- The app displays complete profile details, natural skill progression/mechanics, inheritance notes, acquisition pools, source disagreements, normal recipes and fixed special recipes. The profile detail view and fusion finder remain encounter-gated.
-- GitHub Actions smoke suite passed **386/386** on the current PR head `aa128492072749206cebcc8186aefb59b3e56bcf` (runs 46296943911 and 46296946496). The service-worker cache includes all Persona data modules.
+- No local save key, schema, stable ID, JSON backup format, personal roster or playthrough progress changed.
 - No real-browser visual inspection was performed; automated tests use the mocked DOM. Do not claim mobile/desktop visual QA.
-- The user authorized merge of PR #28 once the Persona milestone was complete. The milestone is complete and the tests pass. Next steps: update PR body, mark PR ready, squash-merge, then verify GitHub Actions and GitHub Pages deployment. Do not claim the site is live until deployment succeeds.
-- After publication, fishing/bug-catching is unblocked and is the next project priority. Do not begin December/January datebook expansion without separate authorization.
+- Next project priority: fishing and bug-catching tracker. Do not begin December/January datebook expansion without separate authorization.
 - GitHub Pages only. No Netlify workflows, previews or deployments.
 

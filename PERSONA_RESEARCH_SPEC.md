@@ -194,8 +194,8 @@ The app retains its original curated Velvet Room recommendations and now include
 - data/persona-fusion.js contains 6,160 normal two-Persona recipes across 88 normal-fusion results, two fixed special recipes, and a 205-entry ingredient catalog. Out-of-range ingredient records are summary-only. Triangle Spread remains deferred.
 - Source status is explicit: 77 inheritance profiles cross-checked, nine provisional due to the missing Ailment row in the main P4G chart, and four source disagreements documented. One skill-name terminology disagreement and one fusion recipe-count disagreement are also recorded.
 - All 90 full profiles and all 205 ingredient identities remain hidden until explicit encounter confirmation. Count-only reveal does not bypass identity confirmation.
-- Combined PR #28 includes the Daily-life Quick Reference and Persona 1–40 work. It remains draft and unmerged; main remains v0.7.7. The working branch is v0.7.9 and GitHub Pages is the only deployment target.
-- The Persona 1–40 milestone is complete on the feature branch. GitHub Actions passed 386/386 checks on the current PR head, including data integrity, spoiler masking and offline asset checks. Known source disagreements and provisional records remain explicit in the dataset and SOURCES.md; they are not silently treated as verified.
+- Combined PR #28 was merged into main as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. Main is v0.7.9 and GitHub Pages deployment run 46297192089 succeeded.
+- The Persona 1–40 milestone is complete and published. Main-branch GitHub Actions passed 386/386 checks (run 46297192168), including data integrity, spoiler masking and offline asset checks. Known source disagreements and provisional records remain explicit in the dataset and SOURCES.md; they are not silently treated as verified.
 
 Do not overwrite the working curated recommendations or personal roster. Keep reference profiles, fusion ingredients and personal progress separate. Do not claim the all-205 compendium is complete.
  
