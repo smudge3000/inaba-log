@@ -417,9 +417,9 @@ check('Attributes hide unconfirmed character unlocks and distant future checkpoi
 a.confirmIdentityByName('Margaret');
 check('Attributes show a character-specific stat gate only after encounter confirmation',safe(a.attrs()).includes('Margaret: Knowledge 3'));
 a.state.done.spoilerThirdDungeonReached=false;a.go('Bosses');
-check('Bosses page renders without revealing later-area boss details before reaching the area',!safe(a.render()).includes('Later-area boss reference'));
+check('Bosses page renders without revealing later-area boss details before reaching the area',!output().includes('Later-area boss reference'));
 a.state.done.spoilerThirdDungeonReached=true;a.render();
-check('Later-area boss card remains generic after reaching the area',safe(a.render()).includes('Later-area boss reference')&&!safe(a.render()).includes('third boss name'));
+check('Later-area boss card remains generic after reaching the area',output().includes('Later-area boss reference')&&!output().includes('third boss name'));
 
 
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
