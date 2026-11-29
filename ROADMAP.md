@@ -44,7 +44,7 @@ Research audit findings now represented on the feature branch:
 - **Main smoke:** run 46297433734 passed 386/386 on the current main commit.
 - **GitHub Pages:** deployment run 46297433487 completed successfully on the current main commit.
 - **Hosting:** GitHub Pages only. No Netlify workflows, previews or deployments.
-- **Audit branch:** `research/persona-acquisition-prerequisite-audit`, proposing v0.8.0 and a cache-key update. PR #31 is open; it is not merged or live. Final GitHub Actions verification is pending.
+- **Audit branch:** `research/persona-acquisition-prerequisite-audit`, proposing v0.8.0 and cache `inaba-web-v080-persona-acquisition-audit-1`. PR #31 is open; PR-head smoke run 46301310656 passed 398/398 on `aa70570b4b5386927b410773c130feea8d8210a5`. It is not merged or live; no deployment has been made from the PR.
 - **Save safety:** no local-storage key, save schema, top-level save field, stable ID, JSON backup format or personal progress data is changed by this audit.
 - **Spoilers:** latest confirmed in-game date remains May 23, 2011. Never infer later progress or reveal an identity without explicit encounter confirmation. The seven-day future-detail boundary remains separate from encounter confirmation. Public source files are not encrypted.
 - **QA:** the automated suite uses a mocked DOM. A passing smoke suite does not establish real-browser visual inspection; do not claim independent mobile, desktop or offline visual QA.
@@ -629,7 +629,7 @@ The datebook now contains 192 dates from May 23 through November 30. October/Nov
 - [x] Update README.md and AI_WORKING_README.md in this same PR.
 - [x] Feature code/test head `658af112284cde7cb55885cb818e3e5459c4633a` passed **365/365** native Node smoke checks (run `46292262405`). Subsequent commits in this PR are documentation-only; verify the latest PR-head check before merge.
 - [ ] Review the final diff for spoiler leakage, accidental save changes and cache/version consistency.
-- [ ] Leave PR #28 open until the user explicitly authorizes merging. After an authorized merge, verify the main smoke run and GitHub Pages deployment before calling it live.
+- [x] PR #28 was squash-merged; main-branch smoke and GitHub Pages deployment were verified. This historical milestone is complete.
 
 Implementation notes and limits:
 - The Quick Reference is a navigation/consolidation layer over existing indexed facts, not a complete shopping or item database.
