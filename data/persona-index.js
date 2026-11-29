@@ -849,8 +849,8 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "fire",
-    "location": null,
-    "editorialNote": null,
+    "location": "Marukyu Striptease",
+    "editorialNote": "Fire specialist with Fire nullification; vulnerable to Ice.",
     "tier": "future",
     "provenance": {
       "roster": {
@@ -1291,8 +1291,8 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "elec",
-    "location": null,
-    "editorialNote": null,
+    "location": "Marukyu Striptease",
+    "editorialNote": "Magic-focused electric Persona. Nulls Electric but is weak to Ice.",
     "tier": "future",
     "provenance": {
       "roster": {
@@ -1381,8 +1381,8 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "ice",
-    "location": null,
-    "editorialNote": null,
+    "location": "Marukyu Striptease / Void Quest",
+    "editorialNote": "Magic/Luck-oriented and drains Ice; vulnerable to Fire and Dark.",
     "tier": "future",
     "provenance": {
       "roster": {
@@ -1729,8 +1729,8 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "ice",
-    "location": null,
-    "editorialNote": null,
+    "location": "Marukyu Striptease / Void Quest",
+    "editorialNote": "Magic-focused with Ice nullification; Fire weakness.",
     "tier": "future",
     "provenance": {
       "roster": {
@@ -1999,8 +1999,8 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "ice",
-    "location": null,
-    "editorialNote": null,
+    "location": "Marukyu Striptease",
+    "editorialNote": "Ice specialist with Ice drain; Fire weakness needs coverage.",
     "tier": "future",
     "provenance": {
       "roster": {
@@ -2453,8 +2453,8 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "elec",
-    "location": null,
-    "editorialNote": null,
+    "location": "Marukyu Striptease / Void Quest",
+    "editorialNote": "Magic/Agility profile; nulls Ice but is weak to Wind and Dark.",
     "tier": "future",
     "provenance": {
       "roster": {
@@ -2633,8 +2633,8 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "elec",
-    "location": null,
-    "editorialNote": null,
+    "location": "Marukyu Striptease",
+    "editorialNote": "Nulls Electric and is weak to Wind; check her actual skill progression before investing.",
     "tier": "future",
     "provenance": {
       "roster": {
@@ -3157,8 +3157,8 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "phys",
-    "location": null,
-    "editorialNote": null,
+    "location": "Marukyu Striptease",
+    "editorialNote": "Physical-resistant and nulls Light; weak to Wind.",
     "tier": "future",
     "provenance": {
       "roster": {
@@ -3517,8 +3517,8 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "light",
-    "location": null,
-    "editorialNote": null,
+    "location": "Marukyu Striptease / Void Quest",
+    "editorialNote": "Strong mixed offense but has two weaknesses; nulls Wind.",
     "tier": "future",
     "provenance": {
       "roster": {
@@ -3959,8 +3959,8 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "ailment",
-    "location": null,
-    "editorialNote": null,
+    "location": "Marukyu Striptease / Void Quest",
+    "editorialNote": "Magic-focused; resists Fire and Electric, nulls Dark.",
     "tier": "future",
     "provenance": {
       "roster": {
@@ -4479,8 +4479,8 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "phys",
-    "location": null,
-    "editorialNote": null,
+    "location": "Marukyu Striptease",
+    "editorialNote": "Physical-leaning build. Its Ice weakness is the main defensive concern.",
     "tier": "future",
     "provenance": {
       "roster": {
@@ -4569,8 +4569,8 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "wind",
-    "location": null,
-    "editorialNote": null,
+    "location": "Marukyu Striptease / Void Quest",
+    "editorialNote": "Balanced Magic/Luck; nulls Light and is weak to Wind.",
     "tier": "future",
     "provenance": {
       "roster": {
@@ -4659,8 +4659,8 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "phys",
-    "location": null,
-    "editorialNote": null,
+    "location": "Marukyu Striptease / Void Quest",
+    "editorialNote": "Durable physical specialist; resists Physical and nulls Fire.",
     "tier": "future",
     "provenance": {
       "roster": {
@@ -4835,8 +4835,8 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "ailment",
-    "location": null,
-    "editorialNote": null,
+    "location": "Marukyu Striptease",
+    "editorialNote": "Some indexes shorten the name to Ikusa; preserve the Golden compendium name.",
     "tier": "future",
     "provenance": {
       "roster": {
@@ -4925,8 +4925,8 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "fire",
-    "location": null,
-    "editorialNote": null,
+    "location": "Marukyu Striptease / Void Quest",
+    "editorialNote": "Fast magic profile with Fire and Dark nullification; multiple elemental/status vulnerabilities.",
     "tier": "future",
     "provenance": {
       "roster": {
@@ -5281,8 +5281,8 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "phys",
-    "location": null,
-    "editorialNote": null,
+    "location": "Marukyu Striptease",
+    "editorialNote": "Fast physical-leaning Persona; repels Dark and is weak to Fire.",
     "tier": "future",
     "provenance": {
       "roster": {
@@ -5719,8 +5719,8 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "recovery",
-    "location": null,
-    "editorialNote": null,
+    "location": "Marukyu Striptease",
+    "editorialNote": "Balanced support-leaning stat line; nulls Wind and is weak to Electric.",
     "tier": "future",
     "provenance": {
       "roster": {
@@ -6247,8 +6247,8 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "ailment",
-    "location": null,
-    "editorialNote": null,
+    "location": "Marukyu Striptease / Void Quest",
+    "editorialNote": "Nulls Fire and Dark; weak to Wind.",
     "tier": "future",
     "provenance": {
       "roster": {
@@ -6517,8 +6517,8 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "support",
-    "location": null,
-    "editorialNote": null,
+    "location": "Marukyu Striptease",
+    "editorialNote": "Magic-leaning profile; nulls Dark but has a Physical weakness.",
     "tier": "future",
     "provenance": {
       "roster": {
@@ -6787,8 +6787,8 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "ailment",
-    "location": null,
-    "editorialNote": null,
+    "location": "Marukyu Striptease / Void Quest",
+    "editorialNote": "Strength-focused; repels Electric but is weak to Ice.",
     "tier": "future",
     "provenance": {
       "roster": {
