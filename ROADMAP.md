@@ -241,3 +241,16 @@ Implementation note: the May 23–31 activity index is now a functioning first d
 - [ ] Run the Node smoke suite locally and verify the updated calendar on a real iPhone, desktop and offline
 
 Implementation note: this update improves provenance and makes uncertainty visible. It does not claim that the May date-specific Social Link matrix is fully reconciled. No save migration or story content was added; the existing seven-day spoiler gate remains unchanged.
+
+
+## 2026-11-29 — May day/night schedule reconciliation (v0.6.7)
+- [x] Reconcile May 23–31 candidate lists against the Golden calendar, Zoel walkthrough and TenSquare3 social-activities breakdown
+- [x] Separate optional evening hangouts from regular Social Link availability in the daybook UI
+- [x] Remove duplicated / weakly supported day-night placements and clarify rank-dependent timing
+- [x] Preserve the May 24 Sun-club schedule disagreement as a review candidate
+- [x] Keep the May 29 Daisuke-triggered Strength event distinct from the separate rescue-gated special invite
+- [x] Update provenance, cache version and regression expectations
+- [ ] Verify remaining schedule discrepancies in-game, especially conditional / rank-dependent appearances
+- [ ] Run the Node smoke suite locally and verify on a real iPhone, desktop and offline
+
+Implementation note: the schedule is now source-supported, not fully cross-checked. Sources disagree on some daily appearances and invitation wording. No save migration or future story content was added; the seven-day spoiler boundary remains unchanged.
