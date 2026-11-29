@@ -121,10 +121,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -416,10 +417,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -746,10 +748,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -1060,10 +1063,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -1388,10 +1392,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -1707,10 +1712,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "specialIngredients": [
@@ -2043,10 +2049,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -2337,10 +2344,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -2650,10 +2658,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -2968,10 +2977,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -3281,10 +3291,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -3588,10 +3599,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -3760,14 +3772,6 @@ const personaIndexData = [
       "gamefaqs-p4g-dungeons",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "sourceConflicts": [
-      {
-        "field": "normalFusionRecipeCount",
-        "primary": "241 recipes in VelvetCalc / formula-derived ArcanaFuse matrix",
-        "alternate": "240 recipes in the MTW calculator",
-        "status": "documented_disagreement"
-      }
-    ],
     "disagreements": [
       {
         "field": "normalFusionRecipeCount",
@@ -3917,10 +3921,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -4227,10 +4232,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -4546,10 +4552,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -4864,25 +4871,13 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
-    "sourceConflicts": [
-      {
-        "field": "learnset.level32",
-        "primary": "Confuse Boost",
-        "alternate": "Panic Boost",
-        "sources": [
-          "megatenwiki-p4g-ganga",
-          "megatenwiki-p4g-confuse-boost",
-          "arcanafuse-ganga-profile"
-        ],
-        "status": "nomenclature_disagreement"
-      }
-    ],
     "inheritanceMatrix": {
       "nonzeroCategories": [
         "Physical",
@@ -5049,7 +5044,13 @@ const personaIndexData = [
       "gamefaqs-p4g-dungeons",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "disagreements": [],
+    "disagreements": [
+      {
+        "field": "learnset.level32",
+        "status": "nomenclature_disagreement",
+        "note": "Confuse Boost is used in the current P4G English profile; Panic Boost is an alternate source label. Verify in-game if exact wording matters."
+      }
+    ],
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
@@ -5191,10 +5192,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -5494,10 +5496,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -5806,10 +5809,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -6121,10 +6125,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -6425,10 +6430,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -6734,10 +6740,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -7053,10 +7060,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -7378,10 +7386,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -7703,10 +7712,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -8030,10 +8040,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -8348,10 +8359,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -8662,10 +8674,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -8982,10 +8995,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -9298,10 +9312,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -9605,10 +9620,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -9904,10 +9920,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -10207,10 +10224,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -10523,10 +10541,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -10828,10 +10847,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -11128,10 +11148,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -11426,10 +11447,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -11733,10 +11755,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -12050,10 +12073,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -12370,10 +12394,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -12696,10 +12721,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -13013,10 +13039,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -13323,10 +13350,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -13631,10 +13659,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -13947,10 +13976,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -14272,10 +14302,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -14574,10 +14605,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -14870,10 +14902,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -15172,10 +15205,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -15480,10 +15514,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -15791,10 +15826,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -16105,10 +16141,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -16425,10 +16462,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -16741,10 +16779,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -17046,10 +17085,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -17075,9 +17115,10 @@ const personaIndexData = [
         "ibunroku-p4g-inheritance"
       ]
     },
-    "canonicalName": "Ikusa",
+    "canonicalName": "Yomotsu-Ikusa",
     "aliases": [
-      "Yomotsu-Ikusa"
+      "Yomotsu-Ikusa",
+      "Ikusa"
     ],
     "baseStats": {
       "Strength": 17,
@@ -17370,10 +17411,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -17681,10 +17723,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -17998,10 +18041,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -18324,10 +18368,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -18658,10 +18703,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -18972,10 +19018,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -19281,10 +19328,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -19575,10 +19623,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -19886,10 +19935,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -20204,10 +20254,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -20521,10 +20572,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -20834,10 +20886,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -21145,10 +21198,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -21447,10 +21501,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -21759,10 +21814,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -22080,10 +22136,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -22403,10 +22460,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -22722,10 +22780,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -23034,10 +23093,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -23368,10 +23428,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "specialIngredients": [
@@ -23722,10 +23783,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -23751,9 +23813,10 @@ const personaIndexData = [
         "ibunroku-p4g-inheritance"
       ]
     },
-    "canonicalName": "Andra",
+    "canonicalName": "Andras",
     "aliases": [
-      "Andras"
+      "Andras",
+      "Andra"
     ],
     "baseStats": {
       "Strength": 14,
@@ -24049,10 +24112,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -24374,10 +24438,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -24403,10 +24468,11 @@ const personaIndexData = [
         "ibunroku-p4g-inheritance"
       ]
     },
-    "canonicalName": "Yamatano-Orochi",
+    "canonicalName": "Yamata-no-Orochi",
     "aliases": [
       "Yamata no Orochi",
-      "Yamata-no-Orochi"
+      "Yamata-no-Orochi",
+      "Yamatano-Orochi"
     ],
     "baseStats": {
       "Strength": 29,
@@ -24696,10 +24762,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -25016,10 +25083,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -25332,10 +25400,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -25650,10 +25719,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -25986,10 +26056,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -26305,10 +26376,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -26622,10 +26694,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -26927,10 +27000,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -27235,10 +27309,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -27534,10 +27609,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -27830,10 +27906,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
@@ -28134,10 +28211,11 @@ const personaIndexData = [
         "lastChecked": "2026-11-29"
       },
       "availability": {
-        "sources": [
+        "sourceIds": [
           "megatenwiki-p4g-persona-list"
         ],
-        "verification": "single_source"
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29"
       }
     },
     "inheritanceMatrix": {
