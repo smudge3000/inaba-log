@@ -700,17 +700,16 @@ const quests=[
   "Talk to both twins to relay messages",
   "3 Super Sonic",
   [
-   52,
-   43
+   52
   ],
   [],
-  "2011-11-16",
-  ""
+  "",
+  "Quest 53 is listed with Quest 52 as its prerequisite; RPG Site and GameFAQs Activities do not list a November 17 cutoff. The tracker does not add an extra Quest 43 requirement."
  ],
  [
   54,
   "Find My Pet",
-  "2011-11-07",
+  "2011-11-01",
   "Okina · worried woman",
   "Approach unfamiliar dog over 3 days; give Steak Skewer",
   "Haikara Shirt",
@@ -719,7 +718,7 @@ const quests=[
    "Okina"
   ],
   "",
-  ""
+  "Zoel, the Golden calendar and RPG Site list November 1; Neoseeker lists November 3. November 1 is the stronger earliest-date cross-check."
  ],
  [
   55,
@@ -728,12 +727,10 @@ const quests=[
   "School 3F · Funky Student",
   "Quiz options 2, 3, 3, 2",
   "Chewing Soul",
-  [
-   42
-  ],
+  [],
   [],
   "",
-  ""
+  "Prerequisite disagreement: Zoel lists Quest 42; RPG Site and other quest references list Quest 47. No hard gate is enforced; follow the in-game request."
  ],
  [
   56,
@@ -742,12 +739,10 @@ const quests=[
   "Class 2-2 · boy",
   "Animal Guide: Prime Magus, dungeon 6, 1–2F",
   "Mokoi Doll",
-  [
-   2
-  ],
+  [],
   [],
   "",
-  ""
+  "Prerequisite disagreement: Zoel and one quest guide list Quest 2; RPG Site lists Quest 1. No hard gate is enforced; follow the in-game request."
  ],
  [
   57,
@@ -755,7 +750,7 @@ const quests=[
   "2011-11-22",
   "Practice building 2F · student",
   "Classy Lumber: Angry Table, dungeon 6, 5–6F",
-  "3 Assault Signal",
+  "3 Fire Signal",
   [
    46
   ],
@@ -770,12 +765,10 @@ const quests=[
   "Practice building 1F · boy",
   "Old Ore: Revelation Pesce, dungeon 6, 6–7F",
   "Spirit Radio",
-  [
-   33
-  ],
+  [],
   [],
   "",
-  ""
+  "Prerequisite disagreement: RPG Site and other quest references list Quest 33; Zoel lists Quest 19. No hard gate is enforced; follow the in-game request."
  ],
  [
   59,
