@@ -22,7 +22,7 @@ Do not mark Persona 1–40 complete based on a name/level list alone. Completion
 ### Current project state
 
 - Detailed datebook: May 23–November 30, 2011 (192 dates). October/November source-reviewed, not in-game-confirmed.
-- Current app baseline in PR #26: v0.7.7; PR #26 remains the active October/November release candidate until merged.
+- Current app baseline on `main`: v0.7.7. PR #26 was merged as `8c3b630f7f7178dcace2d175a479175b1dd47f46`; GitHub Pages deployment run 46290962813 completed successfully. Live visual inspection was not performed in this session.
 - Persona research spec and priority are being revised to 1–40; actual 1–40 data research has not yet begun as part of this update.
 - The latest explicitly confirmed playthrough checkpoint remains May 23, 2011. Never infer later progress or ask the user to inspect future calendar details.
 
@@ -582,3 +582,13 @@ The datebook now contains 192 dates from May 23 through November 30. October/Nov
 - [x] GitHub Actions run 46288477317 passed **350/350 smoke tests** on code/test head 443b2ec393af29fded3845215843018460b51ab3. The later 39aeef3 handoff-note commit changed documentation only.
 - [x] PR #26 updated with the full October/November scope and remains open/unmerged pending explicit approval.
 - [ ] GitHub Pages deployment verification, only after an authorized merge.
+
+
+## PR #26 publication record (2026-11-29)
+
+- [x] PR #26 merged into `main` as `8c3b630f7f7178dcace2d175a479175b1dd47f46`.
+- [x] Updated branch smoke suite passed 350/350 checks (run 46290883763).
+- [x] Post-merge main smoke suite passed (run 46290963470).
+- [x] GitHub Pages build and deploy jobs completed successfully (run 46290962813).
+- [ ] Independent live-site visual inspection was not available during this session; do not claim a real browser/device check.
+- App version remains v0.7.7; service-worker cache remains `inaba-web-v077-october-november-daybooks-1` because this release's Persona-priority work was documentation-only.
