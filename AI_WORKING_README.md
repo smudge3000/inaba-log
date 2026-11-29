@@ -1024,7 +1024,9 @@ This section supersedes older release, priority, Persona-coverage and next-task 
 
 - Branch: audit/persona-acquisition-spoiler-guard-2026-11-29, created from the verified latest main.
 - Candidate app/cache version: v0.8.0 / inaba-web-v080-persona-acquisition-spoiler-guard-1.
-- PR has not yet been opened at the time of this handoff update. Open a PR targeting main after the final code/docs/test review. Leave it open; do not merge without explicit user authorization.
+- PR #33 is open targeting main. Latest branch head at this handoff update: 990845271cd5ffad2b6afa67bf53ab86e763867c. Latest PR smoke run 46303619304 failed 403/420 after the smoke summary was corrected to count the new strict spoiler tests. Do not merge until every failure is reviewed and resolved without weakening spoiler protection.
+- PRs #31 and #32 are also open and overlap the acquisition/prerequisite research. PR #32 head 651220935324114aef42b65c164e4591538bd5b8 passed 393/393 in run 46301947561; its acquisition classification differs from PR #33. Reconcile the evidence and retain uncertainty rather than silently choosing a convenient classification.
+- The PR #33 branch has received syntax, schedule-fallback and smoke-harness fixes; latest tests still fail. The PR remains open and is not live. Do not merge without explicit user authorization.
 - The candidate strengthens spoiler protection from name masking to screen-level filtering of associated details across Plan, Social Links, Calendar, Quests, Search, Persona views, Combat, Tier Lists, strategist and reminders.
 - The candidate adds explicit acquisition/prerequisite status fields to the 90 Persona profiles and documents the 13 unresolved Shuffle Time source disagreements.
 - The live v0.7.9 still has the older name-only display guard. Do not say the stronger screen-level filtering is live until the candidate is merged and deployment-verified.
