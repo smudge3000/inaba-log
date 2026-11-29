@@ -32,15 +32,17 @@ The app masks unconfirmed character and story-related identities across rendered
 
 ## Persona research progress (2026-11-29)
 
-The base-level 1–40 milestone is complete in the combined feature branch: **90 full Persona profiles**, **598 natural skill progression rows**, **183 skill definitions**, **6,160 normal two-Persona recipes**, **two fixed special recipes**, and a **205-entry ingredient index**. All in-range profiles include five stats, seven affinities, inheritance categories, acquisition methods, Shuffle Time pools, protagonist-level gates, source provenance and spoiler metadata.
+The v0.7.9 release integrates the first full base-level 1–40 dataset: **90 Persona profiles**, **598 natural skill progression rows**, **183 skill definitions**, **6,160 normal two-Persona recipes**, **two fixed special recipes**, and a **205-entry ingredient index**. The profiles include five stats, seven affinities, inheritance categories, acquisition methods, Shuffle Time candidates, protagonist fusion-level gates, source provenance and spoiler metadata.
 
-Source disagreements are not hidden: 77 inheritance profiles are cross-checked, nine are provisional, four profile-level source disagreements are recorded, one skill-name terminology disagreement is documented, and one recipe-count disagreement is shown in the fusion UI. The remaining 115 Personas are ingredient summaries only; the all-205 full compendium is a later milestone. Triangle Spread remains deferred.
+The Persona 1–40 dataset is integrated, but its acceptance gate is **still under focused acquisition/prerequisite audit**. The audit has classified 74 Shuffle Time pools as cross-checked, retained one source disagreement, and identified 15 no-pool records whose starting/fusion-only routes are expected. The two fixed special recipes also require explicit spread-unlock metadata. Null Social Link requirements and empty story/unlock arrays must not be treated as proof that no gate exists; the audit records explicit review statuses and source provenance.
 
-All 90 profiles and all 205 ingredient identities remain behind encounter confirmation. The seven-day future-detail boundary is independent. The combined GitHub PR #28 also contains the Daily-life Quick Reference. It is merged into main as c7ecb57, the GitHub Pages deployment succeeded, and the main-branch automated smoke suite passed 386/386. Fishing and bug-catching are now the next research priority.
+Other unresolved research remains visible: 77 inheritance profiles are cross-checked, nine are provisional, four profile-level source disagreements are recorded, one skill-name terminology disagreement is documented, and one recipe-count disagreement is shown in the fusion UI. Skill-card locations and recipe-specific inherited-skill chains are not indexed yet; they remain deferred. The remaining 115 Personas are ingredient summaries only; the all-205 full compendium is a later milestone. Triangle Spread remains deferred.
+
+All 90 profiles and all 205 ingredient identities remain behind encounter confirmation. The seven-day future-detail boundary is independent. PR #28 also contains the Daily-life Quick Reference and is merged into main as c7ecb57. Main remains v0.7.9 with a successful GitHub Pages deployment and a 386/386 main-branch smoke suite. The next feature priority is to finish and validate the Persona acquisition/prerequisite audit; fishing and bug-catching follow only after that acceptance gate is satisfied.
 
 ## Development
 
-- Production hosting: GitHub Pages from main. GitHub Actions runs regression tests. No Netlify workflow, preview or deployment is part of this project.
+- Production hosting: GitHub Pages from main. GitHub Actions runs regression tests. The user deleted the Inaba Log Netlify project; do not use, recreate or depend on Netlify previews, deployments or workflows.
 - App code and UI: index.html.
 - Data: data/; offline cache: sw.js.
 - Development status: ROADMAP.md.
@@ -51,9 +53,11 @@ All 90 profiles and all 205 ingredient identities remain behind encounter confir
 Changes should be made on feature branches and submitted as pull requests targeting main. Preserve the existing local save key and JSON backup format. After every GitHub update, the assistant must provide a fresh, copy-ready continuation prompt for the next chat; this requirement is recorded in AI_WORKING_README.md.
 
 
-## Latest repository update (2026-11-29)
+## Latest published release (2026-11-29)
 
-PR [#28](https://github.com/smudge3000/p0gger0n1/pull/28) merged into `main` as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`, publishing the Daily-life Quick Reference and the completed Persona base-level 1–40 research milestone. The app is v0.7.9 with service-worker cache `inaba-web-v079-persona-1-40-complete-1`. Main-branch GitHub Actions smoke tests passed **386/386** (run 46297192168), and the GitHub Pages build/deployment succeeded (run 46297192089). No real-browser visual inspection is claimed.
+PR [#28](https://github.com/smudge3000/p0gger0n1/pull/28) merged into `main` as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`, publishing the Daily-life Quick Reference and the integrated Persona base-level 1–40 dataset. The Persona acquisition/prerequisite acceptance audit remains open; the integration should not be described as fully researched until that audit is complete. The published app is v0.7.9 with service-worker cache `inaba-web-v079-persona-1-40-complete-1`. Main-branch GitHub Actions smoke tests passed **386/386** (run 46297433734), and the GitHub Pages build/deployment succeeded (run 46297433487). No real-browser visual inspection is claimed.
+
+The current feature branch proposes v0.8.0 with explicit Persona acquisition/prerequisite statuses, special-fusion spread requirements, visible source disagreements and new regression tests. It is not merged or live. Keep main at v0.7.9 until the user authorizes the PR merge and GitHub Pages deployment is verified.
 
 ## June/July source research follow-up (2026-11-29)
 
