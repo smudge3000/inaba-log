@@ -1013,7 +1013,7 @@ This section supersedes the historical pre-merge status snapshots in sections 12
 ### Published repository state
 
 - PR [#28 — Add Quick Reference and complete Persona 1–40 research](https://github.com/smudge3000/p0gger0n1/pull/28) is **merged and closed**.
-- Merge commit and current `main` HEAD: `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`.
+- PR #28 squash-merge commit: `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`. The current `main` branch includes this published v0.7.9 release.
 - Published app version: **v0.7.9**.
 - Service-worker cache: `inaba-web-v079-persona-1-40-complete-1`.
 - GitHub Actions main smoke run [46297192168](https://github.com/smudge3000/p0gger0n1/actions/runs/46297192168): **386/386 passed**.
