@@ -4,8 +4,8 @@
 
 - Published `main`: v0.7.9 at `3739880e9645c2cbcaec81e757d013f4bbcf3143`.
 - Existing feature branch: `audit/persona-acquisition-spoiler-guard-2026-11-29`.
-- Latest verified branch/PR #33 HEAD: `69dfbbc46f7298d164fe0ee4aa04594ace238fd1`. PR #33 remains OPEN and UNMERGED. PRs #31 and #32 also remain open and unmerged.
-- Latest GitHub Actions run: [46324443661](https://github.com/smudge3000/p0gger0n1/actions/runs/46324443661), **476/476 passed**, zero failures, on the exact HEAD above.
+- Latest verified candidate checkpoint: `9dfe5985b1e9b1ed4974e0f848638b83278df4f6`; this exact HEAD passed Actions run `46324645565` with 476/476 and zero failures. PR #33 remains OPEN and UNMERGED. Recheck the live branch HEAD before any further work. PRs #31 and #32 also remain open and unmerged.
+- Latest GitHub Actions run: [46324645565](https://github.com/smudge3000/p0gger0n1/actions/runs/46324645565), **476/476 passed**, zero failures, on candidate checkpoint `9dfe5985b1e9b1ed4974e0f848638b83278df4f6`.
 - Candidate app version/cache: v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`. It is NOT live. No merge or deployment without explicit user authorization. GitHub Pages only; never use Netlify.
 - The Daily Plan has been redesigned as a date-first daybook using existing May–November records: date/weather overview, afternoon/evening candidate panels, editable saved plans, dated events, study/invitation opportunities, answers, books, accepted quest deadlines, missables, fusion forecasts and source-confidence notes where indexed. Missing data is labelled rather than guessed.
 - Existing `state.slots[date].Afternoon/Evening` plan fields, local-storage key `inaba-log-v01`, save schema, stable IDs and JSON backup compatibility are unchanged. No save migration or new progress field was added.
@@ -1070,8 +1070,8 @@ This section supersedes older release, priority, Persona-coverage and next-task 
 ### Current candidate branch
 
 - Branch: `audit/persona-acquisition-spoiler-guard-2026-11-29`, targeting `main`.
-- Latest branch/PR #33 HEAD: `69dfbbc46f7298d164fe0ee4aa04594ace238fd1`.
-- Latest successful GitHub Actions run: [46324443661](https://github.com/smudge3000/p0gger0n1/actions/runs/46324443661), **476/476** with zero failures on that exact HEAD.
+- Latest verified candidate checkpoint: `9dfe5985b1e9b1ed4974e0f848638b83278df4f6`.
+- Latest successful GitHub Actions run: [46324645565](https://github.com/smudge3000/p0gger0n1/actions/runs/46324645565), **476/476** with zero failures on candidate checkpoint `9dfe5985b1e9b1ed4974e0f848638b83278df4f6`.
 - Candidate app/cache version: v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`.
 - PR #33 remains open and unmerged. PRs #31 and #32 remain open and unmerged research proposals.
 - The candidate is not live. Do not merge or deploy without explicit user authorization.
