@@ -19,18 +19,11 @@ Inaba Log's Persona area has two connected purposes:
 
 The catalogue is comprehensive; the first progression release is deliberately narrower. The daily-life guide begins on May 23. Do not add a retrospective May 1–22 daily walkthrough.
 
-## 2. Confirmed playthrough context
+## 2. Player-specific progress and privacy
 
-Use these details to shape recommendations and examples, not as hard-coded public visitor save data:
+Do not store the user's current date, player level, difficulty, party composition, rescue status, inventory, roster, or encountered identities in this committed research specification. Personal progress belongs in the user's local save and should be consulted only when the user explicitly provides or tracks it. Do not infer a player's current state from the default reference date, expected route, level recommendations, or public walkthroughs.
 
-- In-game date: May 23, 2011.
-- Protagonist level: 27.
-- Difficulty: Normal.
-- Kanji has not yet been rescued.
-- Usual party: Yu, Yosuke, Chie and Yukiko.
-- Known Personas from the user's recollection: King Frost and Sarasvati. This is not a complete inventory or compendium export.
-
-The user does not currently have their Flip 2 available. Do not block general research on a save-file export. Personalized owned-only fusion paths must wait until the actual roster/compendium is available.
+Owned-only fusion and availability recommendations require the actual local roster/compendium and explicitly tracked progress. Until that information is available, present general research separately from personal eligibility and do not invent owned entries.
 
 ## 3. Scope boundaries
 
@@ -138,7 +131,7 @@ Recommendations are editorial assessments, not official game rankings. Use five 
 
 Possible editorial roles: generalist, specialist, defensive, support, fusion material and situational.
 
-Optimize for a balanced, practical roster on Normal difficulty. Consider the known usual party (Yu, Yosuke, Chie, Yukiko) so recommendations complement rather than duplicate party coverage. Do not assume an exact skill build or inventory. Explain why a Persona is worth keeping, upgrading, fusing or using situationally. Never recommend a replacement based on level alone.
+Optimize for a balanced, practical roster and explain complementary roles without assuming a particular party composition, skill build, inventory, or player progress. Explain why a Persona is worth keeping, upgrading, fusing or using situationally. Never recommend a replacement based on level alone.
 
 ## 8. Initial research slice: base levels 22–30
 
@@ -152,7 +145,7 @@ The first populated research batch should contain:
 
 Base level is not the same as the trained level of an owned Persona. Fusion calculations use base levels. Keep this distinction visible in the UI and documentation.
 
-The initial recommendations should address the player's May 23 position (level 27, Normal, Kanji not rescued) but must distinguish currently obtainable options from later options.
+Initial recommendations must distinguish generally obtainable options from player-specific eligibility. Never infer current availability from a date, level, or expected story route; use only explicitly tracked progress.
 
 ## 9. Data architecture proposal
 

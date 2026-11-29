@@ -1,0 +1,86 @@
+// INABA LOG — June 2011 day/night calendar index for Persona 4 Golden.
+// Date-specific events are original summaries. Day/night candidates are walkthrough-listed Arcana opportunities, not guaranteed appearances.
+// Story-sensitive detail remains behind the app's existing seven-day spoiler boundary.
+const juneCalendarSources={goldenCalendar:"megaten-golden-calendar",samuraiJune:"samurai-gamers-june",socialActivities:"tensquare3-social-activities",neoseekerJune:"neoseeker-june-daily-meetings",gamefaqs:"zoel-gamefaqs-daily-guide",questReference:"existing-quest-journal"};
+const juneWeatherTriplets={"2011-06-01":["Cloudy","Cloudy","Cloudy"],"2011-06-02":["Cloudy","Rain","Rain"],"2011-06-03":["Rain","Rain","Rain"],"2011-06-04":["Rain","Rain","Rain"],"2011-06-05":["Clear","Clear","Clear"],"2011-06-06":["Clear","Clear","Clear"],"2011-06-07":["Cloudy","Cloudy","Cloudy"],"2011-06-08":["Rain","Rain","Cloudy"],"2011-06-09":["Cloudy","Clear","Cloudy"],"2011-06-10":["Cloudy","Rain","Cloudy"],"2011-06-11":["Rain","Cloudy","Cloudy"],"2011-06-12":["Cloudy","Cloudy","Cloudy"],"2011-06-13":["Cloudy","Cloudy","Cloudy"],"2011-06-14":["Rain","Rain","Cloudy"],"2011-06-15":["Cloudy","Clear","Clear"],"2011-06-16":["Clear","Cloudy","Cloudy"],"2011-06-17":["Cloudy","Cloudy","Cloudy"],"2011-06-18":["Cloudy","Clear","Clear"],"2011-06-19":["Cloudy","Cloudy","Cloudy"],"2011-06-20":["Cloudy","Cloudy","Cloudy"],"2011-06-21":["Rain","Rain","Rain"],"2011-06-22":["Rain","Cloudy","Rain"],"2011-06-23":["Rain","Cloudy","Rain"],"2011-06-24":["Clear","Clear","Clear"],"2011-06-25":["Rain","Rain/Thunder","Rain/Thunder"],"2011-06-26":["Clear","Cloudy","Cloudy"],"2011-06-27":["Clear","Clear","Clear"],"2011-06-28":["Rain","Cloudy","Cloudy"],"2011-06-29":["Clear","Cloudy","Cloudy"],"2011-06-30":["Cloudy","Cloudy","Cloudy"]};
+const juneSlotCodes=[["F","F"],["F","F"],["F","F"],["F","H"],["F","F"],["R","F"],["R","F"],["F","R"],["F","F"],["F","F"],["F","F"],["F","F"],["F","F"],["F","R"],["R","F"],["R","F"],["R","R"],["R","H"],["F","R"],["F","F"],["F","H"],["R","R"],["R","H"],["F","F"],["F","F"],["F","F"],["F","F"],["F","F"],["F","F"],["F","F"]];
+const juneEventNotes={1:"Optional evening shopping opportunity; availability depends on clearing the current dungeon.",2:"Rainy-day schedule. Check the daily quest board and the listed fusion forecast.",3:"Quest chain becomes available. Rain affects ordinary outdoor Social Link activity.",4:"Deadline day. The evening is home-only; complete the current dungeon before the deadline.",5:"Sunday: new daytime route, several quests, TV shopping and store restock.",6:"No ordinary afternoon free time. Evening remains available.",7:"Fixed daytime event; ordinary afternoon time is unavailable.",8:"Optional dungeon encounter becomes available. Check quest updates and the classroom answer.",9:"Scooter and bug-catching activities unlock. A new daytime Social Link route and related quests become available.",10:"Shop restock and evening opportunities. Check rank and job prerequisites.",11:"New quests and bookstore restock. Some daytime and evening candidates depend on school and job state.",12:"Phone invitation may arrive. Boxed-lunch cooking opportunity and Sunday TV shopping.",13:"Summer clothing becomes available. Classroom answer and fridge interaction.",14:"Quest update; evening free time is restricted.",15:"Classroom answer and fixed daytime restrictions. Evening candidates remain conditional.",16:"Fixed school event; no ordinary afternoon free time.",17:"School event restricts ordinary free time. A Courage-gated interaction is listed in the source.",18:"School event continues; evening is home-only.",19:"Sunday TV shopping and store restock; evening is restricted.",20:"A new daytime route becomes available. Classroom answer and fridge interaction.",21:"Investigation period begins; evening is home-only.",22:"Investigation restrictions continue; no ordinary daytime or nighttime free time.",23:"Investigation restrictions continue; evening is home-only.",24:"A new story-related route becomes available. Information-gathering activities can begin; details remain spoiler-gated.",25:"A new dungeon becomes accessible. The detailed three-slot forecast agrees across the Golden calendar and June walkthrough; the legacy two-slot storm labels match the afternoon and evening.",26:"Sunday TV shopping and regular activities resume.",27:"Classroom answer and fridge interaction. Several daytime opportunities depend on prerequisites.",28:"Bookstore restock and fishing-related book opportunity.",29:"Boxed-lunch cooking opportunity; use the in-game prompt for the correct preparation step.",30:"Classroom answer and quest update. Check the fusion forecast."};
+function juneSlotLabel(code){return code==="F"?"Available":code==="R"?"Unavailable":code==="H"?"Home only":"Conditional";}
+const juneCalendarVerification={weather:"cross-checked; legacy two-slot storm labels match the detailed afternoon/evening storm",dailyEvents:"cross-checked",socialLinks:"source-supported",sources:["goldenCalendar","samuraiJune","socialActivities","neoseekerJune","gamefaqs"],note:"Date-specific daytime and nighttime candidate lists are mapped from the Neoseeker daily walkthrough and cross-checked against GameFAQs. The community calendar matrix has an unresolved alignment/data anomaly. Candidates remain conditional; exact NPC appearances, rank windows and in-game exceptions are not verified."};
+const juneCalendarData={};
+for(let day=1;day<=30;day++){const d="2011-06-"+String(day).padStart(2,"0"),row=cal[d]||[],slots=juneSlotCodes[day-1],summary=juneEventNotes[day]||"",weekday=new Date(d+"T12:00:00Z").toLocaleDateString("en-US",{weekday:"long",timeZone:"UTC"});juneCalendarData[d]={weekday,weather:juneWeatherTriplets[d],freeTime:{day:juneSlotLabel(slots[0]),night:juneSlotLabel(slots[1])},dayLinks:[],nightLinks:[],eveningHangouts:[],interactions:summary?[[juneEventNotes[day]?"Date-specific opportunities":"Daily notes","Calendar",/may |optional|depends|conditional|if /i.test(summary)?"Conditional":"Indexed",summary]]:[],priorities:[juneEventNotes[day]||"Check the daily schedule and current prerequisites."],verification:juneCalendarVerification};}
+function juneDay(d){const x=juneCalendarData[d];if(!x)return null;const wc={Clear:"S",Cloudy:"C",Rain:"R",Thunder:"T","Rain/Thunder":"T"},sc={Available:"F",Unavailable:"R","Home only":"H",Conditional:"C"};return [wc[x.weather[1]]||"C",wc[x.weather[2]]||"C",sc[x.freeTime.day]||"R",sc[x.freeTime.night]||"R",x.interactions[0]?.[3]||""];}
+
+const juneFusionForecasts={
+2:"Use a Persona from the Magician Arcana: a recovery skill is added and stats increase.",
+3:"A specific fusion material adds Null Poison.",
+4:"No special material required: stats increase.",
+7:"Use a Persona from the Hanged Man Arcana as a material: an Ice skill is added and stats increase.",
+9:"Use Moon and Devil Arcana Personas as materials: Wind Boost is added.",
+10:"No special material required: stats increase.",
+12:"A specific fusion adds Null Ice.",
+13:"Use the listed pair of Persona materials: Resist Ice is added and stats increase.",
+14:"No special material required: stats increase.",
+21:"No special material required: Social Link EXP bonus, stat increases and a recovery skill.",
+24:"Skill change forecast.",
+27:"Fuse a Persona from the Jester Arcana: stats increase and Social Link EXP bonus.",
+28:"Use the listed Persona as a material: a Wind skill is added.",
+30:"Use the listed pair of Persona materials: Bufula is added and stats increase."
+};
+for(const [day,forecast] of Object.entries(juneFusionForecasts))juneCalendarData["2011-06-"+String(day).padStart(2,"0")].fusionForecast=forecast;
+const juneMissables={"4":["Current dungeon deadline"],"8":["Optional dungeon encounter becomes available"],"12":["Conditional phone invitation"],"17":["Courage-gated one-time interaction"]};
+for(const [day,items] of Object.entries(juneMissables))juneCalendarData["2011-06-"+String(day).padStart(2,"0")].missables=items;
+
+const juneEveningHangouts={
+1:[["Chariot Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]],
+5:[["Priestess Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]],
+6:[["Strength Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]],
+7:[["Moon Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]],
+10:[["Sun Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]],
+12:[["Priestess Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]],
+15:[["Chariot Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]]
+};
+for(const [day,rows] of Object.entries(juneEveningHangouts))juneCalendarData["2011-06-"+String(day).padStart(2,"0")].eveningHangouts=rows;
+juneCalendarData["2011-06-11"].phoneInvitations=[["Priestess Arcana","Phone invitation for June 12","The call is received at home on June 11; accept to unlock the conditional June 12 hangout."]];
+juneCalendarData["2011-06-12"].optionalOutings=[["Priestess Arcana","Conditional invitation hangout","Available if the June 11 phone invitation was accepted; this is separate from the regular meeting list."]];
+
+
+const juneDailyMeetings={
+"01":[["Priestess","Moon","Strength","Aeon"],["Devil","Chariot"],"Optional evening shopping interaction is separately indexed."],
+"02":[["Sun"],["Justice","Tower","Devil"],"Rainy-day schedule; check outdoor-activity restrictions."],
+"03":[[],["Hierophant","Devil"],"No standard daytime meetings listed; quest-based access remains separate."],
+"04":[[],[],"No standard daytime meetings listed; evening is occupied by story events."],
+"05":[["Magician","Chariot","Death","Jester","Aeon"],["Justice","Jester","Priestess","Chariot"],"Multiple candidates are rank- and route-dependent; the special daytime route and night meetings are separate."],
+"06":[[],["Hierophant"],"Daytime is occupied by a fixed story event."],
+"07":[[],["Justice","Moon","Magician"],"Daytime is occupied by a fixed school event."],
+"08":[[],[],"Daytime is unavailable and evening is occupied by story events."],
+"09":[["Priestess","Moon","Strength","Sun"],["Devil","Tower"],"New route unlocks and quest prerequisites affect individual candidates."],
+"10":[["Jester"],["Justice","Devil","Sun","Jester","Priestess","Magician"],"The daytime and evening lists are separate; rank and job conditions apply."],
+"11":[["Magician","Chariot","Emperor","Strength","Temperance","Aeon","Jester"],["Justice","Jester"],"The daily guide lists several daytime candidates and two evening candidates; a phone invitation for the following day is received at home tonight."],
+"12":[["Aeon","Death"],["Hierophant","Priestess","Chariot"],"A date-specific invitation and boxed-lunch activity are separately indexed."],
+"13":[["Magician","Priestess","Chariot","Sun","Temperance"],["Hierophant","Strength","Emperor"],"A room-entry story trigger for the following day is separate from the Social Link meeting list. No separate lunch invitation is verified for this date."],
+"14":[["Sun"],[],"Evening is occupied by a fixed event."],
+"15":[[],["Justice","Jester","Chariot"],"Daytime is occupied by a fixed event."],
+"16":[[],["Hierophant","Devil","Tower","Emperor"],"Daytime is occupied by a fixed school event."],
+"17":[[],[],"School campout occupies normal daytime and nighttime activity."],
+"18":[[],[],"School campout continues; evening is home-only."],
+"19":[["Aeon","Emperor","Death"],[],"Evening is occupied by a story event."],
+"20":[["Magician","Chariot","Priestess","Sun","Temperance"],["Hierophant","Strength","Emperor"],"Rank and matching-Persona requirements can affect whether a meeting advances."],
+"21":[["Sun"],[],"Evening is occupied by a story event."],
+"22":[[],[],"Daytime and evening are occupied by story events."],
+"23":[[],[],"Daytime and evening are occupied by story events."],
+"24":[["Moon","Temperance"],["Justice","Devil","Sun"],"The daily guide lists a limited set of daytime and nighttime candidates; story progression may add non-slot errands."],
+"25":[[],[],"The date is occupied by the rescue sequence; no regular meetings are listed."],
+"26":[["Aeon","Death","Emperor","Jester","Magician"],["Justice","Jester","Priestess","Chariot","Hanged Man"],"Candidates remain conditional on rank, matching Persona, and prior quest progress."],
+"27":[["Magician","Chariot","Priestess","Hanged Man","Sun","Temperance"],["Hierophant","Strength","Emperor"],"The guide lists a daytime set and a separate evening set."],
+"28":[["Chariot","Priestess","Strength","Sun","Hanged Man","Jester"],["Justice","Tower","Jester","Moon","Magician"],"Quest progress and rank requirements may affect individual meetings."],
+"29":[["Priestess","Emperor","Strength","Moon","Hanged Man","Aeon"],["Hierophant","Devil","Chariot"],"A boxed-lunch opportunity is separate from the meeting lists."],
+"30":[["Magician","Chariot","Priestess","Emperor","Strength","Sun","Moon","Hanged Man"],["Hierophant","Devil","Tower"],"Classroom answer and rank/Persona conditions can affect progression."]
+};
+for(const [day,[dayArcana,nightArcana,note]] of Object.entries(juneDailyMeetings)){
+ const record=juneCalendarData["2011-06-"+day];
+ record.dayLinks=dayArcana.map(arc=>[arc+" Arcana","Daytime","Neoseeker daily walkthrough candidate; conditional, not guaranteed."]);
+ record.nightLinks=nightArcana.map(arc=>[arc+" Arcana","Nighttime","Neoseeker daily walkthrough candidate; conditional, not guaranteed."]);
+ record.availabilitySource="Neoseeker June daily walkthrough";
+ record.availabilityNotes=note;
+}

@@ -71,7 +71,7 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - [x] Static Pages configuration, relative asset paths, scoped service worker cache and ignored local save exports
 - [x] 65 simulated-browser checks passed
 - [ ] Owner enables Pages in repository settings (main / root), tests actual browser and imports private backup
-- [ ] Retire Netlify only after confirming transfer; prior commit history is not scrubbed
+- [ ] Disconnect the pre-existing Netlify GitHub App from repository settings. Production hosting is GitHub Pages only; do not use Netlify deploys or previews.
 
 ## v0.5.4 — Personal access
 - [x] No-index directives and private backup transfer instructions
@@ -170,8 +170,8 @@ Use feature branches and pull requests. Keep production on main. Use GitHub Page
 
 
 ## v0.6.2 — May 23 focus and Bathhouse floor loot
-- [x] Add collapsible floor-by-floor Steamy Bathhouse Shadow, rainy-day spawn, chest and rare-chest index for floors 1–10
-- [x] Add floor guide to Combat when Steamy Bathhouse is selected
+- [x] Add collapsible floor-by-floor dungeon Shadow, rainy-day spawn, chest and rare-chest index for floors 1–10
+- [x] Add floor guide to Combat when that dungeon is selected
 - [x] Add the 10-floor dataset to offline service-worker cache
 - [x] Surface Bathhouse floor coverage in the live coverage audit
 - [x] Refresh visible app version to v0.6.2
@@ -183,7 +183,7 @@ Use feature branches and pull requests. Keep production on main. Use GitHub Page
 ## 2026-11-28 — Persona research specification (planning only)
 - [x] Confirm product scope: Persona 4 Golden only; all 205 Personas in the long-term catalogue
 - [x] Confirm progression context: guide begins May 23; initial Persona recommendation range is base levels 22–30
-- [x] Confirm Normal difficulty, level 27, Kanji not yet rescued, usual party Yu / Yosuke / Chie / Yukiko
+- [x] Keep personal difficulty, roster and rescue progress in the local save only; do not publish it in the roadmap
 - [x] Confirm normal two-Persona and fixed special fusion; Triangle Spread deferred
 - [x] Confirm searchable index plus detailed profiles; all valid recipes shown, practical/accessibly obtainable recipes highlighted
 - [x] Define Persona, skill, inheritance, fusion, availability, spoiler, recommendation and provenance requirements
@@ -217,9 +217,9 @@ Implementation note: this is a functioning first searchable slice, not a claim o
 ## 2026-11-28 — May 23–31 day/night calendar (v0.6.5)
 - [x] Add a dedicated May 23–31 data index with morning / afternoon / evening weather and free-time status
 - [x] Separate daytime and nighttime Social Link / interaction candidates
-- [x] Index one-off interactions: Quest 18, job postings, boxed lunches, classroom answer, Daisuke invitation, Witch Detective book opportunity, TV Shopping and fridge event
+- [x] Index one-off interactions: Quest 18, job postings, boxed lunches, classroom answer, conditional day-off invitation, Witch Detective book opportunity, TV Shopping and fridge event
 - [x] Include relevant fusion forecasts and prerequisites
-- [x] Mark conditional events, job gates, Kanji-rescue requirements and schedule uncertainty
+- [x] Mark conditional events, job gates, rescue prerequisites and schedule uncertainty
 - [x] Add selected-date daybook detail and May overview to the Calendar page
 - [x] Preserve the seven-day future spoiler gate and local save format
 - [x] Add the data file to the offline cache and coverage audit
@@ -228,7 +228,7 @@ Implementation note: this is a functioning first searchable slice, not a claim o
 - [ ] Run the Node smoke suite locally and verify on real iPhone / desktop / offline
 - [ ] Continue auditing exact day-by-day NPC availability against in-game checks; schedule tables differ and can depend on job / dungeon / rank state
 
-Implementation note: the May 23–31 activity index is now a functioning first detailed calendar slice. Social Link lists are explicitly labelled schedule candidates, not guaranteed spawns. The user's current playthrough has not rescued Kanji, so the May 24 and May 31 cooking events and May 29 Kanji-gated special invite are marked conditional / unavailable until that prerequisite is met. No save migration was introduced.
+Implementation note: the May 23–31 activity index is now a functioning first detailed calendar slice. Social Link lists are explicitly labelled schedule candidates, not guaranteed spawns. The May 24 and May 31 cooking events and May 29 special invitation remain conditional on the relevant rescue prerequisite. The app does not infer the user's personal progress from the date. No save migration was introduced.
 
 
 ## 2026-11-28 — May calendar verification audit (v0.6.6)
@@ -248,9 +248,95 @@ Implementation note: this update improves provenance and makes uncertainty visib
 - [x] Separate optional evening hangouts from regular Social Link availability in the daybook UI
 - [x] Remove duplicated / weakly supported day-night placements and clarify rank-dependent timing
 - [x] Preserve the May 24 Sun-club schedule disagreement as a review candidate
-- [x] Keep the May 29 Daisuke-triggered Strength event distinct from the separate rescue-gated special invite
+- [x] Keep the May 29 Strength-linked optional event distinct from the separate rescue-gated special invite
 - [x] Update provenance, cache version and regression expectations
 - [ ] Verify remaining schedule discrepancies in-game, especially conditional / rank-dependent appearances
 - [ ] Run the Node smoke suite locally and verify on a real iPhone, desktop and offline
 
 Implementation note: the schedule is now source-supported, not fully cross-checked. Sources disagree on some daily appearances and invitation wording. No save migration or future story content was added; the seven-day spoiler boundary remains unchanged.
+
+
+## v0.6.8 — June–July day/night daybook (2026-11-28)
+- [x] Add June 1–30 daybook records with three-slot weather, day/night restrictions, date notes and verification metadata
+- [x] Add July 1–31 daybook records with three-slot weather, exam/fixed-event restrictions and conditional dungeon-clear evenings
+- [x] Integrate June and July monthly overviews and selected-date detail into the Calendar UI
+- [x] Add daytime and nighttime candidate sections using the existing Social Link directory and date-aware slot checks
+- [x] Add 14 June and 14 July fusion forecasts, plus date-specific deadline / missable reminders where identified
+- [x] Index 7 June and 8 July optional evening hangout route examples separately from regular Social Link availability
+- [x] Index June 12 / July 3 phone invitations, July 3 / July 17 day-off invites, July 15 trigger, July 2 date discrepancy and July 16 optional outing
+- [ ] Finish exact date-specific Social Link matrix reconciliation against the guidebook-derived calendar and daily route walkthroughs
+- [x] Preserve the seven-day future-detail spoiler boundary and existing May 23–31 daybook
+- [x] Update shared June schedule and weather lookup; retain July conditional slot logic
+- [x] Add June/July coverage counts, regression assertions, source notes and offline assets
+- [x] Update the public README and AI working README; require a fresh continuation prompt after every GitHub update
+- [x] Add GitHub Actions Node 22 smoke workflow for pull requests and feature-branch pushes
+- [ ] Confirm the native Node smoke workflow passes on the latest PR head
+- [ ] Verify the daybook on a real iPhone, desktop browser and offline after the PR is merged
+- [x] Resolve the June 25 weather label by aligning detailed three-slot data with the legacy afternoon/evening storm values
+- [ ] In-game verify the July 12 evening weather disagreement and conditional invitations / availability
+
+Implementation note: the daybook contains 61 new daily records, 28 fusion forecast entries, and date-specific deadline / missable reminders. Day/night candidates are generated from the existing weekly Social Link directory and date-aware restrictions; they are not a full transcription of every cell in the published date-specific matrix and are not guaranteed NPC appearances. Optional evening hangouts are separately indexed for 7 June and 8 July route dates, but they are not an exhaustive list of every possible invitation. Phone and special day-off invitations are recorded separately. Source confidence remains distinct from in-game verification. No save migration was introduced.
+
+
+## v0.6.8 follow-up — June–July optional activities and verification (2026-11-28)
+- [x] Add seven June and eight July optional evening hangout route records, separate from regular Social Link candidates
+- [x] Add date-specific phone invitations, special day-off invitations, the room-entry trigger, and an optional movie outing
+- [x] Document the July 2 weekday/date discrepancy without presenting it as a confirmed invite date
+- [x] Reconcile June 25 weather: detailed sources agree on morning rain and afternoon/evening storm
+- [x] Retain the July 12 evening disagreement between the Golden calendar / two-slot weather table and one monthly walkthrough
+- [x] Use Arcana-only labels and generic daily / timeline notes across the June/July Calendar view to avoid exposing unconfirmed identities
+- [x] Repair smoke-test harness exports and stale v0.6.7 / coverage-count assertions; add activity and invitation regression checks
+- [x] Add a GitHub Actions Node 22 smoke workflow. GitHub Pages remains the only intended production host; a pre-existing external Netlify GitHub App still auto-posts preview checks and must be disconnected by the repository owner to stop them.
+- [ ] Complete the full date-specific Social Link availability matrix reconciliation; source tables disagree and are not in-game verified
+- [x] Confirm native Node workflow passes on the latest PR head (Node v22.23.5; 204/204 checks)
+- [ ] Verify July 12 evening weather and remaining conditional events in-game
+- [ ] Perform real iPhone, desktop, offline and GitHub Pages visual checks after merge
+
+Implementation note: this follow-up adds source-route examples, not guaranteed appearances. June 25 is no longer labelled disputed; July 12 retains an explicit evening disagreement. No save key, save schema, JSON backup format, user progress, or seven-day spoiler boundary changed.
+
+
+## v0.6.9 — Project-wide spoiler protection (implementation in progress)
+
+- [x] Central rendered-output guard masks unconfirmed identities across dashboard, Plan, Social Links, Calendar, search, combat, boss, Persona, missables and source views.
+- [x] Keep Arcana categories visible while masking individual identities; preserve identities explicitly confirmed by the player.
+- [x] Add an encounter-confirmation control using the existing local `reveal` object; no new top-level save field, storage key, or backup format.
+- [x] Treat manually tracked Social Link ranks, roster entries and Seen flags as explicit player confirmations.
+- [x] Disable external links whose destinations contain an unconfirmed identity.
+- [x] Gate boss tactics and later-area access behind explicit reached-area flags; hide enemy details until marked Seen.
+- [x] Limit the floor reference to the manually tracked current floor.
+- [x] Keep the seven-day future-detail boundary independent from identity confirmations.
+- [ ] Finish the expanded project-wide rendered-screen regression suite and confirm native GitHub Actions passes on the latest head.
+- [ ] Audit remaining UI, documentation, examples and test fixtures for identity leakage; the raw public repository source remains inspectable and is not encrypted by the UI guard.
+- [ ] Perform real iPhone, desktop browser, offline, and live GitHub Pages visual checks.
+
+## Next research priority — June/July daily availability
+
+- [ ] Reconcile each date against published day-specific Social Link availability matrices.
+- [ ] Verify daytime/nighttime restrictions, weather, fixed events, rank/job prerequisites, invitations and dungeon-clear conditions.
+- [ ] Reconcile optional hangouts, phone invitations and special day-off interactions without treating route examples as guaranteed appearances.
+- [ ] Keep conflicting references visible in SOURCES.md; do not claim full in-game verification.
+
+
+## v0.7.2 — Project-wide spoiler protection and date-specific daily meetings (2026-11-29)
+
+- [x] Add a central rendered-output identity mask across the primary application routes while keeping Arcana categories visible.
+- [x] Add explicit identity confirmation in My Save using the existing optional reveal object; preserve the existing save key, top-level schema, and backup format.
+- [x] Gate boss and later-area guidance behind explicit reached flags; hide unseen enemy details and prevent hidden affinities from leaking through filters.
+- [x] Add external-guide confirmation to the legacy lite page and keep identity-bearing source destinations disabled until confirmation.
+- [x] Remove unconfirmed identities and personal progress from public documentation and named test fixtures; add a documentation spoiler regression assertion.
+- [x] Expand rendered-screen regression coverage to all primary application sections and all Persona subviews.
+- [x] Populate 30 June and 31 July date-specific daytime/nighttime Arcana candidate lists from the Neoseeker daily walkthroughs.
+- [x] Add separate July 12–17 study-activity records.
+- [x] Gate Bathhouse floor details with a dedicated optional progress value inside the existing done object, defaulting to not reached on older saves; no new top-level save field, storage key, migration, or backup-format change.
+- [x] Keep enemy identities within reached Bathhouse floors masked until their existing Seen confirmation is set.
+- [x] Reconcile phone invitation triggers on June 11, July 2, and July 15 with accepted activities on June 12, July 3, and July 17; keep day-off interactions separate.
+- [x] Preserve optional outings and room-entry invitation triggers as distinct records.
+- [x] Update Plan, Calendar, and Social Links views to distinguish daily walkthrough candidates from weekly schedule estimates.
+- [x] Add Neoseeker and GameFAQs daily walkthrough provenance and document the apparent alignment/data anomaly in the community-maintained calendar matrix.
+- [x] Update live coverage counts, README, AI working handoff, SOURCES, and offline data references.
+- [x] Native GitHub Actions smoke suite: 268/268 checks passed in run 46228358278, job 141238361111, Node v22.23.5.
+- [ ] Continue date-by-date review of rank, job, weather, invitation, dungeon-clear, and fixed-event prerequisites; source lists remain conditional, not guaranteed.
+- [ ] Verify remaining optional hangout and invitation discrepancies in-game where possible.
+- [ ] Real iPhone, desktop browser, offline, and live GitHub Pages visual checks remain outstanding.
+
+Implementation note: this update adds date-specific guide-listed candidate arrays, not a guarantee of NPC appearance or rank-up. The daily candidate source is a human-authored walkthrough; the community calendar matrix has at least one apparent alignment/data anomaly and is not treated as definitive where it conflicts. The Social Link directory retains weekly estimates and special-access notes separately. The project remains static/public, so UI masking is not encryption. No save migration or new top-level save field was introduced.
