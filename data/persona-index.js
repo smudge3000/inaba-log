@@ -1393,7 +1393,6 @@ const personaIndexData = [
       "gamefaqs-p4g-dungeons",
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
-      "megatenwiki-p4g-individual-persona-profiles",
       "gameriv-p4g-persona-list"
     ],
     "sourceConflicts": [],
@@ -1409,7 +1408,6 @@ const personaIndexData = [
         "note": "Megami Tensei Wiki's P4G aggregate and individual gameplay page list Steamy Bathhouse and Marukyu Striptease; GameFAQs and GameRiv list Marukyu Striptease only. Keep the additional Steamy Bathhouse claim as an unresolved location disagreement.",
         "sourceIds": [
           "megatenwiki-p4g-persona-list",
-          "megatenwiki-p4g-individual-persona-profiles",
           "gamefaqs-p4g-dungeons",
           "gameriv-p4g-persona-list"
         ]
@@ -9628,7 +9626,6 @@ const personaIndexData = [
       "gamefaqs-p4g-dungeons",
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
-      "megatenwiki-p4g-individual-persona-profiles",
       "gameriv-p4g-persona-list"
     ],
     "sourceConflicts": [],
@@ -9639,7 +9636,6 @@ const personaIndexData = [
         "note": "Megami Tensei Wiki's P4G aggregate lists Steamy Bathhouse and Marukyu Striptease; GameFAQs and GameRiv list Marukyu Striptease only. Keep the additional Steamy Bathhouse claim as an unresolved location disagreement.",
         "sourceIds": [
           "megatenwiki-p4g-persona-list",
-          "megatenwiki-p4g-individual-persona-profiles",
           "gamefaqs-p4g-dungeons",
           "gameriv-p4g-persona-list"
         ]
