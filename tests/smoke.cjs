@@ -547,7 +547,7 @@ if(provenanceMaskProfile&&unconfirmedSourceIdentity){
 }else check('Persona provenance source-ID masking fixture exists',false);
 
 const inheritanceMaskProfile=spoilerAuditApp.personaIndexData.find(p=>p.inheritanceStatus==='source_disagreement');
-if(inheritanceMaskProfile&&unconfirmedSourceIdentity){
+if(inheritanceMaskProfile&&unconfirmedSourceIdentity&&unconfirmedSourceIdentity.name.toLowerCase()!==inheritanceMaskProfile.name.toLowerCase()){
  const originalInheritanceNote=inheritanceMaskProfile.inheritanceNote;
  inheritanceMaskProfile.inheritanceNote='Synthetic inheritance note '+unconfirmedSourceIdentity.name+' detail';
  spoilerAuditApp.confirmIdentityByName(inheritanceMaskProfile.name);
