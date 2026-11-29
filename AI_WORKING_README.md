@@ -301,9 +301,11 @@ Counts are inventory indicators only. They do not establish correctness, complet
 
 Verified repository baseline when this section was written:
 - Default branch: `main`.
-- Latest app release label for the June–July update: **v0.6.8**.
-- Latest app service-worker cache key for the June–July update: `inaba-web-v068-june-july-daybook-1`.
-- Last app-content update: **PR #18**, May 23–31 day/night schedule reconciliation.
+- Latest app release label in the current PR: **v0.6.8**.
+- Latest app service-worker cache key in the current PR: `inaba-web-v068-june-july-daybook-1`.
+- Latest app-content update: **PR #21**, June–July day/night daybook, currently open and not merged.
+- Current branch: `feat/june-july-daybook`.
+- Current PR head commit: `3c05e5449f7253aa2c90469afbc89ffb3d14910e` (superseded if this README-only follow-up commit lands).
 - PR #18 merge commit: `1dac3a57330dff723a6c5bfca020f5dcdfb6e22c`.
 - PR #18 changed `data/may-calendar.js`, `index.html`, `sw.js`, `SOURCES.md`, `ROADMAP.md`, and `tests/smoke.cjs`.
 - PR #18 added a separate optional evening hangout section, reconciled duplicated/weakly supported time-slot placements, clarified rank-dependent timing, preserved a source disagreement as a review candidate, and documented that remaining in-game spot checks are outstanding.
@@ -400,6 +402,6 @@ Final pre-edit checklist:
 - June and July day/night slot restrictions are included in the shared scheduleDay / slotStatus path. July 29–31 evening restrictions remain conditional on the dungeon-clear date.
 - Weather is stored at morning/afternoon/evening granularity. June 25 and July 12 retain explicit source discrepancy notes rather than silently flattening conflicting records.
 - No save key, save schema, JSON backup format, or personal progress data changed.
-- Branch: feat/june-july-daybook. PR and merge state are to be recorded after the branch is pushed and the PR is created.
-- Test status: automated assertions were added to tests/smoke.cjs; local execution was not available in this environment. Do not claim the suite passed until it is run in Node or CI.
+- Branch: feat/june-july-daybook. **PR #21** is open against main: https://github.com/smudge3000/p0gger0n1/pull/21. It is clean/mergeable and has not been merged. The current app commit before this README follow-up is 3c05e5449f7253aa2c90469afbc89ffb3d14910e.
+- Test status: syntax checks passed for changed JavaScript and inline app code. A mocked runtime/UI check passed for the June/July record counts, date ranges, restrictions, conditional evening, weather lookup, selected-date daybook rendering and seven-day spoiler gate. The full Node suite (node tests/smoke.cjs) was not executable here; no GitHub Actions run was found for the PR head. Do not claim the full suite passed.
 - Real desktop, iPhone, offline, and visual Pages checks remain outstanding.
