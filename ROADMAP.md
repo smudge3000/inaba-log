@@ -386,7 +386,7 @@ Each pair must be researched, tested, and accepted before starting the next. Thi
 - [x] Native GitHub Actions Node 22.23.5 smoke suite: 276/276 passed on PR #22 head `b32c69e287ecb7c38d4a0f86f48dde3d811e2431` (run `46231138497`, job `141246968283`).
 - [x] Squash-merge PR #22 into `main`: `de8f753408c65ac8b6adc24f382502c2e658c5ae`.
 - [x] Post-merge main-branch smoke suite: 276/276 passed (run `46231518468`, job `141248159896`).
-- [ ] Confirm GitHub Pages deployment run `46231518478` completes successfully; live visual inspection remains outstanding.
+- [x] GitHub Pages deployment run `46231518478` completed successfully (build job `141248162948`, report-build-status job `141248196673`, deploy job `141248196798`). Live visual inspection remains outstanding.
 - [ ] Complete real in-game checks for invitation eligibility, date-specific availability, and disputed weather. Do not claim the June/July calendar is in-game confirmed.
 - [ ] Complete real iPhone, desktop browser, offline, and live GitHub Pages visual checks.
 - [ ] Wait for the user to accept June/July before starting August + September.
@@ -398,6 +398,6 @@ Implementation note: this update corrects and clarifies static July daybook data
 
 - [x] User explicitly requested the live update; squash-merged PR #22 into `main` as `de8f753408c65ac8b6adc24f382502c2e658c5ae`.
 - [x] Confirmed post-merge Node v22.23.5 smoke suite: 276/276 passed (run `46231518468`, job `141248159896`).
-- [ ] Verify GitHub Pages deployment run `46231518478` after its build/deploy jobs finish.
+- [x] Verify GitHub Pages deployment run `46231518478`: build, status-report, and deploy jobs all completed successfully. Live visual inspection remains outstanding.
 - [ ] Real iPhone, desktop browser, offline, and visual checks remain outstanding.
 - [ ] June/July in-game verification and user acceptance remain outstanding; August + September must not start before acceptance.
