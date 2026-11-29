@@ -1004,3 +1004,45 @@ This earlier handoff predates PR #28 and is retained as history. For the current
 - After publication, fishing/bug-catching is unblocked and is the next project priority. Do not begin December/January datebook expansion without separate authorization.
 - GitHub Pages only. No Netlify workflows, previews or deployments.
 
+
+
+## 14. Current authoritative state after PR #28 publication (2026-11-29)
+
+This section supersedes the historical pre-merge status snapshots in sections 12 and 13 above. Preserve those older entries as audit history; do not follow their obsolete instructions to merge PR #28.
+
+### Published repository state
+
+- PR [#28 — Add Quick Reference and complete Persona 1–40 research](https://github.com/smudge3000/p0gger0n1/pull/28) is **merged and closed**.
+- Merge commit and current `main` HEAD: `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`.
+- Published app version: **v0.7.9**.
+- Service-worker cache: `inaba-web-v079-persona-1-40-complete-1`.
+- GitHub Actions main smoke run [46297192168](https://github.com/smudge3000/p0gger0n1/actions/runs/46297192168): **386/386 passed**.
+- GitHub Pages build and deployment run [46297192089](https://github.com/smudge3000/p0gger0n1/actions/runs/46297192089): build, deploy and status-report jobs all succeeded.
+- Live site: https://smudge3000.github.io/p0gger0n1/.
+- No independent real-browser visual inspection was performed. Do not claim desktop/mobile/offline visual QA.
+- GitHub Pages only. No Netlify previews, builds, workflows or deployments.
+
+### Published feature summary
+
+- Daily-life Quick Reference is live, consolidating weather/time-slot context, free versus time-consuming activities, date-specific cooking answers, book radar, shopping/errand shortcuts and spoiler-safe reminders.
+- Persona base-level 1–40 milestone is complete: 90 full profiles, 598 natural skill progression rows, 183 skill definitions, 6,160 normal two-Persona recipes across 88 normal-fusion results, two fixed special recipes and a 205-entry ingredient index.
+- Out-of-range Persona ingredient records are summary-only; do not imply all 205 have full profiles. Triangle Spread remains deferred.
+- Source disagreements remain explicit: 77 inheritance profiles cross-checked, nine provisional due to the Ailment-row gap, four profile-level disagreements, one skill terminology disagreement and one fusion recipe-count disagreement.
+- All 90 profiles and all 205 ingredient identities remain behind explicit encounter confirmation. Count-only future reveal does not bypass identity confirmation. Public source data is not encrypted.
+- No local-storage key, save schema, stable ID, JSON backup/restore behavior or user progress was changed.
+
+### Next project work
+
+1. Fishing and bug-catching tracker is now unblocked and is the next priority. Begin with research/specification and spoiler-safe data modeling; do not ask the user to inspect future content.
+2. Gardening and harvest planner.
+3. Shopping and item guide.
+4. Search improvements and connected trackers.
+5. Extend Persona coverage toward the long-term all-205 full compendium.
+6. Optional activities and collections.
+7. December–January datebook expansion remains separately gated and must not begin without explicit user authorization.
+
+Latest confirmed in-game date remains **May 23, 2011**. Never infer later progression or expose any person/character identity unless the user explicitly confirms meeting them. Keep the seven-day future-detail boundary independent of identity confirmation.
+
+### Immediate next-chat task
+
+Read this entire AI_WORKING_README.md, README.md, ROADMAP.md, SOURCES.md and PERSONA_RESEARCH_SPEC.md. Inspect the actual current `main`, latest commit, repository tree and Pages deployment before changes. Confirm PR #28 remains merged and v0.7.9 is the published version. Then begin the fishing and bug-catching research/tracker as the next authorized priority, preserving all save, spoiler, source-provenance and GitHub-only workflow rules. Do not start December–January calendar expansion without separate authorization. After every repository update, update this handoff and provide a fresh complete continuation prompt.
