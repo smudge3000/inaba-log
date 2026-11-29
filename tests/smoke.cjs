@@ -386,7 +386,7 @@ a.setPath('rescued',false);
 a.setPath('done.spoilerEncounter1Reached',false);
 a.quests.forEach(q=>a.setPath('quest.'+q[0],'Not started'));
 a.render();
-const safe=fn=>a.spoilerSafeHtml(fn());
+const safe=html=>a.spoilerSafeHtml(html);
 const pendingLink=a.linkDirectory.find(([arc,name])=>!a.identityIsConfirmed({name,type:'social',arcana:arc}));
 check('Social Links directory hides unconfirmed records rather than masking names only',!!pendingLink&&!safe(a.socialDirectoryPage()).includes(pendingLink[0])&&!safe(a.socialDirectoryPage()).includes(pendingLink[4]));
 check('Plan daily schedule hides guide candidates without encounter confirmation',!safe(a.dailyScheduleCard('2011-05-26')).includes('Magician Arcana')&&!safe(a.dailyScheduleCard('2011-05-26')).includes('Jester Arcana'));
