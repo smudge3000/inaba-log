@@ -47,7 +47,7 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "Electric",
-    "location": "Starting Persona; also normal fusion",
+    "location": "Initial, Fusion",
     "editorialNote": "Consider this profile for its setup / utility role; compare its Strength and defensive affinities against the skills you need.",
     "tier": "future",
     "provenance": {
@@ -115,6 +115,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -278,7 +284,19 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Initial",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [],
+      "fusionMinimumProtagonistLevel": 1,
+      "socialLinkUnlock": null,
+      "storyGate": "Initial acquisition; fusion is also listed.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "yomotsu-shikome",
@@ -399,6 +417,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -589,7 +613,22 @@ const personaIndexData = [
         "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
       }
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Yukiko's Castle",
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 7,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "obariyon",
@@ -715,6 +754,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -890,7 +935,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 13,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "legion",
@@ -950,7 +1009,7 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "Ailment",
-    "location": "Marukyu Striptease",
+    "location": "Steamy Bathhouse; Marukyu Striptease",
     "editorialNote": "Consider this profile for its ailment / control role; compare its Magic and defensive affinities against the skills you need.",
     "tier": "future",
     "provenance": {
@@ -1018,6 +1077,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -1207,7 +1272,22 @@ const personaIndexData = [
         "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
       }
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse",
+        "Marukyu Striptease"
+      ],
+      "fusionMinimumProtagonistLevel": 21,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "ose",
@@ -1334,6 +1414,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -1509,7 +1595,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Void Quest"
+      ],
+      "fusionMinimumProtagonistLevel": 31,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "black-frost",
@@ -1573,7 +1673,7 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "Dark",
-    "location": "Fixed special fusion",
+    "location": "Fusion",
     "editorialNote": "Consider this profile for its setup / utility role; compare its Magic and defensive affinities against the skills you need.",
     "tier": "future",
     "provenance": {
@@ -1641,6 +1741,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "specialIngredients": [
@@ -1851,7 +1957,18 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Special fusion"
+      ],
+      "shuffleTimeLocations": [],
+      "fusionMinimumProtagonistLevel": 38,
+      "socialLinkUnlock": null,
+      "storyGate": "Fusion-only acquisition.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "pixie",
@@ -1967,6 +2084,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -2127,7 +2250,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Yukiko's Castle"
+      ],
+      "fusionMinimumProtagonistLevel": 2,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "orobas",
@@ -2248,6 +2385,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -2421,7 +2564,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Yukiko's Castle",
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 8,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "jack-frost",
@@ -2547,6 +2705,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -2726,7 +2890,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 16,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "hua-po",
@@ -2852,6 +3030,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -3031,7 +3215,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Marukyu Striptease"
+      ],
+      "fusionMinimumProtagonistLevel": 25,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "pyro-jack",
@@ -3152,6 +3350,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -3320,7 +3524,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Void Quest"
+      ],
+      "fusionMinimumProtagonistLevel": 32,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "dis",
@@ -3445,6 +3663,12 @@ const personaIndexData = [
         ],
         "status": "source_disagreement",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -3639,7 +3863,22 @@ const personaIndexData = [
         "status": "documented_disagreement"
       }
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Void Quest",
+        "Secret Laboratory"
+      ],
+      "fusionMinimumProtagonistLevel": 39,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "saki-mitama",
@@ -3760,6 +3999,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -3931,7 +4176,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 11,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "sarasvati",
@@ -4057,6 +4316,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -4236,7 +4501,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse",
+        "Marukyu Striptease"
+      ],
+      "fusionMinimumProtagonistLevel": 17,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "high-pixie",
@@ -4362,6 +4642,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -4541,7 +4827,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Marukyu Striptease"
+      ],
+      "fusionMinimumProtagonistLevel": 22,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "ganga",
@@ -4668,6 +4968,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "sourceConflicts": [
@@ -4860,7 +5166,22 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart"
     ],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Marukyu Striptease",
+        "Void Quest"
+      ],
+      "fusionMinimumProtagonistLevel": 29,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "parvati",
@@ -4981,6 +5302,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -5149,7 +5476,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Void Quest",
+        "Secret Laboratory"
+      ],
+      "fusionMinimumProtagonistLevel": 37,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "senri",
@@ -5270,6 +5612,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -5442,7 +5790,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Yukiko's Castle",
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 9,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "yaksini",
@@ -5569,6 +5932,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -5749,7 +6118,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse",
+        "Marukyu Striptease"
+      ],
+      "fusionMinimumProtagonistLevel": 18,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "titania",
@@ -5870,6 +6254,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -6039,7 +6429,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Marukyu Striptease",
+        "Void Quest"
+      ],
+      "fusionMinimumProtagonistLevel": 26,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "gorgon",
@@ -6160,6 +6565,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -6329,7 +6740,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Void Quest",
+        "Secret Laboratory"
+      ],
+      "fusionMinimumProtagonistLevel": 34,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "oberon",
@@ -6456,6 +6882,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -6631,7 +7063,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 12,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "king-frost",
@@ -6762,6 +7208,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -6948,7 +7400,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Marukyu Striptease"
+      ],
+      "fusionMinimumProtagonistLevel": 22,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "setanta",
@@ -7074,6 +7540,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -7254,7 +7726,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Void Quest",
+        "Secret Laboratory"
+      ],
+      "fusionMinimumProtagonistLevel": 34,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "omoikane",
@@ -7385,6 +7872,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -7572,7 +8065,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Yukiko's Castle",
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 7,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "anzu",
@@ -7699,6 +8207,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -7878,7 +8392,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 15,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "shiisaa",
@@ -7938,7 +8466,7 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "Electric",
-    "location": "Marukyu Striptease",
+    "location": "Steamy Bathhouse; Marukyu Striptease",
     "editorialNote": "Consider this profile for its setup / utility role; compare its Magic and defensive affinities against the skills you need.",
     "tier": "future",
     "provenance": {
@@ -8006,6 +8534,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -8181,7 +8715,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse",
+        "Marukyu Striptease"
+      ],
+      "fusionMinimumProtagonistLevel": 21,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "unicorn",
@@ -8308,6 +8857,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -8488,7 +9043,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Marukyu Striptease",
+        "Void Quest"
+      ],
+      "fusionMinimumProtagonistLevel": 29,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "flauros",
@@ -8615,6 +9185,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -8791,7 +9367,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Void Quest",
+        "Secret Laboratory"
+      ],
+      "fusionMinimumProtagonistLevel": 36,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "queen-mab",
@@ -8849,7 +9440,7 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "Electric",
-    "location": "No Shuffle Time location listed in consulted dungeon tables",
+    "location": "Fusion",
     "editorialNote": "Nulls Electric and is weak to Wind; check her actual skill progression before investing.",
     "tier": "future",
     "provenance": {
@@ -8917,6 +9508,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -9093,7 +9690,18 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [],
+      "fusionMinimumProtagonistLevel": 25,
+      "socialLinkUnlock": null,
+      "storyGate": "Fusion-only acquisition.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "undine",
@@ -9146,7 +9754,7 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "Recovery",
-    "location": "No Shuffle Time location listed in consulted dungeon tables",
+    "location": "Fusion",
     "editorialNote": "Consider this profile for its recovery / support role; compare its Magic and defensive affinities against the skills you need.",
     "tier": "future",
     "provenance": {
@@ -9214,6 +9822,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -9382,7 +9996,18 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [],
+      "fusionMinimumProtagonistLevel": 33,
+      "socialLinkUnlock": null,
+      "storyGate": "Fusion-only acquisition.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "slime",
@@ -9503,6 +10128,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -9667,7 +10298,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Yukiko's Castle"
+      ],
+      "fusionMinimumProtagonistLevel": 2,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "nata-taishi",
@@ -9793,6 +10438,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -9969,7 +10620,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Yukiko's Castle",
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 6,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "eligor",
@@ -10096,6 +10762,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -10267,7 +10939,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 12,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "ara-mitama",
@@ -10388,6 +11074,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -10553,7 +11245,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse",
+        "Marukyu Striptease"
+      ],
+      "fusionMinimumProtagonistLevel": 18,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "ares",
@@ -10675,6 +11382,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -10839,7 +11552,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Marukyu Striptease"
+      ],
+      "fusionMinimumProtagonistLevel": 25,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "angel",
@@ -10961,6 +11688,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -11129,7 +11862,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Yukiko's Castle"
+      ],
+      "fusionMinimumProtagonistLevel": 4,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "archangel",
@@ -11255,6 +12002,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -11433,7 +12186,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 11,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "principality",
@@ -11559,6 +12326,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -11734,7 +12507,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse",
+        "Marukyu Striptease"
+      ],
+      "fusionMinimumProtagonistLevel": 19,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "power",
@@ -11867,6 +12655,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -12053,7 +12847,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Marukyu Striptease",
+        "Void Quest"
+      ],
+      "fusionMinimumProtagonistLevel": 27,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "virtue",
@@ -12181,6 +12990,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -12359,7 +13174,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Void Quest"
+      ],
+      "fusionMinimumProtagonistLevel": 33,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "dominion",
@@ -12487,6 +13316,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -12662,7 +13497,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Void Quest",
+        "Secret Laboratory"
+      ],
+      "fusionMinimumProtagonistLevel": 38,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "forneus",
@@ -12784,6 +13634,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -12957,7 +13813,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Yukiko's Castle",
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 6,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "ippon-datara",
@@ -13079,6 +13950,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -13255,7 +14132,22 @@ const personaIndexData = [
         "note": "Canonical index spelling is Ippon-Datara; alternate source spelling(s) retained as aliases."
       }
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse",
+        "Marukyu Striptease"
+      ],
+      "fusionMinimumProtagonistLevel": 17,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "lamia",
@@ -13382,6 +14274,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -13572,7 +14470,22 @@ const personaIndexData = [
         "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
       }
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Marukyu Striptease",
+        "Void Quest"
+      ],
+      "fusionMinimumProtagonistLevel": 26,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "mothman",
@@ -13694,6 +14607,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -13862,7 +14781,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Void Quest"
+      ],
+      "fusionMinimumProtagonistLevel": 33,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "fortuna",
@@ -13916,7 +14849,7 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "Wind",
-    "location": "No Shuffle Time location listed in consulted dungeon tables",
+    "location": "Fusion",
     "editorialNote": "Consider this profile for its setup / utility role; compare its Magic and defensive affinities against the skills you need.",
     "tier": "future",
     "provenance": {
@@ -13984,6 +14917,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -14149,7 +15088,18 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [],
+      "fusionMinimumProtagonistLevel": 35,
+      "socialLinkUnlock": null,
+      "storyGate": "Fusion-only acquisition.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "sandman",
@@ -14270,6 +15220,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -14438,7 +15394,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Yukiko's Castle"
+      ],
+      "fusionMinimumProtagonistLevel": 5,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "valkyrie",
@@ -14559,6 +15529,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -14732,7 +15708,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Yukiko's Castle",
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 8,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "titan",
@@ -14853,6 +15844,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -15025,7 +16022,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 14,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "rakshasa",
@@ -15151,6 +16162,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -15326,7 +16343,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Marukyu Striptease"
+      ],
+      "fusionMinimumProtagonistLevel": 23,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "kusi-mitama",
@@ -15452,6 +16483,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -15632,7 +16669,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Marukyu Striptease",
+        "Void Quest"
+      ],
+      "fusionMinimumProtagonistLevel": 28,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "oni",
@@ -15758,6 +16810,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -15934,7 +16992,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Marukyu Striptease",
+        "Void Quest"
+      ],
+      "fusionMinimumProtagonistLevel": 30,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "berith",
@@ -16060,6 +17133,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -16231,7 +17310,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 15,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "yomotsu-ikusa",
@@ -16353,6 +17446,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -16538,7 +17637,21 @@ const personaIndexData = [
         "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
       }
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Marukyu Striptease"
+      ],
+      "fusionMinimumProtagonistLevel": 22,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "makami",
@@ -16667,6 +17780,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -16843,7 +17962,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Marukyu Striptease",
+        "Void Quest"
+      ],
+      "fusionMinimumProtagonistLevel": 27,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "orthrus",
@@ -16964,6 +18098,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -17141,7 +18281,22 @@ const personaIndexData = [
         "note": "Canonical index spelling is Orthrus; alternate source spelling(s) retained as aliases."
       }
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Void Quest",
+        "Secret Laboratory"
+      ],
+      "fusionMinimumProtagonistLevel": 39,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "ghoul",
@@ -17268,6 +18423,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -17454,7 +18615,22 @@ const personaIndexData = [
         "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
       }
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Yukiko's Castle",
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 9,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "mokoi",
@@ -17580,6 +18756,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -17775,7 +18957,21 @@ const personaIndexData = [
         "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
       }
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 14,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "matador",
@@ -17901,6 +19097,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -18076,7 +19278,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Marukyu Striptease"
+      ],
+      "fusionMinimumProtagonistLevel": 24,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "samael",
@@ -18204,6 +19420,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -18383,7 +19605,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Void Quest",
+        "Secret Laboratory"
+      ],
+      "fusionMinimumProtagonistLevel": 36,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "apsaras",
@@ -18498,6 +19735,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -18658,7 +19901,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Yukiko's Castle"
+      ],
+      "fusionMinimumProtagonistLevel": 4,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "sylph",
@@ -18779,6 +20036,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -18951,7 +20214,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 11,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "xiezhai",
@@ -19077,6 +20354,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -19256,7 +20539,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 16,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "nigi-mitama",
@@ -19382,6 +20679,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -19560,7 +20863,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Marukyu Striptease"
+      ],
+      "fusionMinimumProtagonistLevel": 23,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "mithra",
@@ -19687,6 +21004,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -19861,7 +21184,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Void Quest"
+      ],
+      "fusionMinimumProtagonistLevel": 31,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "genbu",
@@ -19987,6 +21324,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -20163,7 +21506,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Void Quest",
+        "Secret Laboratory"
+      ],
+      "fusionMinimumProtagonistLevel": 40,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "ukobach",
@@ -20284,6 +21642,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -20452,7 +21816,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Yukiko's Castle"
+      ],
+      "fusionMinimumProtagonistLevel": 3,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "lilim",
@@ -20573,6 +21951,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -20745,7 +22129,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Yukiko's Castle",
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 10,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "vetala",
@@ -20872,6 +22271,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -21058,7 +22463,22 @@ const personaIndexData = [
         "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
       }
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse",
+        "Marukyu Striptease"
+      ],
+      "fusionMinimumProtagonistLevel": 19,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "incubus",
@@ -21180,6 +22600,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -21363,7 +22789,22 @@ const personaIndexData = [
         "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
       }
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Marukyu Striptease",
+        "Void Quest"
+      ],
+      "fusionMinimumProtagonistLevel": 28,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "pazuzu",
@@ -21489,6 +22930,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -21668,7 +23115,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Void Quest",
+        "Secret Laboratory"
+      ],
+      "fusionMinimumProtagonistLevel": 37,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "taotie",
@@ -21725,7 +23187,7 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "Almighty",
-    "location": "No Shuffle Time location listed in consulted dungeon tables",
+    "location": "Fusion",
     "editorialNote": "Consider this profile for its setup / utility role; compare its Magic and defensive affinities against the skills you need.",
     "tier": "future",
     "provenance": {
@@ -21793,6 +23255,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -21970,7 +23438,18 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [],
+      "fusionMinimumProtagonistLevel": 35,
+      "socialLinkUnlock": null,
+      "storyGate": "Fusion-only acquisition.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "kaiwan",
@@ -22096,6 +23575,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -22291,7 +23776,21 @@ const personaIndexData = [
         "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
       }
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Marukyu Striptease"
+      ],
+      "fusionMinimumProtagonistLevel": 24,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "neko-shogun",
@@ -22352,7 +23851,7 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "Support",
-    "location": "Fixed special fusion",
+    "location": "Fusion",
     "editorialNote": "Consider this profile for its recovery / support role; compare its Strength and defensive affinities against the skills you need.",
     "tier": "future",
     "provenance": {
@@ -22420,6 +23919,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "specialIngredients": [
@@ -22638,7 +24143,18 @@ const personaIndexData = [
         "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
       }
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Special fusion"
+      ],
+      "shuffleTimeLocations": [],
+      "fusionMinimumProtagonistLevel": 32,
+      "socialLinkUnlock": null,
+      "storyGate": "Fusion-only acquisition.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "andras",
@@ -22764,6 +24280,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -22951,7 +24473,22 @@ const personaIndexData = [
         "note": "Canonical index spelling is Andra; alternate source spelling(s) retained as aliases."
       }
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Steamy Bathhouse",
+        "Marukyu Striptease"
+      ],
+      "fusionMinimumProtagonistLevel": 20,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "nozuchi",
@@ -23077,6 +24614,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -23267,7 +24810,22 @@ const personaIndexData = [
         "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
       }
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Marukyu Striptease",
+        "Void Quest"
+      ],
+      "fusionMinimumProtagonistLevel": 27,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "yamata-no-orochi",
@@ -23390,6 +24948,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -23572,7 +25136,22 @@ const personaIndexData = [
         "note": "Canonical index spelling is Yamatano-Orochi; alternate source spelling(s) retained as aliases."
       }
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Void Quest",
+        "Secret Laboratory"
+      ],
+      "fusionMinimumProtagonistLevel": 34,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "cu-sith",
@@ -23698,6 +25277,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -23878,7 +25463,22 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Yukiko's Castle",
+        "Steamy Bathhouse"
+      ],
+      "fusionMinimumProtagonistLevel": 10,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "phoenix",
@@ -23936,7 +25536,7 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "Wind",
-    "location": "Steamy Bathhouse; Marukyu Striptease",
+    "location": "Fusion",
     "editorialNote": "Consider this profile for its fast utility role; compare its Magic and defensive affinities against the skills you need.",
     "tier": "future",
     "provenance": {
@@ -24004,6 +25604,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -24180,7 +25786,18 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [],
+      "fusionMinimumProtagonistLevel": 20,
+      "socialLinkUnlock": null,
+      "storyGate": "Fusion-only acquisition.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "gdon",
@@ -24306,6 +25923,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -24485,7 +26108,21 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Void Quest"
+      ],
+      "fusionMinimumProtagonistLevel": 31,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "yatagarasu",
@@ -24612,6 +26249,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -24808,7 +26451,22 @@ const personaIndexData = [
         "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
       }
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Shuffle Time",
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [
+        "Void Quest",
+        "Secret Laboratory"
+      ],
+      "fusionMinimumProtagonistLevel": 40,
+      "socialLinkUnlock": null,
+      "storyGate": "Available once the corresponding dungeon is unlocked; exact story timing remains in the datebook.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "ame-no-uzume",
@@ -24867,7 +26525,7 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "Recovery",
-    "location": "No Shuffle Time location listed in consulted dungeon tables",
+    "location": "Fusion",
     "editorialNote": "Consider this profile for its recovery / support role; compare its Magic and defensive affinities against the skills you need.",
     "tier": "future",
     "provenance": {
@@ -24935,6 +26593,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -25118,7 +26782,18 @@ const personaIndexData = [
         "note": "Canonical index spelling is Ame-no-Uzume; alternate source spelling(s) retained as aliases."
       }
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [],
+      "fusionMinimumProtagonistLevel": 18,
+      "socialLinkUnlock": null,
+      "storyGate": "Fusion-only acquisition.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "narcissus",
@@ -25178,7 +26853,7 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "Ailment",
-    "location": "No Shuffle Time location listed in consulted dungeon tables",
+    "location": "Fusion",
     "editorialNote": "Consider this profile for its ailment / control role; compare its Magic and defensive affinities against the skills you need.",
     "tier": "future",
     "provenance": {
@@ -25246,6 +26921,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -25432,7 +27113,18 @@ const personaIndexData = [
         "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
       }
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [],
+      "fusionMinimumProtagonistLevel": 24,
+      "socialLinkUnlock": null,
+      "storyGate": "Fusion-only acquisition.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "sati",
@@ -25485,7 +27177,7 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "Fire",
-    "location": "No Shuffle Time location listed in consulted dungeon tables",
+    "location": "Fusion",
     "editorialNote": "Consider this profile for its recovery / support role; compare its Magic and defensive affinities against the skills you need.",
     "tier": "future",
     "provenance": {
@@ -25553,6 +27245,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -25722,7 +27420,18 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [],
+      "fusionMinimumProtagonistLevel": 31,
+      "socialLinkUnlock": null,
+      "storyGate": "Fusion-only acquisition.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "raja-naga",
@@ -25781,7 +27490,7 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "Electric",
-    "location": "No Shuffle Time location listed in consulted dungeon tables",
+    "location": "Fusion",
     "editorialNote": "Consider this profile for its setup / utility role; compare its Magic and defensive affinities against the skills you need.",
     "tier": "future",
     "provenance": {
@@ -25849,6 +27558,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -26021,7 +27736,18 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [],
+      "fusionMinimumProtagonistLevel": 37,
+      "socialLinkUnlock": null,
+      "storyGate": "Fusion-only acquisition.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "gurr",
@@ -26080,7 +27806,7 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "Physical",
-    "location": "No Shuffle Time location listed in consulted dungeon tables",
+    "location": "Fusion",
     "editorialNote": "Consider this profile for its ailment / control role; compare its Strength and defensive affinities against the skills you need.",
     "tier": "future",
     "provenance": {
@@ -26148,6 +27874,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -26316,7 +28048,18 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [],
+      "fusionMinimumProtagonistLevel": 20,
+      "socialLinkUnlock": null,
+      "storyGate": "Fusion-only acquisition.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "take-minakata",
@@ -26371,7 +28114,7 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "Electric",
-    "location": "No Shuffle Time location listed in consulted dungeon tables",
+    "location": "Fusion",
     "editorialNote": "Consider this profile for its setup / utility role; compare its Magic and defensive affinities against the skills you need.",
     "tier": "future",
     "provenance": {
@@ -26439,6 +28182,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -26604,7 +28353,18 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [],
+      "fusionMinimumProtagonistLevel": 27,
+      "socialLinkUnlock": null,
+      "storyGate": "Fusion-only acquisition.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "pale-rider",
@@ -26658,7 +28418,7 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "Dark",
-    "location": "No Shuffle Time location listed in consulted dungeon tables",
+    "location": "Fusion",
     "editorialNote": "Consider this profile for its physical offense role; compare its Strength and defensive affinities against the skills you need.",
     "tier": "future",
     "provenance": {
@@ -26726,6 +28486,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -26894,7 +28660,18 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [],
+      "fusionMinimumProtagonistLevel": 34,
+      "socialLinkUnlock": null,
+      "storyGate": "Fusion-only acquisition.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   },
   {
     "id": "loa",
@@ -26953,7 +28730,7 @@ const personaIndexData = [
       }
     ],
     "inheritanceType": "Dark",
-    "location": "No Shuffle Time location listed in consulted dungeon tables",
+    "location": "Fusion",
     "editorialNote": "Consider this profile for its setup / utility role; compare its Magic and defensive affinities against the skills you need.",
     "tier": "future",
     "provenance": {
@@ -27021,6 +28798,12 @@ const personaIndexData = [
         ],
         "status": "formula_validated",
         "lastChecked": "2026-11-29"
+      },
+      "availability": {
+        "sources": [
+          "megatenwiki-p4g-persona-list"
+        ],
+        "verification": "single_source"
       }
     },
     "inheritanceMatrix": {
@@ -27196,6 +28979,17 @@ const personaIndexData = [
     ],
     "sourceConflicts": [],
     "disagreements": [],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "acquisition": {
+      "methods": [
+        "Normal fusion"
+      ],
+      "shuffleTimeLocations": [],
+      "fusionMinimumProtagonistLevel": 40,
+      "socialLinkUnlock": null,
+      "storyGate": "Fusion-only acquisition.",
+      "verification": "single_source",
+      "source": "megatenwiki-p4g-persona-list"
+    }
   }
 ];
