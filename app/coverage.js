@@ -4,13 +4,14 @@ function coverageDates(){
 }
 function coverageAudit(){
  const ds=coverageDates(),slotDays=ds.filter(d=>scheduleDay(d)).length,legacyDays=ds.filter(d=>cal[d]).length;
+ const juneHangouts=Object.values(juneCalendarData).reduce((n,x)=>n+(x.eveningHangouts?.length||0),0),julyHangouts=Object.values(julyCalendarData).reduce((n,x)=>n+(x.eveningHangouts?.length||0),0);
  const weatherDays=ds.filter(d=>weatherFor(d).every(w=>w&&!/not indexed|unknown/i.test(w))).length;
  const rankSets=Object.values(rankChoices).reduce((n,r)=>n+Object.keys(r).length,0);
  const enemyCount=shadows.length+thirdShadows.length;
  return [
  {group:'Daily life',name:'May 23–31 day/night activity index',status:'Indexed',count:Object.keys(mayCalendarData).length+' / 9 dates',detail:'Nine day/night records with weather, one-off interactions, conditions and per-date source verification. Social Link candidate lists remain under review against the published date-specific matrix; they are not guarantees.',page:'Calendar'},
- {group:'Daily life',name:'June day/night activity index',status:'Indexed',count:Object.keys(juneCalendarData).length+' / 30 dates',detail:'Thirty date records with three-slot weather, daytime/evening restrictions, daily notes and source confidence. Candidate lists use the existing schedule directory and remain estimates, not guarantees.',page:'Calendar'},
- {group:'Daily life',name:'July day/night activity index',status:'Indexed',count:Object.keys(julyCalendarData).length+' / 31 dates',detail:'Thirty-one date records with three-slot weather, exam and fixed-event restrictions, conditional dungeon-clear evenings and source confidence. Candidate lists remain estimates, not guarantees.',page:'Calendar'},
+ {group:'Daily life',name:'June day/night activity index',status:'Indexed',count:Object.keys(juneCalendarData).length+' / 30 dates',detail:'Thirty date records with three-slot weather, daytime/evening restrictions, daily notes, '+juneHangouts+' optional evening hangout route entries and one phone-invitation record. Candidate lists use the existing schedule directory and remain estimates, not guarantees.',page:'Calendar'},
+ {group:'Daily life',name:'July day/night activity index',status:'Indexed',count:Object.keys(julyCalendarData).length+' / 31 dates',detail:'Thirty-one date records with three-slot weather, exam and fixed-event restrictions, conditional dungeon-clear evenings, '+julyHangouts+' optional evening hangout route entries, special invitations and trigger notes. Candidate lists remain estimates, not guarantees.',page:'Calendar'},
  {group:'Daily life',name:'Calendar time slots',status:'Partial',count:slotDays+' / '+ds.length+' regular-route dates',detail:legacyDays+' legacy activity summaries plus detailed May–July daybook records. Earlier and later date-specific candidate exceptions remain incomplete.',page:'Calendar'},
  {group:'Daily life',name:'Weather',status:'Partial',count:weatherDays+' / '+ds.length+' dates with two indexed slots',detail:'Audit conditions and exam-day gaps; counts do not verify accuracy.',page:'Calendar'},
  {group:'Daily life',name:'School, exams, cooking & homework',status:'Indexed',count:schoolAnswers.length+' answer records',detail:'Cross-check option positions, recipes, dates and conditional questions.',page:'Answers'},

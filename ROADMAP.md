@@ -262,13 +262,34 @@ Implementation note: the schedule is now source-supported, not fully cross-check
 - [x] Integrate June and July monthly overviews and selected-date detail into the Calendar UI
 - [x] Add daytime and nighttime candidate sections using the existing Social Link directory and date-aware slot checks
 - [x] Add 14 June and 14 July fusion forecasts, plus date-specific deadline / missable reminders where identified
-- [ ] Reconcile and separately index optional evening hangouts and phone invitations for each date
+- [x] Index 7 June and 8 July optional evening hangout route examples separately from regular Social Link availability
+- [x] Index June 12 / July 3 phone invitations, July 3 / July 17 day-off invites, July 15 trigger, July 2 date discrepancy and July 16 optional outing
+- [ ] Finish exact date-specific Social Link matrix reconciliation against the guidebook-derived calendar and daily route walkthroughs
 - [x] Preserve the seven-day future-detail spoiler boundary and existing May 23–31 daybook
 - [x] Update shared June schedule and weather lookup; retain July conditional slot logic
 - [x] Add June/July coverage counts, regression assertions, source notes and offline assets
 - [x] Update the public README and AI working README; require a fresh continuation prompt after every GitHub update
-- [ ] Run node tests/smoke.cjs in a real Node environment and resolve any failures
+- [x] Add GitHub Actions Node 22 smoke workflow for pull requests and feature-branch pushes
+- [ ] Confirm the native Node smoke workflow passes on the latest PR head
 - [ ] Verify the daybook on a real iPhone, desktop browser and offline after the PR is merged
-- [ ] Continue in-game checks for exact Social Link availability, conditional invitations, and weather discrepancies (June 25 and July 12)
+- [x] Resolve the June 25 weather label by aligning detailed three-slot data with the legacy afternoon/evening storm values
+- [ ] In-game verify the July 12 evening weather disagreement and conditional invitations / availability
 
-Implementation note: the daybook contains 61 new daily records, 28 fusion forecast entries, and date-specific deadline / missable reminders. Day/night candidates are generated from the existing weekly Social Link directory and date-aware restrictions; they are not a full transcription of every cell in the published date-specific matrix and are not guaranteed NPC appearances. Optional evening hangouts still need their own date-by-date index. Source confidence remains distinct from in-game verification. No save migration was introduced.
+Implementation note: the daybook contains 61 new daily records, 28 fusion forecast entries, and date-specific deadline / missable reminders. Day/night candidates are generated from the existing weekly Social Link directory and date-aware restrictions; they are not a full transcription of every cell in the published date-specific matrix and are not guaranteed NPC appearances. Optional evening hangouts are separately indexed for 7 June and 8 July route dates, but they are not an exhaustive list of every possible invitation. Phone and special day-off invitations are recorded separately. Source confidence remains distinct from in-game verification. No save migration was introduced.
+
+
+## v0.6.8 follow-up — June–July optional activities and verification (2026-11-28)
+- [x] Add seven June and eight July optional evening hangout route records, separate from regular Social Link candidates
+- [x] Add date-specific phone invitations, special day-off invitations, the room-entry trigger, and an optional movie outing
+- [x] Document the July 2 weekday/date discrepancy without presenting it as a confirmed invite date
+- [x] Reconcile June 25 weather: detailed sources agree on morning rain and afternoon/evening storm
+- [x] Retain the July 12 evening disagreement between the Golden calendar / two-slot weather table and one monthly walkthrough
+- [x] Use Arcana-only labels for June/July daybook candidates to avoid exposing unconfirmed identities
+- [x] Repair smoke-test harness exports and stale v0.6.7 / coverage-count assertions; add activity and invitation regression checks
+- [x] Add a GitHub Actions Node 22 smoke workflow (no Netlify deployment or preview workflow)
+- [ ] Complete the full date-specific Social Link availability matrix reconciliation; source tables disagree and are not in-game verified
+- [ ] Confirm native Node workflow passes on the latest PR head
+- [ ] Verify July 12 evening weather and remaining conditional events in-game
+- [ ] Perform real iPhone, desktop, offline and GitHub Pages visual checks after merge
+
+Implementation note: this follow-up adds source-route examples, not guaranteed appearances. June 25 is no longer labelled disputed; July 12 retains an explicit evening disagreement. No save key, save schema, JSON backup format, user progress, or seven-day spoiler boundary changed.
