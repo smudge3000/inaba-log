@@ -300,9 +300,10 @@ function personas(){let content;if(personaTab==='Index')content=personaIndexPage
 function inv(){return heading('TV World','Inventory','Track essentials and material targets manually.')+`<div class="grid">${card('Quick inventory',tbl(['Item','Have','Aim'],[['Goho-M',3],['Revival Bead',3],['SP items',8],['HP items',10],['Thick Hide',5]].map(x=>[x[0],`<input type="number" min="0" max="999" style="width:75px" data-field="inventory.${x[0]}" value="${state.inventory[x[0]]??''}" placeholder="?">`,x[1]])))}${card('Item tier list',tbl(['Tier','Item','Use'],items.map(x=>x.map(esc))))}</div>`}
 
 function spoilerIdentityCatalog(){
- const catalog=new Map(),add=(name,type='identity',label='Unconfirmed identity',arcana=null)=>{
+ const catalog=new Map(),arcanaNames=new Set(linkDirectory.map(x=>String(x[0]).toLowerCase())),add=(name,type='identity',label='Unconfirmed identity',arcana=null)=>{
   const n=String(name||'').trim();if(n.length<2||/^(sports club|cultural club|story link|sun club)$/i.test(n))return;
-  const key=n.toLowerCase();if(!catalog.has(key))catalog.set(key,{name:n,type,label,arcana});
+  const key=n.toLowerCase();if(arcanaNames.has(key)||(key.endsWith(' arcana')&&arcanaNames.has(key.slice(0,-7))))return;
+  if(!catalog.has(key))catalog.set(key,{name:n,type,label,arcana});
  };
  linkDirectory.forEach(([arc,name])=>add(name,'social','Unconfirmed Social Link',arc));
  [mayCalendarData,juneCalendarData,julyCalendarData].forEach(month=>Object.values(month||{}).forEach(day=>{
@@ -340,20 +341,22 @@ function removeIdentityConfirmation(name){
  const current=confirmedIdentityNames();
  change(()=>{if(!state.reveal||typeof state.reveal!=='object')state.reveal={};state.reveal.confirmedIdentities=current.filter(n=>String(n).toLowerCase()!==String(name).toLowerCase())});
 }
-function maskIdentityText(value,entry){
+function maskIdentityText(value,entry,confirmedParents=[]){
  let out=String(value),at=0;
  while((at=out.indexOf(entry.name,at))>=0){
   const before=at?out[at-1]:'',after=out[at+entry.name.length]||'';
+  const insideConfirmedParent=confirmedParents.some(parent=>{const start=out.lastIndexOf(parent.name,at);return start>=0&&at>=start&&at+entry.name.length<=start+parent.name.length&&parent.name.toLowerCase().includes(entry.name.toLowerCase())});
+  if(insideConfirmedParent){at+=entry.name.length;continue}
   if(!/[A-Za-z0-9]/.test(before)&&!/[A-Za-z0-9]/.test(after)){out=out.slice(0,at)+entry.label+out.slice(at+entry.name.length);at+=entry.label.length}
   else at+=entry.name.length;
  }
  return out;
 }
 function spoilerSafeHtml(html){
- const protectedEntries=spoilerIdentityCatalog().filter(entry=>!identityIsConfirmed(entry));
+ const allEntries=spoilerIdentityCatalog(),protectedEntries=allEntries.filter(entry=>!identityIsConfirmed(entry)),confirmedEntries=allEntries.filter(identityIsConfirmed);
  let safe=String(html),preserved=[];
  safe=safe.replace(/<textarea\b[^>]*>[\s\S]*?<\/textarea>/gi,match=>{const token='__INABA_USER_TEXT_'+preserved.length+'__';preserved.push(match);return token});
- const mask=value=>protectedEntries.reduce((out,entry)=>maskIdentityText(out,entry),String(value));
+ const mask=value=>protectedEntries.reduce((out,entry)=>maskIdentityText(out,entry,confirmedEntries),String(value));
  safe=safe.replace(/>([^<>]+)</g,(m,text)=>'>'+mask(text)+'<');
  safe=safe.replace(/\b(aria-label|title|alt|placeholder)="([^"]*)"/gi,(m,key,value)=>key+'="'+mask(value)+'"');
  safe=safe.replace(/\bhref="([^"]*)"/gi,(m,href)=>{
