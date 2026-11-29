@@ -383,9 +383,21 @@ Each pair must be researched, tested, and accepted before starting the next. Thi
 - [x] Keep the July 12 evening-weather disagreement and July 2 weekday discrepancy visible.
 - [x] Bump the app label to v0.7.3 and the service-worker cache key to `inaba-web-v073-july-study-invitation-qa-1` so updated static data is not served from the old cache.
 - [x] Add regression assertions for the July 11 fixed study, route-specific July 15 invitation caveat, and the single July 17 group-study/day-off event.
-- [x] Native GitHub Actions Node 22.23.5 smoke suite: 276/276 passed on PR #22 head `9169eb85c39ca7017ea0b500b66cf4c8c171ac2a` (run `46231088169`, job `141246812473`). The subsequent AI handoff sync advances the branch; recheck the live head's Actions result.
+- [x] Native GitHub Actions Node 22.23.5 smoke suite: 276/276 passed on PR #22 head `b32c69e287ecb7c38d4a0f86f48dde3d811e2431` (run `46231138497`, job `141246968283`).
+- [x] Squash-merge PR #22 into `main`: `de8f753408c65ac8b6adc24f382502c2e658c5ae`.
+- [x] Post-merge main-branch smoke suite: 276/276 passed (run `46231518468`, job `141248159896`).
+- [ ] Confirm GitHub Pages deployment run `46231518478` completes successfully; live visual inspection remains outstanding.
 - [ ] Complete real in-game checks for invitation eligibility, date-specific availability, and disputed weather. Do not claim the June/July calendar is in-game confirmed.
 - [ ] Complete real iPhone, desktop browser, offline, and live GitHub Pages visual checks.
-- [ ] Wait for the user to review and accept June/July before starting August + September.
+- [ ] Wait for the user to accept June/July before starting August + September.
 
-Implementation note: this update corrects and clarifies static July daybook data only. It does not change application logic, local-storage keys, the save schema, JSON backup format, or user progress. GitHub Pages remains the only production host. The PR must remain open and unmerged until the user reviews it; a successful PR smoke test is not a deployment or in-game verification.
+Implementation note: this update corrects and clarifies static July daybook data only. It does not change application logic, local-storage keys, the save schema, JSON backup format, or user progress. GitHub Pages remains the only production host. PR #22 was merged by explicit user request as `de8f753408c65ac8b6adc24f382502c2e658c5ae`; its successful smoke test is not itself proof of deployment or in-game verification.
+
+
+## 2026-11-29 — PR #22 merged and v0.7.3 published to main
+
+- [x] User explicitly requested the live update; squash-merged PR #22 into `main` as `de8f753408c65ac8b6adc24f382502c2e658c5ae`.
+- [x] Confirmed post-merge Node v22.23.5 smoke suite: 276/276 passed (run `46231518468`, job `141248159896`).
+- [ ] Verify GitHub Pages deployment run `46231518478` after its build/deploy jobs finish.
+- [ ] Real iPhone, desktop browser, offline, and visual checks remain outstanding.
+- [ ] June/July in-game verification and user acceptance remain outstanding; August + September must not start before acceptance.
