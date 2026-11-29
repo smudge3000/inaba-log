@@ -99,7 +99,7 @@ Each recipe should include:
 
 For normal fusion, retain the Arcana chart and level-selection rule as separate mechanics. Same-Arcana fusion uses its own level-selection behavior. Fixed special fusions bypass the normal Arcana chart and require their named ingredient set. Validate all recipe results against a P4G-specific calculator and an independent source where possible.
 
-The Fusion Lab should show every valid recipe in the full reference view. It may highlight currently accessible/practical options, but must not silently omit other valid recipes.
+The Fusion Lab should show every valid recipe in the full reference view. It may highlight currently accessible/practical options, but must not silently omit other valid recipes. Recipe-specific candidate inherited-skill pools and multi-step inheritance chains are part of the acceptance target; they are not present in the current 6,160-recipe data and must not be implied by the general inheritance-category display.
 
 ## 6. Availability and spoiler metadata
 
@@ -186,19 +186,23 @@ Use at least two independent sources for high-impact mechanics or disputed data 
 
 ## 11. Current repository baseline
 
-The app retains its original curated Velvet Room recommendations and now includes a separate full research dataset for the base-level 1–40 milestone:
+The current main branch contains the published v0.7.9 Persona research foundation. The separate acquisition-audit feature branch proposes v0.8.0; it is not merged or live.
 
 - personaData still contains 9 curated Persona recommendations used by existing build guidance; do not overwrite the user's roster or these editorial picks.
-- data/persona-index.js contains all 90 Golden Personas with base levels 1–40 inclusive. Each profile includes five stats, seven affinities, starting/natural skills and learn levels, inheritance type/categories, acquisition methods, Shuffle Time pools, protagonist fusion-level gate, Social Link/story notes, spoiler metadata, editorial guidance and field-level provenance.
-- data/persona-skills.js contains 183 distinct natural skill definitions with categories/elements, effects, targets, costs, skill-card notes and inheritance compatibility.
-- data/persona-fusion.js contains 6,160 normal two-Persona recipes across 88 normal-fusion results, two fixed special recipes, and a 205-entry ingredient catalog. Out-of-range ingredient records are summary-only. Triangle Spread remains deferred.
-- Source status is explicit: 77 inheritance profiles cross-checked, nine provisional due to the missing Ailment row in the main P4G chart, and four source disagreements documented. One skill-name terminology disagreement and one fusion recipe-count disagreement are also recorded.
+- data/persona-index.js contains 90 Golden Personas with base levels 1–40 inclusive. Each profile includes five stats, seven affinities, natural skills/learn levels, inheritance type/categories, acquisition methods, Shuffle Time pool status, protagonist fusion-level gate, explicit Social Link/story/unlock status, spoiler metadata and field-level provenance.
+- Acquisition classification: 75 profiles have listed Shuffle Time pools; 15 do not. Those 15 are one starting Persona, two fixed special-fusion results, ten same-Arcana-only normal-fusion results, and two other normal-fusion-only results. Method counts overlap: 88 are normal-fusion eligible, two are fixed-special-only, and one is the starting Persona.
+- No maximum-rank Social Link fusion gate applies to any in-scope base-level 1–40 result. Dungeon access, ingredient access, protagonist-level gates and special-spread availability remain separate conditions. Ten same-Arcana-only/no-pool profiles have a first-acquisition caveat because Triangle Spread is not indexed.
+- data/persona-skills.js contains 183 distinct natural skill definitions with categories/elements, effects, targets and costs. These are not structured Skill Card records; card sources/ranks/Chagall extraction levels remain deferred.
+- data/persona-fusion.js contains 6,160 normal two-Persona recipes across 88 normal-fusion results, two fixed special recipes and a 205-entry ingredient catalog. Out-of-range ingredient records are summary-only. Triangle Spread remains deferred.
+- Inheritance status after the acquisition audit: 81 profiles cross-checked; nine Ailment profiles remain in source disagreement. Four previously disputed Support profiles are now cross-checked by two additional P4G-specific matrices, with the narrower alternate retained as a provenance note.
+- Three Shuffle Time location conflicts remain explicit. Cross Spread is placed on July 20 by two P4G guides; the earliest Star/Pentagon Spread date remains disputed between July 10 and July 20.
+- One level-32 passive skill-name terminology disagreement and one fusion recipe-count disagreement remain documented. Recipe-specific inherited-skill candidates and multi-step inheritance chains are not indexed.
 - All 90 full profiles and all 205 ingredient identities remain hidden until explicit encounter confirmation. Count-only reveal does not bypass identity confirmation.
-- Combined PR #28 was merged into main as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. Main is v0.7.9 and GitHub Pages deployment run 46297192089 succeeded.
-- The Persona 1–40 milestone is complete and published. Main-branch GitHub Actions passed 386/386 checks (run 46297192168), including data integrity, spoiler masking and offline asset checks. Known source disagreements and provisional records remain explicit in the dataset and SOURCES.md; they are not silently treated as verified.
+- Main baseline: v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143. PR #28 merged as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. Main smoke run 46297433734 passed 386/386; GitHub Pages deployment run 46297433487 succeeded.
+- The 1–40 foundation is published, but full acceptance remains open until recipe-specific inherited-skill candidates/chains are addressed or the scope is explicitly re-approved. Known source disagreements remain visible rather than silently treated as verified.
 
 Do not overwrite the working curated recommendations or personal roster. Keep reference profiles, fusion ingredients and personal progress separate. Do not claim the all-205 compendium is complete.
- 
+
 ## 12. Phased work plan
 
 1. **Audit and schema:** reconcile current arrays, stable IDs, save fields and existing recipes; finalize a normalized, provenance-aware format without changing the local save schema.
@@ -217,13 +221,31 @@ Do not overwrite the working curated recommendations or personal roster. Keep re
 - All included names, levels, stats, affinities and skills have traceable provenance.
 - Every Persona with P4G base level 1–40 inclusive is present, with the expected roster count independently cross-checked.
 - Every in-range profile has complete, traceable stats, affinities, initial and natural skills/learn levels, inheritance, acquisition/availability and spoiler metadata; unknowns and conflicts remain explicit.
+- Social Link, story, dungeon and special-fusion unlock conditions are explicitly classified as confirmed not applicable, route-dependent, disputed or not yet researched. Empty arrays/nulls alone are not evidence of absence.
 - Every valid normal recipe and fixed special recipe producing an in-range result is indexed and validated, including required out-of-range ingredient records where applicable.
+- Recipe-specific candidate inherited skills are represented and clearly distinguished from guaranteed inheritance, or the user explicitly approves a revised scope that defers them.
 - All recipes are discoverable; practical options are highlighted rather than substituted for completeness.
 - Unknown values are explicit and never defaulted to neutral.
 - Future and major-spoiler records remain hidden by default.
 - Profile pages and searchable index use the same canonical records.
 - Existing roster/save data and current app functions remain compatible.
 - Existing smoke tests pass, with additional tests for the new datasets and spoiler behavior.
+
+## 15. Current acquisition-audit status (2026-11-29)
+
+The 1–40 dataset is implemented and published as a foundation, but the acceptance criteria above are not yet fully met.
+
+- Acquisition: 75 listed Shuffle Time pools; 15 no-pool routes classified as one starting Persona, two fixed special-fusion results, ten same-Arcana-only normal-fusion results and two other normal-fusion-only results. The ten same-Arcana-only/no-pool records have their first-acquisition caveat documented because Triangle Spread is outside scope.
+- Social Link: no maximum-rank Social Link fusion gate applies to any in-scope profile. This does not imply that dungeon access, ingredients, protagonist level or special-fusion methods are unrestricted.
+- Story and unlocks: Shuffle Time requires access to a listed dungeon; special fusion requires its spread method to be available. Two P4G guides place Cross Spread on July 20. Sources disagree on the earliest Star/Pentagon Spread date (July 10 versus July 20).
+- Acquisition disagreements: three Shuffle Time location conflicts remain recorded by source rather than flattened.
+- Inheritance: 81 profiles are cross-checked; nine Ailment profiles remain unresolved because P4G-specific sources provide conflicting eligible-category sets. Four Support-profile disagreements are now cross-checked against two additional P4G matrices; the alternate narrower source is retained.
+- Skills: 183 natural skill definitions are indexed. A complete Skill Card acquisition catalogue is deferred and is not represented as present.
+- Fusion: 6,160 normal two-Persona recipes and two fixed special recipes are indexed. Recipe-specific candidate inherited skills and multi-step inheritance chains are absent; this remains an open acceptance item. Out-of-range ingredient learnsets are summary-only.
+- Known terminology/count disagreements: one level-32 passive skill label and one fusion target's 241-versus-240 recipe count remain visible.
+- Triangle Spread remains outside the current implementation. Public source files are not encrypted; all identity protection is a rendered-interface safeguard.
+
+The next feature after this acceptance gate is the fishing and bug-catching tracker. Do not begin that feature until the user-facing scope and remaining inheritance-chain requirement are resolved. Do not begin December–January calendar research without separate explicit authorization.
 
 ## 14. Explicit non-goals for this planning phase
 
