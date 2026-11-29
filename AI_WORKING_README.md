@@ -302,7 +302,7 @@ Counts are inventory indicators only. They do not establish correctness, complet
 Verified repository baseline when this section was written:
 - Default branch: `main`.
 - Latest app release label in the current PR: **v0.6.8**.
-- Latest app service-worker cache key in the current PR: `inaba-web-v068-june-july-daybook-1`.
+- Latest app service-worker cache key in the current PR: `inaba-web-v068-june-july-daybook-3`.
 - Latest app-content update: **PR #21**, June–July day/night daybook, currently open and not merged.
 - Current branch: `feat/june-july-daybook`.
 - App-code commits in PR #21: initial June–July implementation `3c05e5449f7253aa2c90469afbc89ffb3d14910e` and fusion / missable follow-up `eb86bae46d59da82dbacbdde5bc502bdc22b2ff3`. Documentation handoff commits are also included; read the live branch head from GitHub before making further edits.
@@ -416,5 +416,5 @@ Final pre-edit checklist:
 - June 25 weather was reconciled: Golden calendar and June walkthrough agree on morning rain and afternoon/evening rain-thunder; TenSquare3's two-slot storm forecast and the legacy two-slot Thunder/Thunder values correspond to the latter two periods. Remove the former unresolved discrepancy label.
 - July 12 weather remains partially disputed: Golden calendar plus TenSquare3 support morning rain, afternoon storm and evening cloud; the July walkthrough gives evening rain. Keep the two-source match and mark evening for in-game verification.
 - The full date-specific Social Link matrix is not yet complete. The Golden calendar says its matrix is guidebook-derived and may contain errors; Zoel's day-by-day availability and TenSquare3's route-specific activity dates do not always align. Do not flatten disagreements into a single guaranteed list.
-- Daybook candidate labels now show Arcana categories rather than character identities. This protects the user's explicit no-unconfirmed-identities rule in the June/July detail cards.
+- Daybook candidate labels and June/July daily summaries now use generic Arcana / event-category wording rather than legacy named-entity note strings. This protects the user's explicit no-unconfirmed-identities rule in the June/July detail cards.
 - Added a GitHub Actions Node 22 smoke workflow for PRs and feature-branch pushes. Wait for its native run before claiming the full Node suite passes.
