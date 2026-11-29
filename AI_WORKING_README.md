@@ -285,7 +285,7 @@ Known counts from the roadmap and existing data work:
 Counts are inventory indicators only. They do not establish correctness, completeness, or personal-save eligibility. Recompute them from the code before changing coverage copy.
 
 ### Dungeon and combat reference
-- `data/bathhouse.js` contains a ten-floor Steamy Bathhouse index with normal/rainy spawn notes, chest and rare-chest contents.
+- `data/bathhouse.js` contains a ten-floor dungeon index with normal/rainy spawn notes, chest and rare-chest contents.
 - `data/expansion.js` includes a 25-record third-dungeon enemy dataset and related combat reference.
 - Selected boss guidance is spoiler-gated.
 - Blank affinity fields mean unknown/unrecorded, not neutral.
