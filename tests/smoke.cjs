@@ -28,7 +28,7 @@ const memory=new Map([['inaba-log-v01',JSON.stringify({date:'2011-05-26',level:2
 const localStorage={getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v)};
 const window={scrollTo(){}};
 const run=new Function('document','localStorage','window',data+'\n'+bathhouse+'\n'+personaIndex+'\n'+personaSkills+'\n'+personaFusion+'\n'+mayCalendar+'\n'+lateCalendar+'\n'+expansion+'\n'+juneCalendar+'\n'+julyCalendar+'\n' +augSepCalendar+'\n'+octNovCalendar+'\n'+strategist+'\n'+coverage+'\n'+script+`
-return {get state(){return state},go,render,shiftDay,answerPage,calendar,todayAnswers,quickReferencePage,questPage,answerRows,weatherFor,sections,schoolAnswers,quests,dailyWeather,julyFacts,extraSchedule,books,spoilerFar,deadlineRows,coverageAudit,dateCoverageGaps,timelineNotes,timelineSlot,rankChoices,rankChoiceCard,linkDirectory,thirdShadows,bathhouseFloors,slotStatus,linkStatus,dungeonAvailable,strategistBrief,strategistCoverage,strategistFillPlan,strategistPrep,setPath,save,setDate(d){state.date=d;viewMonth='';calendarPreview='';render()},setQuery(v){answerQuery=v;render()},setMode(v){answerMode=v;render()},setFuture(v){answerFuture=v;render()},setTab(t){questTab=t;render()},setPersonaIndexReveal(v){personaIndexReveal=v;render()},mayCalendarData,juneCalendarData,julyCalendarData,augustCalendarData,septemberCalendarData,octoberCalendarData,novemberCalendarData,monthlyCalendarCard,spoilerIdentityCatalog,identityIsConfirmed,confirmIdentityByName,removeIdentityConfirmation,personaIndexData,personaSkillCatalog,personaFusionRecipes,personaFusionIngredientIndex,personaSpecialFusionRecipes,personaFusionResearchMeta,personaData,bathhouseFloorGuide}`);
+return {get state(){return state},go,render,shiftDay,answerPage,calendar,today,todayAnswers,quickReferencePage,questSummary,questPage,answerRows,weatherFor,sections,schoolAnswers,quests,dailyWeather,julyFacts,extraSchedule,books,spoilerFar,deadlineRows,coverageAudit,dateCoverageGaps,timelineNotes,timelineSlot,rankChoices,rankChoiceCard,linkDirectory,thirdShadows,bathhouseFloors,slotStatus,linkStatus,dungeonAvailable,strategistBrief,strategistCoverage,strategistFillPlan,strategistPrep,setPath,save,setDate(d){state.date=d;viewMonth='';calendarPreview='';render()},setQuery(v){answerQuery=v;render()},setMode(v){answerMode=v;render()},setFuture(v){answerFuture=v;render()},setTab(t){questTab=t;render()},setPersonaIndexReveal(v){personaIndexReveal=v;render()},mayCalendarData,juneCalendarData,julyCalendarData,augustCalendarData,septemberCalendarData,octoberCalendarData,novemberCalendarData,monthlyCalendarCard,mayCalendarCard,dailyScheduleCard,socialDirectoryPage,personaLevelGuide,skillCoach,searchPage,combat,readiness,battleObjectives,tierListsPage,spoilerSafeHtml,spoilerIdentityCatalog,identityIsConfirmed,hasUnconfirmedCharacterReference,safeIdentityText,identityCandidateVisible,questIdentityVisible,rescueIdentityConfirmed,confirmIdentityByName,removeIdentityConfirmation,personaIndexData,personaSkillCatalog,personaFusionRecipes,personaFusionIngredientIndex,personaSpecialFusionRecipes,personaFusionResearchMeta,personaData,bathhouseFloorGuide}`);
 const a=run(document,localStorage,window),output=()=>document.querySelector('#main').innerHTML;
 const tab=(id,action='homeTab')=>handlers.click({target:{closest(sel){return sel==='button'?{dataset:{act:action,tab:id}}:null}}});
 const checks=[];const check=(name,v)=>checks.push({name,ok:!!v});
@@ -368,5 +368,33 @@ check('Quick Reference page is included in the final rendered-output guard',html
 check('Quick Reference app version and offline cache match',html.includes('aria-label="App version 0.7.9">v0.7.9</span>')&&sw.includes('inaba-web-v079-persona-1-40-complete-1'));
 
 const failed=checks.filter(x=>!x.ok);
+// Strict encounter-confirmation regression checks. Run these last so their isolated
+// state changes cannot affect the legacy persistence and calendar assertions above.
+a.linkDirectory.forEach(([arc])=>a.setPath('links.'+arc,0));
+a.setPath('reveal.confirmedIdentities',[]);
+a.setPath('roster',[]);
+a.setPath('seen',{});
+a.setPath('rescued',false);
+a.setPath('done.spoilerEncounter1Reached',false);
+a.quests.forEach(q=>a.setPath('quest.'+q[0],'Not started'));
+a.render();
+const safe=fn=>a.spoilerSafeHtml(fn());
+const pendingLink=a.linkDirectory.find(([arc,name])=>!a.identityIsConfirmed({name,type:'social',arcana:arc}));
+check('Social Links directory hides unconfirmed records rather than masking names only',!!pendingLink&&!safe(a.socialDirectoryPage()).includes(pendingLink[0])&&!safe(a.socialDirectoryPage()).includes(pendingLink[4]));
+check('Plan daily schedule hides guide candidates without encounter confirmation',!safe(a.dailyScheduleCard('2011-05-26')).includes('Magician Arcana')&&!safe(a.dailyScheduleCard('2011-05-26')).includes('Jester Arcana'));
+check('Calendar hides unconfirmed named interactions and their associated details',!safe(a.mayCalendarCard('2011-05-29')).includes('Special Chariot / Strength invitation')&&!safe(a.mayCalendarCard('2011-05-29')).includes('Kanji-rescue condition'));
+check('Timeline removes character-specific note segments but preserves unrelated date notes',!a.timelineNotes('2011-05-23',true).join(' ').includes('Adachi')&&a.timelineNotes('2011-05-23',true).join(' ').includes('Quest 18'));
+check('Persona level guide hides roles and recommendations for unconfirmed profiles',safe(a.personaLevelGuide()).includes('No encounter-confirmed Persona recommendations')&&!safe(a.personaLevelGuide()).includes('SP sustain'));
+check('Skill coach hides unconfirmed skills, weaknesses and build notes',safe(a.skillCoach()).includes('No encounter-confirmed Persona profiles')&&!safe(a.skillCoach()).includes('Weak to'));
+check('Tier lists hide unconfirmed Persona recommendations',!safe(a.tierListsPage()).includes('SP sustain')&&!safe(a.tierListsPage()).includes('Physical'));
+check('Global search excludes unconfirmed Persona profiles',safe(a.searchPage('Sarasvati')).includes('No matching confirmed')&&!safe(a.searchPage('Sarasvati')).includes('SP recovery'));
+check('Combat hides level and HP for unseen encounters',safe(a.combat()).includes('Hidden until encountered')&&!safe(a.combat()).includes('Lv 12 /'));
+check('Encounter readiness does not infer a boss encounter from date or level',safe(a.readiness()).includes('Encounter-specific preparation remains hidden')&&!safe(a.readiness()).includes('24–27'));
+check('Battle objectives hide unconfirmed Persona, encounter and rescue details',!safe(a.battleObjectives()).includes('Sarasvati')&&!safe(a.battleObjectives()).includes('Contrarian King')&&!safe(a.battleObjectives()).includes('Rescue Kanji'));
+check('Today dashboard hides unconfirmed story deadline metric',!safe(a.today()).includes('<span>Rescue</span>'));
+check('Deadline reminders omit unconfirmed character and rescue references',!JSON.stringify(a.deadlineRows()).includes('Rescue'));
+check('Unaccepted quest journal entries do not expose titles, locations or tasks',(()=>{const q=a.quests.find(x=>a.state.quest[x[0]]==='Not started');return !!q&&!safe(a.questPage()).includes(q[1])&&!safe(a.questPage()).includes(q[4])})());
+check('Strategist does not surface date-inferred rescue deadline or boss preparation',!JSON.stringify(a.strategistBrief()).toLowerCase().includes('rescue deadline')&&!JSON.stringify(a.strategistBrief()).toLowerCase().includes('boss preparation'));
+
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
