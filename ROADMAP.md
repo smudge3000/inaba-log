@@ -170,8 +170,8 @@ Use feature branches and pull requests. Keep production on main. Use GitHub Page
 
 
 ## v0.6.2 — May 23 focus and Bathhouse floor loot
-- [x] Add collapsible floor-by-floor Steamy Bathhouse Shadow, rainy-day spawn, chest and rare-chest index for floors 1–10
-- [x] Add floor guide to Combat when Steamy Bathhouse is selected
+- [x] Add collapsible floor-by-floor dungeon Shadow, rainy-day spawn, chest and rare-chest index for floors 1–10
+- [x] Add floor guide to Combat when that dungeon is selected
 - [x] Add the 10-floor dataset to offline service-worker cache
 - [x] Surface Bathhouse floor coverage in the live coverage audit
 - [x] Refresh visible app version to v0.6.2
