@@ -57,7 +57,7 @@ Changes should be made on feature branches and submitted as pull requests target
 
 PR [#28](https://github.com/smudge3000/p0gger0n1/pull/28) merged into `main` as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`, publishing the Daily-life Quick Reference and the integrated Persona base-level 1–40 dataset. The Persona acquisition/prerequisite acceptance audit remains open; the integration should not be described as fully researched until that audit is complete. The published app is v0.7.9 with service-worker cache `inaba-web-v079-persona-1-40-complete-1`. Main-branch GitHub Actions smoke tests passed **386/386** (run 46297433734), and the GitHub Pages build/deployment succeeded (run 46297433487). No real-browser visual inspection is claimed.
 
-PR [#32](https://github.com/smudge3000/p0gger0n1/pull/32) is open from `feat/persona-acquisition-prerequisite-audit`. It proposes v0.8.0 with explicit Persona acquisition/prerequisite statuses, special-fusion spread requirements, visible source disagreements and new regression tests. The latest branch smoke run passed **393/393** (run 46301588640). It is not merged or live. Keep main at v0.7.9 until the user authorizes the PR merge and GitHub Pages deployment is verified.
+PR [#32](https://github.com/smudge3000/p0gger0n1/pull/32) is open from `feat/persona-acquisition-prerequisite-audit`. It proposes v0.8.0 with explicit Persona acquisition/prerequisite statuses, special-fusion spread requirements, visible source disagreements and new regression tests. The latest implementation-head smoke run passed **393/393** (run 46301760729). It is not merged or live. Keep main at v0.7.9 until the user authorizes the PR merge and GitHub Pages deployment is verified.
 
 ## June/July source research follow-up (2026-11-29)
 
