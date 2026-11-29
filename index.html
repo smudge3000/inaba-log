@@ -143,7 +143,7 @@ function timelineNotes(d,detail=false){
  if(spoilerFar(d)&&!detail)return ['Spoiler zone · future details hidden'];
  if(skippedLateDate(d))return ['No regular playable day'];
  if(timelineAnchors[d])notes.push(timelineAnchors[d]);
- if(ans.length)notes.push([...new Set(ans.map(x=>x[1]))].join(' / ')+' answer available');
+ if(ans.length&&allowed)notes.push([...new Set(ans.map(x=>x[1]))].join(' / ')+' answer available');
  if(examInfo(d))notes.push('Exam checkpoint');
  if(examEvents.some(x=>x[2]===d))notes.push('Exam results');
  if(allowed){if(known?.[1])notes.push(known[1]);if(r?.[4])notes.push(r[4])}
