@@ -1,7 +1,4 @@
-/* P4G-specific skill definitions used by the level 1–40 Persona learnsets.
- * Derived from Golden skill rows and the shared P4 skill table; effects are normalized from source effect templates.
- * Inheritance matrix categories are source-indexed weights, not yet independently or in-game verified.
- */
+// Searchable P4G skill reference for skills learned naturally by the base-level 1–40 Persona roster.
 const personaSkillIndexData = [
   {
     "id": "1",
@@ -10,16 +7,20 @@ const personaSkillIndexData = [
     "category": "Fire",
     "target": "1 foe",
     "cost": "4 SP",
-    "effect": "√40 power",
+    "effect": "40 base power; 1 hit; 98% accuracy",
     "unique": false,
     "skillCardSource": "Ukobach",
     "inheritanceMatrixElement": "fir",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -43,17 +44,32 @@ const personaSkillIndexData = [
       "fire",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "ice"
-    ]
+      "ice",
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "3",
@@ -62,16 +78,20 @@ const personaSkillIndexData = [
     "category": "Fire",
     "target": "1 foe",
     "cost": "12 SP",
-    "effect": "√160 power",
+    "effect": "160 base power; 1 hit; 98% accuracy",
     "unique": false,
     "skillCardSource": "Mara",
     "inheritanceMatrixElement": "fir",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -87,17 +107,32 @@ const personaSkillIndexData = [
       "fire",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "ice"
-    ]
+      "ice",
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "2",
@@ -106,16 +141,20 @@ const personaSkillIndexData = [
     "category": "Fire",
     "target": "1 foe",
     "cost": "8 SP",
-    "effect": "√100 power",
+    "effect": "100 base power; 1 hit; 98% accuracy",
     "unique": false,
     "skillCardSource": "Lamia",
     "inheritanceMatrixElement": "fir",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -167,35 +206,54 @@ const personaSkillIndexData = [
       "fire",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "ice"
-    ]
+      "ice",
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "574",
     "name": "Ailment Boost",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
-    "effect": "Ailment affliction rate x1.25",
+    "target": "-",
+    "cost": "No cost",
+    "effect": "ailment affliction rate x1.25",
     "unique": false,
     "skillCardSource": "Nozuchi",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -211,26 +269,58 @@ const personaSkillIndexData = [
         "learnedAt": 30
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "549",
     "name": "Alertness",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Lowers chances of being ambushed",
     "unique": false,
     "skillCardSource": "Saki Mitama",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -242,8 +332,36 @@ const personaSkillIndexData = [
         "learnedAt": "Innate"
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "93",
@@ -252,16 +370,20 @@ const personaSkillIndexData = [
     "category": "Ailment",
     "target": "All foes",
     "cost": "12 SP",
-    "effect": "50% Exhaustion",
+    "effect": "1 hit; 100% accuracy; 50% Exhaustion",
     "unique": false,
     "skillCardSource": "Narcissus",
     "inheritanceMatrixElement": "ail",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -278,34 +400,53 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "dark",
       "almighty",
-      "ailment",
+      "support",
+      "dark",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "light"
-    ]
+      "light",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "551",
     "name": "Apt Pupil",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
-    "effect": "Crit rate x2",
+    "target": "-",
+    "cost": "No cost",
+    "effect": "crit rate x2",
     "unique": false,
     "skillCardSource": "Okuninushi",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -313,8 +454,36 @@ const personaSkillIndexData = [
         "learnedAt": 39
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "161",
@@ -323,16 +492,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "9% HP",
-    "effect": "√45 power, 2 hits, 35% Fear",
+    "effect": "45 base power; 2 hits; 90% accuracy; 35% Fear",
     "unique": false,
     "skillCardSource": "Valkyrie",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -359,14 +532,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "122",
@@ -375,16 +563,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "10% HP",
-    "effect": "√100 power, 20% critical rate",
+    "effect": "100 base power; 1 hit; 90% accuracy; 20% critical",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -399,14 +591,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "162",
@@ -415,16 +622,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "All foes",
     "cost": "16% HP",
-    "effect": "√50 power, 1–2 hits, 25% Fear",
+    "effect": "50 base power; 1–2 hits; 90% accuracy; 25% Fear",
     "unique": false,
     "skillCardSource": "Ose",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -443,32 +654,51 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "563",
     "name": "Auto-Maraku",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
-    "effect": "Begins battle with Marakukaja",
+    "target": "-",
+    "cost": "No cost",
+    "effect": "begins battle with Marakukaja",
     "unique": false,
     "skillCardSource": "Setanta",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -476,26 +706,58 @@ const personaSkillIndexData = [
         "learnedAt": 39
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "547",
     "name": "Auto-Rakukaja",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
-    "effect": "Begins battle with Rakukaja",
+    "target": "-",
+    "cost": "No cost",
+    "effect": "begins battle with Rakukaja",
     "unique": false,
     "skillCardSource": "Take-Minakata",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -511,26 +773,58 @@ const personaSkillIndexData = [
         "learnedAt": 30
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "548",
     "name": "Auto-Sukukaja",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
-    "effect": "Begins battle with Sukukaja",
+    "target": "-",
+    "cost": "No cost",
+    "effect": "begins battle with Sukukaja",
     "unique": false,
     "skillCardSource": "Makami",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -554,26 +848,58 @@ const personaSkillIndexData = [
         "learnedAt": 29
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "546",
     "name": "Auto-Tarukaja",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
-    "effect": "Begins battle with Tarukaja",
+    "target": "-",
+    "cost": "No cost",
+    "effect": "begins battle with Tarukaja",
     "unique": false,
     "skillCardSource": "Gurr",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -589,8 +915,36 @@ const personaSkillIndexData = [
         "learnedAt": "Innate"
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "88",
@@ -599,16 +953,20 @@ const personaSkillIndexData = [
     "category": "Ailment",
     "target": "1 foe",
     "cost": "5 SP",
-    "effect": "70% Rage",
+    "effect": "1 hit; 100% accuracy; 70% Rage",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "ail",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -625,16 +983,31 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "dark",
       "almighty",
-      "ailment",
+      "support",
+      "dark",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "light"
-    ]
+      "light",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "120",
@@ -643,16 +1016,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "6% HP",
-    "effect": "√60 power, 20% critical rate",
+    "effect": "60 base power; 1 hit; 90% accuracy; 20% critical",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -675,14 +1052,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "168",
@@ -691,16 +1083,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "16% HP",
-    "effect": "√130 power, 85% accuracy, 35% critical rate",
+    "effect": "130 base power; 1 hit; 85% accuracy; 35% critical",
     "unique": false,
     "skillCardSource": "Orthrus",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -719,14 +1115,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "242",
@@ -735,16 +1146,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "1 ally",
     "cost": "18 SP",
-    "effect": "Adds Elec resistance for 3 turns",
+    "effect": "1 hit; 100% accuracy; adds Elec resistance for 3 turns",
     "unique": false,
     "skillCardSource": "Triglav",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -770,14 +1185,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "165",
@@ -786,16 +1217,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "12% HP",
-    "effect": "√50 power, 1–3 hits, 35% Exhaustion",
+    "effect": "50 base power; 1–3 hits; 90% accuracy; 35% Exhaustion",
     "unique": false,
     "skillCardSource": "Vetala",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -818,14 +1253,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "26",
@@ -834,16 +1284,20 @@ const personaSkillIndexData = [
     "category": "Ice",
     "target": "1 foe",
     "cost": "4 SP",
-    "effect": "√40 power",
+    "effect": "40 base power; 1 hit; 98% accuracy",
     "unique": false,
     "skillCardSource": "Forneus",
     "inheritanceMatrixElement": "ice",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -867,17 +1321,32 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "fire"
-    ]
+      "fire",
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "27",
@@ -886,16 +1355,20 @@ const personaSkillIndexData = [
     "category": "Ice",
     "target": "1 foe",
     "cost": "8 SP",
-    "effect": "√100 power",
+    "effect": "100 base power; 1 hit; 98% accuracy",
     "unique": false,
     "skillCardSource": "Ganga",
     "inheritanceMatrixElement": "ice",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -935,17 +1408,32 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "fire"
-    ]
+      "fire",
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "163",
@@ -954,16 +1442,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "10% HP",
-    "effect": "√80 power, 35% Enervation",
+    "effect": "80 base power; 1 hit; 90% accuracy; 35% Enervation",
     "unique": false,
     "skillCardSource": "Yomotsu-Ikusa",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -982,14 +1474,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "121",
@@ -998,16 +1505,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "5% HP",
-    "effect": "√65 power, 20% critical rate",
+    "effect": "65 base power; 1 hit; 90% accuracy; 20% critical",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1026,32 +1537,51 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "566",
     "name": "Confuse Boost",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Confusion affliction rate x1.25",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1079,26 +1609,58 @@ const personaSkillIndexData = [
         "learnedAt": 43
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "579",
     "name": "Cool Breeze",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "8% max HP + SP restore after battle",
     "unique": false,
     "skillCardSource": "Yatagarasu",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1110,26 +1672,58 @@ const personaSkillIndexData = [
         "learnedAt": 46
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "534",
     "name": "Counter",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "10% chance to repel phys dmg taken",
     "unique": false,
     "skillCardSource": "Rakshasa",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1145,26 +1739,58 @@ const personaSkillIndexData = [
         "learnedAt": "Innate"
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "535",
     "name": "Counterstrike",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "15% chance to repel phys dmg taken",
     "unique": false,
     "skillCardSource": "Fuu-Ki",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1176,8 +1802,36 @@ const personaSkillIndexData = [
         "learnedAt": 35
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "158",
@@ -1186,16 +1840,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "All foes",
     "cost": "14% HP",
-    "effect": "√90 power, 80% accuracy, 25% Rage",
+    "effect": "90 base power; 1 hit; 80% accuracy; 25% Rage",
     "unique": false,
     "skillCardSource": "Gorgon",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1214,14 +1872,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "174",
@@ -1230,16 +1903,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "14% HP",
-    "effect": "√120 power, Dmg dealt x1.5 on Downed foes",
+    "effect": "120 base power; 1 hit; 90% accuracy; dmg dealt x1.5 on Downed foes",
     "unique": false,
     "skillCardSource": "Oni",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1254,14 +1931,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "224",
@@ -1270,16 +1962,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "All foes",
     "cost": "10 SP",
-    "effect": "Removes -kaja effects",
+    "effect": "1 hit; 100% accuracy; removes -kaja effects",
     "unique": false,
     "skillCardSource": "Mokoi",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1321,14 +2017,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "217",
@@ -1337,16 +2049,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "All allies",
     "cost": "10 SP",
-    "effect": "Removes -kunda effects",
+    "effect": "1 hit; 100% accuracy; removes -kunda effects",
     "unique": false,
     "skillCardSource": "Senri",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1392,14 +2108,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "192",
@@ -1408,16 +2140,20 @@ const personaSkillIndexData = [
     "category": "Recovery",
     "target": "1 ally",
     "cost": "3 SP",
-    "effect": "√50 power, HP restore",
+    "effect": "50 base power; 1 hit; 100% accuracy; HP restore",
     "unique": false,
     "skillCardSource": "Pixie",
     "inheritanceMatrixElement": "rec",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1443,15 +2179,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "light",
       "almighty",
+      "support",
+      "light",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "dark",
-      "ailment"
-    ]
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "194",
@@ -1460,16 +2211,20 @@ const personaSkillIndexData = [
     "category": "Recovery",
     "target": "1 ally",
     "cost": "18 SP",
-    "effect": "100% HP restore",
+    "effect": "1 hit; 100% accuracy; 100% HP restore",
     "unique": false,
     "skillCardSource": "Kikuri-Hime",
     "inheritanceMatrixElement": "rec",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1483,15 +2238,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "light",
       "almighty",
+      "support",
+      "light",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "dark",
-      "ailment"
-    ]
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "193",
@@ -1500,16 +2270,20 @@ const personaSkillIndexData = [
     "category": "Recovery",
     "target": "1 ally",
     "cost": "6 SP",
-    "effect": "√160 power, HP restore",
+    "effect": "160 base power; 1 hit; 100% accuracy; HP restore",
     "unique": false,
     "skillCardSource": "Nigi Mitama",
     "inheritanceMatrixElement": "rec",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1551,33 +2325,52 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "light",
       "almighty",
+      "support",
+      "light",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "dark",
-      "ailment"
-    ]
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "558",
     "name": "Divine Grace",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "HP restore skill pwr x1.5",
     "unique": false,
     "skillCardSource": "Neko Shogun",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1589,26 +2382,58 @@ const personaSkillIndexData = [
         "learnedAt": 37
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "516",
     "name": "Dodge Elec",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Elec evasion x1.15",
     "unique": false,
     "skillCardSource": "Ara Mitama",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1632,26 +2457,58 @@ const personaSkillIndexData = [
         "learnedAt": 35
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "510",
     "name": "Dodge Fire",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Fire evasion x1.15",
     "unique": false,
     "skillCardSource": "High Pixie",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1667,26 +2524,58 @@ const personaSkillIndexData = [
         "learnedAt": 24
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "512",
     "name": "Dodge Ice",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Ice evasion x1.15",
     "unique": false,
     "skillCardSource": "Dis",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1722,26 +2611,58 @@ const personaSkillIndexData = [
         "learnedAt": 25
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "508",
     "name": "Dodge Physical",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Phys evasion x1.15",
     "unique": false,
     "skillCardSource": "Baphomet",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1757,26 +2678,58 @@ const personaSkillIndexData = [
         "learnedAt": 33
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "514",
     "name": "Dodge Wind",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Wind evasion x1.15",
     "unique": false,
     "skillCardSource": "Andras",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1796,8 +2749,36 @@ const personaSkillIndexData = [
         "learnedAt": 25
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "124",
@@ -1806,16 +2787,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "8% HP",
-    "effect": "√40 power, 2 hits, 15% critical rate",
+    "effect": "40 base power; 2 hits; 90% accuracy; 15% critical",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1830,32 +2815,51 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "523",
     "name": "Elec Boost",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Elec dmg dealt x1.25",
     "unique": false,
     "skillCardSource": "Oberon",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1871,8 +2875,36 @@ const personaSkillIndexData = [
         "learnedAt": "Innate"
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "239",
@@ -1881,16 +2913,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "1 foe",
     "cost": "15 SP",
-    "effect": "Removes Elec resistance for 3 turns",
+    "effect": "1 hit; 100% accuracy; removes Elec resistance for 3 turns",
     "unique": false,
     "skillCardSource": "Hachiman",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1904,32 +2940,52 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "559",
     "name": "Endure",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
-    "effect": "Survive with 1 HP after a mortal blow once per battle",
+    "target": "-",
+    "cost": "No cost",
+    "effect": "survive with 1 HP after a mortal blow once per battle",
     "unique": false,
     "skillCardSource": "Ganesha",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1937,8 +2993,36 @@ const personaSkillIndexData = [
         "learnedAt": 34
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "207",
@@ -1947,16 +3031,20 @@ const personaSkillIndexData = [
     "category": "Recovery",
     "target": "All allies",
     "cost": "18 SP",
-    "effect": "Removes Exhaustion, Enervation",
+    "effect": "1 hit; 100% accuracy; removes Exhaustion, Enervation",
     "unique": false,
     "skillCardSource": "Sati",
     "inheritanceMatrixElement": "rec",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -1970,33 +3058,52 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "light",
       "almighty",
+      "support",
+      "light",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "dark",
-      "ailment"
-    ]
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "573",
     "name": "Enervate Boost",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Enervation affliction rate x1.25",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2008,8 +3115,36 @@ const personaSkillIndexData = [
         "learnedAt": 12
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "94",
@@ -2018,16 +3153,20 @@ const personaSkillIndexData = [
     "category": "Ailment",
     "target": "1 foe",
     "cost": "5 SP",
-    "effect": "70% Enervation",
+    "effect": "1 hit; 100% accuracy; 70% Enervation",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "ail",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2048,34 +3187,53 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "dark",
       "almighty",
-      "ailment",
+      "support",
+      "dark",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "light"
-    ]
+      "light",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "517",
     "name": "Evade Elec",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Elec evasion x1.4",
     "unique": false,
     "skillCardSource": "Seiten Taisei",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2083,26 +3241,58 @@ const personaSkillIndexData = [
         "learnedAt": 46
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "511",
     "name": "Evade Fire",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Fire evasion x1.4",
     "unique": false,
     "skillCardSource": "Atropos",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2110,26 +3300,58 @@ const personaSkillIndexData = [
         "learnedAt": 35
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "513",
     "name": "Evade Ice",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Ice evasion x1.4",
     "unique": false,
     "skillCardSource": "White Rider",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2137,26 +3359,58 @@ const personaSkillIndexData = [
         "learnedAt": 36
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "515",
     "name": "Evade Wind",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Wind evasion x1.4",
     "unique": false,
     "skillCardSource": "Vasuki",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2164,8 +3418,36 @@ const personaSkillIndexData = [
         "learnedAt": 36
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "86",
@@ -2174,16 +3456,20 @@ const personaSkillIndexData = [
     "category": "Ailment",
     "target": "All foes",
     "cost": "12 SP",
-    "effect": "40% Fear",
+    "effect": "1 hit; 100% accuracy; 40% Fear",
     "unique": false,
     "skillCardSource": "Incubus",
     "inheritanceMatrixElement": "ail",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2200,16 +3486,31 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "dark",
       "almighty",
-      "ailment",
+      "support",
+      "dark",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "light"
-    ]
+      "light",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "85",
@@ -2218,16 +3519,20 @@ const personaSkillIndexData = [
     "category": "Ailment",
     "target": "1 foe",
     "cost": "5 SP",
-    "effect": "70% Fear",
+    "effect": "1 hit; 100% accuracy; 70% Fear",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "ail",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2248,34 +3553,53 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "dark",
       "almighty",
-      "ailment",
+      "support",
+      "dark",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "light"
-    ]
+      "light",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "568",
     "name": "Exhaust Boost",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Exhaustion affliction rate x1.25",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2287,8 +3611,36 @@ const personaSkillIndexData = [
         "learnedAt": 19
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "128",
@@ -2297,16 +3649,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "14% HP",
-    "effect": "√125 power, 20% critical rate",
+    "effect": "125 base power; 1 hit; 90% accuracy; 20% critical",
     "unique": false,
     "skillCardSource": "Raja Naga",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2337,32 +3693,51 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "570",
     "name": "Fear Boost",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Fear affliction rate x1.25",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2374,26 +3749,58 @@ const personaSkillIndexData = [
         "learnedAt": 24
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "520",
     "name": "Fire Amp",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Fire dmg dealt x1.5",
     "unique": false,
     "skillCardSource": "Black Frost",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2401,26 +3808,58 @@ const personaSkillIndexData = [
         "learnedAt": 42
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "519",
     "name": "Fire Boost",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Fire dmg dealt x1.25",
     "unique": false,
     "skillCardSource": "Hua Po",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2444,8 +3883,36 @@ const personaSkillIndexData = [
         "learnedAt": 35
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "236",
@@ -2454,16 +3921,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "1 foe",
     "cost": "15 SP",
-    "effect": "Removes Fire resistance for 3 turns",
+    "effect": "1 hit; 100% accuracy; removes Fire resistance for 3 turns",
     "unique": false,
     "skillCardSource": "Gdon",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2485,14 +3956,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "98",
@@ -2501,16 +3988,20 @@ const personaSkillIndexData = [
     "category": "Ailment",
     "target": "All foes",
     "cost": "12 SP",
-    "effect": "40% Silence",
+    "effect": "1 hit; 100% accuracy; 40% Silence",
     "unique": false,
     "skillCardSource": "Mada",
     "inheritanceMatrixElement": "ail",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2527,16 +4018,31 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "dark",
       "almighty",
-      "ailment",
+      "support",
+      "dark",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "light"
-    ]
+      "light",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "99",
@@ -2545,16 +4051,20 @@ const personaSkillIndexData = [
     "category": "Almighty",
     "target": "1 foe",
     "cost": "8 SP",
-    "effect": "Raises ailment susceptibility for 3 turns",
+    "effect": "1 hit; 100% accuracy; raises ailment susceptibility for 3 turns",
     "unique": false,
     "skillCardSource": "Legion",
     "inheritanceMatrixElement": "alm",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2580,14 +4090,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "145",
@@ -2596,16 +4122,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "All foes",
     "cost": "12% HP",
-    "effect": "√80 power, 85% accuracy",
+    "effect": "80 base power; 1 hit; 85% accuracy",
     "unique": false,
     "skillCardSource": "Ares",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2624,14 +4154,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "14",
@@ -2640,16 +4185,20 @@ const personaSkillIndexData = [
     "category": "Wind",
     "target": "1 foe",
     "cost": "4 SP",
-    "effect": "√40 power",
+    "effect": "40 base power; 1 hit; 98% accuracy",
     "unique": false,
     "skillCardSource": "Cu Sith",
     "inheritanceMatrixElement": "win",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2677,17 +4226,32 @@ const personaSkillIndexData = [
       "fire",
       "ice",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "elec"
-    ]
+      "elec",
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "15",
@@ -2696,16 +4260,20 @@ const personaSkillIndexData = [
     "category": "Wind",
     "target": "1 foe",
     "cost": "8 SP",
-    "effect": "√100 power",
+    "effect": "100 base power; 1 hit; 98% accuracy",
     "unique": false,
     "skillCardSource": "Kusi Mitama",
     "inheritanceMatrixElement": "win",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2745,17 +4313,32 @@ const personaSkillIndexData = [
       "fire",
       "ice",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "elec"
-    ]
+      "elec",
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "87",
@@ -2764,16 +4347,20 @@ const personaSkillIndexData = [
     "category": "Dark",
     "target": "All foes",
     "cost": "28 SP",
-    "effect": "100% instakill when Fear",
+    "effect": "1 hit; 100% accuracy; 100% instakill when Fear",
     "unique": false,
     "skillCardSource": "Niddhoggr",
     "inheritanceMatrixElement": "dar",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2795,15 +4382,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "dark",
       "almighty",
-      "ailment",
-      "support"
+      "support",
+      "dark"
     ],
     "nonInheritableByTypes": [
       "light",
-      "recovery"
-    ]
+      "ailment",
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "243",
@@ -2812,16 +4414,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "1 ally",
     "cost": "18 SP",
-    "effect": "Adds Wind resistance for 3 turns",
+    "effect": "1 hit; 100% accuracy; adds Wind resistance for 3 turns",
     "unique": false,
     "skillCardSource": "Ananta",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2839,32 +4445,52 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "543",
     "name": "Growth 1",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "25% exp gained when not active",
     "unique": false,
     "skillCardSource": "Phoenix",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2880,26 +4506,58 @@ const personaSkillIndexData = [
         "learnedAt": 21
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "544",
     "name": "Growth 2",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "50% exp gained when not active",
     "unique": false,
     "skillCardSource": "Shiki-Ouji",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2911,8 +4569,36 @@ const personaSkillIndexData = [
         "learnedAt": 44
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "61",
@@ -2921,16 +4607,20 @@ const personaSkillIndexData = [
     "category": "Light",
     "target": "1 foe",
     "cost": "8 SP",
-    "effect": "25% instakill",
+    "effect": "1 hit; 100% accuracy; 25% instakill",
     "unique": false,
     "skillCardSource": "Principality",
     "inheritanceMatrixElement": "lig",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -2960,33 +4650,52 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "light",
       "almighty",
-      "recovery",
-      "support"
+      "support",
+      "light",
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "dark",
-      "ailment"
-    ]
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "575",
     "name": "Hama Boost",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Light instakill affliction rate x1.25",
     "unique": false,
     "skillCardSource": "Angel",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3010,8 +4719,36 @@ const personaSkillIndexData = [
         "learnedAt": 36
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "62",
@@ -3020,16 +4757,20 @@ const personaSkillIndexData = [
     "category": "Light",
     "target": "1 foe",
     "cost": "15 SP",
-    "effect": "60% instakill",
+    "effect": "1 hit; 100% accuracy; 60% instakill",
     "unique": false,
     "skillCardSource": "Throne",
     "inheritanceMatrixElement": "lig",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3047,15 +4788,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "light",
       "almighty",
-      "recovery",
-      "support"
+      "support",
+      "light",
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "dark",
-      "ailment"
-    ]
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "147",
@@ -3064,16 +4820,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "All foes",
     "cost": "16% HP",
-    "effect": "√90 power, 80% accuracy",
+    "effect": "90 base power; 1 hit; 80% accuracy",
     "unique": false,
     "skillCardSource": "Flauros",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3088,14 +4848,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "157",
@@ -3104,16 +4879,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "9% HP",
-    "effect": "√50 power, 2 hits, 35% Rage",
+    "effect": "50 base power; 2 hits; 90% accuracy; 35% Rage",
     "unique": false,
     "skillCardSource": "Orobas",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3132,32 +4911,51 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "521",
     "name": "Ice Boost",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Ice dmg dealt x1.25",
     "unique": false,
     "skillCardSource": "King Frost",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3189,8 +4987,36 @@ const personaSkillIndexData = [
         "learnedAt": 39
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "237",
@@ -3199,16 +5025,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "1 foe",
     "cost": "15 SP",
-    "effect": "Removes Ice resistance for 3 turns",
+    "effect": "1 hit; 100% accuracy; removes Ice resistance for 3 turns",
     "unique": false,
     "skillCardSource": "Lakshmi",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3226,32 +5056,52 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "540",
     "name": "Invigorate 1",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "3 SP restore each turn",
     "unique": false,
     "skillCardSource": "Ame-no-Uzume",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3263,26 +5113,58 @@ const personaSkillIndexData = [
         "learnedAt": 20
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "541",
     "name": "Invigorate 2",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "5 SP restore each turn",
     "unique": false,
     "skillCardSource": "Barong",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3294,8 +5176,36 @@ const personaSkillIndexData = [
         "learnedAt": 26
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "125",
@@ -3304,16 +5214,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "10% HP",
-    "effect": "√50 power, 1–3 hits, 10% critical rate",
+    "effect": "50 base power; 1–3 hits; 90% accuracy; 10% critical",
     "unique": false,
     "skillCardSource": "Titan",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3332,14 +5246,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "101",
@@ -3348,16 +5277,20 @@ const personaSkillIndexData = [
     "category": "Almighty",
     "target": "1 foe",
     "cost": "3 SP",
-    "effect": "30 dmg dealt, HP restore",
+    "effect": "1 hit; 100% accuracy; 30 dmg dealt, HP restore",
     "unique": false,
     "skillCardSource": "Kaiwan",
     "inheritanceMatrixElement": "alm",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3379,14 +5312,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "29",
@@ -3395,16 +5344,20 @@ const personaSkillIndexData = [
     "category": "Ice",
     "target": "All foes",
     "cost": "10 SP",
-    "effect": "√40 power",
+    "effect": "40 base power; 1 hit; 95% accuracy",
     "unique": false,
     "skillCardSource": "Jack Frost",
     "inheritanceMatrixElement": "ice",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3436,17 +5389,32 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "fire"
-    ]
+      "fire",
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "30",
@@ -3455,16 +5423,20 @@ const personaSkillIndexData = [
     "category": "Ice",
     "target": "All foes",
     "cost": "16 SP",
-    "effect": "√100 power",
+    "effect": "100 base power; 1 hit; 95% accuracy",
     "unique": false,
     "skillCardSource": "Genbu",
     "inheritanceMatrixElement": "ice",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3488,17 +5460,32 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "fire"
-    ]
+      "fire",
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "17",
@@ -3507,16 +5494,20 @@ const personaSkillIndexData = [
     "category": "Wind",
     "target": "All foes",
     "cost": "10 SP",
-    "effect": "√40 power",
+    "effect": "40 base power; 1 hit; 95% accuracy",
     "unique": false,
     "skillCardSource": "Anzu",
     "inheritanceMatrixElement": "win",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3548,17 +5539,32 @@ const personaSkillIndexData = [
       "fire",
       "ice",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "elec"
-    ]
+      "elec",
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "18",
@@ -3567,16 +5573,20 @@ const personaSkillIndexData = [
     "category": "Wind",
     "target": "All foes",
     "cost": "16 SP",
-    "effect": "√100 power",
+    "effect": "100 base power; 1 hit; 95% accuracy",
     "unique": false,
     "skillCardSource": "Clotho",
     "inheritanceMatrixElement": "win",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3588,17 +5598,32 @@ const personaSkillIndexData = [
       "fire",
       "ice",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "elec"
-    ]
+      "elec",
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "63",
@@ -3607,16 +5632,20 @@ const personaSkillIndexData = [
     "category": "Light",
     "target": "All foes",
     "cost": "18 SP",
-    "effect": "30% instakill",
+    "effect": "1 hit; 100% accuracy; 30% instakill",
     "unique": false,
     "skillCardSource": "Virtue",
     "inheritanceMatrixElement": "lig",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3650,15 +5679,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "light",
       "almighty",
-      "recovery",
-      "support"
+      "support",
+      "light",
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "dark",
-      "ailment"
-    ]
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "97",
@@ -3667,16 +5711,20 @@ const personaSkillIndexData = [
     "category": "Ailment",
     "target": "1 foe",
     "cost": "5 SP",
-    "effect": "70% Silence",
+    "effect": "1 hit; 100% accuracy; 70% Silence",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "ail",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3701,16 +5749,31 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "dark",
       "almighty",
-      "ailment",
+      "support",
+      "dark",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "light"
-    ]
+      "light",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "232",
@@ -3719,16 +5782,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "All foes",
     "cost": "18 SP",
-    "effect": "Removes Makarakarn",
+    "effect": "1 hit; 100% accuracy; removes Makarakarn",
     "unique": false,
     "skillCardSource": "Lachesis",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3742,14 +5809,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "74",
@@ -3758,16 +5841,20 @@ const personaSkillIndexData = [
     "category": "Dark",
     "target": "All foes",
     "cost": "18 SP",
-    "effect": "30% instakill",
+    "effect": "1 hit; 100% accuracy; 30% instakill",
     "unique": false,
     "skillCardSource": "Ippon-Datara",
     "inheritanceMatrixElement": "dar",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3797,15 +5884,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "dark",
       "almighty",
-      "ailment",
-      "support"
+      "support",
+      "dark"
     ],
     "nonInheritableByTypes": [
       "light",
-      "recovery"
-    ]
+      "ailment",
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "4",
@@ -3814,16 +5916,20 @@ const personaSkillIndexData = [
     "category": "Fire",
     "target": "All foes",
     "cost": "10 SP",
-    "effect": "√40 power",
+    "effect": "40 base power; 1 hit; 95% accuracy",
     "unique": false,
     "skillCardSource": "Berith",
     "inheritanceMatrixElement": "fir",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3855,17 +5961,32 @@ const personaSkillIndexData = [
       "fire",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "ice"
-    ]
+      "ice",
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "5",
@@ -3874,16 +5995,20 @@ const personaSkillIndexData = [
     "category": "Fire",
     "target": "All foes",
     "cost": "16 SP",
-    "effect": "√100 power",
+    "effect": "100 base power; 1 hit; 95% accuracy",
     "unique": false,
     "skillCardSource": "Pyro Jack",
     "inheritanceMatrixElement": "fir",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3923,17 +6048,32 @@ const personaSkillIndexData = [
       "fire",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "ice"
-    ]
+      "ice",
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "223",
@@ -3942,16 +6082,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "All allies",
     "cost": "24 SP",
-    "effect": "Defense x1.33 for 3 turns",
+    "effect": "1 hit; 100% accuracy; defense x1.33 for 3 turns",
     "unique": false,
     "skillCardSource": "Parvati",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -3977,14 +6121,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "221",
@@ -3993,16 +6153,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "All allies",
     "cost": "24 SP",
-    "effect": "Hit and evasion x1.33 for 3 turns",
+    "effect": "1 hit; 100% accuracy; hit and evasion x1.33 for 3 turns",
     "unique": false,
     "skillCardSource": "Quetzalcoatl",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -4016,14 +6180,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "214",
@@ -4032,16 +6212,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "All foes",
     "cost": "24 SP",
-    "effect": "Hit and evasion x0.66 for 3 turns",
+    "effect": "1 hit; 100% accuracy; hit and evasion x0.66 for 3 turns",
     "unique": false,
     "skillCardSource": "Kurama Tengu",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -4059,14 +6243,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "219",
@@ -4075,16 +6275,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "All allies",
     "cost": "24 SP",
-    "effect": "Attack x1.33 for 3 turns",
+    "effect": "1 hit; 100% accuracy; attack x1.33 for 3 turns",
     "unique": false,
     "skillCardSource": "Kushinada-Hime",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -4102,14 +6306,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "212",
@@ -4118,16 +6338,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "All foes",
     "cost": "24 SP",
-    "effect": "Attack x0.66 for 3 turns",
+    "effect": "1 hit; 100% accuracy; attack x0.66 for 3 turns",
     "unique": false,
     "skillCardSource": "Seiryu",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -4145,14 +6369,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "42",
@@ -4161,16 +6401,20 @@ const personaSkillIndexData = [
     "category": "Electric",
     "target": "All foes",
     "cost": "10 SP",
-    "effect": "√40 power",
+    "effect": "40 base power; 1 hit; 95% accuracy",
     "unique": false,
     "skillCardSource": "Xiezhai",
     "inheritanceMatrixElement": "ele",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -4206,17 +6450,32 @@ const personaSkillIndexData = [
       "fire",
       "ice",
       "elec",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "wind"
-    ]
+      "wind",
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "43",
@@ -4225,16 +6484,20 @@ const personaSkillIndexData = [
     "category": "Electric",
     "target": "All foes",
     "cost": "16 SP",
-    "effect": "√100 power",
+    "effect": "100 base power; 1 hit; 95% accuracy",
     "unique": false,
     "skillCardSource": "Dominion",
     "inheritanceMatrixElement": "ele",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -4262,17 +6525,32 @@ const personaSkillIndexData = [
       "fire",
       "ice",
       "elec",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "wind"
-    ]
+      "wind",
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "200",
@@ -4281,16 +6559,20 @@ const personaSkillIndexData = [
     "category": "Recovery",
     "target": "All allies",
     "cost": "6 SP",
-    "effect": "Removes Rage, Fear, Confusion",
+    "effect": "1 hit; 100% accuracy; removes Rage, Fear, Confusion",
     "unique": false,
     "skillCardSource": "Apsaras",
     "inheritanceMatrixElement": "rec",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -4328,15 +6610,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "light",
       "almighty",
+      "support",
+      "light",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "dark",
-      "ailment"
-    ]
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "195",
@@ -4345,16 +6642,20 @@ const personaSkillIndexData = [
     "category": "Recovery",
     "target": "All allies",
     "cost": "7 SP",
-    "effect": "√40 power, HP restore",
+    "effect": "40 base power; 1 hit; 100% accuracy; HP restore",
     "unique": false,
     "skillCardSource": "Sarasvati",
     "inheritanceMatrixElement": "rec",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -4404,15 +6705,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "light",
       "almighty",
+      "support",
+      "light",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "dark",
-      "ailment"
-    ]
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "196",
@@ -4421,16 +6737,20 @@ const personaSkillIndexData = [
     "category": "Recovery",
     "target": "All allies",
     "cost": "12 SP",
-    "effect": "√140 power, HP restore",
+    "effect": "140 base power; 1 hit; 100% accuracy; HP restore",
     "unique": false,
     "skillCardSource": "Undine",
     "inheritanceMatrixElement": "rec",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -4456,15 +6776,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "light",
       "almighty",
+      "support",
+      "light",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "dark",
-      "ailment"
-    ]
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "51",
@@ -4473,16 +6808,20 @@ const personaSkillIndexData = [
     "category": "Almighty",
     "target": "All foes",
     "cost": "15 SP",
-    "effect": "√120 power",
+    "effect": "120 base power; 1 hit; 95% accuracy",
     "unique": false,
     "skillCardSource": "Thoth",
     "inheritanceMatrixElement": "alm",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -4500,32 +6839,52 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "228",
     "name": "Mind Charge",
     "element": "sup",
     "category": "Support",
-    "target": "Self",
+    "target": "-",
     "cost": "15 SP",
-    "effect": "Dmg dealt by next magic attack x2.5",
+    "effect": "1 hit; 100% accuracy; dmg dealt by next magic attack x2.5",
     "unique": false,
     "skillCardSource": "Alice",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -4555,14 +6914,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "156",
@@ -4571,16 +6946,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "All foes",
     "cost": "14% HP",
-    "effect": "√90 power, 80% accuracy, 25% Confusion",
+    "effect": "90 base power; 1 hit; 80% accuracy; 25% Confusion",
     "unique": false,
     "skillCardSource": "Pale Rider",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -4607,14 +6986,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "72",
@@ -4623,16 +7017,20 @@ const personaSkillIndexData = [
     "category": "Dark",
     "target": "1 foe",
     "cost": "8 SP",
-    "effect": "25% instakill",
+    "effect": "1 hit; 100% accuracy; 25% instakill",
     "unique": false,
     "skillCardSource": "Lilim",
     "inheritanceMatrixElement": "dar",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -4662,33 +7060,52 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "dark",
       "almighty",
-      "ailment",
-      "support"
+      "support",
+      "dark"
     ],
     "nonInheritableByTypes": [
       "light",
-      "recovery"
-    ]
+      "ailment",
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "576",
     "name": "Mudo Boost",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Dark instakill affliction rate x1.25",
     "unique": false,
     "skillCardSource": "Mot",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -4712,8 +7129,36 @@ const personaSkillIndexData = [
         "learnedAt": 45
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "73",
@@ -4722,16 +7167,20 @@ const personaSkillIndexData = [
     "category": "Dark",
     "target": "1 foe",
     "cost": "15 SP",
-    "effect": "60% instakill",
+    "effect": "1 hit; 100% accuracy; 60% instakill",
     "unique": false,
     "skillCardSource": "Loa",
     "inheritanceMatrixElement": "dar",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -4761,15 +7210,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "dark",
       "almighty",
-      "ailment",
-      "support"
+      "support",
+      "dark"
     ],
     "nonInheritableByTypes": [
       "light",
-      "recovery"
-    ]
+      "ailment",
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "159",
@@ -4778,16 +7242,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "9% HP",
-    "effect": "√60 power, 35% Silence",
+    "effect": "60 base power; 1 hit; 90% accuracy; 35% Silence",
     "unique": false,
     "skillCardSource": "Archangel",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -4810,14 +7278,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "166",
@@ -4826,16 +7309,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "All foes",
     "cost": "18% HP",
-    "effect": "√110 power, 80% accuracy, 25% Exhaustion",
+    "effect": "110 base power; 1 hit; 80% accuracy; 25% Exhaustion",
     "unique": false,
     "skillCardSource": "Pazuzu",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -4850,14 +7337,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "206",
@@ -4866,16 +7368,20 @@ const personaSkillIndexData = [
     "category": "Recovery",
     "target": "1 ally",
     "cost": "3 SP",
-    "effect": "Removes Exhaustion, Enervation",
+    "effect": "1 hit; 100% accuracy; removes Exhaustion, Enervation",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "rec",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -4901,33 +7407,52 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "light",
       "almighty",
+      "support",
+      "light",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "dark",
-      "ailment"
-    ]
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "498",
     "name": "Null Confuse",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
-    "effect": "Prevents Confusion",
+    "target": "-",
+    "cost": "No cost",
+    "effect": "prevents Confusion",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -4943,26 +7468,58 @@ const personaSkillIndexData = [
         "learnedAt": 40
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "496",
     "name": "Null Dark",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
-    "effect": "Nullifies Dark dmg taken",
+    "target": "-",
+    "cost": "No cost",
+    "effect": "nullifies Dark dmg taken",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -4970,26 +7527,58 @@ const personaSkillIndexData = [
         "learnedAt": 44
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "505",
     "name": "Null Enervate",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
-    "effect": "Prevents Enervation",
+    "target": "-",
+    "cost": "No cost",
+    "effect": "prevents Enervation",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5001,26 +7590,58 @@ const personaSkillIndexData = [
         "learnedAt": 32
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "501",
     "name": "Null Fear",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
-    "effect": "Prevents Fear",
+    "target": "-",
+    "cost": "No cost",
+    "effect": "prevents Fear",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5028,26 +7649,58 @@ const personaSkillIndexData = [
         "learnedAt": 43
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "477",
     "name": "Null Fire",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
-    "effect": "Nullifies Fire dmg taken",
+    "target": "-",
+    "cost": "No cost",
+    "effect": "nullifies Fire dmg taken",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5059,26 +7712,58 @@ const personaSkillIndexData = [
         "learnedAt": 40
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "481",
     "name": "Null Ice",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
-    "effect": "Nullifies Ice dmg taken",
+    "target": "-",
+    "cost": "No cost",
+    "effect": "nullifies Ice dmg taken",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5086,26 +7771,58 @@ const personaSkillIndexData = [
         "learnedAt": 45
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "500",
     "name": "Null Mute",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
-    "effect": "Prevents Silence",
+    "target": "-",
+    "cost": "No cost",
+    "effect": "prevents Silence",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5113,26 +7830,58 @@ const personaSkillIndexData = [
         "learnedAt": 37
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "503",
     "name": "Null Poison",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
-    "effect": "Prevents Poison",
+    "target": "-",
+    "cost": "No cost",
+    "effect": "prevents Poison",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5144,26 +7893,58 @@ const personaSkillIndexData = [
         "learnedAt": 31
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "502",
     "name": "Null Rage",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
-    "effect": "Prevents Rage",
+    "target": "-",
+    "cost": "No cost",
+    "effect": "prevents Rage",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5175,26 +7956,58 @@ const personaSkillIndexData = [
         "learnedAt": 26
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "489",
     "name": "Null Wind",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
-    "effect": "Nullifies Wind dmg taken",
+    "target": "-",
+    "cost": "No cost",
+    "effect": "nullifies Wind dmg taken",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5202,8 +8015,36 @@ const personaSkillIndexData = [
         "learnedAt": 23
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "95",
@@ -5212,16 +8053,20 @@ const personaSkillIndexData = [
     "category": "Ailment",
     "target": "All foes",
     "cost": "12 SP",
-    "effect": "50% Enervation",
+    "effect": "1 hit; 100% accuracy; 50% Enervation",
     "unique": false,
     "skillCardSource": "Alraune",
     "inheritanceMatrixElement": "ail",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5234,16 +8079,31 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "dark",
       "almighty",
-      "ailment",
+      "support",
+      "dark",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "light"
-    ]
+      "light",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "199",
@@ -5252,16 +8112,20 @@ const personaSkillIndexData = [
     "category": "Recovery",
     "target": "1 ally",
     "cost": "3 SP",
-    "effect": "Removes Rage, Fear, Confusion",
+    "effect": "1 hit; 100% accuracy; removes Rage, Fear, Confusion",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "rec",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5291,15 +8155,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "light",
       "almighty",
+      "support",
+      "light",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "dark",
-      "ailment"
-    ]
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "90",
@@ -5308,16 +8187,20 @@ const personaSkillIndexData = [
     "category": "Ailment",
     "target": "1 foe",
     "cost": "5 SP",
-    "effect": "70% Poison",
+    "effect": "1 hit; 100% accuracy; 70% Poison",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "ail",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5338,34 +8221,53 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "dark",
       "almighty",
-      "ailment",
+      "support",
+      "dark",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "light"
-    ]
+      "light",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "567",
     "name": "Poison Boost",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Poison affliction rate x1.25",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5389,8 +8291,36 @@ const personaSkillIndexData = [
         "learnedAt": 25
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "91",
@@ -5399,16 +8329,20 @@ const personaSkillIndexData = [
     "category": "Ailment",
     "target": "All foes",
     "cost": "12 SP",
-    "effect": "50% Poison",
+    "effect": "1 hit; 100% accuracy; 50% Poison",
     "unique": false,
     "skillCardSource": "Omoikane",
     "inheritanceMatrixElement": "ail",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5445,16 +8379,31 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "dark",
       "almighty",
-      "ailment",
+      "support",
+      "dark",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "light"
-    ]
+      "light",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "151",
@@ -5463,16 +8412,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "9% HP",
-    "effect": "√60 power, 35% Poison",
+    "effect": "60 base power; 1 hit; 90% accuracy; 35% Poison",
     "unique": false,
     "skillCardSource": "Eligor",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5491,14 +8444,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "202",
@@ -5507,16 +8475,20 @@ const personaSkillIndexData = [
     "category": "Recovery",
     "target": "1 ally",
     "cost": "3 SP",
-    "effect": "Removes Poison",
+    "effect": "1 hit; 100% accuracy; removes Poison",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "rec",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5534,33 +8506,52 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "light",
       "almighty",
+      "support",
+      "light",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "dark",
-      "ailment"
-    ]
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "227",
     "name": "Power Charge",
     "element": "sup",
     "category": "Support",
-    "target": "Self",
+    "target": "-",
     "cost": "15 SP",
-    "effect": "Dmg dealt by next phys attack x2.5",
+    "effect": "1 hit; 100% accuracy; dmg dealt by next phys attack x2.5",
     "unique": false,
     "skillCardSource": "Yoshitsune",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5590,14 +8581,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "144",
@@ -5606,16 +8613,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "14% HP",
-    "effect": "√120 power, 80% accuracy, 25% critical rate",
+    "effect": "120 base power; 1 hit; 80% accuracy; 25% critical",
     "unique": false,
     "skillCardSource": "Power",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5634,14 +8645,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "83",
@@ -5650,16 +8676,20 @@ const personaSkillIndexData = [
     "category": "Ailment",
     "target": "1 foe",
     "cost": "5 SP",
-    "effect": "70% Confusion",
+    "effect": "1 hit; 100% accuracy; 70% Confusion",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "ail",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5680,34 +8710,53 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "dark",
       "almighty",
-      "ailment",
+      "support",
+      "dark",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "light"
-    ]
+      "light",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "571",
     "name": "Rage Boost",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Rage affliction rate x1.25",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5719,8 +8768,36 @@ const personaSkillIndexData = [
         "learnedAt": 16
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "222",
@@ -5729,16 +8806,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "1 ally",
     "cost": "12 SP",
-    "effect": "Defense x1.33 for 3 turns",
+    "effect": "1 hit; 100% accuracy; defense x1.33 for 3 turns",
     "unique": false,
     "skillCardSource": "Shiisaa",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5780,14 +8861,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "215",
@@ -5796,16 +8893,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "1 foe",
     "cost": "12 SP",
-    "effect": "Defense x0.66 for 3 turns",
+    "effect": "1 hit; 100% accuracy; defense x0.66 for 3 turns",
     "unique": false,
     "skillCardSource": "Nata Taishi",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5851,14 +8952,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "171",
@@ -5867,16 +8984,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "All foes",
     "cost": "12% HP",
-    "effect": "√40 power, 1–3 hits, 75% accuracy",
+    "effect": "40 base power; 1–3 hits; 75% accuracy",
     "unique": false,
     "skillCardSource": "Matador",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5907,14 +9028,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "201",
@@ -5923,16 +9059,20 @@ const personaSkillIndexData = [
     "category": "Recovery",
     "target": "1 ally",
     "cost": "3 SP",
-    "effect": "Removes Down, Dizzy",
+    "effect": "1 hit; 100% accuracy; removes Down, Dizzy",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "rec",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -5954,15 +9094,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "light",
       "almighty",
+      "support",
+      "light",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "dark",
-      "ailment"
-    ]
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "209",
@@ -5971,16 +9126,20 @@ const personaSkillIndexData = [
     "category": "Recovery",
     "target": "1 ally",
     "cost": "8 SP",
-    "effect": "50% HP restore after reviving",
+    "effect": "1 hit; 100% accuracy; 50% HP restore after reviving",
     "unique": false,
     "skillCardSource": "Queen Mab",
     "inheritanceMatrixElement": "rec",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6002,15 +9161,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "light",
       "almighty",
+      "support",
+      "light",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "dark",
-      "ailment"
-    ]
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "240",
@@ -6019,16 +9193,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "1 ally",
     "cost": "18 SP",
-    "effect": "Adds Fire resistance for 3 turns",
+    "effect": "1 hit; 100% accuracy; adds Fire resistance for 3 turns",
     "unique": false,
     "skillCardSource": "Yamata-no-Orochi",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6054,32 +9232,52 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "537",
     "name": "Regenerate 1",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "2% HP restore each turn",
     "unique": false,
     "skillCardSource": "Sylph",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6091,26 +9289,58 @@ const personaSkillIndexData = [
         "learnedAt": 12
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "538",
     "name": "Regenerate 2",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "4% HP restore each turn",
     "unique": false,
     "skillCardSource": "Titania",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6126,26 +9356,58 @@ const personaSkillIndexData = [
         "learnedAt": 23
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "582",
     "name": "Resist Confuse",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Confusion susceptibility x0.5",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6161,26 +9423,58 @@ const personaSkillIndexData = [
         "learnedAt": 20
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "495",
     "name": "Resist Dark",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Dark susceptibility x0.5",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6188,26 +9482,58 @@ const personaSkillIndexData = [
         "learnedAt": 39
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "587",
     "name": "Resist Dizzy",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Dizzy susceptibility x0.5",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6219,26 +9545,58 @@ const personaSkillIndexData = [
         "learnedAt": 9
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "484",
     "name": "Resist Elec",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Elec dmg taken x0.5",
     "unique": false,
     "skillCardSource": "Kumbhanda",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6246,26 +9604,58 @@ const personaSkillIndexData = [
         "learnedAt": 12
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "585",
     "name": "Resist Enervate",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Enervation susceptibility x0.5",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6277,26 +9667,58 @@ const personaSkillIndexData = [
         "learnedAt": 38
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "584",
     "name": "Resist Exhaust",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Exhaustion susceptibility x0.5",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6308,26 +9730,58 @@ const personaSkillIndexData = [
         "learnedAt": 41
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "583",
     "name": "Resist Fear",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Fear susceptibility x0.5",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6335,26 +9789,58 @@ const personaSkillIndexData = [
         "learnedAt": 19
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "476",
     "name": "Resist Fire",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Fire dmg taken x0.5",
     "unique": false,
     "skillCardSource": "Mother Harlot",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6370,26 +9856,58 @@ const personaSkillIndexData = [
         "learnedAt": 26
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "480",
     "name": "Resist Ice",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Ice dmg taken x0.5",
     "unique": false,
     "skillCardSource": "Suzaku",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6401,26 +9919,58 @@ const personaSkillIndexData = [
         "learnedAt": 33
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "492",
     "name": "Resist Light",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Light susceptibility x0.5",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6428,26 +9978,58 @@ const personaSkillIndexData = [
         "learnedAt": 27
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "588",
     "name": "Resist Mute",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Silence susceptibility x0.5",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6455,26 +10037,58 @@ const personaSkillIndexData = [
         "learnedAt": 31
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "472",
     "name": "Resist Physical",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Phys dmg taken x0.5",
     "unique": false,
     "skillCardSource": "Jinn",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6498,26 +10112,58 @@ const personaSkillIndexData = [
         "learnedAt": 27
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "581",
     "name": "Resist Poison",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Poison susceptibility x0.5",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6525,26 +10171,58 @@ const personaSkillIndexData = [
         "learnedAt": 11
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "586",
     "name": "Resist Rage",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Rage susceptibility x0.5",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6552,26 +10230,58 @@ const personaSkillIndexData = [
         "learnedAt": 20
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "488",
     "name": "Resist Wind",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Wind dmg taken x0.5",
     "unique": false,
     "skillCardSource": "Chernobog",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6579,8 +10289,36 @@ const personaSkillIndexData = [
         "learnedAt": 9
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "160",
@@ -6589,16 +10327,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "All foes",
     "cost": "14% HP",
-    "effect": "√90 power, 80% accuracy, 25% Silence",
+    "effect": "90 base power; 1 hit; 80% accuracy; 25% Silence",
     "unique": false,
     "skillCardSource": "Mithra",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6613,32 +10355,51 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "550",
     "name": "Sharp Student",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
-    "effect": "Incoming crit rate x0.5",
+    "target": "-",
+    "cost": "No cost",
+    "effect": "incoming crit rate x0.5",
     "unique": false,
     "skillCardSource": "Loki",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6658,26 +10419,58 @@ const personaSkillIndexData = [
         "learnedAt": 14
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "569",
     "name": "Silence Boost",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Silence affliction rate x1.25",
     "unique": false,
     "skillCardSource": null,
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6693,8 +10486,36 @@ const personaSkillIndexData = [
         "learnedAt": 18
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "149",
@@ -6703,16 +10524,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "8% HP",
-    "effect": "√85 power, 20% critical rate",
+    "effect": "85 base power; 1 hit; 98% accuracy; 20% critical",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6731,14 +10556,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "150",
@@ -6747,16 +10587,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "5% HP",
-    "effect": "√70 power, 85% accuracy, 20% critical rate",
+    "effect": "70 base power; 1 hit; 85% accuracy; 20% critical",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6775,14 +10619,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "155",
@@ -6791,16 +10650,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "9% HP",
-    "effect": "√60 power, 35% Confusion",
+    "effect": "60 base power; 1 hit; 90% accuracy; 35% Confusion",
     "unique": false,
     "skillCardSource": "Sandman",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6819,14 +10682,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "123",
@@ -6835,16 +10713,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "8% HP",
-    "effect": "√75 power, 25% critical rate",
+    "effect": "75 base power; 1 hit; 90% accuracy; 25% critical",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6867,14 +10749,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "92",
@@ -6883,16 +10780,20 @@ const personaSkillIndexData = [
     "category": "Ailment",
     "target": "1 foe",
     "cost": "5 SP",
-    "effect": "70% Exhaustion",
+    "effect": "1 hit; 100% accuracy; 70% Exhaustion",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "ail",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6921,16 +10822,31 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "dark",
       "almighty",
-      "ailment",
+      "support",
+      "dark",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "light"
-    ]
+      "light",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "102",
@@ -6939,16 +10855,20 @@ const personaSkillIndexData = [
     "category": "Almighty",
     "target": "1 foe",
     "cost": "3 SP",
-    "effect": "30 dmg dealt, SP restore",
+    "effect": "1 hit; 100% accuracy; 30 dmg dealt, SP restore",
     "unique": false,
     "skillCardSource": "Succubus",
     "inheritanceMatrixElement": "alm",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -6966,14 +10886,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "100",
@@ -6982,16 +10918,20 @@ const personaSkillIndexData = [
     "category": "Almighty",
     "target": "Universal",
     "cost": "5 SP",
-    "effect": "Raises ailment susceptibility for 3 turns",
+    "effect": "1 hit; 100% accuracy; raises ailment susceptibility for 3 turns",
     "unique": false,
     "skillCardSource": "Baal Zebul",
     "inheritanceMatrixElement": "alm",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7013,14 +10953,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "220",
@@ -7029,16 +10985,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "1 ally",
     "cost": "12 SP",
-    "effect": "Hit and evasion x1.33 for 3 turns",
+    "effect": "1 hit; 100% accuracy; hit and evasion x1.33 for 3 turns",
     "unique": false,
     "skillCardSource": "Ghoul",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7072,14 +11032,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "213",
@@ -7088,16 +11064,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "1 foe",
     "cost": "12 SP",
-    "effect": "Hit and evasion x0.66 for 3 turns",
+    "effect": "1 hit; 100% accuracy; hit and evasion x0.66 for 3 turns",
     "unique": false,
     "skillCardSource": "Yomotsu-Shikome",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7127,32 +11107,52 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "562",
     "name": "Survive Dark",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "50% chance to endure Dark instakill",
     "unique": false,
     "skillCardSource": "Gabriel",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7176,26 +11176,58 @@ const personaSkillIndexData = [
         "learnedAt": 32
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "561",
     "name": "Survive Light",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "50% chance to endure Light instakill",
     "unique": false,
     "skillCardSource": "Samael",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7231,8 +11263,36 @@ const personaSkillIndexData = [
         "learnedAt": 42
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "126",
@@ -7241,16 +11301,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "All foes",
     "cost": "12% HP",
-    "effect": "√65 power, 1–2 hits, 80% accuracy",
+    "effect": "65 base power; 1–2 hits; 80% accuracy",
     "unique": false,
     "skillCardSource": "Yaksini",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7273,14 +11337,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "218",
@@ -7289,16 +11368,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "1 ally",
     "cost": "12 SP",
-    "effect": "Attack x1.33 for 3 turns",
+    "effect": "1 hit; 100% accuracy; attack x1.33 for 3 turns",
     "unique": false,
     "skillCardSource": "Obariyon",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7328,14 +11411,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "211",
@@ -7344,16 +11443,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "1 foe",
     "cost": "12 SP",
-    "effect": "Attack x0.66 for 3 turns",
+    "effect": "1 hit; 100% accuracy; attack x0.66 for 3 turns",
     "unique": false,
     "skillCardSource": "Slime",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7375,14 +11478,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "84",
@@ -7391,16 +11510,20 @@ const personaSkillIndexData = [
     "category": "Ailment",
     "target": "All foes",
     "cost": "12 SP",
-    "effect": "40% Confusion",
+    "effect": "1 hit; 100% accuracy; 40% Confusion",
     "unique": false,
     "skillCardSource": "Leanan Sidhe",
     "inheritanceMatrixElement": "ail",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7429,16 +11552,31 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "dark",
       "almighty",
-      "ailment",
+      "support",
+      "dark",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "light"
-    ]
+      "light",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "231",
@@ -7447,16 +11585,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "All foes",
     "cost": "18 SP",
-    "effect": "Removes Tetrakarn",
+    "effect": "1 hit; 100% accuracy; removes Tetrakarn",
     "unique": false,
     "skillCardSource": "Sui-Ki",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7470,14 +11612,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "233",
@@ -7486,16 +11644,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "1 ally",
     "cost": "24 SP",
-    "effect": "Nullifies next instakill attack",
+    "effect": "1 hit; 100% accuracy; nullifies next instakill attack",
     "unique": false,
     "skillCardSource": "Girimehkala",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7513,14 +11675,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "229",
@@ -7529,16 +11707,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "1 ally",
     "cost": "36 SP",
-    "effect": "Repels next phys attack",
+    "effect": "1 hit; 100% accuracy; repels next phys attack",
     "unique": false,
     "skillCardSource": "Arahabaki",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7552,14 +11734,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "130",
@@ -7568,16 +11766,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "16% HP",
-    "effect": "√45 power, 2–4 hits, 8% critical rate",
+    "effect": "45 base power; 2–4 hits; 90% accuracy; 8% critical",
     "unique": false,
     "skillCardSource": "Taotie",
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7596,14 +11798,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "246",
@@ -7612,16 +11829,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "All allies",
     "cost": "18 SP",
-    "effect": "Instant escape from dungeon",
+    "effect": "1 hit; 100% accuracy; Instant escape from dungeon",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7643,14 +11864,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "244",
@@ -7659,16 +11896,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "All allies",
     "cost": "24 SP",
-    "effect": "Instant escape from battle",
+    "effect": "1 hit; 100% accuracy; Instant escape from battle",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7702,14 +11943,30 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "127",
@@ -7718,16 +11975,20 @@ const personaSkillIndexData = [
     "category": "Physical",
     "target": "1 foe",
     "cost": "10% HP",
-    "effect": "√55 power, 2 hits, 10% critical rate",
+    "effect": "55 base power; 2 hits; 90% accuracy; 10% critical",
     "unique": false,
     "skillCardSource": null,
     "inheritanceMatrixElement": "phy",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7746,14 +12007,29 @@ const personaSkillIndexData = [
       "elec",
       "wind",
       "almighty",
-      "support"
+      "support",
+      "light",
+      "dark"
     ],
     "nonInheritableByTypes": [
-      "light",
-      "dark",
       "ailment",
-      "recovery"
-    ]
+      "recovery",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "89",
@@ -7762,16 +12038,20 @@ const personaSkillIndexData = [
     "category": "Ailment",
     "target": "All foes",
     "cost": "12 SP",
-    "effect": "40% Rage",
+    "effect": "1 hit; 100% accuracy; 40% Rage",
     "unique": false,
     "skillCardSource": "Mothman",
     "inheritanceMatrixElement": "ail",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7788,16 +12068,31 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
-      "dark",
       "almighty",
-      "ailment",
+      "support",
+      "dark",
       "recovery",
-      "support"
+      "ailment"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "light"
-    ]
+      "light",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "241",
@@ -7806,16 +12101,20 @@ const personaSkillIndexData = [
     "category": "Support",
     "target": "1 ally",
     "cost": "18 SP",
-    "effect": "Adds Ice resistance for 3 turns",
+    "effect": "1 hit; 100% accuracy; adds Ice resistance for 3 turns",
     "unique": false,
     "skillCardSource": "Cu Chulainn",
     "inheritanceMatrixElement": "sup",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7829,32 +12128,52 @@ const personaSkillIndexData = [
       "ice",
       "elec",
       "wind",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
       "recovery",
-      "support"
+      "ailment"
     ],
-    "nonInheritableByTypes": []
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "525",
     "name": "Wind Boost",
     "element": "pas",
     "category": "Passive",
-    "target": "Self",
-    "cost": "None",
+    "target": "-",
+    "cost": "No cost",
     "effect": "Wind dmg dealt x1.25",
     "unique": false,
     "skillCardSource": "Fortuna",
-    "inheritanceMatrixElement": null,
-    "inheritanceCompatibility": "unmapped_inheritance_element",
+    "inheritanceMatrixElement": "pas",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7862,8 +12181,36 @@ const personaSkillIndexData = [
         "learnedAt": 41
       }
     ],
-    "inheritableByTypes": null,
-    "nonInheritableByTypes": null
+    "inheritableByTypes": [
+      "phys",
+      "fire",
+      "ice",
+      "elec",
+      "wind",
+      "almighty",
+      "support",
+      "light",
+      "dark",
+      "recovery",
+      "ailment"
+    ],
+    "nonInheritableByTypes": [
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": false,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "39",
@@ -7872,16 +12219,20 @@ const personaSkillIndexData = [
     "category": "Electric",
     "target": "1 foe",
     "cost": "4 SP",
-    "effect": "√40 power",
+    "effect": "40 base power; 1 hit; 98% accuracy",
     "unique": false,
     "skillCardSource": "Izanagi",
     "inheritanceMatrixElement": "ele",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7913,17 +12264,32 @@ const personaSkillIndexData = [
       "fire",
       "ice",
       "elec",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "wind"
-    ]
+      "wind",
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "41",
@@ -7932,16 +12298,20 @@ const personaSkillIndexData = [
     "category": "Electric",
     "target": "1 foe",
     "cost": "12 SP",
-    "effect": "√160 power",
+    "effect": "160 base power; 1 hit; 98% accuracy",
     "unique": false,
     "skillCardSource": "Tam Lin",
     "inheritanceMatrixElement": "ele",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -7953,17 +12323,32 @@ const personaSkillIndexData = [
       "fire",
       "ice",
       "elec",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "wind"
-    ]
+      "wind",
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   },
   {
     "id": "40",
@@ -7972,16 +12357,20 @@ const personaSkillIndexData = [
     "category": "Electric",
     "target": "1 foe",
     "cost": "8 SP",
-    "effect": "√100 power",
+    "effect": "100 base power; 1 hit; 98% accuracy",
     "unique": false,
     "skillCardSource": "Unicorn",
     "inheritanceMatrixElement": "ele",
-    "inheritanceCompatibility": "matrix_weighted",
+    "inheritanceCompatibility": "p4g_manual_selection",
     "provenance": {
       "sources": [
-        "megaten-fusion-tool-p4g-skill-data"
+        "megaten-fusion-tool-p4g-skill-data",
+        "mtwildwood-p4g-persona-profiles",
+        "megatenwiki-p4g-inheritance",
+        "ibunroku-p4g-inheritance"
       ],
-      "verification": "single_source"
+      "verification": "cross_checked_with_documented_inheritance_disagreements",
+      "lastChecked": "2026-11-29"
     },
     "learnedBy": [
       {
@@ -8041,16 +12430,31 @@ const personaSkillIndexData = [
       "fire",
       "ice",
       "elec",
+      "almighty",
+      "support",
       "light",
       "dark",
-      "almighty",
-      "ailment",
-      "recovery",
-      "support"
+      "recovery"
     ],
     "nonInheritableByTypes": [
       "phys",
-      "wind"
-    ]
+      "wind",
+      "ailment",
+      "passive"
+    ],
+    "inheritanceSourceDisagreement": true,
+    "inheritanceAlternatives": {
+      "support": [
+        "Support",
+        "Recovery",
+        "Passive"
+      ],
+      "ailment": [
+        "Ailment",
+        "Recovery",
+        "Support",
+        "Passive"
+      ]
+    }
   }
 ];
