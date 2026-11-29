@@ -7,7 +7,7 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 This section is the authoritative forward-looking priority order. Older roadmap sections below record historical plans and may describe an earlier sequence.
 
 1. **Daily-life Quick Reference:** consolidate free actions, shopping, cooking, weather options, errands and reminders into a practical reference.
-2. **Persona indexing, base levels 1–40 inclusive:** complete the canonical roster, full profiles (stats, affinities, starting and natural skills with exact learn levels, inheritance, acquisition/availability and spoiler metadata), and the complete normal/special fusion recipe matrix for in-range results. This supersedes the older 22–30 starter target. The existing 20 entries are partial coverage, not completion.
+2. **Persona indexing, base levels 1–40 inclusive:** complete the canonical roster, full profiles (stats, affinities, starting and natural skills with exact learn levels, inheritance, acquisition/availability and spoiler metadata), and the complete normal/special fusion recipe matrix for in-range results. This supersedes the older 22–30 starter target. The current 90 entries are a first structured pass, not completion.
 3. **Fishing and bug-catching tracker:** begin only after the full 1–40 Persona milestone is completed and validated.
 4. **Gardening and harvest planner.**
 5. **Shopping and item guide:** stock, exchanges, item uses, buy/keep/sell guidance and quest/material cross-links.
@@ -24,7 +24,7 @@ Do not mark Persona 1–40 complete based on a name/level list alone. Completion
 - Detailed datebook: May 23–November 30, 2011 (192 dates). October/November source-reviewed, not in-game-confirmed.
 - Current app baseline on `main`: v0.7.7. PR #26 was merged as `8c3b630f7f7178dcace2d175a479175b1dd47f46`; GitHub Pages deployment run 46290962813 completed successfully. Live visual inspection was not performed in this session.
 - Daily-life Quick Reference implementation is proposed in open PR #28 on `feat/daily-life-quick-reference`. The feature branch is v0.7.8 with cache `inaba-web-v078-daily-life-quick-reference-1`; `main` and the live site remain v0.7.7 until an explicitly authorized merge and successful Pages deployment.
-- Persona research spec and priority are being revised to 1–40; actual 1–40 data research has not yet begun as part of this update.
+- Persona research branch feat/persona-1-40-quick-reference now contains a first structured 90-record base-level 1–40 dataset (stats, affinities, natural skill learn levels and inheritance type), a profile display and integrity tests. It is not complete: skill definitions, inheritance restrictions, acquisition/story gates, full provenance cross-checks and the normal/special fusion matrix remain under research.
 - The latest explicitly confirmed playthrough checkpoint remains May 23, 2011. Never infer later progress or ask the user to inspect future calendar details.
 
 
