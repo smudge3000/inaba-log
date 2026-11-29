@@ -64,14 +64,14 @@ function linkStatus(l,d){
  }
  const slot=time==='Day'?'Afternoon':'Evening';
  const slotCode=slotStatus(d,slot);
- if(['R','H','I'].includes(slotCode))return 'Restricted slot';
  if(stat&&rank===0&&Number(state.stats?.[stat]||0)<min)return 'Unlock requirement unmet';
  if(arc==='Fortune'&&rank===0&&Number(state.stats?.Courage||0)<5)return 'Unlock requirement unmet';
  if(rank===0&&((arc==='Moon'&&Number(state.links?.Strength||0)<4)||(arc==='Death'&&Number(state.links?.Devil||0)<4)))return 'Unlock requirement unmet';
  if(time==='Variable night')return 'Check at home';
+ if(['Strength','Sun','Moon','Hanged Man'].includes(arc)&&d>='2011-07-26'&&d<='2011-08-31'&&!(arc==='Sun'&&d==='2011-07-26'))return 'School break';
+ if(['R','H','I'].includes(slotCode))return 'Restricted slot';
  const dow=new Date(d+'T12:00:00Z').getUTCDay();
  if((arc==='Sun'||arc==='Strength')&&d>='2011-07-12'&&d<='2011-07-23')return 'Exam break';
- if(['Strength','Sun','Moon','Hanged Man'].includes(arc)&&d>='2011-07-26'&&d<='2011-08-31'&&!(arc==='Sun'&&d==='2011-07-26'))return 'School break';
  if(rain===false&&/rain|thunder/i.test(weatherFor(d)[slot==='Afternoon'?0:1]))return 'Usually unavailable in rain';
  if(slotCode==='C')return 'Conditional: dungeon-clear state';
  if(arc==='Aeon'&&d>='2011-12-08'&&d<='2011-12-22')return 'Check daytime · December';
