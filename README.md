@@ -102,9 +102,16 @@ Current detailed coverage: May 23–September 30, 2011. Next pair: October + Nov
 - Every future two-month pair must trigger a full cumulative audit from May 23 through the newest month.
 - The user also wants every repository update explained in plain language: what changed, why it matters, what they will notice, and what remains uncertain.
 - Next pair: December + January, pending explicit user authorization.
-- Current code update is in PR #26 and is not merged or published. App version is v0.7.7; all 350 smoke tests pass on the current PR head. Check deployment status after an authorized merge before reporting anything as live.
+- PR #26 has since been merged and published to GitHub Pages; see the publication record below. The current follow-up is PR #28, which proposes the Daily-life Quick Reference as v0.7.8. It is not merged or live.
 
 
 ## Latest repository update (2026-11-29)
 
 PR [#26](https://github.com/smudge3000/p0gger0n1/pull/26) was merged into `main` as `8c3b630f7f7178dcace2d175a479175b1dd47f46`. It publishes the October/November daybook and cumulative May–November audit, and resets the next Persona research milestone to every Persona with base level 1–40 inclusive, ahead of fishing/bug-catching. The research specification, roadmap and AI handoff define the required profile, source, spoiler and fusion coverage. **The 1–40 data itself is not yet complete and is not claimed to be present.** GitHub Pages deployment run [46290962813](https://github.com/smudge3000/p0gger0n1/actions/runs/46290962813) completed successfully; the live page was not independently visually inspected in this session.
+
+
+## Latest repository update — Daily-life Quick Reference (2026-11-29)
+
+PR [#28](https://github.com/smudge3000/p0gger0n1/pull/28) is open on `feat/daily-life-quick-reference`. It proposes a new Daily Life Quick Reference screen that consolidates the current date's weather and time-slot status, verified no-slot checks, time-consuming activity reminders, cooking opportunities, the existing book radar, shopping links, errands by area, and upcoming deadline reminders. It reuses existing app data and preserves the seven-day future-detail boundary and rendered-output identity guard.
+
+The branch app label is v0.7.8 with service-worker cache `inaba-web-v078-daily-life-quick-reference-1`. The production `main` branch remains v0.7.7 until PR #28 is explicitly authorized and merged. No save key, save schema, JSON backup format, stable ID, or personal progress data is changed. Full shop stock, TV-shopping offers, vending-machine rotations and all item prices remain incomplete. Persona base-level 1–40 research is next after this Quick Reference; fishing/bug-catching tracker work remains blocked until that Persona milestone is complete. No live deployment or real-browser visual inspection is claimed for this open PR.
