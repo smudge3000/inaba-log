@@ -1817,7 +1817,6 @@ const personaIndexData = [
           "gameriv-p4g-persona-list",
           "privespa-p4g-fusion-guide",
           "zoel-gamefaqs-p4g-guide",
-          "thegamer-p4g-special-fusion-guide",
           "attackofthefanboy-p4g-black-frost-guide"
         ],
         "status": "source_reviewed_fixed_special_fusion",
@@ -2046,7 +2045,6 @@ const personaIndexData = [
       "velvetcalc-p4g-compendium",
       "privespa-p4g-fusion-guide",
       "zoel-gamefaqs-p4g-guide",
-      "thegamer-p4g-special-fusion-guide",
       "attackofthefanboy-p4g-black-frost-guide"
     ],
     "sourceConflicts": [],
