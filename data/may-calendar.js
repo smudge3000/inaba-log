@@ -13,7 +13,19 @@ const mayCalendarVerification = {
   dailyEvents: "cross-checked",
   socialLinks: "source-supported",
   sources: ["goldenCalendar","samuraiMay","zoelWalkthrough","socialActivities","keyDates"],
-  note: "Day/night candidates have been reconciled against the Golden calendar matrix and two Golden walkthroughs, with the social-activities breakdown used to separate rank-up targets from optional hangouts. Guides still disagree on some daily appearances and rank-dependent windows; no NPC appearance is guaranteed, and real in-game spot checks remain outstanding."
+  guidePolicy: "Neoseeker is the default route-oriented day-by-day guide; Zoel is a second opinion for chronological details and alternate availability. Neither is universally authoritative. Keep their candidate lists distinct; in-game observation takes precedence.",
+  dateNotes: {
+    "2011-05-23": { labels: ["Both guides list it", "Check in-game"], note: "The main daytime and nighttime candidates broadly align; individual availability still depends on the save." },
+    "2011-05-24": { labels: ["Guide disagreement", "Check in-game"], note: "The Golden calendar lists an additional nighttime Sun-Arcana opportunity that Zoel omits. Retain it as an alternate-source candidate, not a guaranteed appearance." },
+    "2011-05-25": { labels: ["Conditional", "Check in-game"], note: "New night-job routes are posted. Applying for a job is separate from completing the required shifts and satisfying link prerequisites." },
+    "2011-05-26": { labels: ["Conditional", "Check in-game"], note: "The classroom answer is fixed; night access and job-linked availability depend on the accepted job, completed shifts, and evening permission." },
+    "2011-05-27": { labels: ["Guide disagreement", "Check in-game"], note: "Daytime and nighttime candidate lists differ. The fixed-date link's rank can also change its available time window." },
+    "2011-05-28": { labels: ["Guide disagreement", "Check in-game"], note: "Some sources list an additional daytime Aeon-Arcana opportunity. Treat it as an alternate candidate, not a universal schedule." },
+    "2011-05-29": { labels: ["Conditional", "Guide disagreement", "Check in-game"], note: "The Strength-Arcana day-off invitation depends on the prior phone call and route/rank conditions. Guides word the dialogue choice differently; follow the actual in-game prompt. Some sources also list an additional daytime Aeon-Arcana opportunity." },
+    "2011-05-30": { labels: ["Guide disagreement", "Check in-game"], note: "The Jester-Arcana opportunity differs across guides and is rank-dependent. Do not assume a specific time slot." },
+    "2011-05-31": { labels: ["Guide disagreement", "Check in-game"], note: "Some nighttime candidate lists differ. Keep alternate guide candidates separate rather than combining them into a guaranteed schedule." }
+  },
+  note: "Day/night candidates are source-supported, not guaranteed. Neoseeker and Zoel remain distinct walkthrough references; the Golden calendar is supporting evidence for weather, fixed events and its separate availability matrix. Resolve disagreements further only when a deadline, missable, unlock, prerequisite or major planning decision is affected. Otherwise document the difference and check in-game."
 };
 const mayCalendarData = {
   "2011-05-23": {
