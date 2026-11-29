@@ -196,3 +196,189 @@ Before changing anything, confirm:
 - [ ] The planned branch, files, and tests are clear.
 
 **If any of these checks cannot be completed, say so before proceeding.**
+
+
+---
+
+# Living project handoff: verified repository state
+
+> This section is maintained alongside the working rules above. It is a compact operational guide to the current product, data coverage, limitations, and next work. The current code and the subject-specific specifications remain authoritative when implementation changes.
+
+## 14. Product purpose and guide experience
+
+Inaba Log is a personal, spoiler-conscious Persona 4 Golden companion. It combines:
+- A day-by-day life/calendar guide with weather, time availability, conditional opportunities, priorities, and cross-links to related reference material.
+- A practical planning dashboard that helps the player decide how to use limited in-game time without pretending uncertain schedules are guaranteed.
+- Reference tools for answers, quests, books, Social Links, dungeon/combat preparation, Persona profiles, skills, and fusion.
+- A manually maintained playthrough journal and local save/backup system.
+- Offline access through a service worker.
+
+The guide is not intended to be a conventional linear walkthrough that reveals the whole plot. It should help the player make informed choices while preserving discovery. The user prefers a compact research-database / field-notes approach over a graphic-design-heavy interface. The visual direction discussed includes restrained typography and simple, compact layouts. Do not redesign the visual identity without asking.
+
+## 15. Current application map
+
+The primary application is the single-page `index.html`. It loads these local modules in this order:
+1. `data/daily-life.js`
+2. `data/late-calendar.js`
+3. `data/expansion.js`
+4. `data/bathhouse.js`
+5. `data/persona-index.js`
+6. `data/may-calendar.js`
+7. `app/strategist.js`
+8. `app/coverage.js`
+
+The main interface is organized around five compact dashboard areas: **Today, Plan, Battle, Collect, Guide**. The app also contains dedicated views and subviews for calendar/daybook, answers, quests, Social Links, books, combat/dungeon references, Persona roster/build/fusion/levels/index, coverage, and the journey journal. Inspect current navigation and rendering code before relying on this summary; UI labels and implementation may evolve.
+
+Other entry points:
+- `lite.html` is a legacy lightweight/static guide. It is not feature-equivalent to the primary application and should not be treated as the source of truth for current features.
+- `manifest.webmanifest` supplies install metadata.
+- `sw.js` defines the offline asset allowlist and cache lifecycle.
+
+## 16. Current data map and coverage
+
+The following describes known indexed coverage, not a claim that every record has been independently verified. Recount from source files/tests before changing data or publishing new coverage claims.
+
+### Daily-life and calendar data
+- Calendar navigation supports the regular route from **April 11, 2011 through March 20, 2012**, with non-regular playable-date gaps and restrictions handled separately.
+- The general calendar is assembled from the legacy `cal` and `dailyWeather` data in `data/daily-life.js`, July-specific data and Social Link/dungeon expansions in `data/expansion.js`, and later-month compressed schedule/weather data in `data/late-calendar.js`.
+- Weather granularity differs by dataset and may distinguish morning, afternoon, and evening. Unknown weather must remain explicitly unknown.
+- The detailed May daybook is a separate dataset in `data/may-calendar.js`, not a replacement for the general calendar.
+- The May daybook currently covers **May 23–31, 2011 (nine dates)** with day/night availability, weather, daytime Social Link candidates, nighttime candidates, optional evening hangouts, important one-off interactions, priorities, prerequisites, source IDs, and verification metadata.
+- May schedule candidates are source-supported, not guaranteed NPC appearances. Weather and fixed daily events are marked cross-checked; exact Social Link schedule appearances remain unverified in-game. Keep these confidence levels separate.
+- The May daybook has a dedicated "Optional evening hangouts" section. Do not fold those into regular Social Link availability.
+- The May date-specific schedule reconciliation is complete at the source-review level, not at the in-game-verification level. Some guides disagree, and rank, job, weather, school, and dungeon state can affect availability.
+- The current authorized calendar expansion remains **May 23–31 only**. Do not add dates beyond this range unless explicitly asked.
+
+### Other daily-life reference data
+Known counts from the roadmap and existing data work:
+- 51 classroom question records.
+- 42 exam question records.
+- 23 cooking solutions.
+- 2 optional summer homework questions.
+- 310 weather entries through February 14, with later/unknown days explicitly represented.
+- 69 Persona 4 Golden quest IDs, including locations, objectives, rewards, follow-up prerequisites, selected deadlines, status tracking, search, and a daily quest radar.
+- 32 book titles with chapter counts, prices, effects, acquisition notes, reading progress, and radar.
+- 23 Social Link Arcana directory entries with usual weekly availability estimates, prerequisites, fixed-date notes, and calendar integration.
+- 68 target-rank choice sets across eight links, with next-rank choice reveal, friendship/romance branches, and stat gates. This is not a complete dialogue transcript.
+- Selected missable milestones, invitations, jobs, shopping/fridge/cooking opportunities, and conditional events are indexed in calendar/reference data.
+
+Counts are inventory indicators only. They do not establish correctness, completeness, or personal-save eligibility. Recompute them from the code before changing coverage copy.
+
+### Dungeon and combat reference
+- `data/bathhouse.js` contains a ten-floor Steamy Bathhouse index with normal/rainy spawn notes, chest and rare-chest contents.
+- `data/expansion.js` includes a 25-record third-dungeon enemy dataset and related combat reference.
+- Selected boss guidance is spoiler-gated.
+- Blank affinity fields mean unknown/unrecorded, not neutral.
+- Do not add later dungeon or story details to user-facing explanations unless explicitly authorized and safe under the character rule.
+
+### Persona / Velvet Room
+- `data/persona-index.js` is a normalized first searchable slice of **20 Persona 4 Golden records**, covering base levels 22–30. It includes stable IDs, names, Arcana, five base stats, selected affinity fields, acquisition/location notes, source IDs, and spoiler tiers.
+- The index is not the canonical 205-Persona compendium. Required lower-level ingredients, full natural skill progression, complete inheritance data, complete normal fusion recipes, and fixed special fusion coverage remain incomplete.
+- The current Persona UI includes Roster, Builds, Fusion, Levels, and the searchable Index/profile experience. Existing curated Persona recommendations, recipe starters, skill coaching, ownership/favorite tracking, player-level gates, ingredient matching, and inheritance checks must be preserved.
+- Do not assume the user's complete inventory or compendium. Known remembered Personas are not a complete roster.
+- Read `PERSONA_RESEARCH_SPEC.md` before all Persona/fusion work.
+- **Documentation discrepancy to resolve:** section 11 of `PERSONA_RESEARCH_SPEC.md` still describes an earlier nine-record Persona starter set, while the current roadmap and `data/persona-index.js` describe 20 records. The current code contains 20. Update the spec's baseline wording when Persona research is next touched, after inspecting the live implementation. Do not silently treat this discrepancy as evidence of additional coverage.
+
+## 17. Existing planner, save, and privacy behavior
+
+- The strategist derives daily briefings and suggestions from the selected date, quest statuses, tracked stats, recorded roster skills, known milestones, and available reference data.
+- Planner suggestions are non-destructive. They must not overwrite the user's completed tasks or imply that a suggested action was actually completed.
+- Roster skill coverage must use only manually recorded skills. Never infer unrecorded Persona or party skills.
+- The local journey journal and date-specific plan storage are part of the user's personal save.
+- The existing local-storage key is `inaba-log-v01`. Preserve it unless an explicitly approved and tested migration is necessary.
+- JSON backup/restore compatibility must remain intact. Import currently replaces local progress rather than merging; retain clear warnings.
+- Saves are local to the browser/device. There is no cloud sync or automatic cross-device synchronization.
+- Public repository defaults and test fixtures must not contain the user's private save or personal progress.
+- Do not expose local backup contents or ask the user to commit their private save.
+
+## 18. Current release baseline and last completed work
+
+Verified repository baseline when this section was written:
+- Default branch: `main`.
+- Latest app release label: **v0.6.7**.
+- Latest app service-worker cache key: `inaba-web-v067-may-schedule-audit-1`.
+- Last app-content update: **PR #18**, May 23–31 day/night schedule reconciliation.
+- PR #18 merge commit: `1dac3a57330dff723a6c5bfca020f5dcdfb6e22c`.
+- PR #18 changed `data/may-calendar.js`, `index.html`, `sw.js`, `SOURCES.md`, `ROADMAP.md`, and `tests/smoke.cjs`.
+- PR #18 added a separate optional evening hangout section, reconciled duplicated/weakly supported time-slot placements, clarified rank-dependent timing, preserved a source disagreement as a review candidate, and documented that remaining in-game spot checks are outstanding.
+- PR #18 test evidence: 179/179 checks passed in a mocked JavaScript harness. This was **not** native Node execution and **not** a real browser/device test.
+- JavaScript syntax checks passed for the changed May data, inline app script, and service worker.
+- GitHub Pages workflow for the app update completed successfully (run ID `46220566275`), but that does not prove a human visually inspected the rendered site.
+- The live site was not independently visually inspected in that session. The user should verify the current page on an actual phone/browser when practical.
+
+This working README was added in **PR #19**, merged to `main` with commit `9d063b20a890bc4cc50448f8a0f73cb88c981f97`. That was documentation-only and did not change the app version or cache key.
+
+## 19. Current research sources and source-document rules
+
+- `SOURCES.md` is the authoritative source ledger. Read the relevant sections before changing factual data.
+- The May calendar audit uses the P4G Golden calendar matrix, Zoel's GameFAQs Golden walkthrough, TenSquare3's Social Activities Breakdown, Samurai Gamers' May walkthrough, and PlayStationTrophies key-date list. Their caveats and disagreements are recorded in `SOURCES.md`.
+- The Golden calendar matrix is guidebook-derived and explicitly warns of possible discrepancies. Job acceptance, rank, and dungeon completion can affect schedules.
+- The daily schedule walkthrough is partly adapted from an earlier Persona guide; treat it as a cross-check rather than unqualified Golden authority.
+- The Social Activities Breakdown reflects one guide author's possible route, not a universal guarantee.
+- Keep source-supported, cross-checked, and in-game-checked statuses distinct.
+- Never copy guide prose or artwork. Summarize facts independently and check licensing before importing third-party data.
+- External sources may contain major spoilers or unconfirmed characters. Research privately and only surface safe, verified information.
+
+## 20. Current priorities and known unfinished work
+
+Unless the user changes priorities, use this as the current work queue:
+
+1. **User-side verification of v0.6.7:** inspect May 23–31 daybook on a real phone/browser, including mobile layout, optional evening hangout separation, date preview, and the seven-day spoiler boundary.
+2. **In-game calendar verification:** continue checking remaining May 23–31 schedule discrepancies, conditional appearances, and rank-dependent opportunities. Do not claim full daily NPC certainty.
+3. **Persona database research:** reconcile the stale nine-versus-20 baseline note in `PERSONA_RESEARCH_SPEC.md`; verify the canonical 205-Persona index; complete the level 22–30 profile slice, required lower-level ingredients, natural skills, inheritance, normal recipes, and fixed special recipes. Do not start Triangle Spread.
+4. **Persona implementation:** only after source/data review, extend normalized records, recipe validation, profile detail, practical availability filters, and spoiler gates. Preserve existing Roster/Builds/Fusion/Levels features.
+5. **General calendar expansion:** do not proceed beyond May 23–31 until explicitly authorized. When later authorized, keep separate general availability and personal-save eligibility.
+6. **Real device quality assurance:** desktop, iPhone/mobile, offline, service-worker cache refresh, save persistence, and JSON backup/restore.
+7. **Other reference gaps:** use `ROADMAP.md` and `app/coverage.js` as the current checklist for weather, answers, Social Link exceptions, drops, equipment, materials, and other daily-life systems.
+
+Do not silently reorder or expand this queue. Ask before beginning a materially different workstream.
+
+## 21. Documentation is part of every site update
+
+This is mandatory, not optional.
+
+For **every site update**, in the same feature branch and pull request:
+1. Update this `AI_WORKING_README.md` so it accurately reflects the new repository state.
+2. Update `ROADMAP.md` with the release/update entry, completed items, remaining work, test evidence, and limitations.
+3. Update `SOURCES.md` whenever factual game data, research, source provenance, verification status, or source caveats change.
+4. Update `PERSONA_RESEARCH_SPEC.md` whenever Persona research scope, schema, baseline, phases, or acceptance criteria change.
+5. Update the service-worker cache key and asset list when app assets/data change and offline behavior requires it.
+6. Keep release labels, cache keys, coverage counters, tests, and documentation consistent.
+
+The AI working README must be updated **in the same PR as the feature**, not deferred to a later cleanup. It should record:
+- Current app version and cache key.
+- Latest merged PR and commit.
+- Changed files and user-visible behavior.
+- New or revised data coverage, including counts only when verified.
+- Sources used and confidence/disagreement notes, without revealing unsafe story content.
+- Exact tests run and results, distinguishing mocked tests from native/browser/device tests.
+- Deployment workflow status and whether the live page was visually inspected.
+- Remaining tasks, known limitations, and the next approved scope.
+
+For a documentation-only update, update this README and describe why no app/version/cache changes were needed. Never rewrite the historical status of an earlier release; append a new dated entry or update the current snapshot while preserving history.
+
+## 22. First response and session-start checklist
+
+At the start of a new Inaba Log editing chat:
+- Read this entire file first.
+- Inspect the current `main` branch, recent commits, repository tree, and the files relevant to the task.
+- Check whether this living snapshot is still current. If it is stale, reconcile it against code and project docs before editing.
+- Read `ROADMAP.md`, `SOURCES.md`, and any relevant subject-specific specification.
+- State the current verified status and the proposed scope in concise, spoiler-safe language.
+- Do not dump detailed research or source notes that might reveal unconfirmed characters.
+- Wait for approval when the requested work requires scope decisions or the user has asked to plan before editing.
+
+Final pre-edit checklist:
+- [ ] Working README read in full.
+- [ ] Current branch/head and recent history checked.
+- [ ] Relevant code, data, tests, and docs inspected.
+- [ ] User's authorized date/content scope confirmed.
+- [ ] Unconfirmed character/story information protected everywhere.
+- [ ] Existing save key/schema, local data, and offline behavior understood.
+- [ ] Planned files, tests, and documentation updates identified.
+- [ ] README, roadmap, and source ledger updates included in the same PR where applicable.
+
+## 23. Working README update history
+
+- **2026-11-29:** Initial `AI_WORKING_README.md` created and merged in PR #19. Established mandatory reading, repository workflow, spoiler protections, save/offline compatibility, testing, and continuation handoffs.
+- **2026-11-29:** Expanded the document into a living project handoff after auditing the current `main` branch, roadmap, source ledger, Persona research specification, app entry point, data modules, strategist, coverage audit, tests, and service worker. Added current architecture, data coverage, release baseline, source caveats, known documentation discrepancy, next priorities, and mandatory same-PR documentation updates.
