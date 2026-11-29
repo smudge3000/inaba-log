@@ -257,15 +257,15 @@ Do not overwrite the working curated recommendations or personal roster. Keep re
 6. **Editorial recommendations:** explain practical roles and trade-offs without assuming the user's roster, inventory, route or progress.
 7. **UI integration:** searchable index, full profiles, recipe links and practical/accessibility filters, preserving identity masking and all existing save behavior.
 8. **Validation:** dataset integrity, exact skill-level checks, affinity/stat schema checks, fusion-rule tests, source/provenance completeness, spoiler-gating across every surface, existing smoke suite and offline asset/cache checks.
-9. **Only after the acquisition/prerequisite audit and project-wide spoiler gates are accepted and merged:** move to the next project priority, the fishing and bug-catching tracker. Do not begin fishing work before this audit is complete.
+9. **Post-index research sequence (current):** after the Daily Plan QA, resume in this order: (1) skill-card acquisition locations; (2) recipe-specific inherited-skill chains; (3) nine provisional Ailment inheritance profiles; (4) four disputed Support inheritance profiles; (5) one skill-name terminology disagreement; (6) the 241-versus-240 recipe-count disagreement; (7) Triangle Spread research. Do not start fishing or bug-catching before these seven priorities are addressed and explicitly authorized. Do not begin December–January calendar research without separate authorization.
 
 ## 13. Acceptance criteria for the first release
 
 ### Current candidate verification snapshot (2026-11-29)
 
 - Published main remains v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143.
-- Existing candidate branch: `audit/persona-acquisition-spoiler-guard-2026-11-29`; PR #33 remains open and unmerged. The last verified checkpoint HEAD is e381d88147a4110f5272e3d1634487b089d4dbde; recheck the live PR HEAD before the next stage.
-- Latest verified GitHub Actions run: 46322017069, 469/469 on checkpoint HEAD e381d88147a4110f5272e3d1634487b089d4dbde. The preceding docs-only run 46321860589 failed 468/469 due to one README spoiler-name leak; neutral wording fixed it.
+- Existing candidate branch: `audit/persona-acquisition-spoiler-guard-2026-11-29`; PR #33 remains open and unmerged. The latest verified application-code checkpoint is `0365e563af83cd5a10b2e78eb7100b35c053b14a`.
+- GitHub Actions run 46325351644 passed **487/487** with zero failures on that application-code checkpoint. A subsequent documentation-only sync run 46325480774 also passed **487/487**. The app code has not changed since the tested checkpoint; recheck the live PR head and latest Actions run before further edits.
 - Manual candidate mobile/browser visual QA remains outstanding. The v0.8.1 candidate is not merged or live; GitHub Pages deployment remains unauthorized.
 - The source audit for skill-card acquisition and worked inheritance routes is a research checkpoint only. No card or chain dataset has been added. Preserve the nine provisional Ailment profiles, four disputed Support profiles, skill-name disagreement, 241-versus-240 count disagreement and Triangle Spread as outstanding priorities.
 
@@ -303,7 +303,7 @@ The current audit explicitly distinguishes:
 
 Skill-card acquisition and recipe-specific inherited-skill chains remain unimplemented and are now the next research priorities. The current skill dataset contains natural skill definitions and progression only; the normal fusion matrix stores ingredient pairs and result eligibility, not a guaranteed transfer path. Initial chain research is limited to curated source-backed routes; it does not authorize a generic planner. Triangle Spread is not included. Do not imply these features are complete.
 
-This specification does not authorize changes to the user's save data, local-storage key, schema, roster, inventory, calendar progress or saved plans. It does not authorize December–January calendar expansion. After the acquisition audit and spoiler gates are accepted and merged, the next planned feature is the fishing and bug-catching tracker.
+This specification does not authorize changes to the user's save data, local-storage key, schema, roster, inventory, calendar progress or saved plans. It does not authorize December–January calendar expansion. The next research sequence is skill-card acquisition locations, recipe-specific inherited-skill chains, nine provisional Ailment profiles, four disputed Support profiles, the skill-name terminology disagreement, the 241-versus-240 recipe-count disagreement, and Triangle Spread. Fishing and bug-catching remain deferred until those priorities are addressed and separately authorized.
 
 
 ## 2026-11-29 — Daily Plan redesign (candidate v0.8.1)
