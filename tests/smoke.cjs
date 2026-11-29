@@ -162,6 +162,11 @@ check('June optional evening hangout dates match the published route index',june
 check('July optional evening hangout dates match the published route index',julyHangoutDates.join('|')==='2011-07-03|2011-07-04|2011-07-05|2011-07-13|2011-07-15|2011-07-17|2011-07-24|2011-07-25');
 a.setDate('2011-07-17');const july17Card=a.monthlyCalendarCard('2011-07-17');
 check('July special day-off invitation section renders',july17Card.includes('Special day-off invitations')&&july17Card.includes('Priestess Arcana'));
+check('July 11 fixed group study is indexed without reopening the story-occupied daytime slot',b.julyCalendarData['2011-07-11'].studyActivities?.length===1&&b.julyCalendarData['2011-07-11'].freeTime.day==='Unavailable'&&b.julyCalendarData['2011-07-11'].dayLinks.length===0);
+check('July 15 phone invitation preserves route-specific rank uncertainty',b.julyCalendarData['2011-07-15'].phoneInvitations?.[0]?.[2].includes('route-specific')&&b.julyCalendarData['2011-07-15'].phoneInvitations?.[0]?.[2].includes('disagree'));
+check('July 17 study and day-off records describe one conditional event and its missable book',b.julyCalendarData['2011-07-17'].studyActivities?.[0]?.[2].includes('same event')&&b.julyCalendarData['2011-07-17'].dayOffInvites?.[0]?.[2].includes('same conditional group-study event')&&b.julyCalendarData['2011-07-17'].missables?.[0].includes('missable book'));
+a.setDate('2011-07-11');const july11Card=a.monthlyCalendarCard('2011-07-11');
+check('July 11 fixed study activity renders as a separate event',july11Card.includes('Study opportunities')&&july11Card.includes('story-occupied daytime'));
 a.setDate('2011-05-23');
 a.setDate('2011-06-12');a.go('Calendar');handlers.click({target:{closest(sel){return sel==='button'?{dataset:{act:'calendarDate',date:'2011-06-12'}}:null}}});const juneCalendarScreen=output();check('June full calendar timeline avoids directory identities',!a.linkDirectory.some(([arc,name])=>name&&juneCalendarScreen.includes(name)));
 a.setDate('2011-07-17');a.go('Calendar');handlers.click({target:{closest(sel){return sel==='button'?{dataset:{act:'calendarDate',date:'2011-07-17'}}:null}}});const julyCalendarScreen=output();check('July full calendar timeline avoids directory identities',!a.linkDirectory.some(([arc,name])=>name&&julyCalendarScreen.includes(name)));
