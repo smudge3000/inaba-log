@@ -6,8 +6,8 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 
 This is the authoritative forward-looking priority order. Older roadmap sections below record historical plans and may describe an earlier sequence.
 
-1. **Merge and publish combined PR #28:** Daily-life Quick Reference plus Persona base-level 1–40 research. The PR has user authorization to merge after completion; GitHub Actions smoke tests pass 386/386. Verify GitHub Pages deployment after merge.
-2. **Fishing and bug-catching tracker:** now unblocked by completion of the Persona 1–40 data milestone; begin after PR #28 is published.
+1. **Fishing and bug-catching tracker:** now unblocked. Begin research and design for the fishing and bug-catching reference/tracker, keeping unlock conditions, weather, time slots, bait/bug sources and spoiler gating explicit.
+2. **Gardening and harvest planner.**
 3. **Gardening and harvest planner.**
 4. **Shopping and item guide:** stock, exchanges, item uses, buy/keep/sell guidance and quest/material cross-links.
 5. **Search improvements and connected trackers:** expand search across indexed daily-life and reference data; connect quest, inventory, book, fish and bug progress where safe and useful.
@@ -17,19 +17,19 @@ This is the authoritative forward-looking priority order. Older roadmap sections
 
 ### Persona 1–40 acceptance gate
 
-**Status: Complete on feature branch.**
+**Status: Complete and published on main (v0.7.9).**
 
 The 1–40 milestone includes 90 full profiles, 598 natural skill progression rows, 183 skill definitions, all five stats and seven affinities, inheritance types/categories, acquisition and Shuffle Time availability, protagonist fusion-level gates, spoiler metadata and field-level provenance. The full normal two-Persona matrix contains 6,160 recipes across 88 normal-fusion results, plus two fixed special recipes and a 205-entry ingredient index. Triangle Spread remains deferred. Nine provisional inheritance records, four profile-level source disagreements, one skill-name terminology disagreement and one fusion recipe-count disagreement are documented rather than guessed.
 
 ### Current project state
 
-- Combined PR #28 on `feat/daily-life-quick-reference` contains the Daily-life Quick Reference and Persona 1–40 milestone. It is open and ready to mark for review/merge; `main` remains v0.7.7 until merge.
-- Working branch app version v0.7.9; service-worker cache `inaba-web-v079-persona-1-40-complete-1`. GitHub Pages only; no Netlify.
-- GitHub Actions smoke suite: **386/386 passed** on PR head `aa128492072749206cebcc8186aefb59b3e56bcf` (runs 46296943911 and 46296946496).
+- PR #28 was squash-merged into `main` as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`; the Daily-life Quick Reference and Persona 1–40 milestone are published as v0.7.9.
+- Published app version v0.7.9; service-worker cache `inaba-web-v079-persona-1-40-complete-1`. GitHub Pages only; no Netlify.
+- GitHub Actions smoke suite: **386/386 passed** on main commit `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad` (run [46297192168](https://github.com/smudge3000/p0gger0n1/actions/runs/46297192168)). GitHub Pages build/deployment succeeded (run [46297192089](https://github.com/smudge3000/p0gger0n1/actions/runs/46297192089)).
 - Spoiler safeguards cover all 90 full profiles and all 205 ingredient identities. Count-only future reveal does not bypass encounter confirmation. Out-of-range ingredient entries are summary-only.
 - No save key, local save schema, stable IDs, JSON backup format or personal progress was changed.
 - The latest explicitly confirmed playthrough checkpoint remains May 23, 2011. Never infer later progress or ask the user to inspect future calendar details.
-- No real-browser visual inspection was performed during this update; the passing suite is an automated mocked-DOM regression suite. After merge, verify the GitHub Pages workflow/deployment before saying the live site is updated.
+- No real-browser visual inspection was performed during this update; the passing suite is an automated mocked-DOM regression suite. The GitHub Pages workflow/deployment has succeeded. No independent real-browser visual inspection was performed.
 
 
 ## v0.4 — Daily companion (first increment)
