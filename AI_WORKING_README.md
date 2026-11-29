@@ -943,7 +943,7 @@ Begin by reading this entire file, then `PERSONA_RESEARCH_SPEC.md`, `ROADMAP.md`
 - Main base for this feature: `32b55dc1671c068a02f8ea96010836a76d54f4ac` (PR #27 documentation publication commit).
 - Feature branch: `feat/daily-life-quick-reference`.
 - Pull request: [#28 — Add Daily-life Quick Reference](https://github.com/smudge3000/p0gger0n1/pull/28), targets `main`, open and unmerged. Never merge without the user's explicit authorization.
-- Feature code/test commit before this handoff-document sync: `30613fd7818e77337328bf1cfea9774f2313fbb3`. Subsequent commits update README, ROADMAP, SOURCES and this handoff. Consult the live PR #28 for the exact current branch head after any further documentation update.
+- Feature code/test commit: `658af112284cde7cb55885cb818e3e5459c4633a`. Subsequent commits update README, ROADMAP and this handoff only. Consult the live PR #28 for the exact current branch head after any further documentation update.
 - Main/live baseline remains **v0.7.7**, cache `inaba-web-v077-october-november-daybooks-1`. The feature branch proposes **v0.7.8**, cache `inaba-web-v078-daily-life-quick-reference-1`.
 - PR #26 and PR #27 are both merged. PR #26 merge commit: `8c3b630f7f7178dcace2d175a479175b1dd47f46`. PR #27 merge commit: `32b55dc1671c068a02f8ea96010836a76d54f4ac`. Latest main smoke run 46291073149 passed; GitHub Pages run 46291072777 completed successfully. No independent live visual inspection was performed.
 
@@ -976,7 +976,7 @@ Begin by reading this entire file, then `PERSONA_RESEARCH_SPEC.md`, `ROADMAP.md`
 
 - No local-storage key, top-level save field, save schema, stable ID, JSON backup/restore behavior or personal progress data changed.
 - No new user progress is added to public defaults or fixtures.
-- The targeted smoke assertions are added. Final native Node/GitHub Actions result is pending; do not claim the suite passes until the final PR-head run is observed.
+- The targeted smoke assertions are added. Feature code/test head `658af112284cde7cb55885cb818e3e5459c4633a` passed **365/365** native Node smoke checks in push run `46292262405` and PR run `46292268136` (Node v22.23.5). Subsequent documentation-only commits do not change application code; verify the newest PR-head check before merge.
 - No GitHub Pages deployment is claimed for PR #28. It is not merged. No real-browser, desktop, mobile, or offline visual inspection was performed in this session.
 
 ### Next authorized work
