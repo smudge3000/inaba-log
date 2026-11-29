@@ -122,6 +122,10 @@ a.setDate('2011-06-12');const juneDetail=a.monthlyCalendarCard('2011-06-12');a.s
 check('June and July overview data integrated',html.includes("monthlyCalendarOverview('June',juneCalendarData)")&&html.includes("monthlyCalendarOverview('July',julyCalendarData)"));
 check('June 25 weather discrepancy remains documented',a.juneCalendarData['2011-06-25'].verification.weather.includes('discrepancy'));
 check('July 12 weather discrepancy remains documented',a.julyCalendarData['2011-07-12'].interactions[0][3].includes('differs by source'));
+check('June fusion forecasts indexed',Object.keys(a.juneCalendarData).filter(d=>a.juneCalendarData[d].fusionForecast).length===14);
+check('July fusion forecasts indexed',Object.keys(a.julyCalendarData).filter(d=>a.julyCalendarData[d].fusionForecast).length===14);
+check('Deadline and conditional missables indexed',a.juneCalendarData['2011-06-04'].missables?.length===1&&a.julyCalendarData['2011-07-29'].missables?.length===1);
+check('Fusion forecast renders in daybook',a.monthlyCalendarCard('2011-06-12').includes('Fusion forecast')&&a.monthlyCalendarCard('2011-06-12').includes('Null Ice'));
 a.setDate('2011-05-23');a.go('Calendar');handlers.click({target:{closest(sel){return sel==='button'?{dataset:{act:'calendarDate',date:'2011-05-23'}}:null}}});check('May daybook shows source verification',output().includes('Verification &amp; source quality')&&output().includes('Social Link schedules: source-supported')&&output().includes('not guaranteed appearances'));
 check('optional evening hangouts render as their own section',output().includes('Optional evening hangouts')&&output().includes('Daisuke'));
 a.setDate('2011-05-23');a.go('Today');

@@ -8,3 +8,23 @@ function julySlotLabel(code){return code==="F"?"Available":code==="R"?"Unavailab
 const julyCalendarVerification={weather:"cross-checked; July 12 discrepancy retained",dailyEvents:"cross-checked",socialLinks:"source-supported",sources:["goldenCalendar","samuraiJuly","socialActivities"],note:"Daily candidates are generated from the existing weekly directory and date-specific slot restrictions. The published daily matrix is a cross-reference, not a guarantee; exact appearances, invitations, rank windows and in-game exceptions remain unverified."};
 const julyCalendarData={};
 for(let day=1;day<=31;day++){const d="2011-07-"+String(day).padStart(2,"0"),r=julyFacts[day-1],summary=[julyEventNotes[day],r[4]].filter(Boolean).join(" "),weekday=new Date(d+"T12:00:00Z").toLocaleDateString("en-US",{weekday:"long",timeZone:"UTC"});julyCalendarData[d]={weekday,weather:julyWeatherTriplets[d],freeTime:{day:julySlotLabel(r[2]),night:julySlotLabel(r[3])},dayLinks:[],nightLinks:[],eveningHangouts:[],interactions:[[julyEventNotes[day]?"Date-specific opportunities":"Daily notes","Calendar",/may |optional|conditional|if /i.test(summary)?"Conditional":"Indexed",summary]],priorities:[julyEventNotes[day]||"Check the daily schedule and current prerequisites."],verification:julyCalendarVerification};}
+
+const julyFusionForecasts={
+1:"No special material required: stats increase.",
+4:"Skill change forecast.",
+5:"Fuse a Persona from the Emperor Arcana: a support skill is added.",
+8:"No special material required: stats increase.",
+9:"No special material required: stats increase.",
+12:"Use the listed Persona as a material: a Fire skill is added and stats increase.",
+14:"Skill change forecast.",
+15:"Skill change forecast.",
+16:"No special material required: stats increase.",
+18:"Fuse the listed Persona: Power Charge is added.",
+24:"Use the listed Persona as a material: an Ice skill is added.",
+26:"No special material required: stats increase.",
+29:"Use a Persona from the Sun Arcana as a material: Growth 2 is added.",
+30:"Skill change forecast."
+};
+for(const [day,forecast] of Object.entries(julyFusionForecasts))julyCalendarData["2011-07-"+String(day).padStart(2,"0")].fusionForecast=forecast;
+const julyMissables={"9":["Current dungeon deadline"],"12":["Optional dungeon encounter becomes available"],"15":["Enter the bedroom to trigger the conditional invitation for the 17th"],"17":["Date-specific special invitation opportunity"],"19":["First-semester exam period begins"],"23":["Final exam day and fixed evening restriction"],"29":["Evening free time is conditional on the dungeon-clear date"],"30":["Evening free time is conditional on the dungeon-clear date"],"31":["Evening free time is conditional on the dungeon-clear date"]};
+for(const [day,items] of Object.entries(julyMissables))julyCalendarData["2011-07-"+String(day).padStart(2,"0")].missables=items;

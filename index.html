@@ -187,6 +187,9 @@ function monthlyCalendarCard(d){
  '<h3>Daytime Social Link candidates</h3>'+mayActivityRows(monthlyCandidateRows(d,'day'))+
  '<h3>Nighttime Social Link candidates</h3>'+mayActivityRows(monthlyCandidateRows(d,'night'))+
  (events.length?'<h3>Important events and one-time interactions</h3>'+mayEventRows(events):'')+
+ (x.fusionForecast?'<h3>Fusion forecast</h3><p>'+esc(x.fusionForecast)+'</p>':'')+
+ (x.missables?.length?'<h3>Missables &amp; deadlines</h3><ul>'+x.missables.map(m=>'<li>'+esc(m)+'</li>').join('')+'</ul>':'')+
+ '<p class="small">Optional evening hangouts are not yet separately date-indexed for June and July.</p>'+
  '<h3>Planning notes</h3><ul>'+x.priorities.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul>'+
  '<p class="small">Candidates are schedule estimates, not guaranteed appearances. Rank, job, weather, invitations, dungeon-clear and fixed-event conditions can change availability. Optional invitations are not ordinary rank-up appointments. Choose one activity per time slot.</p>','full');
 }

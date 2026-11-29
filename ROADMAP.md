@@ -261,6 +261,8 @@ Implementation note: the schedule is now source-supported, not fully cross-check
 - [x] Add July 1–31 daybook records with three-slot weather, exam/fixed-event restrictions and conditional dungeon-clear evenings
 - [x] Integrate June and July monthly overviews and selected-date detail into the Calendar UI
 - [x] Add daytime and nighttime candidate sections using the existing Social Link directory and date-aware slot checks
+- [x] Add 14 June and 14 July fusion forecasts, plus date-specific deadline / missable reminders where identified
+- [ ] Reconcile and separately index optional evening hangouts and phone invitations for each date
 - [x] Preserve the seven-day future-detail spoiler boundary and existing May 23–31 daybook
 - [x] Update shared June schedule and weather lookup; retain July conditional slot logic
 - [x] Add June/July coverage counts, regression assertions, source notes and offline assets
@@ -269,4 +271,4 @@ Implementation note: the schedule is now source-supported, not fully cross-check
 - [ ] Verify the daybook on a real iPhone, desktop browser and offline after the PR is merged
 - [ ] Continue in-game checks for exact Social Link availability, conditional invitations, and weather discrepancies (June 25 and July 12)
 
-Implementation note: the daybook contains 61 new daily records. Day/night candidates are generated from the existing weekly Social Link directory and date-aware restrictions; they are not a full transcription of every cell in the published date-specific matrix and are not guaranteed NPC appearances. Source confidence remains distinct from in-game verification. No save migration was introduced.
+Implementation note: the daybook contains 61 new daily records, 28 fusion forecast entries, and date-specific deadline / missable reminders. Day/night candidates are generated from the existing weekly Social Link directory and date-aware restrictions; they are not a full transcription of every cell in the published date-specific matrix and are not guaranteed NPC appearances. Optional evening hangouts still need their own date-by-date index. Source confidence remains distinct from in-game verification. No save migration was introduced.

@@ -10,3 +10,23 @@ const juneCalendarVerification={weather:"cross-checked; June 25 discrepancy reta
 const juneCalendarData={};
 for(let day=1;day<=30;day++){const d="2011-06-"+String(day).padStart(2,"0"),row=cal[d]||[],slots=juneSlotCodes[day-1],summary=[juneEventNotes[day],row[1]].filter(Boolean).join(" "),weekday=new Date(d+"T12:00:00Z").toLocaleDateString("en-US",{weekday:"long",timeZone:"UTC"});juneCalendarData[d]={weekday,weather:juneWeatherTriplets[d],freeTime:{day:juneSlotLabel(slots[0]),night:juneSlotLabel(slots[1])},dayLinks:[],nightLinks:[],eveningHangouts:[],interactions:summary?[[juneEventNotes[day]?"Date-specific opportunities":"Daily notes","Calendar",/may |optional|depends|conditional|if /i.test(summary)?"Conditional":"Indexed",summary]]:[],priorities:[juneEventNotes[day]||"Check the daily schedule and current prerequisites."],verification:juneCalendarVerification};}
 function juneDay(d){const x=juneCalendarData[d];if(!x)return null;const wc={Clear:"S",Cloudy:"C",Rain:"R",Thunder:"T","Rain/Thunder":"T"},sc={Available:"F",Unavailable:"R","Home only":"H",Conditional:"C"};return [wc[x.weather[1]]||"C",wc[x.weather[2]]||"C",sc[x.freeTime.day]||"R",sc[x.freeTime.night]||"R",x.interactions[0]?.[3]||""];}
+
+const juneFusionForecasts={
+2:"Use a Persona from the Magician Arcana: a recovery skill is added and stats increase.",
+3:"A specific fusion material adds Null Poison.",
+4:"No special material required: stats increase.",
+7:"Use a Persona from the Hanged Man Arcana as a material: an Ice skill is added and stats increase.",
+9:"Use Moon and Devil Arcana Personas as materials: Wind Boost is added.",
+10:"No special material required: stats increase.",
+12:"A specific fusion adds Null Ice.",
+13:"Use the listed pair of Persona materials: Resist Ice is added and stats increase.",
+14:"No special material required: stats increase.",
+21:"No special material required: Social Link EXP bonus, stat increases and a recovery skill.",
+24:"Skill change forecast.",
+27:"Fuse a Persona from the Jester Arcana: stats increase and Social Link EXP bonus.",
+28:"Use the listed Persona as a material: a Wind skill is added.",
+30:"Use the listed pair of Persona materials: Bufula is added and stats increase."
+};
+for(const [day,forecast] of Object.entries(juneFusionForecasts))juneCalendarData["2011-06-"+String(day).padStart(2,"0")].fusionForecast=forecast;
+const juneMissables={"4":["Current dungeon deadline"],"8":["Optional dungeon encounter becomes available"],"12":["Conditional phone invitation"],"17":["Courage-gated one-time interaction"]};
+for(const [day,items] of Object.entries(juneMissables))juneCalendarData["2011-06-"+String(day).padStart(2,"0")].missables=items;
