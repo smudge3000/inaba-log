@@ -319,8 +319,8 @@ Verified repository baseline when this section was written:
 - Latest app service-worker cache key in the current PR: `inaba-web-v072-bathhouse-encounter-mask-1`.
 - Latest app-content update: **PR #21**, June–July day/night daybook, currently open and not merged.
 - Current branch: `feat/june-july-daybook`.
-- Latest observed PR head: `a676039fae8ec3c60812b64b5d1fdddfeaedc1c4` (an empty CI-trigger commit after the tested content tree; see the latest Actions run below).
-- PR #21 currently has 126 commits, 15 changed files, 845 additions, and 112 deletions. Recheck live metadata before merging.
+- Latest observed PR head: `5a100f318436bc36521a89420a2917e60a1c39fa` (an empty CI-trigger commit after the tested content tree; see the latest Actions run below).
+- PR #21 currently has 127 commits, 15 changed files, 845 additions, and 112 deletions. Recheck live metadata before merging.
 - App-code commits in PR #21 include the initial June–July implementation `3c05e5449f7253aa2c90469afbc89ffb3d14910e`, fusion / missable follow-up `eb86bae46d59da82dbacbdde5bc502bdc22b2ff3`, optional-activity / test-harness follow-up `38f08dd213d5ab515a022126507c18df477975f3`, identity-safe summary follow-up `52e4064c4ca06219a9d02c3ee9d9ffca81d1ba8e`, and full Calendar preview identity-safety follow-up `134ec3ec36283128e6de2a49788063f24425e418`. Read the live branch head from GitHub before making further edits.
 - PR #18 merge commit: `1dac3a57330dff723a6c5bfca020f5dcdfb6e22c`.
 - PR #18 changed `data/may-calendar.js`, `index.html`, `sw.js`, `SOURCES.md`, `ROADMAP.md`, and `tests/smoke.cjs`.
