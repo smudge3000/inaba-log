@@ -536,13 +536,16 @@ function personaIndexPage(){
    return esc(item.name);
   });
   const fusionStatus=selected.specialFusionOnly?'Fixed special-fusion-only result':selected.normalFusionMode==='same_arcana_only'?'Normal fusion eligible · same-Arcana pairs only':'Normal two-Persona fusion eligible';
-  const shuffle=selected.shuffleTimeDungeons?.length?selected.shuffleTimeDungeons.join('; '):'No Shuffle Time pool listed in the consulted dungeon tables.';
-  const conflictNotes=(selected.disagreements||[]).map(x=>'<p class="small">'+esc(x.field||'Source note')+': '+esc(x.note||x.status||'Documented source disagreement')+'</p>').join('');
+  const shuffle=selected.shuffleTimeDungeons?.length?safeIdentityText(selected.shuffleTimeDungeons.join('; '),'Additional pool details hidden until the relevant area is confirmed.'):(selected.shuffleTimeNote||'No Shuffle Time pool listed in the consulted dungeon tables.');
+  const conflictNotes=[...(selected.disagreements||[]),...(selected.sourceConflicts||[])].map(x=>'<p class="small">'+esc(x.field||'Source note')+': '+esc(x.field==='unlockConditions.date'?'Published guides disagree on the unlock date; check the Velvet Room in-game.':safeIdentityText(x.note||x.status||'Documented source disagreement'))+'</p>').join('');
+  const socialGate=selected.socialLinkRequirementStatus==='not_required'?selected.socialLinkRequirementNote||'No max-Social-Link gate identified.':selected.socialLinkRequirementNote||'Social Link requirement not fully verified.';
+  const storyGate=selected.storyPrerequisitesStatus==='none_identified'?selected.storyPrerequisitesNote||'No individual story prerequisite identified.':selected.storyPrerequisitesNote||'Story prerequisites remain under review.';
+  const unlockText=(selected.unlockConditions||[]).length?selected.unlockConditions.map(u=>u.spread+' · mandatory special-fusion option; unlock date disputed, check in-game.').join('; '):(selected.unlockConditionsNote||'No additional individual unlock condition identified.');
   const inheritanceNotice=selected.inheritanceStatus==='source_disagreement'||selected.inheritanceStatus==='provisional_single_source'?'<div class="notice">'+esc(selected.inheritanceNote||'Inheritance source disagreement; see Sources for both interpretations.')+'</div>':'';
   const fusionButton='<button data-act="pickrecipe" data-target="'+esc(selected.id)+'">Open complete fusion recipes →</button>';
   detail=card((selected.canonicalName||selected.name)+' · Lv '+selected.level,
    '<p><b>'+esc(selected.arcana)+' Arcana</b> · '+esc(fusionStatus)+'</p>'+
-   '<p class="small">Fusion result level gate: protagonist level '+selected.protagonistLevelGate+'. Social Link / story unlock note: '+esc(selected.storyGateNote||'No individual gate recorded.')+'</p>'+
+   '<p class="small">Fusion result level gate: protagonist level '+selected.protagonistLevelGate+'.</p><p class="small"><b>Social Link requirement:</b> '+esc(safeIdentityText(socialGate))+'</p><p class="small"><b>Story prerequisite:</b> '+esc(safeIdentityText(storyGate))+'</p><p class="small"><b>Additional unlock condition:</b> '+esc(safeIdentityText(unlockText))+'</p>'+
    '<h3>Base stats</h3>'+tbl(['Strength','Magic','Endurance','Agility','Luck'],[[...selected.stats]])+
    '<h3>Affinities</h3>'+tbl(affNames,[[...affNames.map(k=>'<span class="'+(affinities[k]==='weak'?'danger':affinities[k]&&affinities[k]!=='resist'?'weak':'')+'">'+affLabel(affinities[k])+'</span>')]])+
    '<h3>Natural skill progression and mechanics</h3><p class="small">Starting skills and every natural learn level are listed. Effects, targets, costs and inheritance status come from the linked P4G skill records.</p>'+
@@ -559,7 +562,7 @@ function personaIndexPage(){
  }
  const rows=filtered.map(p=>[
   '<button class="searchhit" data-act="personaIndexSelect" data-id="'+esc(p.id)+'"><b>'+esc(p.canonicalName||p.name)+'</b></button>',
-  'Lv '+p.level,esc(p.arcana),esc(p.shuffleTimeDungeons?.join('; ')||'No pool listed'),(p.skillProgression||[]).length+' natural skills'
+  'Lv '+p.level,esc(p.arcana),esc(safeIdentityText(p.shuffleTimeDungeons?.join('; ')||p.shuffleTimeNote||'No pool listed')),(p.skillProgression||[]).length+' natural skills'
  ]);
  const rowContent=rows.length?tbl(['Persona','Base level','Arcana','Known Shuffle Time pools','Natural skills'],rows):'<div class="notice">No encounter-confirmed Persona profiles match these filters. Add a roster entry or confirm an encounter in My Save to reveal the full record.</div>';
  const revealNote=personaIndexReveal?'<p class="small">'+hiddenCount+' additional records are indexed, but their names, locations and identifying profile details remain hidden until encounter confirmation.</p>':'<p class="small">'+hiddenCount+' indexed records remain hidden until encounter confirmation. The seven-day future-detail boundary is separate.</p>';
