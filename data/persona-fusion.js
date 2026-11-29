@@ -28548,18 +28548,16 @@ const personaSpecialFusionRecipes = [
     "unlockCondition": {
       "spread": "Star Spread",
       "mandatory": true,
-      "dateStatus": "source_disagreement",
-      "dateCandidates": [
-        "2011-07-10",
-        "2011-07-20"
-      ],
+      "menuUnlockDate": "2011-07-10",
+      "recipeAvailabilityDate": "2011-07-20",
+      "timingStatus": "separate_milestones",
       "sourceIds": [
         "hxc-p4g-persona-guide",
         "gamefaqs-p4g-special-fusion",
         "rpgsite-p4g-special-fusion",
         "mtwildwood-p4g-persona-profiles"
       ],
-      "note": "The special-fusion spread is mandatory. P4G-specific guides disagree on the menu unlock date; check the Velvet Room in-game."
+      "note": "The advanced 4–6 Persona fusion menu opens July 10; this specific fixed special-fusion recipe is listed as available July 20. These are separate milestones, not a source disagreement. Check the Velvet Room in-game."
     }
   },
   {
@@ -28584,18 +28582,16 @@ const personaSpecialFusionRecipes = [
     "unlockCondition": {
       "spread": "Cross Spread",
       "mandatory": true,
-      "dateStatus": "source_disagreement",
-      "dateCandidates": [
-        "2011-07-10",
-        "2011-07-20"
-      ],
+      "menuUnlockDate": "2011-07-10",
+      "recipeAvailabilityDate": "2011-07-20",
+      "timingStatus": "separate_milestones",
       "sourceIds": [
         "hxc-p4g-persona-guide",
         "gamefaqs-p4g-special-fusion",
         "rpgsite-p4g-special-fusion",
         "mtwildwood-p4g-persona-profiles"
       ],
-      "note": "The special-fusion spread is mandatory. P4G-specific guides disagree on the menu unlock date; check the Velvet Room in-game."
+      "note": "The advanced 4–6 Persona fusion menu opens July 10; this specific fixed special-fusion recipe is listed as available July 20. These are separate milestones, not a source disagreement. Check the Velvet Room in-game."
     }
   }
 ];
