@@ -319,6 +319,8 @@ Verified repository baseline when this section was written:
 - Latest app service-worker cache key in the current PR: `inaba-web-v070-daily-meetings-1`.
 - Latest app-content update: **PR #21**, June–July day/night daybook, currently open and not merged.
 - Current branch: `feat/june-july-daybook`.
+- Latest observed PR head: `0b88ad6e3c089c23be819c00e1002f342e78e9bb` (an empty CI-trigger commit after the tested content tree; see the latest Actions run below).
+- PR #21 currently has 94 commits, 15 changed files, 833 additions, and 111 deletions. Recheck live metadata before merging.
 - App-code commits in PR #21 include the initial June–July implementation `3c05e5449f7253aa2c90469afbc89ffb3d14910e`, fusion / missable follow-up `eb86bae46d59da82dbacbdde5bc502bdc22b2ff3`, optional-activity / test-harness follow-up `38f08dd213d5ab515a022126507c18df477975f3`, identity-safe summary follow-up `52e4064c4ca06219a9d02c3ee9d9ffca81d1ba8e`, and full Calendar preview identity-safety follow-up `134ec3ec36283128e6de2a49788063f24425e418`. Read the live branch head from GitHub before making further edits.
 - PR #18 merge commit: `1dac3a57330dff723a6c5bfca020f5dcdfb6e22c`.
 - PR #18 changed `data/may-calendar.js`, `index.html`, `sw.js`, `SOURCES.md`, `ROADMAP.md`, and `tests/smoke.cjs`.
@@ -335,7 +337,8 @@ This working README was added in **PR #19**, merged to `main` with commit `9d063
 - `SOURCES.md` is the authoritative source ledger. Read the relevant sections before changing factual data.
 - The May calendar audit uses the P4G Golden calendar matrix, Zoel's GameFAQs Golden walkthrough, TenSquare3's Social Activities Breakdown, Samurai Gamers' May walkthrough, and PlayStationTrophies key-date list. Their caveats and disagreements are recorded in `SOURCES.md`.
 - The Golden calendar matrix is guidebook-derived and explicitly warns of possible discrepancies. Job acceptance, rank, and dungeon completion can affect schedules.
-- The daily schedule walkthrough is partly adapted from an earlier Persona guide; treat it as a cross-check rather than unqualified Golden authority.
+- The Neoseeker day-by-day walkthrough supplies the June/July daytime and nighttime meeting candidate lists; treat these as route-based candidates, not guarantees.
+- The GameFAQs daily guide is a secondary date-by-date cross-check. The community calendar matrix has an unresolved row/column alignment anomaly; see the v0.7.0 section in SOURCES.md.
 - The Social Activities Breakdown reflects one guide author's possible route, not a universal guarantee.
 - Keep source-supported, cross-checked, and in-game-checked statuses distinct.
 - Never copy guide prose or artwork. Summarize facts independently and check licensing before importing third-party data.
@@ -479,8 +482,8 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 
 - Repository base: `main` at `7bec8880fca70a447195f2aa2768f580b4f25c13`.
 - Feature branch: `feat/june-july-daybook`.
-- PR #21: https://github.com/smudge3000/p0gger0n1/pull/21; open, unmerged, targeting `main`; latest observed head `c8eda9c1ddb03149dec903ffdd607cf8e8c7570a`; 88 commits, 15 changed files. Recheck live metadata before any merge.
-- The latest Actions run observed before the June/July separator fixes failed against a stale PR merge ref and is not valid verification for the current head. A fresh native run must pass before merge.
+- PR #21: https://github.com/smudge3000/p0gger0n1/pull/21; open, unmerged, targeting `main`; latest observed head `0b88ad6e3c089c23be819c00e1002f342e78e9bb`; 94 commits, 15 changed files (+833 / -111). Recheck live metadata before merge.
+- Latest native GitHub Actions run: **46227836135**, job **141236771364**, Node **v22.23.5**, `node tests/smoke.cjs` **259/259 passed**. The run tested the same file tree as the latest PR head; the final head is an empty CI-trigger commit on top of the tested content commit.
 
 ### Remaining work before merge
 
