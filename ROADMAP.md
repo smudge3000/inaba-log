@@ -357,6 +357,7 @@ Implementation note: this update adds date-specific guide-listed candidate array
 - [x] Clarify that the Golden calendar availability matrix and walkthrough Daytime/Night Meetings lists have different scopes and cannot be treated as identical datasets. The matrix itself warns that it is guidebook-derived and needs research.
 - [x] Keep June 25 weather reconciled and July 12 evening weather disputed.
 - [x] Add regression checks for all 61 daily candidate arrays: Arcana-only labels, Neoseeker provenance, no duplicate Arcana entries, and exact optional-hangout date sets.
+- [x] Native GitHub Actions Node 22 smoke suite on PR #22 head `7ff8c1994e6bdfcd9c86093b4da4f1e6a9c6a72b`: **272/272 passed** (run `46229156330`, job `141240839565`). This Roadmap-only sync advances the PR head; recheck CI on the new head.
 - [ ] Finish date-by-date rank/job/weather/fixed-event/dungeon-clear prerequisite review and in-game confirmation where possible.
 - [ ] Complete real iPhone, desktop, offline and live visual QA.
 - [ ] Do not begin August/September until June/July are source-reviewed, any available in-game checks are completed, and the user confirms the pair is accurate.
