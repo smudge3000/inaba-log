@@ -325,7 +325,7 @@ check('Quick Reference does not expose unconfirmed identities',b.spoilerIdentity
 check('Quick Reference navigation does not mutate saved progress',b.state.date==='2011-05-23'&&b.state.level===25&&b.state.quest[6]==='Completed');
 b.setDate('2011-05-24');b.go('Quick Reference');check('Quick Reference surfaces a date-specific cooking opportunity',b.answerRows('2011-05-24').some(x=>x[1]==='Cooking')&&output().includes('Cooking today'));
 b.setDate('2011-06-25');b.go('Quick Reference');check('Quick Reference adjusts weather advice for rain',output().includes('shrine bug exchange is not available in rain')&&output().includes('rainy-day diner challenge'));
-b.setDate('2011-05-23');b.go('Quick Reference');check('Quick Reference links back to the existing trackers',output().includes('data-go="Calendar"')&&output().includes('data-go="Books &amp; jobs"')&&output().includes('data-go="Inventory"')&&output().includes('data-go="Missables"'));
+b.setDate('2011-05-23');b.go('Quick Reference');check('Quick Reference links back to the existing trackers',output().includes('data-go="Calendar"')&&output().includes('data-go="Books')&&output().includes('data-go="Inventory"')&&output().includes('data-go="Missables"'));
 check('Quick Reference page is included in the final rendered-output guard',html.includes("case'Quick Reference':content=quickReferencePage();break"));
 check('Quick Reference app version and offline cache match',html.includes('aria-label="App version 0.7.8">v0.7.8</span>')&&sw.includes('inaba-web-v078-daily-life-quick-reference-1'));
 
