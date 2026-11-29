@@ -315,7 +315,20 @@ b.setPath('reveal.confirmedIdentities',[]);for(const [arc] of b.linkDirectory)b.
 b.go('My save');check('spoiler confirmation controls available',output().includes('encounter confirmations')&&output().includes('confirmedIdentityInput'));
 check('legacy read-only page warns and confirms external spoiler links',lite.includes('unconfirmed identities')&&lite.includes('window.confirm'));
 check('Persona research spec keeps player-specific progress private',personaSpec.includes('Do not store the user\'s current date')&&!personaSpec.includes('usual party'));
-const publicDocPaths=['README.md','ROADMAP.md','SOURCES.md','AI_WORKING_README.md','PERSONA_RESEARCH_SPEC.md','tests/smoke.cjs','lite.html'];const publicDocContents=publicDocPaths.map(path=>[path,fs.readFileSync(path,'utf8').toLowerCase().replace(/[_-]+/g,' ')]);const publicDocLeaks=b.spoilerIdentityCatalog().filter(x=>x.name.length>=3&&publicDocContents.some(([,content])=>hasIdentity(content,x.name.toLowerCase())));const publicDocLeakPaths=publicDocContents.filter(([path,content])=>b.spoilerIdentityCatalog().some(x=>x.name.length>=3&&hasIdentity(content,x.name.toLowerCase()))).map(([path])=>path);if(publicDocLeaks.length)console.log('DIAGNOSTIC public documentation leak paths',JSON.stringify(publicDocLeakPaths));check('public documentation and test fixtures avoid unconfirmed identity names',publicDocLeaks.length===0);
+const publicDocPaths=['README.md','ROADMAP.md','SOURCES.md','AI_WORKING_README.md','PERSONA_RESEARCH_SPEC.md','tests/smoke.cjs','lite.html'];const publicDocContents=publicDocPaths.map(path=>[path,fs.readFileSync(path,'utf8').toLowerCase().replace(/[_-]+/g,' ')]);const publicDocLeaks=b.spoilerIdentityCatalog().filter(x=>x.name.length>=3&&publicDocContents.some(([,content])=>hasIdentity(content,x.name.toLowerCase())));const publicDocLeakPaths=publicDocContents.filter(([path,content])=>b.spoilerIdentityCatalog().some(x=>x.name.length>=3&&hasIdentity(content,x.name.toLowerCase()))).map(([path])=>path);if(publicDocLeaks.length){
+ const contexts=publicDocLeaks.map(entry=>{
+  const match=publicDocContents.find(([,content])=>hasIdentity(content,entry.name.toLowerCase()));
+  const path=match?.[0]||'',source=match?.[1]||'',name=entry.name.toLowerCase();
+  let at=source.indexOf(name);
+  while(at>=0){
+   const before=at?source[at-1]:'',after=source[at+name.length]||'';
+   if(!/[A-Za-z0-9]/.test(before)&&!/[A-Za-z0-9]/.test(after))break;
+   at=source.indexOf(name,at+name.length);
+  }
+  return {path,nameLength:name.length,context:at>=0?source.slice(Math.max(0,at-36),Math.min(source.length,at+name.length+36)).replace(name,'[masked]'):'context unavailable'};
+ });
+ console.log('DIAGNOSTIC public documentation leak contexts',contexts);
+}check('public documentation and test fixtures avoid unconfirmed identity names',publicDocLeaks.length===0);
 const socialIdentity=b.spoilerIdentityCatalog().find(x=>x.type==='social'&&!b.identityIsConfirmed(x));
 if(socialIdentity){b.go('My save');document.querySelector('#confirmedIdentityInput').value=socialIdentity.name;handlers.click({target:{closest(){return {dataset:{act:'confirmIdentity'}}}}});check('manual identity confirmation saved in existing reveal object',b.state.reveal.confirmedIdentities.includes(socialIdentity.name)&&JSON.parse(memory.get('inaba-log-v01')).reveal.confirmedIdentities.includes(socialIdentity.name));}
 
@@ -501,7 +514,13 @@ if(disputedPoolProfile){
  spoilerAuditApp.confirmIdentityByName(disputedPoolProfile.name);
  spoilerAuditApp.go('Personas');tab('Index','personaTab');
  handlers.click({target:{closest(){return {dataset:{act:'personaIndexSelect',id:disputedPoolProfile.id}}}}});
- check('Confirmed Persona profile labels disputed Shuffle Time pools as candidates',output().includes('Disputed candidate pools:')&&output().includes('Source-listed / disputed Shuffle Time pools'));
+ const beforeAreaConfirmation=visibleSurface(output());
+ const poolAreas=disputedPoolProfile.shuffleTimeDungeons||[];
+ const areasStayedHidden=poolAreas.every(area=>!hasIdentity(beforeAreaConfirmation,area));
+ poolAreas.forEach(area=>spoilerAuditApp.confirmIdentityByName(area));
+ spoilerAuditApp.render();
+ const afterAreaConfirmation=visibleSurface(output());
+ check('Confirmed Persona profile labels disputed pools only after area confirmation',areasStayedHidden&&afterAreaConfirmation.includes('Disputed candidate pools:')&&afterAreaConfirmation.includes('Source-listed / disputed Shuffle Time pools'));
 }else check('Disputed Shuffle Time candidate fixture exists',false);
 
 
