@@ -173,7 +173,7 @@ b.setDate('2011-06-01');b.go('Today');tab('Plan');check('Plan shows date-specifi
 noUnconfirmedIdentity('June Plan daily candidates remain spoiler-safe');
 b.go('Social links');check('Social Links card distinguishes daily list from weekly estimate',output().includes('Daily guide: daytime')&&output().includes('weekly estimate'));
 noUnconfirmedIdentity('Social Links daily candidates remain spoiler-safe');
-b.go('Calendar');check('Calendar selected-date detail uses date-specific candidate arrays',output().includes('Neoseeker June daily walkthrough')&&output().includes('Priestess Arcana'));
+b.go('Calendar');handlers.click({target:{closest(){return {dataset:{act:'calendarDate',date:'2011-06-01'}}}}});check('Calendar selected-date detail uses date-specific candidate arrays',output().includes('Neoseeker June daily walkthrough')&&output().includes('Priestess Arcana'));
 b.setDate('2011-07-12');b.go('Today');tab('Plan');check('Plan shows July study activities separately',output().includes('Study opportunities')&&output().includes('Magician, Chariot and Priestess Arcana'));
 noUnconfirmedIdentity('July Plan study and meeting labels remain spoiler-safe');
 b.go('My save');check('spoiler confirmation controls available',output().includes('encounter confirmations')&&output().includes('confirmedIdentityInput'));
