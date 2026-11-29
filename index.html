@@ -121,12 +121,12 @@ function dailyPlanSlotStatus(d,slot,record=dailyPlanRecord(d)){
 function dailyPlanCandidateRows(items,emptyText='No candidates indexed for this time slot.'){
  const rows=Array.isArray(items)?items:[],visible=rows.filter(identityCandidateVisible);
  if(!visible.length)return '<p class="small">'+(rows.length?'Candidate details are hidden until the relevant encounter is confirmed.':emptyText)+'</p>';
- return visible.map(x=>'<article class="daily-plan-entry"><div class="row"><b>'+esc(safeIdentityText(x[0]))+'</b><span class="pill">Guide candidate</span></div><p class="small">'+esc(safeIdentityText(x[1]||''))+'</p>'+(x[2]?'<p>'+esc(safeIdentityText(x[2]))+'</p>':'')+'</article>').join('');
+ return visible.map(x=>'<article class="daily-plan-entry"><div class="row"><b>'+esc(safeIdentityText(x[0]))+'</b><span class="pill">Guide candidate</span></div>'+(x[1]?'<p class="small"><b>Location / timing:</b> '+esc(safeIdentityText(x[1]))+'</p>':'')+(x[2]?'<p><b>Conditions / guide note:</b> '+esc(safeIdentityText(x[2]))+'</p>':'')+'</article>').join('');
 }
 function dailyPlanEventRows(items){
  const rows=Array.isArray(items)?items:[],visible=rows.filter(identityCandidateVisible);
  if(!visible.length)return '<p class="small">'+(rows.length?'Character-specific event details remain hidden until encounter confirmation.':'No events indexed for this date.')+'</p>';
- return visible.map(x=>'<article class="daily-plan-entry"><div class="row"><b>'+esc(safeIdentityText(x[0]))+'</b>'+(x[2]?'<span class="pill">'+esc(safeIdentityText(x[2]))+'</span>':'')+'</div>'+(x[1]?'<p class="small">'+esc(safeIdentityText(x[1]))+'</p>':'')+(x[3]?'<p>'+esc(safeIdentityText(x[3]))+'</p>':'')+'</article>').join('');
+ return visible.map(x=>'<article class="daily-plan-entry"><div class="row"><b>'+esc(safeIdentityText(x[0]))+'</b>'+(x[2]?'<span class="pill">'+esc(safeIdentityText(x[2]))+'</span>':'')+'</div>'+(x[1]?'<p class="small"><b>When / location:</b> '+esc(safeIdentityText(x[1]))+'</p>':'')+(x[3]?'<p><b>Details / conditions:</b> '+esc(safeIdentityText(x[3]))+'</p>':'')+'</article>').join('');
 }
 function dailyPlanTextRows(items,emptyText='No entries indexed for this date.'){
  const rows=(items||[]).filter(x=>!hasUnconfirmedCharacterReference(String(x)));
