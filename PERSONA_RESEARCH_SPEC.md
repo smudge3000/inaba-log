@@ -8,7 +8,7 @@
 **Fusion scope:** Normal two-Persona fusion and fixed special fusion  
 **Spoiler policy:** Future content hidden by default
 
-This document defines the agreed scope and data requirements. It is a planning artifact, not a claim that the complete database has already been collected or verified.
+This document defines the agreed scope and data requirements. Section 11 records the current implementation and verification status; the all-205 Persona compendium remains a longer-term target.
 
 ## 1. Product goals
 
@@ -195,7 +195,7 @@ The app retains its original curated Velvet Room recommendations and now include
 - Source status is explicit: 77 inheritance profiles cross-checked, nine provisional due to the missing Ailment row in the main P4G chart, and four source disagreements documented. One skill-name terminology disagreement and one fusion recipe-count disagreement are also recorded.
 - All 90 full profiles and all 205 ingredient identities remain hidden until explicit encounter confirmation. Count-only reveal does not bypass identity confirmation.
 - Combined PR #28 includes the Daily-life Quick Reference and Persona 1–40 work. It remains draft and unmerged; main remains v0.7.7. The working branch is v0.7.9 and GitHub Pages is the only deployment target.
-- The final smoke suite must pass and spoiler/offline asset checks must be complete before the user-authorized merge.
+- The Persona 1–40 milestone is complete on the feature branch. GitHub Actions passed 386/386 checks on the current PR head, including data integrity, spoiler masking and offline asset checks. Known source disagreements and provisional records remain explicit in the dataset and SOURCES.md; they are not silently treated as verified.
 
 Do not overwrite the working curated recommendations or personal roster. Keep reference profiles, fusion ingredients and personal progress separate. Do not claim the all-205 compendium is complete.
  
