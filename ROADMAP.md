@@ -196,3 +196,18 @@ Use feature branches and pull requests. Keep production on main. Use GitHub Page
 - [ ] Add fusion, spoiler, save-compatibility and regression tests
 
 Planning note: current app data is a small curated starter set (9 Persona index entries and limited recipe/skill coaching), not the complete compendium. No website UI, save schema or game data was changed in this planning update.
+
+
+## 2026-11-28 — Persona index functionality (first data slice)
+- [x] Add a normalized local data file for 20 Persona 4 Golden records with base levels 22–30
+- [x] Include Arcana, five base stats, seven affinity categories, known dungeon locations and per-record source IDs
+- [x] Add a searchable/filterable Index tab with selectable Persona profiles
+- [x] Hide later-dungeon records by default and require explicit future-content reveal
+- [x] Add the new data file to offline service-worker cache
+- [x] Update live coverage counts and regression smoke-test expectations
+- [ ] Add complete lower-level fusion-ingredient records and the canonical 205-Persona index
+- [ ] Transcribe/cross-check natural skill progression and inheritance for the level 22–30 slice
+- [ ] Add complete normal and fixed-special recipes, fusion validation and detailed availability gates
+- [ ] Run smoke tests and real desktop/iPhone/offline checks
+
+Implementation note: this is a functioning first searchable slice, not a claim of complete compendium coverage. Unknown skill and recipe fields remain unfilled rather than guessed.
