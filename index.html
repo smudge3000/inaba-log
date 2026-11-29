@@ -625,7 +625,7 @@ function rescueIdentityConfirmed(){
 function hasUnconfirmedCharacterReference(value){
  const text=String(value||'');
  if(spoilerIdentityCatalog().some(entry=>!identityIsConfirmed(entry)&&identityTokenInText(text,entry.name)))return true;
- const socialContext=/(arcana|social|rank|invite|hangout|club|candidate|study|link|availability|interaction)/i.test(text);
+ const socialContext=/(arcana|social|rank|invite|hangout|club|candidate|study|link|availability|available|schedule|daytime|nighttime|meet|meeting|daybook|calendar|daily plan|interaction)/i.test(text);
  if(socialContext&&linkDirectory.some(([arc,name])=>!identityIsConfirmed({name,type:'social',arcana:arc})&&identityTokenInText(text,arc)))return true;
  if(/\b(rescue|rescued|rescue deadline)\b/i.test(text)&&!rescueIdentityConfirmed()&&!state.rescued)return true;
  if(/\b(boss preparation|prepare for the boss|suggested boss range|boss range|boss prep)\b/i.test(text)&&!state.done?.spoilerEncounter1Reached)return true;
