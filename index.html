@@ -101,8 +101,10 @@ function spoilerNotice(msg){return '<div class="spoiler-warning" role="note"><b>
 function deadlineRows(all=false){
  return milestones.filter(x=>x[0]>=state.date&&(all||days(state.date,x[0])<=14))
   .filter(x=>!(state.rescued&&x[0]==='2011-06-04'))
-  .filter(x=>!hasUnconfirmedCharacterReference([x[1],x[2],x[3]].join(' ')))
-  .map(x=>{const far=spoilerFar(x[0]);return [far?'Beyond next 7 days':esc(dateLabel(x[0])),far?'Future reminder':esc(x[1]),far?'Future opportunity hidden':esc(safeIdentityText(x[2])),far?'Details hidden until within seven days.':esc(safeIdentityText(x[3])),far?'Later':days(state.date,x[0])+'d']});
+  .map(x=>{
+   const far=spoilerFar(x[0]),unconfirmed=hasUnconfirmedCharacterReference([x[1],x[2],x[3]].join(' ')),hidden=far||unconfirmed;
+   return [far?'Beyond next 7 days':esc(dateLabel(x[0])),far?'Future reminder':unconfirmed?'Reminder':esc(x[1]),hidden?'Future opportunity hidden':esc(safeIdentityText(x[2])),hidden?'Details hidden until within seven days or encounter confirmation.':esc(safeIdentityText(x[3])),far?'Later':days(state.date,x[0])+'d'];
+  });
 }
 
 function shiftDay(offset){const d=new Date(state.date+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+offset);let next=d.toISOString().slice(0,10);if(skippedLateDate(next))next=offset>0?'2012-03-20':'2012-02-14';if(next<'2011-04-11'||next>'2012-03-20')return;change(()=>{state.date=next;viewMonth='';});window.scrollTo(0,0)}
@@ -666,7 +668,11 @@ function identityCandidateVisible(item){
  const direct=linkDirectory.find(([arc,name])=>name.toLowerCase()===label.toLowerCase());
  if(direct)return identityIsConfirmed({name:direct[1],type:'social',arcana:direct[0]});
  const arcMatch=label.match(/^(.+?)\s+Arcana$/i);
- if(arcMatch){const entry=linkDirectory.find(([arc])=>arc.toLowerCase()===arcMatch[1].toLowerCase());if(entry)return identityIsConfirmed({name:entry[1],type:'social',arcana:entry[0]});}
+ if(arcMatch){
+  const arcanaParts=arcMatch[1].split(/,\s*|\s+and\s+/i).map(x=>x.trim()).filter(Boolean);
+  const entries=arcanaParts.map(part=>linkDirectory.find(([arc])=>arc.toLowerCase()===part.toLowerCase()));
+  if(entries.length&&entries.every(Boolean))return entries.every(([arc,name])=>identityIsConfirmed({name,type:'social',arcana:arc}));
+ }
  return !hasUnconfirmedCharacterReference(text);
 }
 function questIdentityVisible(q){
