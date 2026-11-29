@@ -595,3 +595,21 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 - No real browser/device visual inspection or offline test has been performed. Do not claim that the page was visually inspected.
 - June/July source reconciliation is complete to the documented source-review level, but in-game verification is still outstanding. Keep July 12 weather and July 15 invitation eligibility unresolved.
 - The next pair is August + September, blocked until the user accepts June/July as accurate.
+
+
+
+## 31. PR #23 merge and current handoff state (2026-11-29)
+
+- PR #23, **Record May 23 playthrough checkpoint and accuracy-first workflow**, was explicitly authorized by the user and squash-merged into `main`.
+- PR: https://github.com/smudge3000/p0gger0n1/pull/23
+- Branch: `docs/playthrough-context-may-23`.
+- PR head: `30cebecff8417d540a3e9d0323f35a3592e69582`.
+- Merge commit on `main`: `6b7aa9d69434ca977772c51722186cea9237d71f`.
+- Changed files: `AI_WORKING_README.md`, `README.md`, and `ROADMAP.md` (+32 / -0 across the PR).
+- PR-head native GitHub Actions smoke suite: Node v22.23.5, run `46232808507`, job `141252164101`, **276/276 passed**.
+- This was documentation-only. No application code, calendar data, save schema, local-storage key, app version, or service-worker cache changed. The app remains v0.7.3 with cache key `inaba-web-v073-july-study-invitation-qa-1` from the earlier June/July release.
+- No new Pages deployment or real-browser visual inspection is claimed for this documentation-only merge. The user reports the live site works and has tested it on mobile; desktop and offline checks remain unreported and are not user-assigned blockers.
+- Latest confirmed in-game checkpoint remains **May 23, 2011**. Do not infer any encounter, rank, unlock, dungeon progress, or event completion from the date.
+- June/July source review remains complete to the documented scope but is not in-game confirmation. The July 12 evening-weather disagreement, July 15 route-specific invitation eligibility, and other save-dependent prerequisites remain unresolved where documented. Do not begin August/September until the user explicitly accepts June/July accuracy.
+- This merge authorizes PR #23 only. Continue to leave future PRs unmerged unless the user explicitly authorizes the specific merge.
+
