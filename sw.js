@@ -1,5 +1,5 @@
-const CACHE='inaba-web-v073-july-study-invitation-qa-1';
-const ASSETS=['./','./index.html','./data/daily-life.js','./data/late-calendar.js','./data/expansion.js','./data/bathhouse.js','./data/persona-index.js','./data/may-calendar.js','./data/june-calendar.js','./data/july-calendar.js','./app/strategist.js','./app/coverage.js','./lite.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='inaba-web-v076-august-september-daybooks-1';
+const ASSETS=['./','./index.html','./data/daily-life.js','./data/late-calendar.js','./data/expansion.js','./data/bathhouse.js','./data/persona-index.js','./data/may-calendar.js','./data/june-calendar.js','./data/july-calendar.js','./data/august-september-calendar.js','./app/strategist.js','./app/coverage.js','./lite.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 const base=new URL(self.registration.scope);
 const allowed=new Set(ASSETS.map(p=>new URL(p,base).href));
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));

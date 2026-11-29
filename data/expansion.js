@@ -59,20 +59,23 @@ function linkStatus(l,d){
  if(arc==='Jester'){
   if(!jesterDates.has(d))return 'Not scheduled';
   if(d==='2011-06-15'&&!(rank>=2&&rank<=4))return 'Night only; check rank';
-  const slot=rank>=2&&rank<=4?'Evening':'Afternoon';if(slotStatus(d,slot)==='R'||slotStatus(d,slot)==='H')return 'Restricted slot';
+  const slot=rank>=2&&rank<=4?'Evening':'Afternoon',code=slotStatus(d,slot);if(['R','H','I'].includes(code))return 'Restricted slot';if(code==='C')return 'Conditional: dungeon-clear state';
   return 'Check '+slot.toLowerCase()+' · fixed date';
  }
  const slot=time==='Day'?'Afternoon':'Evening';
- if(['R','H','I'].includes(slotStatus(d,slot)))return 'Restricted slot';
+ const slotCode=slotStatus(d,slot);
  if(stat&&rank===0&&Number(state.stats?.[stat]||0)<min)return 'Unlock requirement unmet';
  if(arc==='Fortune'&&rank===0&&Number(state.stats?.Courage||0)<5)return 'Unlock requirement unmet';
  if(rank===0&&((arc==='Moon'&&Number(state.links?.Strength||0)<4)||(arc==='Death'&&Number(state.links?.Devil||0)<4)))return 'Unlock requirement unmet';
  if(time==='Variable night')return 'Check at home';
+ if(['Strength','Sun','Moon','Hanged Man'].includes(arc)&&d>='2011-07-26'&&d<='2011-08-31'&&!(arc==='Sun'&&d==='2011-07-26'))return 'School break';
+ if(['R','H','I'].includes(slotCode))return 'Restricted slot';
  const dow=new Date(d+'T12:00:00Z').getUTCDay();
- if(rain===false&&/rain|thunder/i.test(weatherFor(d)[slot==='Afternoon'?0:1]))return 'Usually unavailable in rain';
  if((arc==='Sun'||arc==='Strength')&&d>='2011-07-12'&&d<='2011-07-23')return 'Exam break';
+ if(rain===false&&/rain|thunder/i.test(weatherFor(d)[slot==='Afternoon'?0:1]))return 'Usually unavailable in rain';
+ if(slotCode==='C')return 'Conditional: dungeon-clear state';
  if(arc==='Aeon'&&d>='2011-12-08'&&d<='2011-12-22')return 'Check daytime · December';
- if(!daysList.includes(dow))return 'Outside usual schedule';
+ if(!daysList.includes(dow)&&!(arc==='Death'&&d==='2011-07-18'))return 'Outside usual schedule';
  return rank===0?'Check unlock / schedule':'Possible today';
 }
 function directoryAvailabilityStatus(l,d){

@@ -427,3 +427,88 @@ Implementation note: this update corrects and clarifies static July daybook data
 - [ ] No new Pages deployment or visual inspection is claimed for this documentation-only change. The user reports that the live app works on mobile.
 - [ ] June/July in-game verification and user acceptance remain outstanding. Do not start August + September until the user explicitly accepts June/July accuracy.
 
+
+
+## 2026-11-29 — June/July prerequisite and route-condition research follow-up
+
+- [x] Re-check the July 15 phone trigger and July 17 conditional event against the older day-by-day walkthrough, the newer optional-events tables, an independent full walkthrough, and a trophy guide.
+- [x] Record that the published rank gates conflict: one older route walkthrough reports a rank 3–4 window; the newer optional-events tables report different conditions for the two club variants; two other references independently report a rank 5–6 exclusion for one variant. Do not encode a universal threshold.
+- [x] Clarify that a matching-Arcana Persona increases relationship points; it is not itself proof of schedule availability or a required unlock for an ordinary meeting.
+- [x] Re-document the Golden calendar matrix semantics: Varies and Ride depend on current-dungeon completion; Phone 1 refusal can remove that day's link activity; weather, school holidays, jobs, rank, story state, and prior daytime events can change availability.
+- [x] Reconfirm the July 12 weather split: the detailed Golden calendar and TenSquare3 forecast support an afternoon storm and cloudy evening, while the SAMURAI GAMERS monthly walkthrough lists evening rain. Keep the current two-source value provisional and retain the disagreement.
+- [x] Keep Neoseeker date-specific Daytime/Night Meetings candidates separate from Zoel's general day-by-day availability lists and the guidebook-derived matrix. Their scopes are not interchangeable, and none is a guaranteed roster.
+- [ ] Complete the exact date-by-date prerequisite map for all June/July candidates, including job acceptance, rank windows, unlock conditions, story restrictions, and dungeon-clear exceptions where sources can establish them.
+- [ ] Resolve July 12 evening weather and July 15 route-specific eligibility in game if/when the playthrough reaches those dates. The current May 23 checkpoint makes those observations unavailable now.
+- [ ] Obtain the user's explicit June/July accuracy acceptance before beginning August + September.
+
+Implementation note: source/documentation research only. No application code, calendar data, save schema, local-storage key, JSON backup format, app version, or service-worker cache changed. Do not claim in-game confirmation or visual QA from these source checks.
+
+
+### Additional unlock and weekly-schedule cross-check (2026-11-29)
+
+- [x] Cross-check June/July unlock gates for Emperor, Hanged Man, Death, Star, Lovers, Moon, and the three job-based links against the GameFAQs Social Links guide and independent walkthroughs.
+- [x] Confirm the job-based gates: Temperance requires two daycare shifts; Devil requires two hospital shifts plus Diligence 3; Tower requires a tutor shift plus Understanding 5. Their weekday and rain rules differ.
+- [x] Confirm Moon's Strength-rank and Courage requirements, and distinguish automatic Star/Lovers story progression from free-time availability.
+- [x] Compare Strength weekly schedules. Sources disagree on holiday-only days, occasional Wednesdays, and route-specific weekday patterns. Keep the directory's Tuesday/Thursday/Saturday estimate conservative and advisory; do not present it as a complete universal schedule.
+- [ ] Resolve the exact first-contact date and activation sequence for Hanged Man. Sources place the introduction on different early-June dates; one optimized walkthrough reaches Rank 1 on June 29 after earlier flags.
+- [ ] Reconcile Strength weekday and holiday exceptions without assuming the user's selected route.
+- [ ] Decide whether optional job-completion / club-route progress tracking is needed. Do not add save fields until the backward-compatible nested-state design and spoiler implications are reviewed.
+
+Implementation note: the current Social Links directory displays static unlock requirements and weekly estimates. The status helper checks some rank/stat gates, dates, weather, and weekday patterns, but does not verify completed job shifts, selected Strength/Sun route, multi-contact introduction flags, or every current-dungeon prerequisite. Keep its output advisory and do not label an estimated candidate as guaranteed available.
+
+## 2026-11-29 — June/July source-reconciliation closure and v0.7.4 availability correction
+
+### Source research completed to the available evidence
+
+- [x] Reconcile the source roles for all 61 June/July date-specific candidate arrays: Neoseeker remains the provenance for the indexed daytime/nighttime lists; Zoel and the guidebook-derived Golden calendar remain separate cross-checks with different scopes. Do not union their entries or call the arrays exhaustive.
+- [x] Reconcile fixed story-occupied periods, exams, school camp, the July 11 fixed group-study event, July 12–17 study opportunities, and the trigger-date/event-date distinction for the three indexed invitations.
+- [x] Document the early-June multi-contact activation discrepancy: source walkthroughs place the introduction sequence across different early-June dates, while the guidebook-derived matrix labels a later June unlock date. The sequence requires three contacts and Understanding Rank 3; no single universal first-rank date is safe to encode.
+- [x] Document the July 26–August 31 school-break restriction for Strength, Moon, and Hanged Man, and July 27–August 31 for Sun. Preserve the July 26 source-listed Sun opportunity. This is a schedule rule only; no August calendar records have been added.
+- [x] Correct the Social Links weekly helper to label Strength, Moon, and Hanged Man as blocked from July 26, and Sun from July 27, during school break, include the July 18 public-holiday exception for Death, and label conditional dungeon-clear slots as conditional rather than simply possible.
+- [x] Keep the July 15 invitation rank threshold route-specific and unresolved; do not add a universal rank gate.
+- [x] Keep July 12 evening weather provisional: the Golden calendar and TenSquare3 support cloudy evening; SAMURAI GAMERS lists rain.
+- [x] Add regression tests for the summer-break dates and September 1 boundary, July 26 exception, July 18 holiday exception, and conditional dungeon-clear slot.
+- [x] Update app version to v0.7.4 and service-worker cache key to inaba-web-v074-june-july-availability-gates-1.
+
+### Limits that cannot be closed from the current playthrough or public sources
+
+- [ ] July 12 evening weather: no decisive independent evidence resolves the one-source disagreement; in-game check unavailable at the May 23 checkpoint.
+- [ ] July 15 invitation eligibility: published thresholds differ by Strength club route and source; route choice is unknown and the exact gate needs in-game observation.
+- [ ] Early-June multi-contact activation: source descriptions differ on first-contact / first-rank timing; preserve the sequence and avoid a universal single-date assertion.
+- [ ] Exact date-specific rank-up outcomes: depend on the user's current rank, relationship-point total, prior dialogue choices, matching Persona, and route/save history. These cannot be reconstructed from a date alone.
+- [ ] Job-based link availability: the save does not track completed shifts or job acceptance. Requirements remain visible as advisory notes, not verified state.
+- [ ] Club-route-specific weekly availability: the selected route is not recorded. Keep Strength/Sun weekday estimates conservative and route-neutral.
+- [ ] Dungeon-clear and other invitation conditions: the save does not track every relevant prerequisite; retain conditional labels.
+- [ ] In-game verification: the user's latest confirmed checkpoint remains May 23, 2011. Do not ask them to verify future June/July dates before reaching them.
+
+June/July are now source-reconciled as far as published evidence permits, not fully in-game confirmed. The next calendar pair remains blocked until the user explicitly accepts this documented accuracy level.
+
+Implementation note: the v0.7.4 change is limited to weekly availability-status logic and tests. No date-specific candidate arrays, local-storage keys, save schema, JSON backup format, personal progress, or August/September calendar records were changed.
+
+## 2026-11-29 — Lightweight May source comparison and guide policy
+
+- [x] Establish Neoseeker as the default route-oriented day-by-day guide and Zoel/GameFAQs as a distinct second opinion.
+- [x] Keep guide candidate lists separate; no automatic union and no guaranteed-appearance claims.
+- [x] Record May 23–31 source disagreements, conditional job/invitation gates and in-game check notes using generic Arcana labels.
+- [x] Surface the two preferred walkthrough options in the Sources screen with spoiler cautions.
+- [x] Preserve the Golden calendar as supporting evidence for weather, fixed events and its separate availability matrix; retain SAMURAI GAMERS as a compact supplementary cross-check.
+- [x] Add regression coverage for May source labels and Sources-screen links.
+- [ ] User acceptance of the source-reviewed June/July pair remains required before August/September work.
+
+Implementation note: May's existing activities and candidate lists are preserved. The new date notes describe evidence status and uncertainty, not confirmed NPC appearances or the user's save state. The May review is source comparison, not in-game verification.
+
+
+## 2026-11-29 — August/September daybook expansion
+
+- [x] Review Neoseeker August and September day-by-day candidate lists without silently merging Zoel's distinct chronological notes.
+- [x] Index 31 August and 30 September dates with three-period weather, daytime/nighttime Arcana candidates, free-time restrictions and date-specific notes.
+- [x] Preserve the August 15–19 summer-school/work branch and the August 23–29 homework branch as conditional routes.
+- [x] Document the August 21 one-time book route disagreement and August 25 scooter-appearance caveat.
+- [x] Preserve September school-trip, investigation, public-holiday, quest, invitation and dungeon-clear restrictions.
+- [x] Record August and September weather disagreements between Zoel and the Golden calendar without over-reconciling minor differences.
+- [x] Integrate both months into Calendar overview and selected-date detail; preserve the seven-day future-detail boundary and generic Arcana labels.
+- [x] Update the service-worker cache, coverage audit and regression tests.
+- [ ] Complete the project-wide May–September audit, merge authorization and GitHub Pages deployment verification.
+- [ ] User acceptance of August/September remains required before October/November.
+
+Implementation note: August/September are source-reviewed, not in-game-confirmed. The latest confirmed checkpoint remains May 23, 2011. Do not infer any encounter, rank or story progression from the calendar.

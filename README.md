@@ -22,9 +22,9 @@ The latest user-confirmed in-game checkpoint is **May 23, 2011**. The user repor
 
 ## Calendar expansion sequence
 
-The next planned calendar batch is **August and September together**, but it is gated on completing and accepting the June/July accuracy review first. Do not begin the next pair until the June and July candidate lists, fixed events, weather, invitations, optional activities, and relevant prerequisites have been reconciled and the user confirms that the pair is ready to move forward. Source cross-checking and in-game confirmation must be tracked separately; indexed does not mean confirmed.
+The August/September pair has now been source-reviewed and indexed. June/July acceptance was provided on 2026-11-29. Do not begin October/November until the user accepts August/September and explicitly authorizes the next pair. Source cross-checking and in-game confirmation must be tracked separately; indexed does not mean confirmed.
 
-Continue the rest of the in-game year in pairs: **August–September**, then **October–November**, then **December–January**, and finally **February–March**. Audit each pair before starting the next. This is the planned sequence, not permission to skip the June/July verification gate.
+Continue the rest of the in-game year in pairs: **October–November**, then **December–January**, and finally **February–March**. Audit each pair before starting the next. This is the planned sequence, not permission to skip the June/July verification gate.
 
 ## Data and spoiler policy
 
@@ -47,4 +47,34 @@ Changes should be made on feature branches and submitted as pull requests target
 
 ## Latest repository update (2026-11-29)
 
-PR [#23](https://github.com/smudge3000/p0gger0n1/pull/23) is merged into `main` as `6b7aa9d69434ca977772c51722186cea9237d71f`. The documentation now records the latest confirmed playthrough checkpoint (May 23, 2011), mobile-only user testing so far, and the accuracy-first workflow. This was a documentation-only update: the app remains v0.7.3, and its calendar data and service-worker cache were not changed. The PR-head automated smoke suite passed 276/276. June/July remain source-reviewed, not in-game-confirmed, and still require user acceptance before further calendar expansion.
+PR [#23](https://github.com/smudge3000/p0gger0n1/pull/23) is merged into `main` as `6b7aa9d69434ca977772c51722186cea9237d71f`. The documentation now records the latest confirmed playthrough checkpoint (May 23, 2011), mobile-only user testing so far, and the accuracy-first workflow. This was a documentation-only update: the app remains v0.7.3, and its calendar data and service-worker cache were not changed. The PR-head automated smoke suite passed 276/276. June/July were accepted by the user with documented limitations. August/September are now source-reviewed, not in-game-confirmed.
+
+
+## June/July source research follow-up (2026-11-29)
+
+The June/July accuracy review has been extended to distinguish actual schedule gates from point bonuses and route-dependent invitations. New source checks confirm that the July 15 Strength-Arcana phone trigger has conflicting published rank conditions across club variants and walkthrough routes; no universal rank threshold is safe to encode. Matching-Arcana Personas improve relationship points but are not themselves an availability gate. The July 12 evening-weather disagreement remains unresolved. Calendar-matrix markers, daily walkthrough candidates, and weekly schedule estimates remain separate evidence types. No app code, calendar data, save format, version, or service-worker cache changed in this research-only follow-up. See SOURCES.md and AI_WORKING_README.md for the source-by-source findings and remaining checks.
+
+
+The Social Links directory also records unlock/job requirements and usual weekly patterns. These remain advisory: job-shift completion, route choice, multi-contact unlock flags, and current-dungeon state are not all represented in the personal save, so a datebook candidate or weekly estimate must not be treated as a guaranteed available meeting.
+
+## Latest update — v0.7.4 June/July availability-gate correction (2026-11-29)
+
+The June/July source reconciliation now also corrects the Social Links directory's weekly status helper:
+
+- School break is shown for Strength, Moon, and Hanged Man from July 26 through August 31, and for Sun from July 27 through August 31. This preserves the July 26 date-specific Sun opportunity before the break takes effect for that route.
+- The July 18 public holiday is treated as a valid holiday exception for the Sunday/holiday-only Death link.
+- Calendar slots marked conditional on dungeon-clear state are no longer labelled as simply possible today.
+- The underlying datebook candidates remain source-attributed and conditional; these changes do not claim exact NPC appearances or rank-up guarantees.
+
+App version: v0.7.4. Service-worker cache: inaba-web-v074-june-july-availability-gates-1. The local-storage key and save format are unchanged. June/July source research is complete to the extent possible from published references; the July 12 weather conflict, July 15 route-specific invitation threshold, early-June multi-contact activation timing, and save-dependent conditions remain explicitly provisional or unverified. The user must accept June/July before calendar expansion.
+
+## Calendar source comparison policy (2026-11-29)
+
+Neoseeker is the default route-oriented day-by-day walkthrough; Zoel's GameFAQs guide is a second opinion for chronological details and alternate availability. Keep their candidate lists distinct. Neither guide is universally authoritative, and a guide-listed candidate is not a guaranteed appearance. The Golden calendar remains supporting evidence for weather, fixed events and its separate guidebook-derived availability matrix; SAMURAI GAMERS is a compact supplementary cross-check. Investigate disagreements further only when they affect a deadline, missable, unlock, prerequisite or major planning decision. Otherwise document the difference and check in-game. In-game observation takes precedence. See SOURCES.md for the May review and source roles.
+
+
+## August/September calendar expansion (2026-11-29)
+
+The August and September 2011 daybooks now cover all 61 dates with three-period weather, day/night candidate lists, free-time restrictions, fixed events, route/quest conditions and per-date source notes. Neoseeker supplies the default route-oriented candidate lists; Zoel is a distinct chronological second opinion; the Golden calendar supports weather, fixed events and its separate availability matrix. Candidate lists are not guaranteed appearances. The August homework branch, summer schedule branch, festival book route, September dungeon-clear conditions, invitation differences and weather discrepancies remain explicitly conditional or disputed. Source review is not in-game confirmation. The latest confirmed playthrough checkpoint remains May 23, 2011.
+
+Detailed datebook coverage now spans May 23–September 30, 2011. The next planned pair is October + November, but do not begin it until the user accepts August/September and explicitly authorizes continuing.

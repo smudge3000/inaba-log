@@ -193,3 +193,164 @@ Social link rank-up dialogue, full daily availability, skill data and acquisitio
 - The guidebook-derived calendar matrix has an additional July 16 Study marker under Justice that is not included in Neoseeker's four-option date-specific group-study list. TenSquare3 corroborates only part of the route-specific study evidence. Because the matrix has documented alignment/data anomalies and different scope, the app retains the walkthrough-supported four-Arcana candidate set and records the matrix-only marker as unresolved rather than presenting it as a confirmed extra option.
 - General weekly schedules remain estimates. Rank, matching Persona, prior relationship points, accepted jobs, weather, fixed story events, invitations, unlock state, and current-dungeon completion can change whether a listed opportunity appears or advances.
 - This is source reconciliation, not in-game confirmation. July 15 rank behavior, the July 12 evening-weather conflict, exact date-specific appearances, and all remaining save-dependent prerequisites still require in-game checks where possible.
+
+
+## 2026-11-29 — June/July prerequisite and route-condition follow-up
+
+### July 15 invitation eligibility
+
+- [Zoel — Persona 4 Golden Guide and Walkthrough, GameFAQs](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387) (accessed 2026-11-29): the July 15 room-entry call is described as a prerequisite for the July 17 conditional club event and missable book. This walkthrough reports a narrow rank 3–4 condition for its route. It is an older route-specific walkthrough, not a universal rule.
+- [TenSquare3 — Social Links: Optional Events: Base Values and Responses](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses) (version 2.8.7, updated 2025-12-18; accessed 2026-11-29): the July 15 phone-call row is listed separately under the two Strength club variants. One table gives a below-rank-10 condition; the other gives below rank 4 or above rank 7. Preserve the two variants separately; do not merge these conditions.
+- [KADFC — Persona 4 Golden Walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/65282) (version 1.03, updated 2013-02-01; accessed 2026-11-29): the guide's quick notes identify the July 15 call / July 17 event as missable and explicitly report that the Basketball variant does not trigger the book event at Strength ranks 5 or 6. Treat this as route-specific evidence, not a universal threshold for both variants.
+- [PlayStationTrophies — Persona 4 Golden Trophy Guide](https://www.playstationtrophies.org/game/persona-4-golden-v0/guide/) (accessed 2026-11-29): independently reports that one club variant does not trigger at ranks 5 or 6, while the other has no equivalent rank restriction, and that a maxed link prevents the event.
+- Reconciliation: the older Zoel route note, TenSquare3's two variant-specific table rows, and the KADFC / PlayStationTrophies rank-window notes do not yield one universal threshold. The app correctly retains the July 15 trigger as conditional and does not enforce a rank gate. Keep the July 17 group-study and day-off records as one event, with the book opportunity attached. In user-facing surfaces, use Arcana labels and generic route wording only; do not expose character identities or club-member names.
+
+### Availability rules and what matching Personas actually do
+
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) (accessed 2026-11-29): the legend defines Varies as requiring the current dungeon to be cleared, Ride as a dungeon-clear-dependent scooter activity rather than a normal Social Link meeting, Phone 1 as a call whose refusal prevents that day's Social Link activity, and school-day holiday markers as schedule modifiers. The page also warns that job acceptance and dungeon-clear state can alter the matrix, and that the guidebook-derived data needs research.
+- [GameFAQs — Social Links guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/social-links) (accessed 2026-11-29): describes matching-Arcana Personas as a source of bonus relationship points and warns that published weekly schedules are general guidelines affected by main-story progress, current rank, weather, and current-dungeon completion. Party-member links may be unavailable until the current dungeon is cleared.
+- [KADFC — Persona 4 Golden Walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/65282) (accessed 2026-11-29): says a matching Persona must be in inventory, not necessarily equipped, to receive the guide's expected bonus points. Read this as a point-optimization recommendation, not proof that matching Persona possession is a prerequisite to an NPC appearing.
+- Practical data rule: keep appearance/slot eligibility, unlock prerequisites, rank-up point thresholds, and matching-Persona point bonuses as separate fields or notes. Do not imply that a candidate guarantees a rank-up. Do not infer a job or dungeon gate where the source only gives a general caveat.
+
+### Date-specific candidate scope and matrix comparison
+
+- [Neoseeker — June and July daily walkthrough sections](https://www.neoseeker.com/p4golden/faqs/271373-persona-4-golden-c.html) (accessed 2026-11-29): remains the source for the 30 June and 31 July Daytime Meetings / Night Meetings Arcana candidate arrays. The page was re-read during the prior QA pass; no Arcana-label transcription corrections were identified. These are walkthrough-listed route candidates, not a guaranteed exhaustive schedule.
+- [Zoel — Persona 4 Golden Guide and Walkthrough, GameFAQs](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387) (accessed 2026-11-29): supplies a separate day-by-day list of available Social Links, locations, fixed restrictions, and conditional prerequisites. It does not use the same scope as Neoseeker's Daytime Meetings / Night Meetings sections. Treat it as a cross-check and discrepancy source, not a direct replacement or automatic union.
+- The Golden calendar matrix uses distinct meanings (Day, Night, Varies, Study, Phone 1, Phone 2, Junes, Ride, and Special). It is not a one-to-one list of every possible candidate and has documented early-July alignment anomalies. Do not merge ambiguous matrix-only cells into the Neoseeker candidate arrays as confirmed appearances.
+- Rain is a broad outdoor-activity restriction, not a blanket rule that every Social Link is unavailable. The Golden calendar legend lists Hermit and Sun as exceptions; location, fixed events, and other prerequisites still matter.
+- The app's June/July Arcana candidate arrays remain explicitly conditional. Exact date-specific rank windows, accepted-job state, prior relationship points, matching-Persona bonus, story restrictions, invitation state, unlocks, and dungeon-clear exceptions are not fully mapped for all 61 dates. Keep the remaining per-date prerequisite audit open.
+
+### July 12 weather discrepancy recheck
+
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) (accessed 2026-11-29): July 12 is morning rain, afternoon rain/thunder, evening cloudy.
+- [TenSquare3 — Daily Weather Forecast](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/daily-weather-forecast) (version 2.8.7, updated 2025-12-18; accessed 2026-11-29): July 12 is afternoon storm and evening cloudy.
+- [SAMURAI GAMERS — Persona 4 Golden July walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-july-walkthrough/) (accessed 2026-11-29): July 12 is listed as rain / thunderstorm / rain. Its evening-rain value conflicts with the other two references.
+- Status: the current app value follows the two-source match but remains provisional. Do not label July 12 fully verified; in-game confirmation is not possible from the current May 23 playthrough checkpoint.
+
+
+### Additional June/July unlock and weekly-schedule cross-check
+
+- [GameFAQs — Social Links guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/social-links) (accessed 2026-11-29): the Emperor Arcana begins its activation sequence on June 9; it requires an introductory school interaction followed by a second interaction elsewhere in the school. Its usual schedule is Wednesday, Thursday, Saturday, and Sunday, and it is unavailable in rain. Zoel's June 9 daily list includes Emperor, while the Neoseeker June 9 Daytime/Night Meetings candidate array does not. This is another concrete example that the Neoseeker candidate arrays are not exhaustive.
+- [Zoel — Persona 4 Golden Guide and Walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387) and [KADFC — Persona 4 Golden Walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/65282) (accessed 2026-11-29): the Hanged Man introduction is a multi-contact sequence, not an ordinary one-day unlock. Zoel records an initial encounter on June 7 and later marks the link available; KADFC records an early-June first flag, a second flag on June 9, a later third flag, and Rank 1 on June 29 in its route. The GameFAQs Social Links guide labels the first day as June 10? but its Rank 1 instructions say to make three contacts starting June 8. Other guides place the first encounter on June 8. Keep the exact first-contact date unresolved; do not confuse the first introduction flag, the date the link becomes rankable, and the first Neoseeker candidate date.
+- [GameFAQs — Social Links guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/social-links) (accessed 2026-11-29): Death requires Devil Rank 4 and is normally available on Sundays and holidays except rain. The June 5 candidate is therefore conditional on the player's Devil rank, despite the clear Sunday weather.
+- [GameFAQs — Social Links guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/social-links) and [QuestCompendium — Part-Time Jobs](https://questcompendium.com/guides/persona-4-golden/part-time-jobs/) (accessed 2026-11-29): Temperance requires two daycare shifts and is listed Monday/Friday/Saturday, not in rain. Devil requires two hospital shifts and Diligence Rank 3; its usual night days are Wednesday/Thursday/Friday and the job is available in rain. Tower requires the tutor job and Understanding Rank 5; its usual night days are Tuesday/Thursday/Saturday and the job is available in rain. These are job/shift gates, not merely weekday gates.
+- [GameFAQs — Social Links guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/social-links) (accessed 2026-11-29): Moon requires Strength Rank 4, Courage Rank 3, and accepting the invitation; its usual daytime days are Wednesday through Friday and it is unavailable in rain. Star begins automatically on June 24 and is story progression, not a free-time meeting. Lovers begins automatically on July 23; its usual days are Friday through Sunday and it is unavailable in rain.
+- [TenSquare3 — Social Links: Rank Up Events](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses), [Neoseeker — Persona 4 Golden FAQ/Walkthrough](https://www.neoseeker.com/p4golden/faqs/271373-persona-4-golden-c.html), [Zoel — Persona 4 Golden Guide and Walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387), and [DualShockers — Social Link Unlock Days](https://www.dualshockers.com/persona-4-golden-social-link-unlock-day/) (accessed 2026-11-29): Strength schedule sources do not fully agree. TenSquare3 gives Tuesday/Thursday/Saturday and excludes rainy days and the week before exams. Neoseeker gives Tuesday/Thursday/Saturday with occasional Wednesdays and the same rain/exam caveats. Zoel adds Monday and Sunday on holidays and treats Wednesday as random. Other guides report broader or route-specific weekday patterns. The current directory's Tuesday/Thursday/Saturday estimate is conservative, but it omits holiday and occasional-Wednesday exceptions. Do not promote one source's schedule to a universal route rule; preserve the user's club choice as unknown until explicitly confirmed.
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) and [GameFAQs — Social Links guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/social-links) (accessed 2026-11-29): Hierophant availability depends on the current dungeon, and its availability can exclude Justice on the same evening. Keep both as conditional home activities; do not infer that either is personally available from the date alone.
+
+### Implementation audit: static requirements versus save-aware checks
+
+- The current Social Links directory stores unlock requirements and weekly schedule estimates, but those are not all dynamically verified against the personal save. The status helper checks selected stat/rank gates, dates, rain, and usual weekdays. It does not track completed daycare/hospital/tutor shifts, selected Strength/Sun route, Hanged Man's multi-contact flags, Emperor's activation steps, or every current-dungeon prerequisite.
+- The current save does not contain structured job-shift or club-route completion state. The directory can show the requirement text, but it cannot safely assert that the user has completed it. Keep candidate lists and weekly estimates advisory.
+- Do not add new top-level save fields. If job/route progress tracking is later approved, design it as optional nested progress with legacy-save, backup/restore, offline, and spoiler-gating tests before implementation.
+
+## 2026-11-29 — Final June/July prerequisite and availability reconciliation
+
+### Summer break and public-holiday schedule exceptions
+
+- [Neoseeker — July walkthrough](https://www.neoseeker.com/p4golden/July), accessed 2026-11-29: the July 26 entry explicitly states that the school break suspends progression for the Strength, Sun, Moon, and Hanged Man links until school reopens. The guide's July 26 daily meeting list still includes a Sun-route daytime opportunity, so the break is applied from July 26 for Strength, Moon, and Hanged Man, and from July 27 for Sun; the July 26 Sun event remains separately represented by the date-specific source list.
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden), accessed 2026-11-29: identifies July 18 as Ocean Day, a public holiday. [Neoseeker — July walkthrough](https://www.neoseeker.com/p4golden/July) lists the Death-Arcana daytime opportunity on July 18. The directory's Sunday/holiday schedule therefore needs a July 18 holiday exception rather than a Sunday-only weekday check.
+- Implementation: linkStatus() now marks Strength, Sun, Moon, and Hanged Man as School break from July 26 through August 31 for Strength, Moon, and Hanged Man, and July 27 through August 31 for Sun, allows the July 18 Death holiday exception, and reports Conditional: dungeon-clear state for slots marked conditional in the daybook. The date-specific July 26 event remains a source-listed candidate and is not erased by the weekly estimate.
+
+### Early-June multi-contact activation timing
+
+- [Neoseeker — June walkthrough](https://www.neoseeker.com/p4golden/June), accessed 2026-11-29: describes the first introduction during the June 7 school event, an Understanding threshold, and later separate contacts before the first rank event on June 24 in that guide's route.
+- [Zoel — Persona 4 Golden Guide and Walkthrough, GameFAQs](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387), accessed 2026-11-29: records an initial meeting on June 7, describes the link as available on June 9 after the introduction, and says three school-lobby contacts plus Understanding Rank 3 are required. Its dated walkthrough then shows later follow-up contacts.
+- [XboxAchievements — Persona 4 Golden Achievement Guide](https://www.xboxachievements.com/game/persona-4-golden/guide/), accessed 2026-11-29: independently describes the June 8 event and two further contacts as the activation sequence.
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden), accessed 2026-11-29: the guidebook-derived matrix labels a June 20 unlock and contains an earlier June 1 Hanged Man marker. This conflicts with the walkthrough descriptions and should not be treated as a reliable single activation date.
+- Reconciliation: distinguish first introduction, subsequent contacts, activation, and first rank-up. The current directory requirement correctly states three contacts and Understanding Rank 3, but no one universal activation/first-rank date is asserted. The June 20 matrix marker remains a documented source discrepancy. Daily candidate arrays remain tied to the Neoseeker route and are not automatically supplemented from the matrix.
+
+### July 12 evening weather
+
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden), accessed 2026-11-29: morning rain, afternoon rain/thunder, evening cloudy.
+- [TenSquare3 — Daily Weather Forecast](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/daily-weather-forecast), version 2.8.7, accessed 2026-11-29: supports the afternoon storm and cloudy evening.
+- [SAMURAI GAMERS — July walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-july-walkthrough/), accessed 2026-11-29: lists evening rain for July 12.
+- Status: retain the two-source cloudy-evening value as provisional and preserve the conflict. The May 23 playthrough checkpoint makes in-game verification unavailable now.
+
+### General date-specific prerequisite reconciliation
+
+- [GameFAQs — Social Links guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/social-links), [Zoel — day-by-day walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387), [TenSquare3 — Social Activities Breakdown](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-activities-breakdown), and [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden), all accessed 2026-11-29: weekly patterns and date-specific opportunities are affected by story restrictions, exam periods, holidays, weather, rank/stat gates, prior relationship points, invitations, job/club unlocks, and current-dungeon completion. The sources do not provide a complete deterministic schedule for every possible save state.
+- Job requirements cross-checked in the earlier 2026-11-29 section remain: Temperance needs two daycare shifts; Devil needs two hospital shifts and Diligence Rank 3; Tower needs the tutor job and Understanding Rank 5. The current personal save does not track those shift completions. The directory shows requirements but cannot assert job acceptance/completion.
+- Matching-Arcana Persona possession is a relationship-point bonus, not a date/slot unlock requirement. Rank-up outcomes cannot be guaranteed from a datebook candidate without the save's rank and point history.
+- Keep Neoseeker's 61 date-specific daytime/nighttime candidate lists, Zoel's day-by-day route list, TenSquare3's optimized activity dates, and the Golden calendar matrix as distinct evidence sets. Do not merge them into an invented exhaustive schedule.
+- This closes the source-review work that can be completed without in-game observations. Remaining uncertainty is explicit rather than silently resolved.
+
+## 2026-11-29 — May 23–31 lightweight two-guide comparison
+
+### Preferred walkthroughs and roles
+
+- [Neoseeker — Persona 4 Golden May walkthrough](https://www.neoseeker.com/p4golden/May): default route-oriented day-by-day reference. Use its date notes and candidate lists as one source-specific route, not a guaranteed schedule.
+- [Zoel — Persona 4 Golden Guide and Walkthrough, GameFAQs](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387): second opinion for chronological details, route prerequisites and alternate availability. Keep Zoel's candidates separate from Neoseeker's rather than silently combining them.
+- Neither walkthrough is universally authoritative. In-game observation takes precedence over either guide.
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) remains supporting evidence for weather, fixed events and its separate availability matrix. It is guidebook-derived and explicitly warns that dates and availability can be discrepant.
+- [SAMURAI GAMERS — Persona 4 Golden May walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-may-walkthrough/) remains a compact supplementary cross-check, not a mandatory third reconciliation pass.
+
+### May 23–31 review notes
+
+The May daybook retains its existing activities and candidate lists. These notes clarify evidence status without claiming an exhaustive schedule:
+
+- May 23: the main daytime/nighttime candidates broadly align across the two walkthroughs. Quest 18 and the fridge interaction remain separate fixed activities.
+- May 24: the Golden calendar lists a nighttime Sun-Arcana opportunity that Zoel omits. Keep it as an alternate-source candidate.
+- May 25: distinguish posting/applying for a night job from completing required shifts and satisfying the associated link prerequisites.
+- May 26: retain the classroom answer; night access and job-linked availability remain conditional on the accepted job, shifts and evening permission.
+- May 27: daytime/nighttime candidate lists differ, and the fixed-date link's rank affects its time window.
+- May 28–29: some sources list an additional daytime Aeon-Arcana opportunity. Do not assume it appears in every save.
+- May 29: the Strength-Arcana day-off invitation depends on the previous phone call and route/rank conditions. Guides phrase the dialogue choice differently; follow the actual in-game prompt. Preserve the separate missable-book note.
+- May 30: Jester-Arcana availability differs across guides and is rank-dependent; do not promise a time.
+- May 31: some nighttime candidate lists differ. Record alternate candidates rather than creating a combined guaranteed schedule.
+
+### Lightweight reconciliation policy
+
+Use only the two preferred walkthroughs as the primary day-by-day comparison. Apply the following neutral labels where supported: **Both guides list it**, **Neoseeker only**, **Zoel only**, **Conditional**, **Guide disagreement**, and **Check in-game**. A source-listed candidate is never a guaranteed appearance. Investigate a disagreement further only when it affects a deadline, missable, unlock, prerequisite or major planning decision. Otherwise record the difference and leave the final check to the player's in-game observation. Do not spend time proving minor schedule differences universally correct.
+
+The May verification metadata and selected-date card now carry concise date-specific comparison notes. The Sources screen exposes the two preferred walkthrough links and their distinct roles. No unconfirmed identities are added to the public source notes.
+
+
+## 2026-11-29 — August/September 2011 daybook source review
+
+### Primary walkthroughs and evidence roles
+
+- [Neoseeker — August 2011 walkthrough](https://www.neoseeker.com/p4golden/August) and [September 2011 walkthrough](https://www.neoseeker.com/p4golden/September), accessed 2026-11-29: default route-oriented day-by-day source for the indexed daytime and nighttime candidate arrays. The app stores only generic Arcana labels, with each date's daytime and nighttime lists kept separate. These are source-listed route candidates, not guaranteed appearances.
+- [Zoel — Persona 4 Golden Guide and Walkthrough, GameFAQs](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387), accessed 2026-11-29: second opinion for chronological details, route prerequisites, fixed events, weather notes, deadlines, school trips, investigation restrictions and invitation timing. This guide does not provide a directly equivalent exhaustive daily meeting roster; its event notes are not silently merged into Neoseeker candidate arrays.
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden), accessed 2026-11-29: supporting source for three-period weather, fixed events and a separate guidebook-derived availability matrix. The matrix has a different scope from the walkthrough candidate lists and explicitly warns that dates/availability may be discrepant.
+- The same two-guide policy applies: Neoseeker is the default route-oriented day-by-day guide; Zoel is a second opinion; neither is universally authoritative. In-game observation takes precedence.
+
+### August findings and retained uncertainty
+
+- August 1–14: date-specific Neoseeker day/night candidate lists are indexed separately. Zoel supplies distinct chronological event notes, not an exhaustive parallel candidate roster.
+- August 3 and 8: phone invitation and follow-up timing is conditional on clearing the current dungeon and accepting the earlier call. These are trigger/follow-up records, not extra guaranteed free-time appointments.
+- August 5: the optional daytime invitation depends on prior activation and the selected school-club route. Zoel's weather note differs from the Golden calendar; do not infer a guaranteed appearance.
+- August 10: the one-time book reward is tied to a conditional daytime invitation. Follow the actual in-game prompt.
+- August 12: both walkthroughs identify the current dungeon deadline; the evening is fixed and should not be treated as a normal night slot.
+- August 13–14: the optional post-deadline encounter is separate from the fixed nighttime event and depends on the dungeon-clear state.
+- August 15–19: exam results determine a summer-school or temporary-work branch. The branch occupies normal daytime slots; its outcomes must not be merged into one universal route.
+- August 20–21: the two festival days are fixed events. The second-day invitation and one-time book opportunity are relationship/route-dependent. Neoseeker describes a solo route for the book while Zoel emphasizes accepting an invitation; preserve the disagreement and follow the in-game event.
+- August 23–29: helping with homework changes evening availability. Neoseeker's dated candidate lists on August 24–28 coexist with the Zoel walkthrough and Golden matrix describing evening homework events. Keep the Neoseeker lists conditional on the selected homework route; do not claim all nighttime candidates remain available if homework help is accepted.
+- August 25: the Neoseeker walkthrough author later clarified that scooter-trip characters are not guaranteed to appear on that date. Treat the feature as becoming available around this point, not a fixed NPC appearance.
+- August 29–31: summer homework completion, fireworks and the fixed group activity are retained as separate date notes. No identity or future plot outcome is exposed.
+
+### September findings and retained uncertainty
+
+- September 1–7: second-semester start, fixed classroom answers, quests, home interactions, scooter activity and trip preparation are indexed separately from the candidate lists.
+- September 8–10: both walkthroughs describe the school-trip block; ordinary free-time candidates are not listed for these dates.
+- September 11–13: regular candidates resume, with the fixed evening event on September 12 and separate cooking/fridge notes.
+- September 14–15: both walkthroughs describe fixed investigation/broadcast restrictions; no ordinary day/night candidate schedule is added.
+- September 16–17: both walkthroughs describe a multi-step information sequence. Preserve the ordered steps and do not treat errands as Social Link appointments. The final step can unlock the next dungeon.
+- September 17 onward: the Golden calendar marks free-time slots conditional if the date is the current dungeon-clear day. Candidate arrays remain source-specific and cannot guarantee availability on a clear day.
+- September 19 and 23 are public holidays. Do not assume a regular school-day schedule.
+- September 25: the special invitation depends on dungeon-clear and relationship-route state. The walkthrough and guidebook-derived matrix do not describe identical conditions; no universal threshold is coded.
+- September 26: the fridge item and cooking opportunity have opposite before/after-dungeon-clear conditions. Zoel's weather label differs from the Golden calendar.
+- September 27–28: Zoel and the Golden calendar differ on weather; retain the difference as an in-game check rather than a lengthy reconciliation project.
+- September 30: Quest 46 is conditional on completing an earlier request.
+
+### Weather comparison notes
+
+The daybook stores the Golden calendar's three-period weather as supporting evidence, not as an unquestionable forecast. Zoel's weather is recorded as a separate chronological cross-check. Notable differences retained for in-game checks include August 5, 8, 14 and 22, and September 26, 27 and 28. August 6 and several other dates differ mainly in whether a single rain label or afternoon/evening thunder is specified. Minor weather-granularity differences are documented rather than exhaustively reconciled.
+
+### Implementation and limits
+
+- Added `data/august-september-calendar.js` with 31 August and 30 September records, three-period weather, daytime/nighttime Arcana candidate arrays, slot restrictions, fixed-event notes, conditional invitations, missable reminders and per-date source-comparison labels.
+- Integrated both month overviews and selected-date daybooks into the Calendar. The existing seven-day future-detail boundary remains independent of identity confirmation; user-facing records use generic Arcana labels and neutral event descriptions.
+- Added the new data file to the service-worker cache and updated the content-coverage audit.
+- Candidate arrays remain Neoseeker route examples; Zoel's event notes and the Golden calendar matrix are kept separate. No universal NPC schedule, appearance or rank-up is promised.
+- This is source review, not in-game confirmation. The latest confirmed playthrough date remains May 23, 2011.
