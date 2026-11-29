@@ -1,5 +1,12 @@
 # AI Working README
 
+> **Authoritative repository status — 2026-11-29.** Main is v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143. PR #28 is merged as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. Main smoke run 46297433734 passed 386/386; GitHub Pages deployment run 46297433487 completed successfully. A separate Persona acquisition/prerequisite audit is being prepared on research/persona-acquisition-prerequisite-audit, proposing v0.8.0 and cache inaba-web-v080-persona-acquisition-audit-1; it is not merged or live. The latest user-confirmed in-game date remains May 23, 2011. No Netlify. No December–January calendar research without separate authorization.
+>
+> **Current Persona audit:** 75 profiles have listed Shuffle Time pools; 15 no-pool profiles are classified as one starting Persona, two fixed special-fusion results, ten same-Arcana-only normal-fusion results and two other normal-fusion-only results. No maximum-rank Social Link fusion gate applies to the 90 in-scope profiles. 81 inheritance profiles are cross-checked; nine Ailment profiles remain in source disagreement. Four Support-profile disagreements are now cross-checked with two additional P4G-specific matrices. Three acquisition-location conflicts and the Star/Pentagon earliest-unlock date disagreement remain explicit. Skill Card indexing is deferred; recipe-specific inherited-skill candidates/chains are not indexed and remain an open acceptance item. The 1–40 foundation is published, but full acceptance is not yet complete.
+>
+> Historical sections below preserve earlier decisions and snapshots. If an older section conflicts with this current status or the latest README, ROADMAP, SOURCES, or PERSONA_RESEARCH_SPEC, treat it as historical and follow the current status above and the final section of this file.
+
+
 > **Mandatory session-start instructions for AI assistants and automated coding agents working on Inaba Log.**
 >
 > Read this file in full at the beginning of every repository editing session, before proposing or making changes. Then inspect the current repository state and the specific files relevant to the task. This document is a durable checklist, not a substitute for inspecting the code.
@@ -367,7 +374,7 @@ This working README was added in **PR #19**, merged to `main` with commit `9d063
 - Never copy guide prose or artwork. Summarize facts independently and check licensing before importing third-party data.
 - External sources may contain major spoilers or unconfirmed characters. Research privately and only surface safe, verified information.
 
-## 20. Current priorities and known unfinished work (post-merge v0.7.3)
+## 20. Historical priorities and unfinished work snapshot (v0.7.3; superseded)
 
 PR #22 is now merged. The next work is remaining June/July in-game and device verification, not an immediate new month expansion.
 
@@ -891,9 +898,9 @@ The cumulative audit corrected these quest records in `data/daily-life.js`:
 PR #26 received an automatic “Deploy Preview ready” comment from the repository's pre-existing `netlify[bot]` GitHub App. This was triggered by the existing repository integration. The assistant did not open the Netlify link, use the preview, or configure Netlify. GitHub Pages remains the only intended production host. If the user wants the automatic preview notification prevented on future PRs, ask before changing repository integrations or GitHub App settings.
 
 
-## 2026-11-29 — Authoritative Persona 1–40 priority and current handoff
+## Historical Persona 1–40 priority snapshot (pre-PR #28; superseded)
 
-This addendum supersedes older forward-looking Persona ranges, research priorities and any stale next-pair statements elsewhere in this historical handoff. Preserve older entries as history; use this section and the current `PERSONA_RESEARCH_SPEC.md` / `ROADMAP.md` for next actions.
+This was the authoritative priority snapshot before PR #28 merged. It is retained as history only; use the current status at the beginning and end of this file, plus PERSONA_RESEARCH_SPEC.md and ROADMAP.md, for next actions.
 
 ### Current priority order
 
@@ -935,11 +942,13 @@ This addendum supersedes older forward-looking Persona ranges, research prioriti
 This earlier handoff predates PR #28 and is retained as history. For the current next-chat task, follow the latest **2026-11-29 — Daily-life Quick Reference feature PR #28** section at the end of this file.
 
 
-## 2026-11-29 — Daily-life Quick Reference feature PR #28
+## Historical Daily-life Quick Reference feature PR #28 (pre-merge snapshot; superseded)
 
-### Branch and publication state
+### Historical branch and publication state
 
-- Repository: `smudge3000/p0gger0n1`; production branch: `main`; hosting: GitHub Pages only.
+This section records the pre-merge PR #28 snapshot. PR #28 is now merged; see the current repository status at the beginning and end of this file.
+
+- Repository: smudge3000/p0gger0n1; production branch: main; hosting: GitHub Pages only.
 - Main base for this feature: `32b55dc1671c068a02f8ea96010836a76d54f4ac` (PR #27 documentation publication commit).
 - Feature branch: `feat/daily-life-quick-reference`.
 - Pull request: [#28 — Add Daily-life Quick Reference](https://github.com/smudge3000/p0gger0n1/pull/28), targets `main`, open and unmerged. Never merge without the user's explicit authorization.
@@ -989,17 +998,59 @@ This earlier handoff predates PR #28 and is retained as history. For the current
 
 ## 13. Current Persona research and publication status (2026-11-29)
 
-- Feature merge: PR #28 (Daily-life Quick Reference + Persona 1–40) was squash-merged as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`. The current source of truth is `main`.
-- App version: v0.7.9. Service-worker cache: `inaba-web-v079-persona-1-40-complete-1`.
-- GitHub Pages deployment run 46297192089 completed successfully. Main-branch GitHub Actions smoke run 46297192168 passed **386/386**.
-- data/persona-index.js contains 90 full base-level 1–40 profiles and 598 natural skill progression rows. Each profile has five stats, seven affinities, inheritance type/categories, acquisition methods, Shuffle Time pools, protagonist-level gate, Social Link/story notes, editorial guidance, spoiler tier and field-level provenance.
-- data/persona-skills.js contains 183 distinct natural skill definitions with categories/elements, effects, targets, costs, skill-card notes and inheritance compatibility.
-- data/persona-fusion.js contains 6,160 normal two-Persona recipes across 88 normal-fusion results, two fixed special recipes, and a 205-entry ingredient catalog. Out-of-range ingredient records are summary-only. Triangle Spread is deferred.
-- Source review: 77 inheritance profiles cross-checked, nine provisional because of a missing Ailment row in the main P4G chart, and four source disagreements retained in profile data. One skill-name terminology disagreement and one fusion recipe-count disagreement are explicitly surfaced. The Megaten Fusion Tool 23×23 Golden fusion chart is excluded from recipe generation because it differs from ArcanaFuse's current 24×24 chart.
-- Acquisition coverage: 75 profiles have listed Shuffle Time pools, 88 are normal-fusion eligible, two are fixed special-fusion-only, and one is the starting Persona. Method counts overlap. All result fusion-level gates equal the Persona's base level.
-- Spoiler protection: all 90 full profiles and all 205 ingredient identities remain masked until explicit encounter confirmation. The count-only future reveal does not bypass identity confirmation. Source data remains public and is not encrypted.
-- No local save key, schema, stable ID, JSON backup format, personal roster or playthrough progress changed.
-- No real-browser visual inspection was performed; automated tests use the mocked DOM. Do not claim mobile/desktop visual QA.
-- Next project priority: fishing and bug-catching tracker. Do not begin December/January datebook expansion without separate authorization.
-- GitHub Pages only. No Netlify workflows, previews or deployments.
+### Verified main and live baseline
+
+- Repository: smudge3000/p0gger0n1; default branch main; GitHub Pages only.
+- Main app version: v0.7.9; current cache: inaba-web-v079-persona-1-40-complete-1.
+- Main commit: 3739880e9645c2cbcaec81e757d013f4bbcf3143.
+- PR #28 merged as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad.
+- Main smoke run 46297433734 passed 386/386 on the current main commit.
+- GitHub Pages deployment run 46297433487 completed successfully on the current main commit.
+- No real-browser mobile, desktop or offline visual QA was performed in this update.
+
+### Persona 1–40 dataset and acquisition audit
+
+- data/persona-index.js: 90 base-level 1–40 profiles, 598 natural skill progression rows, five stats and seven affinities per profile, inheritance categories, acquisition methods, explicit route/prerequisite statuses, spoiler metadata and field-level provenance.
+- data/persona-skills.js: 183 natural skill definitions. These are not Skill Card records; no structured card source, Shuffle Time rank or Chagall extraction data is present.
+- data/persona-fusion.js: 6,160 normal two-Persona recipes across 88 normal-fusion results, two fixed special recipes and a 205-entry ingredient index. Out-of-range ingredient records are summary-only. Triangle Spread is not included.
+- Acquisition classification: 75 profiles have listed Shuffle Time pools; the 15 without a pool are one starting Persona, two fixed special-fusion results, ten same-Arcana-only normal-fusion results and two other normal-fusion-only results. Method counts overlap: 88 normal-fusion eligible, two fixed-special-only, one starting Persona.
+- No maximum-rank Social Link fusion gate applies to the 90 in-scope results. This does not remove dungeon access, ingredient access, protagonist-level or special-spread conditions.
+- Ten same-Arcana-only/no-pool profiles have their first-acquisition caveat documented. Triangle Spread is not indexed; same-Arcana two-Persona recipes are indexed but do not necessarily provide the first copy.
+- Three Shuffle Time location disagreements remain explicit by source. Cross Spread is placed on July 20 by two P4G guides. The earliest Star/Pentagon Spread date remains disputed between July 10 and July 20.
+- Inheritance status: 81 profiles cross-checked; nine Ailment profiles remain in source disagreement because P4G-specific charts disagree on eligible categories. Four previously disputed Support profiles are now cross-checked by Privespa and atwiki's broad all-category Support row; the narrower ibunroku alternative remains recorded.
+- One level-32 passive skill-name terminology disagreement remains. One fusion target retains a 241-versus-240 recipe-count disagreement; the selected 241-entry list follows the documented chart formula and the UI surfaces the disagreement.
+- Recipe-specific candidate inherited skills and multi-step inheritance chains are not indexed. This remains an open acceptance item under PERSONA_RESEARCH_SPEC.md; the 6,160 recipe list must not be described as a complete inheritance-chain planner.
+- Skill Card catalogue remains deferred. The 183 natural skill definitions do not include card acquisition data.
+- The Persona 1–40 foundation is published, but full acceptance remains open until recipe-specific inheritance requirements are resolved or explicitly re-scoped with the user's approval.
+
+### Current audit branch
+
+- Branch: research/persona-acquisition-prerequisite-audit.
+- Proposed app version: v0.8.0.
+- Proposed service-worker cache: inaba-web-v080-persona-acquisition-audit-1.
+- The branch updates Persona acquisition/prerequisite metadata, multi-source inheritance disagreement handling, the Persona profile display, tests and project documentation. It is not merged or live. PR creation and final CI verification remain pending.
+- No local-storage key, save schema, top-level save field, stable ID, JSON backup/restore compatibility, personal roster, inventory, calendar progress or saved plan is changed.
+- No new personal progress is added to public defaults or fixtures.
+
+### User progress and non-negotiable rules
+
+- Latest explicitly confirmed in-game date remains May 23, 2011. Never infer later progress.
+- Never mention, name or describe any unconfirmed person/character/story-related identity in chat, app labels, documentation summaries, search, tooltips, links or examples. Public source files are not encrypted; rendered UI masking is the safeguard.
+- The seven-day future-detail boundary remains separate from encounter confirmation.
+- Do not ask the user to inspect future calendar content or perform technical QA.
+- Do not begin December–January calendar research without separate explicit authorization.
+- Do not begin fishing/bug-catching until the Persona 1–40 acceptance gate is closed or the user explicitly approves a revised scope.
+- GitHub workflow only: feature branch, GitHub Actions, PR to main, review diff/checks, wait for explicit merge authorization, then verify main smoke and GitHub Pages deployment. Never use Netlify.
+
+### Next authorized work
+
+1. Complete the current branch's final diff review, schema/data assertions, syntax checks and GitHub Actions smoke suite. Never weaken spoiler tests.
+2. Update README, ROADMAP, SOURCES, PERSONA_RESEARCH_SPEC and this handoff together so the audit state stays synchronized.
+3. Open a PR targeting main and leave it open for the user's review. Do not merge.
+4. Report the remaining recipe-specific inheritance-chain gap clearly. Skill Card indexing remains deferred; do not imply it exists.
+5. Only after the user approves the PR merge, verify the main-branch smoke suite and GitHub Pages deployment. Do not say v0.8.0 is live before both are verified.
+
+### Copy-ready continuation prompt
+
+Continue Inaba Log from the latest main and the current audit PR. First read this entire AI_WORKING_README.md, README.md, ROADMAP.md, SOURCES.md and PERSONA_RESEARCH_SPEC.md, then inspect the live branch/PR, current main commit, tests and deployment. GitHub Pages only; no Netlify. Main baseline is v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143; PR #28 is merged. The current feature branch is research/persona-acquisition-prerequisite-audit and proposes v0.8.0; do not assume it is merged or live. Preserve the May 23, 2011 checkpoint, strict encounter confirmation and seven-day spoiler boundary. Never mention unconfirmed character identities. Review the Persona acquisition/prerequisite metadata, nine unresolved Ailment inheritance disagreements, three acquisition-location conflicts, Cross/Star spread unlock dates, and the 241-versus-240 fusion count. Confirm that 81 inheritance profiles are cross-checked and four Support conflicts have been independently corroborated. Recipe-specific inherited-skill candidates/chains are still missing and remain an acceptance item; Skill Card indexing is deferred. Preserve local save key/schema/IDs/JSON backups and all personal progress. Finish tests and review the diff, open a PR to main, and wait for my explicit merge approval. Do not start fishing/bug-catching until Persona acceptance is closed or I approve a revised scope. Do not research December–January without separate authorization.
 
