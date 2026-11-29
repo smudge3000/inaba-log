@@ -304,3 +304,53 @@ The May daybook retains its existing activities and candidate lists. These notes
 Use only the two preferred walkthroughs as the primary day-by-day comparison. Apply the following neutral labels where supported: **Both guides list it**, **Neoseeker only**, **Zoel only**, **Conditional**, **Guide disagreement**, and **Check in-game**. A source-listed candidate is never a guaranteed appearance. Investigate a disagreement further only when it affects a deadline, missable, unlock, prerequisite or major planning decision. Otherwise record the difference and leave the final check to the player's in-game observation. Do not spend time proving minor schedule differences universally correct.
 
 The May verification metadata and selected-date card now carry concise date-specific comparison notes. The Sources screen exposes the two preferred walkthrough links and their distinct roles. No unconfirmed identities are added to the public source notes.
+
+
+## 2026-11-29 — August/September 2011 daybook source review
+
+### Primary walkthroughs and evidence roles
+
+- [Neoseeker — August 2011 walkthrough](https://www.neoseeker.com/p4golden/August) and [September 2011 walkthrough](https://www.neoseeker.com/p4golden/September), accessed 2026-11-29: default route-oriented day-by-day source for the indexed daytime and nighttime candidate arrays. The app stores only generic Arcana labels, with each date's daytime and nighttime lists kept separate. These are source-listed route candidates, not guaranteed appearances.
+- [Zoel — Persona 4 Golden Guide and Walkthrough, GameFAQs](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387), accessed 2026-11-29: second opinion for chronological details, route prerequisites, fixed events, weather notes, deadlines, school trips, investigation restrictions and invitation timing. This guide does not provide a directly equivalent exhaustive daily meeting roster; its event notes are not silently merged into Neoseeker candidate arrays.
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden), accessed 2026-11-29: supporting source for three-period weather, fixed events and a separate guidebook-derived availability matrix. The matrix has a different scope from the walkthrough candidate lists and explicitly warns that dates/availability may be discrepant.
+- The same two-guide policy applies: Neoseeker is the default route-oriented day-by-day guide; Zoel is a second opinion; neither is universally authoritative. In-game observation takes precedence.
+
+### August findings and retained uncertainty
+
+- August 1–14: date-specific Neoseeker day/night candidate lists are indexed separately. Zoel supplies distinct chronological event notes, not an exhaustive parallel candidate roster.
+- August 3 and 8: phone invitation and follow-up timing is conditional on clearing the current dungeon and accepting the earlier call. These are trigger/follow-up records, not extra guaranteed free-time appointments.
+- August 5: the optional daytime invitation depends on prior activation and the selected school-club route. Zoel's weather note differs from the Golden calendar; do not infer a guaranteed appearance.
+- August 10: the one-time book reward is tied to a conditional daytime invitation. Follow the actual in-game prompt.
+- August 12: both walkthroughs identify the current dungeon deadline; the evening is fixed and should not be treated as a normal night slot.
+- August 13–14: the optional post-deadline encounter is separate from the fixed nighttime event and depends on the dungeon-clear state.
+- August 15–19: exam results determine a summer-school or temporary-work branch. The branch occupies normal daytime slots; its outcomes must not be merged into one universal route.
+- August 20–21: the two festival days are fixed events. The second-day invitation and one-time book opportunity are relationship/route-dependent. Neoseeker describes a solo route for the book while Zoel emphasizes accepting an invitation; preserve the disagreement and follow the in-game event.
+- August 23–29: helping with homework changes evening availability. Neoseeker's dated candidate lists on August 24–28 coexist with the Zoel walkthrough and Golden matrix describing evening homework events. Keep the Neoseeker lists conditional on the selected homework route; do not claim all nighttime candidates remain available if homework help is accepted.
+- August 25: the Neoseeker walkthrough author later clarified that scooter-trip characters are not guaranteed to appear on that date. Treat the feature as becoming available around this point, not a fixed NPC appearance.
+- August 29–31: summer homework completion, fireworks and the fixed group activity are retained as separate date notes. No identity or future plot outcome is exposed.
+
+### September findings and retained uncertainty
+
+- September 1–7: second-semester start, fixed classroom answers, quests, home interactions, scooter activity and trip preparation are indexed separately from the candidate lists.
+- September 8–10: both walkthroughs describe the school-trip block; ordinary free-time candidates are not listed for these dates.
+- September 11–13: regular candidates resume, with the fixed evening event on September 12 and separate cooking/fridge notes.
+- September 14–15: both walkthroughs describe fixed investigation/broadcast restrictions; no ordinary day/night candidate schedule is added.
+- September 16–17: both walkthroughs describe a multi-step information sequence. Preserve the ordered steps and do not treat errands as Social Link appointments. The final step can unlock the next dungeon.
+- September 17 onward: the Golden calendar marks free-time slots conditional if the date is the current dungeon-clear day. Candidate arrays remain source-specific and cannot guarantee availability on a clear day.
+- September 19 and 23 are public holidays. Do not assume a regular school-day schedule.
+- September 25: the special invitation depends on dungeon-clear and relationship-route state. The walkthrough and guidebook-derived matrix do not describe identical conditions; no universal threshold is coded.
+- September 26: the fridge item and cooking opportunity have opposite before/after-dungeon-clear conditions. Zoel's weather label differs from the Golden calendar.
+- September 27–28: Zoel and the Golden calendar differ on weather; retain the difference as an in-game check rather than a lengthy reconciliation project.
+- September 30: Quest 46 is conditional on completing an earlier request.
+
+### Weather comparison notes
+
+The daybook stores the Golden calendar's three-period weather as supporting evidence, not as an unquestionable forecast. Zoel's weather is recorded as a separate chronological cross-check. Notable differences retained for in-game checks include August 5, 8, 14 and 22, and September 26, 27 and 28. August 6 and several other dates differ mainly in whether a single rain label or afternoon/evening thunder is specified. Minor weather-granularity differences are documented rather than exhaustively reconciled.
+
+### Implementation and limits
+
+- Added `data/august-september-calendar.js` with 31 August and 30 September records, three-period weather, daytime/nighttime Arcana candidate arrays, slot restrictions, fixed-event notes, conditional invitations, missable reminders and per-date source-comparison labels.
+- Integrated both month overviews and selected-date daybooks into the Calendar. The existing seven-day future-detail boundary remains independent of identity confirmation; user-facing records use generic Arcana labels and neutral event descriptions.
+- Added the new data file to the service-worker cache and updated the content-coverage audit.
+- Candidate arrays remain Neoseeker route examples; Zoel's event notes and the Golden calendar matrix are kept separate. No universal NPC schedule, appearance or rank-up is promised.
+- This is source review, not in-game confirmation. The latest confirmed playthrough date remains May 23, 2011.
