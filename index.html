@@ -171,6 +171,8 @@ function mayActivityRows(rows){
  return rows.length?rows.map(([name,place,note])=>'<div class="row"><span><b>'+esc(name)+'</b><br><span class="small">'+esc(place)+'</span><br><span class="small">'+esc(note)+'</span></span></div>').join(''):'<p class="small">No specific interaction indexed for this slot.</p>';
 }
 function monthlyCandidateRows(d,slot){
+ const record=juneCalendarData?.[d]||julyCalendarData?.[d];
+ if(record?.availabilitySource)return record[slot==='day'?'dayLinks':'nightLinks']||[];
  const rows=dayLinkRows(d).filter(([l,s])=>{
   if(l[3]==='Special')return slot==='day'?/afternoon|daytime/i.test(s):/evening|night/i.test(s);
   return slot==='day'?l[3]==='Day':l[3]==='Night'||l[3]==='Variable night';
@@ -189,6 +191,8 @@ function monthlyCalendarCard(d){
  '<p class="small">'+esc(audit.note||'Check prerequisites and in-game availability before planning around a candidate.')+'</p>'+
  '<h3>Daytime Social Link candidates</h3>'+mayActivityRows(monthlyCandidateRows(d,'day'))+
  '<h3>Nighttime Social Link candidates</h3>'+mayActivityRows(monthlyCandidateRows(d,'night'))+
+ (x.availabilitySource?'<p class="small">Date-specific source: '+esc(x.availabilitySource)+'. '+esc(x.availabilityNotes||'Candidate list, not guaranteed; rank, weather and fixed-event conditions apply.')+'</p>':'')+
+ (x.studyActivities?.length?'<h3>Study opportunities</h3>'+mayActivityRows(x.studyActivities):'')+
  (events.length?'<h3>Important events and one-time interactions</h3>'+mayEventRows(events):'')+
  (x.eveningHangouts?.length?'<h3>Optional evening hangouts</h3>'+mayActivityRows(x.eveningHangouts)+'<p class="small">Guide-route examples, not guaranteed invitations or appearances.</p>':'')+
  (x.phoneInvitations?.length?'<h3>Phone invitations</h3>'+mayActivityRows(x.phoneInvitations):'')+
