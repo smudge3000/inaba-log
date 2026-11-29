@@ -316,7 +316,7 @@ check('conditional July slot is not labelled guaranteed available',a.linkStatus(
  b.setDate('2011-05-23');b.go('Quick Reference');
 check('Quick Reference is listed under Daily Life',a.sections['DAILY LIFE'].includes('Quick Reference'));
 check('Quick Reference is reachable from the Today shortcuts',html.includes("['Quick reference','Quick Reference']"));
-check('Quick Reference consolidates all requested sections',['Today at a glance','Free actions &amp; quick checks','Weather options','Activities that use a time slot','Cooking today','Book & shopping radar','Other shopping','Errands by area','Upcoming reminders'].every(s=>output().includes(s)));
+check('Quick Reference consolidates all requested sections',['Today at a glance','Free actions & quick checks','Weather options','Activities that use a time slot','Cooking today','Book & shopping radar','Other shopping','Errands by area','Upcoming reminders'].every(s=>output().includes(s)));
 check('Quick Reference shows the current weather without changing the date',output().includes('Cloudy')&&b.state.date==='2011-05-23');
 check('Quick Reference distinguishes free actions from time-consuming activities',output().includes('No time slot')&&output().includes('Garden maintenance'));
 check('Quick Reference keeps future bookstore titles hidden',!output().includes('Hyperspeed Reading'));
@@ -324,8 +324,8 @@ check('Quick Reference uses the seven-day reminder detail boundary',output().inc
 check('Quick Reference does not expose unconfirmed identities',b.spoilerIdentityCatalog().filter(x=>!b.identityIsConfirmed(x)).every(x=>!hasIdentity(visibleSurface(output()),x.name)));
 check('Quick Reference navigation does not mutate saved progress',b.state.date==='2011-05-23'&&b.state.level===25&&b.state.quest[6]==='Completed');
 b.setDate('2011-05-24');b.go('Quick Reference');check('Quick Reference surfaces a date-specific cooking opportunity',b.answerRows('2011-05-24').some(x=>x[1]==='Cooking')&&output().includes('Cooking today'));
-b.setDate('2011-06-02');b.go('Quick Reference');check('Quick Reference adjusts weather advice for rain',output().includes('shrine bug exchange is not available in rain')&&output().includes('rainy-day diner challenge'));
-b.setDate('2011-05-23');b.go('Quick Reference');check('Quick Reference links back to the existing trackers',output().includes('data-go="Calendar"')&&output().includes('data-go="Books &amp; jobs"')&&output().includes('data-go="Inventory"')&&output().includes('data-go="Missables"'));
+b.setDate('2011-06-25');b.go('Quick Reference');check('Quick Reference adjusts weather advice for rain',output().includes('shrine bug exchange is not available in rain')&&output().includes('rainy-day diner challenge'));
+b.setDate('2011-05-23');b.go('Quick Reference');check('Quick Reference links back to the existing trackers',output().includes('data-go="Calendar"')&&output().includes('data-go="Books & jobs"')&&output().includes('data-go="Inventory"')&&output().includes('data-go="Missables"'));
 check('Quick Reference page is included in the final rendered-output guard',html.includes("case'Quick Reference':content=quickReferencePage();break"));
 check('Quick Reference app version and offline cache match',html.includes('aria-label="App version 0.7.8">v0.7.8</span>')&&sw.includes('inaba-web-v078-daily-life-quick-reference-1'));
 
