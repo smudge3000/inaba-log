@@ -119,3 +119,26 @@ Social link rank-up dialogue, full daily availability, skill data and acquisitio
 - The seven-day future-detail boundary remains separate from identity confirmation. Confirming a name does not reveal future story details outside that boundary.
 - The public app is static and client-side. This presentation guard is not encryption; raw data remains inspectable in the public repository and downloaded client files.
 - Automated smoke tests cover rendered screens and accessible/link surfaces. Real-device, live Pages, and offline verification remain outstanding.
+
+## v0.6.9 — June and July date-specific Social Link meetings
+
+### Primary daily meeting references
+
+- [Neoseeker — June daily walkthrough](https://www.neoseeker.com/p4golden/June), contributor RagingTasmanian, accessed 2026-11-29. Sections used: date-by-date **Daytime Meetings**, **Night Meetings**, and adjacent daily event notes. The June 1–30 meeting lists were mapped to Arcana labels in data/june-calendar.js; no character identities are stored in the rendered candidate labels.
+- [Neoseeker — July daily walkthrough](https://www.neoseeker.com/p4golden/July), contributor RagingTasmanian, accessed 2026-11-29. Sections used: date-by-date **Daytime Meetings**, **Night Meetings**, study opportunities, phone-invitation triggers, and special day-off interactions. The July 1–31 meeting lists were mapped to Arcana labels in data/july-calendar.js.
+- These are walkthrough-reported meeting candidates, not guarantees that an NPC will rank up or be available on every save. The guide's discussion includes reader reports of missed candidates and rank-up discrepancies; matching Persona, prior relationship points, weather, unlocks, and route prerequisites can change the result. The app therefore labels these as guide-listed candidates and preserves the weekly directory as a separate estimate.
+
+### Cross-checks and source limitations
+
+- [GameFAQs — Persona 4 Golden day-by-day guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145), Chao Min Wu (Zoel) and Ashley Kolisnyk, updated 2013-01-14, accessed 2026-11-29. Used as a secondary date-by-date cross-check for daily availability, locations, phone invitations, and fixed events. The guide notes that parts were adapted from an earlier guide; treat it as corroboration rather than an unquestioned authority. Its special-access entries do not always use the same scope as Neoseeker's Daytime/Night Meetings lists.
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden), community-maintained, accessed 2026-11-29. The Availability matrix and its notes were reviewed for date-specific day/night status, conditional Varies entries, special rank-dependent availability, study activities, and phone-invitation rules. The matrix appears to contain at least one row/column alignment or data anomaly: an early-July row places availability in a later-unlocked Arcana column and conflicts with the Neoseeker and GameFAQs daily lists. Ambiguous matrix cells are not silently imported into the app; this discrepancy remains unresolved pending stronger corroboration.
+- [Samurai Gamers — Persona 4 Golden walkthrough references](https://samurai-gamers.com/persona-4-golden/), accessed 2026-11-29. Used as a secondary reference for date-specific story events, deadlines, weather, and dungeon conditions, not as the sole source for the full daily Social Link candidate lists.
+- [TenSquare3 — Social Activities Breakdown](https://tensquare3.wordpress.com/persona-4-golden-social-activities-breakdown/), accessed 2026-11-29. Retained as a secondary weekly-schedule and optional-activity reference. It does not replace the date-specific walkthrough lists.
+
+### Implementation and verification status
+
+- All 30 June dates and 31 July dates now carry separate daytime and nighttime Arcana candidate arrays sourced from the corresponding Neoseeker daily meeting sections.
+- July 12–17 study opportunities are indexed separately from regular Social Link meetings.
+- Existing phone invitations, day-off invitations, optional outings, and evening hangout examples remain separate from standard daytime/nighttime candidate lists.
+- The Plan, Calendar, and Social Links views display the date-specific candidate lists with source labels and conditional-availability caveats. The Social Links directory continues to show usual weekly estimates separately.
+- Automated tests verify the new data shape and rendered labels. In-game verification of every candidate, rank-up, weather exception, and invitation remains outstanding. Do not describe these candidates as guaranteed or in-game verified.
