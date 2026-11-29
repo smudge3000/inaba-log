@@ -231,6 +231,15 @@ Do not overwrite the working curated recommendations or personal roster. Keep re
 - Existing roster/save data and current app functions remain compatible.
 - Existing smoke tests pass, with additional tests for the new datasets and spoiler behavior.
 
+## 14. Explicit non-goals for this planning phase
+
+- The long-term 205-Persona full-profile compendium is not complete; out-of-range ingredient entries remain summary-only.
+- Triangle Spread is not implemented in the current fusion interface.
+- A complete Skill Card catalogue is deferred; the 183 natural skill definitions are not Skill Card records.
+- Recipe-specific candidate inherited-skill pools and multi-step inheritance chains are not currently indexed. This is an open acceptance item unless the user explicitly approves a revised scope.
+- Public source files are not encrypted. Spoiler protection is a rendered-interface safeguard.
+- No change to this research specification authorizes modification of the user's local save key, schema, personal roster, inventory, calendar progress or saved plans.
+
 ## 15. Current acquisition-audit status (2026-11-29)
 
 The 1–40 dataset is implemented and published as a foundation, but the acceptance criteria above are not yet fully met.
@@ -246,7 +255,3 @@ The 1–40 dataset is implemented and published as a foundation, but the accepta
 - Triangle Spread remains outside the current implementation. Public source files are not encrypted; all identity protection is a rendered-interface safeguard.
 
 The next feature after this acceptance gate is the fishing and bug-catching tracker. Do not begin that feature until the user-facing scope and remaining inheritance-chain requirement are resolved. Do not begin December–January calendar research without separate explicit authorization.
-
-## 14. Explicit non-goals for this planning phase
-
-This specification does not claim that the 205 Persona dataset or the 1–40 milestone has already been imported, verified or implemented. The current 90-entry base-level 1–40 index is a structured first pass with stats, affinities, 598 natural learnset rows, 183 skill definitions with effects/costs/targets/inheritance categories, source-cross-checked inheritance rules (with one provisional Ailment row), source-backed acquisition methods/locations/fusion-level gates, 6,160 normal fusion recipes across 88 in-range results, two fixed special recipes and a 205-entry ingredient catalog. Remaining acceptance work is focused on field-by-field source review, resolving or documenting acquisition discrepancies, checking the complete fusion matrix against live calculators and running the full spoiler/regression suite. This document update does not change the website UI, add unverified Persona recommendations, or modify the user's save data. Those are later tasks after research and schema review.
