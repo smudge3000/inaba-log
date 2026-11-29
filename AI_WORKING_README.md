@@ -326,7 +326,7 @@ Verified repository baseline after PR #21 and the current documentation follow-u
 - No Netlify preview was opened or used. The pre-existing Netlify GitHub App may continue posting automated statuses until the repository owner disconnects it.
 - Current June/July source-reconciliation follow-up: PR #22, https://github.com/smudge3000/p0gger0n1/pull/22; branch `docs/june-july-qa-paired-calendar-plan`, targeting `main` at `132ec4f7e1938ace0262219608d62efc87a31850`. The branch head before this AI README sync was `4e55d6b6b8916aa6f1303bd01b04c7fde59cfafa`; this sync advances the branch, so read the live PR head and latest Actions run before further edits.
 - PR #22 now spans README.md, AI_WORKING_README.md, ROADMAP.md, SOURCES.md, tests/smoke.cjs, data/july-calendar.js, index.html, and sw.js. Exact commit count and diff totals are dynamic; read live PR metadata. It adds four new July-specific regression assertions on top of the four original QA assertions. No app logic, local-storage key, save schema, JSON backup format, or user progress changed.
-- The previous PR #22 native smoke run was 46229197362, job 141240969404, Node v22.23.5, 272/272 passed on the previous head `5789ff138ade7b2c3476857ecde62b411d196eff`. The July data/test/documentation update and this AI README sync advance the branch; check the latest Actions run on the live head before further edits. The 268/268 main-branch result above is separate baseline evidence.
+- PR #22 native smoke run after the July data/test/docs update: **46231088169**, job **141246812473**, Node **v22.23.5**, **276/276 passed** on head `9169eb85c39ca7017ea0b500b66cf4c8c171ac2a`. This AI README sync advances the branch; check the latest Actions run on the live head before further edits. The 268/268 main-branch result above is separate baseline evidence.
 
 - PR #18 merge commit: `1dac3a57330dff723a6c5bfca020f5dcdfb6e22c`.
 - PR #18 changed `data/may-calendar.js`, `index.html`, `sw.js`, `SOURCES.md`, `ROADMAP.md`, and `tests/smoke.cjs`.
@@ -518,7 +518,7 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 - The branch began with four content commits and four changed files (+78 / -6): README.md, ROADMAP.md, SOURCES.md, and tests/smoke.cjs. Subsequent AI working README synchronization and consistency commits brought it to five changed files. The exact commit count and diff totals are dynamic; read live PR metadata and the branch ref.
 - The original four added smoke assertions cover all 61 daily candidate arrays, Arcana-only labels, Neoseeker provenance, duplicate candidates, and the seven June / eight July optional evening-hangout date sets. Four additional assertions now cover the July 11 fixed group study, July 15 route-specific rank uncertainty, July 17 event identity/book reminder, and rendered July 11 study section.
 - PR #22 now includes documentation, regression coverage, one July daybook data clarification, the v0.7.3 label, and a service-worker cache bump. It does not change app logic, save schema, local-storage key, backup format, or user progress.
-- The latest main-branch test result before PR #22 was 268/268. The previous PR #22 run was 46229197362, job 141240969404, Node v22.23.5, 272/272 on head `5789ff138ade7b2c3476857ecde62b411d196eff`. The current data/test/docs and AI README updates advance the branch; recheck Actions on the live head.
+- The latest main-branch test result before PR #22 was 268/268. PR #22 run 46231088169, job 141246812473, Node v22.23.5, 276/276 passed on head `9169eb85c39ca7017ea0b500b66cf4c8c171ac2a`. This AI README update advances the branch; recheck Actions on the new live head.
 
 ### Research review status
 
@@ -548,7 +548,7 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 - Documented the extra July 16 Study marker in the guidebook-derived matrix that is not corroborated by the date-specific walkthrough's four-option study list. Do not add it as a guaranteed candidate.
 - Preserved the July 12 evening-weather conflict and the July 2 weekday discrepancy.
 - Updated `index.html` to v0.7.3 and `sw.js` to cache key `inaba-web-v073-july-study-invitation-qa-1`.
-- Added four July-specific smoke assertions. The suite is expected to contain 276 checks after the existing 272; verify the actual Actions result before claiming success.
+- Added four July-specific smoke assertions. Native GitHub Actions verified **276/276** on the pre-sync head `9169eb85c39ca7017ea0b500b66cf4c8c171ac2a`; recheck the current head after this documentation sync.
 
 ### Verification and remaining limits
 
