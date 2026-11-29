@@ -402,7 +402,7 @@ check('Battle objectives hide unconfirmed Persona, encounter and rescue details'
 check('Today dashboard hides unconfirmed story deadline metric',!safe(a.today()).includes('<span>Rescue</span>'));
 check('Deadline reminders omit unconfirmed character and rescue references',!JSON.stringify(a.deadlineRows()).includes('Rescue'));
 check('Unaccepted quest journal entries do not expose titles, locations or tasks',(()=>{const q=a.quests.find(x=>a.state.quest[x[0]]==='Not started');return !!q&&!safe(a.questPage()).includes(q[1])&&!safe(a.questPage()).includes(q[4])})());
-const hiddenQuest=a.quests.find(q=>q[2]>'2011-05-26'&&a.state.quest[q[0]]==='Not started'&&a.quests.filter(x=>x[2]===q[2]).length===1);
+const hiddenQuest=a.quests.find(q=>q[2]>'2011-05-26'&&a.questStatus(q[0])==='Not started'&&a.quests.filter(x=>x[2]===q[2]).length===1);
 check('Unaccepted quest availability dates stay hidden',!!hiddenQuest&&!safe(a.questPage()).includes(a.dateLabel(hiddenQuest[2])));
 check('Location guide avoids unnamed future person descriptors',!safe(a.locationPage()).includes('Q6 student'));
 check('Inventory does not expose a Persona-named material before confirmation',!safe(a.inv()).includes('Suzaku Feather'));
