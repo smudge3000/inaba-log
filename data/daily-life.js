@@ -704,7 +704,7 @@ const quests=[
   ],
   [],
   "",
-  "Quest 53 is listed with Quest 52 as its prerequisite; RPG Site and GameFAQs Activities do not list a November 17 cutoff. The tracker does not add an extra Quest 43 requirement."
+  "Quest 53 is listed with Quest 52 as its prerequisite. RPG Site and GameFAQs Activities do not list a separate November 17 cutoff, though one missables guide speculates it may be affected. Complete Quest 52 by November 16; the tracker does not add an extra Quest 43 requirement."
  ],
  [
   54,
@@ -718,7 +718,7 @@ const quests=[
    "Okina"
   ],
   "",
-  "Zoel, the Golden calendar and RPG Site list November 1; Neoseeker lists November 3. November 1 is the stronger earliest-date cross-check."
+  "Zoel, the Golden calendar and RPG Site list November 1; Neoseeker lists November 3, while GameFAQs Activities marks November 6? as uncertain. November 1 remains the strongest earliest-date cross-check."
  ],
  [
   55,
@@ -727,10 +727,12 @@ const quests=[
   "School 3F · Funky Student",
   "Quiz options 2, 3, 3, 2",
   "Chewing Soul",
-  [],
+  [
+   47
+  ],
   [],
   "",
-  "Prerequisite disagreement: Zoel lists Quest 42; RPG Site and other quest references list Quest 47. No hard gate is enforced; follow the in-game request."
+  "Prerequisite disagreement: Zoel and one older quest guide list Quest 42; RPG Site, GameFAQs Activities and GameRiv list Quest 47. The tracker uses Quest 47 as the stronger cross-check; check the in-game request if it does not appear."
  ],
  [
   56,
@@ -739,10 +741,12 @@ const quests=[
   "Class 2-2 · boy",
   "Animal Guide: Prime Magus, dungeon 6, 1–2F",
   "Mokoi Doll",
-  [],
+  [
+   2
+  ],
   [],
   "",
-  "Prerequisite disagreement: Zoel and one quest guide list Quest 2; RPG Site lists Quest 1. No hard gate is enforced; follow the in-game request."
+  "Prerequisite disagreement: Zoel, GameFAQs Activities, GameRiv and the Golden quest reference list Quest 2; RPG Site lists Quest 1. The tracker uses Quest 2 as the stronger cross-check."
  ],
  [
   57,
@@ -750,7 +754,7 @@ const quests=[
   "2011-11-22",
   "Practice building 2F · student",
   "Classy Lumber: Angry Table, dungeon 6, 5–6F",
-  "3 Fire Signal",
+  "3 Assault Signal", 
   [
    46
   ],
@@ -765,10 +769,12 @@ const quests=[
   "Practice building 1F · boy",
   "Old Ore: Revelation Pesce, dungeon 6, 6–7F",
   "Spirit Radio",
-  [],
+  [
+   33
+  ],
   [],
   "",
-  "Prerequisite disagreement: RPG Site and other quest references list Quest 33; Zoel lists Quest 19. No hard gate is enforced; follow the in-game request."
+  "Prerequisite disagreement: RPG Site, GameFAQs Activities, GameRiv and the Golden quest reference list Quest 33; Zoel lists Quest 19. The tracker uses Quest 33 as the stronger cross-check."
  ],
  [
   59,
