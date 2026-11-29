@@ -184,6 +184,20 @@ check('August homework night restriction and September dungeon-clear conditional
 check('August and September detail cards render without named identities',(()=>{b.setDate('2011-08-24');const x=b.monthlyCalendarCard('2011-08-24');b.setDate('2011-09-26');const y=b.monthlyCalendarCard('2011-09-26');return x.includes('Daytime Social Link candidates')&&y.includes('Nighttime Social Link candidates')&&!b.linkDirectory.some(([a,n])=>n&&(x+y).includes(n));})());
 check('August and September overview routes are integrated',html.includes("monthlyCalendarOverview('August',augustCalendarData)")&&html.includes("monthlyCalendarOverview('September',septemberCalendarData)"));
 check('new month daybooks are included in the identity masking catalog',html.includes('[mayCalendarData,juneCalendarData,julyCalendarData,augustCalendarData,septemberCalendarData]'));
+
+b.setDate('2011-05-23');b.go('Calendar');handlers.change({target:{id:'timelineMonth',value:'2011-08'}});
+check('August future month stays spoiler-gated at the May 23 checkpoint',output().includes('SPOILER ZONE')&&!output().includes('Summer schedule branch begins'));
+handlers.change({target:{id:'timelineReveal',checked:true}});
+handlers.click({target:{closest(){return {dataset:{act:'calendarDate',date:'2011-08-24'}}}}});
+check('August date details appear only after explicit future reveal',output().includes('August daybook')&&output().includes('Daytime Social Link candidates'));
+handlers.change({target:{id:'timelineMonth',value:'2011-09'}});
+check('September future month stays gated when reveal is reset',output().includes('future details hidden')&&!output().includes('Information-gathering sequence'));
+handlers.change({target:{id:'timelineReveal',checked:true}});
+handlers.click({target:{closest(){return {dataset:{act:'calendarDate',date:'2011-09-26'}}}}});
+check('September selected-date detail is available only after explicit reveal',output().includes('September daybook')&&output().includes('Guide disagreement'));
+check('August/September selected-date UI remains generic Arcana-only',!b.linkDirectory.some(([arc,name])=>name&&output().includes(name)));
+b.setDate('2011-05-23');b.go('Today');
+
 check('August and September source status labels use only the approved vocabulary',Object.values(b.augustCalendarData).concat(Object.values(b.septemberCalendarData)).every(x=>Object.values(x.verification.dateNotes).every(n=>n.labels.every(v=>['Both guides list it','Neoseeker only','Zoel only','Conditional','Guide disagreement','Check in-game'].includes(v)))));
 
 check('July 17 study and day-off records describe one conditional event and its missable book',b.julyCalendarData['2011-07-17'].studyActivities?.[0]?.[2].includes('same event')&&b.julyCalendarData['2011-07-17'].dayOffInvites?.[0]?.[2].includes('same conditional group-study event')&&b.julyCalendarData['2011-07-17'].missables?.[0].includes('missable book'));
