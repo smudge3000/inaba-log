@@ -29,7 +29,7 @@
 6. Work from a branch created from the latest `main`. Keep changes focused and reviewable.
 7. Run appropriate tests and syntax checks. Inspect the full diff for regressions, accidental data changes, spoiler leakage, and unrelated formatting churn.
 8. Open or update a pull request targeting `main`, with a useful summary and test results.
-9. Leave the PR open for the user's review. Never merge on the user's behalf without explicit approval. **One-time exception:** in the 2026-11-29 session, the user explicitly authorized merging PR #21 after project-wide spoiler protection, June/July availability research, documentation, and tests are complete. This permission applies only to PR #21 and does not authorize merging future PRs.
+9. Leave PRs open for the user's review. Never merge on the user's behalf without explicit approval. **Historical one-time exception:** the user explicitly authorized PR #21, which was squash-merged on 2026-11-29 after the requested spoiler protection, June/July availability work, documentation, and tests. This permission has been exercised and does not authorize merging any future PR.
 10. After an authorized merge, verify the merge commit and GitHub Pages workflow/deployment status. Only claim the live site was visually inspected if it was actually opened and checked in a real browser/device.
 11. MANDATORY: after every GitHub update, provide a fresh, copy-ready continuation prompt for the next chat. This applies after every branch/PR update and every completed or merged update. Never wait for the user to ask. Include branch, PR, commit/merge state, version/cache changes, changed files, tests, deployment state, limitations, and next steps.
 
@@ -184,7 +184,7 @@ A mocked-DOM or simulated test is not a real browser/device test. A successful P
 - Branch from the latest `main`, not a stale local snapshot or an old PR branch.
 - Keep PRs focused and document changed files, behavior, tests, limitations, and any data/source caveats.
 - The user's normal workflow is to review and merge completed PRs into `main`; do not merge on their behalf unless explicitly asked.
-- Current one-time authorization: merge PR #21 only after the user-requested spoiler-protection work, date-specific June/July availability research, docs, and passing tests are complete. Do not interpret this as standing permission for any other PR.
+- Historical one-time authorization: PR #21 was squash-merged on 2026-11-29 as `49c92b13fd80a870c1b799816ec5ad5ff40e943a`. This permission has been exercised and does not authorize merging future PRs.
 - Do not deploy through Netlify or create Netlify artifacts.
 - Update `ROADMAP.md`, `SOURCES.md`, and the service-worker cache version when the change requires it.
 - Keep version labels and cache keys consistent.
@@ -313,14 +313,20 @@ Counts are inventory indicators only. They do not establish correctness, complet
 
 ## 18. Current release baseline and last completed work
 
-Verified repository baseline when this section was written:
-- Default branch: `main`.
-- Latest app release label in the current PR: **v0.7.2**.
-- Latest app service-worker cache key in the current PR: `inaba-web-v072-bathhouse-encounter-mask-1`.
-- Latest app-content update: **PR #21**, June–July day/night daybook, currently open and not merged.
-- Current branch: `feat/june-july-daybook`.
-- Latest observed PR head: `b2073c78bafe05ab9e0fe09f6d838f20018de9c0` (an empty CI-trigger commit after the tested content tree; see the latest Actions run below).
-- PR #21 currently has 135 commits, 15 changed files, 845 additions, and 112 deletions. Recheck live metadata before merging.
+Verified repository baseline after PR #21:
+- Default branch and production branch: `main`.
+- App release label: **v0.7.2**.
+- App service-worker cache key: `inaba-web-v072-bathhouse-encounter-mask-1`.
+- PR #21, **Add June/July day-night indexes and project-wide spoiler protection**, was squash-merged on 2026-11-29.
+- PR base SHA: `7bec8880fca70a447195f2aa2768f580b4f25c13`.
+- PR head SHA before merge: `d80a7e92c4b85f289e2bee25bf17f1fba3b6fdd6`.
+- Squash merge commit: `49c92b13fd80a870c1b799816ec5ad5ff40e943a`.
+- PR #21 contained 138 commits, 15 changed files, 845 additions, and 112 deletions; squash merge keeps the main history to one feature commit.
+- The feature branch `feat/june-july-daybook` is merged. Start future work from the latest `main` on a new feature branch; do not continue development on the merged branch.
+- Native main-branch smoke run: **46228486602**, job **141238756106**, Node **v22.23.5**, `node tests/smoke.cjs` **268/268 passed**.
+- GitHub Pages build/deployment run: **46228486132**; build job **141238757445** and deploy job **141238795986** both completed successfully.
+- Production URL: https://smudge3000.github.io/p0gger0n1/. Deployment workflow succeeded, but the live site was not visually inspected because browser access was unavailable in this session.
+- No Netlify preview was opened or used. The pre-existing Netlify GitHub App may continue posting automated statuses until the repository owner disconnects it.
 - App-code commits in PR #21 include the initial June–July implementation `3c05e5449f7253aa2c90469afbc89ffb3d14910e`, fusion / missable follow-up `eb86bae46d59da82dbacbdde5bc502bdc22b2ff3`, optional-activity / test-harness follow-up `38f08dd213d5ab515a022126507c18df477975f3`, identity-safe summary follow-up `52e4064c4ca06219a9d02c3ee9d9ffca81d1ba8e`, and full Calendar preview identity-safety follow-up `134ec3ec36283128e6de2a49788063f24425e418`. Read the live branch head from GitHub before making further edits.
 - PR #18 merge commit: `1dac3a57330dff723a6c5bfca020f5dcdfb6e22c`.
 - PR #18 changed `data/may-calendar.js`, `index.html`, `sw.js`, `SOURCES.md`, `ROADMAP.md`, and `tests/smoke.cjs`.
@@ -344,17 +350,16 @@ This working README was added in **PR #19**, merged to `main` with commit `9d063
 - Never copy guide prose or artwork. Summarize facts independently and check licensing before importing third-party data.
 - External sources may contain major spoilers or unconfirmed characters. Research privately and only surface safe, verified information.
 
-## 20. Current priorities and known unfinished work (v0.7.2)
+## 20. Current priorities and known unfinished work (post-merge v0.7.2)
 
-Unless the user changes priorities, use this as the current work queue:
+PR #21 is merged. Unless the user changes priorities, use this as the current work queue:
 
-1. **Finish the current PR #21 verification and merge:** review the final diff and pass the native Node 22 smoke suite before using the user's one-time authorization.
-2. **June/July source QA:** reconcile remaining rank/job/weather/fixed-event prerequisites, the community matrix alignment anomaly, and conditional candidate discrepancies. Keep the Neoseeker daily lists conditional, not guaranteed.
-3. **Optional activity QA:** continue checking the non-exhaustive June/July evening hangout examples, phone invitations, day-off interactions, and room-entry triggers.
-4. **User-side verification of v0.7.2:** inspect the daybook on a real iPhone and desktop browser, including mobile layout, selected-date navigation, the seven-day spoiler boundary, and the new Plan/Social Links candidate sections.
-5. **Offline and persistence QA:** test offline behavior, service-worker refresh, save persistence, and JSON backup/restore without modifying the user's progress.
-6. **Persona database research:** reconcile the stale nine-versus-20 baseline note in `PERSONA_RESEARCH_SPEC.md`; verify the canonical 205-Persona index; complete the level 22–30 profile slice, required lower-level ingredients, natural skills, inheritance, normal recipes, and fixed special recipes. Do not start Triangle Spread.
-7. **Other reference gaps:** use `ROADMAP.md` and `app/coverage.js` as the current checklist for weather, answers, Social Link exceptions, drops, equipment, materials, and other daily-life systems.
+1. **June/July source QA:** reconcile remaining rank/job/weather/fixed-event prerequisites, the community matrix alignment anomaly, and conditional candidate discrepancies. Keep Neoseeker daily lists conditional, not guaranteed.
+2. **Optional activity QA:** continue checking the non-exhaustive June/July evening hangout examples, phone invitations, day-off interactions, and room-entry triggers.
+3. **User-side verification of v0.7.2:** inspect the daybook on a real iPhone and desktop browser, including mobile layout, selected-date navigation, the seven-day spoiler boundary, and the Plan/Social Links candidate sections.
+4. **Offline and persistence QA:** test offline behavior, service-worker refresh, save persistence, and JSON backup/restore without modifying the user's progress.
+5. **Persona database research:** reconcile the stale nine-versus-20 baseline note in `PERSONA_RESEARCH_SPEC.md`; verify the canonical 205-Persona index; complete the level 22–30 profile slice, required lower-level ingredients, natural skills, inheritance, normal recipes, and fixed special recipes. Do not start Triangle Spread.
+6. **Other reference gaps:** use `ROADMAP.md` and `app/coverage.js` as the current checklist for weather, answers, Social Link exceptions, drops, equipment, materials, and other daily-life systems.
 
 Do not silently reorder or expand this queue. Ask before beginning a materially different workstream.
 
@@ -451,12 +456,14 @@ Final pre-edit checklist:
 
 ### User-approved sequence
 
-The user explicitly set this order on 2026-11-29:
+The user explicitly set this order on 2026-11-29, and it has been completed:
 1. Complete project-wide spoiler protection first, including Plan and Social Links.
-2. Continue date-specific June/July availability research only after the spoiler work is secure.
+2. Continue date-specific June/July availability research after the spoiler work is secure.
 3. Complete documentation and automated verification.
-4. Merge PR #21 after all preceding work is complete; this is explicit one-time authorization for PR #21 only.
-5. Verify GitHub Pages and provide a fresh complete continuation prompt.
+4. Squash-merge PR #21 under the user's one-time authorization.
+5. Verify the GitHub Pages build/deployment workflow and prepare the next continuation prompt.
+
+This authorization applied only to PR #21. It is not standing permission to merge future PRs.
 
 ### Implemented in PR #21
 
@@ -466,7 +473,7 @@ The user explicitly set this order on 2026-11-29:
 - Added the My save confirmation UI. The new optional `reveal.confirmedIdentities` property is nested under the pre-existing `reveal` object. No new top-level save field, local-storage key, or backup format was introduced.
 - Added explicit reached-area gates for later-area data and reached-encounter gates for boss tactics using the existing `done` object.
 - Combat hides enemy names, weakness and notes until the corresponding encounter is marked Seen. Later-area access requires both the earliest date gate and a manually checked reached-area flag.
-- The floor reference is limited to the user's manually tracked current floor.
+- The Bathhouse floor reference uses the dedicated optional `state.done.bathhouseFloorReached` progress value. Older saves default to 0 (not reached), so no floor details appear until the user explicitly sets a reached floor. The general `state.floor` tracker is not used. Within reached floors, enemy names remain hidden until the matching existing `state.seen['Bathhouse '+name]` flag is set.
 - The seven-day future-detail boundary remains separate from all identity confirmations.
 - Updated service-worker cache key to `inaba-web-v070-daily-meetings-1`; app release label is v0.7.2.
 - Added date-specific daytime and nighttime Arcana candidate arrays for all 30 June and 31 July dates from the Neoseeker daily walkthrough. The Plan, Calendar, and Social Links views distinguish these from weekly schedule estimates.
@@ -478,19 +485,20 @@ The user explicitly set this order on 2026-11-29:
 
 This project is a public static GitHub Pages site. The guard protects normal rendered UI paths; it does not encrypt or remove raw reference data from public JavaScript modules or the public Git repository. Do not describe it as source-level secrecy. A visitor deliberately inspecting repository/client files can still find source data. The tests target visible text, accessibility labels, and active links, not internal lookup attributes required to preserve existing Seen state.
 
-### Current PR and verification state
+### Merge and verification state
 
-- Repository base: `main` at `7bec8880fca70a447195f2aa2768f580b4f25c13`.
-- Feature branch: `feat/june-july-daybook`.
-- PR #21: https://github.com/smudge3000/p0gger0n1/pull/21; open, unmerged, targeting `main`; latest observed head `0b88ad6e3c089c23be819c00e1002f342e78e9bb`; 94 commits, 15 changed files (+833 / -111). Recheck live metadata before merge.
-- Latest native GitHub Actions run: **46228358278**, job **141238361111**, Node **v22.23.5**, `node tests/smoke.cjs` **268/268 passed**. The run tested the same file tree as the latest PR head; the current head is an empty CI-trigger commit on top of the tested content tree `b982510ed2d44229a57a3229c05d89df69cd6c5f`; recheck live metadata before merging.
+- PR #21: https://github.com/smudge3000/p0gger0n1/pull/21; **merged and closed** by squash on 2026-11-29.
+- PR base SHA: `7bec8880fca70a447195f2aa2768f580b4f25c13`; PR head before merge: `d80a7e92c4b85f289e2bee25bf17f1fba3b6fdd6`.
+- Merge commit on `main`: `49c92b13fd80a870c1b799816ec5ad5ff40e943a`.
+- Latest native main-branch smoke run: **46228486602**, job **141238756106**, Node **v22.23.5**, `node tests/smoke.cjs` **268/268 passed**.
+- GitHub Pages build/deployment run: **46228486132**; build job **141238757445** and deploy job **141238795986** succeeded. Production URL: https://smudge3000.github.io/p0gger0n1/. The deployment workflow was verified, but the live site was not visually inspected in a browser/device during this session.
+- No Netlify preview was opened or used. Ignore automated Netlify statuses; GitHub Pages is the only production host.
 
-### Remaining work before merge
+### Remaining work after merge
 
-- Re-run and pass the native Node 22 smoke suite on the current PR head; inspect the exact job logs.
-- Review the complete final diff, including the new daily data, source notes, tests, service worker, and all project-wide spoiler surfaces.
-- Continue documenting unresolved source conflicts rather than presenting the matrix as definitive. The Neoseeker lists are conditional walkthrough candidates, not guarantees; weather, rank, job, invitation, and dungeon-clear exceptions still require additional verification.
-- Optional evening hangout examples remain non-exhaustive; preserve their route-example status.
-- Update the PR description with the final v0.7.2 scope, source caveats, current tests, and manual-verification limitations.
-- After all work is complete and CI passes, use the user's explicit one-time authorization to merge PR #21. Prefer a squash merge to avoid carrying the many small connector-generated commits into `main`; verify the actual merge SHA and GitHub Pages deployment. Do not use Netlify previews.
-- Real iPhone, desktop, offline, and live visual checks remain outstanding until actually performed.
+- Continue date-specific June/July research for rank, job, weather, invitation, dungeon-clear, and fixed-event prerequisites. The daily lists remain conditional walkthrough candidates, not guaranteed appearances.
+- The community calendar matrix's July 3 Phone1 alignment anomaly remains documented and unresolved; preserve the Sun-Arcana phone trigger on July 2 and event on July 3 unless stronger evidence changes it.
+- Optional June/July evening hangout examples remain non-exhaustive. July 12 evening weather disagreement remains unresolved.
+- Real iPhone, desktop browser, offline, and live visual checks remain outstanding until actually performed.
+- Continue the Persona research plan in `PERSONA_RESEARCH_SPEC.md`; do not begin Triangle Spread without explicit approval.
+- For future work, start from the latest `main` on a new feature branch. Do not merge any future PR without explicit user approval.
