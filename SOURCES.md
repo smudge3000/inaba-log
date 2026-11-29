@@ -120,7 +120,7 @@ Social link rank-up dialogue, full daily availability, skill data and acquisitio
 - The public app is static and client-side. This presentation guard is not encryption; raw data remains inspectable in the public repository and downloaded client files.
 - Automated smoke tests cover rendered screens and accessible/link surfaces. Real-device, live Pages, and offline verification remain outstanding.
 
-## v0.6.9 — June and July date-specific Social Link meetings
+## v0.7.0 — June and July date-specific Social Link meetings
 
 ### Primary daily meeting references
 
