@@ -53,7 +53,7 @@ Never claim a test, browser check, deployment, or merge succeeded unless the rel
 
 - Never reveal future story developments, character revelations, plot twists, future dungeons/bosses/events, endings, outcomes, or story associations.
 - This applies to code comments that are surfaced in explanations, source notes, documentation, examples, UI text, previews, and user-facing research summaries.
-- The detailed daybook now covers **May 23–September 30, 2011**. June/July were accepted with documented source limitations; August/September have been source-reviewed. The next pair is October + November, subject to the user's explicit authorization. Each pair must include a cumulative accuracy audit of every earlier indexed month.
+- The detailed daybook now covers **May 23–November 30, 2011 (192 dates)**. June/July were accepted with documented source limitations; August/September and October/November have been source-reviewed. The next pair is December + January, subject to the user's explicit authorization. Each pair must include a cumulative accuracy audit of every earlier indexed month.
 - Do not casually mention future dates or content in user-facing explanations.
 - Public reference datasets may contain information that is not safe to display. Separate internal reference data from safe-to-show content.
 - Spoiler gates must be conservative and applied to every surface, including default search, filters, autocomplete, cards, tooltips, notifications, and previews. Hiding a section alone is not sufficient if its contents leak elsewhere.
@@ -88,7 +88,7 @@ Never claim a test, browser check, deployment, or merge succeeded unless the rel
 - Continue to distinguish source-supported findings, automated test coverage, user-reported site behavior, and actual in-game observations. Never relabel one as another.
 - June/July acceptance was granted on 2026-11-29 with documented source limitations. Do not ask the user to inspect calendars or verify future dates when doing so could spoil their playthrough. In-game observations may be incorporated only when the user naturally reaches the relevant date and can report them without being exposed to future details.
 
-- The detailed day/night daybook covers May 23–September 30, 2011: nine May records, 30 June records, 31 July records, 31 August records, and 30 September records. The next pair is October + November, only after the user explicitly authorizes it.
+- The detailed day/night daybook covers May 23–November 30, 2011: 192 records. October/November are source-reviewed, not in-game-confirmed. The next pair is December + January, only after the user explicitly authorizes it.
 
 - The user has authorized planning and indexing both daytime and nighttime activities, important interactions, and relevant conditions for this range.
 - Keep the distinction between general game availability and eligibility in the user's personal save.
@@ -149,7 +149,7 @@ That specification governs:
 - Persona 4 Golden only, with a long-term target of all 205 Personas.
 - Normal two-Persona fusion and fixed special fusion in the initial scope; Triangle Spread is deferred.
 - Searchable profiles, stats, affinities, skills, inheritance, availability, source provenance, and verification.
-- Initial research slice around base levels 22–30, including required lower-level ingredients.
+- First complete Persona indexing milestone: every Persona with P4G base level 1–40 inclusive, with full profiles and normal/special fusion coverage for in-range results. The older 22–30 slice is superseded.
 - Balanced recommendations, with practical availability separated from catalogue completeness.
 - No claims that the full database exists until it has actually been collected and verified.
 - Unknown values remain unknown; never invent affinity, skill, recipe, or inheritance data.
@@ -889,3 +889,46 @@ The cumulative audit corrected these quest records in `data/daily-life.js`:
 ### Existing repository integration notice
 
 PR #26 received an automatic “Deploy Preview ready” comment from the repository's pre-existing `netlify[bot]` GitHub App. This was triggered by the existing repository integration. The assistant did not open the Netlify link, use the preview, or configure Netlify. GitHub Pages remains the only intended production host. If the user wants the automatic preview notification prevented on future PRs, ask before changing repository integrations or GitHub App settings.
+
+
+## 2026-11-29 — Authoritative Persona 1–40 priority and current handoff
+
+This addendum supersedes older forward-looking Persona ranges, research priorities and any stale next-pair statements elsewhere in this historical handoff. Preserve older entries as history; use this section and the current `PERSONA_RESEARCH_SPEC.md` / `ROADMAP.md` for next actions.
+
+### Current priority order
+
+1. Daily-life Quick Reference.
+2. **Complete Persona indexing for every P4G Persona with base level 1–40 inclusive.** This comes before fishing/bug-catching.
+3. Fishing and bug-catching tracker, only after Persona 1–40 is fully researched, validated and integrated.
+4. Gardening and harvest planner.
+5. Shopping and item guide.
+6. Search improvements and connected trackers.
+7. Remaining Persona levels toward the long-term all-205 compendium.
+8. Optional activities and collections.
+
+### Persona 1–40 scope and completion gate
+
+- Base level means the canonical compendium/fusion base level, not the trained level of a Persona in the player's roster.
+- Establish the exact in-range Persona roster and expected count from independent Persona 4 Golden sources before filling profiles.
+- Every in-range Persona needs canonical identity, Arcana, base level, all five stats, all seven affinities, initial skills, every natural level-up skill with exact learn level, skill mechanics where verifiable, inheritance type/categories/restrictions, acquisition and availability gates, normal/special fusion eligibility, spoiler tier, editorial practical role, field-level sources and confidence.
+- Complete every valid normal two-Persona recipe and fixed special recipe that produces an in-range result. Include out-of-range ingredient records where needed, but do not imply they have complete profiles unless they fall within levels 1–40. Triangle Spread remains deferred.
+- Keep general reference data separate from the user's personal roster, inventory, level, Social Link ranks and progress. Never infer current eligibility from the May 23 checkpoint or expected route.
+- Do not guess missing values. Preserve source disagreements and mark unknown/unverified fields explicitly. Use P4G-specific sources and independent cross-checks; record source roles and access dates in `SOURCES.md`. Do not copy guide prose or artwork.
+- Maintain strict spoiler protection across search, autocomplete, visible text, accessible labels, tooltips, previews, links and recommendations. Do not expose unconfirmed identities or story associations. The seven-day calendar boundary remains independent.
+- The current `data/persona-index.js` contains 20 starter entries in the older 22–30 band. This is partial data only. Do not describe the 1–40 index, or all 205 Personas, as complete.
+- Work in subphases: canonical roster/count; complete profiles and skills/affinities/inheritance; acquisition/spoiler metadata; full in-range-result fusion matrix; UI integration and regression tests. The overall 1–40 milestone is not complete until all are done.
+
+### Current repository and release state
+
+- Repository: https://github.com/smudge3000/p0gger0n1
+- Live site: https://smudge3000.github.io/p0gger0n1/
+- Hosting: GitHub Pages only. Do not use Netlify or Netlify previews.
+- Active release candidate: PR #26, branch `docs/cumulative-calendar-audit-workflow`, targeting `main`. Its October/November datebook and cumulative May–November audit remain part of the pending release. The user's request to update the site authorizes publication after validation; verify the PR head and CI before merging, then verify the Pages deployment.
+- PR #26 app baseline: v0.7.7; service-worker cache `inaba-web-v077-october-november-daybooks-1`. The Persona-priority documentation update does not itself require a new app version or cache change.
+- Main baseline before PR #26: `cfd4d727c781178560709153829c95b07f282eac` (recheck live GitHub state before acting).
+- Detailed datebook: May 23–November 30, 2011, 192 dates. October/November are source-reviewed, not in-game-confirmed. The latest explicitly confirmed playthrough date remains May 23, 2011.
+- Do not ask the user to inspect future calendar pages or perform technical QA. They are not a programmer; the assistant handles research, repository work, tests and deployment checks.
+
+### Next-chat task
+
+Begin by reading this entire file, then `PERSONA_RESEARCH_SPEC.md`, `ROADMAP.md`, `SOURCES.md`, and the current `data/persona-index.js` / Persona implementation. Verify the live GitHub state and whether PR #26 has been merged/deployed. Then start the authorized work in priority order: Daily-life Quick Reference, followed by the canonical P4G Persona base-level 1–40 roster and profile research. Do not start fishing until the complete Persona 1–40 acceptance gate is met. Never assume the user has progressed beyond May 23, 2011, never expose unconfirmed identities, preserve local saves, and provide a fresh continuation prompt after every repository update.
