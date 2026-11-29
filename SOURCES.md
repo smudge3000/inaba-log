@@ -173,3 +173,23 @@ Social link rank-up dialogue, full daily availability, skill data and acquisitio
 - In-game verification status: outstanding. Do not label June/July fully confirmed.
 - Next planned pair: August + September. Do not start that pair until June/July are accepted as accurate by the user after the remaining prerequisite and in-game checks.
 - Subsequent pairs: October + November, December + January, then February + March. Each pair must be reviewed before the next begins.
+
+
+## 2026-11-29 — July study and invitation prerequisite reconciliation
+
+### Additional references reviewed
+
+- [Neoseeker — July walkthrough](https://www.neoseeker.com/p4golden/July), accessed 2026-11-29. Rechecked the July 11–17 fixed/group-study descriptions, the July 15 room-entry phone trigger, and the July 17 conditional group event and book reward.
+- [Zoel — Persona 4 Golden Guide and Walkthrough, GameFAQs](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387), accessed 2026-11-29. Cross-checked the July 11 group study, July 12–16 study options, July 15 phone trigger, July 17 accepted event, and the older guide's stated rank window.
+- [TenSquare3 — Social Links: Optional Events](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses), version 2.8.7, updated 2025-12-18, accessed 2026-11-29. Used to compare the July 15 phone trigger and its different eligibility notes for the two Strength club routes.
+- [GameFAQs — Social Links overview](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/social-links), accessed 2026-11-29. Its author cautions that weekly availability schedules are general guidelines and can vary with main-story progress, rank, weather, and dungeon completion; party-member links are often unavailable until the current dungeon is cleared.
+
+### Reconciliation findings
+
+- July 11 includes a fixed group-study event in the daytime, while the normal daytime free-time slot remains story-occupied. It is indexed as a special activity, not as an additional free-time Social Link meeting.
+- The July 12–16 study entries match the date-specific walkthrough's reported options: July 12 group study, July 13 one study option, July 14 one study option, July 15 a Knowledge-only study opportunity with no relationship-point gain, and July 16 a four-Arcana group-study candidate set. These are separate from ordinary Social Link meeting lists.
+- The July 15 room-entry phone trigger leads to the July 17 conditional group-study/day-off event. The July 17 `studyActivities` and `dayOffInvites` records describe the same event, not two separate opportunities or time slots. The event also carries a missable book opportunity, now called out on the July 17 date.
+- The July 15 invitation's rank condition is not safe to encode as one universal threshold. Zoel's older day-by-day guide gives a narrow rank window, while TenSquare3's optional-events tables give different conditions for the two Strength club variants. The Neoseeker walkthrough documents the invitation but does not establish a single universal rule. The app therefore keeps the trigger conditional and explicitly notes route/source disagreement rather than silently choosing one threshold.
+- The guidebook-derived calendar matrix has an additional July 16 Study marker under Justice that is not included in Neoseeker's four-option date-specific group-study list. TenSquare3 corroborates only part of the route-specific study evidence. Because the matrix has documented alignment/data anomalies and different scope, the app retains the walkthrough-supported four-Arcana candidate set and records the matrix-only marker as unresolved rather than presenting it as a confirmed extra option.
+- General weekly schedules remain estimates. Rank, matching Persona, prior relationship points, accepted jobs, weather, fixed story events, invitations, unlock state, and current-dungeon completion can change whether a listed opportunity appears or advances.
+- This is source reconciliation, not in-game confirmation. July 15 rank behavior, the July 12 evening-weather conflict, exact date-specific appearances, and all remaining save-dependent prerequisites still require in-game checks where possible.
