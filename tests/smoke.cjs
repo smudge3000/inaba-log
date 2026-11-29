@@ -405,6 +405,14 @@ check('Unaccepted quest journal entries do not expose titles, locations or tasks
 check('Strategist does not surface date-inferred rescue deadline or boss preparation',!JSON.stringify(a.strategistBrief()).toLowerCase().includes('rescue deadline')&&!JSON.stringify(a.strategistBrief()).toLowerCase().includes('boss preparation'));
 const coachPersona=Object.keys(a.skillProfiles)[0];a.confirmIdentityByName(coachPersona);a.setCoachTarget(coachPersona);a.setCoachSkill('Confuse Boost');
 check('Skill Coach shows terminology disagreement only after Persona confirmation',safe(a.skillCoach()).includes('Panic Boost')&&safe(a.skillCoach()).includes('Confuse Boost'));
+const futureSocial=a.linkDirectory.find(l=>a.spoilerFar(l[2]));a.confirmIdentityByName(futureSocial[1]);
+const futureDirectory=safe(a.socialDirectoryPage());
+check('Confirmed Social Link still respects the seven-day future-detail boundary',!!futureSocial&&futureDirectory.includes(futureSocial[1])&&!futureDirectory.includes(futureSocial[2])&&!futureDirectory.includes(futureSocial[3])&&!futureDirectory.includes(futureSocial[6])&&!futureDirectory.includes(futureSocial[7]));
+const jesterLink=a.linkDirectory.find(l=>l[0]==='Jester');a.confirmIdentityByName(jesterLink[1]);
+check('Social Link directory hides distant fixed-rank dates even after encounter confirmation',!safe(a.socialDirectoryPage()).includes('November 1')&&!safe(a.socialDirectoryPage()).includes('Rank 6 by'));
+const magicianLink=a.linkDirectory.find(l=>l[0]==='Magician');a.confirmIdentityByName(magicianLink[1]);
+const magicianDirectory=safe(a.socialDirectoryPage());
+check('Social Link directory displays the correct weekday and location fields for current links',magicianDirectory.includes(magicianLink[6])&&magicianDirectory.includes('Mon, Thu, Sat, Sun')&&!magicianDirectory.includes('1,4,6,0')&&!magicianDirectory.includes('false'));
 
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
