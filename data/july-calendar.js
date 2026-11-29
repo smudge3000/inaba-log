@@ -52,7 +52,7 @@ julyCalendarData["2011-07-16"].optionalOutings=[["Magician Arcana","Optional mov
 
 const julyDailyMeetings={
 "01":[[],["Justice","Devil"],"No standard daytime meetings listed; evening candidates remain conditional."],
-"02":[["Magician","Chariot","Strength","Aeon","Temperance"],["Justice","Jester","Hanged Man","Tower"],"A phone invitation for the July 3 Sun-Arcana day-off interaction is received at home; matching Persona and rank requirements also apply."]
+"02":[["Magician","Chariot","Strength","Aeon","Temperance"],["Justice","Jester","Hanged Man","Tower"],"A phone invitation for the July 3 Sun-Arcana day-off interaction is received at home; matching Persona and rank requirements also apply."],
 "03":[["Emperor","Death","Aeon"],["Hierophant","Priestess","Chariot"],"The accepted phone invitation from July 2 leads to a separate Sun/Strength day-off interaction; the community matrix phone marker is not treated as a same-day call."],
 "04":[["Magician","Chariot","Priestess","Hanged Man","Sun","Jester"],["Justice","Jester","Strength","Emperor"],"Classroom answer and optional activities are separate from the meeting lists."],
 "05":[["Chariot","Priestess","Hanged Man","Strength","Sun","Jester"],["Justice","Jester","Moon","Magician"],"The guide lists a daytime and evening candidate set; rank and unlock requirements apply."],
