@@ -143,3 +143,33 @@ Social link rank-up dialogue, full daily availability, skill data and acquisitio
 - Existing day-off invitations, optional outings, and evening hangout examples remain separate from standard daytime/nighttime candidate lists.
 - The Plan, Calendar, and Social Links views display the date-specific candidate lists with source labels and conditional-availability caveats. The Social Links directory continues to show usual weekly estimates separately.
 - Automated tests verify the new data shape and rendered labels. In-game verification of every candidate, rank-up, weather exception, and invitation remains outstanding. Do not describe these candidates as guaranteed or in-game verified.
+
+
+## 2026-11-29 — June/July date-specific activity QA follow-up
+
+### Daily meeting candidate references reviewed
+
+- [Neoseeker — June walkthrough](https://www.neoseeker.com/p4golden/June), Persona 4: Golden (2020) Walkthrough and Guide, accessed 2026-11-29. Re-read all June 1–30 **Daytime Meetings** and **Night Meetings** entries and adjacent date notes. The current data maps candidate entries to Arcana labels only. No Arcana-label transcription correction was identified during this pass.
+- [Neoseeker — July walkthrough](https://www.neoseeker.com/p4golden/July), Persona 4: Golden (2020) Walkthrough and Guide, contributor RagingTasmanian, accessed 2026-11-29. Re-read all July 1–31 daily meeting lists, study opportunities, invitation triggers and date-specific event notes. No Arcana-label transcription correction was identified during this pass. The walkthrough's own reader comments document route divergence and prerequisites; candidates are not guarantees.
+- [Zoel — Persona 4 Golden Guide and Walkthrough, GameFAQs](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387), accessed 2026-11-29. Cross-check for June 11's home phone trigger and June 12's accepted activity, plus the July 2 → July 3 Sun-Arcana invitation and July 15 room-entry call for the July 17 activity. Use this as a secondary day-by-day reference, not as a replacement for the Neoseeker meeting lists.
+- [TenSquare3 — Social Activities Breakdown, GameFAQs](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-activities-breakdown), version 2.8.7, updated 2025-12-18, accessed 2026-11-29. The seven June and eight July optional evening-hangout date keys in the app match the guide's table. The table also lists the July day-off invitation examples and July 16 movie outing. These are route examples, not a complete schedule or guaranteed invitations.
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden), community-maintained, accessed 2026-11-29. Reviewed June/July schedule rows, availability matrix, legend, weather, fixed events, and special invitation notes. The page explicitly says it is based on the Japanese complete guidebook and is in need of research; it warns that job acceptance and dungeon-clear state affect availability.
+- [SAMURAI GAMERS — June walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-june-walkthrough/) and [July walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-july-walkthrough/), accessed 2026-11-29. Used as secondary checks for monthly weather, fixed story periods, dungeon deadlines, quests and study/cooking events.
+
+### Reconciliation findings and remaining uncertainty
+
+- The June 1–30 and July 1–31 daily meeting candidate arrays were re-read against Neoseeker's corresponding daily lists. Their rendered labels remain Arcana categories; do not copy character identities into the interface.
+- The candidate lists are walkthrough-reported opportunities, not guaranteed appearances or rank-ups. Rank, matching Persona, prior relationship points, job, weather, fixed story events, invitations, unlock state and dungeon completion can change whether an activity is available or advances.
+- The Golden calendar's Availability matrix is not a one-to-one transcription of Neoseeker's Daytime Meetings / Night Meetings lists. Its cells include distinct meanings such as Day, Night, Varies, Study, Phone1/Phone2, Junes and Ride. The page warns that it is guidebook-derived and may contain data errors. Some early-July cells also show apparent column-alignment anomalies. Use the matrix as conditional schedule evidence and document disagreements; do not force its cells into the walkthrough candidate arrays or present either source as an exhaustive guaranteed roster.
+- Phone invitations remain indexed on the trigger date, separately from the accepted activity date: June 11 → June 12; July 2 → July 3; July 15 → July 17. Zoel's day-by-day guide explicitly describes the June 11 call for the next day, the July 3 event as a phone call from the previous day, and the July 15 room-entry trigger for the July 17 activity.
+- The TenSquare3 Day Off Invites index labels one invitation as July 2 Sunday, but July 2, 2011 was Saturday. Neoseeker and the Golden calendar place the day-off event on Sunday, July 3; the app retains July 3 as the event date and keeps the July 2 trigger/check note separate.
+- The seven June and eight July optional evening-hangout examples match TenSquare3's dated route index. They remain non-exhaustive and conditional.
+- June 25 weather remains reconciled: morning rain, afternoon/evening rain-thunder. July 12 remains disputed: the Golden calendar and TenSquare3's two-slot forecast support a cloudy evening, while the SAMURAI GAMERS July monthly walkthrough lists evening rain. Keep the disagreement visible until in-game verification or stronger evidence resolves it.
+- This pass is source cross-checking only. It does not establish in-game confirmation for every candidate, invitation, prerequisite, or weather entry. Real-device testing also remains outstanding.
+
+### Status and next scope gate
+
+- Source-review status: the date-specific meeting lists, optional-hangout dates, and key phone-invitation triggers have been cross-checked against the named references above.
+- In-game verification status: outstanding. Do not label June/July fully confirmed.
+- Next planned pair: August + September. Do not start that pair until June/July are accepted as accurate by the user after the remaining prerequisite and in-game checks.
+- Subsequent pairs: October + November, December + January, then February + March. Each pair must be reviewed before the next begins.
