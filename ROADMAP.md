@@ -99,6 +99,18 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - [x] 108 simulated regression checks passed
 - [ ] Verify on real devices and check remaining early-month and later-event source coverage
 
+## v0.5.8 — Visible release label
+- [x] App version visible on mobile and desktop
+- [x] 111 simulated regression checks passed
+
+## v0.5.9 — Live content coverage
+- [x] Today: coverage summary and current-date content gaps
+- [x] Separate tracked player progress from missing reference data
+- [x] Coverage page with 17 content areas, computed record counts, remaining work and links
+- [x] Preserve existing local save; cache coverage module offline
+- [x] 125 simulated regression checks passed
+- [ ] Verify on real devices; no new game facts added and earlier dataset accuracy still requires review
+
 ## Next — Complete daily calendar
 - [ ] Every date: free/restricted time, invitations, activities, availability, weather where known, fridge, shopping, fusion forecast and deadlines
 - [ ] Cross-link relevant answers, quest radar, books and special opportunities
