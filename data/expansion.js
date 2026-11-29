@@ -46,7 +46,7 @@ function julyDay(d){return d.startsWith('2011-07-')?julyFacts[Number(d.slice(-2)
 function expandedWeather(d){const j=juneCalendarData?.[d];if(j)return [j.weather[1],j.weather[2]];const r=julyDay(d);return r?[julyWeatherNames[r[0]],julyWeatherNames[r[1]]]:null}
 function scheduleDay(d){return juneDay(d)||julyDay(d)||laterDay(d)}
 function slotStatus(d,slot){const r=scheduleDay(d);return skippedLateDate(d)?'R':r?r[slot==='Afternoon'?2:3]:null}
-function freeTime(d,slot){const code=slotStatus(d,slot==='day'?'Afternoon':'Evening');return code?slotLabels[code]||'Not indexed':'Not indexed'}
+function freeTime(d,slot){const may=mayCalendarData?.[d]?.freeTime?.[slot];if(may)return may;const code=slotStatus(d,slot==='day'?'Afternoon':'Evening');return code?slotLabels[code]||'Not indexed':'Not indexed'}
 function linkStatus(l,d){
  const [arc,name,start,time,daysList,rain,loc,req,stat,min]=l;
  const rank=Number(state.links?.[arc]||0);
