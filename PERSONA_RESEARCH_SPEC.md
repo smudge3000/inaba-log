@@ -186,16 +186,19 @@ Use at least two independent sources for high-impact mechanics or disputed data 
 
 ## 11. Current repository baseline
 
-The existing app already has a small curated Velvet Room feature, not a complete compendium:
-- personaData currently contains 9 curated Persona entries.
-- The current fusion recipe map is a limited starter set.
-- skillProfiles and skillCategories support a small set of build/inheritance coaching.
-- The existing Persona UI has Roster, Builds, Fusion and Levels tabs.
-- app/coverage.js already reports Persona compendium, fusion and skills/inheritance as partial coverage.
-- The existing coverage test expects 17 content areas; preserve that count unless the test and UI are intentionally updated together.
+The app retains its original curated Velvet Room recommendations and now includes a separate full research dataset for the base-level 1–40 milestone:
 
-Do not overwrite these working features. Extend them incrementally after the research data has been verified. Do not claim the existing index contains all 205 Personas.
+- personaData still contains 9 curated Persona recommendations used by existing build guidance; do not overwrite the user's roster or these editorial picks.
+- data/persona-index.js contains all 90 Golden Personas with base levels 1–40 inclusive. Each profile includes five stats, seven affinities, starting/natural skills and learn levels, inheritance type/categories, acquisition methods, Shuffle Time pools, protagonist fusion-level gate, Social Link/story notes, spoiler metadata, editorial guidance and field-level provenance.
+- data/persona-skills.js contains 183 distinct natural skill definitions with categories/elements, effects, targets, costs, skill-card notes and inheritance compatibility.
+- data/persona-fusion.js contains 6,160 normal two-Persona recipes across 88 normal-fusion results, two fixed special recipes, and a 205-entry ingredient catalog. Out-of-range ingredient records are summary-only. Triangle Spread remains deferred.
+- Source status is explicit: 77 inheritance profiles cross-checked, nine provisional due to the missing Ailment row in the main P4G chart, and four source disagreements documented. One skill-name terminology disagreement and one fusion recipe-count disagreement are also recorded.
+- All 90 full profiles and all 205 ingredient identities remain hidden until explicit encounter confirmation. Count-only reveal does not bypass identity confirmation.
+- Combined PR #28 includes the Daily-life Quick Reference and Persona 1–40 work. It remains draft and unmerged; main remains v0.7.7. The working branch is v0.7.9 and GitHub Pages is the only deployment target.
+- The final smoke suite must pass and spoiler/offline asset checks must be complete before the user-authorized merge.
 
+Do not overwrite the working curated recommendations or personal roster. Keep reference profiles, fusion ingredients and personal progress separate. Do not claim the all-205 compendium is complete.
+ 
 ## 12. Phased work plan
 
 1. **Audit and schema:** reconcile current arrays, stable IDs, save fields and existing recipes; finalize a normalized, provenance-aware format without changing the local save schema.
