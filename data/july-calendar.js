@@ -40,10 +40,12 @@ const julyEveningHangouts={
 25:[["Lovers Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]]
 };
 for(const [day,rows] of Object.entries(julyEveningHangouts))julyCalendarData["2011-07-"+String(day).padStart(2,"0")].eveningHangouts=rows;
-julyCalendarData["2011-07-03"].phoneInvitations=[["Jester Arcana","Phone invitation","The published date matrix marks a phone invitation; accepting or declining can affect same-day availability."]];
+julyCalendarData["2011-07-02"].phoneInvitations=[["Sun Arcana","Phone invitation for July 3","The phone invitation is received on July 2; accepting it unlocks the July 3 daytime day-off interaction."]];
 julyCalendarData["2011-07-03"].dayOffInvites=[["Strength and Sun Arcana","Special day-off invitation","The Golden calendar places this invitation on July 3. Eligibility and route-specific bonuses can vary; follow the in-game prompt."]];
 julyCalendarData["2011-07-02"].invitationTriggers=[["Special invitation date discrepancy","Source note","One activity index labels the invite as July 2 Sunday, but July 2, 2011 is Saturday. The Golden calendar and daily walkthrough place the special invitation on Sunday, July 3. Check the in-game prompt around both dates."]];
+julyCalendarData["2011-07-01"].invitationTriggers=[["Optional movie outing","Message trigger","A room-entry message may offer a later optional movie outing; the route-specific outing is indexed separately on July 16."]];
 julyCalendarData["2011-07-15"].invitationTriggers=[["Special day-off invitation","Room-entry trigger","Enter the bedroom and check for the conditional invitation for July 17. The event is not guaranteed for every save."]];
+julyCalendarData["2011-07-15"].phoneInvitations=[["Strength Arcana","Phone invitation for July 17","The call is triggered by entering the bedroom on July 15; accept to attend the conditional July 17 group study."]];
 julyCalendarData["2011-07-17"].dayOffInvites=[["Strength, Priestess and Chariot Arcana","Special day-off invitation","Date-specific invitation; eligibility and availability can vary."]];
 julyCalendarData["2011-07-16"].optionalOutings=[["Magician Arcana","Optional movie outing","A date-specific movie outing appears in the guide's activity index; treat it as a route-specific opportunity."]];
 
@@ -51,7 +53,7 @@ julyCalendarData["2011-07-16"].optionalOutings=[["Magician Arcana","Optional mov
 const julyDailyMeetings={
 "01":[[],["Justice","Devil"],"No standard daytime meetings listed; evening candidates remain conditional."],
 "02":[["Magician","Chariot","Strength","Aeon","Temperance"],["Justice","Jester","Hanged Man","Tower"],"Weekend candidates; matching Persona and rank requirements apply."],
-"03":[["Emperor","Death","Aeon"],["Hierophant","Priestess","Chariot"],"The optional daytime invitation is separately indexed; do not treat it as a guaranteed rank-up."],
+"03":[["Emperor","Death","Aeon"],["Hierophant","Priestess","Chariot"],"The accepted phone invitation from July 2 leads to a separate Sun/Strength day-off interaction; the community matrix phone marker is not treated as a same-day call."],
 "04":[["Magician","Chariot","Priestess","Hanged Man","Sun","Jester"],["Justice","Jester","Strength","Emperor"],"Classroom answer and optional activities are separate from the meeting lists."],
 "05":[["Chariot","Priestess","Hanged Man","Strength","Sun","Jester"],["Justice","Jester","Moon","Magician"],"The guide lists a daytime and evening candidate set; rank and unlock requirements apply."],
 "06":[["Priestess","Emperor","Strength","Moon","Hanged Man","Aeon"],["Hierophant","Devil","Chariot"],"Boxed-lunch activity is separate from the meeting lists."],
@@ -63,7 +65,7 @@ const julyDailyMeetings={
 "12":[["Jester"],["Justice","Tower","Jester","Moon","Magician"],"Study activities and the optional dungeon revisit are separately indexed; exam preparation temporarily blocks some links."],
 "13":[["Priestess","Aeon","Jester"],["Hierophant","Devil","Jester","Chariot"],"A separate study activity is available; rank-up results can depend on prior relationship points and matching Persona."],
 "14":[["Magician","Emperor","Jester"],["Justice","Jester","Devil","Tower"],"A separate study activity is available; classroom and quest events do not consume the listed meeting slots."],
-"15":[["Chariot","Temperance"],["Hierophant","Devil","Sun","Jester","Priestess","Magician"],"A phone invitation for a later study event is separately indexed; a daytime study option does not award relationship points."],
+"15":[["Chariot","Temperance"],["Hierophant","Devil","Sun","Jester","Priestess","Magician"],"A phone invitation for the July 17 Strength-Arcana group study is received after the room-entry trigger; a daytime study option does not award relationship points."],
 "16":[[],["Justice","Tower","Jester","Hanged Man"],"Daytime study opportunities are separately indexed; evening options are listed in the walkthrough."],
 "17":[["Priestess","Emperor","Aeon","Jester","Death"],["Justice","Jester","Priestess","Chariot"],"The conditional group-study/day-off event is separately indexed and requires the earlier invitation."],
 "18":[["Chariot","Priestess","Death","Aeon","Jester"],["Hierophant","Jester","Emperor"],"Public-holiday schedule; daytime and evening candidates are listed separately."],
