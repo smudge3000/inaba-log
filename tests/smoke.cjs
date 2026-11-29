@@ -226,8 +226,9 @@ check('July optional evening hangout dates match the published route index',july
 a.setPath('links.Strength',1);a.setDate('2011-07-17');const july17HiddenCard=a.monthlyCalendarCard('2011-07-17');
 check('July group invitation stays hidden until all associated encounters are confirmed',!july17HiddenCard.includes('Strength, Priestess and Chariot Arcana'));
 for(const arc of ['Strength','Priestess','Chariot']){const link=a.linkDirectory.find(x=>x[0]===arc);if(link)a.confirmIdentityByName(link[1]);}
-const july17Card=
-check('July special day-off invitation section renders after explicit encounter confirmation',
+const july17Card=a.monthlyCalendarCard('2011-07-17');
+check('July special day-off invitation section renders after explicit encounter confirmation',july17Card.includes('Special day-off invitations')&&july17Card.includes('Strength, Priestess and Chariot Arcana'));
+//
 check('July 11 fixed group study is indexed without reopening the story-occupied daytime slot',b.julyCalendarData['2011-07-11'].studyActivities?.length===1&&b.julyCalendarData['2011-07-11'].freeTime.day==='Unavailable'&&b.julyCalendarData['2011-07-11'].dayLinks.length===0);
 check('July 15 phone invitation preserves route-specific rank uncertainty',b.julyCalendarData['2011-07-15'].phoneInvitations?.[0]?.[2].includes('route-specific')&&b.julyCalendarData['2011-07-15'].phoneInvitations?.[0]?.[2].includes('disagree'));
 
