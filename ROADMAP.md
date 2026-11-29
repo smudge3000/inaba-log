@@ -334,7 +334,7 @@ Implementation note: this follow-up adds source-route examples, not guaranteed a
 - [x] Update Plan, Calendar, and Social Links views to distinguish daily walkthrough candidates from weekly schedule estimates.
 - [x] Add Neoseeker and GameFAQs daily walkthrough provenance and document the apparent alignment/data anomaly in the community-maintained calendar matrix.
 - [x] Update live coverage counts, README, AI working handoff, SOURCES, and offline data references.
-- [x] Native GitHub Actions smoke suite: 268/268 checks passed in run 46228284339, job 141238152346, Node v22.23.5.
+- [x] Native GitHub Actions smoke suite: 268/268 checks passed in run 46228319393, job 141238252133, Node v22.23.5.
 - [ ] Continue date-by-date review of rank, job, weather, invitation, dungeon-clear, and fixed-event prerequisites; source lists remain conditional, not guaranteed.
 - [ ] Verify remaining optional hangout and invitation discrepancies in-game where possible.
 - [ ] Real iPhone, desktop browser, offline, and live GitHub Pages visual checks remain outstanding.
