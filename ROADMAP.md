@@ -549,3 +549,11 @@ Current detailed datebook coverage is May 23–September 30, 2011. June/July acc
 - [ ] Continue cumulative audit after each future pair.
 
 The datebook now contains 192 dates from May 23 through November 30. October/November are source-reviewed, not in-game-confirmed. User-facing calendar pages must never be sent to the user for accuracy review. This pair is not merged or published until the user explicitly authorizes that step.
+
+
+### October/November validation result
+
+- [x] JavaScript syntax and structural validation passed.
+- [x] GitHub Actions run 46288422429 passed **350/350 smoke tests** on PR head 9a6552d2c516b86a22a87a0aa90303e5f9ef0909.
+- [x] PR #26 updated with the full October/November scope and remains open/unmerged pending explicit approval.
+- [ ] GitHub Pages deployment verification, only after an authorized merge.
