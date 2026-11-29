@@ -1,0 +1,148 @@
+// INABA LOG — May 23–31, 2011 day/night activity index for Persona 4 Golden.
+// Activity descriptions are original summaries. Availability is conditional where noted; see SOURCES.md.
+const mayCalendarSources = {
+  goldenCalendar: "megaten-golden-calendar",
+  zoelWalkthrough: "zoel-gamefaqs-golden",
+  samuraiMay: "samurai-gamers-may",
+  socialActivities: "tensquare3-social-activities",
+  keyDates: "playstationtrophies-key-dates",
+  boxedLunches: "tensquare3-boxed-lunches"
+};
+const mayCalendarData = {
+  "2011-05-23": {
+    weekday:"Monday", weather:["Rain","Cloudy","Cloudy"], freeTime:{day:"Available",night:"Available"}, fox:"Normal",
+    dayLinks:[
+      ["Yosuke","Junes","Usual Sunday/Monday availability; check rank and current story state."],
+      ["Chie","School roof","Schedule candidate; school availability can vary."],
+      ["Yukiko","School lobby","Schedule candidate; clear the current dungeon if required."],
+      ["Sun club","Drama or Music club","Requires club membership; school-day availability."],
+      ["Eri","Bus stop","Day-care route; requires the job and suitable schedule."],
+      ["Margaret","Velvet Room","Requires Empress link already unlocked."],
+      ["Fox","Tatsuhime Shrine","Can accept/report requests; rain is favourable for Fox availability."]
+    ],
+    nightLinks:[["Nanako","Dojima residence","Justice link; check rank and family schedule."],["Daisuke","Shopping district","Evening hangout listed for this date; optional, not a rank-up guarantee."]],
+    interactions:[
+      ["Quest 18 · Book Exchange","After school","Available","Speak to the reader near the bookstore in South Shopping District. The request asks for a Peach Seed; obtain it from a dungeon chest."],
+      ["Fridge · Ham","Evening at home","Available","Check the fridge. This is a small home interaction, not a cooking event."]
+    ],
+    priorities:["Pick up Quest 18 if you have not already.","If you want the optional Daisuke evening hangout, compare it with Nanako or home time before choosing."]
+  },
+  "2011-05-24": {
+    weekday:"Tuesday", weather:["Cloudy","Clear","Clear"], freeTime:{day:"Available",night:"Available"}, fox:"Bad",
+    dayLinks:[
+      ["Chie","School roof","Schedule candidate."],["Yukiko","School lobby","Schedule candidate."],
+      ["Strength club","Sports club","Requires club membership; Daisuke/Kou route."],
+      ["Sun club","Drama or Music club","Requires club membership."],["Margaret","Velvet Room","Requires Empress link unlocked."],
+      ["Fox","Tatsuhime Shrine","Fox requests may be handled, but the Fox mood is Bad today."]
+    ],
+    nightLinks:[["Dojima","Dojima residence","Hierophant link; check current rank and family availability."],["Sun club members","Shopping district","Night hangout availability is schedule-dependent."]],
+    interactions:[
+      ["Boxed lunch · Sweet & Sour Pork","Evening at home","Conditional","Only if Kanji has been rescued and the cooking event is available. Correct choice: potato starch. Chie and Nagase are listed as liking this lunch."],
+      ["Fusion forecast · Andras","Velvet Room","Conditional","Use Andras as a fusion ingredient to receive the forecast Wind-skill effect. The effect applies to the resulting Persona."]
+    ],
+    priorities:["If Kanji is not rescued, do not plan around the boxed-lunch event; it is not available in the user's current save state."]
+  },
+  "2011-05-25": {
+    weekday:"Wednesday", weather:["Clear","Clear","Clear"], freeTime:{day:"Available",night:"Available"}, fox:"Normal",
+    dayLinks:[
+      ["Yukiko","School lobby","Schedule candidate."],["Strength club","Sports club","Requires club membership."],
+      ["Ai","School lobby","Moon link; requires the school-lobby introduction / prerequisites."],
+      ["Sun club","Drama or Music club","Requires club membership."],["Margaret","Velvet Room","Requires Empress link unlocked."],
+      ["Fox","Tatsuhime Shrine","Fox request activity."],["Adachi","South Shopping District","Rank-dependent; the date/time of his link event can shift."]
+    ],
+    nightLinks:[["Nanako","Dojima residence","Justice link."],["Adachi","South Shopping District","Jester availability is rank-dependent; this date is a listed schedule opportunity."],["Sayoko","Hospital","Devil route begins through the Hospital Janitor job; accept the job first."]],
+    interactions:[
+      ["New night jobs posted","After school · Shopping District bulletin board","Available","Apply for Hospital Janitor (Devil) and Tutor (Tower). The Origami Crane Folder is also listed among the new jobs."],
+      ["Ai day-off invitation","After school / phone","Conditional","A day-off invitation from Ai is listed for this date; it depends on the relevant introduction and whether the invitation is received."],
+      ["Fusion forecast · Aeon","Velvet Room","Conditional","Fuse an Aeon Persona for the Agilao forecast effect."]
+    ],
+    priorities:["Visit the north Shopping District bulletin board and accept any jobs you want to use; the job is the prerequisite for its associated link."]
+  },
+  "2011-05-26": {
+    weekday:"Thursday", weather:["Cloudy","Cloudy","Cloudy"], freeTime:{day:"Available",night:"Available"}, fox:"Good",
+    dayLinks:[
+      ["Yosuke","School 2F","Schedule candidate; school location."],["Chie","School roof","Schedule candidate."],
+      ["Yukiko","School lobby","Schedule candidate."],["Ai","School lobby","Moon link; depends on introduction and rank."],
+      ["Strength club","Sports club","Requires club membership."],["Sun club","Drama or Music club","Requires club membership."],
+      ["Fox","Tatsuhime Shrine","Fox request activity; Good mood reduces SP recovery cost."]
+    ],
+    nightLinks:[["Dojima","Dojima residence","Hierophant link."],["Sayoko","Hospital","Devil link is listed after the second hospital shift; job prerequisite applies."],["Shu","Tutor route","Tower link through the Tutor job; accept/work the job first."]],
+    interactions:[
+      ["Classroom answer","Morning class","Available","Answer: Attendance logs. Raises Expression and gives a relationship boost with Yosuke."],
+      ["Devil / Tower job routes","Evening","Conditional","The new job routes can now produce link encounters. Devil specifically requires working at the hospital more than once; Tower requires the Tutor job."]
+    ],
+    priorities:["Take the classroom answer for the Expression increase and Yosuke relationship points.","If you accepted a night job, this is a good date to check Dojima's permission / evening access."]
+  },
+  "2011-05-27": {
+    weekday:"Friday", weather:["Cloudy","Cloudy","Cloudy"], freeTime:{day:"Available",night:"Available"}, fox:"Normal",
+    dayLinks:[
+      ["Ai","School lobby","Moon link; school schedule."],["Eri","Bus stop","Temperance link; day-care job required."],
+      ["Margaret","Velvet Room","Requires Empress link unlocked."],["Fox","Tatsuhime Shrine","Fox request activity."],
+      ["Adachi","Junes / South Shopping District","Jester date listed; whether the event is daytime or evening depends on rank."]
+    ],
+    nightLinks:[["Nanako","Dojima residence","Justice link."],["Sayoko","Hospital","Requires Hospital Janitor job and sufficient shifts."],["Adachi","South Shopping District","Rank-dependent Jester timing; verify in-game."],["Shu","Tutor route","Requires Tutor job; schedule table lists a night opportunity."]],
+    interactions:[
+      ["Evening hangout · Ayane","Evening","Conditional","An optional Sun-character evening hangout is listed for this date; club route and prior progress can affect it."]
+    ],
+    priorities:["Check Adachi if you are pursuing Jester; the date is specifically listed, but his rank controls the time window."]
+  },
+  "2011-05-28": {
+    weekday:"Saturday", weather:["Rain","Clear","Clear"], freeTime:{day:"Available",night:"Available"}, fox:"Bad",
+    dayLinks:[
+      ["Yosuke","School 2F","Schedule candidate."],["Chie","School roof","Schedule candidate."],
+      ["Yukiko","School lobby","Schedule candidate."],["Eri","Bus stop","Temperance/day-care route."],
+      ["Margaret","Velvet Room","Requires Empress link unlocked."],["Fox","Tatsuhime Shrine","Fox requests; mood is Bad today."],
+      ["Strength club","Sports club","Schedule varies; check whether a call/invitation is pending."]
+    ],
+    nightLinks:[["Dojima","Dojima residence","Hierophant link."],["Shu","Tutor route","Requires Tutor job."],["Ai","School / shopping district","Moon availability varies by rank and source schedule."]],
+    interactions:[
+      ["Fusion forecast · King Frost","Velvet Room","Conditional","Fuse King Frost to receive Growth 1."],
+      ["Daisuke phone call","Evening at home","Conditional","A call may invite you to spend the next day with the Strength club. Accept if offered and you want the May 29 event / Witch Detective book. The call is not guaranteed; it may not occur at higher Strength ranks."]
+    ],
+    priorities:["If Daisuke calls, accept the invitation if you want the optional May 29 event and book opportunity."]
+  },
+  "2011-05-29": {
+    weekday:"Sunday", weather:["Cloudy","Cloudy","Cloudy"], freeTime:{day:"Available",night:"Available"}, fox:"Normal",
+    dayLinks:[
+      ["Yosuke","Junes","Schedule candidate."],["Margaret","Velvet Room","Requires Empress link unlocked."],
+      ["Fox","Tatsuhime Shrine","Fox request activity."],["Strength club","Telephone / invitation","Only if the May 28 invitation was received and accepted."]
+    ],
+    nightLinks:[["Dojima","Dojima residence","Hierophant link."],["Yukiko","Shopping District","Optional evening hangout is listed for this date; schedule and current link state may affect it."]],
+    interactions:[
+      ["Strength club day-off event","Daytime","Conditional","If you accepted the invitation, attend the event. Dialogue choices affect Strength / Chie relationship points; the Witch Detective book can be obtained through the correct event outcome."],
+      ["Special Chariot / Strength invitation","Daytime","Conditional","The Golden calendar lists a special invite for Chariot and Strength, conditional on Kanji having been rescued. This is separate from an ordinary weekly hangout."],
+      ["TV Shopping","At home / Sunday","Available","Order the weekly TV-shopping items if desired; the offer is time-limited to the Sunday broadcast."]
+    ],
+    priorities:["If Kanji is still not rescued, the special Chariot/Strength invite is unavailable.","If the Daisuke call was accepted, prioritize the event if you want the missable Witch Detective book."]
+  },
+  "2011-05-30": {
+    weekday:"Monday", weather:["Cloudy","Cloudy","Cloudy"], freeTime:{day:"Available",night:"Available"}, fox:"Good",
+    dayLinks:[
+      ["Yosuke","School 2F","Magician link; a rank-up is listed as possible on this date."],
+      ["Chie","School roof","Schedule candidate."],["Yukiko","School lobby","Schedule candidate."],
+      ["Eri","Bus stop","Temperance/day-care route."],["Margaret","Velvet Room","Requires Empress link unlocked."],
+      ["Fox","Tatsuhime Shrine","Fox request activity; Good mood reduces SP recovery cost."],
+      ["Adachi","South Shopping District","Jester fixed-date opportunity; rank determines the time window."]
+    ],
+    nightLinks:[["Nanako","Dojima residence","Justice link."],["Adachi","South Shopping District","Rank-dependent Jester event; confirm the correct time for your current rank."]],
+    interactions:[
+      ["School lesson","Morning class","Available","Knowledge increases; no special answer choice is indexed for this lesson."],
+      ["Fridge · expired milk","Evening at home","Available","Eating it raises Courage and consumes the evening, so it replaces other night activities."]
+    ],
+    priorities:["Choose between the expired milk's Courage increase and an evening Social Link / job; eating it uses the evening."]
+  },
+  "2011-05-31": {
+    weekday:"Tuesday", weather:["Cloudy","Cloudy","Cloudy"], freeTime:{day:"Available",night:"Available"}, fox:"Normal",
+    dayLinks:[
+      ["Chie","School roof","Schedule candidate."],["Yukiko","School lobby","Schedule candidate."],
+      ["Strength club","Sports club","Requires club membership."],["Sun club","Drama or Music club","Requires club membership."],
+      ["Margaret","Velvet Room","Requires Empress link unlocked."],["Fox","Tatsuhime Shrine","Fox request activity."]
+    ],
+    nightLinks:[["Dojima","Dojima residence","Hierophant link."],["Shu","Tutor route","Requires Tutor job."],["Ai","School / shopping district","Evening hangout listed for this date; depends on link state."]],
+    interactions:[
+      ["Boxed lunch · Yakiniku Bento","Evening at home","Conditional","Only if Kanji has been rescued and the cooking event is available. Correct choice: use soy sauce. Chie and Nagase are listed as liking this lunch."],
+      ["Fusion forecast · Shiisaa","Velvet Room","Conditional","Use Shiisaa as a fusion ingredient for the forecast stat / bonus-EXP effect."]
+    ],
+    priorities:["If Kanji is not rescued, the Yakiniku cooking event is unavailable in the current save state."]
+  }
+};
