@@ -17,7 +17,7 @@ const document={querySelector(k){if(!nodes.has(k))nodes.set(k,node());return nod
 const memory=new Map([['inaba-log-v01',JSON.stringify({date:'2011-05-26',level:25,roster:[{name:'Test Persona',level:15,favorite:true}],quest:{6:'Completed',18:'Accepted'},slots:{'2011-05-26':{Afternoon:{task:'Test',done:true}}}})]]);
 const localStorage={getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v)};
 const window={scrollTo(){}};
-const run=new Function('document','localStorage','window',data+'\n'+lateCalendar+'\n'+expansion+'\n'+strategist+'\n'+coverage+'\n'+script+`
+const run=new Function('document','localStorage','window',data+'\n'+personaIndex+'\n'+lateCalendar+'\n'+expansion+'\n'+strategist+'\n'+coverage+'\n'+script+`
 return {get state(){return state},go,render,shiftDay,answerPage,calendar,todayAnswers,questPage,answerRows,weatherFor,sections,schoolAnswers,quests,dailyWeather,julyFacts,extraSchedule,books,spoilerFar,deadlineRows,coverageAudit,dateCoverageGaps,timelineNotes,timelineSlot,rankChoices,rankChoiceCard,linkDirectory,thirdShadows,slotStatus,linkStatus,dungeonAvailable,strategistBrief,strategistCoverage,strategistFillPlan,strategistPrep,setPath,save,setDate(d){state.date=d;render()},setQuery(v){answerQuery=v;render()},setMode(v){answerMode=v;render()},setFuture(v){answerFuture=v;render()},setTab(t){questTab=t;render()},setPersonaIndexReveal(v){personaIndexReveal=v;render()}}`);
 const a=run(document,localStorage,window),output=()=>document.querySelector('#main').innerHTML;
 const tab=(id,action='homeTab')=>handlers.click({target:{closest(sel){return sel==='button'?{dataset:{act:action,tab:id}}:null}}});
