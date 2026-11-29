@@ -100,4 +100,4 @@ Current detailed coverage: May 23–September 30, 2011. Next pair: October + Nov
 - Every future two-month pair must trigger a full cumulative audit from May 23 through the newest month.
 - The user also wants every repository update explained in plain language: what changed, why it matters, what they will notice, and what remains uncertain.
 - Next pair: December + January, pending explicit user authorization.
-- Current code update is in PR #26 and is not merged or published. Check its current status before reporting anything as live.
+- Current code update is in PR #26 and is not merged or published. App version is v0.7.7; all 350 smoke tests pass on the current PR head. Check deployment status after an authorized merge before reporting anything as live.
