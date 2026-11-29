@@ -556,7 +556,7 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 
 ### Next calendar expansion sequence
 
-- Next pair: August + September, only after June/July are accepted as accurate by the user.
+- Next pair: August + September. The user accepted June/July on 2026-11-29 and explicitly authorized August/September research.
 - Later pairs: October + November, December + January, then February + March.
 - Research, implement, test, and accept each pair before beginning the next. Do not start August/September early, and do not infer authorization to expand from this plan alone.
 
@@ -692,7 +692,7 @@ June/July source reconciliation is complete to the extent possible from public s
 4. Save-dependent date-specific rank/job/route/dungeon prerequisites.
 5. In-game confirmation, unavailable until the user reaches those dates.
 
-Do not begin August + September until the user explicitly accepts June/July with these documented limitations.
+The user accepted June/July with these documented limitations on 2026-11-29 and authorized August/September.
 
 ### Current PR state
 
@@ -724,4 +724,39 @@ The Megami Tensei Wiki Golden calendar is supporting evidence for weather, fixed
 - May 30's Jester-Arcana timing remains rank-dependent.
 - No May schedule item is in-game-confirmed by this review.
 
-The Sources screen links directly to the two preferred walkthroughs. App version is v0.7.5 and the service-worker cache is inaba-web-v075-may-guide-source-labels-1. The current feature branch remains research/june-july-prerequisite-audit; PR #25 must remain open. Do not merge or deploy without explicit user authorization. June/July acceptance remains a user decision; do not begin August/September until the user explicitly accepts the pair and authorizes continuing.
+The Sources screen links directly to the two preferred walkthroughs. App version is v0.7.5 and the service-worker cache is inaba-web-v075-may-guide-source-labels-1. The current feature branch remains research/june-july-prerequisite-audit; PR #25 must remain open. Do not merge or deploy without explicit user authorization. June/July acceptance was provided on 2026-11-29. August/September work was authorized; see the latest handoff section for its completion and remaining acceptance gate.
+
+
+## 2026-11-29 — August/September research, implementation and publication authorization
+
+The user explicitly accepted June/July with their documented source-review limitations and authorized the August/September pair. Both months have now been source-reviewed and added to the datebook.
+
+### August/September data and UI
+
+- New file: `data/august-september-calendar.js`.
+- August: 31 date records. September: 30 date records.
+- Each record includes three-period weather, day/night Neoseeker candidate lists using generic Arcana labels, free-time slot status from the existing calendar matrix, fixed-event summaries, conditional notes, source labels and verification notes.
+- Neoseeker is the default route-oriented candidate source. Zoel is a separate chronological second opinion, not a parallel exhaustive roster. The Golden calendar is supporting evidence for weather, fixed events and its distinct guidebook-derived availability matrix.
+- Preserve the August 15–19 summer-school/work branch; August 23–29 homework branch and conflicting evening availability; August 21 festival-book route disagreement; August 25 scooter appearance caveat; September 8–10 school trip; September 14–15 investigation restrictions; September 17+ conditional dungeon-clear slots; September 25 route-dependent invitation; September 26 before/after-clear fridge/cooking conditions; and September weather differences.
+- No candidate is guaranteed to appear or rank up. In-game observation takes precedence. No future encounter or identity is presumed.
+- Calendar overview, selected-date daybook, source links, coverage audit and service-worker cache now include August/September.
+- App version is v0.7.6; service-worker cache is `inaba-web-v076-august-september-daybooks-1`.
+- The new records use generic Arcana labels and neutral descriptions. Preserve the seven-day future-detail boundary independently of identity confirmation.
+
+### User's current authorization
+
+The user has now requested a full double-check of May–September and a live-site update so they can inspect it. This is explicit authorization to finish the project-wide audit, merge the current calendar PR, and verify the GitHub Pages deployment once the full test suite and spoiler review pass. It is not standing authorization for future PRs or future calendar pairs.
+
+### Remaining requirements
+
+1. Run the complete smoke suite and inspect failures; do not claim success until CI passes on the final PR head.
+2. Audit all May–September date records, source labels, fixed events, candidate duplication, weather, homework/job/dungeon conditions, identity masking and seven-day future gating.
+3. Check that the May–September datebook UI does not leak identities or future details in overview, selected-date, Plan, search, or tooltips.
+4. Update README.md, ROADMAP.md, SOURCES.md and this file with final validation and publication state.
+5. Update PR #25's title and description for the expanded scope. Do not create a new deployment preview.
+6. After the user-authorized merge, verify the main merge commit, main-branch smoke suite, and successful GitHub Pages deploy workflow before claiming the live site is updated.
+7. Do not claim real-device visual inspection unless it is actually performed.
+8. After every GitHub update, provide a fresh complete continuation prompt automatically.
+9. Next pair is October + November, but only after the user accepts August/September and explicitly authorizes moving on.
+
+Latest confirmed in-game date remains May 23, 2011. Source review of later months does not confirm any future in-game encounter, rank, event or story progress.
