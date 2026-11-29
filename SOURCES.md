@@ -354,3 +354,62 @@ The daybook stores the Golden calendar's three-period weather as supporting evid
 - Added the new data file to the service-worker cache and updated the content-coverage audit.
 - Candidate arrays remain Neoseeker route examples; Zoel's event notes and the Golden calendar matrix are kept separate. No universal NPC schedule, appearance or rank-up is promised.
 - This is source review, not in-game confirmation. The latest confirmed playthrough date remains May 23, 2011.
+
+
+## October + November 2011 research (2026-11-29)
+
+### Source roles
+
+- **Neoseeker October:** https://www.neoseeker.com/p4golden/October
+- **Neoseeker November:** https://www.neoseeker.com/p4golden/November
+  - Default route-oriented daily walkthrough. Its daytime and nighttime Arcana candidate lists are preserved as their own source-specific lists. A listed candidate is not a guaranteed appearance.
+- **Zoel / GameFAQs chronological guide:** https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387
+  - Second opinion for chronology, fixed events, route prerequisites, weather notes and conditional invitations. It is not treated as a matching exhaustive daily candidate roster.
+- **Golden calendar matrix:** https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden
+  - Supporting three-period weather, fixed-event and guidebook-derived availability matrix. It explicitly warns that calendar dates/availability can contain discrepancies. Its availability grid is not merged with Neoseeker's daily candidates.
+- **RPG Site quest reference:** https://www.rpgsite.net/feature/9890-persona-4-golden-quests-guide-complete-quest-walkthroughs-and-rewards
+- **GameFAQs Activities guide:** https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/activities
+- **GameRiv quest cross-check:** https://gameriv.com/persona-4-golden-all-side-quests/
+- **Quest 56–58 cross-check:** https://www.hxchector.com/persona-4-golden-walkthrough/quests/
+- **Assault Signal item reference:** https://persona.mtwildwood.net/p4g/items/assault-signal/
+- **Key-date cross-check:** https://persona4revival.evergamer.com/persona-4-calendar
+- **Missables caveat source:** https://arcanafuse.com/p4-golden/guides/missables/
+
+### October findings
+
+- October has 31 date records with three-period weather, Neoseeker day/night Arcana candidates, separate free-time status from the existing late-calendar schedule, fixed-event notes, source provenance and conditional/missable reminders.
+- October 5 is the current rescue deadline.
+- October 14–20 is the midterm period; October 24 is results day. Score-dependent rewards differ between route notes, so no lower-bracket cash amount is hard-coded.
+- October 21's new route has Knowledge 5 and Courage 5 requirements. The date alone does not unlock it.
+- October 27–30 includes festival preparation and fixed festival days; October 31 has a conditional holiday event and a Justice Arcana final progression checkpoint reported by independent key-date sources.
+- Conditional invitation, study, scooter and optional activities are not represented as guaranteed appointments.
+- Weather is stored as the Golden calendar's morning/afternoon/evening triplet. Zoel's two-period weather remains separate. Material differences are noted on October 1, 8, 10, 15, 19, 20, 22–25 and other dates where granularity changes the reading.
+
+### November findings
+
+- November has 30 date records with the same source-separated candidate, weather, free-time and conditional-event structure.
+- November 1 is the strongest supported earliest estimate for Quest 54 (Zoel, Golden calendar and RPG Site); Neoseeker lists November 3, while GameFAQs Activities labels November 6 with a question mark. The quest tracker uses November 1 and retains the disagreement.
+- November 6 begins the next rescue window; November 20 is the deadline.
+- November 16 is the final safe day for the documented November 17 cutoff group: Quests 30, 35, 36, 43 and 52. Quest 53 is not directly listed in the quest guides as having its own separate cutoff, although one missables guide speculates it may be affected. The tracker does not assign Quest 53 a false November 16 expiry; Quest 52 must still be completed by November 16 to unlock it.
+- November 22–27 optional daytime visit opportunities are separate from regular Social Link candidates. A special invitation trigger on November 22 requires the actual room-entry prompt; the November 23 follow-up is conditional on accepting it.
+- November 28–30 is the final-exam period.
+
+### Quest-date and prerequisite corrections from the cumulative audit
+
+- **Quest 46:** remains September 28. Neoseeker's October 12 page repeats it in a quest list, but GameFAQs Activities and RPG Site both date it to September 28. Do not duplicate it on October 12.
+- **Quests 48–50:** RPG Site and GameFAQs Activities date them to October 8; the Golden matrix groups them with October 12. The quest tracker uses October 8 and the datebook preserves the matrix disagreement.
+- **Quests 51–52:** RPG Site and GameFAQs Activities date them to October 9; Neoseeker and the Golden matrix place related updates on October 13. The tracker uses October 9 while the datebook retains the alternate report. Quest 52's final safe completion date is November 16.
+- **Quest 53:** RPG Site, GameFAQs Activities and the Golden calendar list October 31; Neoseeker lists November 7. October 31 is recorded as the earliest supported date. Quest 52 is the prerequisite; an additional Quest 43 gate was removed. A separate expiry was removed because the direct quest references do not document one.
+- **Quest 54:** tracker date corrected from November 7 to November 1. Neoseeker lists November 3 and GameFAQs Activities lists an uncertain November 6? date, both retained in notes.
+- **Quest 55:** Quest 47 is used as the stronger prerequisite cross-check (RPG Site, GameFAQs Activities and GameRiv); Zoel and one older quest guide list Quest 42. The tracker uses Quest 47 and records the conflict.
+- **Quest 56:** Quest 2 is used (Zoel, GameFAQs Activities, GameRiv and the Golden quest reference); RPG Site lists Quest 1. The tracker records the difference.
+- **Quest 57:** reward corrected to **3 Assault Signal**, supported by GameFAQs Activities, the item reference and multiple quest references. RPG Site and GameRiv list Fire Signal; this conflict is documented rather than silently ignored.
+- **Quest 58:** Quest 33 is used (RPG Site, GameFAQs Activities, GameRiv and the Golden quest reference); Zoel lists Quest 19. The tracker records the difference.
+- The quest detail screen now displays source notes when a quest record contains a documented discrepancy.
+
+### Accuracy and spoiler policy
+
+- October/November source review is not in-game confirmation.
+- Candidate sets remain Arcana-only in the new month data and are not guaranteed.
+- The user must not be asked to inspect the datebook for accuracy because doing so risks spoilers.
+- After every pair, re-audit every indexed month from May 23 through the end of the new pair, correcting older entries where the evidence supports a real correction.
