@@ -459,6 +459,12 @@ spoilerAuditApp.state.seen={};
 spoilerAuditApp.state.rescued=false;
 spoilerAuditApp.state.done={...(spoilerAuditApp.state.done||{}),spoilerEncounter1Reached:false,spoilerEncounter2Reached:false,spoilerOptionalEncounterReached:false,spoilerThirdDungeonReached:false,bathhouseFloorReached:0};
 spoilerAuditApp.render();
+const unconfirmedMaskProbe=spoilerAuditApp.spoilerIdentityCatalog().find(entry=>!spoilerAuditApp.identityIsConfirmed(entry)&&entry.name.length>=3);
+if(unconfirmedMaskProbe){
+ const probeName=unconfirmedMaskProbe.name.toUpperCase();
+ const maskedProbe=spoilerAuditApp.spoilerSafeHtml('<button aria-label="Open '+probeName+'" title="'+probeName+'" placeholder="'+probeName+'">'+probeName+'</button><a href="https://example.test/'+encodeURIComponent(probeName)+'">Reference</a>');
+ check('Spoiler masking is case-insensitive across text and accessible attributes',!hasIdentity(visibleSurface(maskedProbe),unconfirmedMaskProbe.name));
+}else check('Unconfirmed identity masking fixture exists',false);
 const unacceptedQuestRecords=spoilerAuditApp.quests.filter(q=>spoilerAuditApp.questStatus(q[0])==='Not started');
 const unacceptedQuestHtml=spoilerAuditApp.questPage();
 check('Quest journal omits all unaccepted quest titles, locations, objectives and rewards',unacceptedQuestRecords.every(q=>![q[1],q[3],q[4],q[5]].some(value=>value&&unacceptedQuestHtml.includes(value))));
