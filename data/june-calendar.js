@@ -41,7 +41,8 @@ const juneEveningHangouts={
 15:[["Chariot Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]]
 };
 for(const [day,rows] of Object.entries(juneEveningHangouts))juneCalendarData["2011-06-"+String(day).padStart(2,"0")].eveningHangouts=rows;
-juneCalendarData["2011-06-12"].phoneInvitations=[["Priestess Arcana","Phone invitation","Conditional call; accepting or declining can change same-day availability."]];
+juneCalendarData["2011-06-11"].phoneInvitations=[["Priestess Arcana","Phone invitation for June 12","The call is received at home on June 11; accept to unlock the conditional June 12 hangout."]];
+juneCalendarData["2011-06-12"].optionalOutings=[["Priestess Arcana","Conditional invitation hangout","Available if the June 11 phone invitation was accepted; this is separate from the regular meeting list."]];
 
 
 const juneDailyMeetings={
@@ -57,7 +58,7 @@ const juneDailyMeetings={
 "10":[["Jester"],["Justice","Devil","Sun","Jester","Priestess","Magician"],"The daytime and evening lists are separate; rank and job conditions apply."],
 "11":[["Magician","Chariot","Emperor","Strength","Temperance","Aeon","Jester"],["Justice","Jester"],"The daily guide lists several daytime candidates and two evening candidates; a separate phone invitation is recorded on the following date."],
 "12":[["Aeon","Death"],["Hierophant","Priestess","Chariot"],"A date-specific invitation and boxed-lunch activity are separately indexed."],
-"13":[["Magician","Priestess","Chariot","Sun","Temperance"],["Hierophant","Strength","Emperor"],"A daytime lunch invitation is a separate no-slot interaction."],
+"13":[["Magician","Priestess","Chariot","Sun","Temperance"],["Hierophant","Strength","Emperor"],"A room-entry story trigger for the following day is separate from the Social Link meeting list. No separate lunch invitation is verified for this date."],
 "14":[["Sun"],[],"Evening is occupied by a fixed event."],
 "15":[[],["Justice","Jester","Chariot"],"Daytime is occupied by a fixed event."],
 "16":[[],["Hierophant","Devil","Tower","Emperor"],"Daytime is occupied by a fixed school event."],
