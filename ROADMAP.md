@@ -44,7 +44,7 @@ Research audit findings now represented on the feature branch:
 - **Main smoke:** run 46297433734 passed 386/386 on the current main commit.
 - **GitHub Pages:** deployment run 46297433487 completed successfully on the current main commit.
 - **Hosting:** GitHub Pages only. No Netlify workflows, previews or deployments.
-- **Audit branch:** `research/persona-acquisition-prerequisite-audit`, proposing v0.8.0 and cache `inaba-web-v080-persona-acquisition-audit-1`. PR #31 is open; The code/test revision passed 398/398 in PR-head smoke run 46301310656; subsequent commits only synchronize documentation. It is not merged or live; no deployment has been made from the PR.
+- **Audit branch:** `research/persona-acquisition-prerequisite-audit`, proposing v0.8.0 and cache `inaba-web-v080-persona-acquisition-audit-1`. PR #31 is open; The final code/test revision passed 398/398 in PR-head smoke run 46301526467 on 404f2a2f2d93b07433f25b5befd389fec09cef92; subsequent commits only synchronize documentation. It is not merged or live; no deployment has been made from the PR.
 - **Save safety:** no local-storage key, save schema, top-level save field, stable ID, JSON backup format or personal progress data is changed by this audit.
 - **Spoilers:** latest confirmed in-game date remains May 23, 2011. Never infer later progress or reveal an identity without explicit encounter confirmation. The seven-day future-detail boundary remains separate from encounter confirmation. Public source files are not encrypted.
 - **QA:** the automated suite uses a mocked DOM. A passing smoke suite does not establish real-browser visual inspection; do not claim independent mobile, desktop or offline visual QA.
