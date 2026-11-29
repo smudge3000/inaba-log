@@ -43,3 +43,8 @@ The app masks unconfirmed character and story-related identities across rendered
 - Regression suite: run node tests/smoke.cjs from the repository root. GitHub Actions also runs it on pull requests and feature-branch pushes.
 
 Changes should be made on feature branches and submitted as pull requests targeting main. Preserve the existing local save key and JSON backup format. After every GitHub update, the assistant must provide a fresh, copy-ready continuation prompt for the next chat; this requirement is recorded in AI_WORKING_README.md.
+
+
+## Latest repository update (2026-11-29)
+
+PR [#23](https://github.com/smudge3000/p0gger0n1/pull/23) is merged into `main` as `6b7aa9d69434ca977772c51722186cea9237d71f`. The documentation now records the latest confirmed playthrough checkpoint (May 23, 2011), mobile-only user testing so far, and the accuracy-first workflow. This was a documentation-only update: the app remains v0.7.3, and its calendar data and service-worker cache were not changed. The PR-head automated smoke suite passed 276/276. June/July remain source-reviewed, not in-game-confirmed, and still require user acceptance before further calendar expansion.
