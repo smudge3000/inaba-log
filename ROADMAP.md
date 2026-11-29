@@ -44,7 +44,7 @@ Research audit findings now represented on the feature branch:
 - **Main smoke:** run 46297433734 passed 386/386 on the current main commit.
 - **GitHub Pages:** deployment run 46297433487 completed successfully on the current main commit.
 - **Hosting:** GitHub Pages only. No Netlify workflows, previews or deployments.
-- **Audit branch:** `research/persona-acquisition-prerequisite-audit`, proposing v0.8.0 and a cache-key update. It is not merged or live. PR creation and CI verification are still pending.
+- **Audit branch:** `research/persona-acquisition-prerequisite-audit`, proposing v0.8.0 and a cache-key update. PR #31 is open; it is not merged or live. Final GitHub Actions verification is pending.
 - **Save safety:** no local-storage key, save schema, top-level save field, stable ID, JSON backup format or personal progress data is changed by this audit.
 - **Spoilers:** latest confirmed in-game date remains May 23, 2011. Never infer later progress or reveal an identity without explicit encounter confirmation. The seven-day future-detail boundary remains separate from encounter confirmation. Public source files are not encrypted.
 - **QA:** the automated suite uses a mocked DOM. A passing smoke suite does not establish real-browser visual inspection; do not claim independent mobile, desktop or offline visual QA.
