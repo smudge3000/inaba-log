@@ -376,7 +376,7 @@ PR #22 is now merged. The next work is remaining June/July in-game and device ve
 3. **In-game confirmation:** confirm June/July dates and conditions in-game where possible. Source cross-checking is not in-game verification; do not label the pair fully confirmed until the user accepts the result.
 4. **User-side and offline QA:** inspect on a real iPhone and desktop browser; test mobile layout, selected-date navigation, the seven-day spoiler boundary, Plan/Social Links, offline behavior, service-worker refresh, save persistence, and JSON backup/restore.
 5. **Next calendar pair:** August + September is next, but it is blocked until June/July are source-reviewed, checked in-game where possible, and accepted by the user as accurate. Then proceed in pairs: October + November, December + January, February + March. Verify and accept each pair before starting the next.
-6. **Persona database research:** reconcile the stale nine-versus-20 baseline note in PERSONA_RESEARCH_SPEC.md; verify the canonical 205-Persona index; complete the level 22–30 profile slice, required lower-level ingredients, natural skills, inheritance, normal recipes, and fixed special recipes. Do not start Triangle Spread.
+6. **Persona database research:** continue the 90-record base-level 1–40 first pass. Complete skill definitions/mechanics, inheritance categories and restrictions, acquisition/story/level/Social Link gates, independent field checks, and every valid normal/special recipe producing an in-range result. Do not start Triangle Spread.
 7. **Other reference gaps:** use ROADMAP.md and app/coverage.js as the current checklist for weather, answers, Social Link exceptions, drops, equipment, materials, and other daily-life systems.
 
 Do not silently reorder or expand this queue. The paired calendar sequence is planned, but the August/September work must not start before the June/July confirmation gate. Ask before beginning a materially different workstream.
@@ -915,7 +915,7 @@ This addendum supersedes older forward-looking Persona ranges, research prioriti
 - Keep general reference data separate from the user's personal roster, inventory, level, Social Link ranks and progress. Never infer current eligibility from the May 23 checkpoint or expected route.
 - Do not guess missing values. Preserve source disagreements and mark unknown/unverified fields explicitly. Use P4G-specific sources and independent cross-checks; record source roles and access dates in `SOURCES.md`. Do not copy guide prose or artwork.
 - Maintain strict spoiler protection across search, autocomplete, visible text, accessible labels, tooltips, previews, links and recommendations. Do not expose unconfirmed identities or story associations. The seven-day calendar boundary remains independent.
-- The current `data/persona-index.js` contains 20 starter entries in the older 22–30 band. This is partial data only. Do not describe the 1–40 index, or all 205 Personas, as complete.
+- The current `data/persona-index.js` contains 90 base-level 1–40 records. This is a structured first pass only. Do not describe the 1–40 milestone, or all 205 Personas, as complete.
 - Work in subphases: canonical roster/count; complete profiles and skills/affinities/inheritance; acquisition/spoiler metadata; full in-range-result fusion matrix; UI integration and regression tests. The overall 1–40 milestone is not complete until all are done.
 
 ### Current repository and release state
@@ -983,7 +983,7 @@ This earlier handoff predates PR #28 and is retained as history. For the current
 
 1. Check the live PR #28 head and its native Node smoke workflow. Review the full diff for syntax, spoiler leakage, save compatibility, source wording and cache/version consistency. Fix failures and recheck the final PR head.
 2. Keep PR #28 open until the user explicitly authorizes a merge. After an authorized merge, verify the main-branch smoke suite and GitHub Pages build/deployment before saying v0.7.8 is live.
-3. Once the Quick Reference update is complete, begin the canonical Persona 4 Golden base-level **1–40 inclusive** research milestone. Read `PERSONA_RESEARCH_SPEC.md` in full again before Persona work. Start with independent roster/count verification; do not assume the existing 20-entry 22–30 slice is complete.
+3. Once the Quick Reference update is complete, begin the canonical Persona 4 Golden base-level **1–40 inclusive** research milestone. Read `PERSONA_RESEARCH_SPEC.md` in full again before Persona work. Start by auditing the 90-record first pass and its field provenance; do not assume the remaining profile, availability, inheritance or fusion requirements are complete.
 4. Do not begin fishing/bug-catching tracker work until Persona 1–40 is fully researched, validated, integrated and documented. Do not begin December + January calendar research without explicit authorization.
 5. Latest confirmed in-game checkpoint remains **May 23, 2011**. Never infer later progress or expose unconfirmed identities.
 
