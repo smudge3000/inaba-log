@@ -12,7 +12,7 @@ This section supersedes older handoff snapshots and historical PR notes below. A
 - PR #28 was squash-merged as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`.
 - Published app: v0.7.9; service-worker cache: `inaba-web-v079-persona-1-40-complete-1`.
 - GitHub Pages deployment run `46297433487` succeeded. Main smoke run `46297433734` succeeded (386/386).
-- Current research branch: `feat/persona-acquisition-prerequisite-audit`; PR #32 is open, head `a76f5bbb7b10d851620ccb889fb2e485c1f1ae34`; proposed app version v0.8.0 and cache `inaba-web-v080-persona-acquisition-prerequisite-audit-1`. Latest branch smoke run 46301588640 passed 393/393. This branch is not merged or live. Never merge without explicit user authorization.
+- Current research branch: `feat/persona-acquisition-prerequisite-audit`; PR #32 is open; proposed app version v0.8.0 and cache `inaba-web-v080-persona-acquisition-prerequisite-audit-1`. Latest implementation-head smoke run 46301760729 passed 393/393. This branch is not merged or live. Never merge without explicit user authorization.
 - The 90-profile Persona 1–40 dataset is integrated, but its acquisition/prerequisite acceptance audit remains open. Current findings: 74 Shuffle Time pools cross-checked, one acquisition-source disagreement, 15 no-pool profiles classified as one starting route, 12 normal-fusion-only routes and two fixed-special-only routes. The two special recipes require separate spread-unlock conditions; sources disagree on the exact unlock date.
 - Every profile now receives explicit review status for Social Link, story/route and additional unlock prerequisites. A null requirement or empty array is not proof of absence.
 - Nine inheritance profiles remain provisional; four profile-level disagreements, one skill-name terminology disagreement and one fusion recipe-count disagreement remain explicit. Do not guess or suppress them.
@@ -1030,7 +1030,7 @@ This earlier handoff predates PR #28 and is retained as history. For the current
 ### Branch and release state
 - Branch: `feat/persona-acquisition-prerequisite-audit`.
 - Base: latest `main` commit `3739880e9645c2cbcaec81e757d013f4bbcf3143`.
-- PR #28 remains merged; this work is a separate feature branch and is not live.
+- PR #28 remains merged; PR #32 is open on this feature branch and is not live.
 - Proposed app version: v0.8.0. Proposed service-worker cache: `inaba-web-v080-persona-acquisition-prerequisite-audit-1`.
 - Changed implementation areas: `data/persona-index.js`, `data/persona-fusion.js`, `index.html`, `sw.js`, and `tests/smoke.cjs`. Documentation updates: `README.md`, `ROADMAP.md`, `SOURCES.md`, `PERSONA_RESEARCH_SPEC.md`, and this file.
 - Do not merge until the user explicitly authorizes it. After approval, verify PR checks, merge status, main smoke tests and GitHub Pages deployment before calling it live.
