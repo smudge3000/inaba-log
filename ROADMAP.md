@@ -606,7 +606,7 @@ The datebook now contains 192 dates from May 23 through November 30. October/Nov
 - [x] Update the app label to v0.7.8 and service-worker cache to `inaba-web-v078-daily-life-quick-reference-1`.
 - [x] Add P4G-specific source provenance for free actions, garden activity, weather guidance and time-consuming activities in SOURCES.md.
 - [x] Update README.md and AI_WORKING_README.md in this same PR.
-- [ ] Confirm the final PR-head native Node smoke suite passes; record the exact run and count before merge.
+- [x] Feature code/test head `658af112284cde7cb55885cb818e3e5459c4633a` passed **365/365** native Node smoke checks (run `46292262405`). Subsequent commits in this PR are documentation-only; verify the latest PR-head check before merge.
 - [ ] Review the final diff for spoiler leakage, accidental save changes and cache/version consistency.
 - [ ] Leave PR #28 open until the user explicitly authorizes merging. After an authorized merge, verify the main smoke run and GitHub Pages deployment before calling it live.
 
