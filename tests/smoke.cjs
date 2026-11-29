@@ -530,25 +530,20 @@ if(disputedPoolProfile){
 }else check('Disputed Shuffle Time candidate fixture exists',false);
 
 
-let provenanceMaskCase=null;
+const provenanceMaskProfile=spoilerAuditApp.personaIndexData.find(p=>p.provenance?.unlockConditions&&Array.isArray(p.provenance.unlockConditions.sourceIds));
 const provenanceCatalog=spoilerAuditApp.spoilerIdentityCatalog();
 const confirmedNames=spoilerAuditApp.state.reveal?.confirmedIdentities||[];
-for(const profile of spoilerAuditApp.personaIndexData){
- for(const record of Object.values(profile.provenance||{})){
-  for(const sourceId of record.sourceIds||[]){
-   const entry=provenanceCatalog.find(x=>x.name.length>=3&&x.name.toLowerCase()!==profile.name.toLowerCase()&&!confirmedNames.includes(x.name)&&hasIdentity(sourceId.toLowerCase().replace(/[_-]+/g,' '),x.name.toLowerCase()));
-   if(entry){provenanceMaskCase={profile,sourceId,entry};break;}
-  }
-  if(provenanceMaskCase)break;
- }
- if(provenanceMaskCase)break;
-}
-if(provenanceMaskCase){
- spoilerAuditApp.confirmIdentityByName(provenanceMaskCase.profile.name);
+const unconfirmedSourceIdentity=provenanceCatalog.find(x=>x.name.length>=3&&!confirmedNames.includes(x.name)&&x.name.toLowerCase()!==provenanceMaskProfile?.name.toLowerCase());
+if(provenanceMaskProfile&&unconfirmedSourceIdentity){
+ const originalSourceIds=[...(provenanceMaskProfile.provenance.unlockConditions.sourceIds||[])];
+ const syntheticSourceId='synthetic provenance '+unconfirmedSourceIdentity.name+' source';
+ provenanceMaskProfile.provenance.unlockConditions.sourceIds=[...originalSourceIds,syntheticSourceId];
+ spoilerAuditApp.confirmIdentityByName(provenanceMaskProfile.name);
  spoilerAuditApp.go('Personas');tab('Index','personaTab');
- handlers.click({target:{closest(){return {dataset:{act:'personaIndexSelect',id:provenanceMaskCase.profile.id}}}}});
+ handlers.click({target:{closest(){return {dataset:{act:'personaIndexSelect',id:provenanceMaskProfile.id}}}}});
  const provenanceSurface=visibleSurface(output());
- check('Persona provenance masks source IDs containing a different unconfirmed identity',!hasIdentity(provenanceSurface,provenanceMaskCase.entry.name.toLowerCase())&&!provenanceSurface.includes(provenanceMaskCase.sourceId));
+ check('Persona provenance masks source IDs containing a different unconfirmed identity',!hasIdentity(provenanceSurface,unconfirmedSourceIdentity.name.toLowerCase())&&!provenanceSurface.includes(syntheticSourceId));
+ provenanceMaskProfile.provenance.unlockConditions.sourceIds=originalSourceIds;
 }else check('Persona provenance source-ID masking fixture exists',false);
 
 const failed=checks.filter(x=>!x.ok);
