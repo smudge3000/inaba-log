@@ -873,3 +873,14 @@ The cumulative audit corrected these quest records in `data/daily-life.js`:
 5. Check the final CI result. Leave the PR open and unmerged until explicit user approval.
 6. Report the result in plain English, with a fresh prompt.
 7. Do not start December + January until the user explicitly authorizes that pair.
+
+
+### Final validation and exact handoff (2026-11-29)
+
+- Latest PR #26 head: `9a6552d2c516b86a22a87a0aa90303e5f9ef0909`.
+- GitHub Actions run: `46288422429` — **success, 350/350 smoke tests passed**, job `141426247074`.
+- Earlier failing runs were superseded by this final passing run. Do not report those earlier failures as current.
+- PR #26 is open, targets `main`, and remains unmerged. Main remains at `cfd4d727c781178560709153829c95b07f282eac`.
+- App version is v0.7.7; cache key is `inaba-web-v077-october-november-daybooks-1`.
+- This update has not been published to GitHub Pages. Deployment must be verified after a user-authorized merge.
+- Plain-language changelog is now a permanent user preference for every future repository update.
