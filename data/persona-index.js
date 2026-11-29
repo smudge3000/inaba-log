@@ -85,6 +85,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "ele",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "win",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 2400,
+        "win": 0,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -171,6 +204,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "dar",
+        "alm",
+        "ail",
+        "sup",
+        "spe"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "lig",
+        "rec"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 50,
+        "ice": 50,
+        "ele": 50,
+        "win": 50,
+        "lig": 0,
+        "dar": 150,
+        "alm": 80,
+        "ail": 530,
+        "rec": 0,
+        "sup": 100,
+        "spe": 100
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -261,6 +327,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "lig",
+        "dar",
+        "alm",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "ail",
+        "spe"
+      ],
+      "weights": {
+        "phy": 2400,
+        "fir": 0,
+        "ice": 0,
+        "ele": 0,
+        "win": 0,
+        "lig": 100,
+        "dar": 100,
+        "alm": 130,
+        "ail": 0,
+        "rec": 200,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -351,6 +450,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "dar",
+        "alm",
+        "ail",
+        "sup",
+        "spe"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "lig",
+        "rec"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 50,
+        "ice": 50,
+        "ele": 50,
+        "win": 50,
+        "lig": 0,
+        "dar": 150,
+        "alm": 80,
+        "ail": 530,
+        "rec": 0,
+        "sup": 100,
+        "spe": 100
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -441,6 +573,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "lig",
+        "dar",
+        "alm",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "ail",
+        "spe"
+      ],
+      "weights": {
+        "phy": 2400,
+        "fir": 0,
+        "ice": 0,
+        "ele": 0,
+        "win": 0,
+        "lig": 100,
+        "dar": 100,
+        "alm": 130,
+        "ail": 0,
+        "rec": 200,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -549,6 +714,39 @@ const personaIndexData = [
         "megaten-fusion-tool-golden-special-recipes"
       ],
       "verification": "single_source_shared_upstream_not_independent"
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "dar",
+        "alm",
+        "ail",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "lig",
+        "rec",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 250,
+        "ice": 250,
+        "ele": 250,
+        "win": 250,
+        "lig": 0,
+        "dar": 1950,
+        "alm": 100,
+        "ail": 200,
+        "rec": 0,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -631,6 +829,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "dar",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 300,
+        "ice": 300,
+        "ele": 300,
+        "win": 300,
+        "lig": 200,
+        "dar": 0,
+        "alm": 200,
+        "ail": 50,
+        "rec": 2000,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -717,6 +948,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "ice",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 2400,
+        "ice": 0,
+        "ele": 100,
+        "win": 100,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -807,6 +1071,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 0,
+        "ice": 2400,
+        "ele": 100,
+        "win": 100,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -897,6 +1194,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "ice",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 2400,
+        "ice": 0,
+        "ele": 100,
+        "win": 100,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -983,6 +1313,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "ice",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 2400,
+        "ice": 0,
+        "ele": 100,
+        "win": 100,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -1073,6 +1436,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "ice",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 2400,
+        "ice": 0,
+        "ele": 100,
+        "win": 100,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -1159,6 +1555,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "dar",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 300,
+        "ice": 300,
+        "ele": 300,
+        "win": 300,
+        "lig": 200,
+        "dar": 0,
+        "alm": 200,
+        "ail": 50,
+        "rec": 2000,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -1249,6 +1678,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "dar",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 300,
+        "ice": 300,
+        "ele": 300,
+        "win": 300,
+        "lig": 200,
+        "dar": 0,
+        "alm": 200,
+        "ail": 50,
+        "rec": 2000,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -1339,6 +1801,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "ele",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "win",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 2400,
+        "win": 0,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -1443,7 +1938,40 @@ const personaIndexData = [
         ],
         "status": "nomenclature_disagreement"
       }
-    ]
+    ],
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 0,
+        "ice": 2400,
+        "ele": 100,
+        "win": 100,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
+    }
   },
   {
     "id": "parvati",
@@ -1529,6 +2057,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "dar",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 300,
+        "ice": 300,
+        "ele": 300,
+        "win": 300,
+        "lig": 200,
+        "dar": 0,
+        "alm": 200,
+        "ail": 50,
+        "rec": 2000,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -1615,6 +2176,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "dar",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 300,
+        "ice": 300,
+        "ele": 300,
+        "win": 300,
+        "lig": 200,
+        "dar": 0,
+        "alm": 200,
+        "ail": 50,
+        "rec": 2000,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -1705,6 +2299,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 0,
+        "ice": 2400,
+        "ele": 100,
+        "win": 100,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -1791,6 +2418,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 0,
+        "ice": 2400,
+        "ele": 100,
+        "win": 100,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -1877,6 +2537,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 0,
+        "ice": 2400,
+        "ele": 100,
+        "win": 100,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -1967,6 +2660,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "ele",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "win",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 2400,
+        "win": 0,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -2061,6 +2787,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 0,
+        "ice": 2400,
+        "ele": 100,
+        "win": 100,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -2151,6 +2910,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "ele",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "win",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 2400,
+        "win": 0,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -2245,6 +3037,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "ele",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "win",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 2400,
+        "win": 0,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -2335,6 +3160,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "ele",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 0,
+        "win": 2400,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -2425,6 +3283,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "ele",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "win",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 2400,
+        "win": 0,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -2515,6 +3406,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "ele",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "win",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 2400,
+        "win": 0,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -2605,6 +3529,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "lig",
+        "dar",
+        "alm",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "ail",
+        "spe"
+      ],
+      "weights": {
+        "phy": 2400,
+        "fir": 0,
+        "ice": 0,
+        "ele": 0,
+        "win": 0,
+        "lig": 100,
+        "dar": 100,
+        "alm": 130,
+        "ail": 0,
+        "rec": 200,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -2695,6 +3652,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "ele",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "win",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 2400,
+        "win": 0,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -2781,6 +3771,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "dar",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 300,
+        "ice": 300,
+        "ele": 300,
+        "win": 300,
+        "lig": 200,
+        "dar": 0,
+        "alm": 200,
+        "ail": 50,
+        "rec": 2000,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -2867,6 +3890,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "lig",
+        "dar",
+        "alm",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "ail",
+        "spe"
+      ],
+      "weights": {
+        "phy": 2400,
+        "fir": 0,
+        "ice": 0,
+        "ele": 0,
+        "win": 0,
+        "lig": 100,
+        "dar": 100,
+        "alm": 130,
+        "ail": 0,
+        "rec": 200,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -2957,6 +4013,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "lig",
+        "dar",
+        "alm",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "ail",
+        "spe"
+      ],
+      "weights": {
+        "phy": 2400,
+        "fir": 0,
+        "ice": 0,
+        "ele": 0,
+        "win": 0,
+        "lig": 100,
+        "dar": 100,
+        "alm": 130,
+        "ail": 0,
+        "rec": 200,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -3047,6 +4136,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "lig",
+        "dar",
+        "alm",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "ail",
+        "spe"
+      ],
+      "weights": {
+        "phy": 2400,
+        "fir": 0,
+        "ice": 0,
+        "ele": 0,
+        "win": 0,
+        "lig": 100,
+        "dar": 100,
+        "alm": 130,
+        "ail": 0,
+        "rec": 200,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -3133,6 +4255,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "lig",
+        "dar",
+        "alm",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "ail",
+        "spe"
+      ],
+      "weights": {
+        "phy": 2400,
+        "fir": 0,
+        "ice": 0,
+        "ele": 0,
+        "win": 0,
+        "lig": 100,
+        "dar": 100,
+        "alm": 130,
+        "ail": 0,
+        "rec": 200,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -3219,6 +4374,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "lig",
+        "dar",
+        "alm",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "ail",
+        "spe"
+      ],
+      "weights": {
+        "phy": 2400,
+        "fir": 0,
+        "ice": 0,
+        "ele": 0,
+        "win": 0,
+        "lig": 100,
+        "dar": 100,
+        "alm": 130,
+        "ail": 0,
+        "rec": 200,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -3305,6 +4493,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "ele",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 0,
+        "win": 2400,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -3395,6 +4616,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "alm",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "dar",
+        "ail",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 250,
+        "ice": 250,
+        "ele": 250,
+        "win": 250,
+        "lig": 1950,
+        "dar": 0,
+        "alm": 200,
+        "ail": 0,
+        "rec": 700,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -3485,6 +4739,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "alm",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "dar",
+        "ail",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 250,
+        "ice": 250,
+        "ele": 250,
+        "win": 250,
+        "lig": 1950,
+        "dar": 0,
+        "alm": 200,
+        "ail": 0,
+        "rec": 700,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -3579,6 +4866,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "alm",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "dar",
+        "ail",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 250,
+        "ice": 250,
+        "ele": 250,
+        "win": 250,
+        "lig": 1950,
+        "dar": 0,
+        "alm": 200,
+        "ail": 0,
+        "rec": 700,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -3669,6 +4989,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "alm",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "dar",
+        "ail",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 250,
+        "ice": 250,
+        "ele": 250,
+        "win": 250,
+        "lig": 1950,
+        "dar": 0,
+        "alm": 200,
+        "ail": 0,
+        "rec": 700,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -3759,6 +5112,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "alm",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "dar",
+        "ail",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 250,
+        "ice": 250,
+        "ele": 250,
+        "win": 250,
+        "lig": 1950,
+        "dar": 0,
+        "alm": 200,
+        "ail": 0,
+        "rec": 700,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -3845,6 +5231,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 0,
+        "ice": 2400,
+        "ele": 100,
+        "win": 100,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -3931,6 +5350,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "dar",
+        "alm",
+        "ail",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "lig",
+        "rec",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 250,
+        "ice": 250,
+        "ele": 250,
+        "win": 250,
+        "lig": 0,
+        "dar": 1950,
+        "alm": 100,
+        "ail": 200,
+        "rec": 0,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -4021,6 +5473,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "dar",
+        "alm",
+        "ail",
+        "sup",
+        "spe"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "lig",
+        "rec"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 50,
+        "ice": 50,
+        "ele": 50,
+        "win": 50,
+        "lig": 0,
+        "dar": 150,
+        "alm": 80,
+        "ail": 530,
+        "rec": 0,
+        "sup": 100,
+        "spe": 100
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -4107,6 +5592,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "ele",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "win",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 2400,
+        "win": 0,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -4193,6 +5711,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "ele",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 0,
+        "win": 2400,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -4279,6 +5830,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "ele",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 0,
+        "win": 2400,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -4365,6 +5949,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 0,
+        "ice": 2400,
+        "ele": 100,
+        "win": 100,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -4451,6 +6068,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "ele",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "win",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 2400,
+        "win": 0,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -4541,6 +6191,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "lig",
+        "dar",
+        "alm",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "ail",
+        "spe"
+      ],
+      "weights": {
+        "phy": 2400,
+        "fir": 0,
+        "ice": 0,
+        "ele": 0,
+        "win": 0,
+        "lig": 100,
+        "dar": 100,
+        "alm": 130,
+        "ail": 0,
+        "rec": 200,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -4631,6 +6314,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "ele",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 0,
+        "win": 2400,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -4721,6 +6437,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "lig",
+        "dar",
+        "alm",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "ail",
+        "spe"
+      ],
+      "weights": {
+        "phy": 2400,
+        "fir": 0,
+        "ice": 0,
+        "ele": 0,
+        "win": 0,
+        "lig": 100,
+        "dar": 100,
+        "alm": 130,
+        "ail": 0,
+        "rec": 200,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -4811,6 +6560,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "lig",
+        "dar",
+        "alm",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "ail",
+        "spe"
+      ],
+      "weights": {
+        "phy": 2400,
+        "fir": 0,
+        "ice": 0,
+        "ele": 0,
+        "win": 0,
+        "lig": 100,
+        "dar": 100,
+        "alm": 130,
+        "ail": 0,
+        "rec": 200,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -4897,6 +6679,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "dar",
+        "alm",
+        "ail",
+        "sup",
+        "spe"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "lig",
+        "rec"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 50,
+        "ice": 50,
+        "ele": 50,
+        "win": 50,
+        "lig": 0,
+        "dar": 150,
+        "alm": 80,
+        "ail": 530,
+        "rec": 0,
+        "sup": 100,
+        "spe": 100
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -4987,6 +6802,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "ice",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 2400,
+        "ice": 0,
+        "ele": 100,
+        "win": 100,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -5073,6 +6921,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "ice",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 2400,
+        "ice": 0,
+        "ele": 100,
+        "win": 100,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -5163,6 +7044,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "dar",
+        "alm",
+        "ail",
+        "sup",
+        "spe"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "lig",
+        "rec"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 50,
+        "ice": 50,
+        "ele": 50,
+        "win": 50,
+        "lig": 0,
+        "dar": 150,
+        "alm": 80,
+        "ail": 530,
+        "rec": 0,
+        "sup": 100,
+        "spe": 100
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -5253,6 +7167,38 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup",
+        "spe"
+      ],
+      "zeroWeightCategories": [],
+      "weights": {
+        "phy": 250,
+        "fir": 200,
+        "ice": 200,
+        "ele": 200,
+        "win": 200,
+        "lig": 200,
+        "dar": 80,
+        "alm": 100,
+        "ail": 80,
+        "rec": 530,
+        "sup": 2000,
+        "spe": 100
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -5343,6 +7289,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "lig",
+        "dar",
+        "alm",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "ail",
+        "spe"
+      ],
+      "weights": {
+        "phy": 2400,
+        "fir": 0,
+        "ice": 0,
+        "ele": 0,
+        "win": 0,
+        "lig": 100,
+        "dar": 100,
+        "alm": 130,
+        "ail": 0,
+        "rec": 200,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -5433,6 +7412,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "dar",
+        "alm",
+        "ail",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "lig",
+        "rec",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 250,
+        "ice": 250,
+        "ele": 250,
+        "win": 250,
+        "lig": 0,
+        "dar": 1950,
+        "alm": 100,
+        "ail": 200,
+        "rec": 0,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -5515,6 +7527,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "dar",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 300,
+        "ice": 300,
+        "ele": 300,
+        "win": 300,
+        "lig": 200,
+        "dar": 0,
+        "alm": 200,
+        "ail": 50,
+        "rec": 2000,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -5601,6 +7646,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "ele",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 0,
+        "win": 2400,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -5691,6 +7769,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "ele",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "win",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 2400,
+        "win": 0,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -5781,6 +7892,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "dar",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 300,
+        "ice": 300,
+        "ele": 300,
+        "win": 300,
+        "lig": 200,
+        "dar": 0,
+        "alm": 200,
+        "ail": 50,
+        "rec": 2000,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -5871,6 +8015,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "alm",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "dar",
+        "ail",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 250,
+        "ice": 250,
+        "ele": 250,
+        "win": 250,
+        "lig": 1950,
+        "dar": 0,
+        "alm": 200,
+        "ail": 0,
+        "rec": 700,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -5961,6 +8138,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 0,
+        "ice": 2400,
+        "ele": 100,
+        "win": 100,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -6047,6 +8257,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "ice",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 2400,
+        "ice": 0,
+        "ele": 100,
+        "win": 100,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -6133,6 +8376,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "dar",
+        "alm",
+        "ail",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "lig",
+        "rec",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 250,
+        "ice": 250,
+        "ele": 250,
+        "win": 250,
+        "lig": 0,
+        "dar": 1950,
+        "alm": 100,
+        "ail": 200,
+        "rec": 0,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -6223,6 +8499,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "dar",
+        "alm",
+        "ail",
+        "sup",
+        "spe"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "lig",
+        "rec"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 50,
+        "ice": 50,
+        "ele": 50,
+        "win": 50,
+        "lig": 0,
+        "dar": 150,
+        "alm": 80,
+        "ail": 530,
+        "rec": 0,
+        "sup": 100,
+        "spe": 100
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -6309,6 +8618,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "dar",
+        "alm",
+        "ail",
+        "sup",
+        "spe"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "lig",
+        "rec"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 50,
+        "ice": 50,
+        "ele": 50,
+        "win": 50,
+        "lig": 0,
+        "dar": 150,
+        "alm": 80,
+        "ail": 530,
+        "rec": 0,
+        "sup": 100,
+        "spe": 100
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -6399,6 +8741,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "dar",
+        "alm",
+        "ail",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "lig",
+        "rec",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 250,
+        "ice": 250,
+        "ele": 250,
+        "win": 250,
+        "lig": 0,
+        "dar": 1950,
+        "alm": 100,
+        "ail": 200,
+        "rec": 0,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -6489,6 +8864,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "spe"
+      ],
+      "weights": {
+        "phy": 50,
+        "fir": 250,
+        "ice": 250,
+        "ele": 250,
+        "win": 250,
+        "lig": 250,
+        "dar": 250,
+        "alm": 1980,
+        "ail": 130,
+        "rec": 50,
+        "sup": 50,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -6579,6 +8987,38 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup",
+        "spe"
+      ],
+      "zeroWeightCategories": [],
+      "weights": {
+        "phy": 250,
+        "fir": 200,
+        "ice": 200,
+        "ele": 200,
+        "win": 200,
+        "lig": 200,
+        "dar": 80,
+        "alm": 100,
+        "ail": 80,
+        "rec": 530,
+        "sup": 2000,
+        "spe": 100
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -6682,6 +9122,38 @@ const personaIndexData = [
         "megaten-fusion-tool-golden-special-recipes"
       ],
       "verification": "single_source_shared_upstream_not_independent"
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup",
+        "spe"
+      ],
+      "zeroWeightCategories": [],
+      "weights": {
+        "phy": 250,
+        "fir": 200,
+        "ice": 200,
+        "ele": 200,
+        "win": 200,
+        "lig": 200,
+        "dar": 80,
+        "alm": 100,
+        "ail": 80,
+        "rec": 530,
+        "sup": 2000,
+        "spe": 100
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -6772,6 +9244,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "dar",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 300,
+        "ice": 300,
+        "ele": 300,
+        "win": 300,
+        "lig": 200,
+        "dar": 0,
+        "alm": 200,
+        "ail": 50,
+        "rec": 2000,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -6862,6 +9367,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "dar",
+        "alm",
+        "ail",
+        "sup",
+        "spe"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "lig",
+        "rec"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 50,
+        "ice": 50,
+        "ele": 50,
+        "win": 50,
+        "lig": 0,
+        "dar": 150,
+        "alm": 80,
+        "ail": 530,
+        "rec": 0,
+        "sup": 100,
+        "spe": 100
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -6948,6 +9486,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 0,
+        "ice": 2400,
+        "ele": 100,
+        "win": 100,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -7038,6 +9609,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "ele",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 0,
+        "win": 2400,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -7128,6 +9732,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "ele",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 0,
+        "win": 2400,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -7218,6 +9855,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "ice",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 2400,
+        "ice": 0,
+        "ele": 100,
+        "win": 100,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -7308,6 +9978,38 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup",
+        "spe"
+      ],
+      "zeroWeightCategories": [],
+      "weights": {
+        "phy": 250,
+        "fir": 200,
+        "ice": 200,
+        "ele": 200,
+        "win": 200,
+        "lig": 200,
+        "dar": 80,
+        "alm": 100,
+        "ail": 80,
+        "rec": 530,
+        "sup": 2000,
+        "spe": 100
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -7398,6 +10100,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "lig",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "dar",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 300,
+        "ice": 300,
+        "ele": 300,
+        "win": 300,
+        "lig": 200,
+        "dar": 0,
+        "alm": 200,
+        "ail": 50,
+        "rec": 2000,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -7488,6 +10223,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "dar",
+        "alm",
+        "ail",
+        "sup",
+        "spe"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "lig",
+        "rec"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 50,
+        "ice": 50,
+        "ele": 50,
+        "win": 50,
+        "lig": 0,
+        "dar": 150,
+        "alm": 80,
+        "ail": 530,
+        "rec": 0,
+        "sup": 100,
+        "spe": 100
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -7574,6 +10342,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ele",
+        "win",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "ice",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 2400,
+        "ice": 0,
+        "ele": 100,
+        "win": 100,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -7664,6 +10465,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "ele",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "win",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 2400,
+        "win": 0,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -7754,6 +10588,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "lig",
+        "dar",
+        "alm",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "ail",
+        "spe"
+      ],
+      "weights": {
+        "phy": 2400,
+        "fir": 0,
+        "ice": 0,
+        "ele": 0,
+        "win": 0,
+        "lig": 100,
+        "dar": 100,
+        "alm": 130,
+        "ail": 0,
+        "rec": 200,
+        "sup": 370,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -7840,6 +10707,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "phy",
+        "fir",
+        "ice",
+        "ele",
+        "lig",
+        "dar",
+        "alm",
+        "ail",
+        "rec",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "win",
+        "spe"
+      ],
+      "weights": {
+        "phy": 170,
+        "fir": 100,
+        "ice": 100,
+        "ele": 2400,
+        "win": 0,
+        "lig": 250,
+        "dar": 250,
+        "alm": 50,
+        "ail": 250,
+        "rec": 100,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -7926,6 +10826,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "dar",
+        "alm",
+        "ail",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "lig",
+        "rec",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 250,
+        "ice": 250,
+        "ele": 250,
+        "win": 250,
+        "lig": 0,
+        "dar": 1950,
+        "alm": 100,
+        "ail": 200,
+        "rec": 0,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   },
   {
@@ -8016,6 +10949,39 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "inheritanceMatrix": {
+      "nonzeroCategories": [
+        "fir",
+        "ice",
+        "ele",
+        "win",
+        "dar",
+        "alm",
+        "ail",
+        "sup"
+      ],
+      "zeroWeightCategories": [
+        "phy",
+        "lig",
+        "rec",
+        "spe"
+      ],
+      "weights": {
+        "phy": 0,
+        "fir": 250,
+        "ice": 250,
+        "ele": 250,
+        "win": 250,
+        "lig": 0,
+        "dar": 1950,
+        "alm": 100,
+        "ail": 200,
+        "rec": 0,
+        "sup": 100,
+        "spe": 0
+      },
+      "status": "source_indexed_pending_in_game_validation"
     }
   }
 ];
