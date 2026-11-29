@@ -1,4 +1,4 @@
-const CACHE='inaba-web-v066-may-audit-1';
+const CACHE='inaba-web-v067-may-schedule-audit-1';
 const ASSETS=['./','./index.html','./data/daily-life.js','./data/late-calendar.js','./data/expansion.js','./data/bathhouse.js','./data/persona-index.js','./data/may-calendar.js','./app/strategist.js','./app/coverage.js','./lite.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 const base=new URL(self.registration.scope);
 const allowed=new Set(ASSETS.map(p=>new URL(p,base).href));
