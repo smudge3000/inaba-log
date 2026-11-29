@@ -6,7 +6,7 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 
 This is the authoritative forward-looking priority order. Older roadmap entries below are historical records and must not override this status.
 
-1. **Skill-card acquisition research and indexing.** Reconcile the full P4G card catalogue, first-acquisition methods, Shuffle Time rank/dungeon evidence, Chagall Persona/level sources, Marie prices, Tanaka alternatives and source conflicts. Preserve encounter and seven-day spoiler gates.
+1. **Skill-card acquisition research and indexing.** Reconcile the full P4G card catalogue, first-acquisition methods, Shuffle Time rank/dungeon evidence, Chagall Persona/level sources, Marie prices, Tanaka alternatives and source conflicts. **Source-audit stage started:** AppMedia's per-floor rank tables and Koro's compiled checklist are now recorded in SOURCES.md alongside the GameFAQs, Steam, Bright Rock and Megami Tensei Wiki claims. The full per-card dataset and UI are not yet indexed. Preserve encounter and seven-day spoiler gates.
 2. **Recipe-specific inherited-skill chains.** Add source-backed worked routes with exact intermediate recipes, skill donors, learn levels/card alternatives, receiving-Persona inheritance eligibility and source confidence. Do not represent selected walkthrough routes as a universal planner.
 3. **Nine provisional Ailment inheritance profiles.** Resolve or explicitly retain the category evidence for all nine.
 4. **Four disputed Support inheritance profiles.** Reconcile category-level disagreements without inferring from type labels alone.
@@ -28,7 +28,7 @@ The focused audit distinguishes source-listed candidates from confirmed availabi
 
 Inheritance status: 77 profiles cross-checked, nine provisional Ailment eligible-category sets, and four disputed Support eligible-category sets. A secondary P4G fusion dataset corroborates inheritance-type labels only. One skill-name terminology disagreement and one 241-versus-240 recipe-count disagreement remain explicit.
 
-Skill-card and recipe-chain source research has started, but neither dataset is indexed yet. Card-source conflicts include Hollow Forest availability, Assault Dive and Trafuri rank claims, and ¥25,000/¥35,000 prices for three party buffs. Ranks 2–7 of the Empress worked routes have been cross-checked against the recipe matrix and inheritance eligibility; ranks 8–10 remain out-of-range and provisional. Do not mark either feature complete until data, provenance, spoiler gates and regression tests are implemented.
+Skill-card source research has started, but no card dataset/UI is indexed yet. New AppMedia per-floor evidence and Koro's checklist expand the source conflicts: Marukyu and Void Quest lower-rank pools; Heaven rank 10; Magatsu Inaba versus Magatsu Mandala; Hollow Forest availability; Assault Dive rank 2/3; Trafuri rank 2/3/4; and ¥25,000/¥35,000 party-buff prices. Ranks 2–7 of the Empress worked routes have been cross-checked against the recipe matrix and inheritance eligibility; ranks 8–10 remain out-of-range and provisional. Do not mark either feature complete until data, provenance, spoiler gates and regression tests are implemented.
 
 ### Current project state
 
