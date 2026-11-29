@@ -317,7 +317,7 @@ Implementation note: this follow-up adds source-route examples, not guaranteed a
 - [ ] Keep conflicting references visible in SOURCES.md; do not claim full in-game verification.
 
 
-## v0.7.0 — Project-wide spoiler protection and date-specific daily meetings (2026-11-29)
+## v0.7.1 — Project-wide spoiler protection and date-specific daily meetings (2026-11-29)
 
 - [x] Add a central rendered-output identity mask across the primary application routes while keeping Arcana categories visible.
 - [x] Add explicit identity confirmation in My Save using the existing optional reveal object; preserve the existing save key, top-level schema, and backup format.
@@ -327,6 +327,7 @@ Implementation note: this follow-up adds source-route examples, not guaranteed a
 - [x] Expand rendered-screen regression coverage to all primary application sections and all Persona subviews.
 - [x] Populate 30 June and 31 July date-specific daytime/nighttime Arcana candidate lists from the Neoseeker daily walkthroughs.
 - [x] Add separate July 12–17 study-activity records.
+- [x] Gate Bathhouse floor details with a dedicated optional progress value inside the existing done object; no new top-level save field, storage key, migration, or backup-format change.
 - [x] Reconcile phone invitation triggers on June 11, July 2, and July 15 with accepted activities on June 12, July 3, and July 17; keep day-off interactions separate.
 - [x] Preserve optional outings and room-entry invitation triggers as distinct records.
 - [x] Update Plan, Calendar, and Social Links views to distinguish daily walkthrough candidates from weekly schedule estimates.
