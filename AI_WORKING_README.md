@@ -862,7 +862,7 @@ The cumulative audit corrected these quest records in `data/daily-life.js`:
 - PR #26 is the active branch/PR for the documentation workflow and October/November work. Branch: `docs/cumulative-calendar-audit-workflow`. It must remain unmerged unless the user explicitly authorizes merging.
 - Main baseline before this PR: `cfd4d727c781178560709153829c95b07f282eac`.
 - App is not live until PR merge and a successful GitHub Pages deployment are verified. Do not claim a live update without evidence.
-- GitHub Pages only. Never invoke, open, configure or rely on Netlify. A pre-existing Netlify GitHub App may post automated PR notifications; that is not assistant use of Netlify.
+- GitHub Pages only. Never invoke, open, configure or rely on Netlify. On PR #26 the repository's pre-existing Netlify GitHub App automatically posted a Deploy Preview notification. The assistant did not open, use or rely on that preview; treat it as an automatic repository integration, not the production site.
 
 ### Immediate next actions
 
@@ -877,10 +877,15 @@ The cumulative audit corrected these quest records in `data/daily-life.js`:
 
 ### Final validation and exact handoff (2026-11-29)
 
-- Latest PR #26 head: `9a6552d2c516b86a22a87a0aa90303e5f9ef0909`.
-- GitHub Actions run: `46288422429` — **success, 350/350 smoke tests passed**, job `141426247074`.
+- Latest PR #26 head: `443b2ec393af29fded3845215843018460b51ab3`.
+- GitHub Actions run: `46288477317` — **success, 350/350 smoke tests passed**, job `141426424948`.
 - Earlier failing runs were superseded by this final passing run. Do not report those earlier failures as current.
 - PR #26 is open, targets `main`, and remains unmerged. Main remains at `cfd4d727c781178560709153829c95b07f282eac`.
 - App version is v0.7.7; cache key is `inaba-web-v077-october-november-daybooks-1`.
 - This update has not been published to GitHub Pages. Deployment must be verified after a user-authorized merge.
 - Plain-language changelog is now a permanent user preference for every future repository update.
+
+
+### Existing repository integration notice
+
+PR #26 received an automatic “Deploy Preview ready” comment from the repository's pre-existing `netlify[bot]` GitHub App. This was triggered by the existing repository integration. The assistant did not open the Netlify link, use the preview, or configure Netlify. GitHub Pages remains the only intended production host. If the user wants the automatic preview notification prevented on future PRs, ask before changing repository integrations or GitHub App settings.
