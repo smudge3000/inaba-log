@@ -45,7 +45,7 @@ const mayCalendarData = {
       ["Sun club","Drama or Music club","Requires club membership."],["Margaret","Velvet Room","Requires Empress link unlocked."],
       ["Fox","Tatsuhime Shrine","Fox requests may be handled, but the Fox mood is Bad today."]
     ],
-    nightLinks:[["Dojima","Dojima residence","Hierophant link; check current rank and family availability."],["Sun club members","Shopping district","The Golden calendar matrix lists a night opportunity, while Zoel’s date walkthrough omits it; retain as a review candidate, not a confirmed appearance."]]],
+    nightLinks:[["Dojima","Dojima residence","Hierophant link; check current rank and family availability."],["Sun club members","Shopping district","The Golden calendar matrix lists a night opportunity, while Zoel’s date walkthrough omits it; retain as a review candidate, not a confirmed appearance."]],
     interactions:[
       ["Boxed lunch · Sweet & Sour Pork","Evening at home","Conditional","Only if Kanji has been rescued and the cooking event is available. Correct choice: potato starch. Chie and Nagase are listed as liking this lunch."],
       ["Fusion forecast · Andras","Velvet Room","Conditional","Use Andras as a fusion ingredient to receive the forecast Wind-skill effect. The effect applies to the resulting Persona."]
