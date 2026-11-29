@@ -13,7 +13,7 @@
 - Hosting: **GitHub Pages only**.
 - Do not use Netlify, Netlify previews, or introduce a separate preview-hosting service.
 - The current repository contents, Git history, tests, and documented source files are authoritative. Conversation summaries and old handoff prompts are context only and may be stale.
-- The root `README.md` is currently only a minimal project placeholder. This file is the assistant's working protocol; it does not replace the public project README, `ROADMAP.md`, `SOURCES.md`, or subject-specific specifications.
+- `README.md` is the user-facing project overview. This file is the assistant's working protocol; it does not replace `ROADMAP.md`, `SOURCES.md`, or subject-specific specifications.
 
 ## 2. Mandatory workflow before every edit
 
@@ -28,9 +28,9 @@
 5. State the proposed scope and files to change before substantial edits. Do not silently expand scope.
 6. Work from a branch created from the latest `main`. Keep changes focused and reviewable.
 7. Run appropriate tests and syntax checks. Inspect the full diff for regressions, accidental data changes, spoiler leakage, and unrelated formatting churn.
-8. Open a pull request targeting `main`, with a useful summary and test results.
-9. Open a pull request targeting `main` when the change is ready for review. The user reviews and merges PRs; do not merge on the user's behalf unless they explicitly ask.
-10. Verify the merge commit and GitHub Pages workflow/deployment status. Only claim the live site was visually inspected if it was actually opened and checked in a real browser/device.
+8. Open or update a pull request targeting `main`, with a useful summary and test results.
+9. Leave the PR open for the user's review. Never merge on the user's behalf without explicit approval. **One-time exception:** in the 2026-11-29 session, the user explicitly authorized merging PR #21 after project-wide spoiler protection, June/July availability research, documentation, and tests are complete. This permission applies only to PR #21 and does not authorize merging future PRs.
+10. After an authorized merge, verify the merge commit and GitHub Pages workflow/deployment status. Only claim the live site was visually inspected if it was actually opened and checked in a real browser/device.
 11. MANDATORY: after every GitHub update, provide a fresh, copy-ready continuation prompt for the next chat. This applies after every branch/PR update and every completed or merged update. Never wait for the user to ask. Include branch, PR, commit/merge state, version/cache changes, changed files, tests, deployment state, limitations, and next steps.
 
 Never claim a test, browser check, deployment, or merge succeeded unless the relevant result was actually observed. Clearly distinguish automated/mock tests from real browser/device verification.
@@ -60,6 +60,19 @@ Never claim a test, browser check, deployment, or merge succeeded unless the rel
 - If safe eligibility cannot be established, omit the entry instead of guessing.
 - Do not weaken spoiler controls to improve database completeness or convenience.
 - When in doubt, leave it out. The user's confirmed playthrough knowledge is the authority.
+
+### Implemented project-wide display safeguards (v0.6.9 work)
+
+- `spoilerIdentityCatalog()` gathers identities from the Social Link directory, daybook activity records, Persona datasets, fusion references, enemy datasets, and named encounter/location records.
+- `identityIsConfirmed()` permits an identity only when it is manually listed in `state.reveal.confirmedIdentities`, the user has recorded a Social Link rank above zero for its Arcana, the Persona is present in the user's roster, or the matching encounter is marked Seen. These are explicit player-entered records; never infer them from the calendar date or player level.
+- `spoilerSafeHtml()` is the final rendered-output guard. It masks unconfirmed names in visible text and accessible labels, and disables external links whose destinations identify an unconfirmed entry. It deliberately leaves Arcana categories visible. It preserves user-authored textarea content and does not rewrite internal game data or save keys.
+- My save includes an exact-name confirmation control backed by the existing optional `state.reveal.confirmedIdentities` property. Only add an identity the player has personally encountered.
+- Boss tactics use explicit reached-encounter flags in the existing `state.done` object. Later-area data requires `state.done.spoilerThirdDungeonReached` and the earliest date gate; individual later encounter tactics have a separate reached flag.
+- Combat hides enemy names, weaknesses, and notes until the corresponding existing `state.seen` entry is checked. The floor reference shows only floors up to the manually tracked `state.floor`.
+- The seven-day future-detail boundary remains independent. Confirming an identity does not bypass it.
+- This is a normal-use UI safeguard, not encryption. The project is static and public; the raw repository files and client-side data can still be inspected deliberately. Do not claim otherwise.
+- Regression tests must cover dashboard, Plan, Social Links, Calendar (including explicit future reveal), global search, Combat, Bosses, Persona index, Sources, and Missables. Test visible text, accessible labels, and active link destinations; internal `data-*` attributes may retain stable lookup keys for backward-compatible state handling.
+
 
 ## 4. Current authorized work and playthrough context
 
@@ -141,8 +154,8 @@ That specification governs:
 
 ## 9. Save data, offline behavior, and privacy
 
-- Preserve the existing local-storage key, save schema, stable IDs, and JSON backup/restore compatibility.
-- Do not perform a save migration unless explicitly scoped, justified, and tested.
+- Preserve the existing local-storage key, top-level save structure, stable IDs, and JSON backup/restore compatibility.
+- The spoiler confirmation list is an optional nested property under the already-existing `reveal` object; reached-area gates use the already-existing `done` object. No new top-level save field, storage key, or migration is permitted. Older saves without these optional nested properties must continue to load unchanged.
 - Do not overwrite, reset, or silently transform visitor progress.
 - Import currently replaces rather than merges; preserve this behavior and its clear user warning unless explicitly changed.
 - There is no cloud or cross-device save sync. Do not imply otherwise.
@@ -171,6 +184,7 @@ A mocked-DOM or simulated test is not a real browser/device test. A successful P
 - Branch from the latest `main`, not a stale local snapshot or an old PR branch.
 - Keep PRs focused and document changed files, behavior, tests, limitations, and any data/source caveats.
 - The user's normal workflow is to review and merge completed PRs into `main`; do not merge on their behalf unless explicitly asked.
+- Current one-time authorization: merge PR #21 only after the user-requested spoiler-protection work, date-specific June/July availability research, docs, and passing tests are complete. Do not interpret this as standing permission for any other PR.
 - Do not deploy through Netlify or create Netlify artifacts.
 - Update `ROADMAP.md`, `SOURCES.md`, and the service-worker cache version when the change requires it.
 - Keep version labels and cache keys consistent.
@@ -228,8 +242,8 @@ The primary application is the single-page `index.html`. It loads these local mo
 6. `data/may-calendar.js`
 7. `data/june-calendar.js`
 8. `data/july-calendar.js`
-7. `app/strategist.js`
-8. `app/coverage.js`
+9. `app/strategist.js`
+10. `app/coverage.js`
 
 The main interface is organized around five compact dashboard areas: **Today, Plan, Battle, Collect, Guide**. The app also contains dedicated views and subviews for calendar/daybook, answers, quests, Social Links, books, combat/dungeon references, Persona roster/build/fusion/levels/index, coverage, and the journey journal. Inspect current navigation and rendering code before relying on this summary; UI labels and implementation may evolve.
 
@@ -428,3 +442,42 @@ Final pre-edit checklist:
 - A pre-existing Netlify GitHub App integration is attached to the repository and auto-posts deploy-preview status checks. Do not open the preview or treat it as the app host. The only intended production host remains GitHub Pages. The repository owner needs to disconnect the external Netlify GitHub App if all automatic Netlify preview activity must stop; repository file changes cannot uninstall that GitHub App.
 
 - Full-screen spoiler audit follow-up: the selected-date preview previously reused legacy June/July daily note strings from the general calendar. The Calendar timeline now uses the generic datebook event notes for June and July, and the smoke suite checks the entire rendered Calendar screen for directory identity leakage.
+
+
+## 27. Project-wide spoiler protection work and current continuation state (v0.6.9)
+
+### User-approved sequence
+
+The user explicitly set this order on 2026-11-29:
+1. Complete project-wide spoiler protection first, including Plan and Social Links.
+2. Continue date-specific June/July availability research only after the spoiler work is secure.
+3. Complete documentation and automated verification.
+4. Merge PR #21 after all preceding work is complete; this is explicit one-time authorization for PR #21 only.
+5. Verify GitHub Pages and provide a fresh complete continuation prompt.
+
+### Implemented in PR #21 so far
+
+- Added a central identity catalogue and rendered-output mask in `index.html`.
+- Unconfirmed identities are masked across rendered page text and accessible labels; identity-bearing external links are disabled until confirmation.
+- Arcana categories remain visible. Social Link names are permitted when the player has recorded a rank above zero; Persona names are permitted when present in the local roster; encounter names are permitted when marked Seen; exact-name confirmations are stored in the existing `reveal` object.
+- Added the My save confirmation UI. The new optional `reveal.confirmedIdentities` property is nested under the pre-existing `reveal` object. No new top-level save field, local-storage key, or backup format was introduced.
+- Added explicit reached-area gates for later-area data and reached-encounter gates for boss tactics using the existing `done` object.
+- Combat hides enemy names, weakness and notes until the corresponding encounter is marked Seen. Later-area access requires both the earliest date gate and a manually checked reached-area flag.
+- The floor reference is limited to the user's manually tracked current floor.
+- The seven-day future-detail boundary remains separate from all identity confirmations.
+- Updated service-worker cache key to `inaba-web-v069-project-wide-spoiler-1`; app release label is v0.6.9.
+- Added rendered-output regression tests. Current suite count must be refreshed from the latest GitHub Actions run before reporting.
+
+### Important technical limitation
+
+This project is a public static GitHub Pages site. The guard protects normal rendered UI paths; it does not encrypt or remove raw reference data from public JavaScript modules or the public Git repository. Do not describe it as source-level secrecy. A visitor deliberately inspecting repository/client files can still find source data. The tests target visible text, accessibility labels, and active links, not internal lookup attributes required to preserve existing Seen state.
+
+### Outstanding before research and merge
+
+- Confirm the latest native GitHub Actions result on the current PR head. Do not rely on historical test counts in sections 24–26.
+- Audit every rendered route and any remaining static source/documentation/test fixture references for unconfirmed identity exposure. Avoid adding named identities to user-facing explanations.
+- If tests fail, fix and rerun before research.
+- Continue the exact date-specific June/July Social Link availability matrix, optional hangout, phone invitation, and day-off invitation reconciliation. Keep route examples conditional and disagreements explicit.
+- Update README, ROADMAP, SOURCES and this file with actual final results, then update PR #21.
+- Only after all work is complete and CI passes, use the user's explicit one-time authorization to merge PR #21. Verify the GitHub Pages deployment; do not use Netlify previews.
+- Real iPhone, desktop, offline, and live visual checks remain outstanding until actually performed.
