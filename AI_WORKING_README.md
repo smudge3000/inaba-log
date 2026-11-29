@@ -807,3 +807,69 @@ When a real error is established, correct the original month rather than merely 
 - Main contains the May–September daybooks and documentation. GitHub Pages deployment success and live visual inspection were not independently verified in the preceding session; do not claim publication until verified.
 - GitHub Pages is the only intended production host. Do not invoke, open, configure, or rely on Netlify. The pre-existing Netlify GitHub App may post automated PR notifications; that is not use of Netlify by the assistant.
 - This documentation-only workflow update does not change application code, data, save schema, app version, or service-worker cache.
+
+
+## 2026-11-29 — Current handoff: October/November and cumulative May–November audit
+
+This section supersedes earlier handoff statements and pair gates wherever they conflict.
+
+### User instructions that apply to all future updates
+
+- The user explicitly authorized October + November on 2026-11-29.
+- The user cannot inspect calendar pages for accuracy because doing so may expose spoilers. **Never ask the user to review, browse, screenshot, compare or approve calendar details.** The assistant owns source research, cumulative accuracy audits, implementation QA and regression testing.
+- After every two-month pair, audit the complete indexed datebook from May 23 through the end of the new pair. Correct demonstrable errors in the original month, add regression tests, and update source documentation.
+- Keep Neoseeker, Zoel, Golden calendar and quest-specific evidence distinct. Never merge source-specific candidate lists into a fictional exhaustive schedule.
+- Preserve the seven-day future-detail gate and identity masking across every UI surface. The new October/November daybook candidate labels are Arcana-only and conditional; no unconfirmed identities or plot outcomes are included.
+- The latest explicitly confirmed playthrough checkpoint remains May 23, 2011. Do not infer later playthrough progress.
+- For every repository update, give the user a **plain-language changelog**. Explain (1) what changed, (2) why it matters, (3) what they will notice in the site, (4) what remains uncertain, and (5) whether the update is merged/live. Avoid unexplained technical jargon. Include a fresh continuation prompt after every GitHub update.
+
+### Current coverage and research status
+
+- Detailed datebook: May 23–November 30, 2011, **192 date records**.
+- May–September: prior source review and implementation retained; the current cumulative audit rechecked structural date/weekday alignment, candidate duplication, weather shape, source labels and spoiler-safe rendering.
+- October: 31 records.
+- November: 30 records.
+- October/November are source-reviewed, not in-game-confirmed. Do not claim otherwise.
+- Next pair: December + January, pending explicit user authorization.
+
+### October/November data and important corrections
+
+New file: `data/october-november-calendar.js`.
+
+The new month records include three-period Golden calendar weather, separate Neoseeker daytime/nighttime Arcana candidate lists, existing late-calendar time-slot status, fixed event summaries, conditional invitations, prerequisites, deadlines, quest notes and per-date source comparisons.
+
+The cumulative audit corrected these quest records in `data/daily-life.js`:
+- Quest 46 remains September 28; do not duplicate it on October 12.
+- Quests 48–50 are dated October 8 by RPG Site and GameFAQs Activities; the Golden matrix groups them with October 12.
+- Quests 51–52 are dated October 9 by RPG Site and GameFAQs Activities; Neoseeker/Golden calendar list related updates October 13.
+- Quest 53 is dated October 31 by RPG Site, GameFAQs Activities and the Golden calendar; Neoseeker lists November 7. Quest 52 is its prerequisite. Removed an unsupported extra Quest 43 gate and an unsupported hard November 16 expiry. Note that one missables guide speculates it may be affected; complete Quest 52 by November 16.
+- Quest 54 tracker date corrected from November 7 to November 1. Neoseeker lists November 3 and GameFAQs Activities has an uncertain November 6? entry.
+- Quest 55 uses Quest 47 as the stronger prerequisite cross-check (RPG Site, GameFAQs Activities and GameRiv); Zoel and an older quest guide list Quest 42.
+- Quest 56 uses Quest 2 (Zoel, GameFAQs Activities, GameRiv and Golden quest reference); RPG Site lists Quest 1.
+- Quest 57 reward is Assault Signal x3 based on item reference, GameFAQs Activities and multiple quest references; RPG Site/GameRiv list Fire Signal.
+- Quest 58 uses Quest 33 (RPG Site, GameFAQs Activities, GameRiv and Golden quest reference); Zoel lists Quest 19.
+- Quest details now display the source note where a disputed prerequisite or reward exists. Do not hide these differences.
+
+### App and repository status
+
+- App version: v0.7.7.
+- Service-worker cache: `inaba-web-v077-october-november-daybooks-1`.
+- The October/November module is loaded in the Calendar and included in the identity-masking catalog and offline asset list.
+- Coverage dashboard now includes October and November.
+- Deadline reminders include the October 31 Justice checkpoint and November 16 cutoff for Quests 30, 35, 36, 43 and 52.
+- October/November classroom and exam answer records were already present; do not duplicate them.
+- Documentation updated: README, SOURCES, ROADMAP and this AI working README.
+- PR #26 is the active branch/PR for the documentation workflow and October/November work. Branch: `docs/cumulative-calendar-audit-workflow`. It must remain unmerged unless the user explicitly authorizes merging.
+- Main baseline before this PR: `cfd4d727c781178560709153829c95b07f282eac`.
+- App is not live until PR merge and a successful GitHub Pages deployment are verified. Do not claim a live update without evidence.
+- GitHub Pages only. Never invoke, open, configure or rely on Netlify. A pre-existing Netlify GitHub App may post automated PR notifications; that is not assistant use of Netlify.
+
+### Immediate next actions
+
+1. Validate the new module and all edited JavaScript for syntax and structural consistency.
+2. Run the complete smoke suite and fix any regressions.
+3. Inspect the full PR diff and verify source/documentation consistency.
+4. Update PR #26 title/body to describe October/November plus the cumulative audit.
+5. Check the final CI result. Leave the PR open and unmerged until explicit user approval.
+6. Report the result in plain English, with a fresh prompt.
+7. Do not start December + January until the user explicitly authorizes that pair.
