@@ -167,3 +167,14 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 
 ## Development workflow
 Use feature branches and pull requests. Keep production on main. Use GitHub Pages from main; test on a phone and desktop. Do not initiate Netlify deployments. Preserve local saves and offer export before migrations. Keep repository and visitor access settings private unless the owner requests otherwise. Avoid claiming full game-data coverage until verified.
+
+
+## v0.6.2 — May 23 focus and Bathhouse floor loot
+- [x] Add collapsible floor-by-floor Steamy Bathhouse Shadow, rainy-day spawn, chest and rare-chest index for floors 1–10
+- [x] Add floor guide to Combat when Steamy Bathhouse is selected
+- [x] Add the 10-floor dataset to offline service-worker cache
+- [x] Surface Bathhouse floor coverage in the live coverage audit
+- [x] Refresh visible app version to v0.6.2
+- [ ] Verify on a real iPhone and desktop browser; inspect all floor details against in-game chests and spawns
+- [ ] Extend exact daily calendar availability for May–June and verify Social Link day/time exceptions
+- [ ] Audit all dungeon material drops and connect quest-material needs to enemy floors
