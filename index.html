@@ -368,9 +368,10 @@ function personaIndexPage(){
  const learnsetRows=p=>(p.learnset||[]).map(x=>[esc(x.skill),x.learnedAt==='Innate'?'Innate':'Lv '+esc(x.learnedAt)]);
  const availability=selected?.location?'Recorded location: '+selected.location:'Acquisition location and story-stage gates are not yet verified.';
  const fusionStatus=selected?.specialFusionOnly?'Special fusion only':'Eligible for normal fusion; complete recipe matrix is still under validation.';
+ const specialIngredients=selected?.specialIngredients?.map(id=>all.find(p=>p.id===id)?.name||id)||[];
  const detail=selected&&visible.some(p=>p.id===selected.id)?card(selected.name+' · Lv '+selected.level,
  '<p><b>'+esc(selected.arcana)+' Arcana</b> · '+esc(availability)+'</p>'+(selected.editorialNote?'<p>'+esc(selected.editorialNote)+'</p>':'')+
- '<p class="small">'+esc(fusionStatus)+'</p><h3>Base stats</h3>'+tbl(['St','Ma','En','Ag','Lu'],[[...selected.stats]])+
+ '<p class="small">'+esc(fusionStatus)+'</p>'+(specialIngredients.length?'<p><b>Fixed special recipe ingredients:</b> '+specialIngredients.map(esc).join(', ')+'</p>':'')+'<h3>Base stats</h3>'+tbl(['St','Ma','En','Ag','Lu'],[[...selected.stats]])+
  '<h3>Affinities</h3>'+tbl(affNames,[[...affNames.map(k=>'<span class="'+(selected.aff[k]==='weak'?'danger':selected.aff[k]&&selected.aff[k]!=='resist'?'weak':'')+'">'+affLabel(selected.aff[k])+'</span>')]])+
  '<h3>Natural skill progression</h3>'+tbl(['Skill','Learned'],learnsetRows(selected))+
  '<p class="small">Natural skill names and learn levels are indexed. Skill effects, costs, targets, detailed inheritance restrictions, acquisition gates and the complete fusion matrix are still being verified. Inheritance type: '+esc(selected.inheritanceType||'Not verified')+'.</p>'+
