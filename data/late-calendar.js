@@ -26,15 +26,19 @@ function skippedLateDate(d){return d>'2012-02-14'&&d<'2012-03-20'}
 // Conditions retain the source's named social-stat rank rather than guessing numeric levels.
 // These are recommended choices for reaching the TARGET rank (not current rank).
 const rankChoices={
+ Emperor:{2:['B'],3:['Any','Any','Any'],4:['A','B','C'],5:['Any','A'],6:['Any'],7:['C','Any'],8:['C','Any','C'],9:['C','B (source uncertain on A)'],10:['No dialogue choices']},
+ Jester:{2:['Any','Any','B'],3:['A','A','Any','Any'],4:['B','A'],5:['A','Any','Any'],6:['Any','Any','A']},
+ Aeon:{2:['Any','Any','Any','Any','Any'],3:['Any','Any','Any','Any','Any','Any','A or B'],4:['A or B','Any','Any'],5:['Requires further story progress','Any','Any','Any','Any'],6:['Any','Any','Any','Any','Any','Any'],7:['Any','Any','Any','Any','Any','Any','Any','Any'],8:['Any','Any'],9:['Any','Any','B for friendship; A to continue','If previous A: A for romance; B for friendship'],10:['Friendship: B','Romance: any choice']},
  Magician:{2:['A'],3:['C','Any'],4:['C','A'],5:['A or B','C'],6:['A','A'],7:['Any','Any (source uncertain)'],8:['Any','Any','Any (source uncertain)'],9:['A','A'],10:['Any','Any']},
  Priestess:{2:['A','A'],3:['A','A','A if Courage Daring; otherwise B or C'],4:['A if Courage Brave; otherwise B or C','A','B'],5:['A','Any','Any'],6:['B','B','C'],7:['Any','Any (source uncertain)'],8:['Any','B'],9:['A or C','A or B for friendship; C for romance'],10:['Friendship: any choices','Romance: any choices']},
  Chariot:{2:['A','A'],3:['A if Courage Brave; otherwise B'],4:['C if Courage Brave; otherwise B','C if available; otherwise A'],5:['B or C','A or C'],6:['A','A'],7:['Any available option','A'],8:['B'],9:['Any','B','B for friendship; A for romance'],10:['Friendship: any choice','Romance: B, A, Any, Any']},
- Hierophant:{2:['A gate applies: Expression Eloquent','C','C','A'],3:['Any','B or C'],4:['Requires Expression Persuasive','B','A'],5:['Requires Expression Touching','B','A or C'],6:['C','Any'],7:['B'],8:['C','C if Courage Heroic; otherwise A or B'],9:['B','A'],10:['A or C','Any']},
+ Hierophant:{2:['Requires Expression Eloquent','C','C','A'],3:['Any','B or C'],4:['Requires Expression Persuasive','B','A'],5:['Requires Expression Touching','B','A or C'],6:['C','Any'],7:['B'],8:['C','C if Courage Heroic; otherwise A or B'],9:['B','A'],10:['A or C','Any']},
  Justice:{2:['B','A (skips next question); if B, choose C in follow-up'],3:['A or B','C if Courage Brave; otherwise either'],4:['Requires Expression Persuasive','B','B','C','C'],5:['B','A','C if Understanding Generous; otherwise A'],6:['Requires Expression Enthralling','B','C'],7:['Any','Any','B','Any'],8:['A','Any'],9:['B','Any','C'],10:['A','B']}
 };
 function rankChoiceCard(arc,rank){
  const target=Number(rank)+1,rows=rankChoices[arc]?.[target];
  if(!rows||target>10)return '';
+ if(arc==='Aeon'&&target===5&&state.date<'2011-07-24')return '<p class="small">Rank 5 requires further story progress.</p>';
  let q=0;
  return '<details class="rank-answer"><summary>Reveal choices for rank '+target+'</summary><p class="small">A = first option, B = second, C = third. Use the matching Arcana where applicable. Option lists can vary with stats; if choices differ, verify against the source.</p>'+rows.map(v=>/^(Requires|A gate applies)/.test(v)?'<p class="small">'+esc(v)+'</p>':'<div class="row"><span>Choice '+(++q)+'</span><b>'+esc(v)+'</b></div>').join('')+'<p class="small">Source: <a href="https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/social-links" target="_blank" rel="noopener noreferrer">Golden rank-up reference</a> (external spoilers).</p></details>';
 }
