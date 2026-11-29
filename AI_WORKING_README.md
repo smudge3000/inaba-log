@@ -305,7 +305,7 @@ Verified repository baseline when this section was written:
 - Latest app service-worker cache key in the current PR: `inaba-web-v068-june-july-daybook-3`.
 - Latest app-content update: **PR #21**, June–July day/night daybook, currently open and not merged.
 - Current branch: `feat/june-july-daybook`.
-- App-code commits in PR #21: initial June–July implementation `3c05e5449f7253aa2c90469afbc89ffb3d14910e` and fusion / missable follow-up `eb86bae46d59da82dbacbdde5bc502bdc22b2ff3`. Documentation handoff commits are also included; read the live branch head from GitHub before making further edits.
+- App-code commits in PR #21 include the initial June–July implementation `3c05e5449f7253aa2c90469afbc89ffb3d14910e`, fusion / missable follow-up `eb86bae46d59da82dbacbdde5bc502bdc22b2ff3`, and optional-activity / test-harness follow-up `38f08dd213d5ab515a022126507c18df477975f3` plus identity-safe summary follow-up `52e4064c4ca06219a9d02c3ee9d9ffca81d1ba8e`. Latest PR head `6c31bd3c2ed94bb074e6aa5cd1f141c4b0fb4c3e` is documentation-only; read the live branch head from GitHub before making further edits.
 - PR #18 merge commit: `1dac3a57330dff723a6c5bfca020f5dcdfb6e22c`.
 - PR #18 changed `data/may-calendar.js`, `index.html`, `sw.js`, `SOURCES.md`, `ROADMAP.md`, and `tests/smoke.cjs`.
 - PR #18 added a separate optional evening hangout section, reconciled duplicated/weakly supported time-slot placements, clarified rank-dependent timing, preserved a source disagreement as a review candidate, and documented that remaining in-game spot checks are outstanding.
@@ -331,11 +331,11 @@ This working README was added in **PR #19**, merged to `main` with commit `9d063
 
 Unless the user changes priorities, use this as the current work queue:
 
-1. **User-side verification of v0.6.7:** inspect May 23–31 daybook on a real phone/browser, including mobile layout, optional evening hangout separation, date preview, and the seven-day spoiler boundary.
+1. **User-side verification of v0.6.8:** inspect June/July daybook on a real phone/browser, including mobile layout, optional hangout / invitation sections, date preview, and the seven-day spoiler boundary.
 2. **In-game calendar verification:** continue checking remaining May 23–31 schedule discrepancies, conditional appearances, and rank-dependent opportunities. Do not claim full daily NPC certainty.
 3. **Persona database research:** reconcile the stale nine-versus-20 baseline note in `PERSONA_RESEARCH_SPEC.md`; verify the canonical 205-Persona index; complete the level 22–30 profile slice, required lower-level ingredients, natural skills, inheritance, normal recipes, and fixed special recipes. Do not start Triangle Spread.
 4. **Persona implementation:** only after source/data review, extend normalized records, recipe validation, profile detail, practical availability filters, and spoiler gates. Preserve existing Roster/Builds/Fusion/Levels features.
-5. **Calendar expansion:** June 1–July 31 is explicitly authorized and included in the current update. Keep general availability separate from personal-save eligibility. Do not expand beyond July 31 without explicit authorization.
+5. **Calendar source QA:** June 1–July 31 daybook expansion is implemented. Continue the exact daily Social Link matrix reconciliation and in-game verification of conditional availability. Do not expand beyond July 31 without explicit authorization.
 6. **Real device quality assurance:** desktop, iPhone/mobile, offline, service-worker cache refresh, save persistence, and JSON backup/restore.
 7. **Other reference gaps:** use `ROADMAP.md` and `app/coverage.js` as the current checklist for weather, answers, Social Link exceptions, drops, equipment, materials, and other daily-life systems.
 
@@ -404,8 +404,8 @@ Final pre-edit checklist:
 - Fourteen fusion forecast entries are indexed for each month, with source-derived effects and generalized material requirements. Date-specific missable/deadline reminders are included where identified.
 - Separately indexed 7 June and 8 July optional evening hangout route entries. June 12 and July 3 phone invitations, July 3 and July 17 day-off invitation records, the July 15 room-entry trigger, the July 2 weekday/date discrepancy, and the July 16 optional movie outing are recorded using Arcana labels rather than character identities.
 - No save key, save schema, JSON backup format, or personal progress data changed.
-- Branch: feat/june-july-daybook. **PR #21** is open against main: https://github.com/smudge3000/p0gger0n1/pull/21. It is open and unmerged. GitHub has not returned a stable mergeability result for the latest head; recheck PR status before merging. App-code commits are recorded in the release baseline above.
-- Test status: GitHub Actions workflow run 46223169784 completed successfully on the latest tested PR head (commit 52e4064c4ca06219a9d02c3ee9d9ffca81d1ba8e). Node v22.23.5 ran `node tests/smoke.cjs`; 202/202 checks passed. A separate mocked V8 harness also passed 202/202. The workflow includes a harmless deprecation warning from actions/checkout@v4 and actions/setup-node@v4; the smoke step itself passed.
+- Branch: feat/june-july-daybook. **PR #21** is open against main: https://github.com/smudge3000/p0gger0n1/pull/21. It is open, unmerged, and currently reports clean/mergeable. The user must review and merge; never merge without explicit approval. Latest docs-only head: `6c31bd3c2ed94bb074e6aa5cd1f141c4b0fb4c3e`.
+- Test status: latest GitHub Actions workflow run 46223283304 completed successfully on PR head `6c31bd3c2ed94bb074e6aa5cd1f141c4b0fb4c3e`. Job `141222556681` used Node v22.23.5 and ran `node tests/smoke.cjs`; 202/202 checks passed. A separate mocked V8 harness also passed 202/202. The workflow includes a harmless deprecation warning from actions/checkout@v4 and actions/setup-node@v4; the smoke step itself passed.
 - Real desktop, iPhone, offline, and visual Pages checks remain outstanding. The exact daily availability matrix is still only partially reconciled: Golden-calendar matrix entries, Zoel's day-by-day route and TenSquare3's optimized activity route do not always align. Keep candidate labels generic and do not claim a complete exact matrix.
 - Hosting note: GitHub Pages is the only project hosting target. A pre-existing Netlify GitHub App is still installed on the repository and automatically posts preview/check statuses on pushes and PR updates. No Netlify preview was opened or used in this work. The repository owner must disconnect the Netlify GitHub App in GitHub settings to stop those automatic checks; do not configure or use Netlify.
 
@@ -418,11 +418,11 @@ Final pre-edit checklist:
 - July 12 weather remains partially disputed: Golden calendar plus TenSquare3 support morning rain, afternoon storm and evening cloud; the July walkthrough gives evening rain. Keep the two-source match and mark evening for in-game verification.
 - The full date-specific Social Link matrix is not yet complete. The Golden calendar says its matrix is guidebook-derived and may contain errors; Zoel's day-by-day availability and TenSquare3's route-specific activity dates do not always align. Do not flatten disagreements into a single guaranteed list.
 - Daybook candidate labels and June/July daily summaries now use generic Arcana / event-category wording rather than legacy named-entity note strings. This protects the user's explicit no-unconfirmed-identities rule in the June/July detail cards.
-- Added a GitHub Actions Node 22 smoke workflow for PRs and feature-branch pushes. Wait for its native run before claiming the full Node suite passes.
+- Added a GitHub Actions Node 22 smoke workflow for PRs and feature-branch pushes. The latest native Node 22 run passed 202/202 on PR head `6c31bd3c2ed94bb074e6aa5cd1f141c4b0fb4c3e`.
 
 
 ## 26. Native CI result and external hosting integration
 
-- Native Node test: GitHub Actions run 46223169784, job 141222219151, tested PR head 52e4064c4ca06219a9d02c3ee9d9ffca81d1ba8e with Node v22.23.5. The command `node tests/smoke.cjs` completed successfully with 202/202 checks passed.
+- Native Node test: latest GitHub Actions run 46223283304, job 141222556681, tested PR head `6c31bd3c2ed94bb074e6aa5cd1f141c4b0fb4c3e` with Node v22.23.5. The command `node tests/smoke.cjs` completed successfully with 202/202 checks passed.
 - The run also emitted a deprecation warning because actions/checkout@v4 and actions/setup-node@v4 currently target the Node 20 action runtime; this did not affect the Node 22 test step.
 - A pre-existing Netlify GitHub App integration is attached to the repository and auto-posts deploy-preview status checks. Do not open the preview or treat it as the app host. The only intended production host remains GitHub Pages. The repository owner needs to disconnect the external Netlify GitHub App if all automatic Netlify preview activity must stop; repository file changes cannot uninstall that GitHub App.
