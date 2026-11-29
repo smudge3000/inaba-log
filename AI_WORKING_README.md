@@ -1047,8 +1047,8 @@ This section supersedes older release, priority, Persona-coverage and next-task 
 ### Current candidate branch
 
 - Branch: `audit/persona-acquisition-spoiler-guard-2026-11-29`, targeting `main`.
-- Last verified functional/test commit: `7015d536062699d083f1b2ae34e0911d23ea1eb5`.
-- Latest successful GitHub Actions smoke run: [46319494554](https://github.com/smudge3000/p0gger0n1/actions/runs/46319494554), on that commit, passed **469/469** with zero failures. It includes rendered-screen/accessibility/link checks, the name-only exceptions, quest acceptance and encounter gates, and a regression check for quest-journal search.
+- Last verified functional/test commit: `96b27f96cab12b238b395cb1d857d8c8c6da7aec`.
+- Latest successful GitHub Actions smoke run: [46319726748](https://github.com/smudge3000/p0gger0n1/actions/runs/46319726748), on that commit, passed **469/469** with zero failures. It includes rendered-screen/accessibility/link checks, the name-only exceptions, quest acceptance and encounter gates, and a regression check for quest-journal search.
 - Candidate app/cache version: v0.8.0 / `inaba-web-v080-persona-acquisition-spoiler-guard-1`.
 - PR #33 is open and unmerged. The candidate includes the 90 full Persona profiles and 115 summary-only ingredient entries, with all 205 Persona names searchable. Ten player-known Social Link names appear as name-only directory entries; neither exception confirms an encounter or unlocks associated details.
 - PRs #31 and #32 remain open and unmerged as research proposals. Their descriptions now point to the source-by-source reconciliation in PR #33. Keep their historical branch data distinct; do not merge duplicates or treat disputed source claims as settled.
