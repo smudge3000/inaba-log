@@ -554,6 +554,6 @@ The datebook now contains 192 dates from May 23 through November 30. October/Nov
 ### October/November validation result
 
 - [x] JavaScript syntax and structural validation passed.
-- [x] GitHub Actions run 46288422429 passed **350/350 smoke tests** on PR head 9a6552d2c516b86a22a87a0aa90303e5f9ef0909.
+- [x] GitHub Actions run 46288477317 passed **350/350 smoke tests** on code/test head 443b2ec393af29fded3845215843018460b51ab3. The later 39aeef3 handoff-note commit changed documentation only.
 - [x] PR #26 updated with the full October/November scope and remains open/unmerged pending explicit approval.
 - [ ] GitHub Pages deployment verification, only after an authorized merge.
