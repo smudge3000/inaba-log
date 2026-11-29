@@ -84,6 +84,13 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - [x] Source notes; 80 passing simulated regression checks
 - [ ] In-game and real browser verification; complete remaining calendar, dialogue choices, drops and later dungeons
 
+## v0.5.6 — Late calendar and rank-up cards
+- [x] 199 playable-date records August–February and March 20; weather and slot restrictions
+- [x] Conditional homework, dungeon-clear, December and investigation availability; skip non-regular playable dates on standard route
+- [x] 68 target-rank choice sets across eight links, next-rank reveal, friendship/romance branches, stat gates
+- [x] 101 simulated regression checks; existing save key and GitHub Pages hosting preserved
+- [ ] Verify actual Pages deployment and real devices; continue full dialogue and early-month schedule audit
+
 ## Next — Complete daily calendar
 - [ ] Every date: free/restricted time, invitations, activities, availability, weather where known, fridge, shopping, fusion forecast and deadlines
 - [ ] Cross-link relevant answers, quest radar, books and special opportunities
