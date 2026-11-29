@@ -309,12 +309,16 @@ Implementation note: this follow-up adds source-route examples, not guaranteed a
 - [x] Audit the primary UI routes, documentation, examples and test fixtures for identity leakage; the raw public repository source remains inspectable and is not encrypted by the UI guard.
 - [ ] Perform real iPhone, desktop browser, offline, and live GitHub Pages visual checks.
 
-## Next research priority — June/July daily availability
+## Next research priority — final June/July QA before August/September
 
-- [ ] Reconcile each date against published day-specific Social Link availability matrices.
-- [ ] Verify daytime/nighttime restrictions, weather, fixed events, rank/job prerequisites, invitations and dungeon-clear conditions.
-- [ ] Reconcile optional hangouts, phone invitations and special day-off interactions without treating route examples as guaranteed appearances.
-- [ ] Keep conflicting references visible in SOURCES.md; do not claim full in-game verification.
+- [x] Re-read all 30 June and 31 July daytime/nighttime candidate arrays against the corresponding Neoseeker daily walkthrough sections; no Arcana-label transcription correction was identified in this pass.
+- [x] Cross-check the seven June and eight July optional evening-hangout dates against TenSquare3's published route index.
+- [x] Cross-check the June 11 → June 12 phone trigger against Zoel's day-by-day guide; keep July 2 → July 3 and July 15 → July 17 triggers separate from their event dates.
+- [x] Document the distinct scope and known alignment caveats of the community-maintained calendar matrix; do not force it into a one-to-one replacement for walkthrough meeting lists.
+- [x] Preserve the June 25 weather reconciliation and the unresolved July 12 evening disagreement.
+- [ ] Complete remaining rank, job, weather, fixed-event, dungeon-clear and invitation prerequisite reconciliation; candidates remain conditional.
+- [ ] Perform in-game checks where possible. Source review is not in-game confirmation.
+- [ ] Only after June/July are accepted as accurate, begin the next paired batch: August and September.
 
 
 ## v0.7.2 — Project-wide spoiler protection and date-specific daily meetings (2026-11-29)
@@ -342,3 +346,26 @@ Implementation note: this follow-up adds source-route examples, not guaranteed a
 - [ ] Real iPhone, desktop browser, offline, and live GitHub Pages visual checks remain outstanding.
 
 Implementation note: this update adds date-specific guide-listed candidate arrays, not a guarantee of NPC appearance or rank-up. The daily candidate source is a human-authored walkthrough; the community calendar matrix has at least one apparent alignment/data anomaly and is not treated as definitive where it conflicts. The Social Link directory retains weekly estimates and special-access notes separately. The project remains static/public, so UI masking is not encryption. `done.bathhouseFloorReached` is an optional nested value in the existing `done` object, defaults to 0 (not reached) on older saves, and does not add a top-level save field, storage key, migration, or backup-format change.
+
+
+## 2026-11-29 — June/July source QA and paired calendar policy (documentation and regression follow-up)
+
+- [x] Re-read the 30 June and 31 July date-specific daytime/nighttime Arcana candidate lists against the Neoseeker monthly daily-walkthrough sections.
+- [x] Confirm that the seven June and eight July optional evening-hangout date keys match the TenSquare3 Social Activities Breakdown route index. These remain route examples, not guaranteed appearances.
+- [x] Cross-check the June 11 phone trigger for the June 12 activity against Zoel's GameFAQs day-by-day guide.
+- [x] Keep the July 2 phone trigger / July 3 activity and July 15 room-entry phone trigger / July 17 group activity as separate records. Preserve the July 2 weekday discrepancy in the TenSquare3 day-off index.
+- [x] Clarify that the Golden calendar availability matrix and walkthrough Daytime/Night Meetings lists have different scopes and cannot be treated as identical datasets. The matrix itself warns that it is guidebook-derived and needs research.
+- [x] Keep June 25 weather reconciled and July 12 evening weather disputed.
+- [x] Add regression checks for all 61 daily candidate arrays: Arcana-only labels, Neoseeker provenance, no duplicate Arcana entries, and exact optional-hangout date sets.
+- [ ] Finish date-by-date rank/job/weather/fixed-event/dungeon-clear prerequisite review and in-game confirmation where possible.
+- [ ] Complete real iPhone, desktop, offline and live visual QA.
+- [ ] Do not begin August/September until June/July are source-reviewed, any available in-game checks are completed, and the user confirms the pair is accurate.
+
+### Planned remaining calendar pairs
+
+1. August + September
+2. October + November
+3. December + January
+4. February + March
+
+Each pair must be researched, tested, and accepted before starting the next. This sequence is a planning rule, not permission to bypass the June/July verification gate.
