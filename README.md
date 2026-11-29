@@ -13,8 +13,14 @@ Inaba Log combines a date-based daybook, daily planning, quests, classroom and e
 - Browse the Calendar without changing your saved date; use the explicit date action when you want to update it.
 - Future details more than seven in-game days ahead are hidden by default. The Calendar includes an explicit reveal control for users who choose to see them; confirming an identity does not bypass this separate future-detail boundary.
 - Treat Social Link schedules as candidates, not guarantees. Rank, weather, jobs, invitations, story progression, and dungeon completion can change availability.
-- Detailed daybook coverage currently spans May 23–July 31, 2011. June and July now include date-specific daytime and nighttime Arcana candidate lists from human-authored daily walkthroughs, with the usual weekly schedule shown separately. Optional evening hangouts, study activities and invitations remain separately indexed. These are research-supported route candidates, not guaranteed appearances; source conflicts and verification limits are documented in SOURCES.md. Selected-date timeline notes use generic event-category wording and Arcana labels.
+- Detailed daybook coverage currently spans May 23–July 31, 2011. June and July include date-specific daytime and nighttime Arcana candidate lists from human-authored daily walkthroughs, with weekly estimates shown separately. Optional evening hangouts, study activities and invitations remain separate. These are source-supported route candidates, not guaranteed appearances or in-game-confirmed availability. Source conflicts and verification limits are documented in SOURCES.md. Selected-date timeline notes use generic event-category wording and Arcana labels.
 - Your journal, plans, roster, and progress are stored locally in your browser. Export a JSON backup before changing devices or clearing browser data.
+
+## Calendar expansion sequence
+
+The next planned calendar batch is **August and September together**, but it is gated on completing and accepting the June/July accuracy review first. Do not begin the next pair until the June and July candidate lists, fixed events, weather, invitations, optional activities, and relevant prerequisites have been reconciled and the user confirms that the pair is ready to move forward. Source cross-checking and in-game confirmation must be tracked separately; indexed does not mean confirmed.
+
+Continue the rest of the in-game year in pairs: **August–September**, then **October–November**, then **December–January**, and finally **February–March**. Audit each pair before starting the next. This is the planned sequence, not permission to skip the June/July verification gate.
 
 ## Data and spoiler policy
 
