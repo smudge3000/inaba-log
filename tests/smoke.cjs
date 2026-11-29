@@ -44,7 +44,7 @@ a.setFuture(true);check('future opt-in',output().includes('Sphenopalatine'));
 a.setDate('2011-05-23');a.go('Calendar');check('May daybook overview shown',output().includes('May 23–31 · day and night activity index')&&output().includes('2011-05-23'));
 check('May 31 details spoiler-gated',!output().includes('Yakiniku Bento'));
 handlers.change({target:{id:'timelineReveal',checked:true}});check('May future details reveal works',output().includes('Yakiniku Bento'));
-handlers.click({target:{closest(sel){return sel==='button'?{dataset:{act:'calendarDate',date:'2011-05-31'}}:null}}});check('selected May date shows day/night index',output().includes('Daytime interactions')&&output().includes('Nighttime interactions')&&output().includes('Use soy sauce'));
+handlers.click({target:{closest(sel){return sel==='button'?{dataset:{act:'calendarDate',date:'2011-05-31'}}:null}}});check('selected May date shows day/night index',output().includes('Daytime interactions')&&output().includes('Nighttime interactions')&&output().includes('Use soy sauce'));handlers.click({target:{closest(sel){return sel==='button'?{dataset:{act:'closePreview'}}:null}}});
 handlers.change({target:{id:'timelineReveal',checked:false}});a.setDate('2011-05-26');a.go('Calendar');check('calendar date navigation',output().includes('data-date="2011-05-01"'));
 a.setDate('2011-09-01');check('September calendar',output().includes('data-date="2011-09-30"'));
 a.setDate('2012-03-20');check('March calendar',output().includes('data-date="2012-03-20"'));
