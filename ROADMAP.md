@@ -183,7 +183,7 @@ Use feature branches and pull requests. Keep production on main. Use GitHub Page
 ## 2026-11-28 — Persona research specification (planning only)
 - [x] Confirm product scope: Persona 4 Golden only; all 205 Personas in the long-term catalogue
 - [x] Confirm progression context: guide begins May 23; initial Persona recommendation range is base levels 22–30
-- [x] Confirm Normal difficulty, level 27, Kanji not yet rescued, usual party Yu / Yosuke / Chie / Yukiko
+- [x] Keep personal difficulty, roster and rescue progress in the local save only; do not publish it in the roadmap
 - [x] Confirm normal two-Persona and fixed special fusion; Triangle Spread deferred
 - [x] Confirm searchable index plus detailed profiles; all valid recipes shown, practical/accessibly obtainable recipes highlighted
 - [x] Define Persona, skill, inheritance, fusion, availability, spoiler, recommendation and provenance requirements
@@ -217,9 +217,9 @@ Implementation note: this is a functioning first searchable slice, not a claim o
 ## 2026-11-28 — May 23–31 day/night calendar (v0.6.5)
 - [x] Add a dedicated May 23–31 data index with morning / afternoon / evening weather and free-time status
 - [x] Separate daytime and nighttime Social Link / interaction candidates
-- [x] Index one-off interactions: Quest 18, job postings, boxed lunches, classroom answer, Daisuke invitation, Witch Detective book opportunity, TV Shopping and fridge event
+- [x] Index one-off interactions: Quest 18, job postings, boxed lunches, classroom answer, conditional day-off invitation, Witch Detective book opportunity, TV Shopping and fridge event
 - [x] Include relevant fusion forecasts and prerequisites
-- [x] Mark conditional events, job gates, Kanji-rescue requirements and schedule uncertainty
+- [x] Mark conditional events, job gates, rescue prerequisites and schedule uncertainty
 - [x] Add selected-date daybook detail and May overview to the Calendar page
 - [x] Preserve the seven-day future spoiler gate and local save format
 - [x] Add the data file to the offline cache and coverage audit
@@ -228,7 +228,7 @@ Implementation note: this is a functioning first searchable slice, not a claim o
 - [ ] Run the Node smoke suite locally and verify on real iPhone / desktop / offline
 - [ ] Continue auditing exact day-by-day NPC availability against in-game checks; schedule tables differ and can depend on job / dungeon / rank state
 
-Implementation note: the May 23–31 activity index is now a functioning first detailed calendar slice. Social Link lists are explicitly labelled schedule candidates, not guaranteed spawns. The user's current playthrough has not rescued Kanji, so the May 24 and May 31 cooking events and May 29 Kanji-gated special invite are marked conditional / unavailable until that prerequisite is met. No save migration was introduced.
+Implementation note: the May 23–31 activity index is now a functioning first detailed calendar slice. Social Link lists are explicitly labelled schedule candidates, not guaranteed spawns. The May 24 and May 31 cooking events and May 29 special invitation remain conditional on the relevant rescue prerequisite. The app does not infer the user's personal progress from the date. No save migration was introduced.
 
 
 ## 2026-11-28 — May calendar verification audit (v0.6.6)
@@ -248,7 +248,7 @@ Implementation note: this update improves provenance and makes uncertainty visib
 - [x] Separate optional evening hangouts from regular Social Link availability in the daybook UI
 - [x] Remove duplicated / weakly supported day-night placements and clarify rank-dependent timing
 - [x] Preserve the May 24 Sun-club schedule disagreement as a review candidate
-- [x] Keep the May 29 Daisuke-triggered Strength event distinct from the separate rescue-gated special invite
+- [x] Keep the May 29 Strength-linked optional event distinct from the separate rescue-gated special invite
 - [x] Update provenance, cache version and regression expectations
 - [ ] Verify remaining schedule discrepancies in-game, especially conditional / rank-dependent appearances
 - [ ] Run the Node smoke suite locally and verify on a real iPhone, desktop and offline
