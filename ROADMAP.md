@@ -512,3 +512,18 @@ Implementation note: May's existing activities and candidate lists are preserved
 - [ ] User acceptance of August/September remains required before October/November.
 
 Implementation note: August/September are source-reviewed, not in-game-confirmed. The latest confirmed checkpoint remains May 23, 2011. Do not infer any encounter, rank or story progression from the calendar.
+
+## 2026-11-29 — Spoiler-safe cumulative calendar accuracy workflow
+
+- [x] Establish that the user must not be asked to inspect calendar pages, screenshots, or datebook entries for accuracy because doing so may reveal spoilers.
+- [x] Assign source research, transcription checks, prerequisite audits, cumulative consistency review, implementation QA, and regression testing to the assistant.
+- [x] Require a cumulative audit after every two-month pair, covering every indexed date from May 23, 2011 through the end of the newly completed pair.
+- [x] Require review of day/night candidate lists and provenance, weather, fixed events, date alignment, prerequisites, rank/route/job/club conditions, invitations, dungeon-clear gates, quests, deadlines, missables, optional interactions, time-slot restrictions, cross-month transitions, spoiler masking, and the seven-day future-detail boundary.
+- [x] Require corrections to be made in the original month when a demonstrable error is found, with regression tests and source/confidence notes.
+- [x] Keep source disagreements distinct and proportional: investigate material differences affecting deadlines, missables, unlocks, prerequisites, or major planning decisions; otherwise document the disagreement without forcing false certainty.
+- [x] Clarify that source review, in-game confirmation, automated testing, and user-reported site behavior are separate evidence categories.
+- [ ] October + November: next pair, pending explicit user authorization.
+- [ ] Continue cumulative audit after each later pair: May–January after December/January; May–March after February/March.
+- [ ] In-game checks remain optional observations only when the user naturally reaches the relevant date; never ask them to inspect future content.
+
+Current detailed datebook coverage is May 23–September 30, 2011. June/July acceptance was provided. August/September are source-reviewed and indexed, not in-game-confirmed. This is a documentation/workflow update only; app version, calendar data, save schema, and service-worker cache are unchanged.
