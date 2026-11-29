@@ -923,10 +923,11 @@ This addendum supersedes older forward-looking Persona ranges, research prioriti
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Live site: https://smudge3000.github.io/p0gger0n1/
 - Hosting: GitHub Pages only. Do not use Netlify or Netlify previews.
-- Active release candidate: PR #26, branch `docs/cumulative-calendar-audit-workflow`, targeting `main`. Its October/November datebook and cumulative May–November audit remain part of the pending release. The user's request to update the site authorizes publication after validation; verify the PR head and CI before merging, then verify the Pages deployment.
-- PR #26 app baseline: v0.7.7; service-worker cache `inaba-web-v077-october-november-daybooks-1`. The Persona-priority documentation update does not itself require a new app version or cache change.
-- Main baseline before PR #26: `cfd4d727c781178560709153829c95b07f282eac` (recheck live GitHub state before acting).
+- PR #26, branch `docs/cumulative-calendar-audit-workflow`, was merged into `main` as `8c3b630f7f7178dcace2d175a479175b1dd47f46`. Its October/November datebook, cumulative May–November audit and Persona 1–40 priority documentation are now on main.
+- Main app baseline after PR #26: v0.7.7; service-worker cache `inaba-web-v077-october-november-daybooks-1`. The Persona-priority documentation update did not require a new app version or cache change.
+- Main baseline before PR #26: `cfd4d727c781178560709153829c95b07f282eac`. Current main after PR #26: `8c3b630f7f7178dcace2d175a479175b1dd47f46`.
 - Detailed datebook: May 23–November 30, 2011, 192 dates. October/November are source-reviewed, not in-game-confirmed. The latest explicitly confirmed playthrough date remains May 23, 2011.
+- Post-merge smoke suite passed on main: run 46290963470. GitHub Pages build and deploy jobs succeeded: run 46290962813. Independent live-site visual inspection was not performed in this session.
 - Do not ask the user to inspect future calendar pages or perform technical QA. They are not a programmer; the assistant handles research, repository work, tests and deployment checks.
 
 ### Next-chat task
