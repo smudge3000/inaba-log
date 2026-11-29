@@ -1,5 +1,18 @@
 # AI Working README
 
+## Current verified handoff — 2026-11-29
+
+- Published `main`: v0.7.9 at `3739880e9645c2cbcaec81e757d013f4bbcf3143`.
+- Existing candidate branch: `audit/persona-acquisition-spoiler-guard-2026-11-29`; PR #33 is open and unmerged at `963c184171b5c1ddaa291d534d6d2c083b302c15`.
+- Latest verified GitHub Actions run: `46319904450`, completed successfully with 469/469 checks and zero failures on that exact PR HEAD.
+- PRs #31 and #32 remain open and unmerged. Their differing acquisition classifications have been reconciled in PR #33; source disagreements remain explicit.
+- Candidate v0.8.0 is not live. No merge or deployment without explicit user authorization. GitHub Pages only; never use Netlify.
+- The latest confirmed in-game date is May 23, 2011. All 205 Persona names are searchable; only 90 have full level 1–40 profiles and 115 remain summary-only. Ten recognized Social Link names are name-only entries. Name visibility never confirms an encounter; detailed data remains gated and the seven-day future-detail boundary is unchanged.
+- The latest smoke suite uses a mocked DOM. Actual mobile/browser visual QA remains outstanding. The user reports prior mobile testing of the published site, but the candidate has not received manual visual QA.
+- The first source audit for skill cards and worked inheritance chains is complete as a research checkpoint only. No card or chain dataset/UI has been added yet. Card rank, price and Hollow Forest claims conflict; worked chains are being checked against local recipe and inheritance data.
+- Preserve local-storage key `inaba-log-v01`, save schema, stable IDs and JSON backup compatibility. Do not start fishing/bug-catching until all earlier Persona research priorities are satisfactorily addressed. Do not start December–January calendar research without separate authorization.
+
+
 > **Mandatory session-start instructions for AI assistants and automated coding agents working on Inaba Log.**
 >
 > Read this file in full at the beginning of every repository editing session, before proposing or making changes. Then inspect the current repository state and the specific files relevant to the task. This document is a durable checklist, not a substitute for inspecting the code.
@@ -26,12 +39,21 @@
    - Relevant data modules, app code, service worker, and tests.
 4. Inspect the existing implementation and save/data structures. Do not assume prior descriptions fully describe current code.
 5. State the proposed scope and files to change before substantial edits. Do not silently expand scope.
-6. Work from a branch created from the latest `main`. Keep changes focused and reviewable.
+6. Continue on the existing feature branch unless there is a compelling, documented reason to create another branch. Keep changes focused and reviewable.
 7. Run appropriate tests and syntax checks. Inspect the full diff for regressions, accidental data changes, spoiler leakage, and unrelated formatting churn.
 8. Open or update a pull request targeting `main`, with a useful summary and test results.
 9. Leave PRs open for the user's review. Never merge on the user's behalf without explicit approval. PR #21 was merged by the repository owner on 2026-11-29. This is a completed historical action, not standing permission; never merge a future PR without explicit user approval.
 10. After an authorized merge, verify the merge commit and GitHub Pages workflow/deployment status. Only claim the live site was visually inspected if it was actually opened and checked in a real browser/device.
 11. MANDATORY: after every GitHub update, provide a fresh, copy-ready continuation prompt for the next chat. This applies after every branch/PR update and every completed or merged update. Never wait for the user to ask. Include branch, PR, commit/merge state, version/cache changes, changed files, tests, deployment state, limitations, and next steps.
+
+### Streaming-safe execution protocol
+
+- Work in small, independently verifiable stages. Avoid enormous tool outputs and unrelated multi-task operations.
+- Send concise user-visible checkpoints between major stages, stating only confirmed progress.
+- After interruption or a failed tool call, inspect the latest branch, commit, files and Actions state before resuming. Never repeat work without checking.
+- Record meaningful decisions and completed work in the relevant README/spec/source documents before closing a stage.
+- Commit completed stages to the existing feature branch. Verify the exact commit and its GitHub Actions result before proceeding.
+- Do not sacrifice source quality, provenance or spoiler safeguards for speed. Do not claim a tool call succeeded until its result is verified.
 
 Never claim a test, browser check, deployment, or merge succeeded unless the relevant result was actually observed. Clearly distinguish automated/mock tests from real browser/device verification.
 
@@ -1079,15 +1101,25 @@ This section supersedes older release, priority, Persona-coverage and next-task 
 
 ### Current next sequence
 
-1. Complete the Persona acquisition/prerequisite and screen-level spoiler-gate candidate; open PR, run GitHub Actions, review the full diff and keep PR open for the user's authorization.
-2. After accepted merge and verified Pages deployment, begin the fishing and bug-catching tracker.
-3. Gardening, shopping/item guide, search/connected trackers, remaining Persona levels, optional activities.
-4. Do not start December–January calendar expansion without separate explicit authorization.
+1. Reconcile and index the P4G skill-card catalogue: first-acquisition routes, Shuffle Time rank/dungeon evidence, Chagall Persona/level, Marie prices, Tanaka alternatives and source conflicts.
+2. Add curated recipe-specific inherited-skill chains, checking every intermediate recipe, skill donor, level/card source and receiving inheritance category. Do not represent a guide route as a universal planner.
+3. Resolve or explicitly retain the nine provisional Ailment inheritance profiles.
+4. Resolve or explicitly retain the four disputed Support inheritance profiles.
+5. Reconcile the skill-name terminology disagreement.
+6. Reconcile the 241-versus-240 recipe-count disagreement.
+7. Research Triangle Spread only after the preceding work is satisfactorily addressed.
+8. Only then begin fishing and bug-catching, followed by gardening and other roadmap items.
+
+Do not begin December–January calendar research without separate authorization. The latest confirmed in-game date remains May 23, 2011.
 
 ### Required next-chat continuation prompt
 
-Continue Inaba Log from the live repository, not from assumptions. First read this entire AI_WORKING_README.md, README.md, ROADMAP.md, SOURCES.md and PERSONA_RESEARCH_SPEC.md. Inspect the latest main, current feature branch, tree, recent commits, PR status, GitHub Actions and Pages deployment. The published main baseline is v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143; PR #28 is merged as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad; main smoke run 46297433734 passed 386/386 and Pages deployment run 46297433487 succeeded. Current feature branch is audit/persona-acquisition-spoiler-guard-2026-11-29; candidate app/cache is v0.8.0 / inaba-web-v080-persona-acquisition-spoiler-guard-1. Check whether its PR has since been opened and inspect the exact latest head.
+Continue Inaba Log from the live GitHub repository, not from assumptions. First read this entire AI_WORKING_README.md, README.md, ROADMAP.md, SOURCES.md and PERSONA_RESEARCH_SPEC.md. Verify `main` and the existing feature branch, PR #33, PRs #31/#32, the latest commit, GitHub Actions and deployment status before editing. Published main remains v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143. The existing candidate branch is `audit/persona-acquisition-spoiler-guard-2026-11-29`; PR #33 is open/unmerged at 963c184171b5c1ddaa291d534d6d2c083b302c15. Latest verified Actions run 46319904450 passed 469/469 on that exact HEAD. Candidate v0.8.0 is not live. Actual candidate mobile/browser visual QA remains outstanding.
 
-Finish the focused Persona acquisition/prerequisite and project-wide spoiler-gate audit. Preserve the explicit acquisition statuses: 75 profiles with source-listed candidate pools, 14 route-existence disagreements (13 with no pool assigned and one with disputed candidate pools), two not-applicable no-pool profiles, and two additional location-only disagreements; no Persona-specific Social Link gate identified in consulted sources for this band; story/route status 75 dungeon-access, 12 ingredient-access, two special-spread and one starting Persona; all 90 minimum protagonist fusion levels equal base level; no individual story prerequisite identified for normal fusion; general advanced fusion menu July 10 versus specific Cross/Star recipe availability July 20 are separate milestones. Preserve 77/9/4 inheritance status, the Panic Boost/Confuse Boost terminology note, and the 241-versus-240 recipe-count disagreement. Skill-card locations, recipe-specific inherited-skill chains, Triangle Spread and the remaining 115 full Persona profiles remain incomplete.
+Continue the Persona research in this order: skill-card locations; recipe-specific inherited-skill chains; nine provisional Ailment inheritance profiles; four disputed Support profiles; one skill-name terminology disagreement; 241-versus-240 recipe-count disagreement; then Triangle Spread. Do not begin fishing or bug-catching until all these earlier priorities are satisfactorily addressed. Do not begin December–January calendar research without separate authorization.
 
-Do not begin fishing/bug-catching until this audit and spoiler-gate PR is accepted and merged. Do not begin December–January calendar research without separate authorization. The latest confirmed in-game date remains May 23, 2011. Never infer an encounter from date, level, route or guide. Never expose unconfirmed identities or associated details. Preserve inaba-log-v01, save schema, stable IDs, JSON backup/restore compatibility and personal progress. Use GitHub feature branches, GitHub Actions and PRs only. Never use Netlify. Leave the PR open until the user explicitly authorizes merging. Verify the main smoke run and GitHub Pages deployment after an authorized merge; do not claim visual QA unless it was actually performed.
+Skill-card source audit: the Megami Tensei Wiki card catalogue, GameFAQs TenSquare3 and Raidramon0 guides, HayateButler's Steam guide, and Bright Rock Media provide useful but conflicting records. Hollow Forest is listed as ranks 4–10 by TenSquare3/Bright Rock but as having no Shuffle Time skill cards by Raidramon0/Steam. Assault Dive and Trafuri rank claims conflict; Matarukaja/Marakukaja/Masukukaja price claims differ. The natural-skill dataset has 183 definitions and no card locations. Do not claim the card catalogue is indexed or complete.
+
+Worked inheritance research: RPG Site and Zoel's GameFAQs guide cover the Empress requests; TenSquare3's chronological guide adds source-specific progression chains. Early normal recipes and their target skill-category eligibility have been checked against the current candidate data. The in-range Cross/Star ingredient sets match existing special recipe records. Higher-level requests still need additional validation. Triangle Spread alternatives are excluded. Store source-backed worked routes, not universal guarantees.
+
+Preserve all existing spoiler rules: all 205 Persona names searchable; 90 full profiles and 115 summary-only; ten user-known Social Link names are name-only entries; detailed information remains behind explicit encounter confirmation; name visibility never confirms an encounter; the seven-day future-detail boundary remains separate. The latest confirmed in-game date is May 23, 2011. Preserve `inaba-log-v01`, save schema, stable IDs and JSON backup compatibility. Do not merge or deploy without explicit user authorization. GitHub Pages only; never use Netlify. Work on the existing feature branch, use GitHub Actions, review complete diffs, and follow the streaming-safe stage/checkpoint protocol.

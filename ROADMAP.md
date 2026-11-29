@@ -4,16 +4,17 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 
 ## Current priorities and next research sequence (2026-11-29)
 
-This is the authoritative forward-looking priority order. Older roadmap sections below are historical snapshots and may describe earlier plans or pre-merge states.
+This is the authoritative forward-looking priority order. Older roadmap entries below are historical records and must not override this status.
 
-1. **Finish the focused Persona acquisition/prerequisite audit and project-wide spoiler gates.** The candidate is being developed on audit/persona-acquisition-spoiler-guard-2026-11-29. Do not mark the 1–40 acceptance gate complete until its PR passes GitHub Actions, is explicitly authorized and merged, and the Pages deployment is verified.
-2. **Fishing and bug-catching tracker.** Begin only after the Persona audit and spoiler-gate work is accepted and merged.
-3. **Gardening and harvest planner.**
-4. **Shopping and item guide:** stock, exchanges, item uses, buy/keep/sell guidance and quest/material cross-links.
-5. **Search improvements and connected trackers:** expand search across indexed daily-life and reference data; connect quest, inventory, book, fish and bug progress where safe and useful.
-6. **Remaining Persona compendium:** extend beyond base level 40 toward the long-term 205-Persona target, with the same provenance and spoiler standards.
-7. **Optional activities and collections:** scooter trips, movies, dolls, collectibles, books and other optional systems.
-8. **December–January datebook expansion:** do not begin without separate user authorization. This is not the next project task.
+1. **Skill-card acquisition research and indexing.** Reconcile the full P4G card catalogue, first-acquisition methods, Shuffle Time rank/dungeon evidence, Chagall Persona/level sources, Marie prices, Tanaka alternatives and source conflicts. Preserve encounter and seven-day spoiler gates.
+2. **Recipe-specific inherited-skill chains.** Add source-backed worked routes with exact intermediate recipes, skill donors, learn levels/card alternatives, receiving-Persona inheritance eligibility and source confidence. Do not represent selected walkthrough routes as a universal planner.
+3. **Nine provisional Ailment inheritance profiles.** Resolve or explicitly retain the category evidence for all nine.
+4. **Four disputed Support inheritance profiles.** Reconcile category-level disagreements without inferring from type labels alone.
+5. **One skill-name terminology disagreement.** Preserve the canonical P4G name and alternate label with provenance.
+6. **241-versus-240 recipe-count disagreement.** Recheck the formula and retain both source claims if unresolved.
+7. **Triangle Spread research.** Keep deferred until the preceding work is satisfactorily addressed; do not silently add it to the current fusion scope.
+
+Only after these Persona research priorities are satisfactorily addressed may fishing and bug-catching begin. Gardening, shopping/item research, search improvements, remaining Persona levels and optional activities follow. December–January calendar research still requires separate explicit authorization.
 
 ### Persona 1–40 acceptance gate
 
@@ -27,7 +28,7 @@ The focused audit distinguishes source-listed candidates from confirmed availabi
 
 Inheritance status: 77 profiles cross-checked, nine provisional Ailment eligible-category sets, and four disputed Support eligible-category sets. A secondary P4G fusion dataset corroborates inheritance-type labels only. One skill-name terminology disagreement and one 241-versus-240 recipe-count disagreement remain explicit.
 
-Skill-card locations and recipe-specific inherited-skill chains are not indexed. The 183 skill definitions are natural-skill data only; the normal fusion matrix records ingredient pairs and result eligibility, not a guaranteed skill-transfer path. These are deferred enhancements, not marked complete.
+Skill-card and recipe-chain source research has started, but neither dataset is indexed yet. The 183 skill definitions are natural-skill data only; the normal fusion matrix records ingredient pairs and result eligibility, not a guaranteed skill-transfer path. Card rank, dungeon, price and source claims remain disputed across guides. Worked inheritance routes are being checked against the actual recipe matrix and target inheritance eligibility. Do not mark either feature complete until the data, provenance, spoiler gates and regression tests are implemented.
 
 ### Current project state
 
@@ -35,7 +36,7 @@ Skill-card locations and recipe-specific inherited-skill chains are not indexed.
 - PR #28 was squash-merged as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. It contains the Daily-life Quick Reference and Persona 1–40 foundation.
 - GitHub Pages deployment run 46297433487 completed successfully. Latest main smoke run 46297433734 passed 386/386.
 - Published service-worker cache is inaba-web-v079-persona-1-40-complete-1. GitHub Pages only; do not use Netlify, previews or Netlify workflows.
-- Current feature branch: audit/persona-acquisition-spoiler-guard-2026-11-29; open PR #33 targets main. Candidate app/cache version: v0.8.0 / inaba-web-v080-persona-acquisition-spoiler-guard-1. PRs #31 and #32 remain open, unmerged research proposals; their differing classifications have been reconciled in PR #33, but the underlying source disagreements remain unresolved. Do not merge duplicate research branches. PR #32's head passed 393/393 (run 46301947561). PR #33's latest completed GitHub Actions smoke run 46319726748 (functional/test head 96b27f96cab12b238b395cb1d857d8c8c6da7aec) passed 469/469, including rendered-surface checks across every public screen, dashboard panel and Persona subpanel, accessible labels, raw public-document links, name-only navigation exceptions, quest gates, quest search, acquisition-status counts, provenance source IDs and inheritance research notes. The suite is mocked-DOM; manual mobile/browser visual QA remains outstanding. PR #33 remains open and unmerged. PRs #31 and #32 remain open research proposals whose classifications are reconciled in PR #33; the underlying source disagreements remain explicit. The candidate is not live.
+- Current feature branch: audit/persona-acquisition-spoiler-guard-2026-11-29; open PR #33 targets main. Candidate app/cache version: v0.8.0 / inaba-web-v080-persona-acquisition-spoiler-guard-1. PRs #31 and #32 remain open, unmerged research proposals; their differing classifications have been reconciled in PR #33, but the underlying source disagreements remain unresolved. Do not merge duplicate research branches. PR #32's head passed 393/393 (run 46301947561). PR #33's latest completed GitHub Actions smoke run 46319904450 (PR #33 HEAD 963c184171b5c1ddaa291d534d6d2c083b302c15) passed 469/469, including rendered-surface checks across every public screen, dashboard panel and Persona subpanel, accessible labels, raw public-document links, name-only navigation exceptions, quest gates, quest search, acquisition-status counts, provenance source IDs and inheritance research notes. The suite is mocked-DOM; manual mobile/browser visual QA remains outstanding. PR #33 remains open and unmerged. PRs #31 and #32 remain open research proposals whose classifications are reconciled in PR #33; the underlying source disagreements remain explicit. The candidate is not live.
 - The candidate adds screen-level filtering so unconfirmed character descriptions, schedules, candidate rows, quest details, search results, combat stats and recommendations are hidden rather than only name-masked. It also makes all 205 Persona names searchable and shows ten player-known Social Link names as name-only directory entries; associated details remain encounter-gated. The live v0.7.9 still has the older identity-name guard; do not claim the stronger filtering is live yet.
 - No save key, local save schema, stable IDs, JSON backup format or personal progress is changed. Reference data remains separate from personal save data.
 - The latest explicitly confirmed playthrough checkpoint remains May 23, 2011. Never infer later progress or ask the user to inspect future calendar details.

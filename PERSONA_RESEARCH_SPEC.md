@@ -43,8 +43,9 @@ Owned-only fusion and availability recommendations require the actual local rost
 ### Deferred
 - Triangle Spread / three-Persona fusion.
 - Other advanced or New Game+ fusion systems.
-- Full skill-card acquisition catalogue, per-card Shuffle Time/Chagall locations and complete eight-slot optimization.
-- Recipe-specific inherited-skill chain planning and guaranteed/possible transfer paths for each recipe.
+- Full skill-card acquisition catalogue and per-card Shuffle Time/Chagall/Tanaka locations (now the next research priority; not yet indexed).
+- Curated recipe-specific inherited-skill chains and, later, a generic chain planner (worked-route research has begun; no chain data is yet indexed).
+- Complete eight-slot optimization.
 - Personal owned-only fusion routing until a current roster/compendium is supplied.
 
 Do not describe the first release as covering all fusion mechanics. It covers normal and fixed special fusion; Triangle Spread is explicitly deferred.
@@ -74,6 +75,26 @@ Each Persona record should support:
 - Effect, target, cost and other mechanical fields where sourced
 - Unique-skill status, if applicable
 - Skill-card availability/source, only when verified
+
+### Skill-card acquisition records
+A card record must be separate from natural Persona skill progression and should include:
+- Stable card ID and canonical P4G skill ID/name/category.
+- Shuffle Time rank and source-specific dungeon availability claims, preserving non-exclusive/low-probability notes.
+- First-acquisition method flags: Shuffle Time, Chagall Cafe, Tanaka Sunday TV shopping, or source-specific alternatives.
+- Chagall donor Persona ID and exact learn level, where applicable.
+- Marie registration/re-purchase price, kept distinct from first-acquisition location.
+- Source IDs, access date, confidence, alternate claims, unresolved rank/price/location disagreements and spoiler tier.
+- A missing card record must not be inferred from the natural-skill catalogue; not every game skill has a card, and not every card skill appears in the current 183 natural-skill definitions.
+
+### Recipe-specific inherited-skill chain records
+A worked chain must be stored as a source-specific route, not as a universal recipe guarantee. Each route should include:
+- Requested result Persona and target skill.
+- Ordered intermediate steps, each with fusion type, ingredient IDs, result ID and any special-spread requirement.
+- The exact ingredient carrying the target skill, whether it is innate, naturally learned at a stated level or obtained from a skill card.
+- A per-step check that the receiving Persona's inheritance type permits the skill category; ingredient possession alone is insufficient.
+- Player-level/result-level requirements, special-spread unlock timing and any known route prerequisites.
+- Alternate valid routes, source-specific disagreements, confidence and verification status.
+- A clear distinction between a worked guide route, a possible inherited skill, a manually selectable skill and a guaranteed outcome. Do not claim guaranteed inheritance unless the game's transfer rules and every step are verified.
 
 ### Inheritance
 - Persona inheritance type
@@ -254,7 +275,7 @@ Do not overwrite the working curated recommendations or personal roster. Keep re
 - Profile pages and searchable index use the same canonical records.
 - Existing roster/save data and current app functions remain compatible.
 - Existing smoke tests pass, with regression tests for screen-level spoiler gates and data integrity.
-- Skill-card acquisition locations and recipe-specific inherited-skill chains are clearly labelled deferred; they are not represented as complete in the first release.
+- Skill-card acquisition and recipe-specific chain research are explicitly tracked as the next Persona priorities; neither is represented as indexed or complete in v0.8.0.
 
 ## 14. Explicit non-goals for this planning phase
 
@@ -271,6 +292,6 @@ The current audit explicitly distinguishes:
 - 77 cross-checked inheritance profiles, nine provisional Ailment category sets and four disputed Support category sets;
 - one skill-name terminology disagreement and one 241-versus-240 recipe-count disagreement.
 
-The skill-card catalogue/locations and recipe-specific inherited-skill chain planner remain deferred. The current skill dataset contains natural skill definitions and progression only; the normal fusion matrix stores ingredient pairs and result eligibility, not a guaranteed transfer path. Triangle Spread is not included. Do not imply these features are complete.
+Skill-card acquisition and recipe-specific inherited-skill chains remain unimplemented and are now the next research priorities. The current skill dataset contains natural skill definitions and progression only; the normal fusion matrix stores ingredient pairs and result eligibility, not a guaranteed transfer path. Initial chain research is limited to curated source-backed routes; it does not authorize a generic planner. Triangle Spread is not included. Do not imply these features are complete.
 
 This specification does not authorize changes to the user's save data, local-storage key, schema, roster, inventory, calendar progress or saved plans. It does not authorize December–January calendar expansion. After the acquisition audit and spoiler gates are accepted and merged, the next planned feature is the fishing and bug-catching tracker.
