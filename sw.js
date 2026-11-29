@@ -1,5 +1,5 @@
-const CACHE='inaba-web-v063-may-week-focus-1';
-const ASSETS=['./','./index.html','./data/daily-life.js','./data/late-calendar.js','./data/expansion.js','./data/bathhouse.js','./app/strategist.js','./app/coverage.js','./lite.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='inaba-web-v064-persona-index-1';
+const ASSETS=['./','./index.html','./data/daily-life.js','./data/late-calendar.js','./data/expansion.js','./data/bathhouse.js','./data/persona-index.js','./app/strategist.js','./app/coverage.js','./lite.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 const base=new URL(self.registration.scope);
 const allowed=new Set(ASSETS.map(p=>new URL(p,base).href));
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
