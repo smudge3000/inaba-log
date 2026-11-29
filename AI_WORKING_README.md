@@ -53,7 +53,7 @@ Never claim a test, browser check, deployment, or merge succeeded unless the rel
 
 - Never reveal future story developments, character revelations, plot twists, future dungeons/bosses/events, endings, outcomes, or story associations.
 - This applies to code comments that are surfaced in explanations, source notes, documentation, examples, UI text, previews, and user-facing research summaries.
-- The detailed daybook currently covers **May 23–July 31, 2011**. The next planned pair is August + September, but it is gated on June/July being source-reviewed, checked in-game where possible, and accepted by the user as accurate. Do not begin the next pair until that gate is met.
+- The detailed daybook now covers **May 23–September 30, 2011**. June/July were accepted with documented source limitations; August/September have been source-reviewed. The next pair is October + November, subject to the user's explicit authorization. Each pair must include a cumulative accuracy audit of every earlier indexed month.
 - Do not casually mention future dates or content in user-facing explanations.
 - Public reference datasets may contain information that is not safe to display. Separate internal reference data from safe-to-show content.
 - Spoiler gates must be conservative and applied to every surface, including default search, filters, autocomplete, cards, tooltips, notifications, and previews. Hiding a section alone is not sufficient if its contents leak elsewhere.
@@ -86,9 +86,9 @@ Never claim a test, browser check, deployment, or merge succeeded unless the rel
 - The user is not a programmer and does not want to be asked to run commands, inspect code, edit files, understand Git, or perform routine technical QA. The assistant should handle repository inspection, research, implementation, automated testing, documentation, branch/PR preparation, and deployment-status checks autonomously.
 - Ask the user only for information that genuinely requires their playthrough observation or a decision that belongs to them. Keep questions brief, spoiler-safe, and nontechnical. Do not ask them to verify June/July events while their latest confirmed date is still May 23; those dates have not yet been reached in the current playthrough.
 - Continue to distinguish source-supported findings, automated test coverage, user-reported site behavior, and actual in-game observations. Never relabel one as another.
-- June/July acceptance remains the user's decision. Do not begin the next calendar pair until the remaining research and available checks are documented and the user explicitly accepts June/July.
+- June/July acceptance was granted on 2026-11-29 with documented source limitations. Do not ask the user to inspect calendars or verify future dates when doing so could spoil their playthrough. In-game observations may be incorporated only when the user naturally reaches the relevant date and can report them without being exposed to future details.
 
-- The detailed day/night daybook covers May 23–July 31, 2011: nine May records, 30 June records, and 31 July records. August + September is the next planned pair, but must not start until June/July accuracy is accepted by the user.
+- The detailed day/night daybook covers May 23–September 30, 2011: nine May records, 30 June records, 31 July records, 31 August records, and 30 September records. The next pair is October + November, only after the user explicitly authorizes it.
 
 - The user has authorized planning and indexing both daytime and nighttime activities, important interactions, and relevant conditions for this range.
 - Keep the distinction between general game availability and eligibility in the user's personal save.
@@ -285,7 +285,7 @@ The following describes known indexed coverage, not a claim that every record ha
 - May schedule candidates are source-supported, not guaranteed NPC appearances. Weather and fixed daily events are marked cross-checked; exact Social Link schedule appearances remain unverified in-game. Keep these confidence levels separate.
 - The May daybook has a dedicated "Optional evening hangouts" section. Do not fold those into regular Social Link availability.
 - The May date-specific schedule reconciliation is complete at the source-review level, not at the in-game-verification level. Some guides disagree, and rank, job, weather, school, and dungeon state can affect availability.
-- The current detailed daybook ends **July 31, 2011**. The next pair is August + September, but do not begin it until June/July are confirmed as accurate by the user. Continue later pairs as October + November, December + January, then February + March; audit and accept each pair before moving to the next.
+- The current detailed daybook ends **September 30, 2011**. Continue later pairs as October + November, December + January, then February + March, subject to explicit user authorization for each pair. Every pair requires a cumulative audit from May 23 through the end of the newly completed pair.
 
 ### Other daily-life reference data
 Known counts from the roadmap and existing data work:
@@ -760,3 +760,50 @@ The user has now requested a full double-check of May–September and a live-sit
 9. Next pair is October + November, but only after the user accepts August/September and explicitly authorizes moving on.
 
 Latest confirmed in-game date remains May 23, 2011. Source review of later months does not confirm any future in-game encounter, rank, event or story progress.
+
+## 2026-11-29 — Current handoff: spoiler-safe cumulative calendar accuracy audits
+
+This section supersedes older calendar-expansion gates and handoff statements above wherever they conflict. Historical entries remain as a record of what was true at the time.
+
+### User review and spoiler boundary
+
+- The user has explicitly said they **cannot inspect the datebooks/calendars to check accuracy**, because reading them may expose story or character spoilers. Never ask the user to review, browse, screenshot, compare, or approve calendar details as a condition of accuracy work.
+- The assistant is responsible for research, source comparison, internal consistency checks, data audits, implementation QA, and regression testing. The user should not be made responsible for catching transcription errors or checking calendar completeness.
+- Ask the user only for genuine playthrough observations or choices that cannot be established from safe external evidence. Only ask when the user has naturally reached the relevant point, and phrase the question without naming or hinting at unconfirmed people, events, or outcomes.
+- A source-review status is not the same as in-game confirmation. Do not pretend that an unobserved in-game condition has been verified. Preserve a clearly labelled unresolved check when necessary; it must not become a user-facing spoiler or a blocker that forces the user to inspect future content.
+
+### Mandatory cumulative audit after every two-month pair
+
+Whenever a new pair of calendar months is researched and implemented, audit **the entire indexed datebook from May 23, 2011 through the end of the newly completed pair**, not only the two new months. For example, after October + November, recheck May through November; after December + January, recheck May through January.
+
+The cumulative audit must check, where applicable:
+1. Every date exists exactly once and month boundaries, weekday/date alignment, and playable-day restrictions are correct.
+2. Daytime and nighttime candidate lists, source attribution, Arcana-only labels, duplicate/missing/transcribed candidates, and the distinction between source-specific candidate sets.
+3. Weather at the stored time granularity, fixed events, school/exam/holiday restrictions, and conflicting forecasts.
+4. Unlocks, prerequisites, rank/route/job/club conditions, prior calls and invitations, dungeon-clear gates, and before/after-clear branches.
+5. Quests, deadlines, one-time books/rewards, missables, optional interactions, and trigger-date versus event-date placement.
+6. Conditional time-slot occupation, story-fixed blocks, homework/work/summer branches, and any effect on normal day/night availability.
+7. Identity masking, neutral wording, seven-day future-detail gating, search/filter/preview/accessibility/link surfaces, and accidental spoilers.
+8. Cross-month rules and transitions, including schedule exceptions that begin or end at month boundaries.
+9. Existing implementation and documentation consistency, including the general calendar, Social Links status helper, coverage counts, app version/cache if code/data changes, and offline asset list where applicable.
+
+When a real error is established, correct the original month rather than merely adding a note to the newest pair. Add or update regression tests so the correction cannot silently regress. Record the source and confidence. If guides disagree and the difference is not material to a deadline, missable, unlock, prerequisite, or major planning decision, document the disagreement without spending disproportionate time trying to force certainty. Never union distinct source lists into an invented exhaustive schedule.
+
+### Evidence and acceptance
+
+- Use the established two-guide policy: Neoseeker as the default route-oriented daily candidate source; Zoel as a separate chronological second opinion. Keep the Golden calendar matrix and other supplementary sources distinct by scope.
+- Distinguish source-listed candidates, independently cross-checked facts, in-game-confirmed observations, and unresolved/conditional information.
+- The user is not required to inspect or accept calendar pages visually. The user's approval is needed for moving to the next pair, not for personally validating every factual entry.
+- Current coverage is May 23–September 30, 2011. June/July acceptance was provided. August/September source review and implementation are complete. The next pair is October + November, but it must not begin until the user explicitly authorizes it.
+- The latest confirmed playthrough checkpoint remains May 23, 2011 unless the user explicitly updates it. Never infer later progress.
+
+### Current repository baseline at this handoff
+
+- Main merge commit: cfd4d727c781178560709153829c95b07f282eac.
+- PR #25, “Complete May–September calendar research and availability reconciliation,” is merged.
+- App version: v0.7.6.
+- Service-worker cache: inaba-web-v076-august-september-daybooks-1.
+- Latest recorded PR-head native smoke suite: 321/321 passed, run 46285616951, job 141417447868.
+- Main contains the May–September daybooks and documentation. GitHub Pages deployment success and live visual inspection were not independently verified in the preceding session; do not claim publication until verified.
+- GitHub Pages is the only intended production host. Do not invoke, open, configure, or rely on Netlify. The pre-existing Netlify GitHub App may post automated PR notifications; that is not use of Netlify by the assistant.
+- This documentation-only workflow update does not change application code, data, save schema, app version, or service-worker cache.
