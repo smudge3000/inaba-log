@@ -224,7 +224,8 @@ Implementation note: this is a functioning first searchable slice, not a claim o
 - [x] Preserve the seven-day future spoiler gate and local save format
 - [x] Add the data file to the offline cache and coverage audit
 - [x] Register source caveats and cross-checks in SOURCES.md
-- [ ] Run the full Node smoke suite and verify on real iPhone / desktop / offline
+- [x] Run the repository smoke-test logic in a mocked browser / file-system harness (164/164 checks passed)
+- [ ] Run the Node smoke suite locally and verify on real iPhone / desktop / offline
 - [ ] Continue auditing exact day-by-day NPC availability against in-game checks; schedule tables differ and can depend on job / dungeon / rank state
 
 Implementation note: the May 23–31 activity index is now a functioning first detailed calendar slice. Social Link lists are explicitly labelled schedule candidates, not guaranteed spawns. The user's current playthrough has not rescued Kanji, so the May 24 and May 31 cooking events and May 29 Kanji-gated special invite are marked conditional / unavailable until that prerequisite is met. No save migration was introduced.
