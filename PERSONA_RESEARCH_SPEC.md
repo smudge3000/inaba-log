@@ -224,4 +224,4 @@ Do not overwrite these working features. Extend them incrementally after the res
 
 ## 14. Explicit non-goals for this planning phase
 
-This specification does not claim that the 205 Persona dataset or the 1–40 milestone has already been imported, verified or implemented. The current 20-entry level 22–30 index is only a partial starter dataset, not completion of the new range. This document update does not change the website UI, add unverified Persona recommendations, or modify the user's save data. Those are later tasks after research and schema review.
+This specification does not claim that the 205 Persona dataset or the 1–40 milestone has already been imported, verified or implemented. The current 90-entry base-level 1–40 index is a structured first pass; it does not yet satisfy the complete profile, acquisition, inheritance, provenance and fusion acceptance criteria. This document update does not change the website UI, add unverified Persona recommendations, or modify the user's save data. Those are later tasks after research and schema review.
