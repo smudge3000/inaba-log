@@ -1417,7 +1417,8 @@ const personaIndexData = [
           "arcanafuse-persona-profile",
           "megaten-fusion-tool-p4g-golden-data"
         ],
-        "verification": "single_source"
+        "verification": "disputed",
+        "notes": "ArcanaFuse profile labels the level-32 passive Panic Boost; Megami Tensei Wiki P4G skill and Persona pages use Confuse Boost for the same learned level/effect. Retain Confuse Boost as the currently cross-supported P4G English skill name and keep the alternate label visible in source notes."
       },
       "inheritanceType": {
         "sources": [
@@ -1429,7 +1430,20 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
-    }
+    },
+    "sourceConflicts": [
+      {
+        "field": "learnset.level32",
+        "primary": "Confuse Boost",
+        "alternate": "Panic Boost",
+        "sources": [
+          "megatenwiki-p4g-ganga",
+          "megatenwiki-p4g-confuse-boost",
+          "arcanafuse-ganga-profile"
+        ],
+        "status": "nomenclature_disagreement"
+      }
+    ]
   },
   {
     "id": "parvati",
