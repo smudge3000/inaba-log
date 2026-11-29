@@ -1,6 +1,8 @@
 // Run from repo root: node tests/smoke.cjs
 const fs=require('node:fs');
 const html=fs.readFileSync('index.html','utf8');
+const lite=fs.readFileSync('lite.html','utf8');
+const personaSpec=fs.readFileSync('PERSONA_RESEARCH_SPEC.md','utf8');
 const data=fs.readFileSync('data/daily-life.js','utf8');
 const bathhouse=fs.readFileSync('data/bathhouse.js','utf8');
 const sw=fs.readFileSync('sw.js','utf8');
@@ -161,6 +163,9 @@ b.go('Personas');tab('Index','personaTab');b.setPersonaIndexReveal(true);noUncon
 b.go('Sources');noUnconfirmedIdentity('Sources screen masks unconfirmed identities and linked identity URLs');
 b.go('Missables');noUnconfirmedIdentity('Missables screen masks unconfirmed identities');
 b.go('My save');check('spoiler confirmation controls available',output().includes('encounter confirmations')&&output().includes('confirmedIdentityInput'));
+check('legacy read-only page warns and confirms external spoiler links',lite.includes('unconfirmed identities')&&lite.includes('window.confirm'));
+check('Persona research spec keeps player-specific progress private',personaSpec.includes('Do not store the user\'s current date')&&!personaSpec.includes('usual party'));
+const publicDocPaths=['README.md','ROADMAP.md','SOURCES.md','AI_WORKING_README.md','PERSONA_RESEARCH_SPEC.md','tests/smoke.cjs','lite.html'];const publicDocs=publicDocPaths.map(path=>fs.readFileSync(path,'utf8').replace(/\\]\([^)]*\\)/g,']')).join(' ').toLowerCase().replace(/[_-]+/g,' ');const publicDocLeaks=b.spoilerIdentityCatalog().filter(x=>x.name.length>=3&&hasIdentity(publicDocs,x.name.toLowerCase()));check('public documentation and test fixtures avoid unconfirmed identity names',publicDocLeaks.length===0);
 const socialIdentity=b.spoilerIdentityCatalog().find(x=>x.type==='social'&&!b.identityIsConfirmed(x));
 if(socialIdentity){b.go('My save');document.querySelector('#confirmedIdentityInput').value=socialIdentity.name;handlers.click({target:{closest(){return {dataset:{act:'confirmIdentity'}}}}});check('manual identity confirmation saved in existing reveal object',b.state.reveal.confirmedIdentities.includes(socialIdentity.name)&&JSON.parse(memory.get('inaba-log-v01')).reveal.confirmedIdentities.includes(socialIdentity.name));}
 
