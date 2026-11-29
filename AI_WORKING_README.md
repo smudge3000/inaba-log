@@ -877,8 +877,8 @@ The cumulative audit corrected these quest records in `data/daily-life.js`:
 
 ### Final validation and exact handoff (2026-11-29)
 
-- Latest full code/test head: `443b2ec393af29fded3845215843018460b51ab3`. The current PR head is `39aeef303481061d0bac23fa0c01117f6e16f3f3`; the only later change was this documentation-only notice about the automatic bot comment.
-- GitHub Actions run: `46288477317` — **success, 350/350 smoke tests passed** on code/test head `443b2ec393af29fded3845215843018460b51ab3`, job `141426424948`. The later `39aeef3` commit only updated this AI handoff notice; no app code or tests changed.
+- Latest full code/test head: `443b2ec393af29fded3845215843018460b51ab3`. Subsequent commits on the PR branch only updated the AI handoff, roadmap and automatic-preview integration notice; no application code, calendar data or smoke tests changed. Check PR #26 for the exact current branch head before continuing.
+- GitHub Actions run: `46288477317` — **success, 350/350 smoke tests passed** on code/test head `443b2ec393af29fded3845215843018460b51ab3`, job `141426424948`. All commits after code/test head `443b2ec` were documentation-only; no app code or tests changed.
 - Earlier failing runs were superseded by this final passing run. Do not report those earlier failures as current.
 - PR #26 is open, targets `main`, and remains unmerged. Main remains at `cfd4d727c781178560709153829c95b07f282eac`.
 - App version is v0.7.7; cache key is `inaba-web-v077-october-november-daybooks-1`.
