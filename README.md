@@ -13,7 +13,7 @@ Inaba Log combines a date-based daybook, daily planning, quests, classroom and e
 - Browse the Calendar without changing your saved date; use the explicit date action when you want to update it.
 - Future details more than seven in-game days ahead are hidden by default. The Calendar includes an explicit reveal control for users who choose to see them; confirming an identity does not bypass this separate future-detail boundary.
 - Treat Social Link schedules as candidates, not guarantees. Rank, weather, jobs, invitations, story progression, and dungeon completion can change availability.
-- Detailed daybook coverage currently spans May 23–September 30, 2011. June and July include date-specific daytime and nighttime Arcana candidate lists from human-authored daily walkthroughs, with weekly estimates shown separately. Optional evening hangouts, fixed/group study activities, and invitation triggers/events are indexed separately, with cross-links where one conditional event appears in more than one section. These are source-supported route candidates, not guaranteed appearances or in-game-confirmed availability. Source conflicts and verification limits are documented in SOURCES.md. Selected-date timeline notes use generic event-category wording and Arcana labels.
+- Detailed daybook coverage currently spans May 23–November 30, 2011 (192 dates). June and July include date-specific daytime and nighttime Arcana candidate lists from human-authored daily walkthroughs, with weekly estimates shown separately. Optional evening hangouts, fixed/group study activities, and invitation triggers/events are indexed separately, with cross-links where one conditional event appears in more than one section. These are source-supported route candidates, not guaranteed appearances or in-game-confirmed availability. Source conflicts and verification limits are documented in SOURCES.md. Selected-date timeline notes use generic event-category wording and Arcana labels.
 - Your journal, plans, roster, and progress are stored locally in your browser. Export a JSON backup before changing devices or clearing browser data.
 
 ## Current playthrough and verification status
@@ -22,15 +22,17 @@ The latest user-confirmed in-game checkpoint is **May 23, 2011**. The user repor
 
 ## Calendar expansion sequence
 
-The August/September pair has been source-reviewed and indexed. June/July acceptance was provided on 2026-11-29. The user has explicitly said they cannot inspect calendar pages for accuracy because viewing them risks spoilers. Do not ask them to review, screenshot, or validate calendar details. The assistant is responsible for source research and accuracy checks. Do not begin October/November until the user explicitly authorizes the next pair. Source cross-checking and in-game confirmation must be tracked separately; indexed does not mean confirmed.
-
-Continue the rest of the in-game year in pairs: **October–November**, then **December–January**, and finally **February–March**. Audit each pair before starting the next. This is the planned sequence, not permission to skip the June/July verification gate.
+The May 23–November 30 daybook contains 192 date records. October/November have been source-reviewed, not in-game-confirmed. June/July acceptance was provided on 2026-11-29. The user cannot inspect future calendar pages for accuracy because viewing them risks spoilers. Do not ask them to review, screenshot, or validate calendar details. The assistant is responsible for source research and accuracy checks. Continue the rest of the year in pairs: **December–January**, then **February–March**, with a cumulative audit after each pair. Source cross-checking and in-game confirmation must be tracked separately; indexed does not mean confirmed.
 
 ## Data and spoiler policy
 
 This is an unofficial fan project. Game facts are independently summarized and cross-referenced in SOURCES.md. Coverage counts describe indexed records, not full accuracy or in-game verification. Unknown and conditional details are labelled rather than guessed.
 
 The app masks unconfirmed character and story-related identities across rendered pages. An identity is shown only after an explicit encounter confirmation, a manually tracked Social Link rank, a roster entry, or a Seen flag. Boss and later-area guidance has separate reached-area gates. The seven-day future-detail boundary remains independent and cannot be bypassed by confirming an identity. Never infer that a player has met someone from the calendar date alone. This is a display safeguard, not encryption: the public repository's source files and client-side data can still be inspected by someone deliberately examining the code.
+
+## Current research priorities
+
+The next work sequence is: (1) Daily-life Quick Reference, (2) complete Persona indexing for base levels 1–40 inclusive, (3) fishing and bug-catching tracker, (4) gardening and harvest planner, (5) shopping and item guide, (6) broader search and connected trackers, (7) remaining Persona levels toward all 205, and (8) optional activities and collections. **Fishing work must not begin until the full Persona 1–40 milestone is complete.** The 1–40 milestone includes complete profiles and validated normal/special fusion coverage for in-range results, not merely a list of names and levels. See [PERSONA_RESEARCH_SPEC.md](PERSONA_RESEARCH_SPEC.md) and [ROADMAP.md](ROADMAP.md).
 
 ## Development
 
@@ -101,3 +103,8 @@ Current detailed coverage: May 23–September 30, 2011. Next pair: October + Nov
 - The user also wants every repository update explained in plain language: what changed, why it matters, what they will notice, and what remains uncertain.
 - Next pair: December + January, pending explicit user authorization.
 - Current code update is in PR #26 and is not merged or published. App version is v0.7.7; all 350 smoke tests pass on the current PR head. Check deployment status after an authorized merge before reporting anything as live.
+
+
+## Latest repository update (2026-11-29)
+
+The active release candidate is PR [#26](https://github.com/smudge3000/p0gger0n1/pull/26), which contains the October/November daybook and cumulative May–November audit. This update also resets the next Persona research milestone to every Persona with base level 1–40 inclusive and places it ahead of fishing/bug-catching. The research specification, roadmap and AI handoff define the required profile, source, spoiler and fusion coverage. **The 1–40 data itself is not yet complete and is not claimed to be present.** PR #26 remains subject to validation and GitHub Pages publication; check the AI handoff for the current merge/deployment state.
