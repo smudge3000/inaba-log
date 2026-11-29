@@ -383,6 +383,7 @@ Each pair must be researched, tested, and accepted before starting the next. Thi
 - [x] Keep the July 12 evening-weather disagreement and July 2 weekday discrepancy visible.
 - [x] Bump the app label to v0.7.3 and the service-worker cache key to `inaba-web-v073-july-study-invitation-qa-1` so updated static data is not served from the old cache.
 - [x] Add regression assertions for the July 11 fixed study, route-specific July 15 invitation caveat, and the single July 17 group-study/day-off event.
+- [x] Native GitHub Actions Node 22.23.5 smoke suite: 276/276 passed on PR #22 head `9169eb85c39ca7017ea0b500b66cf4c8c171ac2a` (run `46231088169`, job `141246812473`). The subsequent AI handoff sync advances the branch; recheck the live head's Actions result.
 - [ ] Complete real in-game checks for invitation eligibility, date-specific availability, and disputed weather. Do not claim the June/July calendar is in-game confirmed.
 - [ ] Complete real iPhone, desktop browser, offline, and live GitHub Pages visual checks.
 - [ ] Wait for the user to review and accept June/July before starting August + September.
