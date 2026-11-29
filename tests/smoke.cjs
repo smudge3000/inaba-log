@@ -151,6 +151,15 @@ check('July optional movie outing indexed',a.julyCalendarData['2011-07-16'].opti
 a.setDate('2011-06-11');const june11Card=a.monthlyCalendarCard('2011-06-11');a.setDate('2011-06-12');const june12Card=a.monthlyCalendarCard('2011-06-12');
 check('June phone trigger and accepted hangout sections render on separate dates',june11Card.includes('Phone invitations')&&june12Card.includes('Other optional outings')&&june12Card.includes('Optional evening hangouts'));
 check('Daybook candidate rows do not expose directory identities',!a.linkDirectory.some(([arc,name])=>name&&june12Card.includes(name)));
+const daybookPairs=[...Object.entries(a.juneCalendarData),...Object.entries(a.julyCalendarData)];
+const arcanaLabels=new Set(a.linkDirectory.map(([arc])=>arc+' Arcana'));
+const allMeetingRows=daybookPairs.flatMap(([,record])=>(record.dayLinks||[]).concat(record.nightLinks||[]));
+check('all 61 June/July dates have Arcana-only, source-attributed daily meeting lists',daybookPairs.length===61&&daybookPairs.every(([,record])=>Array.isArray(record.dayLinks)&&Array.isArray(record.nightLinks))&&allMeetingRows.every(([label,slot,note])=>arcanaLabels.has(label)&&['Daytime','Nighttime'].includes(slot)&&note==='Neoseeker daily walkthrough candidate; conditional, not guaranteed.'));
+check('June/July daily meeting lists contain no duplicate Arcana candidates',daybookPairs.every(([,record])=>['dayLinks','nightLinks'].every(key=>{const labels=(record[key]||[]).map(row=>row[0]);return labels.length===new Set(labels).size})));
+const juneHangoutDates=Object.entries(a.juneCalendarData).filter(([,record])=>record.eveningHangouts?.length).map(([date])=>date);
+const julyHangoutDates=Object.entries(a.julyCalendarData).filter(([,record])=>record.eveningHangouts?.length).map(([date])=>date);
+check('June optional evening hangout dates match the published route index',juneHangoutDates.join('|')==='2011-06-01|2011-06-05|2011-06-06|2011-06-07|2011-06-10|2011-06-12|2011-06-15');
+check('July optional evening hangout dates match the published route index',julyHangoutDates.join('|')==='2011-07-03|2011-07-04|2011-07-05|2011-07-13|2011-07-15|2011-07-17|2011-07-24|2011-07-25');
 a.setDate('2011-07-17');const july17Card=a.monthlyCalendarCard('2011-07-17');
 check('July special day-off invitation section renders',july17Card.includes('Special day-off invitations')&&july17Card.includes('Priestess Arcana'));
 a.setDate('2011-05-23');
