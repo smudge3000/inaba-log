@@ -139,8 +139,8 @@ a.setDate('2011-06-12');check('Fusion forecast renders in daybook',a.monthlyCale
 
 check('June optional evening hangouts indexed',Object.values(a.juneCalendarData).reduce((n,x)=>n+(x.eveningHangouts?.length||0),0)===7);
 check('July optional evening hangouts indexed',Object.values(a.julyCalendarData).reduce((n,x)=>n+(x.eveningHangouts?.length||0),0)===8);
-check('June 12 phone invitation is separate from evening hangout',a.juneCalendarData['2011-06-12'].phoneInvitations?.length===1&&a.juneCalendarData['2011-06-12'].eveningHangouts?.length===1);
-check('July phone and day-off invitations indexed separately',a.julyCalendarData['2011-07-03'].phoneInvitations?.length===1&&a.julyCalendarData['2011-07-03'].dayOffInvites?.length===1&&a.julyCalendarData['2011-07-17'].dayOffInvites?.length===1);
+check('June 11 phone invitation is separate from June 12 hangout',a.juneCalendarData['2011-06-11'].phoneInvitations?.length===1&&a.juneCalendarData['2011-06-12'].optionalOutings?.length===1&&a.juneCalendarData['2011-06-12'].eveningHangouts?.length===1);
+check('July phone triggers and day-off activities indexed separately',a.julyCalendarData['2011-07-02'].phoneInvitations?.length===1&&!a.julyCalendarData['2011-07-03'].phoneInvitations?.length&&a.julyCalendarData['2011-07-03'].dayOffInvites?.length===1&&a.julyCalendarData['2011-07-15'].phoneInvitations?.length===1&&a.julyCalendarData['2011-07-17'].dayOffInvites?.length===1);
 check('July invitation trigger and date discrepancy are documented',a.julyCalendarData['2011-07-02'].invitationTriggers?.length===1&&a.julyCalendarData['2011-07-15'].invitationTriggers?.length===1);
 check('July optional movie outing indexed',a.julyCalendarData['2011-07-16'].optionalOutings?.length===1);
 a.setDate('2011-06-12');const june12Card=a.monthlyCalendarCard('2011-06-12');
