@@ -13,7 +13,7 @@ Inaba Log combines a date-based daybook, daily planning, quests, classroom and e
 - Browse the Calendar without changing your saved date; use the explicit date action when you want to update it.
 - Future details more than seven in-game days ahead are hidden by default. The Calendar includes an explicit reveal control for users who choose to see them; confirming an identity does not bypass this separate future-detail boundary.
 - Treat Social Link schedules as candidates, not guarantees. Rank, weather, jobs, invitations, story progression, and dungeon completion can change availability.
-- Detailed daybook coverage currently spans May 23–November 30, 2011 (192 dates). June and July include date-specific daytime and nighttime Arcana candidate lists from human-authored daily walkthroughs, with weekly estimates shown separately. Optional evening hangouts, fixed/group study activities, and invitation triggers/events are indexed separately, with cross-links where one conditional event appears in more than one section. These are source-supported route candidates, not guaranteed appearances or in-game-confirmed availability. Source conflicts and verification limits are documented in SOURCES.md. Selected-date timeline notes use generic event-category wording and Arcana labels.
+- Detailed daybook coverage currently spans May 23–November 30, 2011 (192 dates). Date-specific daytime/nighttime candidates, hangouts, study activities and invitation triggers are source-supported route candidates, not guaranteed appearances. Character-specific rows and Arcana labels are shown only after explicit encounter confirmation; otherwise associated details are hidden. Source conflicts and verification limits are documented in SOURCES.md.
 - Your journal, plans, roster, and progress are stored locally in your browser. Export a JSON backup before changing devices or clearing browser data.
 
 ## Current playthrough and verification status
@@ -22,21 +22,27 @@ The latest user-confirmed in-game checkpoint is **May 23, 2011**. The user repor
 
 ## Calendar expansion sequence
 
-The May 23–November 30 daybook contains 192 date records. October/November have been source-reviewed, not in-game-confirmed. June/July acceptance was provided on 2026-11-29. The user cannot inspect future calendar pages for accuracy because viewing them risks spoilers. Do not ask them to review, screenshot, or validate calendar details. The assistant is responsible for source research and accuracy checks. Continue the rest of the year in pairs: **December–January**, then **February–March**, with a cumulative audit after each pair. Source cross-checking and in-game confirmation must be tracked separately; indexed does not mean confirmed.
+The May 23–November 30 daybook contains 192 date records. October/November have been source-reviewed, not in-game-confirmed. December–January remains a possible future pair, but it requires separate explicit authorization and is not the next project task. Do not begin it without that authorization. The immediate sequence is the Persona acquisition/prerequisite audit, then fishing and bug-catching, gardening, shopping/item research, search improvements, remaining Persona levels, and optional activities. Any later calendar pair still requires a cumulative audit from May 23 and separate source-review versus in-game-confirmation labels.
 
 ## Data and spoiler policy
 
 This is an unofficial fan project. Game facts are independently summarized and cross-referenced in SOURCES.md. Coverage counts describe indexed records, not full accuracy or in-game verification. Unknown and conditional details are labelled rather than guessed.
 
-The app masks unconfirmed character and story-related identities across rendered pages. An identity is shown only after an explicit encounter confirmation, a manually tracked Social Link rank, a roster entry, or a Seen flag. Boss and later-area guidance has separate reached-area gates. The seven-day future-detail boundary remains independent and cannot be bypassed by confirming an identity. Never infer that a player has met someone from the calendar date alone. This is a display safeguard, not encryption: the public repository's source files and client-side data can still be inspected by someone deliberately examining the code.
+The published v0.7.9 release has an identity-name guard. The v0.8.0 candidate adds screen-level filtering so character-specific descriptions, schedules, candidate rows, search results, quest details, combat stats and recommendations are withheld, not merely name-masked. An identity is shown only after explicit encounter confirmation, a manually tracked Social Link rank, a roster entry, or a Seen flag. Dates, levels, routes and walkthroughs never count as confirmation. Boss and later-area guidance has separate reached-area gates. The seven-day future-detail boundary remains independent and cannot be bypassed by confirming an identity. This is a display safeguard, not encryption: public source files and client-side data can still be inspected.
 
 ## Persona research progress (2026-11-29)
 
-The base-level 1–40 milestone is complete in the combined feature branch: **90 full Persona profiles**, **598 natural skill progression rows**, **183 skill definitions**, **6,160 normal two-Persona recipes**, **two fixed special recipes**, and a **205-entry ingredient index**. All in-range profiles include five stats, seven affinities, inheritance categories, acquisition methods, Shuffle Time pools, protagonist-level gates, source provenance and spoiler metadata.
+The published v0.7.9 main branch contains the core base-level 1–40 Persona foundation: **90 full Persona profiles**, **598 natural skill progression rows**, **183 natural skill definitions**, **6,160 normal two-Persona recipes**, **two fixed special recipes**, and a **205-entry ingredient index**. The all-205 full compendium is still a later milestone. Triangle Spread is not included.
 
-Source disagreements are not hidden: 77 inheritance profiles are cross-checked, nine are provisional, four profile-level source disagreements are recorded, one skill-name terminology disagreement is documented, and one recipe-count disagreement is shown in the fusion UI. The remaining 115 Personas are ingredient summaries only; the all-205 full compendium is a later milestone. Triangle Spread remains deferred.
+The focused acquisition/prerequisite audit and stronger screen-level spoiler gates are being prepared on feature branch audit/persona-acquisition-spoiler-guard-2026-11-29 as a v0.8.0 candidate. It is not live until the user explicitly authorizes a merge and the GitHub Pages deployment is verified.
 
-All 90 profiles and all 205 ingredient identities remain behind encounter confirmation. The seven-day future-detail boundary is independent. The combined GitHub PR #28 also contains the Daily-life Quick Reference. It is merged into main as c7ecb57, the GitHub Pages deployment succeeded, and the main-branch automated smoke suite passed 386/386. Fishing and bug-catching are now the next research priority.
+The audit makes the route statuses explicit: 75 profiles have listed Shuffle Time pools; 13 have source disagreements about whether a Shuffle Time route exists; one starting Persona and one fixed-special-fusion Persona have no pool by design/not-applicable. No max-Social-Link-only result occurs in the 1–40 set, and no individual story prerequisite was identified for normal fusion results. The two special recipes require their respective Cross/Star Spread options. The general advanced-fusion menu is listed as opening July 10; the specific Cross/Star recipes are listed as available July 20. These are separate milestones, not contradictory dates.
+
+Inheritance status remains explicit: 77 profiles cross-checked, nine provisional Ailment eligible-category sets, and four disputed Support eligible-category sets. A secondary P4G fusion dataset corroborates inheritance-type labels only, not the eligible-category matrix. One skill-name terminology disagreement and one 241-versus-240 recipe-count disagreement remain documented.
+
+Skill-card locations and recipe-specific inherited-skill chains are **not indexed**. The 183 skill definitions are natural-skill data only; the fusion matrix stores ingredient pairs and result eligibility, not guaranteed inherited-skill paths. These are deferred enhancements, not silently marked complete.
+
+The v0.8.0 candidate also removes date-based Social Link visibility and filters associated character details across the Social Links, Plan, Calendar, Persona, Search, Quest, Combat, Tier List and strategist surfaces. Existing local save data remains separate and unchanged.
 
 ## Development
 
@@ -53,16 +59,16 @@ Changes should be made on feature branches and submitted as pull requests target
 
 ## Latest repository update (2026-11-29)
 
-PR [#28](https://github.com/smudge3000/p0gger0n1/pull/28) merged into `main` as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`, publishing the Daily-life Quick Reference and the completed Persona base-level 1–40 research milestone. The app is v0.7.9 with service-worker cache `inaba-web-v079-persona-1-40-complete-1`. Main-branch GitHub Actions smoke tests passed **386/386** (run 46297192168), and the GitHub Pages build/deployment succeeded (run 46297192089). No real-browser visual inspection is claimed.
+PR [#28](https://github.com/smudge3000/p0gger0n1/pull/28) merged into `main` as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`, publishing the Daily-life Quick Reference and the completed Persona base-level 1–40 research milestone. The app is v0.7.9 with service-worker cache `inaba-web-v079-persona-1-40-complete-1`. Main-branch GitHub Actions smoke tests passed **386/386** (run 46297433734), and the GitHub Pages build/deployment succeeded (run 46297433487). No real-browser visual inspection is claimed.
 
 ## June/July source research follow-up (2026-11-29)
 
 The June/July accuracy review has been extended to distinguish actual schedule gates from point bonuses and route-dependent invitations. New source checks confirm that the July 15 Strength-Arcana phone trigger has conflicting published rank conditions across club variants and walkthrough routes; no universal rank threshold is safe to encode. Matching-Arcana Personas improve relationship points but are not themselves an availability gate. The July 12 evening-weather disagreement remains unresolved. Calendar-matrix markers, daily walkthrough candidates, and weekly schedule estimates remain separate evidence types. No app code, calendar data, save format, version, or service-worker cache changed in this research-only follow-up. See SOURCES.md and AI_WORKING_README.md for the source-by-source findings and remaining checks.
 
 
-The Social Links directory also records unlock/job requirements and usual weekly patterns. These remain advisory: job-shift completion, route choice, multi-contact unlock flags, and current-dungeon state are not all represented in the personal save, so a datebook candidate or weekly estimate must not be treated as a guaranteed available meeting.
+The v0.7.9 Social Links directory still has a date-based visibility limitation. The v0.8.0 candidate removes date-based reveal and shows directory entries only after an explicit encounter confirmation or recorded rank. Once visible, weekly schedules and unlock/job requirements remain advisory: job-shift completion, route choice, multi-contact unlock flags and current-dungeon state are not all represented in the personal save.
 
-## Latest update — v0.7.4 June/July availability-gate correction (2026-11-29)
+## Historical release note — v0.7.4 June/July availability-gate correction (2026-11-29)
 
 The June/July source reconciliation now also corrects the Social Links directory's weekly status helper:
 
@@ -95,7 +101,7 @@ The user is not required to personally verify or approve factual calendar entrie
 Current detailed coverage: May 23–September 30, 2011. Next pair: October + November, pending explicit user authorization. See AI_WORKING_README.md for the complete operational checklist and current repository handoff.
 
 
-## Latest update: October + November (2026-11-29)
+## Historical release note — October + November (2026-11-29)
 
 - Detailed daybook coverage now runs from **May 23 through November 30, 2011**, with 192 date records.
 - Added 31 October dates and 30 November dates, including daytime/nighttime Arcana candidates, weather, fixed-event restrictions, invitations, quest checkpoints and missable reminders.
@@ -108,13 +114,13 @@ Current detailed coverage: May 23–September 30, 2011. Next pair: October + Nov
 - PR #26 has since been merged and published to GitHub Pages; see the publication record below. The current follow-up is PR #28, which proposes the Daily-life Quick Reference as v0.7.8. It is not merged or live.
 
 
-## Latest repository update (2026-11-29)
+## Historical repository update — PR #26 (2026-11-29)
 
 PR [#26](https://github.com/smudge3000/p0gger0n1/pull/26) was merged into `main` as `8c3b630f7f7178dcace2d175a479175b1dd47f46`. It publishes the October/November daybook and cumulative May–November audit, and resets the next Persona research milestone to every Persona with base level 1–40 inclusive, ahead of fishing/bug-catching. The research specification, roadmap and AI handoff define the required profile, source, spoiler and fusion coverage. **The 1–40 data itself is not yet complete and is not claimed to be present.** GitHub Pages deployment run [46290962813](https://github.com/smudge3000/p0gger0n1/actions/runs/46290962813) completed successfully; the live page was not independently visually inspected in this session.
 
 
-## Latest repository update — Daily-life Quick Reference (2026-11-29)
+## Historical pre-merge snapshot — Daily-life Quick Reference (superseded by published v0.7.9)
 
-PR [#28](https://github.com/smudge3000/p0gger0n1/pull/28) is open on `feat/daily-life-quick-reference`. It proposes a new Daily Life Quick Reference screen that consolidates the current date's weather and time-slot status, verified no-slot checks, time-consuming activity reminders, cooking opportunities, the existing book radar, shopping links, errands by area, and upcoming deadline reminders. It reuses existing app data and preserves the seven-day future-detail boundary and rendered-output identity guard.
+Historical snapshot before PR #28 was merged: PR [#28](https://github.com/smudge3000/p0gger0n1/pull/28) was then open on `feat/daily-life-quick-reference`. It proposes a new Daily Life Quick Reference screen that consolidates the current date's weather and time-slot status, verified no-slot checks, time-consuming activity reminders, cooking opportunities, the existing book radar, shopping links, errands by area, and upcoming deadline reminders. It reuses existing app data and preserves the seven-day future-detail boundary and rendered-output identity guard.
 
 The branch app label is v0.7.8 with service-worker cache `inaba-web-v078-daily-life-quick-reference-1`. The production `main` branch remains v0.7.7 until PR #28 is explicitly authorized and merged. No save key, save schema, JSON backup format, stable ID, or personal progress data is changed. Full shop stock, TV-shopping offers, vending-machine rotations and all item prices remain incomplete. Persona base-level 1–40 research is next after this Quick Reference; fishing/bug-catching tracker work remains blocked until that Persona milestone is complete. The feature code/test head `658af112284cde7cb55885cb818e3e5459c4633a` passed **365/365** native Node smoke checks (GitHub Actions run [46292262405](https://github.com/smudge3000/p0gger0n1/actions/runs/46292262405)). Later handoff-only documentation syncs do not change application code; check the latest PR status before merge. No live deployment or real-browser visual inspection is claimed for this open PR.
