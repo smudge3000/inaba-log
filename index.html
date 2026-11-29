@@ -102,7 +102,7 @@ function deadlineRows(all=false){
  return milestones.filter(x=>x[0]>=state.date&&(all||days(state.date,x[0])<=14))
   .filter(x=>!(state.rescued&&x[0]==='2011-06-04'))
   .filter(x=>!hasUnconfirmedCharacterReference([x[1],x[2],x[3]].join(' ')))
-  .map(x=>[esc(dateLabel(x[0])),esc(x[1]),esc(spoilerFar(x[0])?'Future '+x[1].toLowerCase():safeIdentityText(x[2])),esc(spoilerFar(x[0])?'Details hidden until closer to this date.':safeIdentityText(x[3])),days(state.date,x[0])+'d']);
+  .map(x=>{const far=spoilerFar(x[0]);return [far?'Beyond next 7 days':esc(dateLabel(x[0])),far?'Future reminder':esc(x[1]),far?'Future opportunity hidden':esc(safeIdentityText(x[2])),far?'Details hidden until within seven days.':esc(safeIdentityText(x[3])),far?'Later':days(state.date,x[0])+'d']});
 }
 
 function shiftDay(offset){const d=new Date(state.date+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+offset);let next=d.toISOString().slice(0,10);if(skippedLateDate(next))next=offset>0?'2012-03-20':'2012-02-14';if(next<'2011-04-11'||next>'2012-03-20')return;change(()=>{state.date=next;viewMonth='';});window.scrollTo(0,0)}
