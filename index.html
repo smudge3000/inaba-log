@@ -530,6 +530,47 @@ function identityIsConfirmed(entry){
  if(entry.type==='encounter'&&Object.entries(state.seen||{}).some(([k,v])=>v&&k.toLowerCase().endsWith(' '+entry.name.toLowerCase())))return true;
  return false;
 }
+function identityTokenInText(text,name){
+ const value=String(text||''),term=String(name||'').trim();if(!term)return false;
+ const escaped=term.replace(/[.*+?^$()|[\]\\]/g,'\\$&');
+ return new RegExp('(^|[^A-Za-z0-9])'+escaped+'(?=$|[^A-Za-z0-9])','i').test(value);
+}
+function rescueIdentityConfirmed(){
+ const entry=linkDirectory.find(([arc,name])=>name==='Kanji');
+ return !!entry&&identityIsConfirmed({name:entry[1],type:'social',arcana:entry[0]});
+}
+function hasUnconfirmedCharacterReference(value){
+ const text=String(value||'');
+ if(spoilerIdentityCatalog().some(entry=>!identityIsConfirmed(entry)&&identityTokenInText(text,entry.name)))return true;
+ const socialContext=/(arcana|social|rank|invite|hangout|club|candidate|study|link|availability|interaction)/i.test(text);
+ if(socialContext&&linkDirectory.some(([arc,name])=>!identityIsConfirmed({name,type:'social',arcana:arc})&&identityTokenInText(text,arc)))return true;
+ if(/\b(rescue|rescued|rescue deadline)\b/i.test(text)&&!rescueIdentityConfirmed()&&!state.rescued)return true;
+ if(/\b(boss preparation|prepare for the boss|suggested boss range|boss range|boss prep)\b/i.test(text)&&!state.done?.spoilerEncounter1Reached)return true;
+ return false;
+}
+function safeIdentityText(value,fallback='Character-specific details hidden until encounter confirmation.'){
+ const text=String(value||'');return hasUnconfirmedCharacterReference(text)?fallback:text;
+}
+function safeIdentitySegments(value,fallback=''){
+ const parts=String(value||'').split(/\s*[·;]\s*/).filter(Boolean);
+ const safe=parts.filter(part=>!hasUnconfirmedCharacterReference(part));
+ return safe.join(' · ')||(parts.length?fallback:'');
+}
+function identityCandidateVisible(item){
+ const text=Array.isArray(item)?item.join(' '):String(item||'');
+ const label=Array.isArray(item)?String(item[0]||'').trim():text.trim();
+ const direct=linkDirectory.find(([arc,name])=>name.toLowerCase()===label.toLowerCase());
+ if(direct)return identityIsConfirmed({name:direct[1],type:'social',arcana:direct[0]});
+ const arcMatch=label.match(/^(.+?)\s+Arcana$/i);
+ if(arcMatch){const entry=linkDirectory.find(([arc])=>arc.toLowerCase()===arcMatch[1].toLowerCase());if(entry)return identityIsConfirmed({name:entry[1],type:'social',arcana:entry[0]});}
+ return !hasUnconfirmedCharacterReference(text);
+}
+function questIdentityVisible(q){
+ if(!Array.isArray(q))return false;
+ const status=questStatus(q[0]);
+ if(status==='Not started')return false;
+ return !hasUnconfirmedCharacterReference([q[1],q[3],q[4],q[5],q[9]].join(' '));
+}
 function confirmIdentityByName(raw){
  const name=String(raw||'').trim(),entry=spoilerIdentityCatalog().find(x=>x.name.toLowerCase()===name.toLowerCase());
  if(!entry)return false;
