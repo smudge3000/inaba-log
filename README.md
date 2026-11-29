@@ -88,3 +88,16 @@ The user must not be asked to inspect the datebook for accuracy because calendar
 The user is not required to personally verify or approve factual calendar entries. Ask only for genuinely necessary in-game observations once the user naturally reaches the relevant point, and never reveal the identity or nature of an unconfirmed encounter in the question. The user's explicit authorization is required before starting each next month pair.
 
 Current detailed coverage: May 23–September 30, 2011. Next pair: October + November, pending explicit user authorization. See AI_WORKING_README.md for the complete operational checklist and current repository handoff.
+
+
+## Latest update: October + November (2026-11-29)
+
+- Detailed daybook coverage now runs from **May 23 through November 30, 2011**, with 192 date records.
+- Added 31 October dates and 30 November dates, including daytime/nighttime Arcana candidates, weather, fixed-event restrictions, invitations, quest checkpoints and missable reminders.
+- Rechecked earlier months as part of the cumulative May–November audit.
+- Corrected several quest records where the existing tracker had incorrect or overconfident dates, prerequisites or rewards. Source disagreements remain visible.
+- The user does not inspect calendar pages for accuracy because they may contain spoilers. The assistant is responsible for research and accuracy checks.
+- Every future two-month pair must trigger a full cumulative audit from May 23 through the newest month.
+- The user also wants every repository update explained in plain language: what changed, why it matters, what they will notice, and what remains uncertain.
+- Next pair: December + January, pending explicit user authorization.
+- Current code update is in PR #26 and is not merged or published. Check its current status before reporting anything as live.
