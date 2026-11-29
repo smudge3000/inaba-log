@@ -23,6 +23,7 @@ Do not mark Persona 1–40 complete based on a name/level list alone. Completion
 
 - Detailed datebook: May 23–November 30, 2011 (192 dates). October/November source-reviewed, not in-game-confirmed.
 - Current app baseline on `main`: v0.7.7. PR #26 was merged as `8c3b630f7f7178dcace2d175a479175b1dd47f46`; GitHub Pages deployment run 46290962813 completed successfully. Live visual inspection was not performed in this session.
+- Daily-life Quick Reference implementation is proposed in open PR #28 on `feat/daily-life-quick-reference`. The feature branch is v0.7.8 with cache `inaba-web-v078-daily-life-quick-reference-1`; `main` and the live site remain v0.7.7 until an explicitly authorized merge and successful Pages deployment.
 - Persona research spec and priority are being revised to 1–40; actual 1–40 data research has not yet begun as part of this update.
 - The latest explicitly confirmed playthrough checkpoint remains May 23, 2011. Never infer later progress or ask the user to inspect future calendar details.
 
@@ -592,3 +593,26 @@ The datebook now contains 192 dates from May 23 through November 30. October/Nov
 - [x] GitHub Pages build and deploy jobs completed successfully (run 46290962813).
 - [ ] Independent live-site visual inspection was not available during this session; do not claim a real browser/device check.
 - App version remains v0.7.7; service-worker cache remains `inaba-web-v077-october-november-daybooks-1` because this release's Persona-priority work was documentation-only.
+
+
+## 2026-11-29 — Daily-life Quick Reference (PR #28, pending)
+
+- [x] Add a dedicated Quick Reference page under Daily Life navigation and Today shortcuts.
+- [x] Consolidate current-date weather, time-slot status, free actions, time-consuming activities, cooking, book radar, shopping links, errands by area, and upcoming reminders.
+- [x] Reuse existing weather, slot, answer, book, inventory, location and deadline data rather than creating duplicate datasets.
+- [x] Keep no-time-slot actions distinct from activities that spend an afternoon/evening period. Planting/harvesting are distinguished from time-consuming garden maintenance.
+- [x] Preserve the seven-day future-detail boundary and the central rendered-output spoiler guard.
+- [x] Add Quick Reference regression assertions for navigation, required sections, current weather, date-specific cooking, rainy-day guidance, hidden future details, identity masking, save preservation and version/cache consistency.
+- [x] Update the app label to v0.7.8 and service-worker cache to `inaba-web-v078-daily-life-quick-reference-1`.
+- [x] Add P4G-specific source provenance for free actions, garden activity, weather guidance and time-consuming activities in SOURCES.md.
+- [x] Update README.md and AI_WORKING_README.md in this same PR.
+- [ ] Confirm the final PR-head native Node smoke suite passes; record the exact run and count before merge.
+- [ ] Review the final diff for spoiler leakage, accidental save changes and cache/version consistency.
+- [ ] Leave PR #28 open until the user explicitly authorizes merging. After an authorized merge, verify the main smoke run and GitHub Pages deployment before calling it live.
+
+Implementation notes and limits:
+- The Quick Reference is a navigation/consolidation layer over existing indexed facts, not a complete shopping or item database.
+- Full shop stock, TV-shopping offers, vending-machine rotations, all item prices and every gardening item remain outside this scope.
+- The feature does not create the fishing/bug-catching tracker or begin Persona research. The next major research milestone remains the complete P4G Persona base-level 1–40 roster/profile/fusion set; fishing/bug-catching remains blocked until that milestone is complete.
+- No local-storage key, save schema, stable ID, JSON backup/restore behavior, personal progress, or new top-level save field changes.
+- Main remains v0.7.7; v0.7.8 exists only on the open feature branch. No Pages deployment or real-browser visual inspection is claimed.
