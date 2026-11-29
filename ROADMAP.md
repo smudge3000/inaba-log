@@ -18,7 +18,7 @@ Only after these Persona research priorities are satisfactorily addressed may fi
 
 ### Persona 1–40 acceptance gate
 
-**Status: Core data foundation published in v0.7.9. Candidate v0.8.1 is under review in PR #33. Current branch/PR HEAD is 0365e563af83cd5a10b2e78eb7100b35c053b14a. Actions run 46324914669 passed on earlier HEAD 47259691381e5ff36791211bda5ae713b3a53282; run 46325351644 was still in progress on the current HEAD at this checkpoint. Verify the final result before claiming the latest code passed. PR #33 is open and unmerged; v0.8.1 is not live. The suite is mocked-DOM and candidate browser/mobile visual QA remains outstanding.
+**Status: Core data foundation published in v0.7.9. Candidate v0.8.1 is under review in PR #33. The latest verified application-code checkpoint is 0365e563af83cd5a10b2e78eb7100b35c053b14a; Actions run 46325351644 passed 487/487 and documentation-only sync run 46325480774 also passed 487/487. PR #33 is open and unmerged; v0.8.1 is not live. The suite is mocked-DOM and candidate browser/mobile visual QA remains outstanding. Subsequent PR-head changes are documentation-only; recheck the live head and latest run before editing.
 
 The candidate also separates name visibility from encounter confirmation: all 205 Persona names are searchable, with 90 full profiles and 115 summary-only ingredient records; ten user-known Social Link names appear as name-only directory entries. Associated schedules, profile details and story-specific information remain gated.
 
