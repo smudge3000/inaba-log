@@ -645,3 +645,15 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 - [GameFAQs — Social Links guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/social-links)
 - TenSquare3 — [Daily Weather Forecast](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/daily-weather-forecast)
 - SAMURAI GAMERS — [July walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-july-walkthrough/)
+
+
+### Additional unlock and implementation findings (2026-11-29)
+
+- Emperor's activation begins June 9 and requires a two-step school interaction. Zoel lists it on June 9; Neoseeker's June 9 daily candidate array omits it. This confirms that the Neoseeker daybook is a source-specific candidate set, not a complete availability roster.
+- Hanged Man is a multi-contact introduction. Sources differ on the first contact date (early June 7/8/9/10 references); one route walkthrough reaches Rank 1 on June 29 after earlier flags. Do not treat the linkDirectory June 10 start as the first encounter or flatten all flag dates into one date.
+- Death requires Devil Rank 4 and is normally available Sundays/holidays except rain. Its June 5 candidate is save-dependent.
+- Job-based links have distinct prerequisites: Temperance requires two daycare shifts; Devil requires two hospital shifts and Diligence 3; Tower requires the tutor job and Understanding 5. Their weekdays and rain rules differ. A job day is not automatically a free Social Link meeting if the job has not been accepted/completed.
+- Moon requires Strength Rank 4, Courage 3, and accepting the invitation. Star begins automatically on June 24; Lovers begins automatically on July 23. These automatic story links are not ordinary free-time candidates.
+- Strength weekly schedule sources conflict: some give Tuesday/Thursday/Saturday, some add holiday Monday/Sunday and occasional Wednesday, and some publish broader or route-specific patterns. The current directory estimate is conservative and not a complete universal schedule. The user's selected route remains unknown.
+- The current Social Links directory stores static unlock requirements and weekly estimates. Its status helper checks some rank/stat gates, weekday patterns, rain, and fixed dates, but does not track completed job shifts, selected club route, multi-contact unlock flags, or all dungeon-clear prerequisites. The current save has no structured job/club progress fields. Do not label a weekly estimate as guaranteed availability.
+- Do not add job/route state or new save fields as part of this source-only follow-up. If later approved, use optional nested progress and preserve legacy saves, JSON backup/restore, offline behavior, and project-wide spoiler gating.

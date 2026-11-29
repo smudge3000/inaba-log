@@ -53,3 +53,6 @@ PR [#23](https://github.com/smudge3000/p0gger0n1/pull/23) is merged into `main` 
 ## June/July source research follow-up (2026-11-29)
 
 The June/July accuracy review has been extended to distinguish actual schedule gates from point bonuses and route-dependent invitations. New source checks confirm that the July 15 Strength-Arcana phone trigger has conflicting published rank conditions across club variants and walkthrough routes; no universal rank threshold is safe to encode. Matching-Arcana Personas improve relationship points but are not themselves an availability gate. The July 12 evening-weather disagreement remains unresolved. Calendar-matrix markers, daily walkthrough candidates, and weekly schedule estimates remain separate evidence types. No app code, calendar data, save format, version, or service-worker cache changed in this research-only follow-up. See SOURCES.md and AI_WORKING_README.md for the source-by-source findings and remaining checks.
+
+
+The Social Links directory also records unlock/job requirements and usual weekly patterns. These remain advisory: job-shift completion, route choice, multi-contact unlock flags, and current-dungeon state are not all represented in the personal save, so a datebook candidate or weekly estimate must not be treated as a guaranteed available meeting.

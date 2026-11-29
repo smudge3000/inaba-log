@@ -442,3 +442,16 @@ Implementation note: this update corrects and clarifies static July daybook data
 - [ ] Obtain the user's explicit June/July accuracy acceptance before beginning August + September.
 
 Implementation note: source/documentation research only. No application code, calendar data, save schema, local-storage key, JSON backup format, app version, or service-worker cache changed. Do not claim in-game confirmation or visual QA from these source checks.
+
+
+### Additional unlock and weekly-schedule cross-check (2026-11-29)
+
+- [x] Cross-check June/July unlock gates for Emperor, Hanged Man, Death, Star, Lovers, Moon, and the three job-based links against the GameFAQs Social Links guide and independent walkthroughs.
+- [x] Confirm the job-based gates: Temperance requires two daycare shifts; Devil requires two hospital shifts plus Diligence 3; Tower requires a tutor shift plus Understanding 5. Their weekday and rain rules differ.
+- [x] Confirm Moon's Strength-rank and Courage requirements, and distinguish automatic Star/Lovers story progression from free-time availability.
+- [x] Compare Strength weekly schedules. Sources disagree on holiday-only days, occasional Wednesdays, and route-specific weekday patterns. Keep the directory's Tuesday/Thursday/Saturday estimate conservative and advisory; do not present it as a complete universal schedule.
+- [ ] Resolve the exact first-contact date and activation sequence for Hanged Man. Sources place the introduction on different early-June dates; one optimized walkthrough reaches Rank 1 on June 29 after earlier flags.
+- [ ] Reconcile Strength weekday and holiday exceptions without assuming the user's selected route.
+- [ ] Decide whether optional job-completion / club-route progress tracking is needed. Do not add save fields until the backward-compatible nested-state design and spoiler implications are reviewed.
+
+Implementation note: the current Social Links directory displays static unlock requirements and weekly estimates. The status helper checks some rank/stat gates, dates, weather, and weekday patterns, but does not verify completed job shifts, selected Strength/Sun route, multi-contact introduction flags, or every current-dungeon prerequisite. Keep its output advisory and do not label an estimated candidate as guaranteed available.
