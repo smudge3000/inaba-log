@@ -411,3 +411,19 @@ Implementation note: this update corrects and clarifies static July daybook data
 - June/July source QA is complete to the documented scope, but source review is not in-game confirmation. Since the current playthrough checkpoint is May 23, June/July in-game observations are not yet available in this playthrough.
 - Continue investigating all facts that can be established from reliable sources and cross-checks. Keep unavailable in-game checks explicitly unresolved rather than guessing or treating them as confirmed.
 - June/July still require the user's explicit accuracy acceptance before August + September begins. No calendar expansion is authorized by this checkpoint update.
+
+
+
+## 2026-11-29 — PR #23 merged: playthrough checkpoint and workflow
+
+- [x] Merge PR [#23](https://github.com/smudge3000/p0gger0n1/pull/23), **Record May 23 playthrough checkpoint and accuracy-first workflow**, into `main`.
+- [x] Confirm squash merge commit: `6b7aa9d69434ca977772c51722186cea9237d71f`.
+- [x] Record the latest confirmed in-game date as May 23, 2011, without inferring any additional progress.
+- [x] Record that the user reports the live site works and has tested it on mobile; desktop/offline checks are not tasks for the user.
+- [x] Record the user's preference for autonomous technical work and game-accuracy-first research.
+- [x] Confirm PR-head Node v22.23.5 smoke suite: 276/276 passed (run `46232808507`, job `141252164101`).
+- [x] Sync the post-merge state into README.md, AI_WORKING_README.md, and this roadmap.
+- [x] Confirm this PR was documentation-only. App version remains v0.7.3; service-worker cache remains `inaba-web-v073-july-study-invitation-qa-1`; no calendar data or application code changed.
+- [ ] No new Pages deployment or visual inspection is claimed for this documentation-only change. The user reports that the live app works on mobile.
+- [ ] June/July in-game verification and user acceptance remain outstanding. Do not start August + September until the user explicitly accepts June/July accuracy.
+
