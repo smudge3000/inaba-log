@@ -41,13 +41,22 @@ Never claim a test, browser check, deployment, or merge succeeded unless the rel
 
 ### Character and encounter protection (strict default)
 
-- Do not openly mention, name, describe, identify, or discuss any character, person, group, or story-related entity unless the user has explicitly confirmed that they have already met or encountered them in their own playthrough.
+- Do not openly describe, identify, or discuss an unconfirmed character, person, group, or story-related entity. Names may be displayed only after explicit encounter confirmation or under the separate name-only exceptions below; name visibility never confirms an encounter or unlocks associated details.
 - Treat every unconfirmed character as a spoiler by default, even if a public guide lists them, they appear in a calendar, their appearance seems minor, or the information is commonly known.
 - Never assume the user has met someone based on the in-game date, level, dungeon progress, a guide's recommended route, or expected game progression.
 - If an entry includes an unconfirmed character or story-related detail, do not display it. Omit it or keep it behind a genuinely safe, explicit gate.
 - Do not reveal a character's name in a spoiler warning, tooltip, notification, search result, autocomplete suggestion, calendar preview, recommendation, citation summary, or example. Use neutral wording such as **"Hidden content"** or **"Unconfirmed encounter."**
 - Do not ask whether the user has met someone by naming them. Ask only when the confirmation is necessary for a feature the user requested, and phrase the question without exposing the identity.
 - The user should never have to read detailed research notes or skip a message to avoid discovering whether it contains spoilers.
+
+### Explicit name-only exceptions (user-confirmed knowledge, 2026-11-29)
+
+The user explicitly recognizes these ten Social Link character names: **Yosuke, Chie, Yukiko, Nanako, Dojima, Marie, Adachi, Margaret, Kanji and Eri**.
+
+- These names may appear in the Social Links directory as name-only navigation entries. Until the user separately confirms meeting a character, do not show that person's schedule, availability dates, location, rank choices, invitation, prerequisites, quest details, story notes or other associated information.
+- All 205 Persona names in the existing fusion ingredient index may appear in the Persona Index and be searchable. Show only name, base level and Arcana for lookup. The 90 full base-level 1–40 profiles still require encounter confirmation or roster presence before showing stats, skills, affinities, acquisition details, recommendations or provenance. The other 115 remain explicitly labelled summary-only; do not imply they have full profiles.
+- Keep name visibility separate from `identityIsConfirmed()`, Social Link rank state, roster state and Seen flags. Never write these name-only exceptions into `state.reveal.confirmedIdentities`.
+- Do not use the name-only exceptions to reveal datebook candidates, future activities, source IDs, link destinations or descriptive text. The seven-day future-detail boundary and every encounter/content gate remain unchanged.
 
 ### Story and progression protection
 
@@ -78,11 +87,11 @@ Never claim a test, browser check, deployment, or merge succeeded unless the rel
 The current feature branch extends the older name-only guard. A global text mask is not enough when the surrounding description, schedule, location, recommendation or metadata still exposes the same unconfirmed identity.
 
 The candidate filters associated character-specific content before rendering:
-- Social Links directory entries require an explicit confirmation or recorded rank; the calendar date never reveals a directory row.
+- The ten user-known Social Link names appear as name-only directory rows; other unconfirmed entries stay hidden. Schedules, rank choices, locations and associated details still require encounter confirmation; the calendar date never reveals a directory row.
 - Plan and selected-date daybook candidates, interactions, Arcana labels and associated notes are filtered.
 - Timeline notes, deadline reminders, strategist briefings and quest recommendations omit unconfirmed identity references.
 - Unaccepted quest details are hidden; accepted details that still reference an unconfirmed encounter remain hidden.
-- Persona Index, level recommendations, Skill Coach and Persona tier lists require explicit Persona confirmation/roster presence.
+- All 205 Persona names are searchable in the Persona Index; 90 full profiles unlock detailed fields only after explicit Persona confirmation/roster presence, while 115 remain summary-only. Level recommendations, Skill Coach and Persona tier lists still require confirmation.
 - Global search excludes unconfirmed Persona, encounter, quest and answer details.
 - Combat hides level, HP, weakness and tactical notes until the encounter is explicitly marked Seen; encounter-specific readiness requires an explicit reached-encounter flag.
 - Today statistics and rescue/boss-specific reminders do not infer story progress from date or level.
