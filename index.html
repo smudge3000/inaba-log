@@ -169,21 +169,29 @@ function today(){
 function timelineNotes(d,detail=false){
  const notes=[],known=cal[d],r=scheduleDay(d),ans=answerRows(d),allowed=detail||d<=state.date,month=d.slice(5,7),day=Number(d.slice(8));
  const juneJulyNote=month==='06'?juneEventNotes?.[day]:month==='07'?julyEventNotes?.[day]:null;
+ const add=value=>{const safe=safeIdentitySegments(value);if(safe)notes.push(safe)};
  if(spoilerFar(d)&&!detail)return ['Spoiler zone · future details hidden'];
  if(skippedLateDate(d))return ['No regular playable day'];
- if(timelineAnchors[d]&&!juneJulyNote)notes.push(timelineAnchors[d]);
- if(ans.length&&allowed)notes.push([...new Set(ans.map(x=>x[1]))].join(' / ')+' answer available');
+ if(timelineAnchors[d]&&!juneJulyNote)add(timelineAnchors[d]);
+ if(ans.length&&allowed)add([...new Set(ans.map(x=>x[1]))].join(' / ')+' answer available');
  if(examInfo(d))notes.push('Exam checkpoint');
  if(examEvents.some(x=>x[2]===d))notes.push('Exam results');
  if(allowed){
-  if(juneJulyNote)notes.push(juneJulyNote);
-  else {if(known?.[1])notes.push(known[1]);if(r?.[4])notes.push(r[4])}
+  if(juneJulyNote)add(juneJulyNote);
+  else {if(known?.[1])add(known[1]);if(r?.[4])add(r[4])}
  }else if(!juneJulyNote&&r?.[4]&&!notes.length)notes.push('Indexed event — reveal details in Calendar');
- for(const m of milestones.filter(x=>x[0]===d)){const label=allowed?m[2]:m[1]+' reminder';if(!notes.includes(label))notes.push(label)}
+ for(const m of milestones.filter(x=>x[0]===d)){const raw=[m[1],m[2],m[3]].join(' ');if(hasUnconfirmedCharacterReference(raw))continue;const label=allowed?safeIdentityText(m[2]):safeIdentityText(m[1]+' reminder');if(label&&!notes.includes(label))notes.push(label)}
  if(!notes.length)notes.push(r?(r[2]==='F'?'Free activities (conditional)':'Check time restrictions'):'No specific event indexed');
  return [...new Set(notes)];
 }
-function timelineSlot(d,slot,detail=false){if(spoilerFar(d)&&!detail)return 'Hidden';const code=slotStatus(d,slot);if(code)return slotLabels[code]||'Conditional';const c=cal[d];if(c&&(detail||d<=state.date))return c[slot==='Afternoon'?2:3];return 'Not indexed';}
+
+function timelineSlot(d,slot,detail=false){
+ if(spoilerFar(d)&&!detail)return 'Hidden';
+ const code=slotStatus(d,slot);if(code)return slotLabels[code]||'Conditional';
+ const c=cal[d];if(c&&(detail||d<=state.date))return safeIdentityText(c[slot==='Afternoon'?2:3]);
+ return 'Not indexed';
+}
+
 function timelineRows(ds,detail=false){return '<div class="timeline-list">'+ds.map(d=>{
  const current=d===state.date,selected=d===calendarPreview,w=spoilerFar(d)&&!detail?['Hidden','Hidden']:weatherFor(d),plan=state.slots?.[d],done=Object.values(plan||{}).filter(p=>p?.done).length;
  return '<article class="timeline-row '+(current?'timeline-current ':'')+(selected?'timeline-selected':'')+'"><button class="timeline-date" data-act="calendarDate" data-date="'+esc(d)+'" aria-pressed="'+selected+'"><b>'+esc(dateLabel(d))+'</b>'+(current?'<span class="timeline-tag">MY DATE</span>':spoilerFar(d)?'<span class="spoiler-tag">FUTURE</span>':'')+(done?'<span class="small">'+done+'/2 done</span>':'')+'</button><div class="timeline-content"><div class="timeline-weather">'+esc(w[0])+' / '+esc(w[1])+'</div>'+timelineNotes(d,detail).map(n=>'<p>'+esc(n)+'</p>').join('')+'<div class="timeline-slots"><span><b>Day:</b> '+esc(timelineSlot(d,'Afternoon',detail))+'</span><span><b>Night:</b> '+esc(timelineSlot(d,'Evening',detail))+'</span></div></div></article>';
@@ -193,78 +201,87 @@ function nearbyTimeline(){
  return card('Next 8 days · May 23–30 focus','<p class="small">Tap any date to preview it. This will not move your save. The window follows your saved in-game date.</p>'+timelineRows(ds)+'<button data-go="Calendar">Browse full calendar →</button>','full');
 }
 function mayActivityRows(rows){
- return rows.length?rows.map(([name,place,note])=>'<div class="row"><span><b>'+esc(name)+'</b><br><span class="small">'+esc(place)+'</span><br><span class="small">'+esc(note)+'</span></span></div>').join(''):'<p class="small">No specific interaction indexed for this slot.</p>';
+ const visible=(rows||[]).filter(identityCandidateVisible);
+ return visible.length?visible.map(([name,place,note])=>'<div class="row"><span><b>'+esc(name)+'</b><br><span class="small">'+esc(safeIdentityText(place))+'</span><br><span class="small">'+esc(safeIdentityText(note))+'</span></span></div>').join(''):'<p class="small">No encounter-confirmed interactions to display. Unconfirmed character-specific details remain hidden.</p>';
 }
+
 function monthlyCandidateRows(d,slot){
  const record=juneCalendarData?.[d]||julyCalendarData?.[d]||augustCalendarData?.[d]||septemberCalendarData?.[d]||octoberCalendarData?.[d]||novemberCalendarData?.[d];
- if(record?.availabilitySource)return record[slot==='day'?'dayLinks':'nightLinks']||[];
+ if(record?.availabilitySource)return (record[slot==='day'?'dayLinks':'nightLinks']||[]).filter(identityCandidateVisible);
  const rows=dayLinkRows(d).filter(([l,s])=>{
+  if(!identityIsConfirmed({name:l[1],type:'social',arcana:l[0]}))return false;
   if(l[3]==='Special')return slot==='day'?/afternoon|daytime/i.test(s):/evening|night/i.test(s);
   return slot==='day'?l[3]==='Day':l[3]==='Night'||l[3]==='Variable night';
  });
- return rows.map(([l,s])=>[l[0]+' Arcana',l[6],s]);
+ return rows.map(([l,s])=>[l[0]+' Arcana',l[6],s]).filter(identityCandidateVisible);
 }
+
 function monthlyCalendarCard(d){
  const x=juneCalendarData?.[d]||julyCalendarData?.[d]||augustCalendarData?.[d]||septemberCalendarData?.[d]||octoberCalendarData?.[d]||novemberCalendarData?.[d];if(!x)return '';
  const month=({'06':'June','07':'July','08':'August','09':'September','10':'October','11':'November'})[d.slice(5,7)]||'Calendar';
  if(spoilerFar(d)&&!timelineReveal)return card(month+' daybook · '+esc(dateLabel(d)),spoilerNotice('Detailed activity and interaction notes are hidden until this date is closer, or you explicitly reveal future details.'));
- const audit=x.verification||{},events=x.interactions||[];
+ const audit=x.verification||{},events=(x.interactions||[]).filter(identityCandidateVisible),visibleList=items=>(items||[]).filter(identityCandidateVisible),safeList=items=>(items||[]).filter(item=>!hasUnconfirmedCharacterReference(String(item)));
  return card(month+' daybook · '+esc(dateLabel(d)),
  '<p><b>Weather:</b> Morning '+esc(x.weather[0])+' · Afternoon '+esc(x.weather[1])+' · Evening '+esc(x.weather[2])+'</p>'+
  '<p><b>Free time:</b> Day '+esc(x.freeTime.day)+' · Night '+esc(x.freeTime.night)+'</p>'+
  '<h3>Verification &amp; source quality</h3><p class="small">Weather: '+esc(audit.weather||'unverified')+' · Fixed daily events: '+esc(audit.dailyEvents||'unverified')+' · Social Link schedules: '+esc(audit.socialLinks||'unverified')+'</p>'+
- '<h3>Guide comparison</h3><p class="small">'+esc(audit.dateNotes?.[d]?.labels?.join(' · ')||'Check in-game')+' · '+esc(audit.dateNotes?.[d]?.note||audit.guidePolicy)+'</p>'+
- '<p class="small">'+esc(audit.note||'Check prerequisites and in-game availability before planning around a candidate.')+'</p>'+
+ '<h3>Guide comparison</h3><p class="small">'+esc(safeIdentitySegments(audit.dateNotes?.[d]?.labels?.join(' · ')||'Check in-game'))+' · '+esc(safeIdentityText(audit.dateNotes?.[d]?.note||audit.guidePolicy))+'</p>'+
+ '<p class="small">'+esc(safeIdentityText(audit.note||'Check prerequisites and in-game availability before planning around a candidate.'))+'</p>'+
  '<h3>Daytime Social Link candidates</h3>'+mayActivityRows(monthlyCandidateRows(d,'day'))+
  '<h3>Nighttime Social Link candidates</h3>'+mayActivityRows(monthlyCandidateRows(d,'night'))+
- (x.availabilitySource?'<p class="small">Date-specific source: '+esc(x.availabilitySource)+'. '+esc(x.availabilityNotes||'Candidate list, not guaranteed; rank, weather and fixed-event conditions apply.')+'</p>':'')+
- (x.studyActivities?.length?'<h3>Study opportunities</h3>'+mayActivityRows(x.studyActivities):'')+
- (events.length?'<h3>Important events and one-time interactions</h3>'+mayEventRows(events):'')+
- (x.eveningHangouts?.length?'<h3>Optional evening hangouts</h3>'+mayActivityRows(x.eveningHangouts)+'<p class="small">Guide-route examples, not guaranteed invitations or appearances.</p>':'')+
- (x.phoneInvitations?.length?'<h3>Phone invitations</h3>'+mayActivityRows(x.phoneInvitations):'')+
- (x.dayOffInvites?.length?'<h3>Special day-off invitations</h3>'+mayActivityRows(x.dayOffInvites):'')+
- (x.invitationTriggers?.length?'<h3>Invitation trigger notes</h3>'+mayActivityRows(x.invitationTriggers):'')+
- (x.optionalOutings?.length?'<h3>Other optional outings</h3>'+mayActivityRows(x.optionalOutings):'')+
- (x.fusionForecast?'<h3>Fusion forecast</h3><p>'+esc(x.fusionForecast)+'</p>':'')+
- (x.missables?.length?'<h3>Missables &amp; deadlines</h3><ul>'+x.missables.map(m=>'<li>'+esc(m)+'</li>').join('')+'</ul>':'')+
- '<h3>Planning notes</h3><ul>'+x.priorities.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul>'+
- '<p class="small">Candidates are schedule estimates, not guaranteed appearances. Rank, job, weather, invitations, dungeon-clear and fixed-event conditions can change availability. Optional invitations are not ordinary rank-up appointments. Choose one activity per time slot.</p>','full');
+ (x.availabilitySource?'<p class="small">Date-specific source: '+esc(safeIdentityText(x.availabilitySource))+'. '+esc(safeIdentityText(x.availabilityNotes||'Candidate list, not guaranteed; rank, weather and fixed-event conditions apply.'))+'</p>':'')+
+ (visibleList(x.studyActivities).length?'<h3>Study opportunities</h3>'+mayActivityRows(visibleList(x.studyActivities)):'')+
+ ((x.interactions||[]).length?'<h3>Important events and one-time interactions</h3>'+mayEventRows(events):'')+
+ (visibleList(x.eveningHangouts).length?'<h3>Optional evening hangouts</h3>'+mayActivityRows(visibleList(x.eveningHangouts))+'<p class="small">Guide-route examples, not guaranteed invitations or appearances.</p>':'')+
+ (visibleList(x.phoneInvitations).length?'<h3>Phone invitations</h3>'+mayActivityRows(visibleList(x.phoneInvitations)):'')+
+ (visibleList(x.dayOffInvites).length?'<h3>Special day-off invitations</h3>'+mayActivityRows(visibleList(x.dayOffInvites)):'')+
+ (visibleList(x.invitationTriggers).length?'<h3>Invitation trigger notes</h3>'+mayActivityRows(visibleList(x.invitationTriggers)):'')+
+ (visibleList(x.optionalOutings).length?'<h3>Other optional outings</h3>'+mayActivityRows(visibleList(x.optionalOutings)):'')+
+ (x.fusionForecast?'<h3>Fusion forecast</h3><p>'+esc(safeIdentityText(x.fusionForecast))+'</p>':'')+
+ (safeList(x.missables).length?'<h3>Missables &amp; deadlines</h3><ul>'+safeList(x.missables).map(m=>'<li>'+esc(safeIdentityText(m))+'</li>').join('')+'</ul>':'')+
+ '<h3>Planning notes</h3><ul>'+safeList(x.priorities).map(p=>'<li>'+esc(safeIdentityText(p))+'</li>').join('')+'</ul>'+
+ '<p class="small">Only encounter-confirmed character details are shown. Candidate schedules remain conditional on rank, job, weather, invitations, dungeon-clear and fixed-event requirements. Choose one activity per time slot.</p>','full');
 }
+
 function monthlyCalendarOverview(month,data){
  const rows=Object.entries(data);
  return card(month+' 2011 · day and night activity index',
  '<p class="small">'+rows.length+' dates indexed with weather, free-time restrictions, date-specific events, candidate schedules, conditions and source-confidence notes. Select a date to open its full entry.</p>'+
- rows.map(([d,x])=>{const hidden=spoilerFar(d)&&!timelineReveal;return '<div class="row"><button data-act="calendarDate" data-date="'+esc(d)+'">'+esc(dateLabel(d))+' →</button><span class="small">'+esc(hidden?'Future details hidden':x.interactions.map(e=>e[0]).join(' · '))+'</span></div>'}).join('')+
- '<p class="small">Details more than seven in-game days ahead remain hidden unless you explicitly reveal them.</p>','full');
+ rows.map(([d,x])=>{const hidden=spoilerFar(d)&&!timelineReveal,events=(x.interactions||[]).filter(identityCandidateVisible).map(e=>safeIdentityText(e[0])).filter(Boolean);return '<div class="row"><button data-act="calendarDate" data-date="'+esc(d)+'">'+esc(dateLabel(d))+' →</button><span class="small">'+esc(hidden?'Future details hidden':events.length?events.join(' · '):(x.interactions?.length?'Character-specific event details hidden':'No named event indexed'))+'</span></div>'}).join('')+
+ '<p class="small">Details more than seven in-game days ahead remain hidden unless you explicitly reveal them. Encounter confirmation is a separate requirement.</p>','full');
 }
+
 function mayEventRows(rows){
- return rows.map(([name,slot,status,note])=>'<section class="answer-entry"><div class="row"><b>'+esc(name)+'</b><span class="pill">'+esc(status)+'</span></div><p class="small">'+esc(slot)+'</p><p>'+esc(note)+'</p></section>').join('');
+ const visible=(rows||[]).filter(identityCandidateVisible);
+ return visible.length?visible.map(([name,slot,status,note])=>'<section class="answer-entry"><div class="row"><b>'+esc(name)+'</b><span class="pill">'+esc(status)+'</span></div><p class="small">'+esc(safeIdentityText(slot))+'</p><p>'+esc(safeIdentityText(note))+'</p></section>').join(''):'<p class="small">Character-specific event details remain hidden until you confirm the relevant encounter.</p>';
 }
+
 function mayCalendarCard(d){
  const x=mayCalendarData?.[d];if(!x)return '';
  if(spoilerFar(d)&&!timelineReveal)return card('May daybook · '+esc(dateLabel(d)),spoilerNotice('Detailed activity and interaction notes are hidden until this date is closer, or you explicitly reveal future details.'));
- const w=x.weather||['Not indexed','Not indexed','Not indexed'];
- const audit=x.verification||{};
+ const w=x.weather||['Not indexed','Not indexed','Not indexed'],audit=x.verification||{},events=(x.interactions||[]).filter(identityCandidateVisible),foxLine=socialIdentityConfirmed('Hermit')?'<b>Fox:</b> '+esc(x.fox):'<b>Shrine activity:</b> details hidden until encounter confirmation.';
  return card('May daybook · '+esc(dateLabel(d)),
- '<h3>Guide comparison</h3><p class="small">'+esc(audit.dateNotes?.[d]?.labels?.join(' · ')||'Check in-game')+' · '+esc(audit.dateNotes?.[d]?.note||audit.guidePolicy)+'</p>'+
+ '<h3>Guide comparison</h3><p class="small">'+esc(safeIdentitySegments(audit.dateNotes?.[d]?.labels?.join(' · ')||'Check in-game'))+' · '+esc(safeIdentityText(audit.dateNotes?.[d]?.note||audit.guidePolicy))+'</p>'+
  '<p><b>Weather:</b> Morning '+esc(w[0])+' · Afternoon '+esc(w[1])+' · Evening '+esc(w[2])+'</p>'+
- '<p><b>Free time:</b> Day '+esc(x.freeTime.day)+' · Night '+esc(x.freeTime.night)+' · <b>Fox:</b> '+esc(x.fox)+'</p>'+
+ '<p><b>Free time:</b> Day '+esc(x.freeTime.day)+' · Night '+esc(x.freeTime.night)+' · '+foxLine+'</p>'+
  '<h3>Verification &amp; source quality</h3><p class="small">Weather: '+esc(audit.weather||'unverified')+' · Fixed daily events: '+esc(audit.dailyEvents||'unverified')+' · Social Link schedules: '+esc(audit.socialLinks||'unverified')+'</p>'+
- '<p class="small">'+esc(audit.note||'Check prerequisites and in-game availability before planning around a candidate.')+'</p>'+
+ '<p class="small">'+esc(safeIdentityText(audit.note||'Check prerequisites and in-game availability before planning around a candidate.'))+'</p>'+
  '<h3>Daytime Social Link candidates</h3>'+mayActivityRows(x.dayLinks)+
  '<h3>Nighttime Social Link candidates</h3>'+mayActivityRows(x.nightLinks)+
  (x.eveningHangouts?.length?'<h3>Optional evening hangouts</h3>'+mayActivityRows(x.eveningHangouts):'')+
- '<h3>Important events and one-time interactions</h3>'+mayEventRows(x.interactions.map(e=>e[0]==='Classroom answer'&&d>state.date&&!timelineReveal?[e[0],e[1],'Hidden','The answer text stays hidden until this date arrives or you explicitly reveal future details.']:e))+
- '<h3>Planning notes</h3><ul>'+x.priorities.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul>'+
- '<p class="small">Social Link names are source-supported schedule candidates, not guaranteed appearances. Optional evening hangouts and phone invitations are listed separately from regular rank-up availability. Rank, job, dungeon-clear, weather, invitation and story conditions can change availability. Choose one activity per time slot.</p>','full');
+ '<h3>Important events and one-time interactions</h3>'+mayEventRows(events.map(e=>e[0]==='Classroom answer'&&d>state.date&&!timelineReveal?[e[0],e[1],'Hidden','The answer text stays hidden until this date arrives or you explicitly reveal future details.']:e))+
+ '<h3>Planning notes</h3><ul>'+x.priorities.filter(p=>!hasUnconfirmedCharacterReference(p)).map(p=>'<li>'+esc(safeIdentityText(p))+'</li>').join('')+'</ul>'+
+ '<p class="small">Only encounter-confirmed character details are shown. Optional hangouts and phone invitations remain separate from regular rank-up availability. Rank, job, dungeon-clear, weather and fixed-event conditions can change availability. Choose one activity per time slot.</p>','full');
 }
+
 function mayCalendarOverview(){
  const rows=Object.entries(mayCalendarData);
  return card('May 23–31 · day and night activity index',
  '<p class="small">Nine dates indexed with daytime and evening interactions, one-off events, weather, conditions and planning notes. Select a date to open its full entry.</p>'+
- rows.map(([d,x])=>{const hidden=spoilerFar(d)&&!timelineReveal;const events=hidden?'Future details hidden':x.interactions.map(e=>e[0]).join(' · ');return '<div class="row"><button data-act="calendarDate" data-date="'+esc(d)+'">'+esc(dateLabel(d))+' →</button><span class="small">'+esc(events)+'</span></div>'}).join('')+
- '<p class="small">The current May 23 starting point keeps later details spoiler-gated by the existing seven-day rule.</p>','full');
+ rows.map(([d,x])=>{const hidden=spoilerFar(d)&&!timelineReveal,events=(x.interactions||[]).filter(identityCandidateVisible).map(e=>safeIdentityText(e[0])).filter(Boolean);return '<div class="row"><button data-act="calendarDate" data-date="'+esc(d)+'">'+esc(dateLabel(d))+' →</button><span class="small">'+esc(hidden?'Future details hidden':events.length?events.join(' · '):(x.interactions?.length?'Character-specific event details hidden':'No named event indexed'))+'</span></div>'}).join('')+
+ '<p class="small">The current May 23 starting point keeps later details spoiler-gated by the existing seven-day rule. Encounter confirmation is a separate requirement.</p>','full');
 }
+
 function calendar(){
  const mon=viewMonth||state.date.slice(0,7),first=new Date(mon+'-01T12:00:00Z'),ds=[];
  for(let i=1;i<=31;i++){const d=new Date(first);d.setUTCDate(i);const iso=d.toISOString().slice(0,10);if(iso.slice(0,7)!==mon)break;if(iso>='2011-04-11'&&iso<='2012-03-20')ds.push(iso)}
