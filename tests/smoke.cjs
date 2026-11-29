@@ -145,7 +145,7 @@ check('Persona detail renders natural skill progression and mechanics after conf
 check('encounter confirmation does not add top-level save fields',Object.keys(b.state).sort().join('|')===topLevelSaveKeys);
 const routeProfile=b.personaIndexData.find(p=>p.shuffleTimeDungeons?.length);
 b.confirmIdentityByName(routeProfile.name);
-check('confirmed Persona profile explains Social Link and dungeon-route conditions',output().includes('No maximum-rank Social Link gate applies')&&output().includes('Route prerequisite:')&&output().includes('Shuffle Time access requires access to at least one listed dungeon'));
+check('confirmed Persona profile explains Social Link and dungeon-route conditions',output().includes('No maximum-rank Social Link gate applies')&&output().includes('Route prerequisite:')&&output().includes('Shuffle Time acquisition requires access to at least one listed dungeon'));
 b.removeIdentityConfirmation(routeProfile.name);
 const specialRouteProfile=b.personaIndexData.find(p=>p.specialFusionMethod==='cross_spread');
 b.confirmIdentityByName(specialRouteProfile.name);
