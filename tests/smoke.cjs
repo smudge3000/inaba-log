@@ -413,6 +413,14 @@ check('Social Link directory hides distant fixed-rank dates even after encounter
 const magicianLink=a.linkDirectory.find(l=>l[0]==='Magician');a.confirmIdentityByName(magicianLink[1]);
 const magicianDirectory=safe(a.socialDirectoryPage());
 check('Social Link directory displays the correct weekday and location fields for current links',magicianDirectory.includes(magicianLink[6])&&magicianDirectory.includes('Mon, Thu, Sat, Sun')&&!magicianDirectory.includes('1,4,6,0')&&!magicianDirectory.includes('false'));
+check('Attributes hide unconfirmed character unlocks and distant future checkpoints',!safe(a.attrs()).includes('Margaret')&&!safe(a.attrs()).includes('late October')&&!safe(a.attrs()).includes('July exams'));
+a.confirmIdentityByName('Margaret');
+check('Attributes show a character-specific stat gate only after encounter confirmation',safe(a.attrs()).includes('Margaret: Knowledge 3'));
+a.state.done.spoilerThirdDungeonReached=false;a.go('Bosses');
+check('Bosses page renders without revealing later-area boss details before reaching the area',!safe(a.render()).includes('Later-area boss reference'));
+a.state.done.spoilerThirdDungeonReached=true;a.render();
+check('Later-area boss card remains generic after reaching the area',safe(a.render()).includes('Later-area boss reference')&&!safe(a.render()).includes('third boss name'));
+
 
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
