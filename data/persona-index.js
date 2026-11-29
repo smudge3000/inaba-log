@@ -282,7 +282,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -631,7 +632,8 @@ const personaIndexData = [
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
       "privespa-p4g-inheritance",
-      "atwiki-p4g-inheritance"
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -970,7 +972,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -1332,7 +1335,8 @@ const personaIndexData = [
       "velvetcalc-p4g-compendium",
       "privespa-p4g-inheritance",
       "atwiki-p4g-inheritance",
-      "megatenwiki-p4g-individual-persona-profiles"
+      "megatenwiki-p4g-individual-persona-profiles",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -1670,7 +1674,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -2045,7 +2050,8 @@ const personaIndexData = [
       "velvetcalc-p4g-compendium",
       "privespa-p4g-fusion-guide",
       "zoel-gamefaqs-p4g-guide",
-      "attackofthefanboy-p4g-black-frost-guide"
+      "attackofthefanboy-p4g-black-frost-guide",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -2345,7 +2351,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -2665,7 +2672,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -2997,7 +3005,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -3328,7 +3337,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -3643,7 +3653,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -3975,7 +3986,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "disagreements": [
       {
@@ -4300,7 +4312,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -4631,7 +4644,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -4963,7 +4977,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -5295,7 +5310,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "disagreements": [
       {
@@ -5616,7 +5632,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -5936,7 +5953,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -6269,7 +6287,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -6586,7 +6605,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -6903,7 +6923,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -7231,7 +7252,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -7574,7 +7596,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -7906,7 +7929,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -8251,7 +8275,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -8583,7 +8608,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -8912,7 +8938,8 @@ const personaIndexData = [
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
-      "megatenwiki-p4g-individual-persona-profiles"
+      "megatenwiki-p4g-individual-persona-profiles",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -9250,7 +9277,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -9579,7 +9607,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -9906,7 +9935,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -10216,7 +10246,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -10524,7 +10555,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -10852,7 +10884,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -11176,7 +11209,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -11488,7 +11522,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -11800,7 +11835,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -12115,7 +12151,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -12445,7 +12482,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -12772,7 +12810,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -13116,7 +13155,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -13447,7 +13487,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -13774,7 +13815,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -14095,7 +14137,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -14413,7 +14456,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -14781,7 +14825,8 @@ const personaIndexData = [
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
       "privespa-p4g-inheritance",
-      "atwiki-p4g-inheritance"
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -15103,7 +15148,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -15424,7 +15470,8 @@ const personaIndexData = [
       "megatenwiki-p4g-jester-arcana",
       "privespa-p4g-fusion-guide",
       "mtwildwood-p4g-fusion-calculator",
-      "megatenwiki-p4g-aeon-arcana"
+      "megatenwiki-p4g-aeon-arcana",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -15736,7 +15783,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -16056,7 +16104,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -16376,7 +16425,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -16703,7 +16753,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -17035,7 +17086,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -17364,7 +17416,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -17688,7 +17741,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -18035,7 +18089,8 @@ const personaIndexData = [
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
       "privespa-p4g-inheritance",
-      "atwiki-p4g-inheritance"
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -18374,7 +18429,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -18693,7 +18749,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -19057,7 +19114,8 @@ const personaIndexData = [
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
       "privespa-p4g-inheritance",
-      "atwiki-p4g-inheritance"
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -19411,7 +19469,8 @@ const personaIndexData = [
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
       "privespa-p4g-inheritance",
-      "atwiki-p4g-inheritance"
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -19744,7 +19803,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -20075,7 +20135,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -20378,7 +20439,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -20697,7 +20759,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -21028,7 +21091,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -21358,7 +21422,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -21684,7 +21749,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -22012,7 +22078,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -22328,7 +22395,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -22647,7 +22715,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -23005,7 +23074,8 @@ const personaIndexData = [
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
       "privespa-p4g-inheritance",
-      "atwiki-p4g-inheritance"
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -23361,7 +23431,8 @@ const personaIndexData = [
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
       "privespa-p4g-inheritance",
-      "atwiki-p4g-inheritance"
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -23699,7 +23770,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -24037,7 +24109,8 @@ const personaIndexData = [
       "megatenwiki-p4g-jester-arcana",
       "privespa-p4g-fusion-guide",
       "mtwildwood-p4g-fusion-calculator",
-      "megatenwiki-p4g-aeon-arcana"
+      "megatenwiki-p4g-aeon-arcana",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -24381,7 +24454,8 @@ const personaIndexData = [
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
       "privespa-p4g-inheritance",
-      "atwiki-p4g-inheritance"
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -24765,7 +24839,8 @@ const personaIndexData = [
       "zoel-gamefaqs-p4g-guide",
       "progameguides-p4g-margaret-guide",
       "privespa-p4g-inheritance",
-      "atwiki-p4g-inheritance"
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -25103,7 +25178,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -25471,7 +25547,8 @@ const personaIndexData = [
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
       "privespa-p4g-inheritance",
-      "atwiki-p4g-inheritance"
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -25802,7 +25879,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -26141,7 +26219,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -26472,7 +26551,8 @@ const personaIndexData = [
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
-      "megatenwiki-p4g-individual-persona-profiles"
+      "megatenwiki-p4g-individual-persona-profiles",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -26810,7 +26890,8 @@ const personaIndexData = [
       "arcanafuse-p4g-fusion-chart",
       "megatenwiki-p4g-persona-list",
       "gameriv-p4g-persona-list",
-      "velvetcalc-p4g-compendium"
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -27158,7 +27239,8 @@ const personaIndexData = [
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
       "privespa-p4g-inheritance",
-      "atwiki-p4g-inheritance"
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -27503,7 +27585,8 @@ const personaIndexData = [
       "megatenwiki-p4g-aeon-arcana",
       "privespa-p4g-fusion-guide",
       "mtwildwood-p4g-fusion-calculator",
-      "megatenwiki-p4g-jester-arcana"
+      "megatenwiki-p4g-jester-arcana",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -27872,7 +27955,8 @@ const personaIndexData = [
       "privespa-p4g-inheritance",
       "atwiki-p4g-inheritance",
       "mtwildwood-p4g-fusion-calculator",
-      "megatenwiki-p4g-jester-arcana"
+      "megatenwiki-p4g-jester-arcana",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -28200,7 +28284,8 @@ const personaIndexData = [
       "megatenwiki-p4g-aeon-arcana",
       "privespa-p4g-fusion-guide",
       "mtwildwood-p4g-fusion-calculator",
-      "megatenwiki-p4g-jester-arcana"
+      "megatenwiki-p4g-jester-arcana",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -28530,7 +28615,8 @@ const personaIndexData = [
       "megatenwiki-p4g-aeon-arcana",
       "privespa-p4g-fusion-guide",
       "mtwildwood-p4g-fusion-calculator",
-      "megatenwiki-p4g-jester-arcana"
+      "megatenwiki-p4g-jester-arcana",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -28856,7 +28942,8 @@ const personaIndexData = [
       "megatenwiki-p4g-jester-arcana",
       "privespa-p4g-fusion-guide",
       "mtwildwood-p4g-fusion-calculator",
-      "megatenwiki-p4g-aeon-arcana"
+      "megatenwiki-p4g-aeon-arcana",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -29174,7 +29261,8 @@ const personaIndexData = [
       "megatenwiki-p4g-jester-arcana",
       "privespa-p4g-fusion-guide",
       "mtwildwood-p4g-fusion-calculator",
-      "megatenwiki-p4g-aeon-arcana"
+      "megatenwiki-p4g-aeon-arcana",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -29495,7 +29583,8 @@ const personaIndexData = [
       "megatenwiki-p4g-jester-arcana",
       "privespa-p4g-fusion-guide",
       "mtwildwood-p4g-fusion-calculator",
-      "megatenwiki-p4g-aeon-arcana"
+      "megatenwiki-p4g-aeon-arcana",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -29828,7 +29917,8 @@ const personaIndexData = [
       "megatenwiki-p4g-jester-arcana",
       "privespa-p4g-fusion-guide",
       "mtwildwood-p4g-fusion-calculator",
-      "megatenwiki-p4g-aeon-arcana"
+      "megatenwiki-p4g-aeon-arcana",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
