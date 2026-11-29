@@ -8,12 +8,11 @@ This is the authoritative forward-looking priority order. Older roadmap sections
 
 1. **Fishing and bug-catching tracker:** now unblocked. Begin research and design for the fishing and bug-catching reference/tracker, keeping unlock conditions, weather, time slots, bait/bug sources and spoiler gating explicit.
 2. **Gardening and harvest planner.**
-3. **Gardening and harvest planner.**
-4. **Shopping and item guide:** stock, exchanges, item uses, buy/keep/sell guidance and quest/material cross-links.
-5. **Search improvements and connected trackers:** expand search across indexed daily-life and reference data; connect quest, inventory, book, fish and bug progress where safe and useful.
-6. **Remaining Persona compendium:** extend beyond base level 40 toward the long-term 205-Persona target, with the same provenance and spoiler standards.
-7. **Optional activities and collections:** scooter trips, movies, dolls, collectibles, books and other optional systems.
-8. **December–January datebook expansion:** do not begin without separate user authorization.
+3. **Shopping and item guide:** stock, exchanges, item uses, buy/keep/sell guidance and quest/material cross-links.
+4. **Search improvements and connected trackers:** expand search across indexed daily-life and reference data; connect quest, inventory, book, fish and bug progress where safe and useful.
+5. **Remaining Persona compendium:** extend beyond base level 40 toward the long-term 205-Persona target, with the same provenance and spoiler standards.
+6. **Optional activities and collections:** scooter trips, movies, dolls, collectibles, books and other optional systems.
+7. **December–January datebook expansion:** do not begin without separate user authorization.
 
 ### Persona 1–40 acceptance gate
 
