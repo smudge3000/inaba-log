@@ -212,3 +212,19 @@ Planning note: current app data is a small curated starter set (9 Persona index 
 - [ ] Real desktop/iPhone/offline checks
 
 Implementation note: this is a functioning first searchable slice, not a claim of complete compendium coverage. Unknown skill and recipe fields remain unfilled rather than guessed. The full mocked-browser regression suite now passes 152/152 checks, including the new Persona index count, default spoiler gate, reveal state and profile rendering. The suite also exposed and fixed a future-answer preview leak. Real-device checks have not yet been run.
+
+
+## 2026-11-28 — May 23–31 day/night calendar (v0.6.5)
+- [x] Add a dedicated May 23–31 data index with morning / afternoon / evening weather and free-time status
+- [x] Separate daytime and nighttime Social Link / interaction candidates
+- [x] Index one-off interactions: Quest 18, job postings, boxed lunches, classroom answer, Daisuke invitation, Witch Detective book opportunity, TV Shopping and fridge event
+- [x] Include relevant fusion forecasts and prerequisites
+- [x] Mark conditional events, job gates, Kanji-rescue requirements and schedule uncertainty
+- [x] Add selected-date daybook detail and May overview to the Calendar page
+- [x] Preserve the seven-day future spoiler gate and local save format
+- [x] Add the data file to the offline cache and coverage audit
+- [x] Register source caveats and cross-checks in SOURCES.md
+- [ ] Run the full Node smoke suite and verify on real iPhone / desktop / offline
+- [ ] Continue auditing exact day-by-day NPC availability against in-game checks; schedule tables differ and can depend on job / dungeon / rank state
+
+Implementation note: the May 23–31 activity index is now a functioning first detailed calendar slice. Social Link lists are explicitly labelled schedule candidates, not guaranteed spawns. The user's current playthrough has not rescued Kanji, so the May 24 and May 31 cooking events and May 29 Kanji-gated special invite are marked conditional / unavailable until that prerequisite is met. No save migration was introduced.
