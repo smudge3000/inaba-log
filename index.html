@@ -403,7 +403,7 @@ function fusionFinder(){
  }else{
   body='<div class="notice">No encounter-confirmed target Persona is available yet. Add a Persona to your roster or confirm an encounter in My Save to reveal its profile and complete recipe list. Unconfirmed identities remain hidden.</div>';
  }
- return card('Reverse fusion · complete recipe finder',
+ return card('Reverse fusion · recipe finder',
   '<p>The 1–40 matrix contains 6,160 valid normal two-Persona recipes plus 2 fixed special recipes. Select an encounter-confirmed target to see all valid combinations and which are practical with your recorded roster.</p>'+
   '<div class="bar"><label for="fusionTarget">Target Persona</label><select id="fusionTarget">'+optionHtml+'</select><label class="check"><input id="fusionOwnedOnly" type="checkbox" '+(fusionOwnedOnly?'checked':'')+'> Only show recipes with both ingredients in my roster</label></div>'+body,'full');
 }
