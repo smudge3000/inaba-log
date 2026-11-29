@@ -17,7 +17,7 @@ This is the authoritative forward-looking priority order. Older roadmap sections
 
 ### Persona 1–40 acceptance gate
 
-<badge color="success">Complete on feature branch</badge>
+**Status: Complete on feature branch.**
 
 The 1–40 milestone includes 90 full profiles, 598 natural skill progression rows, 183 skill definitions, all five stats and seven affinities, inheritance types/categories, acquisition and Shuffle Time availability, protagonist fusion-level gates, spoiler metadata and field-level provenance. The full normal two-Persona matrix contains 6,160 recipes across 88 normal-fusion results, plus two fixed special recipes and a 205-entry ingredient index. Triangle Spread remains deferred. Nine provisional inheritance records, four profile-level source disagreements, one skill-name terminology disagreement and one fusion recipe-count disagreement are documented rather than guessed.
 
