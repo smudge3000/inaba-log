@@ -214,6 +214,11 @@ for(const arc of schoolBreakArcanas){
  check(arc+' remains blocked through August 31',a.linkStatus(link,'2011-08-31')==='School break');
  check(arc+' school-break gate ends September 1',a.linkStatus(link,'2011-09-01')!=='School break');
 }
+for(const arc of ['Strength','Moon','Hanged Man']){
+ const link=a.linkDirectory.find(x=>x[0]===arc);
+ a.setPath('links.'+arc,1);
+ check(arc+' is already blocked when summer break begins July 26',a.linkStatus(link,'2011-07-26')==='School break');
+}
 const sunLink=a.linkDirectory.find(x=>x[0]==='Sun');
 a.setPath('links.Sun',1);
 check('July 26 date-specific Sun opportunity is not prematurely blocked by summer break',a.linkStatus(sunLink,'2011-07-26')==='Possible today');

@@ -71,7 +71,7 @@ function linkStatus(l,d){
  if(time==='Variable night')return 'Check at home';
  const dow=new Date(d+'T12:00:00Z').getUTCDay();
  if((arc==='Sun'||arc==='Strength')&&d>='2011-07-12'&&d<='2011-07-23')return 'Exam break';
- if(['Strength','Sun','Moon','Hanged Man'].includes(arc)&&d>='2011-07-27'&&d<='2011-08-31')return 'School break';
+ if(['Strength','Sun','Moon','Hanged Man'].includes(arc)&&d>='2011-07-26'&&d<='2011-08-31'&&!(arc==='Sun'&&d==='2011-07-26'))return 'School break';
  if(rain===false&&/rain|thunder/i.test(weatherFor(d)[slot==='Afternoon'?0:1]))return 'Usually unavailable in rain';
  if(slotCode==='C')return 'Conditional: dungeon-clear state';
  if(arc==='Aeon'&&d>='2011-12-08'&&d<='2011-12-22')return 'Check daytime · December';
