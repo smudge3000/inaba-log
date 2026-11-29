@@ -149,6 +149,13 @@ Every in-range Persona must have a complete, source-traceable profile:
 - Practical editorial role/recommendation, clearly separated from hard game facts and without assuming the user's current save.
 - Field-level source provenance, verification status, last-checked information and explicit notes for unknowns or conflicts.
 
+### Acquisition status interpretation for the 1–40 slice
+
+- All 90 profiles use the scoped Social Link status `no_persona_specific_social_link_gate_found_in_consulted_sources`. This means no Persona-specific Social Link gate was identified in the consulted sources for this base-level band; it is not a universal claim that Social Links never affect availability.
+- Story/route status is intentionally more granular: 75 profiles have story-dependent dungeon access, 12 have route-dependent ingredient access without an identified Persona-specific story gate, two record a special-spread unlock separately, and one is the starting Persona. Dungeon access is not itself a Persona-specific story prerequisite, and none of these statuses confirms that the player has encountered a character.
+- Each of the 90 profiles records `acquisition.fusionMinimumProtagonistLevel`, which currently equals that Persona's compendium base level. Keep this distinct from the player's current level and from encounter confirmation.
+- Eighty-eight profiles have no additional Persona-specific unlock identified in consulted sources. The two fixed special-fusion results record the spread-menu opening and specific recipe-availability dates as separate milestones; do not collapse them into one disputed date.
+
 Fusion coverage is part of this milestone, not an optional claim: record normal-fusion eligibility and fixed special-fusion status for every in-range Persona, and build the complete valid normal/special recipe matrix for in-range results. Include any out-of-range ingredient records needed to explain those recipes, but do not imply those ingredient Personas have full profiles unless they independently meet the 1–40 range. Clearly distinguish all valid recipes from currently practical recipes. Triangle Spread remains deferred.
 
 Work in auditable subphases: (A) establish the canonical in-range roster and expected count from independent P4G sources; (B) complete and verify Persona profiles, skills, affinities and inheritance; (C) complete acquisition/availability and spoiler metadata; (D) complete and validate the normal/special fusion recipe matrix; (E) integrate searchable profiles and recipe links into the app and add regression tests. Do not call the milestone complete until all subphases and acceptance criteria are met.
