@@ -77,8 +77,15 @@ function linkStatus(l,d){
 }
 function dayLinkRows(d){return linkDirectory.filter(l=>d>=l[2]).map(l=>[l,linkStatus(l,d)]).filter(([l,s])=>/Possible today|Check afternoon|Check evening|Check at home|Check daytime|Check unlock \/ schedule/.test(s))}
 function dailyScheduleCard(d){
- const r=scheduleDay(d);const rows=dayLinkRows(d);if(skippedLateDate(d))return card('Daily availability','<p>No regular playable day indexed between February 14 and March 20.</p>');
- return card('Daily availability', (r?'<div class="row"><b>Afternoon</b><span>'+esc(slotLabels[r[2]])+'</span></div><div class="row"><b>Evening</b><span>'+esc(slotLabels[r[3]])+'</span></div>'+(r[4]?'<p>'+esc(r[4])+'</p>':''):'<p class="small">Exact time-slot restrictions not yet indexed for this date.</p>')+'<h3>Possible social links</h3>'+ (rows.length?rows.map(([l,s])=>'<div class="row"><span>'+esc(l[1])+' · '+esc(l[0])+'</span><span class="small">'+esc(s)+'</span></div>').join(''):'<p>No candidates in the usual schedule; check in-game for exceptions.</p>')+'<p class="small">Weekly estimates, not guaranteed NPC availability. Story progress, school breaks, rain and rank can override. Bring a matching Arcana Persona when appropriate.</p><button data-go="Social links">Social link directory →</button>');
+ const r=scheduleDay(d);if(skippedLateDate(d))return card('Daily availability','<p>No regular playable day indexed between February 14 and March 20.</p>');
+ const indexed=juneCalendarData?.[d]||julyCalendarData?.[d];
+ const slots=r?'<div class="row"><b>Afternoon</b><span>'+esc(slotLabels[r[2]])+'</span></div><div class="row"><b>Evening</b><span>'+esc(slotLabels[r[3]])+'</span></div>'+(r[4]?'<p>'+esc(r[4])+'</p>':''):'<p class="small">Exact time-slot restrictions not yet indexed for this date.</p>';
+ if(indexed?.availabilitySource){
+  const rows=items=>(items&&items.length?items.map(x=>'<div class="row"><span><b>'+esc(x[0])+'</b><br><span class="small">'+esc(x[2]||'Date-specific guide candidate; conditions apply.')+'</span></span></div>').join(''):'<p class="small">No standard meetings listed for this slot.</p>');
+  return card('Daily availability',slots+'<h3>Daytime candidates</h3>'+rows(indexed.dayLinks)+'<h3>Nighttime candidates</h3>'+rows(indexed.nightLinks)+(indexed.studyActivities?.length?'<h3>Study opportunities</h3>'+rows(indexed.studyActivities):'')+(indexed.availabilityNotes?'<p class="small">'+esc(indexed.availabilityNotes)+'</p>':'')+'<p class="small">Source: '+esc(indexed.availabilitySource)+'. Candidate lists, not guaranteed appearances. Rank, weather, job, invitation, dungeon-clear and fixed-event conditions may change access. The directory below shows usual weekly patterns and special access.</p><button data-go="Social links">Social link directory →</button>');
+ }
+ const candidates=dayLinkRows(d);
+ return card('Daily availability',slots+'<h3>Possible social links</h3>'+(candidates.length?candidates.map(([l,status])=>'<div class="row"><span>'+esc(l[1])+' · '+esc(l[0])+'</span><span class="small">'+esc(status)+'</span></div>').join(''):'<p>No candidates in the usual schedule; check in-game for exceptions.</p>')+'<p class="small">Weekly estimates, not guaranteed NPC availability. Story progress, school breaks, rain and rank can override. Bring a matching Arcana Persona when appropriate.</p><button data-go="Social links">Social link directory →</button>');
 }
 function socialDirectoryPage(){
  const rows=linkDirectory.filter(l=>state.date>=l[2]||Number(state.links?.[l[0]]||0)>0);
