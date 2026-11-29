@@ -326,7 +326,9 @@ Implementation note: this follow-up adds source-route examples, not guaranteed a
 - [x] Remove unconfirmed identities and personal progress from public documentation and named test fixtures; add a documentation spoiler regression assertion.
 - [x] Expand rendered-screen regression coverage to all primary application sections and all Persona subviews.
 - [x] Populate 30 June and 31 July date-specific daytime/nighttime Arcana candidate lists from the Neoseeker daily walkthroughs.
-- [x] Add separate July 12–17 study-activity records and preserve existing phone invitations, optional outings, day-off invitations, and trigger notes.
+- [x] Add separate July 12–17 study-activity records.
+- [x] Reconcile phone invitation triggers on June 11, July 2, and July 15 with accepted activities on June 12, July 3, and July 17; keep day-off interactions separate.
+- [x] Preserve optional outings and room-entry invitation triggers as distinct records.
 - [x] Update Plan, Calendar, and Social Links views to distinguish daily walkthrough candidates from weekly schedule estimates.
 - [x] Add Neoseeker and GameFAQs daily walkthrough provenance and document the apparent alignment/data anomaly in the community-maintained calendar matrix.
 - [x] Update live coverage counts, README, AI working handoff, SOURCES, and offline data references.
