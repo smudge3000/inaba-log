@@ -326,7 +326,7 @@ Verified repository baseline after PR #21 and the current documentation follow-u
 - No Netlify preview was opened or used. The pre-existing Netlify GitHub App may continue posting automated statuses until the repository owner disconnects it.
 - Current documentation/regression follow-up: PR #22, https://github.com/smudge3000/p0gger0n1/pull/22; branch `docs/june-july-qa-paired-calendar-plan`, targeting `main` at `132ec4f7e1938ace0262219608d62efc87a31850`. The pre-AI-README-sync branch head was `a19a3b29b9acc5beff498c757a9e190d036c0480`; the AI README sync and its consistency cleanup advance the branch, so read the live PR head rather than relying on that pre-sync SHA.
 - PR #22 began with four content commits and four changed files (+78 / -6); subsequent AI README synchronization and consistency commits brought it to five changed files: README.md, AI_WORKING_README.md, ROADMAP.md, SOURCES.md, and tests/smoke.cjs. The exact commit count and additions/deletions are dynamic; read live PR metadata. It adds four smoke assertions and does not change application code, save data, or the service-worker cache.
-- PR #22's native CI result must be checked on the latest head before claiming a pass. The 268/268 main-branch result above is baseline evidence, not a PR #22 test result.
+- PR #22 native smoke run: 46229073712, job 141240583003, Node v22.23.5, 272/272 passed on head 4bd5157653a285a4da341f72cd2af4dbdb450afa. This AI README-only sync advances the branch; recheck the live head and latest run before further edits. The 268/268 main-branch result above is separate baseline evidence.
 
 - PR #18 merge commit: `1dac3a57330dff723a6c5bfca020f5dcdfb6e22c`.
 - PR #18 changed `data/may-calendar.js`, `index.html`, `sw.js`, `SOURCES.md`, `ROADMAP.md`, and `tests/smoke.cjs`.
@@ -516,7 +516,7 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 - The branch began with four content commits and four changed files (+78 / -6): README.md, ROADMAP.md, SOURCES.md, and tests/smoke.cjs. Subsequent AI working README synchronization and consistency commits brought it to five changed files. The exact commit count and diff totals are dynamic; read live PR metadata and the branch ref.
 - The four added smoke assertions cover all 61 daily candidate arrays, Arcana-only labels, exact Neoseeker source notes, duplicate Arcana candidates, and the seven June / eight July optional evening-hangout dates.
 - PR #22 is documentation and regression coverage only. No app code, save schema, local-storage key, backup format, user progress, or service-worker cache changed.
-- The latest main-branch test result before this PR was 268/268. The PR #22 test result must be checked on its latest head; do not assume it passed until the Actions result is observed.
+- The latest main-branch test result before this PR was 268/268. PR #22's latest observed native smoke run was 46229073712, job 141240583003, Node v22.23.5, 272/272 passed on head 4bd5157653a285a4da341f72cd2af4dbdb450afa. This AI README-only synchronization advances the branch, so check the new head's Actions run before further edits.
 
 ### Research review status
 
