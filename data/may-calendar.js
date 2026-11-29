@@ -11,9 +11,9 @@ const mayCalendarSources = {
 const mayCalendarVerification = {
   weather: "cross-checked",
   dailyEvents: "cross-checked",
-  socialLinks: "review",
+  socialLinks: "source-supported",
   sources: ["goldenCalendar","samuraiMay","zoelWalkthrough","socialActivities","keyDates"],
-  note: "The published date-specific availability matrix has not yet been fully reconciled with every character in these candidate lists. Treat Social Link entries as leads, not guaranteed appearances."
+  note: "Day/night candidates have been reconciled against the Golden calendar matrix and two Golden walkthroughs, with the social-activities breakdown used to separate rank-up targets from optional hangouts. Guides still disagree on some daily appearances and rank-dependent windows; no NPC appearance is guaranteed, and real in-game spot checks remain outstanding."
 };
 const mayCalendarData = {
   "2011-05-23": {
