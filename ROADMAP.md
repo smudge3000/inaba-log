@@ -316,8 +316,8 @@ Implementation note: this follow-up adds source-route examples, not guaranteed a
 - [x] Cross-check the June 11 → June 12 phone trigger against Zoel's day-by-day guide; keep July 2 → July 3 and July 15 → July 17 triggers separate from their event dates.
 - [x] Document the distinct scope and known alignment caveats of the community-maintained calendar matrix; do not force it into a one-to-one replacement for walkthrough meeting lists.
 - [x] Preserve the June 25 weather reconciliation and the unresolved July 12 evening disagreement.
-- [ ] Complete remaining rank, job, weather, fixed-event, dungeon-clear and invitation prerequisite reconciliation; candidates remain conditional.
-- [ ] Perform in-game checks where possible. Source review is not in-game confirmation.
+- [x] Complete the available source-level reconciliation of daily candidate lists, fixed slot restrictions, study activities, optional hangouts, invitation triggers, and known prerequisite conflicts; keep unresolved route-specific and weather conflicts explicit.
+- [ ] In-game verify the July 12 evening-weather disagreement, July 15 invitation rank behavior, exact date-specific appearances, and remaining save-dependent rank/job/dungeon prerequisites where possible. Source review is not in-game confirmation.
 - [ ] Only after June/July are accepted as accurate, begin the next paired batch: August and September.
 
 
@@ -370,3 +370,21 @@ Implementation note: this update adds date-specific guide-listed candidate array
 4. February + March
 
 Each pair must be researched, tested, and accepted before starting the next. This sequence is a planning rule, not permission to bypass the June/July verification gate.
+
+
+## v0.7.3 — June/July study and invitation source reconciliation (2026-11-29)
+
+- [x] Add the July 11 fixed group-study event while preserving the story-occupied daytime free-time restriction.
+- [x] Cross-check July 12–17 study opportunities against the Neoseeker date-by-date walkthrough and supporting GameFAQs references.
+- [x] Clarify that the July 17 group-study and day-off invitation records describe the same conditional event, not two separate time slots.
+- [x] Add the July 17 missable-book reminder to the date-specific missables.
+- [x] Preserve the July 15 phone trigger as conditional; document that published rank thresholds differ by Strength club route and source instead of enforcing one universal threshold.
+- [x] Record the July 16 guidebook-matrix Study marker discrepancy without adding an uncorroborated candidate to the walkthrough-supported list.
+- [x] Keep the July 12 evening-weather disagreement and July 2 weekday discrepancy visible.
+- [x] Bump the app label to v0.7.3 and the service-worker cache key to `inaba-web-v073-july-study-invitation-qa-1` so updated static data is not served from the old cache.
+- [x] Add regression assertions for the July 11 fixed study, route-specific July 15 invitation caveat, and the single July 17 group-study/day-off event.
+- [ ] Complete real in-game checks for invitation eligibility, date-specific availability, and disputed weather. Do not claim the June/July calendar is in-game confirmed.
+- [ ] Complete real iPhone, desktop browser, offline, and live GitHub Pages visual checks.
+- [ ] Wait for the user to review and accept June/July before starting August + September.
+
+Implementation note: this update corrects and clarifies static July daybook data only. It does not change application logic, local-storage keys, the save schema, JSON backup format, or user progress. GitHub Pages remains the only production host. The PR must remain open and unmerged until the user reviews it; a successful PR smoke test is not a deployment or in-game verification.
