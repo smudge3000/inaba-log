@@ -455,3 +455,32 @@ Implementation note: source/documentation research only. No application code, ca
 - [ ] Decide whether optional job-completion / club-route progress tracking is needed. Do not add save fields until the backward-compatible nested-state design and spoiler implications are reviewed.
 
 Implementation note: the current Social Links directory displays static unlock requirements and weekly estimates. The status helper checks some rank/stat gates, dates, weather, and weekday patterns, but does not verify completed job shifts, selected Strength/Sun route, multi-contact introduction flags, or every current-dungeon prerequisite. Keep its output advisory and do not label an estimated candidate as guaranteed available.
+
+## 2026-11-29 — June/July source-reconciliation closure and v0.7.4 availability correction
+
+### Source research completed to the available evidence
+
+- [x] Reconcile the source roles for all 61 June/July date-specific candidate arrays: Neoseeker remains the provenance for the indexed daytime/nighttime lists; Zoel and the guidebook-derived Golden calendar remain separate cross-checks with different scopes. Do not union their entries or call the arrays exhaustive.
+- [x] Reconcile fixed story-occupied periods, exams, school camp, the July 11 fixed group-study event, July 12–17 study opportunities, and the trigger-date/event-date distinction for the three indexed invitations.
+- [x] Document the early-June multi-contact activation discrepancy: source walkthroughs place the introduction sequence across different early-June dates, while the guidebook-derived matrix labels a later June unlock date. The sequence requires three contacts and Understanding Rank 3; no single universal first-rank date is safe to encode.
+- [x] Document the confirmed July 26–August 31 school-break restriction for Strength, Sun, Moon, and Hanged Man. This is a schedule rule only; no August calendar records have been added. The July 26 source-listed exception remains visible.
+- [x] Correct the Social Links weekly helper to label those four links as blocked from July 27 during school break, include the July 18 public-holiday exception for Death, and label conditional dungeon-clear slots as conditional rather than simply possible.
+- [x] Keep the July 15 invitation rank threshold route-specific and unresolved; do not add a universal rank gate.
+- [x] Keep July 12 evening weather provisional: the Golden calendar and TenSquare3 support cloudy evening; SAMURAI GAMERS lists rain.
+- [x] Add regression tests for the summer-break dates and September 1 boundary, July 26 exception, July 18 holiday exception, and conditional dungeon-clear slot.
+- [x] Update app version to v0.7.4 and service-worker cache key to inaba-web-v074-june-july-availability-gates-1.
+
+### Limits that cannot be closed from the current playthrough or public sources
+
+- [ ] July 12 evening weather: no decisive independent evidence resolves the one-source disagreement; in-game check unavailable at the May 23 checkpoint.
+- [ ] July 15 invitation eligibility: published thresholds differ by Strength club route and source; route choice is unknown and the exact gate needs in-game observation.
+- [ ] Early-June multi-contact activation: source descriptions differ on first-contact / first-rank timing; preserve the sequence and avoid a universal single-date assertion.
+- [ ] Exact date-specific rank-up outcomes: depend on the user's current rank, relationship-point total, prior dialogue choices, matching Persona, and route/save history. These cannot be reconstructed from a date alone.
+- [ ] Job-based link availability: the save does not track completed shifts or job acceptance. Requirements remain visible as advisory notes, not verified state.
+- [ ] Club-route-specific weekly availability: the selected route is not recorded. Keep Strength/Sun weekday estimates conservative and route-neutral.
+- [ ] Dungeon-clear and other invitation conditions: the save does not track every relevant prerequisite; retain conditional labels.
+- [ ] In-game verification: the user's latest confirmed checkpoint remains May 23, 2011. Do not ask them to verify future June/July dates before reaching them.
+
+June/July are now source-reconciled as far as published evidence permits, not fully in-game confirmed. The next calendar pair remains blocked until the user explicitly accepts this documented accuracy level.
+
+Implementation note: the v0.7.4 change is limited to weekly availability-status logic and tests. No date-specific candidate arrays, local-storage keys, save schema, JSON backup format, personal progress, or August/September calendar records were changed.

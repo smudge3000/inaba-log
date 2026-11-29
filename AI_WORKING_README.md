@@ -657,3 +657,47 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 - Strength weekly schedule sources conflict: some give Tuesday/Thursday/Saturday, some add holiday Monday/Sunday and occasional Wednesday, and some publish broader or route-specific patterns. The current directory estimate is conservative and not a complete universal schedule. The user's selected route remains unknown.
 - The current Social Links directory stores static unlock requirements and weekly estimates. Its status helper checks some rank/stat gates, weekday patterns, rain, and fixed dates, but does not track completed job shifts, selected club route, multi-contact unlock flags, or all dungeon-clear prerequisites. The current save has no structured job/club progress fields. Do not label a weekly estimate as guaranteed availability.
 - Do not add job/route state or new save fields as part of this source-only follow-up. If later approved, use optional nested progress and preserve legacy saves, JSON backup/restore, offline behavior, and project-wide spoiler gating.
+
+## 33. June/July source-reconciliation closure and v0.7.4 availability correction (2026-11-29)
+
+### Source review completed to the limits of available evidence
+
+- Reconfirmed the 61 June/July daytime/nighttime candidate arrays against their Neoseeker source sections. These arrays remain source-specific walkthrough candidates, not exhaustive or guaranteed NPC schedules. Zoel's day-by-day route lists, TenSquare3's optimized social-activity dates, and the Golden calendar matrix have different scopes and must remain separate.
+- The guidebook-derived matrix itself warns that its dates may contain errors and that availability depends on jobs and current-dungeon state. It contains a June 20 Hanged Man unlock marker and an earlier June 1 marker that conflict with the walkthrough descriptions. The walkthroughs describe a multi-contact introduction beginning in early June, requiring three contacts and Understanding Rank 3; a route-specific first-rank event occurs later. Keep first introduction, later contacts, activation, and first rank-up distinct. Do not encode one universal activation date.
+- The July 26 school-break note suspends Strength, Sun, Moon, and Hanged Man progression until school reopens. Because the July 26 daily route list still includes a Sun daytime opportunity, the weekly helper applies the school-break status from July 27 through August 31; July 26 remains represented by its date-specific candidate list.
+- July 18 is Ocean Day. The source walkthrough lists a Death-Arcana daytime opportunity that day, so the Sunday/holiday-only schedule must include the public-holiday exception.
+- July 12 evening weather remains two-source cloudy versus one-source rain. Keep the current two-source value provisional.
+- July 15 invitation rank thresholds remain route-specific and contradictory. Do not add a universal rank gate.
+- Job/shift requirements, club route, current dungeon, prior relationship points, and some invitation flags are not tracked in the user's save. The directory cannot guarantee exact appearances or rank-ups. Matching Persona is a point bonus, not an appearance unlock.
+- The user's latest confirmed date remains May 23. No future in-game checks can be claimed.
+
+### v0.7.4 implementation
+
+- Updated linkStatus() in data/expansion.js:
+  - School-break restriction for Strength, Sun, Moon, and Hanged Man from July 27 through August 31.
+  - July 18 public-holiday exception for Death.
+  - Conditional dungeon-clear slots display Conditional: dungeon-clear state instead of a plain possible-today status. The Jester fixed-date path uses the same conditional label.
+- Added regression tests for all four school-break links, August 31 / September 1 boundary, July 26 exception, July 18 holiday availability, and a conditional July slot.
+- Updated index.html app label to v0.7.4.
+- Updated service-worker cache key to inaba-web-v074-june-july-availability-gates-1.
+- No date-specific June/July candidate arrays were changed. No August/September datebook records were added.
+- No save schema, local-storage key, JSON backup/restore, or personal progress changed.
+
+### Acceptance gate
+
+June/July source reconciliation is complete to the extent possible from public sources. It is not in-game confirmed. Outstanding and intentionally retained:
+1. July 12 evening-weather disagreement.
+2. July 15 route-specific invitation rank threshold.
+3. Early-June multi-contact activation timing conflict.
+4. Save-dependent date-specific rank/job/route/dungeon prerequisites.
+5. In-game confirmation, unavailable until the user reaches those dates.
+
+Do not begin August + September until the user explicitly accepts June/July with these documented limitations.
+
+### Current PR state
+
+- PR #25 remains open: https://github.com/smudge3000/p0gger0n1/pull/25
+- Branch: research/june-july-prerequisite-audit
+- Base remains main at 53a1a9ff499107d4a8f2fcb2c6b453632756689b.
+- New v0.7.4 code, tests, and documentation changes are being added to this PR; check the live head SHA and CI before reporting final status.
+- No merge or GitHub Pages deployment is authorized or claimed.

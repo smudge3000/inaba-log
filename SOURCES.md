@@ -243,3 +243,34 @@ Social link rank-up dialogue, full daily availability, skill data and acquisitio
 - The current Social Links directory stores unlock requirements and weekly schedule estimates, but those are not all dynamically verified against the personal save. The status helper checks selected stat/rank gates, dates, rain, and usual weekdays. It does not track completed daycare/hospital/tutor shifts, selected Strength/Sun route, Hanged Man's multi-contact flags, Emperor's activation steps, or every current-dungeon prerequisite.
 - The current save does not contain structured job-shift or club-route completion state. The directory can show the requirement text, but it cannot safely assert that the user has completed it. Keep candidate lists and weekly estimates advisory.
 - Do not add new top-level save fields. If job/route progress tracking is later approved, design it as optional nested progress with legacy-save, backup/restore, offline, and spoiler-gating tests before implementation.
+
+## 2026-11-29 — Final June/July prerequisite and availability reconciliation
+
+### Summer break and public-holiday schedule exceptions
+
+- [Neoseeker — July walkthrough](https://www.neoseeker.com/p4golden/July), accessed 2026-11-29: the July 26 entry explicitly states that the school break suspends progression for the Strength, Sun, Moon, and Hanged Man links until school reopens. The guide's July 26 daily meeting list still includes a Sun-route daytime opportunity, so the break is applied from July 27 onward for weekly availability; the July 26 event itself remains separately represented by the date-specific source list.
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden), accessed 2026-11-29: identifies July 18 as Ocean Day, a public holiday. [Neoseeker — July walkthrough](https://www.neoseeker.com/p4golden/July) lists the Death-Arcana daytime opportunity on July 18. The directory's Sunday/holiday schedule therefore needs a July 18 holiday exception rather than a Sunday-only weekday check.
+- Implementation: linkStatus() now marks Strength, Sun, Moon, and Hanged Man as School break from July 27 through August 31, allows the July 18 Death holiday exception, and reports Conditional: dungeon-clear state for slots marked conditional in the daybook. The date-specific July 26 event remains a source-listed candidate and is not erased by the weekly estimate.
+
+### Early-June multi-contact activation timing
+
+- [Neoseeker — June walkthrough](https://www.neoseeker.com/p4golden/June), accessed 2026-11-29: describes the first introduction during the June 7 school event, an Understanding threshold, and later separate contacts before the first rank event on June 24 in that guide's route.
+- [Zoel — Persona 4 Golden Guide and Walkthrough, GameFAQs](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387), accessed 2026-11-29: records an initial meeting on June 7, describes the link as available on June 9 after the introduction, and says three school-lobby contacts plus Understanding Rank 3 are required. Its dated walkthrough then shows later follow-up contacts.
+- [XboxAchievements — Persona 4 Golden Achievement Guide](https://www.xboxachievements.com/game/persona-4-golden/guide/), accessed 2026-11-29: independently describes the June 8 event and two further contacts as the activation sequence.
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden), accessed 2026-11-29: the guidebook-derived matrix labels a June 20 unlock and contains an earlier June 1 Hanged Man marker. This conflicts with the walkthrough descriptions and should not be treated as a reliable single activation date.
+- Reconciliation: distinguish first introduction, subsequent contacts, activation, and first rank-up. The current directory requirement correctly states three contacts and Understanding Rank 3, but no one universal activation/first-rank date is asserted. The June 20 matrix marker remains a documented source discrepancy. Daily candidate arrays remain tied to the Neoseeker route and are not automatically supplemented from the matrix.
+
+### July 12 evening weather
+
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden), accessed 2026-11-29: morning rain, afternoon rain/thunder, evening cloudy.
+- [TenSquare3 — Daily Weather Forecast](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/daily-weather-forecast), version 2.8.7, accessed 2026-11-29: supports the afternoon storm and cloudy evening.
+- [SAMURAI GAMERS — July walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-july-walkthrough/), accessed 2026-11-29: lists evening rain for July 12.
+- Status: retain the two-source cloudy-evening value as provisional and preserve the conflict. The May 23 playthrough checkpoint makes in-game verification unavailable now.
+
+### General date-specific prerequisite reconciliation
+
+- [GameFAQs — Social Links guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/social-links), [Zoel — day-by-day walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387), [TenSquare3 — Social Activities Breakdown](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-activities-breakdown), and [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden), all accessed 2026-11-29: weekly patterns and date-specific opportunities are affected by story restrictions, exam periods, holidays, weather, rank/stat gates, prior relationship points, invitations, job/club unlocks, and current-dungeon completion. The sources do not provide a complete deterministic schedule for every possible save state.
+- Job requirements cross-checked in the earlier 2026-11-29 section remain: Temperance needs two daycare shifts; Devil needs two hospital shifts and Diligence Rank 3; Tower needs the tutor job and Understanding Rank 5. The current personal save does not track those shift completions. The directory shows requirements but cannot assert job acceptance/completion.
+- Matching-Arcana Persona possession is a relationship-point bonus, not a date/slot unlock requirement. Rank-up outcomes cannot be guaranteed from a datebook candidate without the save's rank and point history.
+- Keep Neoseeker's 61 date-specific daytime/nighttime candidate lists, Zoel's day-by-day route list, TenSquare3's optimized activity dates, and the Golden calendar matrix as distinct evidence sets. Do not merge them into an invented exhaustive schedule.
+- This closes the source-review work that can be completed without in-game observations. Remaining uncertainty is explicit rather than silently resolved.
