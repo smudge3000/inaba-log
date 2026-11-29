@@ -1391,7 +1391,10 @@ const personaIndexData = [
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "megatenwiki-p4g-individual-persona-profiles",
+      "gameriv-p4g-persona-list"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -1399,6 +1402,17 @@ const personaIndexData = [
         "field": "inheritanceEligibleCategories",
         "status": "provisional_single_source",
         "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+      },
+      {
+        "field": "shuffleTimeLocations",
+        "status": "source_disagreement",
+        "note": "Megami Tensei Wiki's P4G aggregate and individual gameplay page list Steamy Bathhouse and Marukyu Striptease; GameFAQs and GameRiv list Marukyu Striptease only. Keep the additional Steamy Bathhouse claim as an unresolved location disagreement.",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "megatenwiki-p4g-individual-persona-profiles",
+          "gamefaqs-p4g-dungeons",
+          "gameriv-p4g-persona-list"
+        ]
       }
     ],
     "lastChecked": "2026-11-29",
@@ -1411,8 +1425,8 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 21,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "source_disagreement",
+      "notes": "Megami Tensei Wiki's P4G aggregate and individual gameplay page list Steamy Bathhouse and Marukyu Striptease; GameFAQs and GameRiv list Marukyu Striptease only. Keep the additional Steamy Bathhouse claim as an unresolved location disagreement."
     },
     "socialLinkRequirementStatus": "not_required",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
@@ -9612,10 +9626,25 @@ const personaIndexData = [
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "megatenwiki-p4g-individual-persona-profiles",
+      "gameriv-p4g-persona-list"
     ],
     "sourceConflicts": [],
-    "disagreements": [],
+    "disagreements": [
+      {
+        "field": "shuffleTimeLocations",
+        "status": "source_disagreement",
+        "note": "Megami Tensei Wiki's P4G aggregate lists Steamy Bathhouse and Marukyu Striptease; GameFAQs and GameRiv list Marukyu Striptease only. Keep the additional Steamy Bathhouse claim as an unresolved location disagreement.",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "megatenwiki-p4g-individual-persona-profiles",
+          "gamefaqs-p4g-dungeons",
+          "gameriv-p4g-persona-list"
+        ]
+      }
+    ],
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
@@ -9626,8 +9655,8 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 21,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "source_disagreement",
+      "notes": "Megami Tensei Wiki's P4G aggregate lists Steamy Bathhouse and Marukyu Striptease; GameFAQs and GameRiv list Marukyu Striptease only. Keep the additional Steamy Bathhouse claim as an unresolved location disagreement."
     },
     "socialLinkRequirementStatus": "not_required",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
@@ -28485,7 +28514,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "source_disagreement",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -28511,10 +28540,25 @@ const personaIndexData = [
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "persona-mtwildwood-p4g-persona-profiles",
+      "gameriv-p4g-persona-list"
     ],
     "sourceConflicts": [],
-    "disagreements": [],
+    "disagreements": [
+      {
+        "field": "shuffleTimeLocations",
+        "status": "source_disagreement",
+        "note": "GameFAQs P4G dungeon-pool tables list candidate pools in Steamy Bathhouse and Marukyu Striptease, while the Megami Tensei Wiki P4G aggregate classifies this profile as Fusion-only. The Persona Wiki profile provides profile and fusion information but no Shuffle Time location; GameRiv has no matching acquisition row. Retain both claims and do not treat the candidate pools as settled.",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "persona-mtwildwood-p4g-persona-profiles",
+          "gameriv-p4g-persona-list"
+        ]
+      }
+    ],
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
@@ -28526,8 +28570,8 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 20,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
+      "status": "source_disagreement",
+      "notes": "GameFAQs P4G dungeon-pool tables list candidate pools in Steamy Bathhouse and Marukyu Striptease, while the Megami Tensei Wiki P4G aggregate classifies this profile as Fusion-only. The Persona Wiki profile provides profile and fusion information but no Shuffle Time location; GameRiv has no matching acquisition row. Retain both claims and do not treat the candidate pools as settled."
     },
     "socialLinkRequirementStatus": "not_required",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
