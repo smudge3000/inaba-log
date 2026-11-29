@@ -4,31 +4,38 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 
 ## Current priorities and next research sequence (2026-11-29)
 
-This is the authoritative forward-looking priority order. Older roadmap sections below record historical plans and may describe an earlier sequence.
+This is the authoritative forward-looking priority order. Historical sections below are retained as records and are superseded by this status.
 
-1. **Fishing and bug-catching tracker:** now unblocked by the completed and published Persona 1–40 milestone.
-2. **Gardening and harvest planner.**
-3. **Shopping and item guide:** stock, exchanges, item uses, buy/keep/sell guidance and quest/material cross-links.
-4. **Search improvements and connected trackers:** expand search across indexed daily-life and reference data; connect quest, inventory, book, fish and bug progress where safe and useful.
-5. **Remaining Persona compendium:** extend beyond base level 40 toward the long-term 205-Persona target, with the same provenance and spoiler standards.
-6. **Optional activities and collections:** scooter trips, movies, dolls, collectibles, books and other optional systems.
-7. **December–January datebook expansion:** do not begin without separate user authorization.
+1. **Persona 1–40 acquisition/prerequisite acceptance audit:** current feature branch. Reconcile route classifications, explicit prerequisite-review statuses, source disagreements and special-fusion spread unlocks.
+2. **Fishing and bug-catching tracker:** begin only after the Persona 1–40 acceptance gate is satisfied and merged.
+3. **Gardening and harvest planner.**
+4. **Shopping and item guide:** stock, exchanges, item uses, buy/keep/sell guidance and quest/material cross-links.
+5. **Search improvements and connected trackers:** expand search across indexed daily-life and reference data; connect quest, inventory, book, fish and bug progress where safe and useful.
+6. **Remaining Persona compendium:** extend beyond base level 40 toward the long-term 205-Persona target, with the same provenance and spoiler standards.
+7. **Optional activities and collections:** scooter trips, movies, dolls, collectibles, books and other optional systems.
+8. **December–January datebook expansion:** do not begin without separate user authorization.
 
 ### Persona 1–40 acceptance gate
 
-**Status: Complete and published on main.**
+**Status: Integrated and published in v0.7.9; full acceptance audit remains open.**
 
-The 1–40 milestone includes 90 full profiles, 598 natural skill progression rows, 183 skill definitions, all five stats and seven affinities, inheritance types/categories, acquisition and Shuffle Time availability, protagonist fusion-level gates, spoiler metadata and field-level provenance. The full normal two-Persona matrix contains 6,160 recipes across 88 normal-fusion results, plus two fixed special recipes and a 205-entry ingredient index. Triangle Spread remains deferred. Nine provisional inheritance records, four profile-level source disagreements, one skill-name terminology disagreement and one fusion recipe-count disagreement are documented rather than guessed.
+The main branch contains 90 full profiles, 598 natural skill progression rows, 183 skill definitions, all five stats and seven affinities, inheritance types/categories, acquisition methods, Shuffle Time candidate pools, protagonist fusion-level gates, spoiler metadata and field-level provenance. The normal two-Persona matrix contains 6,160 recipes across 88 normal-fusion results, plus two fixed special recipes and a 205-entry ingredient index. Triangle Spread remains deferred.
 
-### Current project state
+The acquisition audit classifies 74 Shuffle Time pools as cross-checked, retains one pool/source disagreement, and classifies 15 no-pool records by their expected starting or fusion-only routes (one starting, 12 normal-fusion-only and two fixed-special-only). The two special recipes require separate spread-unlock metadata; source guides disagree on the exact unlock date. Every profile must explicitly review Social Link, story and additional unlock requirements. Null/empty fields are acceptable only when paired with source-backed statuses that distinguish not-found, route-dependent, not-applicable, disputed and unknown cases.
 
-- Combined PR #28 on `feat/daily-life-quick-reference` contains the Daily-life Quick Reference and Persona 1–40 milestone. It is open and ready to mark for review/merge; `main` remains v0.7.7 until merge.
-- Working branch app version v0.7.9; service-worker cache `inaba-web-v079-persona-1-40-complete-1`. GitHub Pages only; no Netlify.
-- GitHub Actions smoke suite: **386/386 passed** on PR head `aa128492072749206cebcc8186aefb59b3e56bcf` (runs 46296943911 and 46296946496).
-- Spoiler safeguards cover all 90 full profiles and all 205 ingredient identities. Count-only future reveal does not bypass encounter confirmation. Out-of-range ingredient entries are summary-only.
-- No save key, local save schema, stable IDs, JSON backup format or personal progress was changed.
-- The latest explicitly confirmed playthrough checkpoint remains May 23, 2011. Never infer later progress or ask the user to inspect future calendar details.
-- No real-browser visual inspection was performed during this update; the passing suite is an automated mocked-DOM regression suite. After merge, verify the GitHub Pages workflow/deployment before saying the live site is updated.
+Other source uncertainty remains explicit: 77 inheritance profiles cross-checked, nine provisional, four profile-level disagreements, one skill-name terminology disagreement and one fusion recipe-count disagreement. Skill-card locations and recipe-specific inherited-skill chains remain deferred; Triangle Spread is not included.
+
+### Current repository and publication state
+
+- Production repository: `smudge3000/p0gger0n1`; default branch: `main`; hosting: GitHub Pages only.
+- PR #28 was squash-merged as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`. Main is v0.7.9 with cache `inaba-web-v079-persona-1-40-complete-1`.
+- Main-branch smoke run `46297433734` passed 386/386. GitHub Pages deployment run `46297433487` completed successfully.
+- Current feature branch: `feat/persona-acquisition-prerequisite-audit`; proposed app version v0.8.0 and cache `inaba-web-v080-persona-acquisition-prerequisite-audit-1`. It is not merged or live. Do not deploy or describe it as published.
+- The user deleted the Inaba Log Netlify project. Do not use, recreate or depend on Netlify previews, deployments or workflows.
+- Spoiler safeguards continue to mask all 90 full profiles and all 205 ingredient identities until explicit encounter confirmation. Count-only future reveal does not bypass identity confirmation. Out-of-range ingredient entries remain summary-only.
+- No local-storage key, save schema, stable IDs, JSON backup format, personal roster or playthrough progress was changed.
+- Latest explicitly confirmed in-game date: May 23, 2011. Never infer later progress or ask the user to inspect future calendar details.
+- The smoke suite uses a mocked DOM. No independent real-browser mobile, desktop or offline visual inspection is claimed.
 
 
 ## v0.4 — Daily companion (first increment)
@@ -598,7 +605,9 @@ The datebook now contains 192 dates from May 23 through November 30. October/Nov
 - App version remains v0.7.7; service-worker cache remains `inaba-web-v077-october-november-daybooks-1` because this release's Persona-priority work was documentation-only.
 
 
-## 2026-11-29 — Daily-life Quick Reference (PR #28, pending)
+## Historical snapshot — Daily-life Quick Reference before PR #28 merge (superseded)
+
+This section records the pre-merge state only. PR #28 was subsequently merged and published; the authoritative current release and Persona acceptance status are documented at the top of this roadmap.
 
 - [x] Add a dedicated Quick Reference page under Daily Life navigation and Today shortcuts.
 - [x] Consolidate current-date weather, time-slot status, free actions, time-consuming activities, cooking, book radar, shopping links, errands by area, and upcoming reminders.
@@ -611,11 +620,11 @@ The datebook now contains 192 dates from May 23 through November 30. October/Nov
 - [x] Update README.md and AI_WORKING_README.md in this same PR.
 - [x] Feature code/test head `658af112284cde7cb55885cb818e3e5459c4633a` passed **365/365** native Node smoke checks (run `46292262405`). Subsequent commits in this PR are documentation-only; verify the latest PR-head check before merge.
 - [ ] Review the final diff for spoiler leakage, accidental save changes and cache/version consistency.
-- [ ] Leave PR #28 open until the user explicitly authorizes merging. After an authorized merge, verify the main smoke run and GitHub Pages deployment before calling it live.
+- [x] Historical action completed: PR #28 was later merged after explicit authorization; main smoke and GitHub Pages deployment succeeded. See the current publication state at the top of this roadmap.
 
 Implementation notes and limits:
 - The Quick Reference is a navigation/consolidation layer over existing indexed facts, not a complete shopping or item database.
 - Full shop stock, TV-shopping offers, vending-machine rotations, all item prices and every gardening item remain outside this scope.
 - The feature does not create the fishing/bug-catching tracker or begin Persona research. The next major research milestone remains the complete P4G Persona base-level 1–40 roster/profile/fusion set; fishing/bug-catching remains blocked until that milestone is complete.
 - No local-storage key, save schema, stable ID, JSON backup/restore behavior, personal progress, or new top-level save field changes.
-- Main remains v0.7.7; v0.7.8 exists only on the open feature branch. No Pages deployment or real-browser visual inspection is claimed.
+- Historical pre-merge snapshot: main was v0.7.7 and the feature branch proposed v0.7.8. This was superseded by PR #28's merge, which published v0.7.9. No real-browser visual inspection is claimed.
