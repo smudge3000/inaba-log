@@ -324,11 +324,9 @@ Verified repository baseline after PR #21 and the current documentation follow-u
 - Native main-branch smoke run: **46228486602**, job **141238756106**, Node **v22.23.5**, `node tests/smoke.cjs` **268/268 passed**.
 - GitHub Pages build/deployment run: **46228486132**; build job **141238757445** and deploy job **141238795986** succeeded. Live visual inspection remains outstanding.
 - No Netlify preview was opened or used. The pre-existing Netlify GitHub App may continue posting automated statuses until the repository owner disconnects it.
-- Current documentation/regression follow-up: PR #22, https://github.com/smudge3000/p0gger0n1/pull/22; branch `docs/june-july-qa-paired-calendar-plan`, targeting `main` at `132ec4f7e1938ace0262219608d62efc87a31850`. The pre-AI-README-sync branch head was `a19a3b29b9acc5beff498c757a9e190d036c0480`; this AI README update advances the branch again, so read the live PR head rather than relying on that pre-sync SHA.
-- PR #22 had four content commits before this AI README sync, with four changed files (+78 / -6). It adds research documentation and five smoke assertions; it does not change application code, save data, or the service-worker cache.
+- Current documentation/regression follow-up: PR #22, https://github.com/smudge3000/p0gger0n1/pull/22; branch `docs/june-july-qa-paired-calendar-plan`, targeting `main` at `132ec4f7e1938ace0262219608d62efc87a31850`. The pre-AI-README-sync branch head was `a19a3b29b9acc5beff498c757a9e190d036c0480`; the AI README sync and its consistency cleanup advance the branch, so read the live PR head rather than relying on that pre-sync SHA.
+- PR #22 began with four content commits and four changed files (+78 / -6); the AI README sync and consistency cleanup add two commits. It now covers five files: README.md, AI_WORKING_README.md, ROADMAP.md, SOURCES.md, and tests/smoke.cjs. It adds five smoke assertions and does not change application code, save data, or the service-worker cache. Recheck live PR totals.
 - PR #22's native CI result must be checked on the latest head before claiming a pass. The 268/268 main-branch result above is baseline evidence, not a PR #22 test result.
-
-- PR #18 merge commit:
 
 - PR #18 merge commit: `1dac3a57330dff723a6c5bfca020f5dcdfb6e22c`.
 - PR #18 changed `data/may-calendar.js`, `index.html`, `sw.js`, `SOURCES.md`, `ROADMAP.md`, and `tests/smoke.cjs`.
@@ -508,16 +506,6 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 - Continue the Persona research plan in PERSONA_RESEARCH_SPEC.md; do not begin Triangle Spread without explicit approval.
 - For future work, start from the latest main on a new feature branch. Do not merge any future PR without explicit user approval.
 
-
-
-- Continue date-specific June/July research for rank, job, weather, invitation, dungeon-clear, and fixed-event prerequisites. The daily lists remain conditional walkthrough candidates, not guaranteed appearances.
-- The community calendar matrix's July 3 Phone1 alignment anomaly remains documented and unresolved; preserve the Sun-Arcana phone trigger on July 2 and event on July 3 unless stronger evidence changes it.
-- Optional June/July evening hangout examples remain non-exhaustive. July 12 evening weather disagreement remains unresolved.
-- Real iPhone, desktop browser, offline, and live visual checks remain outstanding until actually performed.
-- Continue the Persona research plan in `PERSONA_RESEARCH_SPEC.md`; do not begin Triangle Spread without explicit approval.
-- For future work, start from the latest `main` on a new feature branch. Do not merge any future PR without explicit user approval.
-
-
 ## 28. June/July QA follow-up and paired calendar expansion gate (2026-11-29)
 
 ### Current PR #22
@@ -525,7 +513,7 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 - PR #22: https://github.com/smudge3000/p0gger0n1/pull/22
 - Branch: docs/june-july-qa-paired-calendar-plan
 - Base: main, at 132ec4f7e1938ace0262219608d62efc87a31850 when the branch was created.
-- The branch was opened with four commits and four changed files (+78 / -6): README.md, ROADMAP.md, SOURCES.md, and tests/smoke.cjs. This AI working README synchronization adds another commit and advances the head; read the live branch ref / PR metadata for the exact current head.
+- The branch began with four commits and four changed files (+78 / -6): README.md, ROADMAP.md, SOURCES.md, and tests/smoke.cjs. The AI working README synchronization and this consistency cleanup add two commits, so PR #22 now contains six commits across five files. Read the live branch ref / PR metadata for the exact current head and diff totals.
 - The five added smoke assertions cover all 61 daily candidate arrays, Arcana-only labels, exact Neoseeker source notes, duplicate Arcana candidates, and the seven June / eight July optional evening-hangout dates.
 - PR #22 is documentation and regression coverage only. No app code, save schema, local-storage key, backup format, user progress, or service-worker cache changed.
 - The latest main-branch test result before this PR was 268/268. The PR #22 test result must be checked on its latest head; do not assume it passed until the Actions result is observed.
