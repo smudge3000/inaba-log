@@ -1,6 +1,6 @@
 # AI Working README
 
-> **Authoritative repository status — 2026-11-29.** Main is v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143. PR #28 is merged as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. Main smoke run 46297433734 passed 386/386; GitHub Pages deployment run 46297433487 completed successfully. PR #31 is open from research/persona-acquisition-prerequisite-audit, proposing v0.8.0 and cache inaba-web-v080-persona-acquisition-audit-1. PR-head smoke run 46301310656 passed 398/398 on aa70570b4b5386927b410773c130feea8d8210a5; it is not merged or live. The latest user-confirmed in-game date remains May 23, 2011. No Netlify. No December–January calendar research without separate authorization.
+> **Authoritative repository status — 2026-11-29.** Main is v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143. PR #28 is merged as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. Main smoke run 46297433734 passed 386/386; GitHub Pages deployment run 46297433487 completed successfully. PR #31 is open from research/persona-acquisition-prerequisite-audit, proposing v0.8.0 and cache inaba-web-v080-persona-acquisition-audit-1. The code/test revision passed 398/398 in PR-head smoke run 46301310656; subsequent commits only synchronize documentation. It is not merged or live. The latest user-confirmed in-game date remains May 23, 2011. No Netlify. No December–January calendar research without separate authorization.
 >
 > **Current Persona audit:** 75 profiles have listed Shuffle Time pools; 15 no-pool profiles are classified as one starting Persona, two fixed special-fusion results, ten same-Arcana-only normal-fusion results and two other normal-fusion-only results. No maximum-rank Social Link fusion gate applies to the 90 in-scope profiles. 81 inheritance profiles are cross-checked; nine Ailment profiles remain in source disagreement. Four Support-profile disagreements are now cross-checked with two additional P4G-specific matrices. Three acquisition-location conflicts and the five-Persona special fusion earliest-unlock date disagreement remain explicit. Skill Card indexing is deferred; recipe-specific inherited-skill candidates/chains are not indexed and remain an open acceptance item. The 1–40 foundation is published, but full acceptance is not yet complete.
 >
@@ -1028,7 +1028,7 @@ This section records the pre-merge PR #28 snapshot. PR #28 is now merged; see th
 - Branch: research/persona-acquisition-prerequisite-audit.
 - Proposed app version: v0.8.0.
 - Proposed service-worker cache: inaba-web-v080-persona-acquisition-audit-1.
-- The branch updates Persona acquisition/prerequisite metadata, multi-source inheritance disagreement handling, the Persona profile display, tests and project documentation. PR #31 is open and not merged or live; its latest PR-head smoke run 46301310656 passed 398/398. No real-browser visual QA or deployment from the PR was performed.
+- The branch updates Persona acquisition/prerequisite metadata, multi-source inheritance disagreement handling, the Persona profile display, tests and project documentation. PR #31 is open and not merged or live; the code/test revision passed 398/398 in PR-head smoke run 46301310656; subsequent commits only synchronize documentation. No real-browser visual QA or deployment from the PR was performed.
 - No local-storage key, save schema, top-level save field, stable ID, JSON backup/restore compatibility, personal roster, inventory, calendar progress or saved plan is changed.
 - No new personal progress is added to public defaults or fixtures.
 
@@ -1044,7 +1044,7 @@ This section records the pre-merge PR #28 snapshot. PR #28 is now merged; see th
 
 ### Next authorized work
 
-1. Final PR-head GitHub Actions smoke suite passed 398/398 on aa70570b4b5386927b410773c130feea8d8210a5. Keep the spoiler tests intact and review the remaining diff/acceptance gaps; no real-browser visual QA was performed.
+1. The code/test revision passed 398/398 in PR-head GitHub Actions run 46301310656; subsequent commits only synchronize documentation. Keep the spoiler tests intact and review the remaining diff/acceptance gaps; no real-browser visual QA was performed.
 2. Update README, ROADMAP, SOURCES, PERSONA_RESEARCH_SPEC and this handoff together so the audit state stays synchronized.
 3. PR #31 is open targeting main. Leave it open for the user's review. Do not merge.
 4. Report the remaining recipe-specific inheritance-chain gap clearly. Skill Card indexing remains deferred; do not imply it exists.
