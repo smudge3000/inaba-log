@@ -150,6 +150,9 @@ check('explicit encounter confirmation reveals selected Persona identity',confir
 check('Persona detail renders natural skill progression and mechanics after confirmation',output().includes('Natural skill progression and mechanics')&&output().includes('Effect:'));
 check('encounter confirmation does not add top-level save fields',Object.keys(b.state).sort().join('|')===topLevelSaveKeys);
 b.removeIdentityConfirmation(firstIndexedPersona);
+const removalPass=!output().includes(firstIndexedPersona);
+if(!removalPass)console.log('DIAGNOSTIC persona confirmation removal',JSON.stringify({stillConfirmed:b.identityIsConfirmed({name:firstIndexedPersona,type:'persona'}),stillManuallyListed:b.state.reveal?.confirmedIdentities?.some(n=>String(n).toLowerCase()===firstIndexedPersona.toLowerCase())||false,nameStillRendered:output().includes(firstIndexedPersona),profileStillRendered:output().includes('Base stats'),htmlLength:output().length}));
+check('removing confirmation masks identity and profile again',removalPass);
 check('removing confirmation masks identity and profile again',!output().includes(firstIndexedPersona));
 check('Persona index contains the complete base-level 1–40 roster',b.personaIndexData.length===90&&output().includes('complete base-level 1–40 dataset contains 90 profiles'));
 check('Persona 1–40 profiles have complete five-stat and seven-affinity shapes',b.personaIndexData.every(p=>p.level>=1&&p.level<=40&&p.stats?.length===5&&Object.keys(p.affinities||{}).length===7&&['Physical','Fire','Ice','Electric','Wind','Light','Dark'].every(k=>['normal','weak','resist','null','repel','drain'].includes(p.affinities[k]))));
@@ -220,8 +223,11 @@ const juneHangoutDates=Object.entries(a.juneCalendarData).filter(([,record])=>re
 const julyHangoutDates=Object.entries(a.julyCalendarData).filter(([,record])=>record.eveningHangouts?.length).map(([date])=>date);
 check('June optional evening hangout dates match the published route index',juneHangoutDates.join('|')==='2011-06-01|2011-06-05|2011-06-06|2011-06-07|2011-06-10|2011-06-12|2011-06-15');
 check('July optional evening hangout dates match the published route index',julyHangoutDates.join('|')==='2011-07-03|2011-07-04|2011-07-05|2011-07-13|2011-07-15|2011-07-17|2011-07-24|2011-07-25');
-a.setPath('links.Strength',1);a.setDate('2011-07-17');const july17Card=a.monthlyCalendarCard('2011-07-17');
-check('July special day-off invitation section renders',july17Card.includes('Special day-off invitations')&&july17Card.includes('Strength, Priestess and Chariot Arcana'));
+a.setPath('links.Strength',1);a.setDate('2011-07-17');const july17HiddenCard=a.monthlyCalendarCard('2011-07-17');
+check('July group invitation stays hidden until all associated encounters are confirmed',!july17HiddenCard.includes('Strength, Priestess and Chariot Arcana'));
+for(const arc of ['Strength','Priestess','Chariot']){const link=a.linkDirectory.find(x=>x[0]===arc);if(link)a.confirmIdentityByName(link[1]);}
+const july17Card=
+check('July special day-off invitation section renders after explicit encounter confirmation',
 check('July 11 fixed group study is indexed without reopening the story-occupied daytime slot',b.julyCalendarData['2011-07-11'].studyActivities?.length===1&&b.julyCalendarData['2011-07-11'].freeTime.day==='Unavailable'&&b.julyCalendarData['2011-07-11'].dayLinks.length===0);
 check('July 15 phone invitation preserves route-specific rank uncertainty',b.julyCalendarData['2011-07-15'].phoneInvitations?.[0]?.[2].includes('route-specific')&&b.julyCalendarData['2011-07-15'].phoneInvitations?.[0]?.[2].includes('disagree'));
 
@@ -266,7 +272,7 @@ a.setDate('2011-05-23');a.go('Calendar');handlers.click({target:{closest(sel){re
 check('May selected-date card shows concise guide comparison labels',output().includes('Guide comparison')&&output().includes('Both guides list it')&&output().includes('Check in-game'));
 
 
-const mayHangoutName=a.mayCalendarData['2011-05-23'].eveningHangouts?.[0]?.[0];if(mayHangoutName)a.confirmIdentityByName(mayHangoutName);check('optional evening hangouts render as their own section after explicit encounter confirmation',output().includes('Optional evening hangouts')&&!a.linkDirectory.filter(([arc,name])=>!a.identityIsConfirmed({name,type:'social',arcana:arc})).some(([arc,name])=>name&&hasIdentity(visibleText(output()),name)));
+const mayHangoutName=a.mayCalendarData['2011-05-23'].eveningHangouts?.[0]?.[0];if(mayHangoutName)a.confirmIdentityByName(mayHangoutName);const mayHangoutCard=a.monthlyCalendarCard('2011-05-23');const otherUnconfirmedLinks=a.linkDirectory.filter(([arc,name])=>name&&name!==mayHangoutName&&!a.identityIsConfirmed({name,type:'social',arcana:arc}));check('optional evening hangouts render only after explicit encounter confirmation',!!mayHangoutName&&mayHangoutCard.includes('Optional evening hangouts')&&mayHangoutCard.includes(mayHangoutName)&&otherUnconfirmedLinks.every(([,name])=>!hasIdentity(visibleText(mayHangoutCard),name)));
 b.go('Sources');check('Sources screen offers Neoseeker month links and Zoel walkthrough',output().includes('Daily calendar walkthroughs')&&output().includes('https://www.neoseeker.com/p4golden/May')&&output().includes('https://www.neoseeker.com/p4golden/August')&&output().includes('https://www.neoseeker.com/p4golden/September')&&output().includes('https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387'));b.go('Calendar');handlers.click({target:{closest(){return {dataset:{act:'calendarDate',date:'2011-05-23'}}}}});
 a.setDate('2011-05-23');a.go('Today');
 
@@ -300,7 +306,7 @@ b.setPath('reveal.confirmedIdentities',[]);for(const [arc] of b.linkDirectory)b.
 b.go('My save');check('spoiler confirmation controls available',output().includes('encounter confirmations')&&output().includes('confirmedIdentityInput'));
 check('legacy read-only page warns and confirms external spoiler links',lite.includes('unconfirmed identities')&&lite.includes('window.confirm'));
 check('Persona research spec keeps player-specific progress private',personaSpec.includes('Do not store the user\'s current date')&&!personaSpec.includes('usual party'));
-const publicDocPaths=['README.md','ROADMAP.md','SOURCES.md','AI_WORKING_README.md','PERSONA_RESEARCH_SPEC.md','tests/smoke.cjs','lite.html'];const publicDocs=publicDocPaths.map(path=>fs.readFileSync(path,'utf8').replace(/\]\([^)]*\)/g,']')).join(' ').toLowerCase().replace(/[_-]+/g,' ');const publicDocLeaks=b.spoilerIdentityCatalog().filter(x=>x.name.length>=3&&hasIdentity(publicDocs,x.name.toLowerCase()));check('public documentation and test fixtures avoid unconfirmed identity names',publicDocLeaks.length===0);
+const publicDocPaths=['README.md','ROADMAP.md','SOURCES.md','AI_WORKING_README.md','PERSONA_RESEARCH_SPEC.md','tests/smoke.cjs','lite.html'];const publicDocContents=publicDocPaths.map(path=>[path,fs.readFileSync(path,'utf8').replace(/\]\([^)]*\)/g,']').toLowerCase().replace(/[_-]+/g,' ')]);const publicDocLeaks=b.spoilerIdentityCatalog().filter(x=>x.name.length>=3&&publicDocContents.some(([,content])=>hasIdentity(content,x.name.toLowerCase())));const publicDocLeakPaths=publicDocContents.filter(([path,content])=>b.spoilerIdentityCatalog().some(x=>x.name.length>=3&&hasIdentity(content,x.name.toLowerCase()))).map(([path])=>path);if(publicDocLeaks.length)console.log('DIAGNOSTIC public documentation leak paths',JSON.stringify(publicDocLeakPaths));check('public documentation and test fixtures avoid unconfirmed identity names',publicDocLeaks.length===0);
 const socialIdentity=b.spoilerIdentityCatalog().find(x=>x.type==='social'&&!b.identityIsConfirmed(x));
 if(socialIdentity){b.go('My save');document.querySelector('#confirmedIdentityInput').value=socialIdentity.name;handlers.click({target:{closest(){return {dataset:{act:'confirmIdentity'}}}}});check('manual identity confirmation saved in existing reveal object',b.state.reveal.confirmedIdentities.includes(socialIdentity.name)&&JSON.parse(memory.get('inaba-log-v01')).reveal.confirmedIdentities.includes(socialIdentity.name));}
 
@@ -376,7 +382,7 @@ check('Quick Reference consolidates all requested sections',['Today at a glance'
 check('Quick Reference shows the current weather without changing the date',output().includes('Cloudy')&&b.state.date==='2011-05-23');
 check('Quick Reference distinguishes free actions from time-consuming activities',output().includes('No time slot')&&output().includes('Garden maintenance'));
 check('Quick Reference keeps future bookstore titles hidden',!output().includes('Hyperspeed Reading'));
-check('Quick Reference uses the seven-day reminder detail boundary',output().includes('Future reminder')&&output().includes('Future opportunity hidden')&&!output().includes('Finish the Bathhouse.'));
+const quickReferenceRows=b.deadlineRows(false),quickReferenceBoundary=output().includes('Future reminder')&&output().includes('Future opportunity hidden')&&!output().includes('Finish the Bathhouse.');if(!quickReferenceBoundary)console.log('DIAGNOSTIC Quick Reference boundary',JSON.stringify({date:b.state.date,rows:quickReferenceRows.map(r=>({type:r[1],reminder:r[2]})),hasFutureReminder:output().includes('Future reminder'),hasHiddenOpportunity:output().includes('Future opportunity hidden'),leaksBathhouse:output().includes('Finish the Bathhouse.')}));check('Quick Reference uses the seven-day reminder detail boundary',quickReferenceBoundary);
 check('Quick Reference does not expose unconfirmed identities',b.spoilerIdentityCatalog().filter(x=>!b.identityIsConfirmed(x)).every(x=>!hasIdentity(visibleSurface(output()),x.name)));
 check('Quick Reference navigation does not mutate saved progress',b.state.date==='2011-05-23'&&b.state.level===25&&b.state.quest[6]==='Completed');
 b.setDate('2011-05-24');b.go('Quick Reference');check('Quick Reference surfaces a date-specific cooking opportunity',b.answerRows('2011-05-24').some(x=>x[1]==='Cooking')&&output().includes('Cooking today'));
