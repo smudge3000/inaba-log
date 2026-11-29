@@ -16,7 +16,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Fool"
   },
   "pixie": {
     "id": "pixie",
@@ -34,7 +35,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Magician"
   },
   "slime": {
     "id": "slime",
@@ -52,7 +54,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Chariot"
   },
   "ukobach": {
     "id": "ukobach",
@@ -70,7 +73,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Devil"
   },
   "angel": {
     "id": "angel",
@@ -88,7 +92,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Justice"
   },
   "apsaras": {
     "id": "apsaras",
@@ -106,7 +111,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Temperance"
   },
   "sandman": {
     "id": "sandman",
@@ -124,7 +130,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Strength"
   },
   "forneus": {
     "id": "forneus",
@@ -142,7 +149,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hermit"
   },
   "nata-taishi": {
     "id": "nata-taishi",
@@ -160,7 +168,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Chariot"
   },
   "omoikane": {
     "id": "omoikane",
@@ -178,7 +187,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hierophant"
   },
   "yomotsu-shikome": {
     "id": "yomotsu-shikome",
@@ -198,7 +208,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Fool"
   },
   "orobas": {
     "id": "orobas",
@@ -216,7 +227,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Magician"
   },
   "valkyrie": {
     "id": "valkyrie",
@@ -234,7 +246,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Strength"
   },
   "ghoul": {
     "id": "ghoul",
@@ -252,7 +265,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Death"
   },
   "senri": {
     "id": "senri",
@@ -270,7 +284,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Empress"
   },
   "cu-sith": {
     "id": "cu-sith",
@@ -288,7 +303,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Sun"
   },
   "lilim": {
     "id": "lilim",
@@ -306,7 +322,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Devil"
   },
   "archangel": {
     "id": "archangel",
@@ -324,7 +341,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Justice"
   },
   "saki-mitama": {
     "id": "saki-mitama",
@@ -342,7 +360,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Priestess"
   },
   "sylph": {
     "id": "sylph",
@@ -360,7 +379,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Temperance"
   },
   "eligor": {
     "id": "eligor",
@@ -378,7 +398,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Chariot"
   },
   "oberon": {
     "id": "oberon",
@@ -396,7 +417,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Emperor"
   },
   "obariyon": {
     "id": "obariyon",
@@ -414,7 +436,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Fool"
   },
   "mokoi": {
     "id": "mokoi",
@@ -432,7 +455,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Death"
   },
   "titan": {
     "id": "titan",
@@ -450,7 +474,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Strength"
   },
   "anzu": {
     "id": "anzu",
@@ -468,7 +493,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hierophant"
   },
   "berith": {
     "id": "berith",
@@ -486,7 +512,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hanged"
   },
   "jack-frost": {
     "id": "jack-frost",
@@ -504,7 +531,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Magician"
   },
   "xiezhai": {
     "id": "xiezhai",
@@ -522,7 +550,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Temperance"
   },
   "ippon-datara": {
     "id": "ippon-datara",
@@ -542,7 +571,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hermit"
   },
   "sarasvati": {
     "id": "sarasvati",
@@ -560,7 +590,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Priestess"
   },
   "ame-no-uzume": {
     "id": "ame-no-uzume",
@@ -580,7 +611,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Aeon"
   },
   "ara-mitama": {
     "id": "ara-mitama",
@@ -598,7 +630,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Chariot"
   },
   "yaksini": {
     "id": "yaksini",
@@ -616,7 +649,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Empress"
   },
   "principality": {
     "id": "principality",
@@ -634,7 +668,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Justice"
   },
   "vetala": {
     "id": "vetala",
@@ -652,7 +687,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Devil"
   },
   "andras": {
     "id": "andras",
@@ -672,7 +708,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Moon"
   },
   "gurr": {
     "id": "gurr",
@@ -690,7 +727,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Jester"
   },
   "phoenix": {
     "id": "phoenix",
@@ -708,7 +746,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Sun"
   },
   "legion": {
     "id": "legion",
@@ -726,7 +765,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Fool"
   },
   "shiisaa": {
     "id": "shiisaa",
@@ -744,7 +784,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hierophant"
   },
   "high-pixie": {
     "id": "high-pixie",
@@ -762,7 +803,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Priestess"
   },
   "king-frost": {
     "id": "king-frost",
@@ -780,7 +822,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Emperor"
   },
   "yomotsu-ikusa": {
     "id": "yomotsu-ikusa",
@@ -800,7 +843,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hanged"
   },
   "nigi-mitama": {
     "id": "nigi-mitama",
@@ -818,7 +862,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Temperance"
   },
   "rakshasa": {
     "id": "rakshasa",
@@ -836,7 +881,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Strength"
   },
   "kaiwan": {
     "id": "kaiwan",
@@ -854,7 +900,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Star"
   },
   "matador": {
     "id": "matador",
@@ -872,7 +919,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Death"
   },
   "narcissus": {
     "id": "narcissus",
@@ -890,7 +938,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Aeon"
   },
   "ares": {
     "id": "ares",
@@ -908,7 +957,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Chariot"
   },
   "hua-po": {
     "id": "hua-po",
@@ -926,7 +976,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Magician"
   },
   "queen-mab": {
     "id": "queen-mab",
@@ -944,7 +995,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Lovers"
   },
   "lamia": {
     "id": "lamia",
@@ -962,7 +1014,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hermit"
   },
   "titania": {
     "id": "titania",
@@ -980,7 +1033,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Empress"
   },
   "makami": {
     "id": "makami",
@@ -998,7 +1052,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hanged"
   },
   "nozuchi": {
     "id": "nozuchi",
@@ -1016,7 +1071,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Moon"
   },
   "power": {
     "id": "power",
@@ -1034,7 +1090,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Justice"
   },
   "take-minakata": {
     "id": "take-minakata",
@@ -1052,7 +1109,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Jester"
   },
   "incubus": {
     "id": "incubus",
@@ -1070,7 +1128,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Devil"
   },
   "kusi-mitama": {
     "id": "kusi-mitama",
@@ -1088,7 +1147,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Strength"
   },
   "ganga": {
     "id": "ganga",
@@ -1106,7 +1166,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Priestess"
   },
   "unicorn": {
     "id": "unicorn",
@@ -1124,7 +1185,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hierophant"
   },
   "oni": {
     "id": "oni",
@@ -1142,7 +1204,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Strength"
   },
   "gdon": {
     "id": "gdon",
@@ -1160,7 +1223,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Sun"
   },
   "mithra": {
     "id": "mithra",
@@ -1178,7 +1242,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Temperance"
   },
   "ose": {
     "id": "ose",
@@ -1196,7 +1261,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Fool"
   },
   "sati": {
     "id": "sati",
@@ -1214,7 +1280,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Aeon"
   },
   "neko-shogun": {
     "id": "neko-shogun",
@@ -1232,7 +1299,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Star"
   },
   "pyro-jack": {
     "id": "pyro-jack",
@@ -1250,7 +1318,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Magician"
   },
   "mothman": {
     "id": "mothman",
@@ -1268,7 +1337,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hermit"
   },
   "undine": {
     "id": "undine",
@@ -1286,7 +1356,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Lovers"
   },
   "virtue": {
     "id": "virtue",
@@ -1304,7 +1375,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Justice"
   },
   "gorgon": {
     "id": "gorgon",
@@ -1322,7 +1394,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Empress"
   },
   "pale-rider": {
     "id": "pale-rider",
@@ -1340,7 +1413,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Jester"
   },
   "setanta": {
     "id": "setanta",
@@ -1358,7 +1432,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Emperor"
   },
   "yamata-no-orochi": {
     "id": "yamata-no-orochi",
@@ -1379,7 +1454,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Moon"
   },
   "fortuna": {
     "id": "fortuna",
@@ -1397,7 +1473,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Fortune"
   },
   "taotie": {
     "id": "taotie",
@@ -1415,7 +1492,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Tower"
   },
   "flauros": {
     "id": "flauros",
@@ -1433,7 +1511,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hierophant"
   },
   "samael": {
     "id": "samael",
@@ -1451,7 +1530,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Death"
   },
   "parvati": {
     "id": "parvati",
@@ -1469,7 +1549,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Priestess"
   },
   "pazuzu": {
     "id": "pazuzu",
@@ -1487,7 +1568,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Devil"
   },
   "raja-naga": {
     "id": "raja-naga",
@@ -1505,7 +1587,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Aeon"
   },
   "black-frost": {
     "id": "black-frost",
@@ -1523,7 +1606,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Fool"
   },
   "dominion": {
     "id": "dominion",
@@ -1541,7 +1625,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Justice"
   },
   "dis": {
     "id": "dis",
@@ -1559,7 +1644,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Magician"
   },
   "orthrus": {
     "id": "orthrus",
@@ -1579,7 +1665,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hanged"
   },
   "genbu": {
     "id": "genbu",
@@ -1597,7 +1684,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Temperance"
   },
   "loa": {
     "id": "loa",
@@ -1615,7 +1703,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Jester"
   },
   "yatagarasu": {
     "id": "yatagarasu",
@@ -1633,7 +1722,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Sun"
   },
   "alraune": {
     "id": "alraune",
@@ -1651,7 +1741,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Moon"
   },
   "hitokoto-nushi": {
     "id": "hitokoto-nushi",
@@ -1669,7 +1760,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hermit"
   },
   "okuninushi": {
     "id": "okuninushi",
@@ -1687,7 +1779,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Emperor"
   },
   "hanuman": {
     "id": "hanuman",
@@ -1705,7 +1798,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Strength"
   },
   "leanan-sidhe": {
     "id": "leanan-sidhe",
@@ -1723,7 +1817,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Lovers"
   },
   "fuu-ki": {
     "id": "fuu-ki",
@@ -1741,7 +1836,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Star"
   },
   "triglav": {
     "id": "triglav",
@@ -1759,7 +1855,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Chariot"
   },
   "clotho": {
     "id": "clotho",
@@ -1777,7 +1874,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Fortune"
   },
   "gabriel": {
     "id": "gabriel",
@@ -1795,7 +1893,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Empress"
   },
   "kushinada-hime": {
     "id": "kushinada-hime",
@@ -1813,7 +1912,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Aeon"
   },
   "succubus": {
     "id": "succubus",
@@ -1831,7 +1931,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Devil"
   },
   "hokuto-seikun": {
     "id": "hokuto-seikun",
@@ -1849,7 +1950,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hierophant"
   },
   "thoth": {
     "id": "thoth",
@@ -1867,7 +1969,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Emperor"
   },
   "cu-chulainn": {
     "id": "cu-chulainn",
@@ -1885,7 +1988,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Tower"
   },
   "decarabia": {
     "id": "decarabia",
@@ -1903,7 +2007,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Fool"
   },
   "mot": {
     "id": "mot",
@@ -1921,7 +2026,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Death"
   },
   "baphomet": {
     "id": "baphomet",
@@ -1939,7 +2045,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Jester"
   },
   "narasimha": {
     "id": "narasimha",
@@ -1957,7 +2064,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Sun"
   },
   "rangda": {
     "id": "rangda",
@@ -1975,7 +2083,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Magician"
   },
   "seiryu": {
     "id": "seiryu",
@@ -1993,7 +2102,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Temperance"
   },
   "girimehkala": {
     "id": "girimehkala",
@@ -2011,7 +2121,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Moon"
   },
   "kikuri-hime": {
     "id": "kikuri-hime",
@@ -2029,7 +2140,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Priestess"
   },
   "kurama-tengu": {
     "id": "kurama-tengu",
@@ -2047,7 +2159,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hermit"
   },
   "throne": {
     "id": "throne",
@@ -2065,7 +2178,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Justice"
   },
   "yatsufusa": {
     "id": "yatsufusa",
@@ -2083,7 +2197,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hanged"
   },
   "ganesha": {
     "id": "ganesha",
@@ -2101,7 +2216,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Star"
   },
   "kali": {
     "id": "kali",
@@ -2119,7 +2235,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Strength"
   },
   "lachesis": {
     "id": "lachesis",
@@ -2137,7 +2254,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Fortune"
   },
   "pabilsag": {
     "id": "pabilsag",
@@ -2155,7 +2273,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Emperor"
   },
   "quetzalcoatl": {
     "id": "quetzalcoatl",
@@ -2173,7 +2292,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Aeon"
   },
   "cerberus": {
     "id": "cerberus",
@@ -2191,7 +2311,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hierophant"
   },
   "skadi": {
     "id": "skadi",
@@ -2209,7 +2330,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Empress"
   },
   "lilith": {
     "id": "lilith",
@@ -2227,7 +2349,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Devil"
   },
   "raphael": {
     "id": "raphael",
@@ -2245,7 +2368,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Lovers"
   },
   "tam-lin": {
     "id": "tam-lin",
@@ -2263,7 +2387,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Sun"
   },
   "kin-ki": {
     "id": "kin-ki",
@@ -2281,7 +2406,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Chariot"
   },
   "suzaku": {
     "id": "suzaku",
@@ -2299,7 +2425,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Temperance"
   },
   "abaddon": {
     "id": "abaddon",
@@ -2317,7 +2444,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Tower"
   },
   "kumbhanda": {
     "id": "kumbhanda",
@@ -2335,7 +2463,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Jester"
   },
   "niddhoggr": {
     "id": "niddhoggr",
@@ -2353,7 +2482,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hermit"
   },
   "shiki-ouji": {
     "id": "shiki-ouji",
@@ -2371,7 +2501,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Fool"
   },
   "taowu": {
     "id": "taowu",
@@ -2389,7 +2520,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hanged"
   },
   "garuda": {
     "id": "garuda",
@@ -2407,7 +2539,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Star"
   },
   "sui-ki": {
     "id": "sui-ki",
@@ -2425,7 +2558,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Moon"
   },
   "ananta": {
     "id": "ananta",
@@ -2443,7 +2577,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Fortune"
   },
   "kingu": {
     "id": "kingu",
@@ -2461,7 +2596,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Aeon"
   },
   "uriel": {
     "id": "uriel",
@@ -2479,7 +2615,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Justice"
   },
   "white-rider": {
     "id": "white-rider",
@@ -2497,7 +2634,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Death"
   },
   "anubis": {
     "id": "anubis",
@@ -2515,7 +2653,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Judgement"
   },
   "hariti": {
     "id": "hariti",
@@ -2533,7 +2672,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Priestess"
   },
   "daisoujou": {
     "id": "daisoujou",
@@ -2551,7 +2691,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hierophant"
   },
   "mother-harlot": {
     "id": "mother-harlot",
@@ -2569,7 +2710,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Empress"
   },
   "belphegor": {
     "id": "belphegor",
@@ -2587,7 +2729,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Devil"
   },
   "jatayu": {
     "id": "jatayu",
@@ -2605,7 +2748,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Sun"
   },
   "byakko": {
     "id": "byakko",
@@ -2623,7 +2767,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Temperance"
   },
   "chernobog": {
     "id": "chernobog",
@@ -2641,7 +2786,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Jester"
   },
   "jinn": {
     "id": "jinn",
@@ -2659,7 +2805,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Magician"
   },
   "mara": {
     "id": "mara",
@@ -2677,7 +2824,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Tower"
   },
   "nebiros": {
     "id": "nebiros",
@@ -2695,7 +2843,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hermit"
   },
   "siegfried": {
     "id": "siegfried",
@@ -2713,7 +2862,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Strength"
   },
   "cybele": {
     "id": "cybele",
@@ -2731,7 +2881,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Lovers"
   },
   "loki": {
     "id": "loki",
@@ -2749,7 +2900,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Fool"
   },
   "atropos": {
     "id": "atropos",
@@ -2767,7 +2919,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Fortune"
   },
   "barong": {
     "id": "barong",
@@ -2785,7 +2938,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Emperor"
   },
   "lakshmi": {
     "id": "lakshmi",
@@ -2803,7 +2957,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Aeon"
   },
   "thor": {
     "id": "thor",
@@ -2821,7 +2976,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Chariot"
   },
   "hell-biker": {
     "id": "hell-biker",
@@ -2839,7 +2995,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hanged"
   },
   "melchizedek": {
     "id": "melchizedek",
@@ -2857,7 +3014,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Justice"
   },
   "kartikeya": {
     "id": "kartikeya",
@@ -2875,7 +3033,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Star"
   },
   "trumpeter": {
     "id": "trumpeter",
@@ -2893,7 +3052,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Judgement"
   },
   "belial": {
     "id": "belial",
@@ -2911,7 +3071,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Devil"
   },
   "horus": {
     "id": "horus",
@@ -2929,7 +3090,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Sun"
   },
   "seiten-taisei": {
     "id": "seiten-taisei",
@@ -2947,7 +3109,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Jester"
   },
   "seth": {
     "id": "seth",
@@ -2965,7 +3128,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Moon"
   },
   "masakado": {
     "id": "masakado",
@@ -2983,7 +3147,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Tower"
   },
   "surt": {
     "id": "surt",
@@ -3001,7 +3166,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Magician"
   },
   "yurlungur": {
     "id": "yurlungur",
@@ -3019,7 +3185,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Temperance"
   },
   "alilat": {
     "id": "alilat",
@@ -3037,7 +3204,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Empress"
   },
   "hachiman": {
     "id": "hachiman",
@@ -3055,7 +3223,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hierophant"
   },
   "tzitzimitl": {
     "id": "tzitzimitl",
@@ -3073,7 +3242,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Priestess"
   },
   "ishtar": {
     "id": "ishtar",
@@ -3091,7 +3261,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Lovers"
   },
   "vasuki": {
     "id": "vasuki",
@@ -3109,7 +3280,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hanged"
   },
   "alice": {
     "id": "alice",
@@ -3127,7 +3299,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Death"
   },
   "atavaka": {
     "id": "atavaka",
@@ -3145,7 +3318,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Chariot"
   },
   "michael": {
     "id": "michael",
@@ -3163,7 +3337,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Judgement"
   },
   "norn": {
     "id": "norn",
@@ -3181,7 +3356,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Fortune"
   },
   "arahabaki": {
     "id": "arahabaki",
@@ -3199,7 +3375,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hermit"
   },
   "vishnu": {
     "id": "vishnu",
@@ -3217,7 +3394,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Temperance"
   },
   "kaguya": {
     "id": "kaguya",
@@ -3235,7 +3413,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Aeon"
   },
   "odin": {
     "id": "odin",
@@ -3253,7 +3432,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Emperor"
   },
   "sraosha": {
     "id": "sraosha",
@@ -3271,7 +3451,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Justice"
   },
   "saturnus": {
     "id": "saturnus",
@@ -3289,7 +3470,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Star"
   },
   "yoshitsune": {
     "id": "yoshitsune",
@@ -3307,7 +3489,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Tower"
   },
   "kohryu": {
     "id": "kohryu",
@@ -3325,7 +3508,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hierophant"
   },
   "satan": {
     "id": "satan",
@@ -3343,7 +3527,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Judgement"
   },
   "baal-zebul": {
     "id": "baal-zebul",
@@ -3361,7 +3546,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Moon"
   },
   "magatsu-izanagi": {
     "id": "magatsu-izanagi",
@@ -3379,7 +3565,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Jester"
   },
   "suparna": {
     "id": "suparna",
@@ -3397,7 +3584,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Sun"
   },
   "mada": {
     "id": "mada",
@@ -3415,7 +3603,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Magician"
   },
   "mahakala": {
     "id": "mahakala",
@@ -3433,7 +3622,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Death"
   },
   "isis": {
     "id": "isis",
@@ -3451,7 +3641,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Empress"
   },
   "scathach": {
     "id": "scathach",
@@ -3469,7 +3660,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Priestess"
   },
   "futsunushi": {
     "id": "futsunushi",
@@ -3487,7 +3679,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Chariot"
   },
   "shiva": {
     "id": "shiva",
@@ -3505,7 +3698,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Tower"
   },
   "beelzebub": {
     "id": "beelzebub",
@@ -3523,7 +3717,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Devil"
   },
   "attis": {
     "id": "attis",
@@ -3541,7 +3736,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hanged"
   },
   "ongyo-ki": {
     "id": "ongyo-ki",
@@ -3559,7 +3755,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Hermit"
   },
   "metatron": {
     "id": "metatron",
@@ -3577,7 +3774,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Judgement"
   },
   "sandalphon": {
     "id": "sandalphon",
@@ -3595,7 +3793,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Moon"
   },
   "asura": {
     "id": "asura",
@@ -3613,7 +3812,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Sun"
   },
   "helel": {
     "id": "helel",
@@ -3631,7 +3831,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Star"
   },
   "ardha": {
     "id": "ardha",
@@ -3649,7 +3850,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Judgement"
   },
   "zaou-gongen": {
     "id": "zaou-gongen",
@@ -3667,7 +3869,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Strength"
   },
   "izanagi-no-okami": {
     "id": "izanagi-no-okami",
@@ -3685,7 +3888,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "World"
   },
   "lucifer": {
     "id": "lucifer",
@@ -3703,7 +3907,8 @@ const personaFusionIngredientIndex = {
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "lastChecked": "2026-11-29"
+    "lastChecked": "2026-11-29",
+    "rawArcana": "Judgement"
   }
 };
 const personaFusionRecipes = {
