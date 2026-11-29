@@ -71,6 +71,7 @@ header .version{display:inline-block;white-space:nowrap;font-size:11px;font-weig
 <script src="./data/late-calendar.js"></script>
 <script src="./data/expansion.js"></script>
 <script src="./data/bathhouse.js"></script>
+<script src="./data/persona-skill-index.js"></script>
 <script src="./data/persona-index.js"></script>
 <script src="./data/may-calendar.js"></script>
 <script src="./data/june-calendar.js"></script>
@@ -365,7 +366,9 @@ function personaIndexPage(){
  const selected=all.find(p=>p.id===personaIndexSelected);
  const affNames=['Physical','Fire','Ice','Electric','Wind','Light','Dark'];
  const affLabel=v=>({weak:'Weak',resist:'Resist',null:'Null',repel:'Repel',drain:'Drain'}[v]||'Normal');
- const learnsetRows=p=>(p.learnset||[]).map(x=>[esc(x.skill),x.learnedAt==='Innate'?'Innate':'Lv '+esc(x.learnedAt)]);
+ const skillRows=p=>(p.learnset||[]).map(x=>{const skill=(typeof personaSkillIndexData!=='undefined'?personaSkillIndexData:[]).find(s=>s.name===x.skill);return [esc(x.skill)+(skill?.unique?' · Unique':''),x.learnedAt==='Innate'?'Innate':'Lv '+esc(x.learnedAt),skill?esc(skill.category+' · '+skill.cost+' · '+skill.target):'Mechanics not indexed',skill?esc(skill.effect):'Effect not indexed'];});
+ const inheritanceLabels={phy:'Physical',fir:'Fire',ice:'Ice',ele:'Electric',win:'Wind',lig:'Light',dar:'Dark',alm:'Almighty',ail:'Ailment',rec:'Recovery',sup:'Support',spe:'Special'};
+ const matrixSummary=selected?.inheritanceMatrix?'<h3>Inheritance matrix reference</h3><p class="small">Nonzero source weights: '+selected.inheritanceMatrix.nonzeroCategories.map(k=>esc(inheritanceLabels[k]||k)).join(', ')+'</p><p class="small">Zero source weights: '+selected.inheritanceMatrix.zeroWeightCategories.map(k=>esc(inheritanceLabels[k]||k)).join(', ')+'</p><p class="small">These are source matrix weights, not a fully verified allow/deny list. Passive skills are not represented in the matrix and need separate compatibility checks.</p>':'';
  const availability=selected?.location?'Recorded location: '+selected.location:'Acquisition location and story-stage gates are not yet verified.';
  const fusionStatus=selected?.specialFusionOnly?'Special fusion only':'Eligible for normal fusion; complete recipe matrix is still under validation.';
  const specialIngredients=selected?.specialIngredients?.map(id=>all.find(p=>p.id===id)?.name||id)||[];
@@ -373,7 +376,7 @@ function personaIndexPage(){
  '<p><b>'+esc(selected.arcana)+' Arcana</b> · '+esc(availability)+'</p>'+(selected.editorialNote?'<p>'+esc(selected.editorialNote)+'</p>':'')+
  '<p class="small">'+esc(fusionStatus)+'</p>'+(specialIngredients.length?'<p><b>Fixed special recipe ingredients:</b> '+specialIngredients.map(esc).join(', ')+'</p>':'')+'<h3>Base stats</h3>'+tbl(['St','Ma','En','Ag','Lu'],[[...selected.stats]])+
  '<h3>Affinities</h3>'+tbl(affNames,[[...affNames.map(k=>'<span class="'+(selected.aff[k]==='weak'?'danger':selected.aff[k]&&selected.aff[k]!=='resist'?'weak':'')+'">'+affLabel(selected.aff[k])+'</span>')]])+
- '<h3>Natural skill progression</h3>'+tbl(['Skill','Learned'],learnsetRows(selected))+
+ '<h3>Natural skill progression</h3>'+tbl(['Skill','Learned','Category · cost · target','Effect'],skillRows(selected))+matrixSummary+
  '<p class="small">Natural skill names and learn levels are indexed. Skill effects, costs, targets, detailed inheritance restrictions, acquisition gates and the complete fusion matrix are still being verified. Inheritance type: '+esc(selected.inheritanceType||'Not verified')+'.</p>'+(selected.sourceConflicts?.length?'<div class="notice">Source disagreement: '+selected.sourceConflicts.map(x=>esc(x.field)+' lists '+esc(x.primary)+' in one P4G reference and '+esc(x.alternate)+' in another. See Sources for the source comparison.').join(' ')+'</div>':'')+
  '<p class="small">Base-level roster cross-checked against VelvetCalc; stats and affinities sourced from ArcanaFuse. Detailed learnset provenance is recorded per field in the dataset and SOURCES.md.</p>','full'):'<div class="notice">Select a Persona from the results to inspect its base stats, affinities and natural skills.</div>';
  const rows=filtered.map(p=>[ '<button class="searchhit" data-act="personaIndexSelect" data-id="'+p.id+'"><b>'+esc(p.name)+'</b></button>', 'Lv '+p.level, esc(p.arcana), esc(p.location||'Not yet verified'), (p.learnset||[]).length+' natural skills' ]);
