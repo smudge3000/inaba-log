@@ -526,16 +526,20 @@ function skillCoach(){
 function personaIndexPage(){
  const all=Array.isArray(personaIndexData)?personaIndexData:[];
  const confirmed=p=>identityIsConfirmed({name:p.name,type:'persona'});
- const visible=all.filter(confirmed);
- const hiddenCount=all.length-visible.length;
- const filtered=visible.filter(p=>(personaIndexQuery===''||[p.name,p.canonicalName,p.arcana,p.location,...(p.aliases||[]),...(p.skillProgression||[]).map(x=>x.skill),...Object.entries(p.aff||{}).map(([k,v])=>k+' '+v)].join(' ').toLowerCase().includes(personaIndexQuery.toLowerCase()))&&(personaIndexArcana==='All'||p.arcana===personaIndexArcana)&&(personaIndexLevel==='All'||String(p.level)===personaIndexLevel)).sort((a,b)=>a.level-b.level||String(a.canonicalName||a.name).localeCompare(String(b.canonicalName||b.name)));
+ const confirmedProfiles=all.filter(confirmed);
+ const visible=all;
+ const filtered=visible.filter(p=>{
+  const base=[p.name,p.canonicalName,p.arcana,...(p.aliases||[])];
+  const details=confirmed(p)?[p.location,...(p.skillProgression||[]).map(x=>x.skill),...Object.entries(p.aff||{}).map(([k,v])=>k+' '+v)]:[];
+  return (personaIndexQuery===''||[...base,...details].join(' ').toLowerCase().includes(personaIndexQuery.toLowerCase()))&&(personaIndexArcana==='All'||p.arcana===personaIndexArcana)&&(personaIndexLevel==='All'||String(p.level)===personaIndexLevel);
+ }).sort((a,b)=>a.level-b.level||String(a.canonicalName||a.name).localeCompare(String(b.canonicalName||b.name)));
  const requested=all.find(p=>p.id===personaIndexSelected);
- const selected=(requested&&confirmed(requested))?requested:(visible[0]||requested);
+ const selected=(requested&&confirmed(requested))?requested:(confirmedProfiles[0]||requested);
  const selectedConfirmed=!!(selected&&confirmed(selected));
  const skillById=Object.fromEntries((personaSkillCatalog||[]).map(x=>[x.id,x]));
  const affNames=['Physical','Fire','Ice','Electric','Wind','Light','Dark'];
  const affLabel=v=>({weak:'Weak',resist:'Resist',null:'Null',repel:'Repel',drain:'Drain'}[v]||'Normal');
- let detail='<div class="notice">Select a Persona you have confirmed encountering, or add it to your roster, to reveal its complete profile. Future-record reveal does not bypass identity confirmation.</div>';
+ let detail='<div class="notice">All indexed Persona names are available for lookup. Select a profile and confirm that you have encountered it, or add it to your roster, to reveal stats, skills, affinities, acquisition and research details. Name visibility does not confirm an encounter.</div>';
  if(selectedConfirmed){
   const affinities=selected.affinities||selected.aff||{};
   const skillCards=(selected.skillProgression||[]).map(x=>{
@@ -585,17 +589,19 @@ function personaIndexPage(){
    '<h3>Field-level provenance</h3>'+tbl(['Field group','Status','Source IDs'],provenanceRows)+
    '<p class="small">Last checked: '+esc(selected.lastChecked||'Not recorded')+' · <a target="_blank" rel="noopener noreferrer" href="'+esc(selected.profileUrl||selected.skillUrl||'https://persona.mtwildwood.net/p4g/personas/')+'">Open P4G reference profile ↗</a></p>','full');
  }
- const rows=filtered.map(p=>[
-  '<button class="searchhit" data-act="personaIndexSelect" data-id="'+esc(p.id)+'"><b>'+esc(p.canonicalName||p.name)+'</b></button>',
-  'Lv '+p.level,esc(p.arcana),esc(safeIdentityText(p.shuffleTimeDungeons?.length?(p.shuffleTimeStatus==='source_disagreement'?'Disputed candidate pools: ':'Source-listed pools: ')+p.shuffleTimeDungeons.join('; '):(p.shuffleTimeNote||'No pool listed'))),(p.skillProgression||[]).length+' natural skills'
- ]);
- const rowContent=rows.length?tbl(['Persona','Base level','Arcana','Source-listed / disputed Shuffle Time pools','Natural skills'],rows):'<div class="notice">No encounter-confirmed Persona profiles match these filters. Add a roster entry or confirm an encounter in My Save to reveal the full record.</div>';
- const revealNote=personaIndexReveal?'<p class="small">'+hiddenCount+' additional records are indexed, but their names, locations and identifying profile details remain hidden until encounter confirmation.</p>':'<p class="small">'+hiddenCount+' indexed records remain hidden until encounter confirmation. The seven-day future-detail boundary is separate.</p>';
+ const rows=filtered.map(p=>{
+  const name='<span data-visible-identity-name="true">'+esc(p.canonicalName||p.name)+'</span>';
+  if(!confirmed(p))return [name,'Lv '+p.level,esc(p.arcana),'<span class="small">Profile details locked</span>','—'];
+  return [
+   '<button class="searchhit" data-act="personaIndexSelect" data-id="'+esc(p.id)+'"><b>'+name+'</b></button>',
+   'Lv '+p.level,esc(p.arcana),esc(safeIdentityText(p.shuffleTimeDungeons?.length?(p.shuffleTimeStatus==='source_disagreement'?'Disputed candidate pools: ':'Source-listed pools: ')+p.shuffleTimeDungeons.join('; '):(p.shuffleTimeNote||'No pool listed'))),(p.skillProgression||[]).length+' natural skills'
+  ];
+ });
+ const rowContent=rows.length?tbl(['Persona','Base level','Arcana','Source-listed / disputed Shuffle Time pools','Natural skills'],rows):'<div class="notice">No Persona names match these filters.</div>';
  return card('Persona reference index',
-  '<p>The complete base-level 1–40 dataset contains '+all.length+' profiles, 88 normal-fusion-eligible results, 2 fixed special-only results, 183 referenced skill definitions and 6,160 normal two-Persona recipes. Identity-specific details are shown only after you confirm that you have encountered the Persona or add it to your roster.</p>'+
-  '<div class="bar"><input id="personaIndexQuery" type="search" placeholder="Search confirmed Persona, Arcana, skill or affinity…" value="'+esc(personaIndexQuery)+'"><select id="personaIndexArcana">'+opt(['All',...Array.from(new Set(all.map(p=>p.arcana))).sort()],personaIndexArcana)+'</select><select id="personaIndexLevel">'+opt(['All',...Array.from(new Set(all.map(p=>String(p.level)))).sort((a,b)=>Number(a)-Number(b))],personaIndexLevel)+'</select></div>'+
-  '<label class="check"><input type="checkbox" id="personaIndexReveal" '+(personaIndexReveal?'checked':'')+'> Show the count of unconfirmed future records (identities remain hidden)</label>'+revealNote+
-  '<p class="small">'+visible.length+' encounter-confirmed profile(s) available in this browser.</p>'+rowContent+detail,'full');
+  '<p>The indexed base-level 1–40 catalogue contains '+all.length+' full profiles, 88 normal-fusion-eligible results, 2 fixed special-only results, 183 referenced skill definitions and 6,160 normal two-Persona recipes. All Persona names, base levels and Arcana are searchable. Profile stats, skills, affinities, acquisition and research details remain locked until you confirm an encounter or add the Persona to your roster.</p>'+
+  '<div class="bar"><input id="personaIndexQuery" type="search" placeholder="Search Persona name, Arcana, skill or affinity…" value="'+esc(personaIndexQuery)+'"><select id="personaIndexArcana">'+opt(['All',...Array.from(new Set(all.map(p=>p.arcana))).sort()],personaIndexArcana)+'</select><select id="personaIndexLevel">'+opt(['All',...Array.from(new Set(all.map(p=>String(p.level)))).sort((a,b)=>Number(a)-Number(b))],personaIndexLevel)+'</select></div>'+
+  '<p class="small">'+confirmedProfiles.length+' of '+all.length+' detailed profiles unlocked in this browser. Names remain visible independently of encounter confirmation.</p>'+rowContent+detail,'full');
 }
 function personas(){let content;if(personaTab==='Index')content=personaIndexPage();else if(personaTab==='Build')content=skillCoach();else if(personaTab==='Fusion')content=fusionFinder();else if(personaTab==='Levels')content=personaLevelGuide();else content=card('Your roster',tbl(['Persona','Level','Recorded skills (comma-separated)','Favorite'],state.roster.map((x,i)=>[esc(x.name),input('roster.'+i+'.level',x.level,'number'),`<input aria-label="Skills for ${esc(x.name)}" data-field="roster.${i}.skillNotes" placeholder="Zio, Tarunda…" value="${esc(x.skillNotes||'')}">`,`<input type="checkbox" aria-label="Favorite ${esc(x.name)}" data-field="roster.${i}.favorite" ${x.favorite?'checked':''}>`]))+`<div class="bar"><input id="newpersona" placeholder="Add Persona name"><button data-act="addpersona">Add</button></div>`)+strategistCoverageCard();return heading('Velvet Room','Personas','Roster, skills, fusion and level recommendations.')+panelTabs(personaTabs,personaTab,'personaTab')+'<div class="grid dashboard-grid">'+content+'</div>'}
 function inv(){return heading('TV World','Inventory','Track essentials and material targets manually.')+`<div class="grid">${card('Quick inventory',tbl(['Item','Have','Aim'],[['Goho-M',3],['Revival Bead',3],['SP items',8],['HP items',10],['Thick Hide',5]].map(x=>[x[0],`<input type="number" min="0" max="999" style="width:75px" data-field="inventory.${x[0]}" value="${state.inventory[x[0]]??''}" placeholder="?">`,x[1]])))}${card('Item tier list',tbl(['Tier','Item','Use'],items.filter(x=>!hasUnconfirmedCharacterReference(x.join(' '))).map(x=>x.map(esc))))}</div>`}
@@ -709,6 +715,7 @@ function maskIdentityText(value,entry,confirmedParents=[]){
 function spoilerSafeHtml(html){
  const allEntries=spoilerIdentityCatalog(),protectedEntries=allEntries.filter(entry=>!identityIsConfirmed(entry)),confirmedEntries=allEntries.filter(identityIsConfirmed);
  let safe=String(html),preserved=[];
+ safe=safe.replace(/<span\b(?=[^>]*\bdata-visible-identity-name="true")[^>]*>[\s\S]*?<\/span>/gi,match=>{const token='__INABA_USER_TEXT_'+preserved.length+'__';preserved.push(match);return token});
  safe=safe.replace(/<textarea\b[^>]*>[\s\S]*?<\/textarea>/gi,match=>{const token='__INABA_USER_TEXT_'+preserved.length+'__';preserved.push(match);return token});
  const mask=value=>protectedEntries.reduce((out,entry)=>maskIdentityText(out,entry,confirmedEntries),String(value));
  safe=safe.replace(/>([^<>]+)</g,(m,text)=>'>'+mask(text)+'<');
