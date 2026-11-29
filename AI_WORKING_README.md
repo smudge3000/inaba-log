@@ -29,9 +29,9 @@
 6. Work from a branch created from the latest `main`. Keep changes focused and reviewable.
 7. Run appropriate tests and syntax checks. Inspect the full diff for regressions, accidental data changes, spoiler leakage, and unrelated formatting churn.
 8. Open a pull request targeting `main`, with a useful summary and test results.
-9. The user's normal preference is to merge completed, verified updates into `main`, not leave them as draft PRs. Merge when the change is ready; do not merge a failing or unreviewed change.
+9. Open a pull request targeting `main` when the change is ready for review. The user reviews and merges PRs; do not merge on the user's behalf unless they explicitly ask.
 10. Verify the merge commit and GitHub Pages workflow/deployment status. Only claim the live site was visually inspected if it was actually opened and checked in a real browser/device.
-11. After every completed update, provide a fresh continuation prompt/handoff for a new chat. Include branch, PR, merge commit, version/cache changes, changed files, tests, deployment state, limitations, and next steps.
+11. MANDATORY: after every GitHub update, provide a fresh, copy-ready continuation prompt for the next chat. This applies after every branch/PR update and every completed or merged update. Never wait for the user to ask. Include branch, PR, commit/merge state, version/cache changes, changed files, tests, deployment state, limitations, and next steps.
 
 Never claim a test, browser check, deployment, or merge succeeded unless the relevant result was actually observed. Clearly distinguish automated/mock tests from real browser/device verification.
 
@@ -53,7 +53,7 @@ Never claim a test, browser check, deployment, or merge succeeded unless the rel
 
 - Never reveal future story developments, character revelations, plot twists, future dungeons/bosses/events, endings, outcomes, or story associations.
 - This applies to code comments that are surfaced in explanations, source notes, documentation, examples, UI text, previews, and user-facing research summaries.
-- The current authorized calendar scope is **May 23–31, 2011 only**. Do not expand the calendar range without explicit permission.
+- The currently authorized detailed daybook scope is **May 23–July 31, 2011**. The user explicitly authorized June and July expansion on 2026-11-28. Do not expand beyond July 31 without explicit permission.
 - Do not casually mention future dates or content in user-facing explanations.
 - Public reference datasets may contain information that is not safe to display. Separate internal reference data from safe-to-show content.
 - Spoiler gates must be conservative and applied to every surface, including default search, filters, autocomplete, cards, tooltips, notifications, and previews. Hiding a section alone is not sufficient if its contents leak elsewhere.
@@ -63,7 +63,7 @@ Never claim a test, browser check, deployment, or merge succeeded unless the rel
 
 ## 4. Current authorized work and playthrough context
 
-- Current calendar work is limited to the day/night calendar for May 23–31, 2011.
+- The detailed day/night daybook covers May 23–July 31, 2011: nine May records, 30 June records, and 31 July records. Do not expand beyond July 31 without explicit permission.
 - The user has authorized planning and indexing both daytime and nighttime activities, important interactions, and relevant conditions for this range.
 - Keep the distinction between general game availability and eligibility in the user's personal save.
 - Do not assume the user's exact inventory, roster, jobs, Social Link ranks, attributes, dungeon conditions, or optional event history.
@@ -88,6 +88,8 @@ Inspect the current tree before relying on this list. Known important files incl
 - `data/expansion.js`: expanded reference datasets.
 - `data/late-calendar.js`: later calendar records.
 - `data/may-calendar.js`: May calendar records.
+- `data/june-calendar.js`: June 2011 day/night daybook and date-specific notes.
+- `data/july-calendar.js`: July 2011 day/night daybook and date-specific notes.
 - `data/persona-index.js`: Persona reference data.
 - `tests/smoke.cjs`: mocked-DOM regression tests.
 
@@ -168,7 +170,7 @@ A mocked-DOM or simulated test is not a real browser/device test. A successful P
 - Use GitHub branches and pull requests targeting `main`.
 - Branch from the latest `main`, not a stale local snapshot or an old PR branch.
 - Keep PRs focused and document changed files, behavior, tests, limitations, and any data/source caveats.
-- The user's normal workflow is to merge completed changes into `main` once ready.
+- The user's normal workflow is to review and merge completed PRs into `main`; do not merge on their behalf unless explicitly asked.
 - Do not deploy through Netlify or create Netlify artifacts.
 - Update `ROADMAP.md`, `SOURCES.md`, and the service-worker cache version when the change requires it.
 - Keep version labels and cache keys consistent.
@@ -182,7 +184,7 @@ A mocked-DOM or simulated test is not a real browser/device test. A successful P
 - Do not overwhelm the user with detailed research that could contain spoilers.
 - Explain uncertainty and limitations honestly.
 - Before substantial work, outline the intended scope and wait if approval is needed.
-- After every completed update, create a new continuation prompt that the user can paste into a new chat. Preserve the master project instructions and add the latest repository state, completed work, tests, deployment status, and next steps.
+- MANDATORY: after every GitHub update, create a fresh, copy-ready continuation prompt for the next chat. Include the latest branch, PR, commit/merge state, files, app/cache version, tests, deployment status, known limitations, and next steps. This is required even if the user does not ask.
 - If the user asks for a prompt, make it self-contained and repository-aware. Remind the next assistant to read this file before edits.
 
 ## 13. First action in every new editing session
@@ -224,6 +226,8 @@ The primary application is the single-page `index.html`. It loads these local mo
 4. `data/bathhouse.js`
 5. `data/persona-index.js`
 6. `data/may-calendar.js`
+7. `data/june-calendar.js`
+8. `data/july-calendar.js`
 7. `app/strategist.js`
 8. `app/coverage.js`
 
@@ -243,11 +247,13 @@ The following describes known indexed coverage, not a claim that every record ha
 - The general calendar is assembled from the legacy `cal` and `dailyWeather` data in `data/daily-life.js`, July-specific data and Social Link/dungeon expansions in `data/expansion.js`, and later-month compressed schedule/weather data in `data/late-calendar.js`.
 - Weather granularity differs by dataset and may distinguish morning, afternoon, and evening. Unknown weather must remain explicitly unknown.
 - The detailed May daybook is a separate dataset in `data/may-calendar.js`, not a replacement for the general calendar.
-- The May daybook currently covers **May 23–31, 2011 (nine dates)** with day/night availability, weather, daytime Social Link candidates, nighttime candidates, optional evening hangouts, important one-off interactions, priorities, prerequisites, source IDs, and verification metadata.
+- The May daybook covers **May 23–31, 2011 (nine dates)** with day/night availability, weather, daytime and nighttime candidates, optional evening hangouts, one-off interactions, priorities, prerequisites, source IDs, and verification metadata.
+- The June daybook covers **June 1–30, 2011 (30 dates)** with three-slot weather, date-specific day/night free-time restrictions, daily event notes, source confidence, and dynamic daytime/nighttime candidates derived from the existing Social Link directory.
+- The July daybook covers **July 1–31, 2011 (31 dates)** with three-slot weather, exam and fixed-event flags, conditional dungeon-clear evenings, daily event notes, source confidence, and dynamic daytime/nighttime candidates.
 - May schedule candidates are source-supported, not guaranteed NPC appearances. Weather and fixed daily events are marked cross-checked; exact Social Link schedule appearances remain unverified in-game. Keep these confidence levels separate.
 - The May daybook has a dedicated "Optional evening hangouts" section. Do not fold those into regular Social Link availability.
 - The May date-specific schedule reconciliation is complete at the source-review level, not at the in-game-verification level. Some guides disagree, and rank, job, weather, school, and dungeon state can affect availability.
-- The current authorized calendar expansion remains **May 23–31 only**. Do not add dates beyond this range unless explicitly asked.
+- The authorized detailed daybook now runs through **July 31, 2011**. Do not expand beyond that date without explicit permission.
 
 ### Other daily-life reference data
 Known counts from the roadmap and existing data work:
@@ -295,8 +301,8 @@ Counts are inventory indicators only. They do not establish correctness, complet
 
 Verified repository baseline when this section was written:
 - Default branch: `main`.
-- Latest app release label: **v0.6.7**.
-- Latest app service-worker cache key: `inaba-web-v067-may-schedule-audit-1`.
+- Latest app release label for the June–July update: **v0.6.8**.
+- Latest app service-worker cache key for the June–July update: `inaba-web-v068-june-july-daybook-1`.
 - Last app-content update: **PR #18**, May 23–31 day/night schedule reconciliation.
 - PR #18 merge commit: `1dac3a57330dff723a6c5bfca020f5dcdfb6e22c`.
 - PR #18 changed `data/may-calendar.js`, `index.html`, `sw.js`, `SOURCES.md`, `ROADMAP.md`, and `tests/smoke.cjs`.
@@ -327,7 +333,7 @@ Unless the user changes priorities, use this as the current work queue:
 2. **In-game calendar verification:** continue checking remaining May 23–31 schedule discrepancies, conditional appearances, and rank-dependent opportunities. Do not claim full daily NPC certainty.
 3. **Persona database research:** reconcile the stale nine-versus-20 baseline note in `PERSONA_RESEARCH_SPEC.md`; verify the canonical 205-Persona index; complete the level 22–30 profile slice, required lower-level ingredients, natural skills, inheritance, normal recipes, and fixed special recipes. Do not start Triangle Spread.
 4. **Persona implementation:** only after source/data review, extend normalized records, recipe validation, profile detail, practical availability filters, and spoiler gates. Preserve existing Roster/Builds/Fusion/Levels features.
-5. **General calendar expansion:** do not proceed beyond May 23–31 until explicitly authorized. When later authorized, keep separate general availability and personal-save eligibility.
+5. **Calendar expansion:** June 1–July 31 is explicitly authorized and included in the current update. Keep general availability separate from personal-save eligibility. Do not expand beyond July 31 without explicit authorization.
 6. **Real device quality assurance:** desktop, iPhone/mobile, offline, service-worker cache refresh, save persistence, and JSON backup/restore.
 7. **Other reference gaps:** use `ROADMAP.md` and `app/coverage.js` as the current checklist for weather, answers, Social Link exceptions, drops, equipment, materials, and other daily-life systems.
 
@@ -382,3 +388,18 @@ Final pre-edit checklist:
 
 - **2026-11-29:** Initial `AI_WORKING_README.md` created and merged in PR #19. Established mandatory reading, repository workflow, spoiler protections, save/offline compatibility, testing, and continuation handoffs.
 - **2026-11-29:** Expanded the document into a living project handoff after auditing the current `main` branch, roadmap, source ledger, Persona research specification, app entry point, data modules, strategist, coverage audit, tests, and service worker. Added current architecture, data coverage, release baseline, source caveats, known documentation discrepancy, next priorities, and mandatory same-PR documentation updates.
+- **2026-11-28:** User explicitly authorized the detailed day/night calendar expansion through July 31, 2011. Made the fresh continuation prompt mandatory after every GitHub update and clarified that the user merges PRs unless they explicitly ask otherwise.
+
+
+## 24. June–July daybook implementation snapshot (v0.6.8 branch)
+
+- Authorized scope: June 1–30 and July 1–31, 2011, in addition to the existing May 23–31 slice.
+- New data modules: data/june-calendar.js (30 records) and data/july-calendar.js (31 records).
+- Calendar UI: monthly overviews and selected-date daybook cards, with daytime/nighttime candidate sections and the existing seven-day future-detail gate.
+- Candidate lists are dynamically derived from the existing Social Link directory and current date/slot conditions. They remain schedule estimates, not guaranteed appearances. The published daily availability matrix is a cross-reference; exact rank/job/invitation exceptions and in-game appearances remain subject to verification. These new candidate lists are not a full transcription of every cell in the date-specific matrix.
+- June and July day/night slot restrictions are included in the shared scheduleDay / slotStatus path. July 29–31 evening restrictions remain conditional on the dungeon-clear date.
+- Weather is stored at morning/afternoon/evening granularity. June 25 and July 12 retain explicit source discrepancy notes rather than silently flattening conflicting records.
+- No save key, save schema, JSON backup format, or personal progress data changed.
+- Branch: feat/june-july-daybook. PR and merge state are to be recorded after the branch is pushed and the PR is created.
+- Test status: automated assertions were added to tests/smoke.cjs; local execution was not available in this environment. Do not claim the suite passed until it is run in Node or CI.
+- Real desktop, iPhone, offline, and visual Pages checks remain outstanding.

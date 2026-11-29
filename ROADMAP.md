@@ -254,3 +254,19 @@ Implementation note: this update improves provenance and makes uncertainty visib
 - [ ] Run the Node smoke suite locally and verify on a real iPhone, desktop and offline
 
 Implementation note: the schedule is now source-supported, not fully cross-checked. Sources disagree on some daily appearances and invitation wording. No save migration or future story content was added; the seven-day spoiler boundary remains unchanged.
+
+
+## v0.6.8 — June–July day/night daybook (2026-11-28)
+- [x] Add June 1–30 daybook records with three-slot weather, day/night restrictions, date notes and verification metadata
+- [x] Add July 1–31 daybook records with three-slot weather, exam/fixed-event restrictions and conditional dungeon-clear evenings
+- [x] Integrate June and July monthly overviews and selected-date detail into the Calendar UI
+- [x] Add daytime and nighttime candidate sections using the existing Social Link directory and date-aware slot checks
+- [x] Preserve the seven-day future-detail spoiler boundary and existing May 23–31 daybook
+- [x] Update shared June schedule and weather lookup; retain July conditional slot logic
+- [x] Add June/July coverage counts, regression assertions, source notes and offline assets
+- [x] Update the public README and AI working README; require a fresh continuation prompt after every GitHub update
+- [ ] Run node tests/smoke.cjs in a real Node environment and resolve any failures
+- [ ] Verify the daybook on a real iPhone, desktop browser and offline after the PR is merged
+- [ ] Continue in-game checks for exact Social Link availability, conditional invitations, and weather discrepancies (June 25 and July 12)
+
+Implementation note: the daybook contains 61 new daily records. Day/night candidates are generated from the existing weekly Social Link directory and date-aware restrictions; they are not a full transcription of every cell in the published date-specific matrix and are not guaranteed NPC appearances. Source confidence remains distinct from in-game verification. No save migration was introduced.
