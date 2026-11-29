@@ -459,6 +459,16 @@ spoilerAuditApp.state.seen={};
 spoilerAuditApp.state.rescued=false;
 spoilerAuditApp.state.done={...(spoilerAuditApp.state.done||{}),spoilerEncounter1Reached:false,spoilerEncounter2Reached:false,spoilerOptionalEncounterReached:false,spoilerThirdDungeonReached:false,bathhouseFloorReached:0};
 spoilerAuditApp.render();
+const unacceptedQuestRecords=spoilerAuditApp.quests.filter(q=>spoilerAuditApp.questStatus(q[0])==='Not started');
+const unacceptedQuestHtml=spoilerAuditApp.questPage();
+check('Quest journal omits all unaccepted quest titles, locations, objectives and rewards',unacceptedQuestRecords.every(q=>![q[1],q[3],q[4],q[5]].some(value=>value&&unacceptedQuestHtml.includes(value))));
+const acceptedHiddenQuest=spoilerAuditApp.quests.find(q=>spoilerAuditApp.spoilerIdentityCatalog().some(entry=>!spoilerAuditApp.identityIsConfirmed(entry)&&hasIdentity([q[1],q[3],q[4],q[5],q[9]].join(' '),entry.name)));
+if(acceptedHiddenQuest){
+ spoilerAuditApp.setPath('quest.'+acceptedHiddenQuest[0],'Accepted');
+ spoilerAuditApp.setTab('Accepted');
+ const acceptedQuestSurface=visibleSurface(output());
+ check('Accepted quest with an unconfirmed identity remains fully hidden',![acceptedHiddenQuest[1],acceptedHiddenQuest[3],acceptedHiddenQuest[4],acceptedHiddenQuest[5]].some(value=>value&&hasIdentity(acceptedQuestSurface,value)));
+}else check('Accepted quest spoiler fixture exists',false);
 for(const pageName of Object.values(spoilerAuditApp.sections).flat()){
  spoilerAuditApp.go(pageName);
  const surface=visibleSurface(output());
