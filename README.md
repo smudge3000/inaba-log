@@ -16,6 +16,10 @@ Inaba Log combines a date-based daybook, daily planning, quests, classroom and e
 - Detailed daybook coverage currently spans May 23–July 31, 2011. June and July include date-specific daytime and nighttime Arcana candidate lists from human-authored daily walkthroughs, with weekly estimates shown separately. Optional evening hangouts, fixed/group study activities, and invitation triggers/events are indexed separately, with cross-links where one conditional event appears in more than one section. These are source-supported route candidates, not guaranteed appearances or in-game-confirmed availability. Source conflicts and verification limits are documented in SOURCES.md. Selected-date timeline notes use generic event-category wording and Arcana labels.
 - Your journal, plans, roster, and progress are stored locally in your browser. Export a JSON backup before changing devices or clearing browser data.
 
+## Current playthrough and verification status
+
+The latest user-confirmed in-game checkpoint is **May 23, 2011**. The user reports that the live site works and has tested it on mobile. June/July research is source-reviewed but is not represented as in-game-confirmed. See [AI_WORKING_README.md](AI_WORKING_README.md) for the operational handoff, user workflow preferences, and verification rules.
+
 ## Calendar expansion sequence
 
 The next planned calendar batch is **August and September together**, but it is gated on completing and accepting the June/July accuracy review first. Do not begin the next pair until the June and July candidate lists, fixed events, weather, invitations, optional activities, and relevant prerequisites have been reconciled and the user confirms that the pair is ready to move forward. Source cross-checking and in-game confirmation must be tracked separately; indexed does not mean confirmed.

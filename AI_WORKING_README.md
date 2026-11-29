@@ -76,7 +76,20 @@ Never claim a test, browser check, deployment, or merge succeeded unless the rel
 
 ## 4. Current authorized work and playthrough context
 
+### User's latest confirmed playthrough checkpoint and working preferences (2026-11-29)
+
+- **Current in-game date: May 23, 2011.** This is the user's latest explicitly confirmed playthrough date. Treat it as a checkpoint, not proof that any particular character, event, dungeon, rank, or prerequisite has been encountered or completed.
+- Do not infer progress beyond what the user explicitly confirms. The calendar date alone never confirms an identity or story event.
+- The user has personally confirmed that the live site works and that their testing so far has been on mobile. Do not keep asking them to prove that the site works or request screenshots as a prerequisite to continuing research.
+- Desktop-browser and offline checks have not been reported as completed. These are useful technical QA items, but they are not blockers for source research or game-accuracy work and must not be presented as tasks the user needs to perform.
+- The user's priority is **game accuracy**, especially accurate date-specific availability, prerequisites, invitations, weather, and conditional activities. Visual polish and asking the user to inspect implementation details are secondary.
+- The user is not a programmer and does not want to be asked to run commands, inspect code, edit files, understand Git, or perform routine technical QA. The assistant should handle repository inspection, research, implementation, automated testing, documentation, branch/PR preparation, and deployment-status checks autonomously.
+- Ask the user only for information that genuinely requires their playthrough observation or a decision that belongs to them. Keep questions brief, spoiler-safe, and nontechnical. Do not ask them to verify June/July events while their latest confirmed date is still May 23; those dates have not yet been reached in the current playthrough.
+- Continue to distinguish source-supported findings, automated test coverage, user-reported site behavior, and actual in-game observations. Never relabel one as another.
+- June/July acceptance remains the user's decision. Do not begin the next calendar pair until the remaining research and available checks are documented and the user explicitly accepts June/July.
+
 - The detailed day/night daybook covers May 23–July 31, 2011: nine May records, 30 June records, and 31 July records. August + September is the next planned pair, but must not start until June/July accuracy is accepted by the user.
+
 - The user has authorized planning and indexing both daytime and nighttime activities, important interactions, and relevant conditions for this range.
 - Keep the distinction between general game availability and eligibility in the user's personal save.
 - Do not assume the user's exact inventory, roster, jobs, Social Link ranks, attributes, dungeon conditions, or optional event history.
@@ -191,6 +204,11 @@ A mocked-DOM or simulated test is not a real browser/device test. A successful P
 - Do not rewrite history or force-push shared branches without explicit authorization.
 
 ## 12. Communication and handoff expectations
+
+- The user is not expected to know coding, Git, repository structure, or test tooling. Handle technical work autonomously and explain outcomes in plain language; do not delegate routine code/repository checks to the user.
+- The user's priority is game accuracy. Do not make visual QA, desktop testing, or offline testing a prerequisite for continuing source research unless the specific task actually depends on it.
+- The user reports that the live site works and has personally tested it on mobile. Do not ask for screenshots or repeat requests for the user to confirm basic site functionality. Desktop and offline testing remain unreported, not user-assigned tasks.
+- The latest confirmed in-game date is May 23, 2011. Ask for gameplay observations only when the user has reached a relevant date or event and an in-game check is genuinely necessary.
 
 - Be friendly, direct, and manageable in scope.
 - Do not address the user by name.
