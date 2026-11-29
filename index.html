@@ -601,7 +601,7 @@ function inv(){return heading('TV World','Inventory','Track essentials and mater
 function spoilerIdentityCatalog(){
  const catalog=new Map(),arcanaNames=new Set(linkDirectory.map(x=>String(x[0]).toLowerCase())),add=(name,type='identity',label='Unconfirmed identity',arcana=null)=>{
   const n=String(name||'').trim();if(n.length<2||/^(sports club|cultural club|story link|sun club|strength club|sun club members)$/i.test(n))return;
-  const key=n.toLowerCase();if(arcanaNames.has(key)||(key.endsWith(' arcana')&&arcanaNames.has(key.slice(0,-7))))return;
+  const key=n.toLowerCase(),arcanaGroup=n.replace(/\\s+Arcana$/i,'').split(/,\\s*|\\s+and\\s+|\\s*\\/\\s*/i).map(x=>x.trim().toLowerCase()).filter(Boolean);if(arcanaNames.has(key)||(key.endsWith(' arcana')&&arcanaNames.has(key.slice(0,-7)))||(arcanaGroup.length>1&&arcanaGroup.every(x=>arcanaNames.has(x)))||/(?:invitation|outing|group study|study opportunity|special day off|phone invitation|optional movie)/i.test(n))return;
   if(!catalog.has(key))catalog.set(key,{name:n,type,label,arcana});
  };
  linkDirectory.forEach(([arc,name])=>add(name,'social','Unconfirmed Social Link',arc));
