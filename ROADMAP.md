@@ -496,3 +496,19 @@ Implementation note: the v0.7.4 change is limited to weekly availability-status 
 - [ ] User acceptance of the source-reviewed June/July pair remains required before August/September work.
 
 Implementation note: May's existing activities and candidate lists are preserved. The new date notes describe evidence status and uncertainty, not confirmed NPC appearances or the user's save state. The May review is source comparison, not in-game verification.
+
+
+## 2026-11-29 — August/September daybook expansion
+
+- [x] Review Neoseeker August and September day-by-day candidate lists without silently merging Zoel's distinct chronological notes.
+- [x] Index 31 August and 30 September dates with three-period weather, daytime/nighttime Arcana candidates, free-time restrictions and date-specific notes.
+- [x] Preserve the August 15–19 summer-school/work branch and the August 23–29 homework branch as conditional routes.
+- [x] Document the August 21 one-time book route disagreement and August 25 scooter-appearance caveat.
+- [x] Preserve September school-trip, investigation, public-holiday, quest, invitation and dungeon-clear restrictions.
+- [x] Record August and September weather disagreements between Zoel and the Golden calendar without over-reconciling minor differences.
+- [x] Integrate both months into Calendar overview and selected-date detail; preserve the seven-day future-detail boundary and generic Arcana labels.
+- [x] Update the service-worker cache, coverage audit and regression tests.
+- [ ] Complete the project-wide May–September audit, merge authorization and GitHub Pages deployment verification.
+- [ ] User acceptance of August/September remains required before October/November.
+
+Implementation note: August/September are source-reviewed, not in-game-confirmed. The latest confirmed checkpoint remains May 23, 2011. Do not infer any encounter, rank or story progression from the calendar.
