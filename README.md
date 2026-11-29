@@ -40,7 +40,7 @@ The source audit now has 81 cross-checked inheritance profiles and nine unresolv
 
 The 183 skill definitions are natural skill records, **not** a Skill Card catalogue. Skill Card indexing is deferred. Recipe-specific inherited-skill candidates and multi-step inheritance chains are not yet indexed, so the 1–40 acceptance gate remains open. The remaining 115 Persona ingredient entries are summary-only; the all-205 full compendium is a later milestone. Triangle Spread remains deferred.
 
-All 90 profiles and all 205 ingredient identities remain behind encounter confirmation. The seven-day future-detail boundary is independent. PR #28 is merged as c7ecb57c; the GitHub Pages deployment and 386/386 main smoke suite succeeded. The new acquisition-audit branch proposes v0.8.0 but is not merged or live. Fishing and bug-catching remain the next feature only after the Persona 1–40 acceptance gate is closed.
+All 90 profiles and all 205 ingredient identities remain behind encounter confirmation. The seven-day future-detail boundary is independent. PR #28 is merged as c7ecb57c; the GitHub Pages deployment and 386/386 main smoke suite succeeded. PR #31 is open from the acquisition-audit branch and proposes v0.8.0; it is not merged or live. Fishing and bug-catching remain the next feature only after the Persona 1–40 acceptance gate is closed.
 
 ## Development
 
@@ -125,4 +125,4 @@ This section records the pre-merge proposal state and is superseded by the merge
 
 The feature branch `research/persona-acquisition-prerequisite-audit` proposes v0.8.0 and a refreshed service-worker cache. It adds explicit acquisition, Social Link, story-route and special-fusion unlock status to the Persona profiles; makes multiple inheritance-source disagreements visible without selecting a universal answer; and improves the profile screen's explanation of Shuffle Time, fusion-only routes and unresolved conditions.
 
-It also corrects the roadmap's stale PR #28 status and updates the source and research documentation. The recipe-specific inheritance-chain and Skill Card catalog gaps remain visible rather than being presented as complete. The branch is **not merged or live**; main remains v0.7.9 until a PR is reviewed and explicitly authorized for merge. No save key, save schema, stable ID, JSON backup format, personal roster, inventory, calendar progress or saved plan is changed.
+It also corrects the roadmap's stale PR #28 status and updates the source and research documentation. The recipe-specific inheritance-chain and Skill Card catalog gaps remain visible rather than being presented as complete. PR #31 is **open, not merged or live**; main remains v0.7.9 until the PR is reviewed and explicitly authorized for merge. No save key, save schema, stable ID, JSON backup format, personal roster, inventory, calendar progress or saved plan is changed.
