@@ -180,8 +180,11 @@ Every factual record should support:
 Prioritize P4G-specific sources:
 - VelvetCalc P4G compendium and fusion calculator for broad catalogue/recipe coverage and documented mechanics.
 - ArcanaFuse P4G Persona list, fusion chart and calculator for independent cross-checking of stats, affinities and normal fusion.
-- Persona 4 Golden Wiki (mtwildwood) for fusion chart, special fusion and calculator cross-checks.
-- Human-authored P4G guides for acquisition timing, practical context and edge cases.
+- Persona 4 Golden Wiki (mtwildwood) P4G Persona index and individual profiles for roster, profile, acquisition-method and fixed-special-fusion ingredient cross-checks; do not use its unrelated Persona 3 material as P4G evidence.
+- hXcHector's P4G Persona guide for aggregate acquisition methods and the general advanced-fusion menu timing.
+- GameFAQs and RPG Site P4G guides for specific special-fusion recipe availability and worked Margaret chains.
+- The dedicated ibunroku P4G database and the P4G Fusion Simulator as secondary inheritance-type/category cross-checks; the simulator does not resolve eligible-category matrices.
+- Megami Tensei Wiki's P4G Skill Cards list for future card names, Shuffle Time ranks, Chagall sources/levels and prices; this is not yet integrated.
 
 Use at least two independent sources for high-impact mechanics or disputed data where feasible. Preserve disagreements instead of averaging or guessing. Record which fields each source supports. Check reuse/licensing terms before importing or adapting third-party datasets; prefer independently transcribed factual records and original descriptions. Do not copy guide prose or artwork.
 
