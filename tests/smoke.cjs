@@ -223,11 +223,14 @@ const juneHangoutDates=Object.entries(a.juneCalendarData).filter(([,record])=>re
 const julyHangoutDates=Object.entries(a.julyCalendarData).filter(([,record])=>record.eveningHangouts?.length).map(([date])=>date);
 check('June optional evening hangout dates match the published route index',juneHangoutDates.join('|')==='2011-06-01|2011-06-05|2011-06-06|2011-06-07|2011-06-10|2011-06-12|2011-06-15');
 check('July optional evening hangout dates match the published route index',julyHangoutDates.join('|')==='2011-07-03|2011-07-04|2011-07-05|2011-07-13|2011-07-15|2011-07-17|2011-07-24|2011-07-25');
+const julySavedConfirmed=[...(a.state.reveal?.confirmedIdentities||[])],julySavedRanks={...a.state.links};
+a.setPath('reveal.confirmedIdentities',[]);for(const [arc] of a.linkDirectory)a.setPath('links.'+arc,0);
 a.setPath('links.Strength',1);a.setDate('2011-07-17');const july17HiddenCard=a.monthlyCalendarCard('2011-07-17');
 check('July group invitation stays hidden until all associated encounters are confirmed',!july17HiddenCard.includes('Strength, Priestess and Chariot Arcana'));
 for(const arc of ['Strength','Priestess','Chariot']){const link=a.linkDirectory.find(x=>x[0]===arc);if(link)a.confirmIdentityByName(link[1]);}
 const july17Card=a.monthlyCalendarCard('2011-07-17');
 check('July special day-off invitation section renders after explicit encounter confirmation',july17Card.includes('Special day-off invitations')&&july17Card.includes('Strength, Priestess and Chariot Arcana'));
+a.setPath('reveal.confirmedIdentities',julySavedConfirmed);for(const [arc] of a.linkDirectory)a.setPath('links.'+arc,julySavedRanks[arc]||0);
 //
 check('July 11 fixed group study is indexed without reopening the story-occupied daytime slot',b.julyCalendarData['2011-07-11'].studyActivities?.length===1&&b.julyCalendarData['2011-07-11'].freeTime.day==='Unavailable'&&b.julyCalendarData['2011-07-11'].dayLinks.length===0);
 check('July 15 phone invitation preserves route-specific rank uncertainty',b.julyCalendarData['2011-07-15'].phoneInvitations?.[0]?.[2].includes('route-specific')&&b.julyCalendarData['2011-07-15'].phoneInvitations?.[0]?.[2].includes('disagree'));
@@ -273,7 +276,11 @@ a.setDate('2011-05-23');a.go('Calendar');handlers.click({target:{closest(sel){re
 check('May selected-date card shows concise guide comparison labels',output().includes('Guide comparison')&&output().includes('Both guides list it')&&output().includes('Check in-game'));
 
 
-const mayHangoutName=a.mayCalendarData['2011-05-23'].eveningHangouts?.[0]?.[0];if(mayHangoutName)a.confirmIdentityByName(mayHangoutName);const mayHangoutCard=a.monthlyCalendarCard('2011-05-23');const otherUnconfirmedLinks=a.linkDirectory.filter(([arc,name])=>name&&name!==mayHangoutName&&!a.identityIsConfirmed({name,type:'social',arcana:arc}));check('optional evening hangouts render only after explicit encounter confirmation',!!mayHangoutName&&mayHangoutCard.includes('Optional evening hangouts')&&mayHangoutCard.includes(mayHangoutName)&&otherUnconfirmedLinks.every(([,name])=>!hasIdentity(visibleText(mayHangoutCard),name)));
+const mayHangoutName=a.mayCalendarData['2011-05-23'].eveningHangouts?.[0]?.[0],maySavedConfirmed=[...(a.state.reveal?.confirmedIdentities||[])],maySavedRanks={...a.state.links};
+a.setPath('reveal.confirmedIdentities',[]);for(const [arc] of a.linkDirectory)a.setPath('links.'+arc,0);
+const mayHiddenCard=a.mayCalendarCard('2011-05-23');check('May optional evening hangout stays hidden before encounter confirmation',!!mayHangoutName&&!mayHiddenCard.includes('Optional evening hangouts')&&!mayHiddenCard.includes(mayHangoutName));
+if(mayHangoutName)a.confirmIdentityByName(mayHangoutName);const mayHangoutCard=a.mayCalendarCard('2011-05-23');const otherUnconfirmedLinks=a.linkDirectory.filter(([arc,name])=>name&&name!==mayHangoutName&&!a.identityIsConfirmed({name,type:'social',arcana:arc}));check('optional evening hangouts render only after explicit encounter confirmation',!!mayHangoutName&&mayHangoutCard.includes('Optional evening hangouts')&&mayHangoutCard.includes(mayHangoutName)&&otherUnconfirmedLinks.every(([,name])=>!hasIdentity(visibleText(mayHangoutCard),name)));
+a.setPath('reveal.confirmedIdentities',maySavedConfirmed);for(const [arc] of a.linkDirectory)a.setPath('links.'+arc,maySavedRanks[arc]||0);
 b.go('Sources');check('Sources screen offers Neoseeker month links and Zoel walkthrough',output().includes('Daily calendar walkthroughs')&&output().includes('https://www.neoseeker.com/p4golden/May')&&output().includes('https://www.neoseeker.com/p4golden/August')&&output().includes('https://www.neoseeker.com/p4golden/September')&&output().includes('https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387'));b.go('Calendar');handlers.click({target:{closest(){return {dataset:{act:'calendarDate',date:'2011-05-23'}}}}});
 a.setDate('2011-05-23');a.go('Today');
 
