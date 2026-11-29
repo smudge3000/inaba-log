@@ -317,7 +317,7 @@ Implementation note: this follow-up adds source-route examples, not guaranteed a
 - [ ] Keep conflicting references visible in SOURCES.md; do not claim full in-game verification.
 
 
-## v0.7.1 — Project-wide spoiler protection and date-specific daily meetings (2026-11-29)
+## v0.7.2 — Project-wide spoiler protection and date-specific daily meetings (2026-11-29)
 
 - [x] Add a central rendered-output identity mask across the primary application routes while keeping Arcana categories visible.
 - [x] Add explicit identity confirmation in My Save using the existing optional reveal object; preserve the existing save key, top-level schema, and backup format.
