@@ -30,7 +30,7 @@ Other source uncertainty remains explicit: 77 inheritance profiles cross-checked
 - Production repository: `smudge3000/p0gger0n1`; default branch: `main`; hosting: GitHub Pages only.
 - PR #28 was squash-merged as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`. Main is v0.7.9 with cache `inaba-web-v079-persona-1-40-complete-1`.
 - Main-branch smoke run `46297433734` passed 386/386. GitHub Pages deployment run `46297433487` completed successfully.
-- Current feature branch: `feat/persona-acquisition-prerequisite-audit`; PR #32 is open, head `a76f5bbb7b10d851620ccb889fb2e485c1f1ae34`. Proposed app version v0.8.0 and cache `inaba-web-v080-persona-acquisition-prerequisite-audit-1`. Latest branch smoke run 46301588640 passed **393/393**. It is not merged or live. Do not deploy or describe it as published.
+- Current feature branch: `feat/persona-acquisition-prerequisite-audit`; PR #32 is open. Proposed app version v0.8.0 and cache `inaba-web-v080-persona-acquisition-prerequisite-audit-1`. Latest implementation-head smoke run 46301760729 passed **393/393**. It is not merged or live. Do not deploy or describe it as published.
 - The user deleted the Inaba Log Netlify project. Do not use, recreate or depend on Netlify previews, deployments or workflows.
 - Spoiler safeguards continue to mask all 90 full profiles and all 205 ingredient identities until explicit encounter confirmation. Count-only future reveal does not bypass identity confirmation. Out-of-range ingredient entries remain summary-only.
 - No local-storage key, save schema, stable IDs, JSON backup format, personal roster or playthrough progress was changed.
