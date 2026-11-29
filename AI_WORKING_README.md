@@ -952,7 +952,7 @@ This addendum supersedes older forward-looking Persona ranges, research prioriti
 
 ### Historical next-chat task (superseded)
 
-This earlier handoff predates PR #28 and is retained as history. For the current next-chat task, follow the latest **2026-11-29 — Daily-life Quick Reference feature PR #28** section at the end of this file.
+This earlier handoff predates PR #28 and is retained as history. For the current next-chat task, follow the authoritative state at the top of this file and Section 14, the current Persona acquisition/prerequisite audit handoff.
 
 
 ## 2026-11-29 — Daily-life Quick Reference feature PR #28
