@@ -108,7 +108,7 @@ function socialDirectoryPage(){
   const dayNames=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
   const scheduleText=futureHidden?'Hidden until within seven days':(Array.isArray(daysList)&&daysList.length?daysList.map(d=>dayNames[d]).join(', '):time);
   const locationText=futureHidden?'Hidden until within seven days':safeIdentityText(loc,'Location details hidden until encounter confirmation.');
-  const rainText=futureHidden?'':rain===true?'Rain-sensitive':rain===false?'Usually unavailable in rain':'Weather/condition-dependent';
+  const rainText=futureHidden?'':rain===true?'Can meet in rain':rain===false?'Usually unavailable in rain':'Weather/condition-dependent';
   const sensitiveRoute=/\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June|July|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\b|\b(?:girl|boy|man|woman|stranger|unknown person)\b/i.test(req||'');
   const routeText=futureHidden||sensitiveRoute||hasUnconfirmedCharacterReference(req)?'Additional route details hidden until they fall within the seven-day window or the relevant encounter is confirmed.':safeIdentityText(req,'Additional route details hidden until encounter confirmation.');
   const statText=!futureHidden&&stat?esc(stat)+' '+esc(min):'';
