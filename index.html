@@ -147,7 +147,7 @@ function compactDay(){
 }
 function battleObjectives(){
  if(state.date<'2011-05-19'||state.date>'2011-06-04')return '';
- let body=check('ritz','Collect Ritz Wire')+check('feather','Collect Suzaku Feather');
+ let body=check('ritz','Collect Ritz Wire')+(identityIsConfirmed({name:'Suzaku',type:'persona'})?check('feather','Collect Suzaku Feather'):'<p class="small">One additional material objective is hidden until the associated Persona is confirmed.</p>');
  if(identityIsConfirmed({name:'Sarasvati',type:'persona'}))body+=check('sarasvati','Obtain Sarasvati')+check('invigorate','Sarasvati Lv.19');
  if(state.done?.spoilerEncounter1Reached||identityIsConfirmed({name:'Contrarian King',type:'encounter'}))body+=check('king','Defeat Contrarian King');
  if(rescueIdentityConfirmed()||state.rescued)body+='<label class="check"><input type="checkbox" data-field="rescued" '+(state.rescued?'checked':'')+'>Rescue Kanji</label>';
