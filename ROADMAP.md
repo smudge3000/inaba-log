@@ -527,3 +527,25 @@ Implementation note: August/September are source-reviewed, not in-game-confirmed
 - [ ] In-game checks remain optional observations only when the user naturally reaches the relevant date; never ask them to inspect future content.
 
 Current detailed datebook coverage is May 23–September 30, 2011. June/July acceptance was provided. August/September are source-reviewed and indexed, not in-game-confirmed. This is a documentation/workflow update only; app version, calendar data, save schema, and service-worker cache are unchanged.
+
+
+## October + November expansion and cumulative audit (2026-11-29)
+
+- [x] Add the October day/night datebook (31 dates).
+- [x] Add the November day/night datebook (30 dates).
+- [x] Preserve Neoseeker candidate lists separately from Zoel chronology and the Golden calendar matrix.
+- [x] Add three-period weather, day/night time-slot labels, fixed-event notes, invitations, route requirements, deadlines and missable reminders.
+- [x] Audit the full May 23–November 30 datebook for date count, weekday alignment, duplicate candidates, weather shape, source labels and identity-safe candidate rendering.
+- [x] Correct Quest 46's duplicated October 12 mention; keep its September 28 availability.
+- [x] Correct the tracker dates for Quests 48–50, 51–52 and 53 using quest-specific sources while retaining Golden matrix/Neoseeker differences.
+- [x] Correct Quest 54's tracker date to November 1 and preserve the November 3 / tentative November 6? reports.
+- [x] Reconcile disputed prerequisites for Quests 55, 56 and 58; use the stronger multi-source cross-check and show the disagreement in the quest details.
+- [x] Correct Quest 57's reward to Assault Signal based on the item reference and multiple quest sources; preserve the Fire Signal discrepancy.
+- [x] Remove the unsupported extra Quest 43 prerequisite and November 16 expiry from Quest 53; retain Quest 52 as its prerequisite and note the speculative missables-source caveat.
+- [x] Add October 31 Justice and November 16 quest-cutoff reminders to the deadline list.
+- [x] Keep October/November future details behind the existing seven-day spoiler gate.
+- [x] Update offline cache, coverage dashboard, source links, README, AI working instructions, roadmap and regression tests.
+- [ ] December + January: next pair, pending explicit user authorization.
+- [ ] Continue cumulative audit after each future pair.
+
+The datebook now contains 192 dates from May 23 through November 30. October/November are source-reviewed, not in-game-confirmed. User-facing calendar pages must never be sent to the user for accuracy review. This pair is not merged or published until the user explicitly authorizes that step.
