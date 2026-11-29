@@ -186,7 +186,7 @@ Use at least two independent sources for high-impact mechanics or disputed data 
 
 ## 11. Current repository baseline
 
-The current main branch contains the published v0.7.9 Persona research foundation. The separate acquisition-audit feature branch proposes v0.8.0; it is not merged or live.
+The current main branch contains the published v0.7.9 Persona research foundation. PR #31 from the acquisition-audit branch proposes v0.8.0; it is open, not merged and not live.
 
 - personaData still contains 9 curated Persona recommendations used by existing build guidance; do not overwrite the user's roster or these editorial picks.
 - data/persona-index.js contains 90 Golden Personas with base levels 1–40 inclusive. Each profile includes five stats, seven affinities, natural skills/learn levels, inheritance type/categories, acquisition methods, Shuffle Time pool status, protagonist fusion-level gate, explicit Social Link/story/unlock status, spoiler metadata and field-level provenance.
