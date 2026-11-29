@@ -17,7 +17,11 @@ const personaIndexData = [
     "aff": {
       "Electric": "resist",
       "Wind": "weak",
-      "Dark": "null"
+      "Dark": "null",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Light": "normal"
     },
     "learnset": [
       {
@@ -314,7 +318,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "weak",
-      "Ice": "resist"
+      "Ice": "resist",
+      "Physical": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -646,7 +655,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Physical": "resist",
-      "Fire": "resist"
+      "Fire": "resist",
+      "Ice": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -969,7 +983,10 @@ const personaIndexData = [
       "Fire": "resist",
       "Ice": "resist",
       "Light": "weak",
-      "Dark": "resist"
+      "Dark": "resist",
+      "Physical": "normal",
+      "Electric": "normal",
+      "Wind": "normal"
     },
     "learnset": [
       {
@@ -1306,7 +1323,11 @@ const personaIndexData = [
     "aff": {
       "Physical": "resist",
       "Wind": "null",
-      "Light": "weak"
+      "Light": "weak",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Electric": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -1628,7 +1649,11 @@ const personaIndexData = [
     "aff": {
       "Fire": "drain",
       "Ice": "drain",
-      "Dark": "repel"
+      "Dark": "repel",
+      "Physical": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal"
     },
     "learnset": [
       {
@@ -1986,7 +2011,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "weak",
-      "Wind": "resist"
+      "Wind": "resist",
+      "Physical": "normal",
+      "Ice": "normal",
+      "Electric": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -2282,7 +2312,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "resist",
-      "Ice": "weak"
+      "Ice": "weak",
+      "Physical": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -2597,7 +2632,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "weak",
-      "Ice": "null"
+      "Ice": "null",
+      "Physical": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -2922,7 +2962,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "null",
-      "Ice": "weak"
+      "Ice": "weak",
+      "Physical": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -3247,7 +3292,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "drain",
-      "Ice": "weak"
+      "Ice": "weak",
+      "Physical": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -3555,7 +3605,13 @@ const personaIndexData = [
       21
     ],
     "aff": {
-      "Fire": "repel"
+      "Fire": "repel",
+      "Physical": "normal",
+      "Ice": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -3896,7 +3952,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Ice": "resist",
-      "Wind": "weak"
+      "Wind": "weak",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Electric": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -4208,7 +4269,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Ice": "null",
-      "Wind": "weak"
+      "Wind": "weak",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Electric": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -4534,7 +4600,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Ice": "weak",
-      "Electric": "null"
+      "Electric": "null",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -4860,7 +4931,11 @@ const personaIndexData = [
     "aff": {
       "Fire": "weak",
       "Ice": "drain",
-      "Dark": "weak"
+      "Dark": "weak",
+      "Physical": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal"
     },
     "learnset": [
       {
@@ -5199,7 +5274,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "weak",
-      "Ice": "null"
+      "Ice": "null",
+      "Physical": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -5509,7 +5589,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "null",
-      "Electric": "weak"
+      "Electric": "weak",
+      "Physical": "normal",
+      "Ice": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -5824,7 +5909,11 @@ const personaIndexData = [
     "aff": {
       "Fire": "weak",
       "Ice": "null",
-      "Electric": "resist"
+      "Electric": "resist",
+      "Physical": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -6151,7 +6240,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "weak",
-      "Ice": "null"
+      "Ice": "null",
+      "Physical": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -6462,7 +6556,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Ice": "null",
-      "Light": "weak"
+      "Light": "weak",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -6774,7 +6873,11 @@ const personaIndexData = [
     "aff": {
       "Fire": "resist",
       "Electric": "null",
-      "Wind": "weak"
+      "Wind": "weak",
+      "Physical": "normal",
+      "Ice": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -7095,7 +7198,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "weak",
-      "Ice": "drain"
+      "Ice": "drain",
+      "Physical": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -7432,7 +7540,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "weak",
-      "Electric": "null"
+      "Electric": "null",
+      "Physical": "normal",
+      "Ice": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -7759,7 +7872,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Ice": "weak",
-      "Electric": "resist"
+      "Electric": "resist",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -8099,7 +8217,11 @@ const personaIndexData = [
     "aff": {
       "Fire": "weak",
       "Electric": "resist",
-      "Wind": "null"
+      "Wind": "null",
+      "Physical": "normal",
+      "Ice": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -8426,7 +8548,10 @@ const personaIndexData = [
       "Fire": "weak",
       "Ice": "resist",
       "Electric": "null",
-      "Dark": "weak"
+      "Dark": "weak",
+      "Physical": "normal",
+      "Wind": "normal",
+      "Light": "normal"
     },
     "learnset": [
       {
@@ -8749,7 +8874,11 @@ const personaIndexData = [
     "aff": {
       "Ice": "null",
       "Wind": "weak",
-      "Dark": "weak"
+      "Dark": "weak",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Electric": "normal",
+      "Light": "normal"
     },
     "learnset": [
       {
@@ -9077,7 +9206,11 @@ const personaIndexData = [
     "aff": {
       "Fire": "null",
       "Ice": "weak",
-      "Wind": "resist"
+      "Wind": "resist",
+      "Physical": "normal",
+      "Electric": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -9400,7 +9533,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Electric": "null",
-      "Wind": "weak"
+      "Wind": "weak",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -9719,7 +9857,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "weak",
-      "Ice": "drain"
+      "Ice": "drain",
+      "Physical": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -10025,7 +10168,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Physical": "resist",
-      "Fire": "weak"
+      "Fire": "weak",
+      "Ice": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -10330,7 +10478,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "resist",
-      "Electric": "weak"
+      "Electric": "weak",
+      "Physical": "normal",
+      "Ice": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -10654,7 +10807,11 @@ const personaIndexData = [
     "aff": {
       "Physical": "resist",
       "Light": "weak",
-      "Dark": "null"
+      "Dark": "null",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Electric": "normal",
+      "Wind": "normal"
     },
     "learnset": [
       {
@@ -10971,7 +11128,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Physical": "resist",
-      "Electric": "weak"
+      "Electric": "weak",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -11279,7 +11441,11 @@ const personaIndexData = [
     "aff": {
       "Physical": "resist",
       "Wind": "weak",
-      "Light": "null"
+      "Light": "null",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Electric": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -11585,7 +11751,11 @@ const personaIndexData = [
     "aff": {
       "Wind": "resist",
       "Light": "resist",
-      "Dark": "weak"
+      "Dark": "weak",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Electric": "normal"
     },
     "learnset": [
       {
@@ -11894,7 +12064,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Light": "null",
-      "Dark": "weak"
+      "Dark": "weak",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Electric": "normal",
+      "Wind": "normal"
     },
     "learnset": [
       {
@@ -12218,7 +12393,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Light": "null",
-      "Dark": "weak"
+      "Dark": "weak",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Electric": "normal",
+      "Wind": "normal"
     },
     "learnset": [
       {
@@ -12542,7 +12722,10 @@ const personaIndexData = [
       "Fire": "resist",
       "Electric": "weak",
       "Wind": "null",
-      "Dark": "weak"
+      "Dark": "weak",
+      "Physical": "normal",
+      "Ice": "normal",
+      "Light": "normal"
     },
     "learnset": [
       {
@@ -12882,7 +13065,10 @@ const personaIndexData = [
       "Ice": "weak",
       "Electric": "null",
       "Light": "null",
-      "Dark": "weak"
+      "Dark": "weak",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Wind": "normal"
     },
     "learnset": [
       {
@@ -13208,7 +13394,10 @@ const personaIndexData = [
       "Electric": "null",
       "Wind": "weak",
       "Light": "repel",
-      "Dark": "weak"
+      "Dark": "weak",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Ice": "normal"
     },
     "learnset": [
       {
@@ -13531,7 +13720,11 @@ const personaIndexData = [
     "aff": {
       "Ice": "resist",
       "Electric": "weak",
-      "Dark": "null"
+      "Dark": "null",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Wind": "normal",
+      "Light": "normal"
     },
     "learnset": [
       {
@@ -13847,7 +14040,11 @@ const personaIndexData = [
     "aff": {
       "Fire": "resist",
       "Light": "weak",
-      "Dark": "null"
+      "Dark": "null",
+      "Physical": "normal",
+      "Ice": "normal",
+      "Electric": "normal",
+      "Wind": "normal"
     },
     "learnset": [
       {
@@ -14166,7 +14363,11 @@ const personaIndexData = [
     "aff": {
       "Fire": "resist",
       "Electric": "resist",
-      "Dark": "null"
+      "Dark": "null",
+      "Physical": "normal",
+      "Ice": "normal",
+      "Wind": "normal",
+      "Light": "normal"
     },
     "learnset": [
       {
@@ -14504,7 +14705,11 @@ const personaIndexData = [
     "aff": {
       "Fire": "resist",
       "Ice": "weak",
-      "Electric": "repel"
+      "Electric": "repel",
+      "Physical": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -14814,7 +15019,11 @@ const personaIndexData = [
     "aff": {
       "Fire": "null",
       "Electric": "weak",
-      "Wind": "null"
+      "Wind": "null",
+      "Physical": "normal",
+      "Ice": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -15117,7 +15326,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Electric": "weak",
-      "Wind": "resist"
+      "Wind": "resist",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -15426,7 +15640,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Ice": "resist",
-      "Wind": "weak"
+      "Wind": "weak",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Electric": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -15741,7 +15960,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Ice": "weak",
-      "Electric": "resist"
+      "Electric": "resist",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -16054,7 +16278,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Physical": "resist",
-      "Ice": "weak"
+      "Ice": "weak",
+      "Fire": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -16375,7 +16604,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Electric": "weak",
-      "Wind": "null"
+      "Wind": "null",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -16702,7 +16936,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Physical": "resist",
-      "Fire": "null"
+      "Fire": "null",
+      "Ice": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -17025,7 +17264,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "null",
-      "Wind": "weak"
+      "Wind": "weak",
+      "Physical": "normal",
+      "Ice": "normal",
+      "Electric": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -17343,7 +17587,11 @@ const personaIndexData = [
     "aff": {
       "Fire": "weak",
       "Ice": "resist",
-      "Dark": "null"
+      "Dark": "null",
+      "Physical": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal"
     },
     "learnset": [
       {
@@ -17672,7 +17920,9 @@ const personaIndexData = [
       "Ice": "weak",
       "Wind": "resist",
       "Light": "weak",
-      "Dark": "null"
+      "Dark": "null",
+      "Physical": "normal",
+      "Electric": "normal"
     },
     "learnset": [
       {
@@ -17995,7 +18245,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "null",
-      "Ice": "weak"
+      "Ice": "weak",
+      "Physical": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -18315,7 +18570,11 @@ const personaIndexData = [
     "aff": {
       "Fire": "weak",
       "Ice": "null",
-      "Light": "weak"
+      "Light": "weak",
+      "Physical": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -18648,7 +18907,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "weak",
-      "Ice": "null"
+      "Ice": "null",
+      "Physical": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -18989,7 +19253,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "weak",
-      "Dark": "repel"
+      "Dark": "repel",
+      "Physical": "normal",
+      "Ice": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal"
     },
     "learnset": [
       {
@@ -19312,7 +19581,10 @@ const personaIndexData = [
       "Ice": "resist",
       "Electric": "null",
       "Wind": "weak",
-      "Dark": "null"
+      "Dark": "null",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Light": "normal"
     },
     "learnset": [
       {
@@ -19637,7 +19909,13 @@ const personaIndexData = [
       3
     ],
     "aff": {
-      "Fire": "weak"
+      "Fire": "weak",
+      "Physical": "normal",
+      "Ice": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -19933,7 +20211,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Electric": "weak",
-      "Wind": "resist"
+      "Wind": "resist",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -20246,7 +20529,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Electric": "null",
-      "Wind": "weak"
+      "Wind": "weak",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -20571,7 +20859,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Electric": "weak",
-      "Wind": "null"
+      "Wind": "null",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -20896,7 +21189,11 @@ const personaIndexData = [
     "aff": {
       "Ice": "null",
       "Electric": "weak",
-      "Light": "null"
+      "Light": "null",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Wind": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -21216,7 +21513,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Ice": "null",
-      "Electric": "weak"
+      "Electric": "weak",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -21539,7 +21841,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "resist",
-      "Ice": "weak"
+      "Ice": "weak",
+      "Physical": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -21848,7 +22155,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Light": "weak",
-      "Dark": "resist"
+      "Dark": "resist",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Electric": "normal",
+      "Wind": "normal"
     },
     "learnset": [
       {
@@ -22163,7 +22475,11 @@ const personaIndexData = [
     "aff": {
       "Fire": "weak",
       "Wind": "resist",
-      "Dark": "resist"
+      "Dark": "resist",
+      "Physical": "normal",
+      "Ice": "normal",
+      "Electric": "normal",
+      "Light": "normal"
     },
     "learnset": [
       {
@@ -22497,7 +22813,11 @@ const personaIndexData = [
     "aff": {
       "Fire": "null",
       "Light": "weak",
-      "Dark": "null"
+      "Dark": "null",
+      "Physical": "normal",
+      "Ice": "normal",
+      "Electric": "normal",
+      "Wind": "normal"
     },
     "learnset": [
       {
@@ -22822,7 +23142,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Ice": "repel",
-      "Light": "weak"
+      "Light": "weak",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -23147,7 +23472,13 @@ const personaIndexData = [
       13
     ],
     "aff": {
-      "Dark": "repel"
+      "Dark": "repel",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal"
     },
     "learnset": [
       {
@@ -23467,7 +23798,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Physical": "weak",
-      "Dark": "null"
+      "Dark": "null",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal"
     },
     "learnset": [
       {
@@ -23811,7 +24147,9 @@ const personaIndexData = [
       "Electric": "repel",
       "Wind": "weak",
       "Light": "null",
-      "Dark": "null"
+      "Dark": "null",
+      "Fire": "normal",
+      "Ice": "normal"
     },
     "learnset": [
       {
@@ -24172,7 +24510,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Electric": "null",
-      "Wind": "weak"
+      "Wind": "weak",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -24506,7 +24849,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Ice": "weak",
-      "Electric": "repel"
+      "Electric": "repel",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -24845,7 +25193,10 @@ const personaIndexData = [
       "Fire": "weak",
       "Ice": "null",
       "Electric": "null",
-      "Wind": "weak"
+      "Wind": "weak",
+      "Physical": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -25169,7 +25520,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "weak",
-      "Wind": "resist"
+      "Wind": "resist",
+      "Physical": "normal",
+      "Ice": "normal",
+      "Electric": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -25496,7 +25852,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Ice": "weak",
-      "Electric": "null"
+      "Electric": "null",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -25815,7 +26176,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "drain",
-      "Ice": "weak"
+      "Ice": "weak",
+      "Physical": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -26141,7 +26507,11 @@ const personaIndexData = [
     "aff": {
       "Ice": "weak",
       "Wind": "resist",
-      "Light": "null"
+      "Light": "null",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Electric": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -26485,7 +26855,11 @@ const personaIndexData = [
     "aff": {
       "Electric": "weak",
       "Wind": "null",
-      "Light": "null"
+      "Light": "null",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -26813,7 +27187,10 @@ const personaIndexData = [
       "Physical": "weak",
       "Ice": "resist",
       "Electric": "resist",
-      "Wind": "resist"
+      "Wind": "resist",
+      "Fire": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -27142,7 +27519,12 @@ const personaIndexData = [
     ],
     "aff": {
       "Fire": "null",
-      "Ice": "weak"
+      "Ice": "weak",
+      "Physical": "normal",
+      "Electric": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -27450,7 +27832,11 @@ const personaIndexData = [
     "aff": {
       "Physical": "resist",
       "Fire": "weak",
-      "Electric": "null"
+      "Electric": "null",
+      "Ice": "normal",
+      "Wind": "normal",
+      "Light": "normal",
+      "Dark": "normal"
     },
     "learnset": [
       {
@@ -27766,7 +28152,11 @@ const personaIndexData = [
     "aff": {
       "Wind": "resist",
       "Light": "weak",
-      "Dark": "resist"
+      "Dark": "resist",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Electric": "normal"
     },
     "learnset": [
       {
@@ -28079,7 +28469,10 @@ const personaIndexData = [
       "Physical": "resist",
       "Electric": "resist",
       "Light": "weak",
-      "Dark": "weak"
+      "Dark": "weak",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Wind": "normal"
     },
     "learnset": [
       {
@@ -28383,7 +28776,11 @@ const personaIndexData = [
     "aff": {
       "Wind": "resist",
       "Light": "weak",
-      "Dark": "null"
+      "Dark": "null",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Electric": "normal"
     },
     "learnset": [
       {
@@ -28690,7 +29087,11 @@ const personaIndexData = [
     "aff": {
       "Wind": "resist",
       "Light": "weak",
-      "Dark": "resist"
+      "Dark": "resist",
+      "Physical": "normal",
+      "Fire": "normal",
+      "Ice": "normal",
+      "Electric": "normal"
     },
     "learnset": [
       {
