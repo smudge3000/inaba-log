@@ -989,7 +989,7 @@ This earlier handoff predates PR #28 and is retained as history. For the current
 
 ## 13. Current Persona research and publication status (2026-11-29)
 
-- Current source of truth: `main`, merged commit `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`. Combined PR #28 (Daily-life Quick Reference + Persona 1–40) is closed and merged.
+- Feature merge: PR #28 (Daily-life Quick Reference + Persona 1–40) was squash-merged as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`. The current source of truth is `main`.
 - App version: v0.7.9. Service-worker cache: `inaba-web-v079-persona-1-40-complete-1`.
 - GitHub Pages deployment run 46297192089 completed successfully. Main-branch GitHub Actions smoke run 46297192168 passed **386/386**.
 - data/persona-index.js contains 90 full base-level 1–40 profiles and 598 natural skill progression rows. Each profile has five stats, seven affinities, inheritance type/categories, acquisition methods, Shuffle Time pools, protagonist-level gate, Social Link/story notes, editorial guidance, spoiler tier and field-level provenance.
