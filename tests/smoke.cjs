@@ -169,6 +169,13 @@ b.go('Sources');noUnconfirmedIdentity('Sources screen masks unconfirmed identiti
 b.go('Missables');noUnconfirmedIdentity('Missables screen masks unconfirmed identities');
 for(const page of ['Answers','Attributes','Quests','Books & jobs','Locations','Skills','Inventory','Tier lists','Coverage','My journey']){b.go(page);noUnconfirmedIdentity(page+' screen masks unconfirmed identities')}
 b.go('Personas');for(const personaSection of ['Roster','Build','Fusion','Levels']){tab(personaSection,'personaTab');noUnconfirmedIdentity('Personas '+personaSection+' section masks unconfirmed identities')}
+b.setDate('2011-06-01');b.go('Today');tab('Plan');check('Plan shows date-specific June daytime and nighttime candidates',output().includes('Neoseeker June daily walkthrough')&&output().includes('Priestess Arcana')&&output().includes('Chariot Arcana'));
+noUnconfirmedIdentity('June Plan daily candidates remain spoiler-safe');
+b.go('Social links');check('Social Links card distinguishes daily list from weekly estimate',output().includes('Daily guide: daytime')&&output().includes('weekly estimate'));
+noUnconfirmedIdentity('Social Links daily candidates remain spoiler-safe');
+b.go('Calendar');check('Calendar selected-date detail uses date-specific candidate arrays',output().includes('Neoseeker June daily walkthrough')&&output().includes('Priestess Arcana'));
+b.setDate('2011-07-12');b.go('Today');tab('Plan');check('Plan shows July study activities separately',output().includes('Study opportunities')&&output().includes('Magician, Chariot and Priestess Arcana'));
+noUnconfirmedIdentity('July Plan study and meeting labels remain spoiler-safe');
 b.go('My save');check('spoiler confirmation controls available',output().includes('encounter confirmations')&&output().includes('confirmedIdentityInput'));
 check('legacy read-only page warns and confirms external spoiler links',lite.includes('unconfirmed identities')&&lite.includes('window.confirm'));
 check('Persona research spec keeps player-specific progress private',personaSpec.includes('Do not store the user\'s current date')&&!personaSpec.includes('usual party'));
