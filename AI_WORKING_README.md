@@ -930,9 +930,9 @@ This addendum supersedes older forward-looking Persona ranges, research prioriti
 - Post-merge smoke suite passed on main: run 46290963470. GitHub Pages build and deploy jobs succeeded: run 46290962813. Independent live-site visual inspection was not performed in this session.
 - Do not ask the user to inspect future calendar pages or perform technical QA. They are not a programmer; the assistant handles research, repository work, tests and deployment checks.
 
-### Next-chat task
+### Historical next-chat task (superseded)
 
-Begin by reading this entire file, then `PERSONA_RESEARCH_SPEC.md`, `ROADMAP.md`, `SOURCES.md`, and the current `data/persona-index.js` / Persona implementation. Verify the live GitHub state and whether PR #26 has been merged/deployed. Then start the authorized work in priority order: Daily-life Quick Reference, followed by the canonical P4G Persona base-level 1–40 roster and profile research. Do not start fishing until the complete Persona 1–40 acceptance gate is met. Never assume the user has progressed beyond May 23, 2011, never expose unconfirmed identities, preserve local saves, and provide a fresh continuation prompt after every repository update.
+This earlier handoff predates PR #28 and is retained as history. For the current next-chat task, follow the latest **2026-11-29 — Daily-life Quick Reference feature PR #28** section at the end of this file.
 
 
 ## 2026-11-29 — Daily-life Quick Reference feature PR #28
@@ -976,7 +976,7 @@ Begin by reading this entire file, then `PERSONA_RESEARCH_SPEC.md`, `ROADMAP.md`
 
 - No local-storage key, top-level save field, save schema, stable ID, JSON backup/restore behavior or personal progress data changed.
 - No new user progress is added to public defaults or fixtures.
-- The targeted smoke assertions are added. Feature code/test head `658af112284cde7cb55885cb818e3e5459c4633a` passed **365/365** native Node smoke checks in push run `46292262405` and PR run `46292268136` (Node v22.23.5). Subsequent documentation-only commits do not change application code; verify the newest PR-head check before merge.
+- The targeted smoke assertions are added. Feature code/test head `658af112284cde7cb55885cb818e3e5459c4633a` passed **365/365** native Node smoke checks in push run `46292262405` and PR run `46292268136` (Node v22.23.5). The documentation-synced PR head `f6b811e7168cef6293aa53e9f59929349096ea1c` also passed **365/365** in PR run `46292341664` and push run `46292336922`. This next handoff update is documentation-only; verify the newest PR-head check before merge.
 - No GitHub Pages deployment is claimed for PR #28. It is not merged. No real-browser, desktop, mobile, or offline visual inspection was performed in this session.
 
 ### Next authorized work
