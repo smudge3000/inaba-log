@@ -178,3 +178,21 @@ Use feature branches and pull requests. Keep production on main. Use GitHub Page
 - [ ] Verify on a real iPhone and desktop browser; inspect all floor details against in-game chests and spawns
 - [ ] Extend exact daily calendar availability for May–June and verify Social Link day/time exceptions
 - [ ] Audit all dungeon material drops and connect quest-material needs to enemy floors
+
+
+## 2026-11-28 — Persona research specification (planning only)
+- [x] Confirm product scope: Persona 4 Golden only; all 205 Personas in the long-term catalogue
+- [x] Confirm progression context: guide begins May 23; initial Persona recommendation range is base levels 22–30
+- [x] Confirm Normal difficulty, level 27, Kanji not yet rescued, usual party Yu / Yosuke / Chie / Yukiko
+- [x] Confirm normal two-Persona and fixed special fusion; Triangle Spread deferred
+- [x] Confirm searchable index plus detailed profiles; all valid recipes shown, practical/accessibly obtainable recipes highlighted
+- [x] Define Persona, skill, inheritance, fusion, availability, spoiler, recommendation and provenance requirements
+- [x] Add PERSONA_RESEARCH_SPEC.md with data model, source standards, phases and acceptance criteria
+- [ ] Verify and populate the canonical 205-Persona index
+- [ ] Research complete level 22–30 profiles and required lower-level fusion ingredients
+- [ ] Cross-check all normal recipes and fixed special fusion recipes
+- [ ] Build field-level availability and spoiler metadata
+- [ ] Implement the searchable index, profile pages and practical recipe filters after data review
+- [ ] Add fusion, spoiler, save-compatibility and regression tests
+
+Planning note: current app data is a small curated starter set (9 Persona index entries and limited recipe/skill coaching), not the complete compendium. No website UI, save schema or game data was changed in this planning update.
