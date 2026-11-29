@@ -436,11 +436,12 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "provisional_single_source",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The P4G Fusion Simulator independently corroborates the Ailment inheritance-type label. Exact eligible-category membership remains provisional because the simulator does not expose a category matrix and the main P4G chart omits the Ailment row."
       },
       "acquisition": {
         "sourceIds": [
@@ -550,7 +551,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; the eligible-category set is provisional from the dedicated ibunroku P4G chart. The independent P4G Fusion Simulator also labels this inheritance type Ailment, but does not publish the category matrix, so it does not resolve the remaining category uncertainty.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -1160,11 +1161,12 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "provisional_single_source",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The P4G Fusion Simulator independently corroborates the Ailment inheritance-type label. Exact eligible-category membership remains provisional because the simulator does not expose a category matrix and the main P4G chart omits the Ailment row."
       },
       "acquisition": {
         "sourceIds": [
@@ -1272,7 +1274,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; the eligible-category set is provisional from the dedicated ibunroku P4G chart. The independent P4G Fusion Simulator also labels this inheritance type Ailment, but does not publish the category matrix, so it does not resolve the remaining category uncertainty.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -15759,11 +15761,12 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "provisional_single_source",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The P4G Fusion Simulator independently corroborates the Ailment inheritance-type label. Exact eligible-category membership remains provisional because the simulator does not expose a category matrix and the main P4G chart omits the Ailment row."
       },
       "acquisition": {
         "sourceIds": [
@@ -15871,7 +15874,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; the eligible-category set is provisional from the dedicated ibunroku P4G chart. The independent P4G Fusion Simulator also labels this inheritance type Ailment, but does not publish the category matrix, so it does not resolve the remaining category uncertainty.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -19277,11 +19280,12 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "provisional_single_source",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The P4G Fusion Simulator independently corroborates the Ailment inheritance-type label. Exact eligible-category membership remains provisional because the simulator does not expose a category matrix and the main P4G chart omits the Ailment row."
       },
       "acquisition": {
         "sourceIds": [
@@ -19392,7 +19396,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; the eligible-category set is provisional from the dedicated ibunroku P4G chart. The independent P4G Fusion Simulator also labels this inheritance type Ailment, but does not publish the category matrix, so it does not resolve the remaining category uncertainty.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -20350,11 +20354,12 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "provisional_single_source",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The P4G Fusion Simulator independently corroborates the Ailment inheritance-type label. Exact eligible-category membership remains provisional because the simulator does not expose a category matrix and the main P4G chart omits the Ailment row."
       },
       "acquisition": {
         "sourceIds": [
@@ -20462,7 +20467,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; the eligible-category set is provisional from the dedicated ibunroku P4G chart. The independent P4G Fusion Simulator also labels this inheritance type Ailment, but does not publish the category matrix, so it does not resolve the remaining category uncertainty.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -20716,11 +20721,12 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "source_disagreement",
         "lastChecked": "2026-11-29",
-        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
+        "note": "The P4G Fusion Simulator independently corroborates the Support inheritance-type label but does not expose category eligibility. It therefore does not resolve the conflict between the broader Megami Tensei Wiki P4G chart and the narrower ibunroku P4G chart."
       },
       "acquisition": {
         "sourceIds": [
@@ -20835,7 +20841,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "source_disagreement",
-    "inheritanceNote": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type.",
+    "inheritanceNote": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type. The independent P4G Fusion Simulator corroborates the Support type label but does not publish category eligibility, so the category disagreement remains unresolved.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -24591,11 +24597,12 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "provisional_single_source",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The P4G Fusion Simulator independently corroborates the Ailment inheritance-type label. Exact eligible-category membership remains provisional because the simulator does not expose a category matrix and the main P4G chart omits the Ailment row."
       },
       "acquisition": {
         "sourceIds": [
@@ -24703,7 +24710,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; the eligible-category set is provisional from the dedicated ibunroku P4G chart. The independent P4G Fusion Simulator also labels this inheritance type Ailment, but does not publish the category matrix, so it does not resolve the remaining category uncertainty.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -24952,11 +24959,12 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "provisional_single_source",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The P4G Fusion Simulator independently corroborates the Ailment inheritance-type label. Exact eligible-category membership remains provisional because the simulator does not expose a category matrix and the main P4G chart omits the Ailment row."
       },
       "acquisition": {
         "sourceIds": [
@@ -25064,7 +25072,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; the eligible-category set is provisional from the dedicated ibunroku P4G chart. The independent P4G Fusion Simulator also labels this inheritance type Ailment, but does not publish the category matrix, so it does not resolve the remaining category uncertainty.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -26045,11 +26053,12 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "source_disagreement",
         "lastChecked": "2026-11-29",
-        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
+        "note": "The P4G Fusion Simulator independently corroborates the Support inheritance-type label but does not expose category eligibility. It therefore does not resolve the conflict between the broader Megami Tensei Wiki P4G chart and the narrower ibunroku P4G chart."
       },
       "acquisition": {
         "sourceIds": [
@@ -26164,7 +26173,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "source_disagreement",
-    "inheritanceNote": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type.",
+    "inheritanceNote": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type. The independent P4G Fusion Simulator corroborates the Support type label but does not publish category eligibility, so the category disagreement remains unresolved.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -26419,11 +26428,12 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "source_disagreement",
         "lastChecked": "2026-11-29",
-        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
+        "note": "The P4G Fusion Simulator independently corroborates the Support inheritance-type label but does not expose category eligibility. It therefore does not resolve the conflict between the broader Megami Tensei Wiki P4G chart and the narrower ibunroku P4G chart."
       },
       "acquisition": {
         "sourceIds": [
@@ -26556,7 +26566,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "source_disagreement",
-    "inheritanceNote": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type.",
+    "inheritanceNote": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type. The independent P4G Fusion Simulator corroborates the Support type label but does not publish category eligibility, so the category disagreement remains unresolved.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -27217,11 +27227,12 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "provisional_single_source",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The P4G Fusion Simulator independently corroborates the Ailment inheritance-type label. Exact eligible-category membership remains provisional because the simulator does not expose a category matrix and the main P4G chart omits the Ailment row."
       },
       "acquisition": {
         "sourceIds": [
@@ -27329,7 +27340,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; the eligible-category set is provisional from the dedicated ibunroku P4G chart. The independent P4G Fusion Simulator also labels this inheritance type Ailment, but does not publish the category matrix, so it does not resolve the remaining category uncertainty.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -29019,11 +29030,12 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "source_disagreement",
         "lastChecked": "2026-11-29",
-        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
+        "note": "The P4G Fusion Simulator independently corroborates the Support inheritance-type label but does not expose category eligibility. It therefore does not resolve the conflict between the broader Megami Tensei Wiki P4G chart and the narrower ibunroku P4G chart."
       },
       "acquisition": {
         "sourceIds": [
@@ -29138,7 +29150,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "source_disagreement",
-    "inheritanceNote": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type.",
+    "inheritanceNote": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type. The independent P4G Fusion Simulator corroborates the Support type label but does not publish category eligibility, so the category disagreement remains unresolved.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -29773,11 +29785,12 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "provisional_single_source",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The P4G Fusion Simulator independently corroborates the Ailment inheritance-type label. Exact eligible-category membership remains provisional because the simulator does not expose a category matrix and the main P4G chart omits the Ailment row."
       },
       "acquisition": {
         "sourceIds": [
@@ -29892,7 +29905,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; the eligible-category set is provisional from the dedicated ibunroku P4G chart. The independent P4G Fusion Simulator also labels this inheritance type Ailment, but does not publish the category matrix, so it does not resolve the remaining category uncertainty.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
