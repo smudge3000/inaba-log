@@ -4,35 +4,32 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 
 ## Current priorities and next research sequence (2026-11-29)
 
-This section is the authoritative forward-looking priority order. Older roadmap sections below record historical plans and may describe an earlier sequence.
+This is the authoritative forward-looking priority order. Older roadmap sections below record historical plans and may describe an earlier sequence.
 
-1. **Daily-life Quick Reference:** consolidate free actions, shopping, cooking, weather options, errands and reminders into a practical reference.
-2. **Persona indexing, base levels 1–40 inclusive:** the full 90-profile dataset, 183-skill catalog, 6,160 normal fusion recipes, two fixed special recipes and 205-entry ingredient index are integrated in draft PR #28. Finalize the source/disagreement audit and pass the full spoiler/regression suite before marking the milestone complete and merging.
-3. **Fishing and bug-catching tracker:** begin only after the full 1–40 Persona milestone is completed and validated.
-4. **Gardening and harvest planner.**
-5. **Shopping and item guide:** stock, exchanges, item uses, buy/keep/sell guidance and quest/material cross-links.
-6. **Search improvements and connected trackers:** expand search across indexed daily-life and reference data; connect quest, inventory, book, fish and bug progress where safe and useful.
-7. **Remaining Persona compendium:** extend beyond base level 40 toward the long-term 205-Persona target, with the same provenance and spoiler standards.
-8. **Optional activities and collections:** scooter trips, movies, dolls, collectibles, books and other optional systems.
+1. **Merge and publish combined PR #28:** Daily-life Quick Reference plus Persona base-level 1–40 research. The PR has user authorization to merge after completion; GitHub Actions smoke tests pass 386/386. Verify GitHub Pages deployment after merge.
+2. **Fishing and bug-catching tracker:** now unblocked by completion of the Persona 1–40 data milestone; begin after PR #28 is published.
+3. **Gardening and harvest planner.**
+4. **Shopping and item guide:** stock, exchanges, item uses, buy/keep/sell guidance and quest/material cross-links.
+5. **Search improvements and connected trackers:** expand search across indexed daily-life and reference data; connect quest, inventory, book, fish and bug progress where safe and useful.
+6. **Remaining Persona compendium:** extend beyond base level 40 toward the long-term 205-Persona target, with the same provenance and spoiler standards.
+7. **Optional activities and collections:** scooter trips, movies, dolls, collectibles, books and other optional systems.
+8. **December–January datebook expansion:** do not begin without separate user authorization.
 
 ### Persona 1–40 acceptance gate
 
-Do not mark Persona 1–40 complete based on a name/level list alone. Completion requires every in-range Persona profile, all five stats and seven affinities, initial and complete natural skill progression, inheritance rules, acquisition/availability and spoiler metadata, field-level sources/confidence, and every valid normal/special recipe producing an in-range result. Include ingredient records outside the range when required by recipes, while clearly distinguishing those from fully indexed in-range profiles. Preserve unknowns and source conflicts rather than guessing. Triangle Spread remains deferred. Do not start fishing/bug-catching work before this gate is met.
+<badge color="success">Complete on feature branch</badge>
+
+The 1–40 milestone includes 90 full profiles, 598 natural skill progression rows, 183 skill definitions, all five stats and seven affinities, inheritance types/categories, acquisition and Shuffle Time availability, protagonist fusion-level gates, spoiler metadata and field-level provenance. The full normal two-Persona matrix contains 6,160 recipes across 88 normal-fusion results, plus two fixed special recipes and a 205-entry ingredient index. Triangle Spread remains deferred. Nine provisional inheritance records, four profile-level source disagreements, one skill-name terminology disagreement and one fusion recipe-count disagreement are documented rather than guessed.
 
 ### Current project state
 
-- Combined draft PR #28 on feat/daily-life-quick-reference contains the Daily-life Quick Reference and the complete Persona 1–40 data foundation. It is draft and unmerged; main remains v0.7.7.
-- Working branch app version v0.7.9; service-worker cache inaba-web-v079-persona-1-40-complete-1. GitHub Pages only.
-- Persona research data coverage: 90 profiles, 183 skills, 598 natural learnset rows, 6,160 normal recipes, two fixed special recipes, 205 ingredient records. Source disagreements and provisional inheritance cases are explicitly recorded.
-- Final merge gate: current GitHub Actions smoke suite must pass, spoiler masking must be verified across all Persona/fusion surfaces, and all offline data assets must be present in the service-worker cache. Fishing/bug-catching remains blocked until then.
-
-### Current project state
-
-- Detailed datebook: May 23–November 30, 2011 (192 dates). October/November source-reviewed, not in-game-confirmed.
-- Current app baseline on `main`: v0.7.7. PR #26 was merged as `8c3b630f7f7178dcace2d175a479175b1dd47f46`; GitHub Pages deployment run 46290962813 completed successfully. Live visual inspection was not performed in this session.
-- Daily-life Quick Reference implementation is proposed in open PR #28 on `feat/daily-life-quick-reference`. The feature branch is v0.7.8 with cache `inaba-web-v078-daily-life-quick-reference-1`; `main` and the live site remain v0.7.7 until an explicitly authorized merge and successful Pages deployment.
-- Combined draft PR #28 on feat/daily-life-quick-reference contains the Daily-life Quick Reference plus a first structured 90-record base-level 1–40 dataset (stats, affinities, natural skill learn levels and inheritance type), profile display and integrity tests. It is not complete: skill definitions, inheritance restrictions, acquisition/story gates, full provenance cross-checks and the normal/special fusion matrix remain under research. PR #28 is draft and unmerged.
+- Combined PR #28 on `feat/daily-life-quick-reference` contains the Daily-life Quick Reference and Persona 1–40 milestone. It is open and ready to mark for review/merge; `main` remains v0.7.7 until merge.
+- Working branch app version v0.7.9; service-worker cache `inaba-web-v079-persona-1-40-complete-1`. GitHub Pages only; no Netlify.
+- GitHub Actions smoke suite: **386/386 passed** on PR head `aa128492072749206cebcc8186aefb59b3e56bcf` (runs 46296943911 and 46296946496).
+- Spoiler safeguards cover all 90 full profiles and all 205 ingredient identities. Count-only future reveal does not bypass encounter confirmation. Out-of-range ingredient entries are summary-only.
+- No save key, local save schema, stable IDs, JSON backup format or personal progress was changed.
 - The latest explicitly confirmed playthrough checkpoint remains May 23, 2011. Never infer later progress or ask the user to inspect future calendar details.
+- No real-browser visual inspection was performed during this update; the passing suite is an automated mocked-DOM regression suite. After merge, verify the GitHub Pages workflow/deployment before saying the live site is updated.
 
 
 ## v0.4 — Daily companion (first increment)
