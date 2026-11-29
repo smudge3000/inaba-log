@@ -111,6 +111,14 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - [x] 125 simulated regression checks passed
 - [ ] Verify on real devices; no new game facts added and earlier dataset accuracy still requires review
 
+## v0.6.0 — Spoiler zones and book collection
+- [x] Mask calendar details more than seven in-game days ahead; explicit reveal and reset on month navigation
+- [x] Warn before far-ahead tracked-date changes, external guides, boss mechanics and future answer/level browsing
+- [x] 32-book catalog, prices, chapters, acquisition conditions, home shopping/reading radar
+- [x] 137 simulated regression checks passed; unchanged save key
+- [ ] Real-device validation; audit remaining spoiler paths, source disagreements and other content gaps
+- [ ] Full Persona compendium, skill cards, equipment and material drops remain pending
+
 ## Next — Complete daily calendar
 - [ ] Every date: free/restricted time, invitations, activities, availability, weather where known, fridge, shopping, fusion forecast and deadlines
 - [ ] Cross-link relevant answers, quest radar, books and special opportunities
