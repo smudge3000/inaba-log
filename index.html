@@ -333,7 +333,7 @@ function quickReferencePage(){
   bookRadar()+
   card('Other shopping', '<p>Book titles and prices are indexed in Books &amp; jobs. Complete store stock, TV-shopping offers, vending-machine rotations and every item price are not yet fully indexed.</p><div class="bar"><button data-go="Books & jobs">Books &amp; jobs →</button><button data-go="Inventory">Tracked inventory →</button><button data-go="Quests">Quest materials →</button></div>')+
   card('Errands by area',tbl(['Area','Useful checks'],errands.map(r=>r.map(esc)))+'<p class="small">This is a location index, not a guarantee that every activity is unlocked or available today.</p><button data-go="Locations">Open location directory →</button>')+
-  card('Upcoming reminders',reminders.length?tbl(['Date','Type','Reminder','Days'],reminders.map(r=>[r[0],r[1],r[2],r[4]])):'<p>No indexed reminders in the next 14 days.')+'<p class="small">Details more than seven in-game days ahead remain hidden. Check Missables for the spoiler-safe reminder list.</p><button data-go="Missables">Open missable radar →</button>')+
+  card('Upcoming reminders',reminders.length?tbl(['Date','Type','Reminder','Days'],reminders.map(r=>[r[0],r[1],r[2],r[4]])):'<p>No indexed reminders in the next 14 days.'+'<p class="small">Details more than seven in-game days ahead remain hidden. Check Missables for the spoiler-safe reminder list.</p><button data-go="Missables">Open missable radar →</button>')+
   '</div>';
 }
 const fusionRecipes={
