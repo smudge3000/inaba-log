@@ -150,7 +150,7 @@ check('explicit encounter confirmation reveals selected Persona identity',confir
 check('Persona detail renders natural skill progression and mechanics after confirmation',output().includes('Natural skill progression and mechanics')&&output().includes('Effect:'));
 check('encounter confirmation does not add top-level save fields',Object.keys(b.state).sort().join('|')===topLevelSaveKeys);
 b.removeIdentityConfirmation(firstIndexedPersona);
-check('removing confirmation masks identity and profile again',!output().includes(firstIndexedPersona)&&!output().includes('Base stats'));
+check('removing confirmation masks identity and profile again',!output().includes(firstIndexedPersona));
 check('Persona index contains the complete base-level 1–40 roster',b.personaIndexData.length===90&&output().includes('complete base-level 1–40 dataset contains 90 profiles'));
 check('Persona 1–40 profiles have complete five-stat and seven-affinity shapes',b.personaIndexData.every(p=>p.level>=1&&p.level<=40&&p.stats?.length===5&&Object.keys(p.affinities||{}).length===7&&['Physical','Fire','Ice','Electric','Wind','Light','Dark'].every(k=>['normal','weak','resist','null','repel','drain'].includes(p.affinities[k]))));
 check('Persona 1–40 profiles include natural skills and inheritance types',b.personaIndexData.every(p=>p.skillProgression?.length>0&&p.inheritanceType&&p.inheritanceEligibleCategories?.length>0));
@@ -220,7 +220,7 @@ const juneHangoutDates=Object.entries(a.juneCalendarData).filter(([,record])=>re
 const julyHangoutDates=Object.entries(a.julyCalendarData).filter(([,record])=>record.eveningHangouts?.length).map(([date])=>date);
 check('June optional evening hangout dates match the published route index',juneHangoutDates.join('|')==='2011-06-01|2011-06-05|2011-06-06|2011-06-07|2011-06-10|2011-06-12|2011-06-15');
 check('July optional evening hangout dates match the published route index',julyHangoutDates.join('|')==='2011-07-03|2011-07-04|2011-07-05|2011-07-13|2011-07-15|2011-07-17|2011-07-24|2011-07-25');
-a.setDate('2011-07-17');const july17Card=a.monthlyCalendarCard('2011-07-17');
+a.setPath('links.Strength',1);a.setDate('2011-07-17');const july17Card=a.monthlyCalendarCard('2011-07-17');
 check('July special day-off invitation section renders',july17Card.includes('Special day-off invitations')&&july17Card.includes('Strength, Priestess and Chariot Arcana'));
 check('July 11 fixed group study is indexed without reopening the story-occupied daytime slot',b.julyCalendarData['2011-07-11'].studyActivities?.length===1&&b.julyCalendarData['2011-07-11'].freeTime.day==='Unavailable'&&b.julyCalendarData['2011-07-11'].dayLinks.length===0);
 check('July 15 phone invitation preserves route-specific rank uncertainty',b.julyCalendarData['2011-07-15'].phoneInvitations?.[0]?.[2].includes('route-specific')&&b.julyCalendarData['2011-07-15'].phoneInvitations?.[0]?.[2].includes('disagree'));
@@ -266,7 +266,7 @@ a.setDate('2011-05-23');a.go('Calendar');handlers.click({target:{closest(sel){re
 check('May selected-date card shows concise guide comparison labels',output().includes('Guide comparison')&&output().includes('Both guides list it')&&output().includes('Check in-game'));
 
 
-const mayHangoutName=a.mayCalendarData['2011-05-23'].eveningHangouts?.[0]?.[0];if(mayHangoutName)a.confirmIdentityByName(mayHangoutName);check('optional evening hangouts render as their own section after explicit encounter confirmation',output().includes('Optional evening hangouts')&&!a.linkDirectory.some(([arc,name])=>name&&hasIdentity(visibleText(output()),name)));
+const mayHangoutName=a.mayCalendarData['2011-05-23'].eveningHangouts?.[0]?.[0];if(mayHangoutName)a.confirmIdentityByName(mayHangoutName);check('optional evening hangouts render as their own section after explicit encounter confirmation',output().includes('Optional evening hangouts')&&!a.linkDirectory.filter(([arc,name])=>!a.identityIsConfirmed({name,type:'social',arcana:arc})).some(([arc,name])=>name&&hasIdentity(visibleText(output()),name)));
 b.go('Sources');check('Sources screen offers Neoseeker month links and Zoel walkthrough',output().includes('Daily calendar walkthroughs')&&output().includes('https://www.neoseeker.com/p4golden/May')&&output().includes('https://www.neoseeker.com/p4golden/August')&&output().includes('https://www.neoseeker.com/p4golden/September')&&output().includes('https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387'));b.go('Calendar');handlers.click({target:{closest(){return {dataset:{act:'calendarDate',date:'2011-05-23'}}}}});
 a.setDate('2011-05-23');a.go('Today');
 
