@@ -429,7 +429,17 @@ The daybook stores the Golden calendar's three-period weather as supporting evid
 - **Key-date cross-check:** https://persona4revival.evergamer.com/persona-4-calendar
 - **Missables caveat source:** https://arcanafuse.com/p4-golden/guides/missables/
 
-### October findings
+### Persona acquisition and inheritance reconciliation (PR #31 / #32 / #33)
+
+The 1–40 acquisition matrix keeps source claims separate rather than treating an absent dungeon row as proof of fusion-only availability.
+
+- The current candidate has 74 source-listed GameFAQs dungeon pools plus Phoenix's disputed candidate pools, for 75 profiles with at least one listed candidate. Phoenix's GameFAQs Steamy Bathhouse / Marukyu Striptease locations conflict with the Megami Tensei Wiki aggregate's Fusion-only classification.
+- Thirteen no-pool profiles remain route-disputed: Black Frost, Queen Mab, Undine, Fortuna, Taotie, Ame-no-Uzume, Narcissus, Sati, Raja Naga, Gurr, Take-Minakata, Pale Rider and Loa. Megami Tensei Wiki P4G aggregate/profile references report fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon for these records. Do not invent one.
+- Izanagi is not applicable as the starting Persona; Neko Shogun is not applicable to normal Shuffle Time classification because it is fixed-special-fusion-only. The 88 normal-fusion-eligible results and two fixed-special results are a separate classification.
+- Legion and Shiisaa have location-only conflicts: Megami Tensei Wiki adds Steamy Bathhouse to Marukyu Striptease, while GameFAQs and GameRiv list Marukyu Striptease only.
+- The nine provisional Ailment category profiles use the dedicated ibunroku chart as a provisional matrix; the four Support profiles remain disputed. The P4G Fusion Simulator corroborates inheritance-type labels only and does not publish eligible-category matrices.
+
+## October findings
 
 - October has 31 date records with three-period weather, Neoseeker day/night Arcana candidates, separate free-time status from the existing late-calendar schedule, fixed-event notes, source provenance and conditional/missable reminders.
 - October 5 is the current rescue deadline.
