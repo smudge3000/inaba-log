@@ -554,7 +554,7 @@ function personaIndexPage(){
    const target=skill.target&&skill.target!=='-'?skill.target:'Not specified / passive as applicable';
    return '<div class="fusion-recipe"><div class="row"><b>'+esc(x.skill)+'</b><span>'+learned+'</span></div><p class="small">'+esc(category)+' · '+esc(target)+' · '+esc(skill.cost?.display||'Cost not indexed')+'</p><p class="small">Effect: '+esc(skill.effect?.summary||'Effect not indexed')+'</p><p class="small">Inheritance: '+esc(inheritanceText)+'</p></div>';
   }).join('');
-  const provenanceRows=Object.entries(selected.provenance||{}).map(([field,record])=>[esc(field),esc(record.status||record.verification||'not recorded'),esc((record.sourceIds||record.sources||[]).join(', '))]);
+  const provenanceRows=Object.entries(selected.provenance||{}).map(([field,record])=>[esc(field),esc(record.status||record.verification||'not recorded'),esc(safeIdentityText((record.sourceIds||record.sources||[]).join(', '),'Source identifiers hidden until their referenced identities are confirmed.'))]);
   const specialIngredients=(selected.specialIngredients||[]).map(id=>{
    const item=personaFusionIngredientIndex?.[id];
    if(!item||!identityIsConfirmed({name:item.name,type:'persona'}))return 'Unconfirmed ingredient';
