@@ -119,6 +119,13 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - [ ] Real-device validation; audit remaining spoiler paths, source disagreements and other content gaps
 - [ ] Full Persona compendium, skill cards, equipment and material drops remain pending
 
+## v0.6.1 — Compact mobile dashboard
+- [x] Five dashboard sections: Today, Plan, Battle, Collect, Guide; compact date controls and status strip
+- [x] Prioritize current-day answers and important alerts; expand long planning details only when needed
+- [x] Velvet Room tabs: Roster, Builds, Fusion, Levels; recipe shortcuts open Fusion directly
+- [x] Preserve manual tracking, spoiler filters and local save key; 149 simulated regression checks passed
+- [ ] Real phone and desktop layout verification; future compact calendar and combat improvements
+
 ## Next — Complete daily calendar
 - [ ] Every date: free/restricted time, invitations, activities, availability, weather where known, fridge, shopping, fusion forecast and deadlines
 - [ ] Cross-link relevant answers, quest radar, books and special opportunities
