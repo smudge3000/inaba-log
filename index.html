@@ -697,7 +697,7 @@ function removeIdentityConfirmation(name){
 }
 function maskIdentityText(value,entry,confirmedParents=[]){
  let out=String(value),at=0;
- while((at=out.indexOf(entry.name,at))>=0){
+ while((at=out.toLowerCase().indexOf(entry.name.toLowerCase(),at))>=0){
   const before=at?out[at-1]:'',after=out[at+entry.name.length]||'';
   const insideConfirmedParent=confirmedParents.some(parent=>{const start=out.lastIndexOf(parent.name,at);return start>=0&&at>=start&&at+entry.name.length<=start+parent.name.length&&parent.name.toLowerCase().includes(entry.name.toLowerCase())});
   if(insideConfirmedParent){at+=entry.name.length;continue}
