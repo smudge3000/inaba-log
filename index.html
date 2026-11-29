@@ -425,7 +425,8 @@ function personaIndexPage(){
  const visible=all.filter(confirmed);
  const hiddenCount=all.length-visible.length;
  const filtered=visible.filter(p=>(personaIndexQuery===''||[p.name,p.canonicalName,p.arcana,p.location,...(p.aliases||[]),...(p.skillProgression||[]).map(x=>x.skill),...Object.entries(p.aff||{}).map(([k,v])=>k+' '+v)].join(' ').toLowerCase().includes(personaIndexQuery.toLowerCase()))&&(personaIndexArcana==='All'||p.arcana===personaIndexArcana)&&(personaIndexLevel==='All'||String(p.level)===personaIndexLevel)).sort((a,b)=>a.level-b.level||String(a.canonicalName||a.name).localeCompare(String(b.canonicalName||b.name)));
- const selected=all.find(p=>p.id===personaIndexSelected);
+ const requested=all.find(p=>p.id===personaIndexSelected);
+ const selected=(requested&&confirmed(requested))?requested:(visible[0]||requested);
  const selectedConfirmed=!!(selected&&confirmed(selected));
  const skillById=Object.fromEntries((personaSkillCatalog||[]).map(x=>[x.id,x]));
  const affNames=['Physical','Fire','Ice','Electric','Wind','Light','Dark'];
