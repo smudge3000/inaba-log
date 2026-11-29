@@ -99,9 +99,12 @@ function dailyScheduleCard(d){
  return card('Daily availability · '+dateLabel(d),'<p><b>Weather:</b> '+esc(weatherFor(d).join(' · '))+'</p>'+slots+'<p><b>Encounter-confirmed Social Links:</b> '+(candidates.length?candidates.map(([l,s])=>esc(l[1])+' ('+esc(s)+')').join(' · '):'None to display yet')+'</p><p class="small">Guide-sourced candidates stay hidden until you confirm meeting the corresponding person. A calendar date alone never confirms an encounter.</p>');
 }
 function socialDirectoryPage(){
- const rows=linkDirectory.filter(([arc,n])=>identityIsConfirmed({name:n,type:'social',arcana:arc}));
- if(!rows.length)return heading('Daily life','Social Links','Only explicitly confirmed encounters are displayed.')+dailyScheduleCard(state.date)+card('Encounter-confirmed Social Links','<p>No Social Link records are shown yet. A character appears here after you record an in-game rank or explicitly confirm meeting them in My Save. Calendar dates, routes and guide availability never count as confirmation.</p>');
- return heading('Daily life','Social Links','Encounter-confirmed directory · future schedule details remain subject to the seven-day boundary.')+dailyScheduleCard(state.date)+card('Social Link directory',rows.map(l=>{
+ const knownNames=new Set(['Yosuke','Chie','Yukiko','Nanako','Dojima','Marie','Adachi','Margaret','Kanji','Eri'].map(n=>n.toLowerCase()));
+ const rows=linkDirectory.filter(([arc,n])=>identityIsConfirmed({name:n,type:'social',arcana:arc})||knownNames.has(String(n).toLowerCase()));
+ const confirmedRows=rows.filter(([arc,n])=>identityIsConfirmed({name:n,type:'social',arcana:arc}));
+ const knownOnlyRows=rows.filter(([arc,n])=>!identityIsConfirmed({name:n,type:'social',arcana:arc}));
+ const nameOnly=([arc,n])=>'<div class="fusion-recipe"><div class="row"><b><span data-visible-identity-name="true">'+esc(n)+'</span></b><span class="pill">'+esc(arc)+'</span></div><p class="small">Name visible · encounter details locked</p><p class="small">Schedules, rank choices, locations and character-specific requirements appear after you confirm meeting this person.</p></div>';
+ const confirmedCards=confirmedRows.map(l=>{
   const [arc,n,start,time,daysList,rain,loc,req,stat,min]=l;
   const rank=Number(state.links[arc]||0),futureHidden=spoilerFar(start);
   const status=futureHidden?'Future availability hidden until within seven days.':linkStatus(l,state.date);
@@ -116,7 +119,12 @@ function socialDirectoryPage(){
   const statText=!futureHidden&&stat?esc(stat)+' '+esc(min):'';
   const matched=state.roster.filter(p=>p.arcana===arc).map(p=>esc(p.name)+' · Lv '+esc(p.level)).join(', ');
   return '<div class="fusion-recipe"><div class="row"><b>'+esc(n)+'</b><span class="pill">'+esc(arc)+'</span></div><p class="small">'+esc(timeText)+' · Starts '+esc(startText)+' · '+esc(scheduleText)+'</p><p>'+esc(locationText)+' · '+esc(status)+(rainText?' · '+esc(rainText):'')+'</p>'+(statText?'<p class="small">Stat gate: '+statText+'</p>':'')+'<p class="small">'+esc(routeText)+'</p><label class="small">Rank '+select('links.'+arc,Array.from({length:11},(_,i)=>i),rank)+'</label>'+(matched?'<p class="small">Matching Personas in your roster: '+matched+'</p>':'')+rankChoiceCard(arc,rank)+'</div>';
- }).join(''),'full')+card('Weekly schedule estimates','<p class="small">The directory shows usual weekly availability only for encounter-confirmed links. These estimates are separate from the date-specific daily guide candidates above and are not guaranteed appearances or rank-ups.</p>')+'<p class="small">A listed date, route, or guide candidate does not establish that you have met a character. Only a recorded Social Link rank or explicit encounter confirmation unlocks that character\'s details. The seven-day future-detail boundary is separate.</p>';
+ });
+ const directoryContent=[...knownOnlyRows.map(nameOnly),...confirmedCards];
+ return heading('Daily life','Social Links','Known names are available for navigation. Schedules and character-specific details remain encounter-gated.')+
+ dailyScheduleCard(state.date)+card('Social Link directory',directoryContent.join(''),'full')+
+ card('Weekly schedule estimates','<p class="small">Weekly schedules are shown only for encounter-confirmed links. They are separate from date-specific guide candidates and are not guaranteed appearances or rank-ups.</p>')+
+ '<p class="small">Knowing a character’s name does not confirm meeting them. Only a recorded Social Link rank or explicit encounter confirmation unlocks schedules, rank choices, locations and associated details. The seven-day future-detail boundary remains separate.</p>';
 }
 
 
