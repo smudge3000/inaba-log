@@ -262,7 +262,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "Available as the starting Persona and also eligible for normal fusion. No Shuffle Time route is listed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. This Persona is available as the starting Persona and is also eligible for normal fusion.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -610,7 +610,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -952,7 +952,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -1312,7 +1312,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -1653,7 +1653,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -2026,7 +2026,7 @@ const personaIndexData = [
     "unlockConditions": [
       "Requires Star/Pentagon Spread (five-Persona special fusion) to be available. Guides disagree on whether the earliest unlock is July 10 or July 20; see SOURCES.md."
     ],
-    "storyGateNote": "Requires Star/Pentagon Spread (five-Persona special fusion) to be available. Guides disagree on whether the earliest unlock is July 10 or July 20; see SOURCES.md. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The required special-fusion method and its disputed earliest availability date are listed below.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -2330,7 +2330,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -2651,7 +2651,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -2984,7 +2984,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -3316,7 +3316,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -3632,7 +3632,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -3965,7 +3965,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -4291,7 +4291,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -4623,7 +4623,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -4956,7 +4956,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -5289,7 +5289,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -5611,7 +5611,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -5932,7 +5932,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -6266,7 +6266,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -6584,7 +6584,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -6902,7 +6902,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -7231,7 +7231,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -7575,7 +7575,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -7908,7 +7908,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -8254,7 +8254,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -8587,7 +8587,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -8916,7 +8916,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -9255,7 +9255,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -9585,7 +9585,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -9913,7 +9913,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "P4G Persona references list fusion as the acquisition route; no Shuffle Time pool is listed. Normal two-Persona fusion is available subject to ingredient access and the protagonist-level gate. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. P4G Persona references list normal fusion as the acquisition route; no Shuffle Time pool is listed.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -10224,7 +10224,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "P4G Persona references list fusion as the acquisition route; no Shuffle Time pool is listed. Normal two-Persona fusion is available subject to ingredient access and the protagonist-level gate. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. P4G Persona references list normal fusion as the acquisition route; no Shuffle Time pool is listed.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -10533,7 +10533,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -10862,7 +10862,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -11187,7 +11187,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -11500,7 +11500,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -11813,7 +11813,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -12129,7 +12129,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -12460,7 +12460,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -12788,7 +12788,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -13133,7 +13133,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -13465,7 +13465,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -13793,7 +13793,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Elemental offense",
@@ -14115,7 +14115,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -14434,7 +14434,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Physical offense",
@@ -14801,7 +14801,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -15126,7 +15126,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -15283,7 +15283,9 @@ const personaIndexData = [
           "megatenwiki-p4g-persona-list",
           "gameriv-p4g-persona-list",
           "megatenwiki-p4g-jester-arcana",
-          "privespa-p4g-fusion-guide"
+          "privespa-p4g-fusion-guide",
+          "mtwildwood-p4g-fusion-calculator",
+          "megatenwiki-p4g-aeon-arcana"
         ],
         "status": "source_reviewed_same_arcana_fusion",
         "lastChecked": "2026-11-29"
@@ -15439,10 +15441,10 @@ const personaIndexData = [
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [
-      "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed."
+      "The first Persona of this Arcana is normally obtained through Triangle Spread; same-Arcana two-Persona recipes are also indexed and can be used once a Persona of that Arcana is available. Triangle Spread is outside this dataset, so the first-acquisition route is not covered here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Same-Arcana two-Persona recipes are indexed; first acquisition may require Triangle Spread, which is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -15465,7 +15467,9 @@ const personaIndexData = [
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
       "megatenwiki-p4g-jester-arcana",
-      "privespa-p4g-fusion-guide"
+      "privespa-p4g-fusion-guide",
+      "mtwildwood-p4g-fusion-calculator",
+      "megatenwiki-p4g-aeon-arcana"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -15477,11 +15481,11 @@ const personaIndexData = [
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 35,
       "status": "source_reviewed_same_arcana_fusion",
-      "notes": "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The first-acquisition route for this same-Arcana-only result may require Triangle Spread; same-Arcana two-Persona recipes are indexed, but Triangle Spread is not. See SOURCES.md for the P4G-specific route references."
     },
     "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
-    "unlockConditionStatus": "none_identified",
-    "storyPrerequisiteStatus": "triangle_spread_deferred_for_first_acquisition"
+    "unlockConditionStatus": "triangle_spread_not_indexed",
+    "storyPrerequisiteStatus": "triangle_spread_or_existing_same_arcana_ingredient"
   },
   {
     "id": "sandman",
@@ -15757,7 +15761,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -16078,7 +16082,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -16399,7 +16403,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -16727,7 +16731,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -17060,7 +17064,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -17390,7 +17394,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -17715,7 +17719,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -18061,7 +18065,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -18403,7 +18407,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -18723,7 +18727,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -19086,7 +19090,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -19441,7 +19445,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -19777,7 +19781,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -20109,7 +20113,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -20413,7 +20417,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -20733,7 +20737,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -21065,7 +21069,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -21396,7 +21400,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -21723,7 +21727,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -22052,7 +22056,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -22369,7 +22373,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -22689,7 +22693,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -23046,7 +23050,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -23403,7 +23407,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -23744,7 +23748,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -23907,7 +23911,9 @@ const personaIndexData = [
           "megatenwiki-p4g-persona-list",
           "gameriv-p4g-persona-list",
           "megatenwiki-p4g-jester-arcana",
-          "privespa-p4g-fusion-guide"
+          "privespa-p4g-fusion-guide",
+          "mtwildwood-p4g-fusion-calculator",
+          "megatenwiki-p4g-aeon-arcana"
         ],
         "status": "source_reviewed_same_arcana_fusion",
         "lastChecked": "2026-11-29"
@@ -24074,10 +24080,10 @@ const personaIndexData = [
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [
-      "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed."
+      "The first Persona of this Arcana is normally obtained through Triangle Spread; same-Arcana two-Persona recipes are also indexed and can be used once a Persona of that Arcana is available. Triangle Spread is outside this dataset, so the first-acquisition route is not covered here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Same-Arcana two-Persona recipes are indexed; first acquisition may require Triangle Spread, which is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -24100,7 +24106,9 @@ const personaIndexData = [
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
       "megatenwiki-p4g-jester-arcana",
-      "privespa-p4g-fusion-guide"
+      "privespa-p4g-fusion-guide",
+      "mtwildwood-p4g-fusion-calculator",
+      "megatenwiki-p4g-aeon-arcana"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -24112,11 +24120,11 @@ const personaIndexData = [
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 35,
       "status": "source_reviewed_same_arcana_fusion",
-      "notes": "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The first-acquisition route for this same-Arcana-only result may require Triangle Spread; same-Arcana two-Persona recipes are indexed, but Triangle Spread is not. See SOURCES.md for the P4G-specific route references."
     },
     "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
-    "unlockConditionStatus": "none_identified",
-    "storyPrerequisiteStatus": "triangle_spread_deferred_for_first_acquisition"
+    "unlockConditionStatus": "triangle_spread_not_indexed",
+    "storyPrerequisiteStatus": "triangle_spread_or_existing_same_arcana_ingredient"
   },
   {
     "id": "kaiwan",
@@ -24422,7 +24430,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -24804,7 +24812,7 @@ const personaIndexData = [
     "unlockConditions": [
       "Requires Cross Spread (four-Persona special fusion) to be available. Guides disagree on whether the earliest unlock is July 10 or July 20; see SOURCES.md."
     ],
-    "storyGateNote": "Requires Cross Spread (four-Persona special fusion) to be available. Guides disagree on whether the earliest unlock is July 10 or July 20; see SOURCES.md. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The required special-fusion method and its disputed earliest availability date are listed below.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -25148,7 +25156,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -25515,7 +25523,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -25849,7 +25857,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -26189,7 +26197,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -26520,7 +26528,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Fast utility",
@@ -26859,7 +26867,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -27206,7 +27214,7 @@ const personaIndexData = [
       "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -27377,7 +27385,9 @@ const personaIndexData = [
           "megatenwiki-p4g-persona-list",
           "gameriv-p4g-persona-list",
           "megatenwiki-p4g-aeon-arcana",
-          "privespa-p4g-fusion-guide"
+          "privespa-p4g-fusion-guide",
+          "mtwildwood-p4g-fusion-calculator",
+          "megatenwiki-p4g-jester-arcana"
         ],
         "status": "source_reviewed_same_arcana_fusion",
         "lastChecked": "2026-11-29"
@@ -27545,10 +27555,10 @@ const personaIndexData = [
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [
-      "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed."
+      "The first Persona of this Arcana is normally obtained through Triangle Spread; same-Arcana two-Persona recipes are also indexed and can be used once a Persona of that Arcana is available. Triangle Spread is outside this dataset, so the first-acquisition route is not covered here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Same-Arcana two-Persona recipes are indexed; first acquisition may require Triangle Spread, which is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -27571,7 +27581,9 @@ const personaIndexData = [
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
       "megatenwiki-p4g-aeon-arcana",
-      "privespa-p4g-fusion-guide"
+      "privespa-p4g-fusion-guide",
+      "mtwildwood-p4g-fusion-calculator",
+      "megatenwiki-p4g-jester-arcana"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -27589,11 +27601,11 @@ const personaIndexData = [
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 18,
       "status": "source_reviewed_same_arcana_fusion",
-      "notes": "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The first-acquisition route for this same-Arcana-only result may require Triangle Spread; same-Arcana two-Persona recipes are indexed, but Triangle Spread is not. See SOURCES.md for the P4G-specific route references."
     },
     "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
-    "unlockConditionStatus": "none_identified",
-    "storyPrerequisiteStatus": "triangle_spread_deferred_for_first_acquisition"
+    "unlockConditionStatus": "triangle_spread_not_indexed",
+    "storyPrerequisiteStatus": "triangle_spread_or_existing_same_arcana_ingredient"
   },
   {
     "id": "narcissus",
@@ -27717,7 +27729,9 @@ const personaIndexData = [
           "megatenwiki-p4g-persona-list",
           "gameriv-p4g-persona-list",
           "megatenwiki-p4g-aeon-arcana",
-          "privespa-p4g-fusion-guide"
+          "privespa-p4g-fusion-guide",
+          "mtwildwood-p4g-fusion-calculator",
+          "megatenwiki-p4g-jester-arcana"
         ],
         "status": "source_reviewed_same_arcana_fusion",
         "lastChecked": "2026-11-29"
@@ -27909,10 +27923,10 @@ const personaIndexData = [
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [
-      "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed."
+      "The first Persona of this Arcana is normally obtained through Triangle Spread; same-Arcana two-Persona recipes are also indexed and can be used once a Persona of that Arcana is available. Triangle Spread is outside this dataset, so the first-acquisition route is not covered here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Same-Arcana two-Persona recipes are indexed; first acquisition may require Triangle Spread, which is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -27937,7 +27951,9 @@ const personaIndexData = [
       "megatenwiki-p4g-aeon-arcana",
       "privespa-p4g-fusion-guide",
       "privespa-p4g-inheritance",
-      "atwiki-p4g-inheritance"
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-fusion-calculator",
+      "megatenwiki-p4g-jester-arcana"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -27955,11 +27971,11 @@ const personaIndexData = [
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 24,
       "status": "source_reviewed_same_arcana_fusion",
-      "notes": "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The first-acquisition route for this same-Arcana-only result may require Triangle Spread; same-Arcana two-Persona recipes are indexed, but Triangle Spread is not. See SOURCES.md for the P4G-specific route references."
     },
     "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
-    "unlockConditionStatus": "none_identified",
-    "storyPrerequisiteStatus": "triangle_spread_deferred_for_first_acquisition"
+    "unlockConditionStatus": "triangle_spread_not_indexed",
+    "storyPrerequisiteStatus": "triangle_spread_or_existing_same_arcana_ingredient"
   },
   {
     "id": "sati",
@@ -28076,7 +28092,9 @@ const personaIndexData = [
           "megatenwiki-p4g-persona-list",
           "gameriv-p4g-persona-list",
           "megatenwiki-p4g-aeon-arcana",
-          "privespa-p4g-fusion-guide"
+          "privespa-p4g-fusion-guide",
+          "mtwildwood-p4g-fusion-calculator",
+          "megatenwiki-p4g-jester-arcana"
         ],
         "status": "source_reviewed_same_arcana_fusion",
         "lastChecked": "2026-11-29"
@@ -28236,10 +28254,10 @@ const personaIndexData = [
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [
-      "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed."
+      "The first Persona of this Arcana is normally obtained through Triangle Spread; same-Arcana two-Persona recipes are also indexed and can be used once a Persona of that Arcana is available. Triangle Spread is outside this dataset, so the first-acquisition route is not covered here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Same-Arcana two-Persona recipes are indexed; first acquisition may require Triangle Spread, which is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -28262,7 +28280,9 @@ const personaIndexData = [
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
       "megatenwiki-p4g-aeon-arcana",
-      "privespa-p4g-fusion-guide"
+      "privespa-p4g-fusion-guide",
+      "mtwildwood-p4g-fusion-calculator",
+      "megatenwiki-p4g-jester-arcana"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -28274,11 +28294,11 @@ const personaIndexData = [
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 31,
       "status": "source_reviewed_same_arcana_fusion",
-      "notes": "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The first-acquisition route for this same-Arcana-only result may require Triangle Spread; same-Arcana two-Persona recipes are indexed, but Triangle Spread is not. See SOURCES.md for the P4G-specific route references."
     },
     "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
-    "unlockConditionStatus": "none_identified",
-    "storyPrerequisiteStatus": "triangle_spread_deferred_for_first_acquisition"
+    "unlockConditionStatus": "triangle_spread_not_indexed",
+    "storyPrerequisiteStatus": "triangle_spread_or_existing_same_arcana_ingredient"
   },
   {
     "id": "raja-naga",
@@ -28400,7 +28420,9 @@ const personaIndexData = [
           "megatenwiki-p4g-persona-list",
           "gameriv-p4g-persona-list",
           "megatenwiki-p4g-aeon-arcana",
-          "privespa-p4g-fusion-guide"
+          "privespa-p4g-fusion-guide",
+          "mtwildwood-p4g-fusion-calculator",
+          "megatenwiki-p4g-jester-arcana"
         ],
         "status": "source_reviewed_same_arcana_fusion",
         "lastChecked": "2026-11-29"
@@ -28563,10 +28585,10 @@ const personaIndexData = [
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [
-      "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed."
+      "The first Persona of this Arcana is normally obtained through Triangle Spread; same-Arcana two-Persona recipes are also indexed and can be used once a Persona of that Arcana is available. Triangle Spread is outside this dataset, so the first-acquisition route is not covered here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Same-Arcana two-Persona recipes are indexed; first acquisition may require Triangle Spread, which is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -28589,7 +28611,9 @@ const personaIndexData = [
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
       "megatenwiki-p4g-aeon-arcana",
-      "privespa-p4g-fusion-guide"
+      "privespa-p4g-fusion-guide",
+      "mtwildwood-p4g-fusion-calculator",
+      "megatenwiki-p4g-jester-arcana"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -28601,11 +28625,11 @@ const personaIndexData = [
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 37,
       "status": "source_reviewed_same_arcana_fusion",
-      "notes": "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The first-acquisition route for this same-Arcana-only result may require Triangle Spread; same-Arcana two-Persona recipes are indexed, but Triangle Spread is not. See SOURCES.md for the P4G-specific route references."
     },
     "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
-    "unlockConditionStatus": "none_identified",
-    "storyPrerequisiteStatus": "triangle_spread_deferred_for_first_acquisition"
+    "unlockConditionStatus": "triangle_spread_not_indexed",
+    "storyPrerequisiteStatus": "triangle_spread_or_existing_same_arcana_ingredient"
   },
   {
     "id": "gurr",
@@ -28727,7 +28751,9 @@ const personaIndexData = [
           "megatenwiki-p4g-persona-list",
           "gameriv-p4g-persona-list",
           "megatenwiki-p4g-jester-arcana",
-          "privespa-p4g-fusion-guide"
+          "privespa-p4g-fusion-guide",
+          "mtwildwood-p4g-fusion-calculator",
+          "megatenwiki-p4g-aeon-arcana"
         ],
         "status": "source_reviewed_same_arcana_fusion",
         "lastChecked": "2026-11-29"
@@ -28886,10 +28912,10 @@ const personaIndexData = [
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [
-      "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed."
+      "The first Persona of this Arcana is normally obtained through Triangle Spread; same-Arcana two-Persona recipes are also indexed and can be used once a Persona of that Arcana is available. Triangle Spread is outside this dataset, so the first-acquisition route is not covered here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Same-Arcana two-Persona recipes are indexed; first acquisition may require Triangle Spread, which is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -28912,7 +28938,9 @@ const personaIndexData = [
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
       "megatenwiki-p4g-jester-arcana",
-      "privespa-p4g-fusion-guide"
+      "privespa-p4g-fusion-guide",
+      "mtwildwood-p4g-fusion-calculator",
+      "megatenwiki-p4g-aeon-arcana"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -28924,11 +28952,11 @@ const personaIndexData = [
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 20,
       "status": "source_reviewed_same_arcana_fusion",
-      "notes": "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The first-acquisition route for this same-Arcana-only result may require Triangle Spread; same-Arcana two-Persona recipes are indexed, but Triangle Spread is not. See SOURCES.md for the P4G-specific route references."
     },
     "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
-    "unlockConditionStatus": "none_identified",
-    "storyPrerequisiteStatus": "triangle_spread_deferred_for_first_acquisition"
+    "unlockConditionStatus": "triangle_spread_not_indexed",
+    "storyPrerequisiteStatus": "triangle_spread_or_existing_same_arcana_ingredient"
   },
   {
     "id": "take-minakata",
@@ -29045,7 +29073,9 @@ const personaIndexData = [
           "megatenwiki-p4g-persona-list",
           "gameriv-p4g-persona-list",
           "megatenwiki-p4g-jester-arcana",
-          "privespa-p4g-fusion-guide"
+          "privespa-p4g-fusion-guide",
+          "mtwildwood-p4g-fusion-calculator",
+          "megatenwiki-p4g-aeon-arcana"
         ],
         "status": "source_reviewed_same_arcana_fusion",
         "lastChecked": "2026-11-29"
@@ -29201,10 +29231,10 @@ const personaIndexData = [
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [
-      "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed."
+      "The first Persona of this Arcana is normally obtained through Triangle Spread; same-Arcana two-Persona recipes are also indexed and can be used once a Persona of that Arcana is available. Triangle Spread is outside this dataset, so the first-acquisition route is not covered here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Same-Arcana two-Persona recipes are indexed; first acquisition may require Triangle Spread, which is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -29227,7 +29257,9 @@ const personaIndexData = [
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
       "megatenwiki-p4g-jester-arcana",
-      "privespa-p4g-fusion-guide"
+      "privespa-p4g-fusion-guide",
+      "mtwildwood-p4g-fusion-calculator",
+      "megatenwiki-p4g-aeon-arcana"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -29239,11 +29271,11 @@ const personaIndexData = [
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 27,
       "status": "source_reviewed_same_arcana_fusion",
-      "notes": "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The first-acquisition route for this same-Arcana-only result may require Triangle Spread; same-Arcana two-Persona recipes are indexed, but Triangle Spread is not. See SOURCES.md for the P4G-specific route references."
     },
     "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
-    "unlockConditionStatus": "none_identified",
-    "storyPrerequisiteStatus": "triangle_spread_deferred_for_first_acquisition"
+    "unlockConditionStatus": "triangle_spread_not_indexed",
+    "storyPrerequisiteStatus": "triangle_spread_or_existing_same_arcana_ingredient"
   },
   {
     "id": "pale-rider",
@@ -29360,7 +29392,9 @@ const personaIndexData = [
           "megatenwiki-p4g-persona-list",
           "gameriv-p4g-persona-list",
           "megatenwiki-p4g-jester-arcana",
-          "privespa-p4g-fusion-guide"
+          "privespa-p4g-fusion-guide",
+          "mtwildwood-p4g-fusion-calculator",
+          "megatenwiki-p4g-aeon-arcana"
         ],
         "status": "source_reviewed_same_arcana_fusion",
         "lastChecked": "2026-11-29"
@@ -29519,10 +29553,10 @@ const personaIndexData = [
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [
-      "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed."
+      "The first Persona of this Arcana is normally obtained through Triangle Spread; same-Arcana two-Persona recipes are also indexed and can be used once a Persona of that Arcana is available. Triangle Spread is outside this dataset, so the first-acquisition route is not covered here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Same-Arcana two-Persona recipes are indexed; first acquisition may require Triangle Spread, which is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Physical offense",
@@ -29545,7 +29579,9 @@ const personaIndexData = [
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
       "megatenwiki-p4g-jester-arcana",
-      "privespa-p4g-fusion-guide"
+      "privespa-p4g-fusion-guide",
+      "mtwildwood-p4g-fusion-calculator",
+      "megatenwiki-p4g-aeon-arcana"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -29557,11 +29593,11 @@ const personaIndexData = [
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 34,
       "status": "source_reviewed_same_arcana_fusion",
-      "notes": "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The first-acquisition route for this same-Arcana-only result may require Triangle Spread; same-Arcana two-Persona recipes are indexed, but Triangle Spread is not. See SOURCES.md for the P4G-specific route references."
     },
     "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
-    "unlockConditionStatus": "none_identified",
-    "storyPrerequisiteStatus": "triangle_spread_deferred_for_first_acquisition"
+    "unlockConditionStatus": "triangle_spread_not_indexed",
+    "storyPrerequisiteStatus": "triangle_spread_or_existing_same_arcana_ingredient"
   },
   {
     "id": "loa",
@@ -29683,7 +29719,9 @@ const personaIndexData = [
           "megatenwiki-p4g-persona-list",
           "gameriv-p4g-persona-list",
           "megatenwiki-p4g-jester-arcana",
-          "privespa-p4g-fusion-guide"
+          "privespa-p4g-fusion-guide",
+          "mtwildwood-p4g-fusion-calculator",
+          "megatenwiki-p4g-aeon-arcana"
         ],
         "status": "source_reviewed_same_arcana_fusion",
         "lastChecked": "2026-11-29"
@@ -29849,10 +29887,10 @@ const personaIndexData = [
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [
-      "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed."
+      "The first Persona of this Arcana is normally obtained through Triangle Spread; same-Arcana two-Persona recipes are also indexed and can be used once a Persona of that Arcana is available. Triangle Spread is outside this dataset, so the first-acquisition route is not covered here."
     ],
     "unlockConditions": [],
-    "storyGateNote": "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Same-Arcana two-Persona recipes are indexed; first acquisition may require Triangle Spread, which is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -29875,7 +29913,9 @@ const personaIndexData = [
       "gameriv-p4g-persona-list",
       "velvetcalc-p4g-compendium",
       "megatenwiki-p4g-jester-arcana",
-      "privespa-p4g-fusion-guide"
+      "privespa-p4g-fusion-guide",
+      "mtwildwood-p4g-fusion-calculator",
+      "megatenwiki-p4g-aeon-arcana"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -29887,10 +29927,10 @@ const personaIndexData = [
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 40,
       "status": "source_reviewed_same_arcana_fusion",
-      "notes": "P4G sources describe this Arcana's Personas as usually obtained through Triangle Spread, or through same-Arcana two-Persona fusion once a Persona of that Arcana is available. Triangle Spread is not indexed in this dataset; the same-Arcana two-Persona recipes are indexed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The first-acquisition route for this same-Arcana-only result may require Triangle Spread; same-Arcana two-Persona recipes are indexed, but Triangle Spread is not. See SOURCES.md for the P4G-specific route references."
     },
     "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
-    "unlockConditionStatus": "none_identified",
-    "storyPrerequisiteStatus": "triangle_spread_deferred_for_first_acquisition"
+    "unlockConditionStatus": "triangle_spread_not_indexed",
+    "storyPrerequisiteStatus": "triangle_spread_or_existing_same_arcana_ingredient"
   }
 ];
