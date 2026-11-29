@@ -327,7 +327,7 @@ Implementation note: this follow-up adds source-route examples, not guaranteed a
 - [x] Expand rendered-screen regression coverage to all primary application sections and all Persona subviews.
 - [x] Populate 30 June and 31 July date-specific daytime/nighttime Arcana candidate lists from the Neoseeker daily walkthroughs.
 - [x] Add separate July 12–17 study-activity records.
-- [x] Gate Bathhouse floor details with a dedicated optional progress value inside the existing done object; no new top-level save field, storage key, migration, or backup-format change.
+- [x] Gate Bathhouse floor details with a dedicated optional progress value inside the existing done object, defaulting to not reached on older saves; no new top-level save field, storage key, migration, or backup-format change.
 - [x] Keep enemy identities within reached Bathhouse floors masked until their existing Seen confirmation is set.
 - [x] Reconcile phone invitation triggers on June 11, July 2, and July 15 with accepted activities on June 12, July 3, and July 17; keep day-off interactions separate.
 - [x] Preserve optional outings and room-entry invitation triggers as distinct records.
