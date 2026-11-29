@@ -17,7 +17,7 @@ This is the authoritative forward-looking priority order. Older roadmap sections
 
 ### Persona 1–40 acceptance gate
 
-**Status: Core data foundation published in v0.7.9; acquisition/prerequisite and strict screen-level spoiler audit in progress on the v0.8.0 candidate branch. Not yet accepted or live.**
+**Status: Core data foundation published in v0.7.9; the v0.8.0 candidate's screen-level spoiler audit passes 456/456 automated checks. Manual mobile/browser visual QA and Persona acquisition/research reconciliation remain outstanding. The candidate is not accepted, merged or live.**
 
 The published foundation includes 90 full profiles, 598 natural skill progression rows, 183 natural skill definitions, five stats and seven affinities, inheritance metadata, acquisition methods and field-level provenance. The normal two-Persona matrix contains 6,160 recipes across 88 normal-fusion-eligible results, plus two fixed special recipes and a 205-entry ingredient index. Triangle Spread remains deferred.
 
