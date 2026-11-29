@@ -701,3 +701,27 @@ Do not begin August + September until the user explicitly accepts June/July with
 - Base remains main at 53a1a9ff499107d4a8f2fcb2c6b453632756689b.
 - New v0.7.4 code, tests, and documentation changes are being added to this PR; check the live head SHA and CI before reporting final status.
 - No merge or GitHub Pages deployment is authorized or claimed.
+
+## 2026-11-29 — Lightweight two-guide calendar research policy
+
+For date-specific day/night availability, use two primary walkthrough references and keep their evidence distinct:
+
+1. Neoseeker Persona 4 Golden day-by-day walkthrough: default route-oriented guide.
+2. Zoel / GameFAQs Persona 4 Golden walkthrough: second opinion for chronological details and alternate availability.
+
+Neither is universally authoritative. Never silently union their candidate lists or describe a source-listed NPC as guaranteed to appear. Use neutral status labels where supported: Both guides list it; Neoseeker only; Zoel only; Conditional; Guide disagreement; Check in-game. Keep all user-facing research in generic Arcana labels and neutral descriptions unless the user has explicitly confirmed the identity. Preserve the seven-day future-detail boundary independently of identity confirmation.
+
+The Megami Tensei Wiki Golden calendar is supporting evidence for weather, fixed events and its separate availability matrix. It is guidebook-derived and explicitly warns that dates and availability may be discrepant. SAMURAI GAMERS is a compact supplementary cross-check, not another mandatory reconciliation project. Investigate a discrepancy further only if it affects a deadline, missable, unlock, prerequisite or major planning decision. Otherwise document the difference and let the user decide/check in-game. In-game observation takes precedence over guide predictions.
+
+### May 23–31 source-review status
+
+- The May datebook's existing activity records and candidate lists are preserved.
+- Date-specific comparison notes are stored in mayCalendarVerification.dateNotes and rendered in the selected-date card.
+- May 24 retains the Golden-calendar-only nighttime Sun-Arcana candidate as an alternate-source possibility.
+- May 25–26 distinguish job posting/application from accepted jobs, completed shifts and evening access.
+- May 27–31 retain source differences and rank/route conditions without creating an exhaustive schedule.
+- May 29's invitation remains conditional on the prior call and route/rank state; follow the in-game dialogue prompt where guides differ.
+- May 30's Jester-Arcana timing remains rank-dependent.
+- No May schedule item is in-game-confirmed by this review.
+
+The Sources screen links directly to the two preferred walkthroughs. App version is v0.7.5 and the service-worker cache is inaba-web-v075-may-guide-source-labels-1. The current feature branch remains research/june-july-prerequisite-audit; PR #25 must remain open. Do not merge or deploy without explicit user authorization. June/July acceptance remains a user decision; do not begin August/September until the user explicitly accepts the pair and authorizes continuing.
