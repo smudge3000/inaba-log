@@ -114,5 +114,5 @@ function socialDirectoryPage(){
   const statText=!futureHidden&&stat?esc(stat)+' '+esc(min):'';
   const matched=state.roster.filter(p=>p.arcana===arc).map(p=>esc(p.name)+' · Lv '+esc(p.level)).join(', ');
   return '<div class="fusion-recipe"><div class="row"><b>'+esc(n)+'</b><span class="pill">'+esc(arc)+'</span></div><p class="small">'+esc(time)+' · Starts '+esc(startText)+' · '+esc(scheduleText)+'</p><p>'+esc(locationText)+' · '+esc(status)+(rainText?' · '+esc(rainText):'')+'</p>'+(statText?'<p class="small">Stat gate: '+statText+'</p>':'')+'<p class="small">'+esc(routeText)+'</p><label class="small">Rank '+select('links.'+arc,Array.from({length:11},(_,i)=>i),rank)+'</label>'+(matched?'<p class="small">Matching Personas in your roster: '+matched+'</p>':'')+'</div>';
- }).join(''),'full')+'<p class="small">A listed date, route, or guide candidate does not establish that you have met a character. Only a recorded Social Link rank or explicit encounter confirmation unlocks that character\\'s details. The seven-day future-detail boundary is separate.</p>';
+ }).join(''),'full')+'<p class="small">A listed date, route, or guide candidate does not establish that you have met a character. Only a recorded Social Link rank or explicit encounter confirmation unlocks that character\'s details. The seven-day future-detail boundary is separate.</p>';
 }
