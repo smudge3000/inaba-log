@@ -401,3 +401,13 @@ Implementation note: this update corrects and clarifies static July daybook data
 - [x] Verify GitHub Pages deployment run `46231518478`: build, status-report, and deploy jobs all completed successfully. Live visual inspection remains outstanding.
 - [ ] Real iPhone, desktop browser, offline, and visual checks remain outstanding.
 - [ ] June/July in-game verification and user acceptance remain outstanding; August + September must not start before acceptance.
+
+
+## 2026-11-29 — User playthrough checkpoint and verification workflow
+
+- Latest user-confirmed in-game date: **May 23, 2011**. Do not infer encounters, ranks, unlocks, dungeon progress, or event completion from this date.
+- User reports the live site works and has tested it on mobile. Desktop and offline checks have not been reported as completed; they are not blockers for accuracy-focused research.
+- Current priority is game accuracy, not asking the user to inspect screenshots, code, or repository details. The user is not expected to run commands or perform technical QA; the assistant handles research, implementation, automated testing, documentation, and PR preparation.
+- June/July source QA is complete to the documented scope, but source review is not in-game confirmation. Since the current playthrough checkpoint is May 23, June/July in-game observations are not yet available in this playthrough.
+- Continue investigating all facts that can be established from reliable sources and cross-checks. Keep unavailable in-game checks explicitly unresolved rather than guessing or treating them as confirmed.
+- June/July still require the user's explicit accuracy acceptance before August + September begins. No calendar expansion is authorized by this checkpoint update.
