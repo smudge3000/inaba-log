@@ -248,7 +248,7 @@ function calendar(){
 }
 function combat(){
  if(!dungeonAvailable(filters.dungeon))filters.dungeon='Bathhouse';
- const rows=shadows.concat(dungeonAvailable('Marukyu')?thirdShadows.map(([n,l,h,w,f,notes])=>['Marukyu',n,l,h,w,'Floors '+f+' · '+notes]):[]).filter(x=>x[0]===filters.dungeon&&(!filters.q||x.join(' ').toLowerCase().includes(filters.q.toLowerCase()))&&(filters.weak==='all'||(filters.weak==='None'?!x[4]:x[4].split(',').includes(filters.weak))));
+ const rows=shadows.concat(dungeonAvailable('Marukyu')?thirdShadows.map(([n,l,h,w,f,notes])=>['Marukyu',n,l,h,w,'Floors '+f+' · '+notes]):[]).filter(x=>x[0]===filters.dungeon&&(!filters.q||x.join(' ').toLowerCase().includes(filters.q.toLowerCase()))&&(filters.weak==='all'||!state.seen[x[0]+' '+x[1]]||(filters.weak==='None'?!x[4]:x[4].split(',').includes(filters.weak))));
  const rowData=rows.map(x=>{
   const seen=!!state.seen[x[0]+' '+x[1]];
   return [seen?esc(x[1]):'Unconfirmed encounter',x[2]+' / '+x[3],seen?'<span class="weak">'+esc(x[4]||'None')+'</span>':'Hidden until encountered',seen?esc(x[5]||'—'):'Mark Seen after encountering to reveal details.', '<input aria-label="Seen '+(seen?esc(x[1]):'unconfirmed encounter')+'" type="checkbox" data-seen="'+esc(x[0]+' '+x[1])+'" '+(seen?'checked':'')+'>'];
