@@ -138,13 +138,15 @@ check('October and November coverage rows are indexed',audit.some(r=>r.name==='O
 const hiddenOutOfRangeIdentity=Object.values(b.personaFusionIngredientIndex).find(p=>p.level>40&&p.name.length>8)?.name||'';
 check('Fusion finder keeps out-of-range ingredient identities behind encounter confirmation',!!hiddenOutOfRangeIdentity&&!output().includes(hiddenOutOfRangeIdentity));
 check('fusion panel',output().includes('Reverse fusion · recipe finder'));tab('Levels','personaTab');check('level panel',output().includes('Best Personas by level'));tab('Index','personaTab');
-check('Persona index keeps future identities behind encounter confirmation',output().includes('Future-record reveal does not bypass identity confirmation'));
+const firstUnconfirmedPersona=b.personaIndexData.find(p=>!b.identityIsConfirmed({name:p.name,type:'persona'}));
+check('Persona index keeps future identities behind encounter confirmation',!!firstUnconfirmedPersona&&!output().includes(firstUnconfirmedPersona.name));
 b.setPersonaIndexReveal(true);
-const firstIndexedPersona=b.personaIndexData[0].name;
+const firstIndexedPersona=firstUnconfirmedPersona?.name||'';
 check('Future reveal exposes only a count, not unconfirmed identity or profile details',!output().includes(firstIndexedPersona)&&output().includes('identifying profile details remain hidden until encounter confirmation'));
 const topLevelSaveKeys=Object.keys(b.state).sort().join('|');
 const confirmedResult=b.confirmIdentityByName(firstIndexedPersona);
-check('explicit encounter confirmation reveals selected Persona identity',confirmedResult&&output().includes(firstIndexedPersona)&&output().includes('Base stats'));
+handlers.click({target:{closest(){return {dataset:{act:'personaIndexSelect',id:firstUnconfirmedPersona?.id}}}}});
+check('explicit encounter confirmation reveals selected Persona identity',confirmedResult&&!!firstIndexedPersona&&output().includes(firstIndexedPersona)&&output().includes('Base stats'));
 check('Persona detail renders natural skill progression and mechanics after confirmation',output().includes('Natural skill progression and mechanics')&&output().includes('Effect:'));
 check('encounter confirmation does not add top-level save fields',Object.keys(b.state).sort().join('|')===topLevelSaveKeys);
 b.removeIdentityConfirmation(firstIndexedPersona);
@@ -219,7 +221,7 @@ const julyHangoutDates=Object.entries(a.julyCalendarData).filter(([,record])=>re
 check('June optional evening hangout dates match the published route index',juneHangoutDates.join('|')==='2011-06-01|2011-06-05|2011-06-06|2011-06-07|2011-06-10|2011-06-12|2011-06-15');
 check('July optional evening hangout dates match the published route index',julyHangoutDates.join('|')==='2011-07-03|2011-07-04|2011-07-05|2011-07-13|2011-07-15|2011-07-17|2011-07-24|2011-07-25');
 a.setDate('2011-07-17');const july17Card=a.monthlyCalendarCard('2011-07-17');
-check('July special day-off invitation section renders',july17Card.includes('Special day-off invitations')&&july17Card.includes('Priestess Arcana'));
+check('July special day-off invitation section renders',july17Card.includes('Special day-off invitations')&&july17Card.includes('Strength, Priestess and Chariot Arcana'));
 check('July 11 fixed group study is indexed without reopening the story-occupied daytime slot',b.julyCalendarData['2011-07-11'].studyActivities?.length===1&&b.julyCalendarData['2011-07-11'].freeTime.day==='Unavailable'&&b.julyCalendarData['2011-07-11'].dayLinks.length===0);
 check('July 15 phone invitation preserves route-specific rank uncertainty',b.julyCalendarData['2011-07-15'].phoneInvitations?.[0]?.[2].includes('route-specific')&&b.julyCalendarData['2011-07-15'].phoneInvitations?.[0]?.[2].includes('disagree'));
 
@@ -264,7 +266,7 @@ a.setDate('2011-05-23');a.go('Calendar');handlers.click({target:{closest(sel){re
 check('May selected-date card shows concise guide comparison labels',output().includes('Guide comparison')&&output().includes('Both guides list it')&&output().includes('Check in-game'));
 
 
-const mayHangoutName=a.mayCalendarData['2011-05-23'].eveningHangouts?.[0]?.[0];check('optional evening hangouts render as their own section',output().includes('Optional evening hangouts')&&!a.linkDirectory.some(([arc,name])=>name&&hasIdentity(visibleText(output()),name)));
+const mayHangoutName=a.mayCalendarData['2011-05-23'].eveningHangouts?.[0]?.[0];if(mayHangoutName)a.confirmIdentityByName(mayHangoutName);check('optional evening hangouts render as their own section after explicit encounter confirmation',output().includes('Optional evening hangouts')&&!a.linkDirectory.some(([arc,name])=>name&&hasIdentity(visibleText(output()),name)));
 b.go('Sources');check('Sources screen offers Neoseeker month links and Zoel walkthrough',output().includes('Daily calendar walkthroughs')&&output().includes('https://www.neoseeker.com/p4golden/May')&&output().includes('https://www.neoseeker.com/p4golden/August')&&output().includes('https://www.neoseeker.com/p4golden/September')&&output().includes('https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387'));b.go('Calendar');handlers.click({target:{closest(){return {dataset:{act:'calendarDate',date:'2011-05-23'}}}}});
 a.setDate('2011-05-23');a.go('Today');
 
@@ -289,7 +291,7 @@ b.go('Personas');for(const personaSection of ['Roster','Build','Fusion','Levels'
 for(const [,name] of b.linkDirectory)b.confirmIdentityByName(name);
 b.setDate('2011-06-01');b.go('Today');tab('Plan');check('Plan shows date-specific June daytime and nighttime candidates',output().includes('Neoseeker June daily walkthrough')&&output().includes('Priestess Arcana')&&output().includes('Chariot Arcana'));
 noUnconfirmedIdentity('June Plan daily candidates remain spoiler-safe');
-b.go('Social links');check('Social Links card distinguishes daily list from weekly estimate',output().includes('Daily guide: daytime')&&output().includes('weekly estimate'));
+b.go('Social links');check('Social Links separates date-specific candidates from confirmed weekly estimates',output().includes('Daily availability')&&output().includes('Daytime candidates')&&output().includes('Weekly schedule estimates')&&output().includes('not guaranteed appearances'));
 noUnconfirmedIdentity('Social Links daily candidates remain spoiler-safe');
 b.go('Calendar');handlers.click({target:{closest(){return {dataset:{act:'calendarDate',date:'2011-06-01'}}}}});check('Calendar selected-date detail uses date-specific candidate arrays',output().includes('Neoseeker June daily walkthrough')&&output().includes('Priestess Arcana'));
 b.setDate('2011-07-12');b.go('Today');tab('Plan');check('Plan shows July study activities separately',output().includes('Study opportunities')&&output().includes('Magician, Chariot and Priestess Arcana'));
@@ -374,7 +376,7 @@ check('Quick Reference consolidates all requested sections',['Today at a glance'
 check('Quick Reference shows the current weather without changing the date',output().includes('Cloudy')&&b.state.date==='2011-05-23');
 check('Quick Reference distinguishes free actions from time-consuming activities',output().includes('No time slot')&&output().includes('Garden maintenance'));
 check('Quick Reference keeps future bookstore titles hidden',!output().includes('Hyperspeed Reading'));
-check('Quick Reference uses the seven-day reminder detail boundary',output().includes('Future deadline')&&!output().includes('Finish the Bathhouse.'));
+check('Quick Reference uses the seven-day reminder detail boundary',output().includes('Future reminder')&&output().includes('Future opportunity hidden')&&!output().includes('Finish the Bathhouse.'));
 check('Quick Reference does not expose unconfirmed identities',b.spoilerIdentityCatalog().filter(x=>!b.identityIsConfirmed(x)).every(x=>!hasIdentity(visibleSurface(output()),x.name)));
 check('Quick Reference navigation does not mutate saved progress',b.state.date==='2011-05-23'&&b.state.level===25&&b.state.quest[6]==='Completed');
 b.setDate('2011-05-24');b.go('Quick Reference');check('Quick Reference surfaces a date-specific cooking opportunity',b.answerRows('2011-05-24').some(x=>x[1]==='Cooking')&&output().includes('Cooking today'));
