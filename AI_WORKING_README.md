@@ -305,7 +305,7 @@ Verified repository baseline when this section was written:
 - Latest app service-worker cache key in the current PR: `inaba-web-v068-june-july-daybook-1`.
 - Latest app-content update: **PR #21**, June–July day/night daybook, currently open and not merged.
 - Current branch: `feat/june-july-daybook`.
-- App-code commit: `3c05e5449f7253aa2c90469afbc89ffb3d14910e`; a documentation-only follow-up commit is also included in PR #21. Read the live branch head from GitHub before making further edits.
+- App-code commits in PR #21: initial June–July implementation `3c05e5449f7253aa2c90469afbc89ffb3d14910e` and fusion / missable follow-up `eb86bae46d59da82dbacbdde5bc502bdc22b2ff3`. Documentation handoff commits are also included; read the live branch head from GitHub before making further edits.
 - PR #18 merge commit: `1dac3a57330dff723a6c5bfca020f5dcdfb6e22c`.
 - PR #18 changed `data/may-calendar.js`, `index.html`, `sw.js`, `SOURCES.md`, `ROADMAP.md`, and `tests/smoke.cjs`.
 - PR #18 added a separate optional evening hangout section, reconciled duplicated/weakly supported time-slot placements, clarified rank-dependent timing, preserved a source disagreement as a review candidate, and documented that remaining in-game spot checks are outstanding.
@@ -404,6 +404,6 @@ Final pre-edit checklist:
 - Fourteen fusion forecast entries are indexed for each month, with source-derived effects and generalized material requirements. Date-specific missable/deadline reminders are included where identified.
 - Optional evening hangouts are not yet separately date-indexed for June and July; this remains a follow-up task and must not be represented as complete.
 - No save key, save schema, JSON backup format, or personal progress data changed.
-- Branch: feat/june-july-daybook. **PR #21** is open against main: https://github.com/smudge3000/p0gger0n1/pull/21. It is clean/mergeable and has not been merged. The current app commit before this README follow-up is 3c05e5449f7253aa2c90469afbc89ffb3d14910e.
+- Branch: feat/june-july-daybook. **PR #21** is open against main: https://github.com/smudge3000/p0gger0n1/pull/21. It is open and unmerged. GitHub has not returned a stable mergeability result for the latest head; recheck PR status before merging. App-code commits are recorded in the release baseline above.
 - Test status: syntax checks passed for changed JavaScript and inline app code. A mocked runtime/UI check passed for the June/July record counts, date ranges, restrictions, conditional evening, weather lookup, selected-date daybook rendering and seven-day spoiler gate. The full Node suite (node tests/smoke.cjs) was not executable here; no GitHub Actions run was found for the PR head. Do not claim the full suite passed.
 - Real desktop, iPhone, offline, and visual Pages checks remain outstanding.
