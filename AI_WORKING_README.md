@@ -302,7 +302,7 @@ Counts are inventory indicators only. They do not establish correctness, complet
 Verified repository baseline when this section was written:
 - Default branch: `main`.
 - Latest app release label in the current PR: **v0.6.8**.
-- Latest app service-worker cache key in the current PR: `inaba-web-v068-june-july-daybook-3`.
+- Latest app service-worker cache key in the current PR: `inaba-web-v068-june-july-daybook-4`.
 - Latest app-content update: **PR #21**, June–July day/night daybook, currently open and not merged.
 - Current branch: `feat/june-july-daybook`.
 - App-code commits in PR #21 include the initial June–July implementation `3c05e5449f7253aa2c90469afbc89ffb3d14910e`, fusion / missable follow-up `eb86bae46d59da82dbacbdde5bc502bdc22b2ff3`, and optional-activity / test-harness follow-up `38f08dd213d5ab515a022126507c18df477975f3` plus identity-safe summary follow-up `52e4064c4ca06219a9d02c3ee9d9ffca81d1ba8e`. Latest PR head `6c31bd3c2ed94bb074e6aa5cd1f141c4b0fb4c3e` is documentation-only; read the live branch head from GitHub before making further edits.
@@ -417,12 +417,14 @@ Final pre-edit checklist:
 - June 25 weather was reconciled: Golden calendar and June walkthrough agree on morning rain and afternoon/evening rain-thunder; TenSquare3's two-slot storm forecast and the legacy two-slot Thunder/Thunder values correspond to the latter two periods. Remove the former unresolved discrepancy label.
 - July 12 weather remains partially disputed: Golden calendar plus TenSquare3 support morning rain, afternoon storm and evening cloud; the July walkthrough gives evening rain. Keep the two-source match and mark evening for in-game verification.
 - The full date-specific Social Link matrix is not yet complete. The Golden calendar says its matrix is guidebook-derived and may contain errors; Zoel's day-by-day availability and TenSquare3's route-specific activity dates do not always align. Do not flatten disagreements into a single guaranteed list.
-- Daybook candidate labels and June/July daily summaries now use generic Arcana / event-category wording rather than legacy named-entity note strings. This protects the user's explicit no-unconfirmed-identities rule in the June/July detail cards.
-- Added a GitHub Actions Node 22 smoke workflow for PRs and feature-branch pushes. The latest native Node 22 run passed 202/202 on PR head `6c31bd3c2ed94bb074e6aa5cd1f141c4b0fb4c3e`.
+- Daybook candidate labels, June/July daily summaries, and selected-date timeline previews use generic Arcana / event-category wording rather than legacy named-entity note strings. This protects the user's explicit no-unconfirmed-identities rule across the June/July Calendar view.
+- Added a GitHub Actions Node 22 smoke workflow for PRs and feature-branch pushes. The previous native Node 22 run passed 202/202; two additional full Calendar-screen identity regression assertions are pending on the latest head.
 
 
 ## 26. Native CI result and external hosting integration
 
-- Native Node test: latest GitHub Actions run 46223340030, job 141222741235, tested PR head `327043bf9179f9694490c78b70078d0eca4896c7` with Node v22.23.5. The command `node tests/smoke.cjs` completed successfully with 202/202 checks passed.
+- Native Node test: GitHub Actions run 46223381620, job 141222867914, tested PR head `d65931c31a924a200d242a46a1229fdf6b005df2` with Node v22.23.5. The command `node tests/smoke.cjs` completed successfully with 202/202 checks passed. A subsequent spoiler audit added two more full Calendar-screen identity checks; the latest native run is pending.
 - The run also emitted a deprecation warning because actions/checkout@v4 and actions/setup-node@v4 currently target the Node 20 action runtime; this did not affect the Node 22 test step.
 - A pre-existing Netlify GitHub App integration is attached to the repository and auto-posts deploy-preview status checks. Do not open the preview or treat it as the app host. The only intended production host remains GitHub Pages. The repository owner needs to disconnect the external Netlify GitHub App if all automatic Netlify preview activity must stop; repository file changes cannot uninstall that GitHub App.
+
+- Full-screen spoiler audit follow-up: the selected-date preview previously reused legacy June/July daily note strings from the general calendar. The Calendar timeline now uses the generic datebook event notes for June and July, and the smoke suite checks the entire rendered Calendar screen for directory identity leakage.

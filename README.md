@@ -13,7 +13,7 @@ Inaba Log combines a date-based daybook, daily planning, quests, classroom and e
 - Browse the Calendar without changing your saved date; use the explicit date action when you want to update it.
 - Future details more than seven in-game days ahead are hidden by default. The Calendar includes an explicit reveal control for users who choose to see them.
 - Treat Social Link schedules as candidates, not guarantees. Rank, weather, jobs, invitations, story progression, and dungeon completion can change availability.
-- Detailed daybook coverage currently spans May 23–July 31, 2011. June and July include separately indexed optional evening hangout and invitation records; these are route examples, not guaranteed appearances.
+- Detailed daybook coverage currently spans May 23–July 31, 2011. June and July include separately indexed optional evening hangout and invitation records; these are route examples, not guaranteed appearances. Selected-date timeline notes use generic event-category wording and Arcana labels.
 - Your journal, plans, roster, and progress are stored locally in your browser. Export a JSON backup before changing devices or clearing browser data.
 
 ## Data and spoiler policy

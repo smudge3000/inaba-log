@@ -142,15 +142,18 @@ function today(){
 let calendarPreview='',viewMonth='',timelineReveal=false;
 const timelineAnchors={'2011-05-19':'Bathhouse rescue period begins','2011-05-23':'Quest 18: Book Exchange opens (Peach Seed) · Adachi available','2011-05-24':'Conditional Sweet & Sour Pork boxed lunch (only if Kanji has been rescued)','2011-05-25':'Evening jobs open at the Shopping District bulletin board · Adachi and Nanako available','2011-05-26':'Devil and Tower Social Links become available through their jobs','2011-05-27':'Adachi available · check evening Social Link opportunities','2011-05-28':'Weekend day-care job may be available in good weather','2011-05-29':'Tanaka’s Amazing Commodities · optional Strength day-off invitation and Witch Detective book opportunity; separate Chariot/Strength special invite has a Kanji-rescue condition','2011-05-30':'Adachi and Nanako available · fridge item: expired milk (+ Courage)','2011-06-04':'Steamy Bathhouse rescue deadline'};
 function timelineNotes(d,detail=false){
- const notes=[],known=cal[d],r=scheduleDay(d),ans=answerRows(d),allowed=detail||d<=state.date;
+ const notes=[],known=cal[d],r=scheduleDay(d),ans=answerRows(d),allowed=detail||d<=state.date,month=d.slice(5,7),day=Number(d.slice(8));
+ const juneJulyNote=month==='06'?juneEventNotes?.[day]:month==='07'?julyEventNotes?.[day]:null;
  if(spoilerFar(d)&&!detail)return ['Spoiler zone · future details hidden'];
  if(skippedLateDate(d))return ['No regular playable day'];
- if(timelineAnchors[d])notes.push(timelineAnchors[d]);
+ if(timelineAnchors[d]&&!juneJulyNote)notes.push(timelineAnchors[d]);
  if(ans.length&&allowed)notes.push([...new Set(ans.map(x=>x[1]))].join(' / ')+' answer available');
  if(examInfo(d))notes.push('Exam checkpoint');
  if(examEvents.some(x=>x[2]===d))notes.push('Exam results');
- if(allowed){if(known?.[1])notes.push(known[1]);if(r?.[4])notes.push(r[4])}
- else if(r?.[4]&&!notes.length)notes.push('Indexed event — reveal details in Calendar');
+ if(allowed){
+  if(juneJulyNote)notes.push(juneJulyNote);
+  else {if(known?.[1])notes.push(known[1]);if(r?.[4])notes.push(r[4])}
+ }else if(!juneJulyNote&&r?.[4]&&!notes.length)notes.push('Indexed event — reveal details in Calendar');
  for(const m of milestones.filter(x=>x[0]===d)){const label=allowed?m[2]:m[1]+' reminder';if(!notes.includes(label))notes.push(label)}
  if(!notes.length)notes.push(r?(r[2]==='F'?'Free activities (conditional)':'Check time restrictions'):'No specific event indexed');
  return [...new Set(notes)];

@@ -284,7 +284,7 @@ Implementation note: the daybook contains 61 new daily records, 28 fusion foreca
 - [x] Document the July 2 weekday/date discrepancy without presenting it as a confirmed invite date
 - [x] Reconcile June 25 weather: detailed sources agree on morning rain and afternoon/evening storm
 - [x] Retain the July 12 evening disagreement between the Golden calendar / two-slot weather table and one monthly walkthrough
-- [x] Use Arcana-only labels for June/July daybook candidates to avoid exposing unconfirmed identities
+- [x] Use Arcana-only labels and generic daily / timeline notes across the June/July Calendar view to avoid exposing unconfirmed identities
 - [x] Repair smoke-test harness exports and stale v0.6.7 / coverage-count assertions; add activity and invitation regression checks
 - [x] Add a GitHub Actions Node 22 smoke workflow. GitHub Pages remains the only intended production host; a pre-existing external Netlify GitHub App still auto-posts preview checks and must be disconnected by the repository owner to stop them.
 - [ ] Complete the full date-specific Social Link availability matrix reconciliation; source tables disagree and are not in-game verified
