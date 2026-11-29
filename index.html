@@ -317,7 +317,7 @@ function inv(){return heading('TV World','Inventory','Track essentials and mater
 
 function spoilerIdentityCatalog(){
  const catalog=new Map(),arcanaNames=new Set(linkDirectory.map(x=>String(x[0]).toLowerCase())),add=(name,type='identity',label='Unconfirmed identity',arcana=null)=>{
-  const n=String(name||'').trim();if(n.length<2||/^(sports club|cultural club|story link|sun club)$/i.test(n))return;
+  const n=String(name||'').trim();if(n.length<2||/^(sports club|cultural club|story link|sun club|strength club|sun club members)$/i.test(n))return;
   const key=n.toLowerCase();if(arcanaNames.has(key)||(key.endsWith(' arcana')&&arcanaNames.has(key.slice(0,-7))))return;
   if(!catalog.has(key))catalog.set(key,{name:n,type,label,arcana});
  };
@@ -334,7 +334,7 @@ function spoilerIdentityCatalog(){
  (shadows||[]).forEach(x=>add(x[1],'encounter','Unconfirmed encounter'));
  (thirdShadows||[]).forEach(x=>add(x[0],'encounter','Unconfirmed encounter'));
  (bathhouseFloors||[]).forEach(x=>{String(x[1]||'').split(', ').forEach(n=>add(n,'encounter','Unconfirmed encounter'));String(x[2]||'').split(', ').forEach(n=>add(n,'encounter','Unconfirmed encounter'));});
- ['Contrarian King','Nice Guy','Tough Guy','Momentary Child','Amorous Snake','Yukiko’s Castle',"Yukiko's Castle",'Steamy Bathhouse','Marukyu Striptease','Void Quest','Heaven','Magatsu Inaba'].forEach(n=>add(n,'story','Unconfirmed story entry'));
+ ['Kou','Daisuke','Ayane','Yumi','Contrarian King','Nice Guy','Tough Guy','Momentary Child','Amorous Snake','Yukiko’s Castle',"Yukiko's Castle",'Steamy Bathhouse','Marukyu Striptease','Void Quest','Heaven','Magatsu Inaba'].forEach(n=>add(n,'story','Unconfirmed story entry'));
  return [...catalog.values()].sort((a,b)=>b.name.length-a.name.length);
 }
 function confirmedIdentityNames(){return Array.isArray(state.reveal?.confirmedIdentities)?state.reveal.confirmedIdentities:[]}
