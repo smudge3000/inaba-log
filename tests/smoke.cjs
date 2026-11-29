@@ -143,8 +143,8 @@ check('June 11 phone invitation is separate from June 12 hangout',a.juneCalendar
 check('July phone triggers and day-off activities indexed separately',a.julyCalendarData['2011-07-02'].phoneInvitations?.length===1&&!a.julyCalendarData['2011-07-03'].phoneInvitations?.length&&a.julyCalendarData['2011-07-03'].dayOffInvites?.length===1&&a.julyCalendarData['2011-07-15'].phoneInvitations?.length===1&&a.julyCalendarData['2011-07-17'].dayOffInvites?.length===1);
 check('July invitation trigger and date discrepancy are documented',a.julyCalendarData['2011-07-02'].invitationTriggers?.length===1&&a.julyCalendarData['2011-07-15'].invitationTriggers?.length===1);
 check('July optional movie outing indexed',a.julyCalendarData['2011-07-16'].optionalOutings?.length===1);
-a.setDate('2011-06-12');const june12Card=a.monthlyCalendarCard('2011-06-12');
-check('June hangout and phone invitation sections render',june12Card.includes('Optional evening hangouts')&&june12Card.includes('Phone invitations'));
+a.setDate('2011-06-11');const june11Card=a.monthlyCalendarCard('2011-06-11');a.setDate('2011-06-12');const june12Card=a.monthlyCalendarCard('2011-06-12');
+check('June phone trigger and accepted hangout sections render on separate dates',june11Card.includes('Phone invitations')&&june12Card.includes('Optional outings')&&june12Card.includes('Optional evening hangouts'));
 check('Daybook candidate rows do not expose directory identities',!a.linkDirectory.some(([arc,name])=>name&&june12Card.includes(name)));
 a.setDate('2011-07-17');const july17Card=a.monthlyCalendarCard('2011-07-17');
 check('July special day-off invitation section renders',july17Card.includes('Special day-off invitations')&&july17Card.includes('Priestess Arcana'));
