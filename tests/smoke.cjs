@@ -184,6 +184,7 @@ check('August homework night restriction and September dungeon-clear conditional
 check('August and September detail cards render without named identities',(()=>{b.setDate('2011-08-24');const x=b.monthlyCalendarCard('2011-08-24');b.setDate('2011-09-26');const y=b.monthlyCalendarCard('2011-09-26');return x.includes('Daytime Social Link candidates')&&y.includes('Nighttime Social Link candidates')&&!b.linkDirectory.some(([a,n])=>n&&(x+y).includes(n));})());
 check('August and September overview routes are integrated',html.includes("monthlyCalendarOverview('August',augustCalendarData)")&&html.includes("monthlyCalendarOverview('September',septemberCalendarData)"));
 check('new month daybooks are included in the identity masking catalog',html.includes('[mayCalendarData,juneCalendarData,julyCalendarData,augustCalendarData,septemberCalendarData]'));
+check('August/September data module is loaded and offline cached',html.includes('<script src="./data/august-september-calendar.js"></script>')&&sw.includes('./data/august-september-calendar.js')&&sw.includes('inaba-web-v076-august-september-daybooks-1'));
 
 b.setDate('2011-05-23');b.go('Calendar');handlers.change({target:{id:'timelineMonth',value:'2011-08'}});
 check('August future month stays spoiler-gated at the May 23 checkpoint',output().includes('SPOILER ZONE')&&!output().includes('Summer schedule branch begins'));
