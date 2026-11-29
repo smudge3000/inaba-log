@@ -3,7 +3,7 @@
 **Status:** Approved research and implementation brief  
 **Game scope:** Persona 4 Golden only  
 **Progression guide start:** May 23, 2011  
-**Initial Persona guide range:** Base levels 22–30  
+**First complete Persona indexing milestone:** Base levels 1–40 inclusive  
 **Database ambition:** All 205 Persona 4 Golden Personas  
 **Fusion scope:** Normal two-Persona fusion and fixed special fusion  
 **Spoiler policy:** Future content hidden by default
@@ -17,7 +17,7 @@ Inaba Log's Persona area has two connected purposes:
 1. **Reference database:** searchable catalogue of every Persona in Persona 4 Golden, with detailed profiles.
 2. **Progression companion:** practical, balanced recommendations that connect Persona profiles, skills, affinities, fusion recipes and the player's current story progress.
 
-The catalogue is comprehensive; the first progression release is deliberately narrower. The daily-life guide begins on May 23. Do not add a retrospective May 1–22 daily walkthrough.
+The catalogue ambition remains all 205 Golden Personas. The first complete Persona indexing milestone is every Persona with a compendium/fusion **base level from 1 through 40 inclusive**. This supersedes the earlier 22–30 starter slice. The daily-life guide begins on May 23. Do not add a retrospective May 1–22 daily walkthrough.
 
 ## 2. Player-specific progress and privacy
 
@@ -29,7 +29,8 @@ Owned-only fusion and availability recommendations require the actual local rost
 
 ### Included
 - Persona 4 Golden data only; do not mix in original Persona 4, Persona 4 Revival, Persona 5 or other games.
-- All 205 Personas in the Golden compendium.
+- All 205 Personas in the Golden compendium as the long-term catalogue target.
+- Complete profile coverage for every Persona whose base level is 1–40 inclusive as the first Persona indexing milestone.
 - Base level, Arcana, five base stats and seven affinity categories (Physical, Fire, Ice, Electric, Wind, Light, Dark).
 - Initial skills and natural level-up skills.
 - Skill descriptions, elements/categories, costs and inheritance eligibility where verifiable.
@@ -133,19 +134,25 @@ Possible editorial roles: generalist, specialist, defensive, support, fusion mat
 
 Optimize for a balanced, practical roster and explain complementary roles without assuming a particular party composition, skill build, inventory, or player progress. Explain why a Persona is worth keeping, upgrading, fusing or using situationally. Never recommend a replacement based on level alone.
 
-## 8. Initial research slice: base levels 22–30
+## 8. First complete indexing milestone: base levels 1–40
 
-The first populated research batch should contain:
-- Every Persona whose base level is 22–30.
-- Any lower-level Personas needed as normal-fusion ingredients for those targets.
-- Every relevant fixed special fusion that produces a target in the range, including all required ingredients and unlocks.
-- Full profile fields for every included Persona.
-- All valid normal recipes for each target, not just the easiest recipe.
-- Inheritance validation for suggested builds.
+The first complete Persona indexing milestone covers **every Persona whose canonical Persona 4 Golden base level is 1–40 inclusive**. Base level means the compendium/fusion base level, not the trained level of a Persona in the player's roster. Fusion calculations use base levels. Keep this distinction visible in the UI and documentation.
 
-Base level is not the same as the trained level of an owned Persona. Fusion calculations use base levels. Keep this distinction visible in the UI and documentation.
+Every in-range Persona must have a complete, source-traceable profile:
+- Canonical English name, stable ID, Arcana, base level and normal/special fusion status.
+- All five base stats and all seven affinities.
+- Initial skills and the complete natural level-up skill progression, with exact learn levels.
+- Skill definitions and mechanics (category/element, effect, target, cost and relevant restrictions) wherever verifiable.
+- Inheritance type, eligible categories and explicit restrictions.
+- Acquisition and availability details: fusion/access method, location or source where applicable, protagonist-level gates, Social Link/unlock requirements, story prerequisites and spoiler tier.
+- Practical editorial role/recommendation, clearly separated from hard game facts and without assuming the user's current save.
+- Field-level source provenance, verification status, last-checked information and explicit notes for unknowns or conflicts.
 
-Initial recommendations must distinguish generally obtainable options from player-specific eligibility. Never infer current availability from a date, level, or expected story route; use only explicitly tracked progress.
+Fusion coverage is part of this milestone, not an optional claim: record normal-fusion eligibility and fixed special-fusion status for every in-range Persona, and build the complete valid normal/special recipe matrix for in-range results. Include any out-of-range ingredient records needed to explain those recipes, but do not imply those ingredient Personas have full profiles unless they independently meet the 1–40 range. Clearly distinguish all valid recipes from currently practical recipes. Triangle Spread remains deferred.
+
+Work in auditable subphases: (A) establish the canonical in-range roster and expected count from independent P4G sources; (B) complete and verify Persona profiles, skills, affinities and inheritance; (C) complete acquisition/availability and spoiler metadata; (D) complete and validate the normal/special fusion recipe matrix; (E) integrate searchable profiles and recipe links into the app and add regression tests. Do not call the milestone complete until all subphases and acceptance criteria are met.
+
+Recommendations must distinguish generally obtainable options from player-specific eligibility. Never infer current availability from a date, level, or expected story route; use only explicitly tracked progress.
 
 ## 9. Data architecture proposal
 
@@ -191,21 +198,23 @@ Do not overwrite these working features. Extend them incrementally after the res
 
 ## 12. Phased work plan
 
-1. Audit and schema: reconcile current arrays, IDs, save fields and existing recipes; finalize normalized data format.
-2. Canonical index: verify the 205 Persona names, Arcana and base levels.
-3. Level 22–30 data pack: verify stats, affinities, skills and inheritance, plus lower-level fusion ingredients.
-4. Fusion dataset: build all valid normal recipes and fixed special recipes; test results and restrictions.
-5. Availability/spoiler metadata: map story gates and future/major spoiler tiers.
-6. Editorial progression guide: balanced recommendations for levels 22–30 and the May 23 playthrough context.
-7. UI integration: searchable index, individual profiles, all-recipe view and practical/accessibility filters.
-8. Validation: dataset integrity tests, fusion-rule test cases, spoiler-gating tests, existing smoke suite, offline cache check and real mobile/desktop review.
+1. **Audit and schema:** reconcile current arrays, stable IDs, save fields and existing recipes; finalize a normalized, provenance-aware format without changing the local save schema.
+2. **Canonical 1–40 roster:** identify every P4G Persona with base level 1–40 inclusive, cross-check the expected roster/count and record omissions or source conflicts.
+3. **Complete profiles:** verify all five stats, seven affinities, starting skills, every natural level-up skill and learn level, skill mechanics, inheritance categories/restrictions and source confidence for every in-range Persona.
+4. **Acquisition and spoiler metadata:** record fusion/access method, locations where relevant, level/Social Link/story gates, availability confidence and conservative spoiler tiers.
+5. **Normal/special fusion matrix:** calculate and cross-check every valid normal recipe and fixed special recipe producing an in-range result; validate ingredients, restrictions, unlocks and inheritance. Triangle Spread remains deferred.
+6. **Editorial recommendations:** explain practical roles and trade-offs without assuming the user's roster, inventory, route or progress.
+7. **UI integration:** searchable index, full profiles, recipe links and practical/accessibility filters, preserving identity masking and all existing save behavior.
+8. **Validation:** dataset integrity, exact skill-level checks, affinity/stat schema checks, fusion-rule tests, source/provenance completeness, spoiler-gating across every surface, existing smoke suite and offline asset/cache checks.
+9. **Only after the full 1–40 milestone is accepted internally:** move to the next project priority, the fishing and bug-catching tracker. Do not begin fishing work while Persona 1–40 remains incomplete.
 
 ## 13. Acceptance criteria for the first release
 
 - No non-Golden game data.
 - All included names, levels, stats, affinities and skills have traceable provenance.
-- All level 22–30 targets are present, plus required lower-level ingredients.
-- Normal recipes calculate correctly and special recipes match their fixed ingredient sets.
+- Every Persona with P4G base level 1–40 inclusive is present, with the expected roster count independently cross-checked.
+- Every in-range profile has complete, traceable stats, affinities, initial and natural skills/learn levels, inheritance, acquisition/availability and spoiler metadata; unknowns and conflicts remain explicit.
+- Every valid normal recipe and fixed special recipe producing an in-range result is indexed and validated, including required out-of-range ingredient records where applicable.
 - All recipes are discoverable; practical options are highlighted rather than substituted for completeness.
 - Unknown values are explicit and never defaulted to neutral.
 - Future and major-spoiler records remain hidden by default.
@@ -215,4 +224,4 @@ Do not overwrite these working features. Extend them incrementally after the res
 
 ## 14. Explicit non-goals for this planning phase
 
-This specification does not claim that the 205 Persona dataset has been imported, verified or implemented. It does not change the website UI, add unverified Persona recommendations, or modify the user's save data. Those are later tasks after research and schema review.
+This specification does not claim that the 205 Persona dataset or the 1–40 milestone has already been imported, verified or implemented. The current 20-entry level 22–30 index is only a partial starter dataset, not completion of the new range. This document update does not change the website UI, add unverified Persona recommendations, or modify the user's save data. Those are later tasks after research and schema review.

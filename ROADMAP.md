@@ -2,6 +2,31 @@
 
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
 
+## Current priorities and next research sequence (2026-11-29)
+
+This section is the authoritative forward-looking priority order. Older roadmap sections below record historical plans and may describe an earlier sequence.
+
+1. **Daily-life Quick Reference:** consolidate free actions, shopping, cooking, weather options, errands and reminders into a practical reference.
+2. **Persona indexing, base levels 1–40 inclusive:** complete the canonical roster, full profiles (stats, affinities, starting and natural skills with exact learn levels, inheritance, acquisition/availability and spoiler metadata), and the complete normal/special fusion recipe matrix for in-range results. This supersedes the older 22–30 starter target. The existing 20 entries are partial coverage, not completion.
+3. **Fishing and bug-catching tracker:** begin only after the full 1–40 Persona milestone is completed and validated.
+4. **Gardening and harvest planner.**
+5. **Shopping and item guide:** stock, exchanges, item uses, buy/keep/sell guidance and quest/material cross-links.
+6. **Search improvements and connected trackers:** expand search across indexed daily-life and reference data; connect quest, inventory, book, fish and bug progress where safe and useful.
+7. **Remaining Persona compendium:** extend beyond base level 40 toward the long-term 205-Persona target, with the same provenance and spoiler standards.
+8. **Optional activities and collections:** scooter trips, movies, dolls, collectibles, books and other optional systems.
+
+### Persona 1–40 acceptance gate
+
+Do not mark Persona 1–40 complete based on a name/level list alone. Completion requires every in-range Persona profile, all five stats and seven affinities, initial and complete natural skill progression, inheritance rules, acquisition/availability and spoiler metadata, field-level sources/confidence, and every valid normal/special recipe producing an in-range result. Include ingredient records outside the range when required by recipes, while clearly distinguishing those from fully indexed in-range profiles. Preserve unknowns and source conflicts rather than guessing. Triangle Spread remains deferred. Do not start fishing/bug-catching work before this gate is met.
+
+### Current project state
+
+- Detailed datebook: May 23–November 30, 2011 (192 dates). October/November source-reviewed, not in-game-confirmed.
+- Current app baseline in PR #26: v0.7.7; PR #26 remains the active October/November release candidate until merged.
+- Persona research spec and priority are being revised to 1–40; actual 1–40 data research has not yet begun as part of this update.
+- The latest explicitly confirmed playthrough checkpoint remains May 23, 2011. Never infer later progress or ask the user to inspect future calendar details.
+
+
 ## v0.4 — Daily companion (first increment)
 - [x] Previous/next in-game day navigation, bounded to supported dates
 - [x] Afternoon and evening plans saved per date
@@ -512,3 +537,48 @@ Implementation note: May's existing activities and candidate lists are preserved
 - [ ] User acceptance of August/September remains required before October/November.
 
 Implementation note: August/September are source-reviewed, not in-game-confirmed. The latest confirmed checkpoint remains May 23, 2011. Do not infer any encounter, rank or story progression from the calendar.
+
+## 2026-11-29 — Spoiler-safe cumulative calendar accuracy workflow
+
+- [x] Establish that the user must not be asked to inspect calendar pages, screenshots, or datebook entries for accuracy because doing so may reveal spoilers.
+- [x] Assign source research, transcription checks, prerequisite audits, cumulative consistency review, implementation QA, and regression testing to the assistant.
+- [x] Require a cumulative audit after every two-month pair, covering every indexed date from May 23, 2011 through the end of the newly completed pair.
+- [x] Require review of day/night candidate lists and provenance, weather, fixed events, date alignment, prerequisites, rank/route/job/club conditions, invitations, dungeon-clear gates, quests, deadlines, missables, optional interactions, time-slot restrictions, cross-month transitions, spoiler masking, and the seven-day future-detail boundary.
+- [x] Require corrections to be made in the original month when a demonstrable error is found, with regression tests and source/confidence notes.
+- [x] Keep source disagreements distinct and proportional: investigate material differences affecting deadlines, missables, unlocks, prerequisites, or major planning decisions; otherwise document the disagreement without forcing false certainty.
+- [x] Clarify that source review, in-game confirmation, automated testing, and user-reported site behavior are separate evidence categories.
+- [ ] October + November: next pair, pending explicit user authorization.
+- [ ] Continue cumulative audit after each later pair: May–January after December/January; May–March after February/March.
+- [ ] In-game checks remain optional observations only when the user naturally reaches the relevant date; never ask them to inspect future content.
+
+Current detailed datebook coverage is May 23–September 30, 2011. June/July acceptance was provided. August/September are source-reviewed and indexed, not in-game-confirmed. This is a documentation/workflow update only; app version, calendar data, save schema, and service-worker cache are unchanged.
+
+
+## October + November expansion and cumulative audit (2026-11-29)
+
+- [x] Add the October day/night datebook (31 dates).
+- [x] Add the November day/night datebook (30 dates).
+- [x] Preserve Neoseeker candidate lists separately from Zoel chronology and the Golden calendar matrix.
+- [x] Add three-period weather, day/night time-slot labels, fixed-event notes, invitations, route requirements, deadlines and missable reminders.
+- [x] Audit the full May 23–November 30 datebook for date count, weekday alignment, duplicate candidates, weather shape, source labels and identity-safe candidate rendering.
+- [x] Correct Quest 46's duplicated October 12 mention; keep its September 28 availability.
+- [x] Correct the tracker dates for Quests 48–50, 51–52 and 53 using quest-specific sources while retaining Golden matrix/Neoseeker differences.
+- [x] Correct Quest 54's tracker date to November 1 and preserve the November 3 / tentative November 6? reports.
+- [x] Reconcile disputed prerequisites for Quests 55, 56 and 58; use the stronger multi-source cross-check and show the disagreement in the quest details.
+- [x] Correct Quest 57's reward to Assault Signal based on the item reference and multiple quest sources; preserve the Fire Signal discrepancy.
+- [x] Remove the unsupported extra Quest 43 prerequisite and November 16 expiry from Quest 53; retain Quest 52 as its prerequisite and note the speculative missables-source caveat.
+- [x] Add October 31 Justice and November 16 quest-cutoff reminders to the deadline list.
+- [x] Keep October/November future details behind the existing seven-day spoiler gate.
+- [x] Update offline cache, coverage dashboard, source links, README, AI working instructions, roadmap and regression tests.
+- [ ] December + January: next pair, pending explicit user authorization.
+- [ ] Continue cumulative audit after each future pair.
+
+The datebook now contains 192 dates from May 23 through November 30. October/November are source-reviewed, not in-game-confirmed. User-facing calendar pages must never be sent to the user for accuracy review. This pair is not merged or published until the user explicitly authorizes that step.
+
+
+### October/November validation result
+
+- [x] JavaScript syntax and structural validation passed.
+- [x] GitHub Actions run 46288477317 passed **350/350 smoke tests** on code/test head 443b2ec393af29fded3845215843018460b51ab3. The later 39aeef3 handoff-note commit changed documentation only.
+- [x] PR #26 updated with the full October/November scope and remains open/unmerged pending explicit approval.
+- [ ] GitHub Pages deployment verification, only after an authorized merge.

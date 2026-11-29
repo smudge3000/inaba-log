@@ -53,7 +53,7 @@ Never claim a test, browser check, deployment, or merge succeeded unless the rel
 
 - Never reveal future story developments, character revelations, plot twists, future dungeons/bosses/events, endings, outcomes, or story associations.
 - This applies to code comments that are surfaced in explanations, source notes, documentation, examples, UI text, previews, and user-facing research summaries.
-- The detailed daybook currently covers **May 23–July 31, 2011**. The next planned pair is August + September, but it is gated on June/July being source-reviewed, checked in-game where possible, and accepted by the user as accurate. Do not begin the next pair until that gate is met.
+- The detailed daybook now covers **May 23–November 30, 2011 (192 dates)**. June/July were accepted with documented source limitations; August/September and October/November have been source-reviewed. The next pair is December + January, subject to the user's explicit authorization. Each pair must include a cumulative accuracy audit of every earlier indexed month.
 - Do not casually mention future dates or content in user-facing explanations.
 - Public reference datasets may contain information that is not safe to display. Separate internal reference data from safe-to-show content.
 - Spoiler gates must be conservative and applied to every surface, including default search, filters, autocomplete, cards, tooltips, notifications, and previews. Hiding a section alone is not sufficient if its contents leak elsewhere.
@@ -86,9 +86,9 @@ Never claim a test, browser check, deployment, or merge succeeded unless the rel
 - The user is not a programmer and does not want to be asked to run commands, inspect code, edit files, understand Git, or perform routine technical QA. The assistant should handle repository inspection, research, implementation, automated testing, documentation, branch/PR preparation, and deployment-status checks autonomously.
 - Ask the user only for information that genuinely requires their playthrough observation or a decision that belongs to them. Keep questions brief, spoiler-safe, and nontechnical. Do not ask them to verify June/July events while their latest confirmed date is still May 23; those dates have not yet been reached in the current playthrough.
 - Continue to distinguish source-supported findings, automated test coverage, user-reported site behavior, and actual in-game observations. Never relabel one as another.
-- June/July acceptance remains the user's decision. Do not begin the next calendar pair until the remaining research and available checks are documented and the user explicitly accepts June/July.
+- June/July acceptance was granted on 2026-11-29 with documented source limitations. Do not ask the user to inspect calendars or verify future dates when doing so could spoil their playthrough. In-game observations may be incorporated only when the user naturally reaches the relevant date and can report them without being exposed to future details.
 
-- The detailed day/night daybook covers May 23–July 31, 2011: nine May records, 30 June records, and 31 July records. August + September is the next planned pair, but must not start until June/July accuracy is accepted by the user.
+- The detailed day/night daybook covers May 23–November 30, 2011: 192 records. October/November are source-reviewed, not in-game-confirmed. The next pair is December + January, only after the user explicitly authorizes it.
 
 - The user has authorized planning and indexing both daytime and nighttime activities, important interactions, and relevant conditions for this range.
 - Keep the distinction between general game availability and eligibility in the user's personal save.
@@ -149,7 +149,7 @@ That specification governs:
 - Persona 4 Golden only, with a long-term target of all 205 Personas.
 - Normal two-Persona fusion and fixed special fusion in the initial scope; Triangle Spread is deferred.
 - Searchable profiles, stats, affinities, skills, inheritance, availability, source provenance, and verification.
-- Initial research slice around base levels 22–30, including required lower-level ingredients.
+- First complete Persona indexing milestone: every Persona with P4G base level 1–40 inclusive, with full profiles and normal/special fusion coverage for in-range results. The older 22–30 slice is superseded.
 - Balanced recommendations, with practical availability separated from catalogue completeness.
 - No claims that the full database exists until it has actually been collected and verified.
 - Unknown values remain unknown; never invent affinity, skill, recipe, or inheritance data.
@@ -285,7 +285,7 @@ The following describes known indexed coverage, not a claim that every record ha
 - May schedule candidates are source-supported, not guaranteed NPC appearances. Weather and fixed daily events are marked cross-checked; exact Social Link schedule appearances remain unverified in-game. Keep these confidence levels separate.
 - The May daybook has a dedicated "Optional evening hangouts" section. Do not fold those into regular Social Link availability.
 - The May date-specific schedule reconciliation is complete at the source-review level, not at the in-game-verification level. Some guides disagree, and rank, job, weather, school, and dungeon state can affect availability.
-- The current detailed daybook ends **July 31, 2011**. The next pair is August + September, but do not begin it until June/July are confirmed as accurate by the user. Continue later pairs as October + November, December + January, then February + March; audit and accept each pair before moving to the next.
+- The current detailed daybook ends **September 30, 2011**. Continue later pairs as October + November, December + January, then February + March, subject to explicit user authorization for each pair. Every pair requires a cumulative audit from May 23 through the end of the newly completed pair.
 
 ### Other daily-life reference data
 Known counts from the roadmap and existing data work:
@@ -760,3 +760,175 @@ The user has now requested a full double-check of May–September and a live-sit
 9. Next pair is October + November, but only after the user accepts August/September and explicitly authorizes moving on.
 
 Latest confirmed in-game date remains May 23, 2011. Source review of later months does not confirm any future in-game encounter, rank, event or story progress.
+
+## 2026-11-29 — Current handoff: spoiler-safe cumulative calendar accuracy audits
+
+This section supersedes older calendar-expansion gates and handoff statements above wherever they conflict. Historical entries remain as a record of what was true at the time.
+
+### User review and spoiler boundary
+
+- The user has explicitly said they **cannot inspect the datebooks/calendars to check accuracy**, because reading them may expose story or character spoilers. Never ask the user to review, browse, screenshot, compare, or approve calendar details as a condition of accuracy work.
+- The assistant is responsible for research, source comparison, internal consistency checks, data audits, implementation QA, and regression testing. The user should not be made responsible for catching transcription errors or checking calendar completeness.
+- Ask the user only for genuine playthrough observations or choices that cannot be established from safe external evidence. Only ask when the user has naturally reached the relevant point, and phrase the question without naming or hinting at unconfirmed people, events, or outcomes.
+- A source-review status is not the same as in-game confirmation. Do not pretend that an unobserved in-game condition has been verified. Preserve a clearly labelled unresolved check when necessary; it must not become a user-facing spoiler or a blocker that forces the user to inspect future content.
+
+### Mandatory cumulative audit after every two-month pair
+
+Whenever a new pair of calendar months is researched and implemented, audit **the entire indexed datebook from May 23, 2011 through the end of the newly completed pair**, not only the two new months. For example, after October + November, recheck May through November; after December + January, recheck May through January.
+
+The cumulative audit must check, where applicable:
+1. Every date exists exactly once and month boundaries, weekday/date alignment, and playable-day restrictions are correct.
+2. Daytime and nighttime candidate lists, source attribution, Arcana-only labels, duplicate/missing/transcribed candidates, and the distinction between source-specific candidate sets.
+3. Weather at the stored time granularity, fixed events, school/exam/holiday restrictions, and conflicting forecasts.
+4. Unlocks, prerequisites, rank/route/job/club conditions, prior calls and invitations, dungeon-clear gates, and before/after-clear branches.
+5. Quests, deadlines, one-time books/rewards, missables, optional interactions, and trigger-date versus event-date placement.
+6. Conditional time-slot occupation, story-fixed blocks, homework/work/summer branches, and any effect on normal day/night availability.
+7. Identity masking, neutral wording, seven-day future-detail gating, search/filter/preview/accessibility/link surfaces, and accidental spoilers.
+8. Cross-month rules and transitions, including schedule exceptions that begin or end at month boundaries.
+9. Existing implementation and documentation consistency, including the general calendar, Social Links status helper, coverage counts, app version/cache if code/data changes, and offline asset list where applicable.
+
+When a real error is established, correct the original month rather than merely adding a note to the newest pair. Add or update regression tests so the correction cannot silently regress. Record the source and confidence. If guides disagree and the difference is not material to a deadline, missable, unlock, prerequisite, or major planning decision, document the disagreement without spending disproportionate time trying to force certainty. Never union distinct source lists into an invented exhaustive schedule.
+
+### Evidence and acceptance
+
+- Use the established two-guide policy: Neoseeker as the default route-oriented daily candidate source; Zoel as a separate chronological second opinion. Keep the Golden calendar matrix and other supplementary sources distinct by scope.
+- Distinguish source-listed candidates, independently cross-checked facts, in-game-confirmed observations, and unresolved/conditional information.
+- The user is not required to inspect or accept calendar pages visually. The user's approval is needed for moving to the next pair, not for personally validating every factual entry.
+- Current coverage is May 23–September 30, 2011. June/July acceptance was provided. August/September source review and implementation are complete. The next pair is October + November, but it must not begin until the user explicitly authorizes it.
+- The latest confirmed playthrough checkpoint remains May 23, 2011 unless the user explicitly updates it. Never infer later progress.
+
+### Current repository baseline at this handoff
+
+- Main merge commit: cfd4d727c781178560709153829c95b07f282eac.
+- PR #25, “Complete May–September calendar research and availability reconciliation,” is merged.
+- App version: v0.7.6.
+- Service-worker cache: inaba-web-v076-august-september-daybooks-1.
+- Latest recorded PR-head native smoke suite: 321/321 passed, run 46285616951, job 141417447868.
+- Main contains the May–September daybooks and documentation. GitHub Pages deployment success and live visual inspection were not independently verified in the preceding session; do not claim publication until verified.
+- GitHub Pages is the only intended production host. Do not invoke, open, configure, or rely on Netlify. The pre-existing Netlify GitHub App may post automated PR notifications; that is not use of Netlify by the assistant.
+- This documentation-only workflow update does not change application code, data, save schema, app version, or service-worker cache.
+
+
+## 2026-11-29 — Current handoff: October/November and cumulative May–November audit
+
+This section supersedes earlier handoff statements and pair gates wherever they conflict.
+
+### User instructions that apply to all future updates
+
+- The user explicitly authorized October + November on 2026-11-29.
+- The user cannot inspect calendar pages for accuracy because doing so may expose spoilers. **Never ask the user to review, browse, screenshot, compare or approve calendar details.** The assistant owns source research, cumulative accuracy audits, implementation QA and regression testing.
+- After every two-month pair, audit the complete indexed datebook from May 23 through the end of the new pair. Correct demonstrable errors in the original month, add regression tests, and update source documentation.
+- Keep Neoseeker, Zoel, Golden calendar and quest-specific evidence distinct. Never merge source-specific candidate lists into a fictional exhaustive schedule.
+- Preserve the seven-day future-detail gate and identity masking across every UI surface. The new October/November daybook candidate labels are Arcana-only and conditional; no unconfirmed identities or plot outcomes are included.
+- The latest explicitly confirmed playthrough checkpoint remains May 23, 2011. Do not infer later playthrough progress.
+- For every repository update, give the user a **plain-language changelog**. Explain (1) what changed, (2) why it matters, (3) what they will notice in the site, (4) what remains uncertain, and (5) whether the update is merged/live. Avoid unexplained technical jargon. Include a fresh continuation prompt after every GitHub update.
+
+### Current coverage and research status
+
+- Detailed datebook: May 23–November 30, 2011, **192 date records**.
+- May–September: prior source review and implementation retained; the current cumulative audit rechecked structural date/weekday alignment, candidate duplication, weather shape, source labels and spoiler-safe rendering.
+- October: 31 records.
+- November: 30 records.
+- October/November are source-reviewed, not in-game-confirmed. Do not claim otherwise.
+- Next pair: December + January, pending explicit user authorization.
+
+### October/November data and important corrections
+
+New file: `data/october-november-calendar.js`.
+
+The new month records include three-period Golden calendar weather, separate Neoseeker daytime/nighttime Arcana candidate lists, existing late-calendar time-slot status, fixed event summaries, conditional invitations, prerequisites, deadlines, quest notes and per-date source comparisons.
+
+The cumulative audit corrected these quest records in `data/daily-life.js`:
+- Quest 46 remains September 28; do not duplicate it on October 12.
+- Quests 48–50 are dated October 8 by RPG Site and GameFAQs Activities; the Golden matrix groups them with October 12.
+- Quests 51–52 are dated October 9 by RPG Site and GameFAQs Activities; Neoseeker/Golden calendar list related updates October 13.
+- Quest 53 is dated October 31 by RPG Site, GameFAQs Activities and the Golden calendar; Neoseeker lists November 7. Quest 52 is its prerequisite. Removed an unsupported extra Quest 43 gate and an unsupported hard November 16 expiry. Note that one missables guide speculates it may be affected; complete Quest 52 by November 16.
+- Quest 54 tracker date corrected from November 7 to November 1. Neoseeker lists November 3 and GameFAQs Activities has an uncertain November 6? entry.
+- Quest 55 uses Quest 47 as the stronger prerequisite cross-check (RPG Site, GameFAQs Activities and GameRiv); Zoel and an older quest guide list Quest 42.
+- Quest 56 uses Quest 2 (Zoel, GameFAQs Activities, GameRiv and Golden quest reference); RPG Site lists Quest 1.
+- Quest 57 reward is Assault Signal x3 based on item reference, GameFAQs Activities and multiple quest references; RPG Site/GameRiv list Fire Signal.
+- Quest 58 uses Quest 33 (RPG Site, GameFAQs Activities, GameRiv and Golden quest reference); Zoel lists Quest 19.
+- Quest details now display the source note where a disputed prerequisite or reward exists. Do not hide these differences.
+
+### App and repository status
+
+- App version: v0.7.7.
+- Service-worker cache: `inaba-web-v077-october-november-daybooks-1`.
+- The October/November module is loaded in the Calendar and included in the identity-masking catalog and offline asset list.
+- Coverage dashboard now includes October and November.
+- Deadline reminders include the October 31 Justice checkpoint and November 16 cutoff for Quests 30, 35, 36, 43 and 52.
+- October/November classroom and exam answer records were already present; do not duplicate them.
+- Documentation updated: README, SOURCES, ROADMAP and this AI working README.
+- PR #26 is the active branch/PR for the documentation workflow and October/November work. Branch: `docs/cumulative-calendar-audit-workflow`. It must remain unmerged unless the user explicitly authorizes merging.
+- Main baseline before this PR: `cfd4d727c781178560709153829c95b07f282eac`.
+- App is not live until PR merge and a successful GitHub Pages deployment are verified. Do not claim a live update without evidence.
+- GitHub Pages only. Never invoke, open, configure or rely on Netlify. On PR #26 the repository's pre-existing Netlify GitHub App automatically posted a Deploy Preview notification. The assistant did not open, use or rely on that preview; treat it as an automatic repository integration, not the production site.
+
+### Completed handoff actions
+
+1. New module and edited JavaScript syntax checks passed.
+2. Cumulative structural checks passed for 192 unique dates and all new month records.
+3. Full PR diff was reviewed; it contains the 10 intended files.
+4. PR #26 title/body describe October/November and the cumulative audit.
+5. Final smoke run 46288477317 passed 350/350. PR remains open and unmerged.
+6. User-facing result must be in plain language and include a fresh continuation prompt.
+7. Do not start December + January until the user explicitly authorizes that pair.
+
+
+### Final validation and exact handoff (2026-11-29)
+
+- Latest full code/test head: `443b2ec393af29fded3845215843018460b51ab3`. Subsequent commits on the PR branch only updated the AI handoff, roadmap and automatic-preview integration notice; no application code, calendar data or smoke tests changed. Check PR #26 for the exact current branch head before continuing.
+- GitHub Actions run: `46288477317` — **success, 350/350 smoke tests passed** on code/test head `443b2ec393af29fded3845215843018460b51ab3`, job `141426424948`. All commits after code/test head `443b2ec` were documentation-only; no app code or tests changed.
+- Earlier failing runs were superseded by this final passing run. Do not report those earlier failures as current.
+- PR #26 is open, targets `main`, and remains unmerged. Main remains at `cfd4d727c781178560709153829c95b07f282eac`.
+- App version is v0.7.7; cache key is `inaba-web-v077-october-november-daybooks-1`.
+- This update has not been published to GitHub Pages. Deployment must be verified after a user-authorized merge.
+- Plain-language changelog is now a permanent user preference for every future repository update.
+
+
+### Existing repository integration notice
+
+PR #26 received an automatic “Deploy Preview ready” comment from the repository's pre-existing `netlify[bot]` GitHub App. This was triggered by the existing repository integration. The assistant did not open the Netlify link, use the preview, or configure Netlify. GitHub Pages remains the only intended production host. If the user wants the automatic preview notification prevented on future PRs, ask before changing repository integrations or GitHub App settings.
+
+
+## 2026-11-29 — Authoritative Persona 1–40 priority and current handoff
+
+This addendum supersedes older forward-looking Persona ranges, research priorities and any stale next-pair statements elsewhere in this historical handoff. Preserve older entries as history; use this section and the current `PERSONA_RESEARCH_SPEC.md` / `ROADMAP.md` for next actions.
+
+### Current priority order
+
+1. Daily-life Quick Reference.
+2. **Complete Persona indexing for every P4G Persona with base level 1–40 inclusive.** This comes before fishing/bug-catching.
+3. Fishing and bug-catching tracker, only after Persona 1–40 is fully researched, validated and integrated.
+4. Gardening and harvest planner.
+5. Shopping and item guide.
+6. Search improvements and connected trackers.
+7. Remaining Persona levels toward the long-term all-205 compendium.
+8. Optional activities and collections.
+
+### Persona 1–40 scope and completion gate
+
+- Base level means the canonical compendium/fusion base level, not the trained level of a Persona in the player's roster.
+- Establish the exact in-range Persona roster and expected count from independent Persona 4 Golden sources before filling profiles.
+- Every in-range Persona needs canonical identity, Arcana, base level, all five stats, all seven affinities, initial skills, every natural level-up skill with exact learn level, skill mechanics where verifiable, inheritance type/categories/restrictions, acquisition and availability gates, normal/special fusion eligibility, spoiler tier, editorial practical role, field-level sources and confidence.
+- Complete every valid normal two-Persona recipe and fixed special recipe that produces an in-range result. Include out-of-range ingredient records where needed, but do not imply they have complete profiles unless they fall within levels 1–40. Triangle Spread remains deferred.
+- Keep general reference data separate from the user's personal roster, inventory, level, Social Link ranks and progress. Never infer current eligibility from the May 23 checkpoint or expected route.
+- Do not guess missing values. Preserve source disagreements and mark unknown/unverified fields explicitly. Use P4G-specific sources and independent cross-checks; record source roles and access dates in `SOURCES.md`. Do not copy guide prose or artwork.
+- Maintain strict spoiler protection across search, autocomplete, visible text, accessible labels, tooltips, previews, links and recommendations. Do not expose unconfirmed identities or story associations. The seven-day calendar boundary remains independent.
+- The current `data/persona-index.js` contains 20 starter entries in the older 22–30 band. This is partial data only. Do not describe the 1–40 index, or all 205 Personas, as complete.
+- Work in subphases: canonical roster/count; complete profiles and skills/affinities/inheritance; acquisition/spoiler metadata; full in-range-result fusion matrix; UI integration and regression tests. The overall 1–40 milestone is not complete until all are done.
+
+### Current repository and release state
+
+- Repository: https://github.com/smudge3000/p0gger0n1
+- Live site: https://smudge3000.github.io/p0gger0n1/
+- Hosting: GitHub Pages only. Do not use Netlify or Netlify previews.
+- Active release candidate: PR #26, branch `docs/cumulative-calendar-audit-workflow`, targeting `main`. Its October/November datebook and cumulative May–November audit remain part of the pending release. The user's request to update the site authorizes publication after validation; verify the PR head and CI before merging, then verify the Pages deployment.
+- PR #26 app baseline: v0.7.7; service-worker cache `inaba-web-v077-october-november-daybooks-1`. The Persona-priority documentation update does not itself require a new app version or cache change.
+- Main baseline before PR #26: `cfd4d727c781178560709153829c95b07f282eac` (recheck live GitHub state before acting).
+- Detailed datebook: May 23–November 30, 2011, 192 dates. October/November are source-reviewed, not in-game-confirmed. The latest explicitly confirmed playthrough date remains May 23, 2011.
+- Do not ask the user to inspect future calendar pages or perform technical QA. They are not a programmer; the assistant handles research, repository work, tests and deployment checks.
+
+### Next-chat task
+
+Begin by reading this entire file, then `PERSONA_RESEARCH_SPEC.md`, `ROADMAP.md`, `SOURCES.md`, and the current `data/persona-index.js` / Persona implementation. Verify the live GitHub state and whether PR #26 has been merged/deployed. Then start the authorized work in priority order: Daily-life Quick Reference, followed by the canonical P4G Persona base-level 1–40 roster and profile research. Do not start fishing until the complete Persona 1–40 acceptance gate is met. Never assume the user has progressed beyond May 23, 2011, never expose unconfirmed identities, preserve local saves, and provide a fresh continuation prompt after every repository update.

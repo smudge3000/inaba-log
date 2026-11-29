@@ -700,17 +700,16 @@ const quests=[
   "Talk to both twins to relay messages",
   "3 Super Sonic",
   [
-   52,
-   43
+   52
   ],
   [],
-  "2011-11-16",
-  ""
+  "",
+  "Quest 53 is listed with Quest 52 as its prerequisite. RPG Site and GameFAQs Activities do not list a separate November 17 cutoff, though one missables guide speculates it may be affected. Complete Quest 52 by November 16; the tracker does not add an extra Quest 43 requirement."
  ],
  [
   54,
   "Find My Pet",
-  "2011-11-07",
+  "2011-11-01",
   "Okina · worried woman",
   "Approach unfamiliar dog over 3 days; give Steak Skewer",
   "Haikara Shirt",
@@ -719,7 +718,7 @@ const quests=[
    "Okina"
   ],
   "",
-  ""
+  "Zoel, the Golden calendar and RPG Site list November 1; Neoseeker lists November 3, while GameFAQs Activities marks November 6? as uncertain. November 1 remains the strongest earliest-date cross-check."
  ],
  [
   55,
@@ -729,11 +728,11 @@ const quests=[
   "Quiz options 2, 3, 3, 2",
   "Chewing Soul",
   [
-   42
+   47
   ],
   [],
   "",
-  ""
+  "Prerequisite disagreement: Zoel and one older quest guide list Quest 42; RPG Site, GameFAQs Activities and GameRiv list Quest 47. The tracker uses Quest 47 as the stronger cross-check; check the in-game request if it does not appear."
  ],
  [
   56,
@@ -747,7 +746,7 @@ const quests=[
   ],
   [],
   "",
-  ""
+  "Prerequisite disagreement: Zoel, GameFAQs Activities, GameRiv and the Golden quest reference list Quest 2; RPG Site lists Quest 1. The tracker uses Quest 2 as the stronger cross-check."
  ],
  [
   57,
@@ -755,7 +754,7 @@ const quests=[
   "2011-11-22",
   "Practice building 2F · student",
   "Classy Lumber: Angry Table, dungeon 6, 5–6F",
-  "3 Assault Signal",
+  "3 Assault Signal", 
   [
    46
   ],
@@ -775,7 +774,7 @@ const quests=[
   ],
   [],
   "",
-  ""
+  "Prerequisite disagreement: RPG Site, GameFAQs Activities, GameRiv and the Golden quest reference list Quest 33; Zoel lists Quest 19. The tracker uses Quest 33 as the stronger cross-check."
  ],
  [
   59,
