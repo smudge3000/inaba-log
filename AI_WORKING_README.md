@@ -305,7 +305,7 @@ Verified repository baseline when this section was written:
 - Latest app service-worker cache key in the current PR: `inaba-web-v068-june-july-daybook-1`.
 - Latest app-content update: **PR #21**, June–July day/night daybook, currently open and not merged.
 - Current branch: `feat/june-july-daybook`.
-- Current PR head commit: `3c05e5449f7253aa2c90469afbc89ffb3d14910e` (superseded if this README-only follow-up commit lands).
+- App-code commit: `3c05e5449f7253aa2c90469afbc89ffb3d14910e`; a documentation-only follow-up commit is also included in PR #21. Read the live branch head from GitHub before making further edits.
 - PR #18 merge commit: `1dac3a57330dff723a6c5bfca020f5dcdfb6e22c`.
 - PR #18 changed `data/may-calendar.js`, `index.html`, `sw.js`, `SOURCES.md`, `ROADMAP.md`, and `tests/smoke.cjs`.
 - PR #18 added a separate optional evening hangout section, reconciled duplicated/weakly supported time-slot placements, clarified rank-dependent timing, preserved a source disagreement as a review candidate, and documented that remaining in-game spot checks are outstanding.
