@@ -1150,3 +1150,38 @@ The two existing afternoon/evening plan fields continue to use the same `state.s
 - Candidate rows and associated notes remain encounter-filtered. The seven-day future-detail boundary remains independent and unchanged.
 - Existing `state.slots[date].Afternoon/Evening`, `state.journal`, local-storage key `inaba-log-v01`, save schema, stable IDs and JSON backup compatibility remain unchanged. No save migration or new personal-progress field.
 - This is UI consolidation over existing May–November data, not a new calendar-research milestone. December–January remains unauthorized. Candidate is not merged or live; no deployment without explicit authorization.
+
+
+## 35. Skill-card acquisition location research checkpoint (2026-11-29)
+
+The first authorized Persona research priority has started: **skill-card acquisition locations**. This is a source-audit stage only. No skill-card dataset, search UI or new script has been added yet. Keep the card index separate from the 183 natural-skill definitions; missing natural-skill data is not proof that a card does not exist.
+
+### Sources added or cross-checked
+
+- Megami Tensei Wiki P4G skill-card table: candidate card names, Shuffle Time ranks, Marie repeat-purchase prices, Chagall donor Persona/learn level and first-acquisition footnotes; it cites the 2012 Japanese Complete Guide, pp. 376–403.
+- GameFAQs TenSquare3 and Raidramon0: English card catalogues, rank/dungeon summaries and donor learn levels. Their dungeon-range claims differ on Hollow Forest.
+- HayateButler Steam guide: rank pools, explicit low-rank-drop caveat, Chagall list and Marie re-purchase behavior. The page is currently flagged as removed; treat as archived secondary evidence.
+- Bright Rock Media and Kamigame: additional rank, donor and price cross-checks; Kamigame is Japanese.
+- AppMedia Japanese P4G dungeon pages: independent floor-specific Shuffle Time rank tables for Yukiko's Castle, Steamy Bathhouse, Marukyu Striptease, Void Quest, Secret Lab, Heaven, Magatsu Inaba/Mandala, Hollow Forest and Yomotsu Hirasaka.
+- Koro The Silver Wolf's Steam 100% Skill Cards Checklist and linked Google Sheet: compiled card list, Chagall donors/learn levels and per-card rank claims. The author says it compiles several guides and credits Jakkufurosuto for location information; do not treat it as an independent primary source.
+
+### Dungeon rank claims to preserve
+
+- AppMedia: Yukiko Castle floors 1–3 rank 1, floors 4–7 ranks 1–2; Bathhouse all floors 1–3; Marukyu floors 1–2 ranks 1–3 and floors 3–10 ranks 1–4; Void Quest ranks 2–6; Secret Lab B1–B2 ranks 3–6 and B3–B8 ranks 3–7; Heaven 1st/2nd Heaven ranks 4–7 and 4th–9th Heaven ranks 4–10 (3rd Heaven is omitted, do not infer); Magatsu Inaba ranks 5–10 and Magatsu Mandala ranks 4–10; Yomotsu floors 1–6/8 ranks 5–10 and floor 7 ranks 7–10. AppMedia does not show a skill-card rank table for Hollow Forest.
+- GameFAQs TenSquare3 and the HayateButler Steam guide summarize Marukyu as 2–4 and Void Quest as 3–6; AppMedia includes rank 1 in early Marukyu floors and rank 2 in Void Quest. Preserve both.
+- English guides often group Magatsu Inaba and Mandala as one 4–10 location; AppMedia separates them, with rank 4 only in Mandala and rank 5–10 in Magatsu Inaba.
+- Heaven: AppMedia includes rank 10 on later floors; English guides list 4–9. Hollow Forest: TenSquare3/Bright Rock list 4–10; Raidramon0, Steam, Koro and AppMedia's missing table support no card availability. Do not mark this resolved.
+- Steam says lower-rank cards can still drop in later dungeons at low probability even when omitted from its displayed rank bands. Keep this note separate from the standard rank table.
+
+### Per-card conflicts and acquisition mechanics
+
+- Assault Dive: rank 3 is supported by most sources, but TenSquare3 also lists rank 2.
+- Trafuri: rank 4 in Megami Tensei Wiki, TenSquare3, Kamigame and AppMedia; rank 3 in the HayateButler Steam guide; rank 2 in Koro's checklist. Keep all claims.
+- Three party-wide buff card prices have a ¥35,000 versus ¥25,000 disagreement. Do not silently replace the aggregate table's ¥25,000 values.
+- Megami Tensei Wiki footnotes classify 15 cards as Shuffle-Time-only, five as Chagall-only and two additional Tanaka offers (Growth 2 and Auto-Mataru). Treat as candidate classifications pending row-by-row reconciliation.
+- Steam says Chagall Cafe in Okina City unlocks after three scooter outings, is visited during the day for ¥5,000 and allows one eligible Persona card extraction per visit; first visit yields Dia. It says extracted card icons disappear, but a re-summoned Persona can be used again. Marie registration/re-purchase is a repeat route, not first acquisition. Keep these as source claims until in-game verification.
+- Tanaka Sunday TV shopping offers are additional first-acquisition routes, not Marie prices. Do not expand into December–January calendar research; the January timing claim remains unverified in this stage.
+
+### Next step
+
+Build a row-by-row card catalogue with stable card IDs, canonical P4G skill names, source-specific Shuffle Time rank claims, source-specific dungeon pools, Chagall donor and exact learn level, first-acquisition exclusivity, Marie repeat-purchase price, Tanaka alternatives, confidence and unresolved disagreements. Do not merge the sources into a single “correct” rank where they disagree. After card rows are reconciled, add the data module and tests. Then proceed to recipe-specific inherited-skill chains. Do not start fishing or bug-catching, and do not begin December–January calendar research without authorization.
