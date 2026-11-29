@@ -316,17 +316,17 @@ Counts are inventory indicators only. They do not establish correctness, complet
 Verified repository baseline after PR #21 and the current documentation follow-up:
 - Default branch and production branch: `main`.
 - Latest observed main SHA: `132ec4f7e1938ace0262219608d62efc87a31850`. Recheck the live ref before any edit.
-- App release label: **v0.7.2**.
-- App service-worker cache key: `inaba-web-v072-bathhouse-encounter-mask-1`.
+- App release label: **v0.7.3**.
+- App service-worker cache key: `inaba-web-v073-july-study-invitation-qa-1`.
 - PR #21, **Add June/July day-night indexes and project-wide spoiler protection**, was squash-merged on 2026-11-29 as `49c92b13fd80a870c1b799816ec5ad5ff40e943a`.
 - PR #21 base SHA: `7bec8880fca70a447195f2aa2768f580b4f25c13`; PR head before merge: `d80a7e92c4b85f289e2bee25bf17f1fba3b6fdd6`.
 - PR #21 contained 138 commits, 15 changed files, 845 additions, and 112 deletions.
 - Native main-branch smoke run: **46228486602**, job **141238756106**, Node **v22.23.5**, `node tests/smoke.cjs` **268/268 passed**.
 - GitHub Pages build/deployment run: **46228486132**; build job **141238757445** and deploy job **141238795986** succeeded. Live visual inspection remains outstanding.
 - No Netlify preview was opened or used. The pre-existing Netlify GitHub App may continue posting automated statuses until the repository owner disconnects it.
-- Current documentation/regression follow-up: PR #22, https://github.com/smudge3000/p0gger0n1/pull/22; branch `docs/june-july-qa-paired-calendar-plan`, targeting `main` at `132ec4f7e1938ace0262219608d62efc87a31850`. The pre-AI-README-sync branch head was `a19a3b29b9acc5beff498c757a9e190d036c0480`; the AI README sync and its consistency cleanup advance the branch, so read the live PR head rather than relying on that pre-sync SHA.
-- PR #22 began with four content commits and four changed files (+78 / -6); subsequent AI README synchronization and consistency commits brought it to five changed files: README.md, AI_WORKING_README.md, ROADMAP.md, SOURCES.md, and tests/smoke.cjs. The exact commit count and additions/deletions are dynamic; read live PR metadata. It adds four smoke assertions and does not change application code, save data, or the service-worker cache.
-- PR #22 native smoke run: 46229113802, job 141240707222, Node v22.23.5, 272/272 passed on head e1eba1d1005851c22c5d9c6fe7fce17e2b25b430. This final AI README status sync advances the branch; recheck the live head and latest run before further edits. The 268/268 main-branch result above is separate baseline evidence.
+- Current June/July source-reconciliation follow-up: PR #22, https://github.com/smudge3000/p0gger0n1/pull/22; branch `docs/june-july-qa-paired-calendar-plan`, targeting `main` at `132ec4f7e1938ace0262219608d62efc87a31850`. The branch head before this AI README sync was `4e55d6b6b8916aa6f1303bd01b04c7fde59cfafa`; this sync advances the branch, so read the live PR head and latest Actions run before further edits.
+- PR #22 now spans README.md, AI_WORKING_README.md, ROADMAP.md, SOURCES.md, tests/smoke.cjs, data/july-calendar.js, index.html, and sw.js. Exact commit count and diff totals are dynamic; read live PR metadata. It adds four new July-specific regression assertions on top of the four original QA assertions. No app logic, local-storage key, save schema, JSON backup format, or user progress changed.
+- The previous PR #22 native smoke run was 46229197362, job 141240969404, Node v22.23.5, 272/272 passed on the previous head `5789ff138ade7b2c3476857ecde62b411d196eff`. The July data/test/documentation update and this AI README sync advance the branch; check the latest Actions run on the live head before further edits. The 268/268 main-branch result above is separate baseline evidence.
 
 - PR #18 merge commit: `1dac3a57330dff723a6c5bfca020f5dcdfb6e22c`.
 - PR #18 changed `data/may-calendar.js`, `index.html`, `sw.js`, `SOURCES.md`, `ROADMAP.md`, and `tests/smoke.cjs`.
@@ -415,6 +415,8 @@ Final pre-edit checklist:
 - **2026-11-29:** Expanded the document into a living project handoff after auditing the current `main` branch, roadmap, source ledger, Persona research specification, app entry point, data modules, strategist, coverage audit, tests, and service worker. Added current architecture, data coverage, release baseline, source caveats, known documentation discrepancy, next priorities, and mandatory same-PR documentation updates.
 - **2026-11-28:** User explicitly authorized the detailed day/night calendar expansion through July 31, 2011. Made the fresh continuation prompt mandatory after every GitHub update and clarified that the user merges PRs unless they explicitly ask otherwise.
 
+
+- **2026-11-29:** Updated the July 11–17 study/invitation research, documented route-specific rank-condition disagreement and the July 16 matrix discrepancy, added the July 17 missable-book reminder, bumped app label/cache to v0.7.3, and added regression assertions.
 
 ## 24. Historical June–July daybook implementation snapshot (v0.6.8; superseded by v0.7.2)
 
@@ -514,9 +516,9 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 - Branch: docs/june-july-qa-paired-calendar-plan
 - Base: main, at 132ec4f7e1938ace0262219608d62efc87a31850 when the branch was created.
 - The branch began with four content commits and four changed files (+78 / -6): README.md, ROADMAP.md, SOURCES.md, and tests/smoke.cjs. Subsequent AI working README synchronization and consistency commits brought it to five changed files. The exact commit count and diff totals are dynamic; read live PR metadata and the branch ref.
-- The four added smoke assertions cover all 61 daily candidate arrays, Arcana-only labels, exact Neoseeker source notes, duplicate Arcana candidates, and the seven June / eight July optional evening-hangout dates.
-- PR #22 is documentation and regression coverage only. No app code, save schema, local-storage key, backup format, user progress, or service-worker cache changed.
-- The latest main-branch test result before this PR was 268/268. PR #22's latest observed native smoke run was 46229113802, job 141240707222, Node v22.23.5, 272/272 passed on head e1eba1d1005851c22c5d9c6fe7fce17e2b25b430. This final AI README status synchronization advances the branch, so check the new head's Actions run before further edits.
+- The original four added smoke assertions cover all 61 daily candidate arrays, Arcana-only labels, Neoseeker provenance, duplicate candidates, and the seven June / eight July optional evening-hangout date sets. Four additional assertions now cover the July 11 fixed group study, July 15 route-specific rank uncertainty, July 17 event identity/book reminder, and rendered July 11 study section.
+- PR #22 now includes documentation, regression coverage, one July daybook data clarification, the v0.7.3 label, and a service-worker cache bump. It does not change app logic, save schema, local-storage key, backup format, or user progress.
+- The latest main-branch test result before PR #22 was 268/268. The previous PR #22 run was 46229197362, job 141240969404, Node v22.23.5, 272/272 on head `5789ff138ade7b2c3476857ecde62b411d196eff`. The current data/test/docs and AI README updates advance the branch; recheck Actions on the live head.
 
 ### Research review status
 
@@ -525,10 +527,35 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 - The June 11 → June 12, July 2 → July 3, and July 15 → July 17 invitation sequences were cross-checked against Zoel's day-by-day guide. Trigger dates and event dates remain separate records.
 - The Golden calendar availability matrix has a different scope from the Neoseeker Daytime/Night Meetings lists. Its Day, Night, Varies, Study, Phone1/Phone2, Junes and Ride entries are not a one-to-one candidate roster. The matrix is guidebook-derived, explicitly marked as needing research, and has apparent early-July alignment issues. Keep those discrepancies visible.
 - June 25 weather remains reconciled. July 12 evening weather remains disputed between the Golden calendar / TenSquare3 and the July monthly walkthrough.
-- Source review is not in-game confirmation. Remaining rank/job/weather/fixed-event/dungeon-clear prerequisites and real-device checks are outstanding.
+- July 11's fixed group study and July 12–17 study events were checked against the Neoseeker daily guide. The July 17 study and day-off invitation are the same conditional event, with a missable book opportunity. The July 15 phone trigger has route-specific rank conditions that conflict across guides; no universal threshold is coded. The July 16 matrix-only Study marker under Justice is not added to the four walkthrough-supported candidates.
+- Source review is not in-game confirmation. The July 12 evening-weather conflict, July 15 invitation eligibility, remaining save-dependent rank/job/weather/dungeon conditions, and real-device checks remain outstanding.
 
 ### Next calendar expansion sequence
 
 - Next pair: August + September, only after June/July are accepted as accurate by the user.
 - Later pairs: October + November, December + January, then February + March.
 - Research, implement, test, and accept each pair before beginning the next. Do not start August/September early, and do not infer authorization to expand from this plan alone.
+
+
+## 29. July study and invitation source reconciliation (2026-11-29)
+
+### Changes in PR #22
+
+- Added a July 11 fixed group-study event while keeping the daytime free-time slot story-occupied.
+- Rechecked the July 12–17 study opportunities against the Neoseeker day-by-day guide and supporting GameFAQs sources.
+- Clarified that the July 17 group-study and day-off invitation records describe one conditional event, not two separate time slots. The event carries a missable book opportunity.
+- Kept the July 15 room-entry phone trigger conditional. The rank threshold differs across guides and Strength club routes, so do not encode a single universal threshold.
+- Documented the extra July 16 Study marker in the guidebook-derived matrix that is not corroborated by the date-specific walkthrough's four-option study list. Do not add it as a guaranteed candidate.
+- Preserved the July 12 evening-weather conflict and the July 2 weekday discrepancy.
+- Updated `index.html` to v0.7.3 and `sw.js` to cache key `inaba-web-v073-july-study-invitation-qa-1`.
+- Added four July-specific smoke assertions. The suite is expected to contain 276 checks after the existing 272; verify the actual Actions result before claiming success.
+
+### Verification and remaining limits
+
+- PR #22 remains open and unmerged. No merge or production deployment is authorized by this update.
+- No application logic, local-storage key, save schema, JSON backup format, or user progress changed.
+- GitHub Pages remains the only production host. Ignore automated Netlify statuses and do not open Netlify previews.
+- Source review is substantially reconciled for the June/July candidate lists, optional hangouts, key invitations, fixed study events, and known source conflicts. It is not in-game confirmation.
+- July 12 evening weather and July 15 invitation rank eligibility remain unresolved; exact date-specific appearances and save-dependent prerequisites still need in-game checking where possible.
+- Real iPhone, desktop browser, offline, and live visual checks remain outstanding.
+- Do not begin August + September until the user reviews and accepts June/July as accurate.
