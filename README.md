@@ -32,11 +32,17 @@ The app masks unconfirmed character and story-related identities across rendered
 
 ## Persona research progress (2026-11-29)
 
-The base-level 1–40 milestone is complete in the combined feature branch: **90 full Persona profiles**, **598 natural skill progression rows**, **183 skill definitions**, **6,160 normal two-Persona recipes**, **two fixed special recipes**, and a **205-entry ingredient index**. All in-range profiles include five stats, seven affinities, inheritance categories, acquisition methods, Shuffle Time pools, protagonist-level gates, source provenance and spoiler metadata.
+**Status: the 1–40 dataset foundation is published; the research acceptance audit is still open.** The current implementation contains **90 full profiles**, **598 natural skill progression rows**, **183 natural skill definitions**, **6,160 normal two-Persona recipes**, **two fixed special recipes**, and a **205-entry ingredient index**. All 90 in-range profiles have five stats, seven affinities, skill progression, inheritance metadata, acquisition-method fields, fusion-level gates, spoiler metadata and field-level provenance.
 
-Source disagreements are not hidden: 77 inheritance profiles are cross-checked, nine are provisional, four profile-level source disagreements are recorded, one skill-name terminology disagreement is documented, and one recipe-count disagreement is shown in the fusion UI. The remaining 115 Personas are ingredient summaries only; the all-205 full compendium is a later milestone. Triangle Spread remains deferred.
+The published dataset is not yet a fully closed acquisition/prerequisite reference:
+- socialLinkRequirement is null on all 90 profiles; storyPrerequisites and unlockConditions are empty on all 90. These empty values are **not evidence that no condition exists**.
+- 75 profiles have listed Shuffle Time pools. The other 15 are not unexplained missing dungeon entries: the P4G compendium references checked so far classify them as initial- or fusion-acquired, including fixed special-fusion routes. Individual routes and any story/Arcana access conditions still need explicit structured provenance.
+- Maximum-rank Social Link fusion gates apply to top-tier Arcana Personas outside this 1–40 base-level band. Story access to the added Arcanas is a separate prerequisite and must remain identity-safe.
+- Nine Ailment-inheritance profiles remain provisional because the main reference chart omits that row. Four Support-inheritance profiles retain a source disagreement. The skill-name terminology and fusion recipe-count disagreements also remain documented.
+- The 183-skill catalog contains natural skill definitions, not a structured skill-card acquisition catalogue. It currently has no skill-card location fields. Recipe-specific inheritance chains and skill-card acquisition are outstanding.
+- Triangle Spread is not included. The 115 out-of-range ingredient entries are summaries, not full profiles.
 
-All 90 profiles and all 205 ingredient identities remain behind encounter confirmation. The seven-day future-detail boundary is independent. The combined GitHub PR #28 also contains the Daily-life Quick Reference. It is merged into main as c7ecb57, the GitHub Pages deployment succeeded, and the main-branch automated smoke suite passed 386/386. Fishing and bug-catching are now the next research priority.
+Do not describe Persona 1–40 research acceptance as fully complete yet. The next work is the focused acquisition/prerequisite and source-disagreement audit, followed by the fishing and bug-catching tracker.
 
 ## Development
 
@@ -53,7 +59,7 @@ Changes should be made on feature branches and submitted as pull requests target
 
 ## Latest repository update (2026-11-29)
 
-PR [#28](https://github.com/smudge3000/p0gger0n1/pull/28) merged into `main` as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`, publishing the Daily-life Quick Reference and the completed Persona base-level 1–40 research milestone. The app is v0.7.9 with service-worker cache `inaba-web-v079-persona-1-40-complete-1`. Main-branch GitHub Actions smoke tests passed **386/386** (run 46297192168), and the GitHub Pages build/deployment succeeded (run 46297192089). No real-browser visual inspection is claimed.
+PR [#28](https://github.com/smudge3000/p0gger0n1/pull/28) merged into main as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. Current main is 3739880e9645c2cbcaec81e757d013f4bbcf3143, app version v0.7.9, with service-worker cache inaba-web-v079-persona-1-40-complete-1. GitHub Pages deployment run [46297433487](https://github.com/smudge3000/p0gger0n1/actions/runs/46297433487) completed successfully; main smoke run [46297433734](https://github.com/smudge3000/p0gger0n1/actions/runs/46297433734) passed. The smoke suite is mocked-DOM automation, not real-browser visual QA.
 
 ## June/July source research follow-up (2026-11-29)
 
@@ -117,4 +123,4 @@ PR [#26](https://github.com/smudge3000/p0gger0n1/pull/26) was merged into `main`
 
 PR [#28](https://github.com/smudge3000/p0gger0n1/pull/28) is open on `feat/daily-life-quick-reference`. It proposes a new Daily Life Quick Reference screen that consolidates the current date's weather and time-slot status, verified no-slot checks, time-consuming activity reminders, cooking opportunities, the existing book radar, shopping links, errands by area, and upcoming deadline reminders. It reuses existing app data and preserves the seven-day future-detail boundary and rendered-output identity guard.
 
-The branch app label is v0.7.8 with service-worker cache `inaba-web-v078-daily-life-quick-reference-1`. The production `main` branch remains v0.7.7 until PR #28 is explicitly authorized and merged. No save key, save schema, JSON backup format, stable ID, or personal progress data is changed. Full shop stock, TV-shopping offers, vending-machine rotations and all item prices remain incomplete. Persona base-level 1–40 research is next after this Quick Reference; fishing/bug-catching tracker work remains blocked until that Persona milestone is complete. The feature code/test head `658af112284cde7cb55885cb818e3e5459c4633a` passed **365/365** native Node smoke checks (GitHub Actions run [46292262405](https://github.com/smudge3000/p0gger0n1/actions/runs/46292262405)). Later handoff-only documentation syncs do not change application code; check the latest PR status before merge. No live deployment or real-browser visual inspection is claimed for this open PR.
+**Historical pre-merge snapshot (superseded):** At the time this paragraph was written, PR #28 was still open, the feature branch carried v0.7.8, and main was v0.7.7. PR #28 was subsequently merged and published as recorded in the current status above. The old 365/365 branch check belongs to that earlier revision; it is not the current main-branch test result.
