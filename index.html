@@ -189,7 +189,6 @@ function monthlyCalendarCard(d){
  '<p><b>Free time:</b> Day '+esc(x.freeTime.day)+' · Night '+esc(x.freeTime.night)+'</p>'+
  '<h3>Verification &amp; source quality</h3><p class="small">Weather: '+esc(audit.weather||'unverified')+' · Fixed daily events: '+esc(audit.dailyEvents||'unverified')+' · Social Link schedules: '+esc(audit.socialLinks||'unverified')+'</p>'+
  '<h3>Guide comparison</h3><p class="small">'+esc(audit.dateNotes?.[d]?.labels?.join(' · ')||'Check in-game')+' · '+esc(audit.dateNotes?.[d]?.note||audit.guidePolicy)+'</p>'+
- '<h3>Guide comparison</h3><p class="small">'+esc(audit.dateNotes?.[d]?.labels?.join(' · ')||'Check in-game')+' · '+esc(audit.dateNotes?.[d]?.note||audit.guidePolicy)+'</p>'+
  '<p class="small">'+esc(audit.note||'Check prerequisites and in-game availability before planning around a candidate.')+'</p>'+
  '<h3>Daytime Social Link candidates</h3>'+mayActivityRows(monthlyCandidateRows(d,'day'))+
  '<h3>Nighttime Social Link candidates</h3>'+mayActivityRows(monthlyCandidateRows(d,'night'))+
@@ -222,6 +221,7 @@ function mayCalendarCard(d){
  const w=x.weather||['Not indexed','Not indexed','Not indexed'];
  const audit=x.verification||{};
  return card('May daybook · '+esc(dateLabel(d)),
+ '<h3>Guide comparison</h3><p class="small">'+esc(audit.dateNotes?.[d]?.labels?.join(' · ')||'Check in-game')+' · '+esc(audit.dateNotes?.[d]?.note||audit.guidePolicy)+'</p>'+
  '<p><b>Weather:</b> Morning '+esc(w[0])+' · Afternoon '+esc(w[1])+' · Evening '+esc(w[2])+'</p>'+
  '<p><b>Free time:</b> Day '+esc(x.freeTime.day)+' · Night '+esc(x.freeTime.night)+' · <b>Fox:</b> '+esc(x.fox)+'</p>'+
  '<h3>Verification &amp; source quality</h3><p class="small">Weather: '+esc(audit.weather||'unverified')+' · Fixed daily events: '+esc(audit.dailyEvents||'unverified')+' · Social Link schedules: '+esc(audit.socialLinks||'unverified')+'</p>'+
