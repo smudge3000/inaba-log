@@ -1,4 +1,4 @@
-const CACHE='inaba-web-v059-content-coverage-1';
+const CACHE='inaba-web-v060-spoiler-books-1';
 const ASSETS=['./','./index.html','./data/daily-life.js','./data/late-calendar.js','./data/expansion.js','./app/strategist.js','./app/coverage.js','./lite.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 const base=new URL(self.registration.scope);
 const allowed=new Set(ASSETS.map(p=>new URL(p,base).href));
