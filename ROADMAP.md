@@ -71,7 +71,7 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - [x] Static Pages configuration, relative asset paths, scoped service worker cache and ignored local save exports
 - [x] 65 simulated-browser checks passed
 - [ ] Owner enables Pages in repository settings (main / root), tests actual browser and imports private backup
-- [ ] Retire Netlify only after confirming transfer; prior commit history is not scrubbed
+- [ ] Disconnect the pre-existing Netlify GitHub App from repository settings. Production hosting is GitHub Pages only; do not use Netlify deploys or previews.
 
 ## v0.5.4 — Personal access
 - [x] No-index directives and private backup transfer instructions
