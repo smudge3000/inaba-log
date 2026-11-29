@@ -986,3 +986,15 @@ This earlier handoff predates PR #28 and is retained as history. For the current
 3. Once the Quick Reference update is complete, begin the canonical Persona 4 Golden base-level **1–40 inclusive** research milestone. Read `PERSONA_RESEARCH_SPEC.md` in full again before Persona work. Start with independent roster/count verification; do not assume the existing 20-entry 22–30 slice is complete.
 4. Do not begin fishing/bug-catching tracker work until Persona 1–40 is fully researched, validated, integrated and documented. Do not begin December + January calendar research without explicit authorization.
 5. Latest confirmed in-game checkpoint remains **May 23, 2011**. Never infer later progress or expose unconfirmed identities.
+
+## 13. Current Persona research branch status (2026-11-29)
+
+- Working branch: feat/persona-1-40-quick-reference, based on the open Quick Reference work from PR #28. It is not merged into main.
+- Main remains v0.7.7. Working branch app version is v0.7.9 with service-worker cache inaba-web-v079-persona-1-40-research-1.
+- data/persona-index.js now contains 90 Golden base-level 1–40 records and 598 natural-skill learnset rows. Each record has identity, Arcana, base level, five stats, seven affinities, learnset, inheritance type, source provenance and an explicit availability verification state. The prior 20 acquisition-location notes are preserved; 70 locations/gates remain unverified.
+- index.html now displays natural skill progression and clearly labels incomplete fields. All Persona records remain future-tier by default and use the existing reveal plus identity-confirmation safeguards.
+- app/coverage.js now reports the 90-record research state without claiming completion. tests/smoke.cjs includes 1–40 count, schema, learnset, special-only and display checks.
+- The 1–40 milestone is NOT complete. Remaining required work: verify skill mechanics (effect/category/element/target/cost/restrictions), complete inheritance eligibility/exclusions, acquisition/story/level/Social Link gates, field-by-field independent checks, and every valid normal and fixed special recipe producing an in-range result. Validate recipes against Golden-specific charts/calculators and test the complete matrix.
+- Do not start fishing/bug-catching before those criteria are met. Do not begin December/January calendar expansion without the user's separate authorization.
+- The user has authorized merging the combined Quick Reference + Persona work only after the Persona milestone is complete and all tests pass. Do not merge early. No GitHub Pages publication has occurred for this branch.
+
