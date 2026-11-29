@@ -1953,9 +1953,9 @@ const personaIndexData = [
           "rpgsite-p4g-special-fusion",
           "mtwildwood-p4g-persona-profiles"
         ],
-        "status": "source_disagreement",
+        "status": "source_reviewed",
         "lastChecked": "2026-11-29",
-        "note": "Star Spread unlock timing is reported as July 10 or July 20 by P4G-specific guides; retain both candidates."
+        "note": "The advanced 4–6 fusion menu is listed for July 10; this specific recipe is listed for July 20. The two dates describe separate milestones."
       }
     },
     "specialIngredients": [
@@ -2139,18 +2139,16 @@ const personaIndexData = [
         "type": "special_fusion",
         "spread": "Star Spread",
         "mandatory": true,
-        "dateStatus": "source_disagreement",
-        "dateCandidates": [
-          "2011-07-10",
-          "2011-07-20"
-        ],
+        "menuUnlockDate": "2011-07-10",
+        "recipeAvailabilityDate": "2011-07-20",
+        "timingStatus": "separate_milestones",
         "sourceIds": [
           "hxc-p4g-persona-guide",
           "gamefaqs-p4g-special-fusion",
           "rpgsite-p4g-special-fusion",
           "mtwildwood-p4g-persona-profiles"
         ],
-        "note": "The fixed five-Persona recipe and protagonist level gate are mandatory. Published guides disagree on when the advanced fusion menu becomes available; check the Velvet Room in-game."
+        "note": "The advanced 4–6 Persona fusion menu opens July 10; this specific fixed special-fusion recipe is listed as available July 20. These are separate milestones, not a source disagreement. Check the Velvet Room in-game."
       }
     ],
     "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
@@ -2184,17 +2182,6 @@ const personaIndexData = [
           "hxc-p4g-persona-guide"
         ],
         "note": "Megami Tensei Wiki P4G location/profile references show fusion-only or no Shuffle Time pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse. GameFAQs dungeon tables do not identify a specific dungeon. No pool is added pending independent confirmation."
-      },
-      {
-        "field": "unlockConditions.date",
-        "status": "source_disagreement",
-        "sourceIds": [
-          "hxc-p4g-persona-guide",
-          "gamefaqs-p4g-special-fusion",
-          "rpgsite-p4g-special-fusion",
-          "mtwildwood-p4g-persona-profiles"
-        ],
-        "note": "Star Spread unlock date: July 10 in hXcHector and the Megami Tensei Wiki profile; July 20 in a GameFAQs guide. Check the in-game Velvet Room."
       }
     ],
     "disagreements": [],
@@ -2212,8 +2199,8 @@ const personaIndexData = [
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
     "storyPrerequisitesStatus": "none_identified",
     "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
-    "unlockConditionsStatus": "source_disagreement",
-    "unlockConditionsNote": "Requires the Star Spread special-fusion option. The published unlock date is disputed; check in-game.",
+    "unlockConditionsStatus": "source_reviewed",
+    "unlockConditionsNote": "Requires Star Spread. The advanced fusion menu and this specific recipe become available on separate dates; check the Velvet Room in-game.",
     "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
   },
   {
@@ -26491,9 +26478,9 @@ const personaIndexData = [
           "rpgsite-p4g-special-fusion",
           "mtwildwood-p4g-persona-profiles"
         ],
-        "status": "source_disagreement",
+        "status": "source_reviewed",
         "lastChecked": "2026-11-29",
-        "note": "Cross Spread unlock timing is reported as July 10 or July 20 by P4G-specific guides; retain both candidates."
+        "note": "The advanced 4–6 fusion menu is listed for July 10; this specific recipe is listed for July 20. The two dates describe separate milestones."
       }
     },
     "specialIngredients": [
@@ -26679,18 +26666,16 @@ const personaIndexData = [
         "type": "special_fusion",
         "spread": "Cross Spread",
         "mandatory": true,
-        "dateStatus": "source_disagreement",
-        "dateCandidates": [
-          "2011-07-10",
-          "2011-07-20"
-        ],
+        "menuUnlockDate": "2011-07-10",
+        "recipeAvailabilityDate": "2011-07-20",
+        "timingStatus": "separate_milestones",
         "sourceIds": [
           "hxc-p4g-persona-guide",
           "gamefaqs-p4g-special-fusion",
           "rpgsite-p4g-special-fusion",
           "mtwildwood-p4g-persona-profiles"
         ],
-        "note": "The fixed four-Persona recipe and protagonist level gate are mandatory. Published guides disagree on when the advanced fusion menu becomes available; check the Velvet Room in-game."
+        "note": "The advanced 4–6 Persona fusion menu opens July 10; this specific fixed special-fusion recipe is listed as available July 20. These are separate milestones, not a source disagreement. Check the Velvet Room in-game."
       }
     ],
     "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
@@ -26713,19 +26698,7 @@ const personaIndexData = [
       "gamefaqs-p4g-dungeons",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "sourceConflicts": [
-      {
-        "field": "unlockConditions.date",
-        "status": "source_disagreement",
-        "sourceIds": [
-          "hxc-p4g-persona-guide",
-          "gamefaqs-p4g-special-fusion",
-          "rpgsite-p4g-special-fusion",
-          "mtwildwood-p4g-persona-profiles"
-        ],
-        "note": "Cross Spread unlock date: July 10 in hXcHector and one GameFAQs reference; July 20 in a separate GameFAQs guide and RPG Site. Check the in-game Velvet Room."
-      }
-    ],
+    "sourceConflicts": [],
     "disagreements": [
       {
         "field": "inheritanceEligibleCategories",
@@ -26747,8 +26720,8 @@ const personaIndexData = [
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
     "storyPrerequisitesStatus": "none_identified",
     "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
-    "unlockConditionsStatus": "source_disagreement",
-    "unlockConditionsNote": "Requires the Cross Spread special-fusion option. The published unlock date is disputed; check in-game.",
+    "unlockConditionsStatus": "source_reviewed",
+    "unlockConditionsNote": "Requires Cross Spread. The advanced fusion menu and this specific recipe become available on separate dates; check the Velvet Room in-game.",
     "shuffleTimeNote": "Not applicable: fixed special-fusion result. The consulted P4G Persona list and individual profile do not list a Shuffle Time pool."
   },
   {
