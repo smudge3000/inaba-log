@@ -375,7 +375,6 @@ b.setDate('2011-05-23');b.go('Quick Reference');check('Quick Reference links bac
 check('Quick Reference page is included in the final rendered-output guard',html.includes("case'Quick Reference':content=quickReferencePage();break"));
 check('Quick Reference app version and offline cache match',html.includes('aria-label="App version 0.8.0">v0.8.0</span>')&&sw.includes('inaba-web-v080-persona-acquisition-spoiler-guard-1'));
 
-const failed=checks.filter(x=>!x.ok);
 // Strict encounter-confirmation regression checks. Run these last so their isolated
 // state changes cannot affect the legacy persistence and calendar assertions above.
 a.linkDirectory.forEach(([arc])=>a.setPath('links.'+arc,0));
@@ -426,5 +425,6 @@ a.state.done.spoilerThirdDungeonReached=true;a.render();
 check('Later-area boss card remains generic after reaching the area',output().includes('Later-area boss reference')&&!output().includes('third boss name'));
 
 
+const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
