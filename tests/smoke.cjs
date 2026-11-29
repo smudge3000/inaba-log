@@ -530,6 +530,27 @@ if(disputedPoolProfile){
 }else check('Disputed Shuffle Time candidate fixture exists',false);
 
 
+let provenanceMaskCase=null;
+const provenanceCatalog=spoilerAuditApp.spoilerIdentityCatalog();
+const confirmedNames=spoilerAuditApp.state.reveal?.confirmedIdentities||[];
+for(const profile of spoilerAuditApp.personaIndexData){
+ for(const record of Object.values(profile.provenance||{})){
+  for(const sourceId of record.sourceIds||[]){
+   const entry=provenanceCatalog.find(x=>x.name.length>=3&&x.name.toLowerCase()!==profile.name.toLowerCase()&&!confirmedNames.includes(x.name)&&hasIdentity(sourceId.toLowerCase().replace(/[_-]+/g,' '),x.name.toLowerCase()));
+   if(entry){provenanceMaskCase={profile,sourceId,entry};break;}
+  }
+  if(provenanceMaskCase)break;
+ }
+ if(provenanceMaskCase)break;
+}
+if(provenanceMaskCase){
+ spoilerAuditApp.confirmIdentityByName(provenanceMaskCase.profile.name);
+ spoilerAuditApp.go('Personas');tab('Index','personaTab');
+ handlers.click({target:{closest(){return {dataset:{act:'personaIndexSelect',id:provenanceMaskCase.profile.id}}}}});
+ const provenanceSurface=visibleSurface(output());
+ check('Persona provenance masks source IDs containing a different unconfirmed identity',!hasIdentity(provenanceSurface,provenanceMaskCase.entry.name.toLowerCase())&&!provenanceSurface.includes(provenanceMaskCase.sourceId));
+}else check('Persona provenance source-ID masking fixture exists',false);
+
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
