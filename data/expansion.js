@@ -103,6 +103,7 @@ function socialDirectoryPage(){
   const [arc,n,start,time,daysList,rain,loc,req,stat,min]=l;
   const rank=Number(state.links[arc]||0),futureHidden=spoilerFar(start);
   const status=futureHidden?'Future availability hidden until within seven days.':linkStatus(l,state.date);
+  const timeText=futureHidden?'Hidden until within seven days':time;
   const startText=futureHidden?'Hidden until within seven days':dateLabel(start);
   const dayNames=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
   const scheduleText=futureHidden?'Hidden until within seven days':(Array.isArray(daysList)&&daysList.length?daysList.map(d=>dayNames[d]).join(', '):time);
@@ -110,7 +111,7 @@ function socialDirectoryPage(){
   const rainText=futureHidden?'':rain===true?'Rain-sensitive':rain===false?'Usually unavailable in rain':'Weather/condition-dependent';
   const sensitiveRoute=/\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June|July|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\b|\b(?:girl|boy|man|woman|stranger|unknown person)\b/i.test(req||'');
   const routeText=futureHidden||sensitiveRoute||hasUnconfirmedCharacterReference(req)?'Additional route details hidden until they fall within the seven-day window or the relevant encounter is confirmed.':safeIdentityText(req,'Additional route details hidden until encounter confirmation.');
-  const statText=stat?esc(stat)+' '+esc(min):'';
+  const statText=!futureHidden&&stat?esc(stat)+' '+esc(min):'';
   const matched=state.roster.filter(p=>p.arcana===arc).map(p=>esc(p.name)+' · Lv '+esc(p.level)).join(', ');
   return '<div class="fusion-recipe"><div class="row"><b>'+esc(n)+'</b><span class="pill">'+esc(arc)+'</span></div><p class="small">'+esc(time)+' · Starts '+esc(startText)+' · '+esc(scheduleText)+'</p><p>'+esc(locationText)+' · '+esc(status)+(rainText?' · '+esc(rainText):'')+'</p>'+(statText?'<p class="small">Stat gate: '+statText+'</p>':'')+'<p class="small">'+esc(routeText)+'</p><label class="small">Rank '+select('links.'+arc,Array.from({length:11},(_,i)=>i),rank)+'</label>'+(matched?'<p class="small">Matching Personas in your roster: '+matched+'</p>':'')+'</div>';
  }).join(''),'full')+'<p class="small">A listed date, route, or guide candidate does not establish that you have met a character. Only a recorded Social Link rank or explicit encounter confirmation unlocks that character\\'s details. The seven-day future-detail boundary is separate.</p>';
