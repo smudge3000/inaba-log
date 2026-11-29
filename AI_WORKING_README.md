@@ -415,7 +415,7 @@ The authoritative next sequence is also recorded at the top of ROADMAP.md.
 8. December–January calendar expansion remains a separate authorization gate and is not the next project task.
 
 Unfinished Persona work:
-- 13 disputed Shuffle Time acquisition routes remain unresolved; do not invent dungeon pools.
+- 14 route-existence disagreements remain unresolved: 13 profiles have no candidate pool assigned and Phoenix has disputed candidate pools. Two additional location-only disagreements affect Legion and Shiisaa. Do not invent dungeon pools or flatten source claims.
 - Nine Ailment eligible-category sets remain provisional; four Support category sets remain disputed.
 - One skill-name terminology disagreement and one 241-versus-240 recipe-count disagreement remain documented.
 - Skill-card locations and recipe-specific inherited-skill chains are not integrated.
@@ -1046,14 +1046,15 @@ This section supersedes older release, priority, Persona-coverage and next-task 
 
 ### Current candidate branch
 
-- Branch: audit/persona-acquisition-spoiler-guard-2026-11-29, created from the verified latest main.
-- Candidate app/cache version: v0.8.0 / inaba-web-v080-persona-acquisition-spoiler-guard-1.
-- PR #33 is open targeting main. The latest completed code-level smoke run (46309041065, head `c405bbcd7322f589c6687a90279eb0a7a5b74673`) passed **464/464** with no failures. The expanded suite covers every rendered public screen, dashboard panel and Persona subpanel, visible and accessible identity surfaces, raw public-document link destinations, quest acceptance/encounter gates, case-insensitive masking, acquisition-status counts, provenance source IDs and inheritance research notes. Manual mobile/browser visual QA remains outstanding. The remaining research differences across PRs #31 and #32 still need review; confirm any newer documentation-only Actions run before merge. The expanded suite checks all rendered public screens, dashboard panels and Persona subpanels for unconfirmed identities across visible text and accessible labels; it also checks quest acceptance/encounter gates and case-insensitive identity masking. The May/July test fixtures were corrected to simulate encounter confirmations explicitly, and the quest journal now omits unaccepted or otherwise unconfirmed quest detail sets. Manual mobile/browser visual QA remains outstanding. PR #33 is still open and unmerged. PRs #31 and #32 remain open with conflicting acquisition classifications; reconcile those before accepting the combined candidate. Never merge without the user's explicit authorization.
-- PRs #31 and #32 are also open and overlap the acquisition/prerequisite research. PR #32 head 651220935324114aef42b65c164e4591538bd5b8 passed 393/393 in run 46301947561; its acquisition classification differs from PR #33. Reconcile the evidence and retain uncertainty rather than silently choosing a convenient classification.
-- The PR #33 branch has received syntax, schedule-fallback and smoke-harness fixes; latest tests still fail. The PR remains open and is not live. Do not merge without explicit user authorization.
-- The candidate strengthens spoiler protection from name masking to screen-level filtering of associated details across Plan, Social Links, Calendar, Quests, Search, Persona views, Combat, Tier Lists, strategist and reminders.
-- The candidate adds explicit acquisition/prerequisite status fields to the 90 Persona profiles and documents 14 route-existence disagreements plus two additional location-only disagreements in source-listed pools. Social Link status is scoped to consulted sources; story/route status preserves the 75/12/2/1 breakdown; all 90 have a protagonist fusion-level gate equal to base level.
-- The live v0.7.9 still has the older name-only display guard. Do not say the stronger screen-level filtering is live until the candidate is merged and deployment-verified.
+- Branch: `audit/persona-acquisition-spoiler-guard-2026-11-29`, targeting `main`.
+- Last verified functional/test commit: `7015d536062699d083f1b2ae34e0911d23ea1eb5`.
+- Latest successful GitHub Actions smoke run: [46319494554](https://github.com/smudge3000/p0gger0n1/actions/runs/46319494554), on that commit, passed **469/469** with zero failures. It includes rendered-screen/accessibility/link checks, the name-only exceptions, quest acceptance and encounter gates, and a regression check for quest-journal search.
+- Candidate app/cache version: v0.8.0 / `inaba-web-v080-persona-acquisition-spoiler-guard-1`.
+- PR #33 is open and unmerged. The candidate includes the 90 full Persona profiles and 115 summary-only ingredient entries, with all 205 Persona names searchable. Ten player-known Social Link names appear as name-only directory entries; neither exception confirms an encounter or unlocks associated details.
+- PRs #31 and #32 remain open and unmerged as research proposals. Their descriptions now point to the source-by-source reconciliation in PR #33. Keep their historical branch data distinct; do not merge duplicates or treat disputed source claims as settled.
+- The live v0.7.9 site still has the older name-only guard. The v0.8.0 candidate is not live. Do not merge or deploy without the user's explicit authorization.
+- The smoke suite uses a mocked DOM. No assistant real-browser/mobile visual QA has been performed. The user has previously reported that the published site works on mobile, but that is not candidate visual QA.
+- The user's save key/schema, stable IDs, JSON backup compatibility and personal progress remain unchanged. GitHub Pages only; never use Netlify or Netlify previews.
 
 ### Persona data status
 
