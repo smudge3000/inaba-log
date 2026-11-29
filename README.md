@@ -24,7 +24,7 @@ The app applies a conservative spoiler boundary. Future character and story deta
 
 ## Development
 
-- Production hosting: GitHub Pages from main. No Netlify deployment.
+- Production hosting: GitHub Pages from main. Do not use Netlify. A pre-existing Netlify GitHub App integration may still post automatic preview checks until the repository owner disconnects it; do not open or rely on those previews.
 - App code and UI: index.html.
 - Data: data/; offline cache: sw.js.
 - Development status: ROADMAP.md.

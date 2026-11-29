@@ -405,8 +405,9 @@ Final pre-edit checklist:
 - Separately indexed 7 June and 8 July optional evening hangout route entries. June 12 and July 3 phone invitations, July 3 and July 17 day-off invitation records, the July 15 room-entry trigger, the July 2 weekday/date discrepancy, and the July 16 optional movie outing are recorded using Arcana labels rather than character identities.
 - No save key, save schema, JSON backup format, or personal progress data changed.
 - Branch: feat/june-july-daybook. **PR #21** is open against main: https://github.com/smudge3000/p0gger0n1/pull/21. It is open and unmerged. GitHub has not returned a stable mergeability result for the latest head; recheck PR status before merging. App-code commits are recorded in the release baseline above.
-- Test status: the smoke harness had three stale assertions / exposure issues (it omitted June/July exports, expected the old v0.6.7 cache, and expected 19 rather than 21 coverage areas). These were corrected, and the test suite was expanded for June/July hangouts and invitations. A GitHub Actions Node 22 workflow is added in this PR; its native run is pending. Do not claim a native Node pass until the PR check reports success.
+- Test status: GitHub Actions workflow run 46223169784 completed successfully on the latest tested PR head (commit 52e4064c4ca06219a9d02c3ee9d9ffca81d1ba8e). Node v22.23.5 ran `node tests/smoke.cjs`; 202/202 checks passed. A separate mocked V8 harness also passed 202/202. The workflow includes a harmless deprecation warning from actions/checkout@v4 and actions/setup-node@v4; the smoke step itself passed.
 - Real desktop, iPhone, offline, and visual Pages checks remain outstanding. The exact daily availability matrix is still only partially reconciled: Golden-calendar matrix entries, Zoel's day-by-day route and TenSquare3's optimized activity route do not always align. Keep candidate labels generic and do not claim a complete exact matrix.
+- Hosting note: GitHub Pages is the only project hosting target. A pre-existing Netlify GitHub App is still installed on the repository and automatically posts preview/check statuses on pushes and PR updates. No Netlify preview was opened or used in this work. The repository owner must disconnect the Netlify GitHub App in GitHub settings to stop those automatic checks; do not configure or use Netlify.
 
 
 ## 25. June–July optional activity and weather follow-up
@@ -418,3 +419,10 @@ Final pre-edit checklist:
 - The full date-specific Social Link matrix is not yet complete. The Golden calendar says its matrix is guidebook-derived and may contain errors; Zoel's day-by-day availability and TenSquare3's route-specific activity dates do not always align. Do not flatten disagreements into a single guaranteed list.
 - Daybook candidate labels and June/July daily summaries now use generic Arcana / event-category wording rather than legacy named-entity note strings. This protects the user's explicit no-unconfirmed-identities rule in the June/July detail cards.
 - Added a GitHub Actions Node 22 smoke workflow for PRs and feature-branch pushes. Wait for its native run before claiming the full Node suite passes.
+
+
+## 26. Native CI result and external hosting integration
+
+- Native Node test: GitHub Actions run 46223169784, job 141222219151, tested PR head 52e4064c4ca06219a9d02c3ee9d9ffca81d1ba8e with Node v22.23.5. The command `node tests/smoke.cjs` completed successfully with 202/202 checks passed.
+- The run also emitted a deprecation warning because actions/checkout@v4 and actions/setup-node@v4 currently target the Node 20 action runtime; this did not affect the Node 22 test step.
+- A pre-existing Netlify GitHub App integration is attached to the repository and auto-posts deploy-preview status checks. Do not open the preview or treat it as the app host. The only intended production host remains GitHub Pages. The repository owner needs to disconnect the external Netlify GitHub App if all automatic Netlify preview activity must stop; repository file changes cannot uninstall that GitHub App.
