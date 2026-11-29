@@ -293,3 +293,25 @@ Implementation note: the daybook contains 61 new daily records, 28 fusion foreca
 - [ ] Perform real iPhone, desktop, offline and GitHub Pages visual checks after merge
 
 Implementation note: this follow-up adds source-route examples, not guaranteed appearances. June 25 is no longer labelled disputed; July 12 retains an explicit evening disagreement. No save key, save schema, JSON backup format, user progress, or seven-day spoiler boundary changed.
+
+
+## v0.6.9 — Project-wide spoiler protection (implementation in progress)
+
+- [x] Central rendered-output guard masks unconfirmed identities across dashboard, Plan, Social Links, Calendar, search, combat, boss, Persona, missables and source views.
+- [x] Keep Arcana categories visible while masking individual identities; preserve identities explicitly confirmed by the player.
+- [x] Add an encounter-confirmation control using the existing local `reveal` object; no new top-level save field, storage key, or backup format.
+- [x] Treat manually tracked Social Link ranks, roster entries and Seen flags as explicit player confirmations.
+- [x] Disable external links whose destinations contain an unconfirmed identity.
+- [x] Gate boss tactics and later-area access behind explicit reached-area flags; hide enemy details until marked Seen.
+- [x] Limit the floor reference to the manually tracked current floor.
+- [x] Keep the seven-day future-detail boundary independent from identity confirmations.
+- [ ] Finish the expanded project-wide rendered-screen regression suite and confirm native GitHub Actions passes on the latest head.
+- [ ] Audit remaining UI, documentation, examples and test fixtures for identity leakage; the raw public repository source remains inspectable and is not encrypted by the UI guard.
+- [ ] Perform real iPhone, desktop browser, offline, and live GitHub Pages visual checks.
+
+## Next research priority — June/July daily availability
+
+- [ ] Reconcile each date against published day-specific Social Link availability matrices.
+- [ ] Verify daytime/nighttime restrictions, weather, fixed events, rank/job prerequisites, invitations and dungeon-clear conditions.
+- [ ] Reconcile optional hangouts, phone invitations and special day-off interactions without treating route examples as guaranteed appearances.
+- [ ] Keep conflicting references visible in SOURCES.md; do not claim full in-game verification.
