@@ -989,7 +989,7 @@ This earlier handoff predates PR #28 and is retained as history. For the current
 
 ## 13. Current Persona research branch status (2026-11-29)
 
-- Working branch: feat/persona-1-40-quick-reference, based on the open Quick Reference work from PR #28. It is not merged into main.
+- Working branch: feat/daily-life-quick-reference. Combined draft PR #28 includes the Daily-life Quick Reference and Persona 1–40 research foundation; it is open, draft and unmerged.
 - Main remains v0.7.7. Working branch app version is v0.7.9 with service-worker cache inaba-web-v079-persona-1-40-research-1.
 - data/persona-index.js now contains 90 Golden base-level 1–40 records and 598 natural-skill learnset rows. Each record has identity, Arcana, base level, five stats, seven affinities, learnset, inheritance type, source provenance and an explicit availability verification state. The prior 20 acquisition-location notes are preserved; 70 locations/gates remain unverified.
 - index.html now displays natural skill progression and clearly labels incomplete fields. All Persona records remain future-tier by default and use the existing reveal plus identity-confirmation safeguards.
