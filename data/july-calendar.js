@@ -1,7 +1,7 @@
 // INABA LOG — July 2011 day/night calendar index for Persona 4 Golden.
 // Date-specific events are original summaries. Candidate schedules are estimates, not guaranteed appearances.
 // Story-sensitive detail remains behind the app's existing seven-day spoiler boundary.
-const julyCalendarSources={goldenCalendar:"megaten-golden-calendar",samuraiJuly:"samurai-gamers-july",socialActivities:"tensquare3-social-activities",questReference:"existing-quest-journal"};
+const julyCalendarSources={goldenCalendar:"megaten-golden-calendar",samuraiJuly:"samurai-gamers-july",socialActivities:"tensquare3-social-activities",neoseekerJuly:"neoseeker-july-daily-meetings",gamefaqs:"zoel-gamefaqs-daily-guide",questReference:"existing-quest-journal"};
 const julyWeatherTriplets={"2011-07-01":["Rain","Rain","Rain"],"2011-07-02":["Cloudy","Cloudy","Cloudy"],"2011-07-03":["Cloudy","Cloudy","Cloudy"],"2011-07-04":["Clear","Clear","Clear"],"2011-07-05":["Cloudy","Cloudy","Cloudy"],"2011-07-06":["Cloudy","Cloudy","Cloudy"],"2011-07-07":["Cloudy","Cloudy","Cloudy"],"2011-07-08":["Rain","Rain","Rain"],"2011-07-09":["Rain","Rain","Rain"],"2011-07-10":["Cloudy","Clear","Clear"],"2011-07-11":["Cloudy","Cloudy","Cloudy"],"2011-07-12":["Rain","Rain/Thunder","Cloudy"],"2011-07-13":["Rain","Cloudy","Cloudy"],"2011-07-14":["Clear","Clear","Clear"],"2011-07-15":["Clear","Clear","Clear"],"2011-07-16":["Rain","Rain","Cloudy"],"2011-07-17":["Rain","Cloudy","Cloudy"],"2011-07-18":["Clear","Clear","Clear"],"2011-07-19":["Cloudy","Cloudy","Cloudy"],"2011-07-20":["Cloudy","Cloudy","Cloudy"],"2011-07-21":["Cloudy","Cloudy","Cloudy"],"2011-07-22":["Cloudy","Cloudy","Cloudy"],"2011-07-23":["Cloudy","Cloudy","Cloudy"],"2011-07-24":["Rain","Cloudy","Cloudy"],"2011-07-25":["Rain","Cloudy","Cloudy"],"2011-07-26":["Rain","Rain","Rain"],"2011-07-27":["Cloudy","Cloudy","Cloudy"],"2011-07-28":["Cloudy","Cloudy","Cloudy"],"2011-07-29":["Clear","Cloudy","Cloudy"],"2011-07-30":["Clear","Clear","Clear"],"2011-07-31":["Cloudy","Clear","Clear"]};
 const julyEventNotes={1:"Fusion forecast; normal free-time schedule.",2:"Weekend schedule. Check the usual daytime and evening candidates.",3:"Sunday special invitation opportunity, quest update and TV shopping.",4:"Fridge interaction; classroom answer and fusion forecast.",5:"Regular schedule; fusion forecast depends on a Persona from a specified Arcana.",6:"Boxed-lunch cooking opportunity.",7:"Classroom answer; weekly schedule candidates are conditional.",8:"Rainy-day schedule and fusion forecast.",9:"Deadline day. Evening is home-only; finish the current dungeon before the deadline.",10:"Fixed story day with no free time. Multi-Persona fusion options unlock after the event.",11:"Daytime is restricted; evening remains available. TV shopping, fridge interaction and shop restock.",12:"Optional dungeon encounter, quest update, shop restock and cooking opportunity. Weather differs by source: the Golden calendar and independent two-slot forecast agree on afternoon storm and cloudy evening; one July walkthrough lists evening rain. Keep the two-source match and flag the evening for in-game verification.",13:"Quest update and classroom answer.",14:"Cooking opportunity, classroom answer and fusion forecast.",15:"A phone invitation may be triggered by entering the bedroom; it concerns a later day-off event. Bookstore restock.",16:"Quest update and classroom answer.",17:"Sunday special invitation and TV shopping. A conditional day-off opportunity is separate from regular rank-up availability.",18:"Public holiday and fridge interaction; normal free time is available.",19:"First-semester exams begin. No ordinary daytime or nighttime free time.",20:"Exams continue. No ordinary daytime or nighttime free time.",21:"Exams continue. No ordinary daytime or nighttime free time.",22:"Final regular exam period day. No ordinary daytime or nighttime free time.",23:"Final exam day. Daytime remains restricted and evening is home-only; a new route unlocks after the fixed event.",24:"Sunday quest update and TV shopping. Regular free time resumes.",25:"Exam results posted. Fridge interaction and dated social opportunities.",26:"Investigation event; evening is home-only.",27:"Investigation and information-gathering activities. Regular free time is available.",28:"Regular schedule and daytime/nighttime candidates resume.",29:"Earliest date for the next dungeon. Evening is conditional and unavailable if this is the dungeon-clear day.",30:"Weekend schedule. Evening is conditional on the dungeon-clear date.",31:"Sunday TV shopping. Evening is conditional on the dungeon-clear date."};
 function julySlotLabel(code){return code==="F"?"Available":code==="R"?"Unavailable":code==="H"?"Home only":code==="C"?"Conditional":"Unverified";}
@@ -46,3 +46,51 @@ julyCalendarData["2011-07-02"].invitationTriggers=[["Special invitation date dis
 julyCalendarData["2011-07-15"].invitationTriggers=[["Special day-off invitation","Room-entry trigger","Enter the bedroom and check for the conditional invitation for July 17. The event is not guaranteed for every save."]];
 julyCalendarData["2011-07-17"].dayOffInvites=[["Strength, Priestess and Chariot Arcana","Special day-off invitation","Date-specific invitation; eligibility and availability can vary."]];
 julyCalendarData["2011-07-16"].optionalOutings=[["Magician Arcana","Optional movie outing","A date-specific movie outing appears in the guide's activity index; treat it as a route-specific opportunity."]];
+
+
+const julyDailyMeetings={
+"01":[[],["Justice","Devil"],"No standard daytime meetings listed; evening candidates remain conditional."],
+"02":[["Magician","Chariot","Strength","Aeon","Temperance"],["Justice","Jester","Hanged Man","Tower"],"Weekend candidates; matching Persona and rank requirements apply."],
+"03":[["Emperor","Death","Aeon"],["Hierophant","Priestess","Chariot"],"The optional daytime invitation is separately indexed; do not treat it as a guaranteed rank-up."],
+"04":[["Magician","Chariot","Priestess","Hanged Man","Sun","Jester"],["Justice","Jester","Strength","Emperor"],"Classroom answer and optional activities are separate from the meeting lists."],
+"05":[["Chariot","Priestess","Hanged Man","Strength","Sun","Jester"],["Justice","Jester","Moon","Magician"],"The guide lists a daytime and evening candidate set; rank and unlock requirements apply."],
+"06":[["Priestess","Emperor","Strength","Moon","Hanged Man","Aeon"],["Hierophant","Devil","Chariot"],"Boxed-lunch activity is separate from the meeting lists."],
+"07":[["Magician","Chariot","Priestess","Emperor","Strength","Sun","Moon","Hanged Man"],["Hierophant","Emperor","Devil","Tower"],"The guide's daily list was corrected after a reader reported one missed daytime candidate; keep candidates conditional."],
+"08":[[],["Justice","Devil"],"Daytime is not listed; rainy-day restrictions apply."],
+"09":[[],[],"Deadline day; evening is occupied by a story event."],
+"10":[[],[],"Fixed story day; no regular daytime or nighttime meetings."],
+"11":[[],["Strength","Emperor"],"Daytime is occupied by a story event; the evening list remains available."],
+"12":[["Jester"],["Justice","Tower","Jester","Moon","Magician"],"Study activities and the optional dungeon revisit are separately indexed; exam preparation temporarily blocks some links."],
+"13":[["Priestess","Aeon","Jester"],["Hierophant","Devil","Jester","Chariot"],"A separate study activity is available; rank-up results can depend on prior relationship points and matching Persona."],
+"14":[["Magician","Emperor","Jester"],["Justice","Jester","Devil","Tower"],"A separate study activity is available; classroom and quest events do not consume the listed meeting slots."],
+"15":[["Chariot","Temperance"],["Hierophant","Devil","Sun","Jester","Priestess","Magician"],"A phone invitation for a later study event is separately indexed; a daytime study option does not award relationship points."],
+"16":[[],["Justice","Tower","Jester","Hanged Man"],"Daytime study opportunities are separately indexed; evening options are listed in the walkthrough."],
+"17":[["Priestess","Emperor","Aeon","Jester","Death"],["Justice","Jester","Priestess","Chariot"],"The conditional group-study/day-off event is separately indexed and requires the earlier invitation."],
+"18":[["Chariot","Priestess","Death","Aeon","Jester"],["Hierophant","Jester","Emperor"],"Public-holiday schedule; daytime and evening candidates are listed separately."],
+"19":[[],[],"Exams; no regular daytime or nighttime meetings."],
+"20":[[],[],"Exams; no regular daytime or nighttime meetings."],
+"21":[[],[],"Exams; no regular daytime or nighttime meetings."],
+"22":[[],[],"Exams; no regular daytime or nighttime meetings."],
+"23":[[],[],"Final exam day and fixed event; no regular meeting slots."],
+"24":[["Lovers","Emperor","Aeon","Jester","Death"],["Justice","Jester","Priestess","Chariot"],"Regular free time resumes; candidates remain rank- and route-dependent."],
+"25":[["Magician","Chariot","Priestess","Strength","Sun","Hanged Man","Temperance","Jester"],["Justice","Jester","Lovers","Emperor"],"Exam-result interactions are separate from the daytime and nighttime meeting lists."],
+"26":[["Sun"],[],"Night is occupied by a story event; school-break restrictions affect some links."],
+"27":[[],["Justice","Devil"],"Daytime is occupied by investigation activities."],
+"28":[[],["Justice","Devil","Tower"],"Daytime is occupied by investigation activities."],
+"29":[["Temperance"],["Devil"],"Dungeon-unlock errands are separate from the listed meeting slots."],
+"30":[["Chariot","Lovers","Emperor","Temperance","Aeon"],["Justice","Tower","Hanged Man"],"The daily walkthrough lists separate daytime and nighttime candidates."],
+"31":[["Emperor","Lovers","Death","Aeon"],["Justice","Priestess","Chariot"],"Evening activity and new-model interactions are separate from the listed meetings."]
+};
+for(const [day,[dayArcana,nightArcana,note]] of Object.entries(julyDailyMeetings)){
+ const record=julyCalendarData["2011-07-"+day];
+ record.dayLinks=dayArcana.map(arc=>[arc+" Arcana","Daytime","Neoseeker daily walkthrough candidate; conditional, not guaranteed."]);
+ record.nightLinks=nightArcana.map(arc=>[arc+" Arcana","Nighttime","Neoseeker daily walkthrough candidate; conditional, not guaranteed."]);
+ record.availabilitySource="Neoseeker July daily walkthrough";
+ record.availabilityNotes=note;
+}
+julyCalendarData["2011-07-12"].studyActivities=[["Magician, Chariot and Priestess Arcana","Study opportunity","Optional study with one of the listed groups; not a standard Social Link appointment."]];
+julyCalendarData["2011-07-13"].studyActivities=[["Emperor Arcana","Study opportunity","Optional study activity; check the in-game prompt."]];
+julyCalendarData["2011-07-14"].studyActivities=[["Priestess Arcana","Study opportunity","Optional study activity; check the in-game prompt."]];
+julyCalendarData["2011-07-15"].studyActivities=[["Lovers Arcana","Study opportunity","Knowledge-only study; the walkthrough notes no relationship-point gain."]];
+julyCalendarData["2011-07-16"].studyActivities=[["Magician, Chariot, Lovers and Emperor Arcana","Study opportunity","Optional group study; not a standard Social Link appointment."]];
+julyCalendarData["2011-07-17"].studyActivities=[["Strength, Chariot and Priestess Arcana","Special group study","Conditional on accepting the earlier phone invitation; the book opportunity is separately documented."]];
