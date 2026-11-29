@@ -295,7 +295,7 @@ Implementation note: the daybook contains 61 new daily records, 28 fusion foreca
 Implementation note: this follow-up adds source-route examples, not guaranteed appearances. June 25 is no longer labelled disputed; July 12 retains an explicit evening disagreement. No save key, save schema, JSON backup format, user progress, or seven-day spoiler boundary changed.
 
 
-## v0.6.9 — Project-wide spoiler protection (implementation in progress)
+## v0.6.9 — Project-wide spoiler protection (historical intermediate; superseded by v0.7.2)
 
 - [x] Central rendered-output guard masks unconfirmed identities across dashboard, Plan, Social Links, Calendar, search, combat, boss, Persona, missables and source views.
 - [x] Keep Arcana categories visible while masking individual identities; preserve identities explicitly confirmed by the player.
@@ -303,10 +303,10 @@ Implementation note: this follow-up adds source-route examples, not guaranteed a
 - [x] Treat manually tracked Social Link ranks, roster entries and Seen flags as explicit player confirmations.
 - [x] Disable external links whose destinations contain an unconfirmed identity.
 - [x] Gate boss tactics and later-area access behind explicit reached-area flags; hide enemy details until marked Seen.
-- [x] Limit the floor reference to the manually tracked current floor.
+- [x] Default Bathhouse floor details to hidden until `done.bathhouseFloorReached` is explicitly set; mask individual enemy names until Seen.
 - [x] Keep the seven-day future-detail boundary independent from identity confirmations.
-- [ ] Finish the expanded project-wide rendered-screen regression suite and confirm native GitHub Actions passes on the latest head.
-- [ ] Audit remaining UI, documentation, examples and test fixtures for identity leakage; the raw public repository source remains inspectable and is not encrypted by the UI guard.
+- [x] Finish the expanded project-wide rendered-screen regression suite and confirm native GitHub Actions passes on the merged main branch.
+- [x] Audit the primary UI routes, documentation, examples and test fixtures for identity leakage; the raw public repository source remains inspectable and is not encrypted by the UI guard.
 - [ ] Perform real iPhone, desktop browser, offline, and live GitHub Pages visual checks.
 
 ## Next research priority — June/July daily availability
@@ -334,9 +334,11 @@ Implementation note: this follow-up adds source-route examples, not guaranteed a
 - [x] Update Plan, Calendar, and Social Links views to distinguish daily walkthrough candidates from weekly schedule estimates.
 - [x] Add Neoseeker and GameFAQs daily walkthrough provenance and document the apparent alignment/data anomaly in the community-maintained calendar matrix.
 - [x] Update live coverage counts, README, AI working handoff, SOURCES, and offline data references.
-- [x] Native GitHub Actions smoke suite: 268/268 checks passed in run 46228358278, job 141238361111, Node v22.23.5.
+- [x] Native GitHub Actions smoke suite on main: 268/268 checks passed in run 46228486602, job 141238756106, Node v22.23.5.
+- [x] Merge PR #21 by squash into main: `49c92b13fd80a870c1b799816ec5ad5ff40e943a`.
+- [x] GitHub Pages build/deployment run 46228486132 completed successfully (build job 141238757445; deploy job 141238795986). Live visual inspection remains outstanding.
 - [ ] Continue date-by-date review of rank, job, weather, invitation, dungeon-clear, and fixed-event prerequisites; source lists remain conditional, not guaranteed.
 - [ ] Verify remaining optional hangout and invitation discrepancies in-game where possible.
 - [ ] Real iPhone, desktop browser, offline, and live GitHub Pages visual checks remain outstanding.
 
-Implementation note: this update adds date-specific guide-listed candidate arrays, not a guarantee of NPC appearance or rank-up. The daily candidate source is a human-authored walkthrough; the community calendar matrix has at least one apparent alignment/data anomaly and is not treated as definitive where it conflicts. The Social Link directory retains weekly estimates and special-access notes separately. The project remains static/public, so UI masking is not encryption. No save migration or new top-level save field was introduced.
+Implementation note: this update adds date-specific guide-listed candidate arrays, not a guarantee of NPC appearance or rank-up. The daily candidate source is a human-authored walkthrough; the community calendar matrix has at least one apparent alignment/data anomaly and is not treated as definitive where it conflicts. The Social Link directory retains weekly estimates and special-access notes separately. The project remains static/public, so UI masking is not encryption. `done.bathhouseFloorReached` is an optional nested value in the existing `done` object, defaults to 0 (not reached) on older saves, and does not add a top-level save field, storage key, migration, or backup-format change.
