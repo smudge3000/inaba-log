@@ -613,10 +613,12 @@ The datebook now contains 192 dates from May 23 through November 30. October/Nov
 - [x] Post-merge main smoke suite passed (run 46290963470).
 - [x] GitHub Pages build and deploy jobs completed successfully (run 46290962813).
 - [ ] Independent live-site visual inspection was not available during this session; do not claim a real browser/device check.
-- App version remains v0.7.7; service-worker cache remains `inaba-web-v077-october-november-daybooks-1` because this release's Persona-priority work was documentation-only.
+- Historical snapshot: at the time of PR #26's merge, the app was v0.7.7 with cache `inaba-web-v077-october-november-daybooks-1`. PR #28 later superseded this with the published v0.7.9 release.
 
 
-## 2026-11-29 — Daily-life Quick Reference (PR #28, pending)
+## Historical: Daily-life Quick Reference (PR #28, pre-merge snapshot; superseded)
+
+This section records the pre-merge proposal state. PR #28 is now merged and v0.7.9 is published; see the current project state at the top of this roadmap.
 
 - [x] Add a dedicated Quick Reference page under Daily Life navigation and Today shortcuts.
 - [x] Consolidate current-date weather, time-slot status, free actions, time-consuming activities, cooking, book radar, shopping links, errands by area, and upcoming reminders.
