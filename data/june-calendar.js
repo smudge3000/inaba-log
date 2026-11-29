@@ -56,7 +56,7 @@ const juneDailyMeetings={
 "08":[[],[],"Daytime is unavailable and evening is occupied by story events."],
 "09":[["Priestess","Moon","Strength","Sun"],["Devil","Tower"],"New route unlocks and quest prerequisites affect individual candidates."],
 "10":[["Jester"],["Justice","Devil","Sun","Jester","Priestess","Magician"],"The daytime and evening lists are separate; rank and job conditions apply."],
-"11":[["Magician","Chariot","Emperor","Strength","Temperance","Aeon","Jester"],["Justice","Jester"],"The daily guide lists several daytime candidates and two evening candidates; a phone invitation for the following day is received at home tonight."]
+"11":[["Magician","Chariot","Emperor","Strength","Temperance","Aeon","Jester"],["Justice","Jester"],"The daily guide lists several daytime candidates and two evening candidates; a phone invitation for the following day is received at home tonight."],
 "12":[["Aeon","Death"],["Hierophant","Priestess","Chariot"],"A date-specific invitation and boxed-lunch activity are separately indexed."],
 "13":[["Magician","Priestess","Chariot","Sun","Temperance"],["Hierophant","Strength","Emperor"],"A room-entry story trigger for the following day is separate from the Social Link meeting list. No separate lunch invitation is verified for this date."],
 "14":[["Sun"],[],"Evening is occupied by a fixed event."],
