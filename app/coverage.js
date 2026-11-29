@@ -8,6 +8,7 @@ function coverageAudit(){
  const rankSets=Object.values(rankChoices).reduce((n,r)=>n+Object.keys(r).length,0);
  const enemyCount=shadows.length+thirdShadows.length;
  return [
+ {group:'Daily life',name:'May 23–31 day/night activity index',status:'Indexed',count:Object.keys(mayCalendarData).length+' / 9 dates',detail:'Daytime and evening Social Link candidates, one-off interactions, weather, job and rescue conditions, cooking, fusion forecasts and planning notes. Candidate schedules are not guarantees; source discrepancies remain documented.',page:'Calendar'},
  {group:'Daily life',name:'Calendar time slots',status:'Partial',count:slotDays+' / '+ds.length+' regular-route dates',detail:legacyDays+' additional dates have legacy activity notes. Fill missing April–June time slots and confirm exceptions.',page:'Calendar'},
  {group:'Daily life',name:'Weather',status:'Partial',count:weatherDays+' / '+ds.length+' dates with two indexed slots',detail:'Audit conditions and exam-day gaps; counts do not verify accuracy.',page:'Calendar'},
  {group:'Daily life',name:'School, exams, cooking & homework',status:'Indexed',count:schoolAnswers.length+' answer records',detail:'Cross-check option positions, recipes, dates and conditional questions.',page:'Answers'},
