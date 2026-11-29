@@ -92,7 +92,7 @@ function dailyScheduleCard(d){
  if(indexed){
   const visible=items=>(items||[]).filter(identityCandidateVisible);
   const rows=items=>{const shown=visible(items);return shown.length?shown.map(x=>'<div class="row"><span><b>'+esc(x[0])+'</b><br><span class="small">'+esc(x[1])+'</span><br><span class="small">'+esc(safeIdentityText(x[2]||''))+'</span></span></div>').join(''):'<p class="small">No encounter-confirmed candidates to display. Guide-sourced character details remain hidden until you confirm meeting the person.</p>'};
-  return card('Daily availability · '+dateLabel(d),'<p><b>Weather:</b> '+esc(indexed.weather.join(' · '))+'</p><p><b>Free time:</b> Day '+esc(indexed.freeTime.day)+' · Night '+esc(indexed.freeTime.night)+'</p><p><b>Source status:</b> '+esc(safeIdentityText(indexed.availabilityNotes||'Candidate schedules are conditional; confirm in-game.'))+'</p><h3>Daytime candidates</h3>'+rows(indexed.dayLinks)+'<h3>Nighttime candidates</h3>'+rows(indexed.nightLinks)+(indexed.studyActivities?.length?'<h3>Study opportunities</h3>'+rows(indexed.studyActivities):'')+'<p class="small">Only encounters you have explicitly confirmed are shown. Dates and walkthroughs do not count as encounter confirmation.</p>');
+  return card('Daily availability · '+dateLabel(d),'<p><b>Weather:</b> '+esc(indexed.weather.join(' · '))+'</p><p><b>Free time:</b> Day '+esc(indexed.freeTime.day)+' · Night '+esc(indexed.freeTime.night)+'</p><p><b>Daily source:</b> '+esc(safeIdentityText(indexed.availabilitySource||'Source not specified'))+'</p><p><b>Source status:</b> '+esc(safeIdentityText(indexed.availabilityNotes||'Candidate schedules are conditional; confirm in-game.'))+'</p><h3>Daytime candidates</h3>'+rows(indexed.dayLinks)+'<h3>Nighttime candidates</h3>'+rows(indexed.nightLinks)+(indexed.studyActivities?.length?'<h3>Study opportunities</h3>'+rows(indexed.studyActivities):'')+'<p class="small">Only encounters you have explicitly confirmed are shown. Dates and walkthroughs do not count as encounter confirmation.</p>');
  }
  const candidates=dayLinkRows(d).filter(([l])=>identityIsConfirmed({name:l[1],type:'social',arcana:l[0]}));
  const r=scheduleDay(d),slots=r?'<p><b>Free time:</b> Day '+esc(slotLabels[r[2]])+' · Night '+esc(slotLabels[r[3]])+'</p>'+(r[4]?'<p>'+esc(safeIdentityText(r[4]))+'</p>':''):'<p class="small">Exact time-slot restrictions are not indexed for this date.</p>';
@@ -100,8 +100,8 @@ function dailyScheduleCard(d){
 }
 function socialDirectoryPage(){
  const rows=linkDirectory.filter(([arc,n])=>identityIsConfirmed({name:n,type:'social',arcana:arc}));
- if(!rows.length)return heading('Daily life','Social Links','Only explicitly confirmed encounters are displayed.')+card('Encounter-confirmed Social Links','<p>No Social Link records are shown yet. A character appears here after you record an in-game rank or explicitly confirm meeting them in My Save. Calendar dates, routes and guide availability never count as confirmation.</p>');
- return heading('Daily life','Social Links','Encounter-confirmed directory · future schedule details remain subject to the seven-day boundary.')+card('Social Link directory',rows.map(l=>{
+ if(!rows.length)return heading('Daily life','Social Links','Only explicitly confirmed encounters are displayed.')+dailyScheduleCard(state.date)+card('Encounter-confirmed Social Links','<p>No Social Link records are shown yet. A character appears here after you record an in-game rank or explicitly confirm meeting them in My Save. Calendar dates, routes and guide availability never count as confirmation.</p>');
+ return heading('Daily life','Social Links','Encounter-confirmed directory · future schedule details remain subject to the seven-day boundary.')+dailyScheduleCard(state.date)+card('Social Link directory',rows.map(l=>{
   const [arc,n,start,time,daysList,rain,loc,req,stat,min]=l;
   const rank=Number(state.links[arc]||0),futureHidden=spoilerFar(start);
   const status=futureHidden?'Future availability hidden until within seven days.':linkStatus(l,state.date);
@@ -116,7 +116,7 @@ function socialDirectoryPage(){
   const statText=!futureHidden&&stat?esc(stat)+' '+esc(min):'';
   const matched=state.roster.filter(p=>p.arcana===arc).map(p=>esc(p.name)+' · Lv '+esc(p.level)).join(', ');
   return '<div class="fusion-recipe"><div class="row"><b>'+esc(n)+'</b><span class="pill">'+esc(arc)+'</span></div><p class="small">'+esc(timeText)+' · Starts '+esc(startText)+' · '+esc(scheduleText)+'</p><p>'+esc(locationText)+' · '+esc(status)+(rainText?' · '+esc(rainText):'')+'</p>'+(statText?'<p class="small">Stat gate: '+statText+'</p>':'')+'<p class="small">'+esc(routeText)+'</p><label class="small">Rank '+select('links.'+arc,Array.from({length:11},(_,i)=>i),rank)+'</label>'+(matched?'<p class="small">Matching Personas in your roster: '+matched+'</p>':'')+rankChoiceCard(arc,rank)+'</div>';
- }).join(''),'full')+'<p class="small">A listed date, route, or guide candidate does not establish that you have met a character. Only a recorded Social Link rank or explicit encounter confirmation unlocks that character\'s details. The seven-day future-detail boundary is separate.</p>';
+ }).join(''),'full')+card('Weekly schedule estimates','<p class="small">The directory shows usual weekly availability only for encounter-confirmed links. These estimates are separate from the date-specific daily guide candidates above and are not guaranteed appearances or rank-ups.</p>')+'<p class="small">A listed date, route, or guide candidate does not establish that you have met a character. Only a recorded Social Link rank or explicit encounter confirmation unlocks that character\'s details. The seven-day future-detail boundary is separate.</p>';
 }
 
 
