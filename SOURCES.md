@@ -2,6 +2,10 @@
 
 Inaba Log is an unofficial fan-made Persona 4 Golden companion. Data entries are factual game mechanics, short answer labels, and independently summarized activity descriptions; no guide prose or artwork is imported. External sites may reveal future story events.
 
+## Display and spoiler boundary
+
+The app may expose Persona names from the 205-entry ingredient index for catalogue navigation, but this does not mean all 205 have full profiles or verified acquisition routes. Only 90 base-level 1–40 records have full profiles; 115 remain summary-only. The ten Social Link names the user explicitly recognizes are shown as name-only directory entries. Encounter confirmation is still required before displaying associated schedules, prerequisites, locations, quest/story details or other character-specific information. This display policy does not change source confidence or convert a source-listed candidate into an in-game-confirmed fact.
+
 ## Persona 4 Golden research — base levels 1–40 (2026-11-29)
 
 ### Source register and roles
