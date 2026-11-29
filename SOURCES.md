@@ -274,3 +274,33 @@ Social link rank-up dialogue, full daily availability, skill data and acquisitio
 - Matching-Arcana Persona possession is a relationship-point bonus, not a date/slot unlock requirement. Rank-up outcomes cannot be guaranteed from a datebook candidate without the save's rank and point history.
 - Keep Neoseeker's 61 date-specific daytime/nighttime candidate lists, Zoel's day-by-day route list, TenSquare3's optimized activity dates, and the Golden calendar matrix as distinct evidence sets. Do not merge them into an invented exhaustive schedule.
 - This closes the source-review work that can be completed without in-game observations. Remaining uncertainty is explicit rather than silently resolved.
+
+## 2026-11-29 — May 23–31 lightweight two-guide comparison
+
+### Preferred walkthroughs and roles
+
+- [Neoseeker — Persona 4 Golden May walkthrough](https://www.neoseeker.com/p4golden/May): default route-oriented day-by-day reference. Use its date notes and candidate lists as one source-specific route, not a guaranteed schedule.
+- [Zoel — Persona 4 Golden Guide and Walkthrough, GameFAQs](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387): second opinion for chronological details, route prerequisites and alternate availability. Keep Zoel's candidates separate from Neoseeker's rather than silently combining them.
+- Neither walkthrough is universally authoritative. In-game observation takes precedence over either guide.
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) remains supporting evidence for weather, fixed events and its separate availability matrix. It is guidebook-derived and explicitly warns that dates and availability can be discrepant.
+- [SAMURAI GAMERS — Persona 4 Golden May walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-may-walkthrough/) remains a compact supplementary cross-check, not a mandatory third reconciliation pass.
+
+### May 23–31 review notes
+
+The May daybook retains its existing activities and candidate lists. These notes clarify evidence status without claiming an exhaustive schedule:
+
+- May 23: the main daytime/nighttime candidates broadly align across the two walkthroughs. Quest 18 and the fridge interaction remain separate fixed activities.
+- May 24: the Golden calendar lists a nighttime Sun-Arcana opportunity that Zoel omits. Keep it as an alternate-source candidate.
+- May 25: distinguish posting/applying for a night job from completing required shifts and satisfying the associated link prerequisites.
+- May 26: retain the classroom answer; night access and job-linked availability remain conditional on the accepted job, shifts and evening permission.
+- May 27: daytime/nighttime candidate lists differ, and the fixed-date link's rank affects its time window.
+- May 28–29: some sources list an additional daytime Aeon-Arcana opportunity. Do not assume it appears in every save.
+- May 29: the Strength-Arcana day-off invitation depends on the previous phone call and route/rank conditions. Guides phrase the dialogue choice differently; follow the actual in-game prompt. Preserve the separate missable-book note.
+- May 30: Jester-Arcana availability differs across guides and is rank-dependent; do not promise a time.
+- May 31: some nighttime candidate lists differ. Record alternate candidates rather than creating a combined guaranteed schedule.
+
+### Lightweight reconciliation policy
+
+Use only the two preferred walkthroughs as the primary day-by-day comparison. Apply the following neutral labels where supported: **Both guides list it**, **Neoseeker only**, **Zoel only**, **Conditional**, **Guide disagreement**, and **Check in-game**. A source-listed candidate is never a guaranteed appearance. Investigate a disagreement further only when it affects a deadline, missable, unlock, prerequisite or major planning decision. Otherwise record the difference and leave the final check to the player's in-game observation. Do not spend time proving minor schedule differences universally correct.
+
+The May verification metadata and selected-date card now carry concise date-specific comparison notes. The Sources screen exposes the two preferred walkthrough links and their distinct roles. No unconfirmed identities are added to the public source notes.
