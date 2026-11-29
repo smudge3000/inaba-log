@@ -991,7 +991,7 @@ This section records the pre-merge PR #28 snapshot. PR #28 is now merged; see th
 ### Next authorized work
 
 1. Check the live PR #28 head and its native Node smoke workflow. Review the full diff for syntax, spoiler leakage, save compatibility, source wording and cache/version consistency. Fix failures and recheck the final PR head.
-2. Keep PR #28 open until the user explicitly authorizes a merge. After an authorized merge, verify the main-branch smoke suite and GitHub Pages build/deployment before saying v0.7.8 is live.
+2. Historical pre-merge instruction: PR #28 was to remain open pending user approval. This instruction is superseded; PR #28 has since been merged and v0.7.9 was verified live.
 3. Once the Quick Reference update is complete, begin the canonical Persona 4 Golden base-level **1–40 inclusive** research milestone. Read `PERSONA_RESEARCH_SPEC.md` in full again before Persona work. Start by auditing the 90-record first pass and its field provenance; do not assume the remaining profile, availability, inheritance or fusion requirements are complete.
 4. Do not begin fishing/bug-catching tracker work until Persona 1–40 is fully researched, validated, integrated and documented. Do not begin December + January calendar research without explicit authorization.
 5. Latest confirmed in-game checkpoint remains **May 23, 2011**. Never infer later progress or expose unconfirmed identities.
