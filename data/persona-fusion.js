@@ -28527,6 +28527,9 @@ const personaFusionRecipes = {
 const personaSpecialFusionRecipes = [
   {
     "resultId": "black-frost",
+    "spread": "Five-Persona (Star/Pentagon)",
+    "spreadUnlockStatus": "source_date_disagreement",
+    "spreadUnlockNote": "The fixed recipe requires the five-Persona special-fusion spread to be unlocked in the Velvet Room. P4G-specific guides agree on the requirement but disagree on the exact unlock date; no date is hard-coded.",
     "ingredients": [
       "ghoul",
       "jack-frost",
@@ -28537,12 +28540,19 @@ const personaSpecialFusionRecipes = [
     "minimumProtagonistLevel": 38,
     "type": "fixed_special",
     "sourceIds": [
-      "arcanafuse-p4g-fusion-calculator"
+      "arcanafuse-p4g-fusion-calculator",
+      "rpgsite-p4g-margaret-fusion-guide",
+      "gamefaqs-p4g-zoel-walkthrough",
+      "gamefaqs-p4g-hurricanehaon-empress-guide",
+      "attackofthefanboy-p4g-cross-fusion-guide"
     ],
     "lastChecked": "2026-11-29"
   },
   {
     "resultId": "neko-shogun",
+    "spread": "Cross (four-Persona)",
+    "spreadUnlockStatus": "source_date_disagreement",
+    "spreadUnlockNote": "The fixed recipe requires the Cross special-fusion spread to be unlocked in the Velvet Room. P4G-specific guides agree on the requirement but disagree on the exact unlock date; no date is hard-coded.",
     "ingredients": [
       "ara-mitama",
       "kusi-mitama",
@@ -28552,7 +28562,11 @@ const personaSpecialFusionRecipes = [
     "minimumProtagonistLevel": 32,
     "type": "fixed_special",
     "sourceIds": [
-      "arcanafuse-p4g-fusion-calculator"
+      "arcanafuse-p4g-fusion-calculator",
+      "rpgsite-p4g-margaret-fusion-guide",
+      "gamefaqs-p4g-zoel-walkthrough",
+      "gamefaqs-p4g-hurricanehaon-empress-guide",
+      "attackofthefanboy-p4g-cross-fusion-guide"
     ],
     "lastChecked": "2026-11-29"
   }
