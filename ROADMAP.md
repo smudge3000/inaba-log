@@ -2,6 +2,31 @@
 
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
 
+## Current priorities and next research sequence (2026-11-29)
+
+This section is the authoritative forward-looking priority order. Older roadmap sections below record historical plans and may describe an earlier sequence.
+
+1. **Daily-life Quick Reference:** consolidate free actions, shopping, cooking, weather options, errands and reminders into a practical reference.
+2. **Persona indexing, base levels 1–40 inclusive:** complete the canonical roster, full profiles (stats, affinities, starting and natural skills with exact learn levels, inheritance, acquisition/availability and spoiler metadata), and the complete normal/special fusion recipe matrix for in-range results. This supersedes the older 22–30 starter target. The existing 20 entries are partial coverage, not completion.
+3. **Fishing and bug-catching tracker:** begin only after the full 1–40 Persona milestone is completed and validated.
+4. **Gardening and harvest planner.**
+5. **Shopping and item guide:** stock, exchanges, item uses, buy/keep/sell guidance and quest/material cross-links.
+6. **Search improvements and connected trackers:** expand search across indexed daily-life and reference data; connect quest, inventory, book, fish and bug progress where safe and useful.
+7. **Remaining Persona compendium:** extend beyond base level 40 toward the long-term 205-Persona target, with the same provenance and spoiler standards.
+8. **Optional activities and collections:** scooter trips, movies, dolls, collectibles, books and other optional systems.
+
+### Persona 1–40 acceptance gate
+
+Do not mark Persona 1–40 complete based on a name/level list alone. Completion requires every in-range Persona profile, all five stats and seven affinities, initial and complete natural skill progression, inheritance rules, acquisition/availability and spoiler metadata, field-level sources/confidence, and every valid normal/special recipe producing an in-range result. Include ingredient records outside the range when required by recipes, while clearly distinguishing those from fully indexed in-range profiles. Preserve unknowns and source conflicts rather than guessing. Triangle Spread remains deferred. Do not start fishing/bug-catching work before this gate is met.
+
+### Current project state
+
+- Detailed datebook: May 23–November 30, 2011 (192 dates). October/November source-reviewed, not in-game-confirmed.
+- Current app baseline in PR #26: v0.7.7; PR #26 remains the active October/November release candidate until merged.
+- Persona research spec and priority are being revised to 1–40; actual 1–40 data research has not yet begun as part of this update.
+- The latest explicitly confirmed playthrough checkpoint remains May 23, 2011. Never infer later progress or ask the user to inspect future calendar details.
+
+
 ## v0.4 — Daily companion (first increment)
 - [x] Previous/next in-game day navigation, bounded to supported dates
 - [x] Afternoon and evening plans saved per date
