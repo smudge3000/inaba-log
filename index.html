@@ -653,7 +653,7 @@ function questIdentityVisible(q){
  if(!Array.isArray(q))return false;
  const status=questStatus(q[0]);
  if(status==='Not started')return false;
- return !hasUnconfirmedCharacterReference([q[1],q[3],q[4],q[5],q[9]].join(' '));
+ return !hasUnconfirmedCharacterReference([q[1],q[3],q[4],q[5],q[9],typeof questLock==='function'?questLock(q):''].join(' '));
 }
 function confirmIdentityByName(raw){
  const name=String(raw||'').trim(),entry=spoilerIdentityCatalog().find(x=>x.name.toLowerCase()===name.toLowerCase());
