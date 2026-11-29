@@ -29209,5 +29209,9 @@ const personaFusionResearchMeta = {
       "status": "not_used_for_generation",
       "reason": "The repository's 23×23 Golden chart differs from the current ArcanaFuse 24×24 chart; recipe generation follows the ArcanaFuse chart and calculator cross-checks instead."
     }
-  ]
+  ],
+  "recipeInheritanceStatus": "not_indexed",
+  "recipeInheritanceNote": "The 6,160 normal recipes record valid ingredient pairs, results and protagonist-level gates, but do not calculate recipe-specific candidate inherited skills or multi-step skill-transfer chains. General inheritance categories and P4G skill-count thresholds are documented; exact outcomes depend on the ingredients' current skill lists and player leveling. The 115 out-of-range ingredients are summary-only, so a complete chain audit needs additional ingredient learnsets.",
+  "skillCardCatalogStatus": "not_indexed_deferred",
+  "skillCardCatalogNote": "The 183 natural skill definitions do not contain structured Skill Card sources, Shuffle Time ranks, Chagall extraction Persona/level, or TV-shopping availability. A P4G-specific card catalogue exists and is documented in SOURCES.md; full in-app card indexing remains deferred by the research specification."
 };

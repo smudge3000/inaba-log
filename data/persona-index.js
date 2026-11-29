@@ -106,9 +106,11 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
+        "status": "source_reviewed_starting_persona",
         "lastChecked": "2026-11-29"
       },
       "fusion": {
@@ -122,10 +124,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -249,7 +254,7 @@ const personaIndexData = [
     "minProtagonistLevel": 1,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_starting_persona",
     "acquisitionMethods": [
       "starting_persona",
       "normal_fusion"
@@ -257,7 +262,7 @@ const personaIndexData = [
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. This Persona is available as the starting Persona and is also eligible for normal fusion.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -271,11 +276,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -287,9 +295,12 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 1,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "status": "source_reviewed_starting_persona",
+      "notes": "Available as the starting Persona and also eligible for normal fusion. No Shuffle Time route is listed. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "starting_persona"
   },
   {
     "id": "yomotsu-shikome",
@@ -394,15 +405,19 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "privespa-p4g-inheritance",
+          "atwiki-p4g-inheritance"
         ],
-        "status": "provisional_single_source",
+        "status": "source_disagreement",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -418,10 +433,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -441,10 +459,12 @@ const personaIndexData = [
         "Light",
         "Dark"
       ],
-      "sourceStatus": "provisional_single_source",
+      "sourceStatus": "source_disagreement",
       "sourceIds": [
         "megatenwiki-p4g-inheritance",
-        "ibunroku-p4g-inheritance"
+        "ibunroku-p4g-inheritance",
+        "privespa-p4g-inheritance",
+        "atwiki-p4g-inheritance"
       ]
     },
     "canonicalName": "Yomotsu-Shikome",
@@ -475,18 +495,37 @@ const personaIndexData = [
       "Support",
       "Passive"
     ],
-    "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceStatus": "source_disagreement",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed.",
     "inheritanceAlternatives": [
       {
-        "sourceId": "ibunroku-p4g-inheritance",
+        "sourceId": "privespa-p4g-inheritance",
         "eligibleCategories": [
-          "Ailment",
+          "Fire",
+          "Ice",
+          "Electric",
+          "Wind",
+          "Almighty",
+          "Dark",
           "Recovery",
           "Support",
           "Passive"
         ],
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "Privespa's P4G inheritance matrix lists the Ailment-type row as Fire, Ice, Electric, Wind, Dark, Almighty, Recovery, Support and Passive; it excludes Physical, Light and Ailment."
+      },
+      {
+        "sourceId": "atwiki-p4g-inheritance",
+        "eligibleCategories": [
+          "Fire",
+          "Ice",
+          "Electric",
+          "Almighty",
+          "Dark",
+          "Ailment",
+          "Recovery",
+          "Passive"
+        ],
+        "note": "The atwiki P4G matrix lists a different Ailment-type row; the page itself notes that the community table had been reverted after reported problems."
       }
     ],
     "startingSkills": [
@@ -567,9 +606,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -583,11 +624,16 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "privespa-p4g-inheritance",
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -598,8 +644,8 @@ const personaIndexData = [
       },
       {
         "field": "inheritanceEligibleCategories",
-        "status": "provisional_single_source",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "status": "unresolved_source_disagreement",
+        "note": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed."
       }
     ],
     "lastChecked": "2026-11-29",
@@ -614,8 +660,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 7,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "obariyon",
@@ -733,7 +782,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -749,10 +800,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -894,9 +948,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -910,11 +966,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -929,8 +988,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 13,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "legion",
@@ -1040,17 +1102,22 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "privespa-p4g-inheritance",
+          "atwiki-p4g-inheritance"
         ],
-        "status": "provisional_single_source",
+        "status": "source_disagreement",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list",
+          "megatenwiki-p4g-individual-persona-profiles"
         ],
-        "status": "source_reviewed",
+        "status": "source_disagreement",
         "lastChecked": "2026-11-29"
       },
       "fusion": {
@@ -1064,10 +1131,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -1087,10 +1157,12 @@ const personaIndexData = [
         "Light",
         "Dark"
       ],
-      "sourceStatus": "provisional_single_source",
+      "sourceStatus": "source_disagreement",
       "sourceIds": [
         "megatenwiki-p4g-inheritance",
-        "ibunroku-p4g-inheritance"
+        "ibunroku-p4g-inheritance",
+        "privespa-p4g-inheritance",
+        "atwiki-p4g-inheritance"
       ]
     },
     "canonicalName": "Legion",
@@ -1119,18 +1191,37 @@ const personaIndexData = [
       "Support",
       "Passive"
     ],
-    "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceStatus": "source_disagreement",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed.",
     "inheritanceAlternatives": [
       {
-        "sourceId": "ibunroku-p4g-inheritance",
+        "sourceId": "privespa-p4g-inheritance",
         "eligibleCategories": [
-          "Ailment",
+          "Fire",
+          "Ice",
+          "Electric",
+          "Wind",
+          "Almighty",
+          "Dark",
           "Recovery",
           "Support",
           "Passive"
         ],
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "Privespa's P4G inheritance matrix lists the Ailment-type row as Fire, Ice, Electric, Wind, Dark, Almighty, Recovery, Support and Passive; it excludes Physical, Light and Ailment."
+      },
+      {
+        "sourceId": "atwiki-p4g-inheritance",
+        "eligibleCategories": [
+          "Fire",
+          "Ice",
+          "Electric",
+          "Almighty",
+          "Dark",
+          "Ailment",
+          "Recovery",
+          "Passive"
+        ],
+        "note": "The atwiki P4G matrix lists a different Ailment-type row; the page itself notes that the community table had been reverted after reported problems."
       }
     ],
     "startingSkills": [
@@ -1217,9 +1308,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -1233,18 +1326,29 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "privespa-p4g-inheritance",
+      "atwiki-p4g-inheritance",
+      "megatenwiki-p4g-individual-persona-profiles",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
       {
         "field": "inheritanceEligibleCategories",
-        "status": "provisional_single_source",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "status": "unresolved_source_disagreement",
+        "note": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed."
+      },
+      {
+        "field": "shuffleTimeLocations",
+        "status": "source_disagreement",
+        "note": "Megami Tensei Wiki's aggregate and individual P4G profile pages list Steamy Bathhouse and Marukyu Striptease, while GameFAQs and GameRiv's aggregate acquisition lists include Marukyu Striptease only. Keep the extra Steamy Bathhouse claim visible as a source disagreement."
       }
     ],
     "lastChecked": "2026-11-29",
@@ -1257,9 +1361,12 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 21,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "status": "source_disagreement",
+      "notes": "Acquisition source conflict: the GameFAQs dungeon pool and GameRiv aggregate list include Marukyu Striptease, while the Megami Tensei Wiki individual P4G profile lists both Steamy Bathhouse and Marukyu Striptease. The local Shuffle Time pool retains the GameFAQs dungeon-table entry; the additional location remains an explicit alternate source claim."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "ose",
@@ -1377,7 +1484,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -1393,10 +1502,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -1538,9 +1650,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -1554,11 +1668,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -1573,8 +1690,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 31,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "black-frost",
@@ -1697,9 +1817,14 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list",
+          "privespa-p4g-fusion-guide",
+          "zoel-gamefaqs-p4g-guide",
+          "attackofthefanboy-p4g-black-frost-guide"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
+        "status": "source_reviewed_fixed_special_fusion",
         "lastChecked": "2026-11-29"
       },
       "fusion": {
@@ -1713,10 +1838,15 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide",
+          "zoel-gamefaqs-p4g-guide",
+          "attackofthefanboy-p4g-black-frost-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "Sources disagree on the earliest availability of Star/Pentagon Spread: Attack of the Fanboy says after July 10, while Zoel's guide places it on July 20; Privespa confirms later unlocking without a date."
       }
     },
     "specialIngredients": [
@@ -1888,14 +2018,16 @@ const personaIndexData = [
     "minProtagonistLevel": 38,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_fusion_only",
     "acquisitionMethods": [
       "fixed_special_fusion"
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
-    "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "unlockConditions": [
+      "Requires Star/Pentagon Spread (five-Persona special fusion). Attack of the Fanboy says Pentagon Fusions are available after July 10; Zoel's guide places Star Fusion availability on July 20. The earliest date remains disputed."
+    ],
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The required Star/Pentagon Spread method is a later unlock; published guides disagree on its earliest availability date.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -1909,11 +2041,17 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "privespa-p4g-fusion-guide",
+      "zoel-gamefaqs-p4g-guide",
+      "attackofthefanboy-p4g-black-frost-guide",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -1924,9 +2062,13 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 38,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "status": "source_reviewed_fixed_special_fusion",
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The required Star/Pentagon Spread method is a later unlock; published guides disagree on its earliest availability date."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "source_disagreement",
+    "storyPrerequisiteStatus": "special_fusion_method_unlock",
+    "specialFusionMethod": "star_pentagon_spread"
   },
   {
     "id": "pixie",
@@ -2034,7 +2176,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -2050,10 +2194,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -2180,9 +2327,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -2196,11 +2345,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -2215,8 +2367,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 2,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "orobas",
@@ -2329,7 +2484,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -2345,10 +2502,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -2488,9 +2648,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -2504,11 +2666,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -2524,8 +2689,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 8,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "jack-frost",
@@ -2643,7 +2811,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -2659,10 +2829,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -2808,9 +2981,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -2824,11 +2999,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -2843,8 +3021,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 16,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "hua-po",
@@ -2962,7 +3143,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -2978,10 +3161,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -3127,9 +3313,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -3143,11 +3331,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -3162,8 +3353,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 25,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "pyro-jack",
@@ -3276,7 +3470,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -3292,10 +3488,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -3430,9 +3629,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -3446,11 +3647,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -3465,8 +3669,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 32,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "dis",
@@ -3584,7 +3791,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -3600,10 +3809,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -3750,9 +3962,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -3766,11 +3980,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "disagreements": [
       {
@@ -3792,8 +4009,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 39,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "saki-mitama",
@@ -3906,7 +4126,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -3922,10 +4144,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -4063,9 +4288,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -4079,11 +4306,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -4098,8 +4328,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 11,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "sarasvati",
@@ -4217,7 +4450,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -4233,10 +4468,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -4382,9 +4620,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -4398,11 +4638,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -4418,8 +4661,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 17,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "high-pixie",
@@ -4537,7 +4783,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -4553,10 +4801,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -4702,9 +4953,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -4718,11 +4971,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -4737,8 +4993,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 22,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "ganga",
@@ -4856,7 +5115,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -4872,10 +5133,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -5022,9 +5286,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -5038,11 +5304,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "disagreements": [
       {
@@ -5063,8 +5332,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 29,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "parvati",
@@ -5177,7 +5449,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -5193,10 +5467,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -5331,9 +5608,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -5347,11 +5626,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -5367,8 +5649,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 37,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "senri",
@@ -5481,7 +5766,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -5497,10 +5784,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -5639,9 +5929,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -5655,11 +5947,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -5675,8 +5970,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 9,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "yaksini",
@@ -5794,7 +6092,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -5810,10 +6110,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -5960,9 +6263,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -5976,11 +6281,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -5996,8 +6304,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 18,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "titania",
@@ -6110,7 +6421,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -6126,10 +6439,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -6265,9 +6581,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -6281,11 +6599,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -6301,8 +6622,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 26,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "gorgon",
@@ -6415,7 +6739,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -6431,10 +6757,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -6570,9 +6899,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -6586,11 +6917,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -6606,8 +6940,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 34,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "oberon",
@@ -6725,7 +7062,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -6741,10 +7080,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -6886,9 +7228,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -6902,11 +7246,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -6921,8 +7268,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 12,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "king-frost",
@@ -7045,7 +7395,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -7061,10 +7413,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -7217,9 +7572,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -7233,11 +7590,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -7252,8 +7612,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 22,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "setanta",
@@ -7371,7 +7734,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -7387,10 +7752,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -7537,9 +7905,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -7553,11 +7923,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -7573,8 +7946,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 34,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "omoikane",
@@ -7697,7 +8073,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -7713,10 +8091,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -7870,9 +8251,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -7886,11 +8269,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -7906,8 +8292,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 7,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "anzu",
@@ -8025,7 +8414,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -8041,10 +8432,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -8190,9 +8584,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -8206,11 +8602,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -8225,8 +8624,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 15,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "shiisaa",
@@ -8344,9 +8746,12 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list",
+          "megatenwiki-p4g-individual-persona-profiles"
         ],
-        "status": "source_reviewed",
+        "status": "source_disagreement",
         "lastChecked": "2026-11-29"
       },
       "fusion": {
@@ -8360,10 +8765,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -8505,9 +8913,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -8521,14 +8931,24 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "megatenwiki-p4g-individual-persona-profiles",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
-    "disagreements": [],
+    "disagreements": [
+      {
+        "field": "shuffleTimeLocations",
+        "status": "source_disagreement",
+        "note": "Megami Tensei Wiki's aggregate and individual P4G profile pages list Steamy Bathhouse and Marukyu Striptease, while GameFAQs and GameRiv's aggregate acquisition lists include Marukyu Striptease only. Keep the extra Steamy Bathhouse claim visible as a source disagreement."
+      }
+    ],
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
@@ -8539,9 +8959,12 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 21,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "status": "source_disagreement",
+      "notes": "Acquisition source conflict: the GameFAQs dungeon pool and GameRiv aggregate list include Marukyu Striptease, while the Megami Tensei Wiki individual P4G profile lists both Steamy Bathhouse and Marukyu Striptease. The local Shuffle Time pool retains the GameFAQs dungeon-table entry; the additional location remains an explicit alternate source claim."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "unicorn",
@@ -8659,7 +9082,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -8675,10 +9100,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -8825,9 +9253,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -8841,11 +9271,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -8861,8 +9294,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 29,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "flauros",
@@ -8980,7 +9416,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -8996,10 +9434,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -9142,9 +9583,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -9158,11 +9601,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -9178,8 +9624,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 36,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "queen-mab",
@@ -9297,9 +9746,11 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
+        "status": "source_reviewed_fusion_only",
         "lastChecked": "2026-11-29"
       },
       "fusion": {
@@ -9313,10 +9764,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -9454,14 +9908,14 @@ const personaIndexData = [
     "minProtagonistLevel": 25,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. P4G Persona references list normal fusion as the acquisition route; no Shuffle Time pool is listed.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -9475,11 +9929,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -9490,9 +9947,12 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 25,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "status": "source_reviewed_fusion_only",
+      "notes": "P4G Persona references list fusion as the acquisition route; no Shuffle Time pool is listed. Normal two-Persona fusion is available subject to ingredient access and the protagonist-level gate. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "no_persona_specific_story_gate_identified"
   },
   {
     "id": "undine",
@@ -9605,9 +10065,11 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
+        "status": "source_reviewed_fusion_only",
         "lastChecked": "2026-11-29"
       },
       "fusion": {
@@ -9621,10 +10083,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -9754,14 +10219,14 @@ const personaIndexData = [
     "minProtagonistLevel": 33,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. P4G Persona references list normal fusion as the acquisition route; no Shuffle Time pool is listed.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -9775,11 +10240,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -9790,9 +10258,12 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 33,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "status": "source_reviewed_fusion_only",
+      "notes": "P4G Persona references list fusion as the acquisition route; no Shuffle Time pool is listed. Normal two-Persona fusion is available subject to ingredient access and the protagonist-level gate. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "no_persona_specific_story_gate_identified"
   },
   {
     "id": "slime",
@@ -9905,7 +10376,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -9921,10 +10394,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -10055,9 +10531,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -10071,11 +10549,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -10090,8 +10571,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 2,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "nata-taishi",
@@ -10209,7 +10693,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -10225,10 +10711,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -10371,9 +10860,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -10387,11 +10878,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -10407,8 +10901,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 6,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "eligor",
@@ -10526,7 +11023,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -10542,10 +11041,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -10683,9 +11185,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -10699,11 +11203,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -10718,8 +11225,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 12,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "ara-mitama",
@@ -10832,7 +11342,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -10848,10 +11360,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -10983,9 +11498,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -10999,11 +11516,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -11019,8 +11539,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 18,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "ares",
@@ -11133,7 +11656,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -11149,10 +11674,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -11283,9 +11811,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -11299,11 +11829,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -11318,8 +11851,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 25,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "angel",
@@ -11432,7 +11968,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -11448,10 +11986,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -11586,9 +12127,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -11602,11 +12145,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -11621,8 +12167,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 4,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "archangel",
@@ -11740,7 +12289,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -11756,10 +12307,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -11904,9 +12458,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -11920,11 +12476,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -11939,8 +12498,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 11,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "principality",
@@ -12058,7 +12620,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -12074,10 +12638,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -12219,9 +12786,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -12235,11 +12804,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -12255,8 +12827,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 19,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "power",
@@ -12379,7 +12954,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -12395,10 +12972,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -12551,9 +13131,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -12567,11 +13149,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -12587,8 +13172,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 27,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "virtue",
@@ -12706,7 +13294,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -12722,10 +13312,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -12870,9 +13463,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -12886,11 +13481,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -12905,8 +13503,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 33,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "dominion",
@@ -13024,7 +13625,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -13040,10 +13643,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -13185,9 +13791,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Elemental offense",
@@ -13201,11 +13809,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -13221,8 +13832,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 38,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "forneus",
@@ -13335,7 +13949,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -13351,10 +13967,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -13494,9 +14113,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -13510,11 +14131,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -13530,8 +14154,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 6,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "ippon-datara",
@@ -13644,7 +14271,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -13660,10 +14289,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -13800,9 +14432,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Physical offense",
@@ -13816,11 +14450,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -13842,8 +14479,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 17,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "lamia",
@@ -13953,15 +14593,19 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "privespa-p4g-inheritance",
+          "atwiki-p4g-inheritance"
         ],
-        "status": "provisional_single_source",
+        "status": "source_disagreement",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -13977,10 +14621,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -14000,10 +14647,12 @@ const personaIndexData = [
         "Light",
         "Dark"
       ],
-      "sourceStatus": "provisional_single_source",
+      "sourceStatus": "source_disagreement",
       "sourceIds": [
         "megatenwiki-p4g-inheritance",
-        "ibunroku-p4g-inheritance"
+        "ibunroku-p4g-inheritance",
+        "privespa-p4g-inheritance",
+        "atwiki-p4g-inheritance"
       ]
     },
     "canonicalName": "Lamia",
@@ -14032,18 +14681,37 @@ const personaIndexData = [
       "Support",
       "Passive"
     ],
-    "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceStatus": "source_disagreement",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed.",
     "inheritanceAlternatives": [
       {
-        "sourceId": "ibunroku-p4g-inheritance",
+        "sourceId": "privespa-p4g-inheritance",
         "eligibleCategories": [
-          "Ailment",
+          "Fire",
+          "Ice",
+          "Electric",
+          "Wind",
+          "Almighty",
+          "Dark",
           "Recovery",
           "Support",
           "Passive"
         ],
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "Privespa's P4G inheritance matrix lists the Ailment-type row as Fire, Ice, Electric, Wind, Dark, Almighty, Recovery, Support and Passive; it excludes Physical, Light and Ailment."
+      },
+      {
+        "sourceId": "atwiki-p4g-inheritance",
+        "eligibleCategories": [
+          "Fire",
+          "Ice",
+          "Electric",
+          "Almighty",
+          "Dark",
+          "Ailment",
+          "Recovery",
+          "Passive"
+        ],
+        "note": "The atwiki P4G matrix lists a different Ailment-type row; the page itself notes that the community table had been reverted after reported problems."
       }
     ],
     "startingSkills": [
@@ -14131,9 +14799,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -14147,18 +14817,23 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "privespa-p4g-inheritance",
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
       {
         "field": "inheritanceEligibleCategories",
-        "status": "provisional_single_source",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "status": "unresolved_source_disagreement",
+        "note": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed."
       }
     ],
     "lastChecked": "2026-11-29",
@@ -14173,8 +14848,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 26,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "mothman",
@@ -14287,7 +14965,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -14303,10 +14983,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -14441,9 +15124,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -14457,11 +15142,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -14476,8 +15164,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 33,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "fortuna",
@@ -14590,9 +15281,15 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list",
+          "megatenwiki-p4g-jester-arcana",
+          "privespa-p4g-fusion-guide",
+          "mtwildwood-p4g-fusion-calculator",
+          "megatenwiki-p4g-aeon-arcana"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
+        "status": "source_reviewed_same_arcana_fusion",
         "lastChecked": "2026-11-29"
       },
       "fusion": {
@@ -14606,10 +15303,14 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide",
+          "megatenwiki-p4g-jester-arcana"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -14736,14 +15437,16 @@ const personaIndexData = [
     "minProtagonistLevel": 35,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "The first Persona of this Arcana is normally obtained through Triangle Spread; same-Arcana two-Persona recipes are also indexed and can be used once a Persona of that Arcana is available. Triangle Spread is outside this dataset, so the first-acquisition route is not covered here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Same-Arcana two-Persona recipes are indexed; first acquisition may require Triangle Spread, which is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -14757,11 +15460,18 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "megatenwiki-p4g-jester-arcana",
+      "privespa-p4g-fusion-guide",
+      "mtwildwood-p4g-fusion-calculator",
+      "megatenwiki-p4g-aeon-arcana",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -14772,9 +15482,12 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 35,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "status": "source_reviewed_same_arcana_fusion",
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The first-acquisition route for this same-Arcana-only result may require Triangle Spread; same-Arcana two-Persona recipes are indexed, but Triangle Spread is not. See SOURCES.md for the P4G-specific route references."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "triangle_spread_not_indexed",
+    "storyPrerequisiteStatus": "triangle_spread_or_existing_same_arcana_ingredient"
   },
   {
     "id": "sandman",
@@ -14887,7 +15600,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -14903,10 +15618,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -15041,9 +15759,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -15057,11 +15777,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -15076,8 +15799,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 5,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "valkyrie",
@@ -15190,7 +15916,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -15206,10 +15934,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -15349,9 +16080,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -15365,11 +16098,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -15385,8 +16121,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 8,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "titan",
@@ -15499,7 +16238,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -15515,10 +16256,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -15657,9 +16401,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -15673,11 +16419,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -15692,8 +16441,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 14,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "rakshasa",
@@ -15811,7 +16563,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -15827,10 +16581,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -15972,9 +16729,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -15988,11 +16747,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -16007,8 +16769,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 23,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "kusi-mitama",
@@ -16126,7 +16891,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -16142,10 +16909,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -16292,9 +17062,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -16308,11 +17080,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -16328,8 +17103,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 28,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "oni",
@@ -16447,7 +17225,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -16463,10 +17243,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -16609,9 +17392,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -16625,11 +17410,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -16645,8 +17433,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 30,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "berith",
@@ -16764,7 +17555,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -16780,10 +17573,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -16921,9 +17717,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -16937,11 +17735,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -16956,8 +17757,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 15,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "yomotsu-ikusa",
@@ -17062,15 +17866,19 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "privespa-p4g-inheritance",
+          "atwiki-p4g-inheritance"
         ],
-        "status": "provisional_single_source",
+        "status": "source_disagreement",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -17086,10 +17894,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -17109,10 +17920,12 @@ const personaIndexData = [
         "Light",
         "Dark"
       ],
-      "sourceStatus": "provisional_single_source",
+      "sourceStatus": "source_disagreement",
       "sourceIds": [
         "megatenwiki-p4g-inheritance",
-        "ibunroku-p4g-inheritance"
+        "ibunroku-p4g-inheritance",
+        "privespa-p4g-inheritance",
+        "atwiki-p4g-inheritance"
       ]
     },
     "canonicalName": "Yomotsu-Ikusa",
@@ -17144,18 +17957,37 @@ const personaIndexData = [
       "Support",
       "Passive"
     ],
-    "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceStatus": "source_disagreement",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed.",
     "inheritanceAlternatives": [
       {
-        "sourceId": "ibunroku-p4g-inheritance",
+        "sourceId": "privespa-p4g-inheritance",
         "eligibleCategories": [
-          "Ailment",
+          "Fire",
+          "Ice",
+          "Electric",
+          "Wind",
+          "Almighty",
+          "Dark",
           "Recovery",
           "Support",
           "Passive"
         ],
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "Privespa's P4G inheritance matrix lists the Ailment-type row as Fire, Ice, Electric, Wind, Dark, Almighty, Recovery, Support and Passive; it excludes Physical, Light and Ailment."
+      },
+      {
+        "sourceId": "atwiki-p4g-inheritance",
+        "eligibleCategories": [
+          "Fire",
+          "Ice",
+          "Electric",
+          "Almighty",
+          "Dark",
+          "Ailment",
+          "Recovery",
+          "Passive"
+        ],
+        "note": "The atwiki P4G matrix lists a different Ailment-type row; the page itself notes that the community table had been reverted after reported problems."
       }
     ],
     "startingSkills": [
@@ -17231,9 +18063,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -17247,11 +18081,16 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "privespa-p4g-inheritance",
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -17262,8 +18101,8 @@ const personaIndexData = [
       },
       {
         "field": "inheritanceEligibleCategories",
-        "status": "provisional_single_source",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "status": "unresolved_source_disagreement",
+        "note": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed."
       }
     ],
     "lastChecked": "2026-11-29",
@@ -17277,8 +18116,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 22,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "makami",
@@ -17396,7 +18238,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -17412,10 +18256,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -17558,9 +18405,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -17574,11 +18423,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -17594,8 +18446,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 27,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "orthrus",
@@ -17708,7 +18563,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -17724,10 +18581,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -17865,9 +18725,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -17881,11 +18743,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -17907,8 +18772,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 39,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "ghoul",
@@ -18018,15 +18886,19 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "privespa-p4g-inheritance",
+          "atwiki-p4g-inheritance"
         ],
-        "status": "provisional_single_source",
+        "status": "source_disagreement",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -18042,10 +18914,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -18065,10 +18940,12 @@ const personaIndexData = [
         "Light",
         "Dark"
       ],
-      "sourceStatus": "provisional_single_source",
+      "sourceStatus": "source_disagreement",
       "sourceIds": [
         "megatenwiki-p4g-inheritance",
-        "ibunroku-p4g-inheritance"
+        "ibunroku-p4g-inheritance",
+        "privespa-p4g-inheritance",
+        "atwiki-p4g-inheritance"
       ]
     },
     "canonicalName": "Ghoul",
@@ -18097,18 +18974,37 @@ const personaIndexData = [
       "Support",
       "Passive"
     ],
-    "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceStatus": "source_disagreement",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed.",
     "inheritanceAlternatives": [
       {
-        "sourceId": "ibunroku-p4g-inheritance",
+        "sourceId": "privespa-p4g-inheritance",
         "eligibleCategories": [
-          "Ailment",
+          "Fire",
+          "Ice",
+          "Electric",
+          "Wind",
+          "Almighty",
+          "Dark",
           "Recovery",
           "Support",
           "Passive"
         ],
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "Privespa's P4G inheritance matrix lists the Ailment-type row as Fire, Ice, Electric, Wind, Dark, Almighty, Recovery, Support and Passive; it excludes Physical, Light and Ailment."
+      },
+      {
+        "sourceId": "atwiki-p4g-inheritance",
+        "eligibleCategories": [
+          "Fire",
+          "Ice",
+          "Electric",
+          "Almighty",
+          "Dark",
+          "Ailment",
+          "Recovery",
+          "Passive"
+        ],
+        "note": "The atwiki P4G matrix lists a different Ailment-type row; the page itself notes that the community table had been reverted after reported problems."
       }
     ],
     "startingSkills": [
@@ -18192,9 +19088,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -18208,18 +19106,23 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "privespa-p4g-inheritance",
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
       {
         "field": "inheritanceEligibleCategories",
-        "status": "provisional_single_source",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "status": "unresolved_source_disagreement",
+        "note": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed."
       }
     ],
     "lastChecked": "2026-11-29",
@@ -18234,8 +19137,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 9,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "mokoi",
@@ -18345,15 +19251,19 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "privespa-p4g-inheritance",
+          "atwiki-p4g-inheritance"
         ],
-        "status": "source_disagreement",
+        "status": "cross_checked",
         "lastChecked": "2026-11-29",
-        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
+        "note": "The broad all-category Support row is corroborated by the P4G-specific Privespa and atwiki matrices. ibunroku lists a narrower Support set; that alternative is retained as a source caveat."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -18369,10 +19279,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -18391,10 +19304,12 @@ const personaIndexData = [
         "Passive"
       ],
       "zeroWeightCategories": [],
-      "sourceStatus": "source_disagreement",
+      "sourceStatus": "cross_checked",
       "sourceIds": [
         "megatenwiki-p4g-inheritance",
-        "ibunroku-p4g-inheritance"
+        "ibunroku-p4g-inheritance",
+        "privespa-p4g-inheritance",
+        "atwiki-p4g-inheritance"
       ]
     },
     "canonicalName": "Mokoi",
@@ -18431,8 +19346,8 @@ const personaIndexData = [
       "Support",
       "Passive"
     ],
-    "inheritanceStatus": "source_disagreement",
-    "inheritanceNote": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type.",
+    "inheritanceStatus": "cross_checked",
+    "inheritanceNote": "The broad all-category Support row is corroborated by the P4G-specific Privespa and atwiki matrices. ibunroku lists a narrower Support set; that alternative is retained as a source caveat.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -18441,7 +19356,7 @@ const personaIndexData = [
           "Recovery",
           "Passive"
         ],
-        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
+        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; Privespa and atwiki independently support the broad all-category row used here."
       }
     ],
     "startingSkills": [
@@ -18528,9 +19443,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -18544,18 +19461,23 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "privespa-p4g-inheritance",
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
       {
         "field": "inheritanceEligibleCategories",
-        "status": "source_disagreement",
-        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
+        "status": "resolved_with_independent_p4g_sources",
+        "note": "The broad all-category Support row is corroborated by the P4G-specific Privespa and atwiki matrices. ibunroku lists a narrower Support set; that alternative is retained as a source caveat."
       }
     ],
     "lastChecked": "2026-11-29",
@@ -18569,8 +19491,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 14,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "matador",
@@ -18688,7 +19613,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -18704,10 +19631,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -18849,9 +19779,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -18865,11 +19797,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -18884,8 +19819,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 24,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "samael",
@@ -19003,7 +19941,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -19019,10 +19959,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -19168,9 +20111,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -19184,11 +20129,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -19204,8 +20152,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 36,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "apsaras",
@@ -19313,7 +20264,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -19329,10 +20282,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -19459,9 +20415,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -19475,11 +20433,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -19494,8 +20455,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 4,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "sylph",
@@ -19608,7 +20572,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -19624,10 +20590,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -19766,9 +20735,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -19782,11 +20753,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -19801,8 +20775,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 11,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "xiezhai",
@@ -19920,7 +20897,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -19936,10 +20915,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -20085,9 +21067,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -20101,11 +21085,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -20120,8 +21107,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 16,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "nigi-mitama",
@@ -20239,7 +21229,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -20255,10 +21247,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -20403,9 +21398,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -20419,11 +21416,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -20438,8 +21438,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 23,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "mithra",
@@ -20557,7 +21560,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -20573,10 +21578,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -20717,9 +21725,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -20733,11 +21743,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -20752,8 +21765,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 31,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "genbu",
@@ -20871,7 +21887,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -20887,10 +21905,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -21033,9 +22054,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -21049,11 +22072,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -21069,8 +22095,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 40,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "ukobach",
@@ -21183,7 +22212,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -21199,10 +22230,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -21337,9 +22371,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -21353,11 +22389,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -21372,8 +22411,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 3,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "lilim",
@@ -21486,7 +22528,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -21502,10 +22546,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -21644,9 +22691,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -21660,11 +22709,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -21680,8 +22732,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 10,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "vetala",
@@ -21791,15 +22846,19 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "privespa-p4g-inheritance",
+          "atwiki-p4g-inheritance"
         ],
-        "status": "provisional_single_source",
+        "status": "source_disagreement",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -21815,10 +22874,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -21838,10 +22900,12 @@ const personaIndexData = [
         "Light",
         "Dark"
       ],
-      "sourceStatus": "provisional_single_source",
+      "sourceStatus": "source_disagreement",
       "sourceIds": [
         "megatenwiki-p4g-inheritance",
-        "ibunroku-p4g-inheritance"
+        "ibunroku-p4g-inheritance",
+        "privespa-p4g-inheritance",
+        "atwiki-p4g-inheritance"
       ]
     },
     "canonicalName": "Vetala",
@@ -21870,18 +22934,37 @@ const personaIndexData = [
       "Support",
       "Passive"
     ],
-    "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceStatus": "source_disagreement",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed.",
     "inheritanceAlternatives": [
       {
-        "sourceId": "ibunroku-p4g-inheritance",
+        "sourceId": "privespa-p4g-inheritance",
         "eligibleCategories": [
-          "Ailment",
+          "Fire",
+          "Ice",
+          "Electric",
+          "Wind",
+          "Almighty",
+          "Dark",
           "Recovery",
           "Support",
           "Passive"
         ],
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "Privespa's P4G inheritance matrix lists the Ailment-type row as Fire, Ice, Electric, Wind, Dark, Almighty, Recovery, Support and Passive; it excludes Physical, Light and Ailment."
+      },
+      {
+        "sourceId": "atwiki-p4g-inheritance",
+        "eligibleCategories": [
+          "Fire",
+          "Ice",
+          "Electric",
+          "Almighty",
+          "Dark",
+          "Ailment",
+          "Recovery",
+          "Passive"
+        ],
+        "note": "The atwiki P4G matrix lists a different Ailment-type row; the page itself notes that the community table had been reverted after reported problems."
       }
     ],
     "startingSkills": [
@@ -21965,9 +23048,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -21981,18 +23066,23 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "privespa-p4g-inheritance",
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
       {
         "field": "inheritanceEligibleCategories",
-        "status": "provisional_single_source",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "status": "unresolved_source_disagreement",
+        "note": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed."
       }
     ],
     "lastChecked": "2026-11-29",
@@ -22007,8 +23097,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 19,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "incubus",
@@ -22113,15 +23206,19 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "privespa-p4g-inheritance",
+          "atwiki-p4g-inheritance"
         ],
-        "status": "provisional_single_source",
+        "status": "source_disagreement",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -22137,10 +23234,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -22160,10 +23260,12 @@ const personaIndexData = [
         "Light",
         "Dark"
       ],
-      "sourceStatus": "provisional_single_source",
+      "sourceStatus": "source_disagreement",
       "sourceIds": [
         "megatenwiki-p4g-inheritance",
-        "ibunroku-p4g-inheritance"
+        "ibunroku-p4g-inheritance",
+        "privespa-p4g-inheritance",
+        "atwiki-p4g-inheritance"
       ]
     },
     "canonicalName": "Incubus",
@@ -22192,18 +23294,37 @@ const personaIndexData = [
       "Support",
       "Passive"
     ],
-    "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceStatus": "source_disagreement",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed.",
     "inheritanceAlternatives": [
       {
-        "sourceId": "ibunroku-p4g-inheritance",
+        "sourceId": "privespa-p4g-inheritance",
         "eligibleCategories": [
-          "Ailment",
+          "Fire",
+          "Ice",
+          "Electric",
+          "Wind",
+          "Almighty",
+          "Dark",
           "Recovery",
           "Support",
           "Passive"
         ],
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "Privespa's P4G inheritance matrix lists the Ailment-type row as Fire, Ice, Electric, Wind, Dark, Almighty, Recovery, Support and Passive; it excludes Physical, Light and Ailment."
+      },
+      {
+        "sourceId": "atwiki-p4g-inheritance",
+        "eligibleCategories": [
+          "Fire",
+          "Ice",
+          "Electric",
+          "Almighty",
+          "Dark",
+          "Ailment",
+          "Recovery",
+          "Passive"
+        ],
+        "note": "The atwiki P4G matrix lists a different Ailment-type row; the page itself notes that the community table had been reverted after reported problems."
       }
     ],
     "startingSkills": [
@@ -22284,9 +23405,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -22300,18 +23423,23 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "privespa-p4g-inheritance",
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
       {
         "field": "inheritanceEligibleCategories",
-        "status": "provisional_single_source",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "status": "unresolved_source_disagreement",
+        "note": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed."
       }
     ],
     "lastChecked": "2026-11-29",
@@ -22326,8 +23454,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 28,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "pazuzu",
@@ -22445,7 +23576,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -22461,10 +23594,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -22610,9 +23746,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -22626,11 +23764,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -22646,8 +23787,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 37,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "taotie",
@@ -22765,9 +23909,15 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list",
+          "megatenwiki-p4g-jester-arcana",
+          "privespa-p4g-fusion-guide",
+          "mtwildwood-p4g-fusion-calculator",
+          "megatenwiki-p4g-aeon-arcana"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
+        "status": "source_reviewed_same_arcana_fusion",
         "lastChecked": "2026-11-29"
       },
       "fusion": {
@@ -22781,10 +23931,14 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide",
+          "megatenwiki-p4g-jester-arcana"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -22922,14 +24076,16 @@ const personaIndexData = [
     "minProtagonistLevel": 35,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "The first Persona of this Arcana is normally obtained through Triangle Spread; same-Arcana two-Persona recipes are also indexed and can be used once a Persona of that Arcana is available. Triangle Spread is outside this dataset, so the first-acquisition route is not covered here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Same-Arcana two-Persona recipes are indexed; first acquisition may require Triangle Spread, which is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -22943,11 +24099,18 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "megatenwiki-p4g-jester-arcana",
+      "privespa-p4g-fusion-guide",
+      "mtwildwood-p4g-fusion-calculator",
+      "megatenwiki-p4g-aeon-arcana",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -22958,9 +24121,12 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 35,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "status": "source_reviewed_same_arcana_fusion",
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The first-acquisition route for this same-Arcana-only result may require Triangle Spread; same-Arcana two-Persona recipes are indexed, but Triangle Spread is not. See SOURCES.md for the P4G-specific route references."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "triangle_spread_not_indexed",
+    "storyPrerequisiteStatus": "triangle_spread_or_existing_same_arcana_ingredient"
   },
   {
     "id": "kaiwan",
@@ -23070,15 +24236,19 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "privespa-p4g-inheritance",
+          "atwiki-p4g-inheritance"
         ],
-        "status": "source_disagreement",
+        "status": "cross_checked",
         "lastChecked": "2026-11-29",
-        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
+        "note": "The broad all-category Support row is corroborated by the P4G-specific Privespa and atwiki matrices. ibunroku lists a narrower Support set; that alternative is retained as a source caveat."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -23094,10 +24264,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -23116,10 +24289,12 @@ const personaIndexData = [
         "Passive"
       ],
       "zeroWeightCategories": [],
-      "sourceStatus": "source_disagreement",
+      "sourceStatus": "cross_checked",
       "sourceIds": [
         "megatenwiki-p4g-inheritance",
-        "ibunroku-p4g-inheritance"
+        "ibunroku-p4g-inheritance",
+        "privespa-p4g-inheritance",
+        "atwiki-p4g-inheritance"
       ]
     },
     "canonicalName": "Kaiwan",
@@ -23156,8 +24331,8 @@ const personaIndexData = [
       "Support",
       "Passive"
     ],
-    "inheritanceStatus": "source_disagreement",
-    "inheritanceNote": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type.",
+    "inheritanceStatus": "cross_checked",
+    "inheritanceNote": "The broad all-category Support row is corroborated by the P4G-specific Privespa and atwiki matrices. ibunroku lists a narrower Support set; that alternative is retained as a source caveat.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -23166,7 +24341,7 @@ const personaIndexData = [
           "Recovery",
           "Passive"
         ],
-        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
+        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; Privespa and atwiki independently support the broad all-category row used here."
       }
     ],
     "startingSkills": [
@@ -23253,9 +24428,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -23269,18 +24446,23 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "privespa-p4g-inheritance",
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
       {
         "field": "inheritanceEligibleCategories",
-        "status": "source_disagreement",
-        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
+        "status": "resolved_with_independent_p4g_sources",
+        "note": "The broad all-category Support row is corroborated by the P4G-specific Privespa and atwiki matrices. ibunroku lists a narrower Support set; that alternative is retained as a source caveat."
       }
     ],
     "lastChecked": "2026-11-29",
@@ -23294,8 +24476,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 24,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "neko-shogun",
@@ -23405,17 +24590,24 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "privespa-p4g-inheritance",
+          "atwiki-p4g-inheritance"
         ],
-        "status": "source_disagreement",
+        "status": "cross_checked",
         "lastChecked": "2026-11-29",
-        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
+        "note": "The broad all-category Support row is corroborated by the P4G-specific Privespa and atwiki matrices. ibunroku lists a narrower Support set; that alternative is retained as a source caveat."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list",
+          "privespa-p4g-fusion-guide",
+          "zoel-gamefaqs-p4g-guide",
+          "progameguides-p4g-margaret-guide"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
+        "status": "source_reviewed_fixed_special_fusion",
         "lastChecked": "2026-11-29"
       },
       "fusion": {
@@ -23429,10 +24621,15 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide",
+          "zoel-gamefaqs-p4g-guide",
+          "progameguides-p4g-margaret-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "Cross Spread is confirmed as a later-unlocked special fusion method; Pro Game Guides and Zoel both place its introduction on July 20, while Privespa confirms later unlocking without a date."
       }
     },
     "specialIngredients": [
@@ -23464,10 +24661,12 @@ const personaIndexData = [
         "Passive"
       ],
       "zeroWeightCategories": [],
-      "sourceStatus": "source_disagreement",
+      "sourceStatus": "cross_checked",
       "sourceIds": [
         "megatenwiki-p4g-inheritance",
-        "ibunroku-p4g-inheritance"
+        "ibunroku-p4g-inheritance",
+        "privespa-p4g-inheritance",
+        "atwiki-p4g-inheritance"
       ]
     },
     "canonicalName": "Neko Shogun",
@@ -23504,8 +24703,8 @@ const personaIndexData = [
       "Support",
       "Passive"
     ],
-    "inheritanceStatus": "source_disagreement",
-    "inheritanceNote": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type.",
+    "inheritanceStatus": "cross_checked",
+    "inheritanceNote": "The broad all-category Support row is corroborated by the P4G-specific Privespa and atwiki matrices. ibunroku lists a narrower Support set; that alternative is retained as a source caveat.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -23514,7 +24713,7 @@ const personaIndexData = [
           "Recovery",
           "Passive"
         ],
-        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
+        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; Privespa and atwiki independently support the broad all-category row used here."
       }
     ],
     "startingSkills": [
@@ -23606,14 +24805,16 @@ const personaIndexData = [
     "minProtagonistLevel": 32,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_fusion_only",
     "acquisitionMethods": [
       "fixed_special_fusion"
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
-    "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "unlockConditions": [
+      "Requires Cross Spread (four-Persona special fusion). Pro Game Guides and Zoel place its introduction on July 20; Privespa confirms that special spreads unlock later but does not give a date."
+    ],
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The required Cross Spread method is a later unlock; its introduction is placed on July 20 by two P4G guides.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -23627,18 +24828,26 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "privespa-p4g-fusion-guide",
+      "zoel-gamefaqs-p4g-guide",
+      "progameguides-p4g-margaret-guide",
+      "privespa-p4g-inheritance",
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
       {
         "field": "inheritanceEligibleCategories",
-        "status": "source_disagreement",
-        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
+        "status": "resolved_with_independent_p4g_sources",
+        "note": "The broad all-category Support row is corroborated by the P4G-specific Privespa and atwiki matrices. ibunroku lists a narrower Support set; that alternative is retained as a source caveat."
       }
     ],
     "lastChecked": "2026-11-29",
@@ -23648,9 +24857,13 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 32,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "status": "source_reviewed_fixed_special_fusion",
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The required Cross Spread method is a later unlock; its introduction is placed on July 20 by two P4G guides."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "source_reviewed",
+    "storyPrerequisiteStatus": "special_fusion_method_unlock",
+    "specialFusionMethod": "cross_spread"
   },
   {
     "id": "andras",
@@ -23768,7 +24981,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -23784,10 +24999,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -23936,9 +25154,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -23952,11 +25172,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -23978,8 +25201,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 20,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "nozuchi",
@@ -24089,15 +25315,19 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "privespa-p4g-inheritance",
+          "atwiki-p4g-inheritance"
         ],
-        "status": "provisional_single_source",
+        "status": "source_disagreement",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -24113,10 +25343,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -24136,10 +25369,12 @@ const personaIndexData = [
         "Light",
         "Dark"
       ],
-      "sourceStatus": "provisional_single_source",
+      "sourceStatus": "source_disagreement",
       "sourceIds": [
         "megatenwiki-p4g-inheritance",
-        "ibunroku-p4g-inheritance"
+        "ibunroku-p4g-inheritance",
+        "privespa-p4g-inheritance",
+        "atwiki-p4g-inheritance"
       ]
     },
     "canonicalName": "Nozuchi",
@@ -24168,18 +25403,37 @@ const personaIndexData = [
       "Support",
       "Passive"
     ],
-    "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceStatus": "source_disagreement",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed.",
     "inheritanceAlternatives": [
       {
-        "sourceId": "ibunroku-p4g-inheritance",
+        "sourceId": "privespa-p4g-inheritance",
         "eligibleCategories": [
-          "Ailment",
+          "Fire",
+          "Ice",
+          "Electric",
+          "Wind",
+          "Almighty",
+          "Dark",
           "Recovery",
           "Support",
           "Passive"
         ],
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "Privespa's P4G inheritance matrix lists the Ailment-type row as Fire, Ice, Electric, Wind, Dark, Almighty, Recovery, Support and Passive; it excludes Physical, Light and Ailment."
+      },
+      {
+        "sourceId": "atwiki-p4g-inheritance",
+        "eligibleCategories": [
+          "Fire",
+          "Ice",
+          "Electric",
+          "Almighty",
+          "Dark",
+          "Ailment",
+          "Recovery",
+          "Passive"
+        ],
+        "note": "The atwiki P4G matrix lists a different Ailment-type row; the page itself notes that the community table had been reverted after reported problems."
       }
     ],
     "startingSkills": [
@@ -24267,9 +25521,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -24283,18 +25539,23 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "privespa-p4g-inheritance",
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
       {
         "field": "inheritanceEligibleCategories",
-        "status": "provisional_single_source",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "status": "unresolved_source_disagreement",
+        "note": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed."
       }
     ],
     "lastChecked": "2026-11-29",
@@ -24309,8 +25570,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 27,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "yamata-no-orochi",
@@ -24423,7 +25687,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -24439,10 +25705,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -24586,9 +25855,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -24602,11 +25873,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -24628,8 +25902,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 34,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "cu-sith",
@@ -24747,7 +26024,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -24763,10 +26042,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -24913,9 +26195,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -24929,11 +26213,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -24949,8 +26236,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 10,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "phoenix",
@@ -25068,9 +26358,12 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list",
+          "megatenwiki-p4g-individual-persona-profiles"
         ],
-        "status": "source_reviewed",
+        "status": "source_disagreement",
         "lastChecked": "2026-11-29"
       },
       "fusion": {
@@ -25084,10 +26377,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -25230,9 +26526,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Fast utility",
@@ -25246,14 +26544,24 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "megatenwiki-p4g-individual-persona-profiles",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
-    "disagreements": [],
+    "disagreements": [
+      {
+        "field": "shuffleTimeLocations",
+        "status": "source_disagreement",
+        "note": "The Megami Tensei Wiki aggregate Persona list and GameRiv list this profile as Fusion-only, while the current GameFAQs dungeon-pool data lists Steamy Bathhouse and Marukyu Striptease. No P4G individual profile page was found to settle the conflict; retain both claims and do not treat either route as universal."
+      }
+    ],
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
@@ -25265,9 +26573,12 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 20,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "status": "source_disagreement",
+      "notes": "Acquisition source conflict: the Megami Tensei Wiki's aggregate Persona list labels this result Fusion-only, while its individual P4G profile lists Steamy Bathhouse and Marukyu Striptease; the local Shuffle Time pool also lists both. Preserve the profile-level detail and aggregate-list alternative rather than silently flattening the conflict."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "gdon",
@@ -25385,7 +26696,9 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -25401,10 +26714,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -25550,9 +26866,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -25566,11 +26884,14 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -25585,8 +26906,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 31,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "yatagarasu",
@@ -25696,15 +27020,19 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "privespa-p4g-inheritance",
+          "atwiki-p4g-inheritance"
         ],
-        "status": "source_disagreement",
+        "status": "cross_checked",
         "lastChecked": "2026-11-29",
-        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
+        "note": "The broad all-category Support row is corroborated by the P4G-specific Privespa and atwiki matrices. ibunroku lists a narrower Support set; that alternative is retained as a source caveat."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -25720,10 +27048,13 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -25742,10 +27073,12 @@ const personaIndexData = [
         "Passive"
       ],
       "zeroWeightCategories": [],
-      "sourceStatus": "source_disagreement",
+      "sourceStatus": "cross_checked",
       "sourceIds": [
         "megatenwiki-p4g-inheritance",
-        "ibunroku-p4g-inheritance"
+        "ibunroku-p4g-inheritance",
+        "privespa-p4g-inheritance",
+        "atwiki-p4g-inheritance"
       ]
     },
     "canonicalName": "Yatagarasu",
@@ -25782,8 +27115,8 @@ const personaIndexData = [
       "Support",
       "Passive"
     ],
-    "inheritanceStatus": "source_disagreement",
-    "inheritanceNote": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type.",
+    "inheritanceStatus": "cross_checked",
+    "inheritanceNote": "The broad all-category Support row is corroborated by the P4G-specific Privespa and atwiki matrices. ibunroku lists a narrower Support set; that alternative is retained as a source caveat.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -25792,7 +27125,7 @@ const personaIndexData = [
           "Recovery",
           "Passive"
         ],
-        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
+        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; Privespa and atwiki independently support the broad all-category row used here."
       }
     ],
     "startingSkills": [
@@ -25880,9 +27213,11 @@ const personaIndexData = [
       "shuffle_time"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion remains a separate route when eligible ingredients are available. Dungeon-open timing remains in the datebook rather than being duplicated here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Shuffle Time acquisition requires access to at least one listed dungeon; normal fusion is a separate route when eligible ingredients are available.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -25896,18 +27231,23 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "privespa-p4g-inheritance",
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
       {
         "field": "inheritanceEligibleCategories",
-        "status": "source_disagreement",
-        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
+        "status": "resolved_with_independent_p4g_sources",
+        "note": "The broad all-category Support row is corroborated by the P4G-specific Privespa and atwiki matrices. ibunroku lists a narrower Support set; that alternative is retained as a source caveat."
       }
     ],
     "lastChecked": "2026-11-29",
@@ -25922,8 +27262,11 @@ const personaIndexData = [
       ],
       "fusionMinimumProtagonistLevel": 40,
       "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "notes": "Shuffle Time is listed in the dungeon pool(s) shown. That route requires access to one of those dungeons; normal fusion is a separate route when eligible ingredients are available. No maximum-Social-Link gate applies to any in-scope base-level 1–40 result."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "none_identified",
+    "storyPrerequisiteStatus": "dungeon_access_for_shuffle_time_route"
   },
   {
     "id": "ame-no-uzume",
@@ -26041,9 +27384,15 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list",
+          "megatenwiki-p4g-aeon-arcana",
+          "privespa-p4g-fusion-guide",
+          "mtwildwood-p4g-fusion-calculator",
+          "megatenwiki-p4g-jester-arcana"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
+        "status": "source_reviewed_same_arcana_fusion",
         "lastChecked": "2026-11-29"
       },
       "fusion": {
@@ -26057,10 +27406,14 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide",
+          "megatenwiki-p4g-aeon-arcana"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -26199,14 +27552,16 @@ const personaIndexData = [
     "minProtagonistLevel": 18,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "The first Persona of this Arcana is normally obtained through Triangle Spread; same-Arcana two-Persona recipes are also indexed and can be used once a Persona of that Arcana is available. Triangle Spread is outside this dataset, so the first-acquisition route is not covered here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Same-Arcana two-Persona recipes are indexed; first acquisition may require Triangle Spread, which is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -26220,11 +27575,18 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "megatenwiki-p4g-aeon-arcana",
+      "privespa-p4g-fusion-guide",
+      "mtwildwood-p4g-fusion-calculator",
+      "megatenwiki-p4g-jester-arcana",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -26241,9 +27603,12 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 18,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
-    }
+      "status": "source_reviewed_same_arcana_fusion",
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The first-acquisition route for this same-Arcana-only result may require Triangle Spread; same-Arcana two-Persona recipes are indexed, but Triangle Spread is not. See SOURCES.md for the P4G-specific route references."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "triangle_spread_not_indexed",
+    "storyPrerequisiteStatus": "triangle_spread_or_existing_same_arcana_ingredient"
   },
   {
     "id": "narcissus",
@@ -26353,17 +27718,25 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "privespa-p4g-inheritance",
+          "atwiki-p4g-inheritance"
         ],
-        "status": "provisional_single_source",
+        "status": "source_disagreement",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list",
+          "megatenwiki-p4g-aeon-arcana",
+          "privespa-p4g-fusion-guide",
+          "mtwildwood-p4g-fusion-calculator",
+          "megatenwiki-p4g-jester-arcana"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
+        "status": "source_reviewed_same_arcana_fusion",
         "lastChecked": "2026-11-29"
       },
       "fusion": {
@@ -26377,10 +27750,14 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide",
+          "megatenwiki-p4g-aeon-arcana"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -26400,10 +27777,12 @@ const personaIndexData = [
         "Light",
         "Dark"
       ],
-      "sourceStatus": "provisional_single_source",
+      "sourceStatus": "source_disagreement",
       "sourceIds": [
         "megatenwiki-p4g-inheritance",
-        "ibunroku-p4g-inheritance"
+        "ibunroku-p4g-inheritance",
+        "privespa-p4g-inheritance",
+        "atwiki-p4g-inheritance"
       ]
     },
     "canonicalName": "Narcissus",
@@ -26432,18 +27811,37 @@ const personaIndexData = [
       "Support",
       "Passive"
     ],
-    "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceStatus": "source_disagreement",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed.",
     "inheritanceAlternatives": [
       {
-        "sourceId": "ibunroku-p4g-inheritance",
+        "sourceId": "privespa-p4g-inheritance",
         "eligibleCategories": [
-          "Ailment",
+          "Fire",
+          "Ice",
+          "Electric",
+          "Wind",
+          "Almighty",
+          "Dark",
           "Recovery",
           "Support",
           "Passive"
         ],
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "Privespa's P4G inheritance matrix lists the Ailment-type row as Fire, Ice, Electric, Wind, Dark, Almighty, Recovery, Support and Passive; it excludes Physical, Light and Ailment."
+      },
+      {
+        "sourceId": "atwiki-p4g-inheritance",
+        "eligibleCategories": [
+          "Fire",
+          "Ice",
+          "Electric",
+          "Almighty",
+          "Dark",
+          "Ailment",
+          "Recovery",
+          "Passive"
+        ],
+        "note": "The atwiki P4G matrix lists a different Ailment-type row; the page itself notes that the community table had been reverted after reported problems."
       }
     ],
     "startingSkills": [
@@ -26522,14 +27920,16 @@ const personaIndexData = [
     "minProtagonistLevel": 24,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "The first Persona of this Arcana is normally obtained through Triangle Spread; same-Arcana two-Persona recipes are also indexed and can be used once a Persona of that Arcana is available. Triangle Spread is outside this dataset, so the first-acquisition route is not covered here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Same-Arcana two-Persona recipes are indexed; first acquisition may require Triangle Spread, which is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -26543,18 +27943,27 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "megatenwiki-p4g-aeon-arcana",
+      "privespa-p4g-fusion-guide",
+      "privespa-p4g-inheritance",
+      "atwiki-p4g-inheritance",
+      "mtwildwood-p4g-fusion-calculator",
+      "megatenwiki-p4g-jester-arcana",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [
       {
         "field": "inheritanceEligibleCategories",
-        "status": "provisional_single_source",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "status": "unresolved_source_disagreement",
+        "note": "The Megami Tensei Wiki P4G chart omits an Ailment row. The dedicated ibunroku chart, Privespa's P4G guide, and the older atwiki P4G chart give conflicting eligible-category sets. No single set is selected as universally confirmed."
       }
     ],
     "lastChecked": "2026-11-29",
@@ -26564,9 +27973,12 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 24,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
-    }
+      "status": "source_reviewed_same_arcana_fusion",
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The first-acquisition route for this same-Arcana-only result may require Triangle Spread; same-Arcana two-Persona recipes are indexed, but Triangle Spread is not. See SOURCES.md for the P4G-specific route references."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "triangle_spread_not_indexed",
+    "storyPrerequisiteStatus": "triangle_spread_or_existing_same_arcana_ingredient"
   },
   {
     "id": "sati",
@@ -26679,9 +28091,15 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list",
+          "megatenwiki-p4g-aeon-arcana",
+          "privespa-p4g-fusion-guide",
+          "mtwildwood-p4g-fusion-calculator",
+          "megatenwiki-p4g-jester-arcana"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
+        "status": "source_reviewed_same_arcana_fusion",
         "lastChecked": "2026-11-29"
       },
       "fusion": {
@@ -26695,10 +28113,14 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide",
+          "megatenwiki-p4g-aeon-arcana"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -26829,14 +28251,16 @@ const personaIndexData = [
     "minProtagonistLevel": 31,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "The first Persona of this Arcana is normally obtained through Triangle Spread; same-Arcana two-Persona recipes are also indexed and can be used once a Persona of that Arcana is available. Triangle Spread is outside this dataset, so the first-acquisition route is not covered here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Same-Arcana two-Persona recipes are indexed; first acquisition may require Triangle Spread, which is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Recovery / support",
@@ -26850,11 +28274,18 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "megatenwiki-p4g-aeon-arcana",
+      "privespa-p4g-fusion-guide",
+      "mtwildwood-p4g-fusion-calculator",
+      "megatenwiki-p4g-jester-arcana",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -26865,9 +28296,12 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 31,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
-    }
+      "status": "source_reviewed_same_arcana_fusion",
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The first-acquisition route for this same-Arcana-only result may require Triangle Spread; same-Arcana two-Persona recipes are indexed, but Triangle Spread is not. See SOURCES.md for the P4G-specific route references."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "triangle_spread_not_indexed",
+    "storyPrerequisiteStatus": "triangle_spread_or_existing_same_arcana_ingredient"
   },
   {
     "id": "raja-naga",
@@ -26985,9 +28419,15 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list",
+          "megatenwiki-p4g-aeon-arcana",
+          "privespa-p4g-fusion-guide",
+          "mtwildwood-p4g-fusion-calculator",
+          "megatenwiki-p4g-jester-arcana"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
+        "status": "source_reviewed_same_arcana_fusion",
         "lastChecked": "2026-11-29"
       },
       "fusion": {
@@ -27001,10 +28441,14 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide",
+          "megatenwiki-p4g-aeon-arcana"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -27138,14 +28582,16 @@ const personaIndexData = [
     "minProtagonistLevel": 37,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "The first Persona of this Arcana is normally obtained through Triangle Spread; same-Arcana two-Persona recipes are also indexed and can be used once a Persona of that Arcana is available. Triangle Spread is outside this dataset, so the first-acquisition route is not covered here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Same-Arcana two-Persona recipes are indexed; first acquisition may require Triangle Spread, which is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -27159,11 +28605,18 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "megatenwiki-p4g-aeon-arcana",
+      "privespa-p4g-fusion-guide",
+      "mtwildwood-p4g-fusion-calculator",
+      "megatenwiki-p4g-jester-arcana",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -27174,9 +28627,12 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 37,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
-    }
+      "status": "source_reviewed_same_arcana_fusion",
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The first-acquisition route for this same-Arcana-only result may require Triangle Spread; same-Arcana two-Persona recipes are indexed, but Triangle Spread is not. See SOURCES.md for the P4G-specific route references."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "triangle_spread_not_indexed",
+    "storyPrerequisiteStatus": "triangle_spread_or_existing_same_arcana_ingredient"
   },
   {
     "id": "gurr",
@@ -27294,9 +28750,15 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list",
+          "megatenwiki-p4g-jester-arcana",
+          "privespa-p4g-fusion-guide",
+          "mtwildwood-p4g-fusion-calculator",
+          "megatenwiki-p4g-aeon-arcana"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
+        "status": "source_reviewed_same_arcana_fusion",
         "lastChecked": "2026-11-29"
       },
       "fusion": {
@@ -27310,10 +28772,14 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide",
+          "megatenwiki-p4g-jester-arcana"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -27443,14 +28909,16 @@ const personaIndexData = [
     "minProtagonistLevel": 20,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "The first Persona of this Arcana is normally obtained through Triangle Spread; same-Arcana two-Persona recipes are also indexed and can be used once a Persona of that Arcana is available. Triangle Spread is outside this dataset, so the first-acquisition route is not covered here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Same-Arcana two-Persona recipes are indexed; first acquisition may require Triangle Spread, which is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Ailment / control",
@@ -27464,11 +28932,18 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "megatenwiki-p4g-jester-arcana",
+      "privespa-p4g-fusion-guide",
+      "mtwildwood-p4g-fusion-calculator",
+      "megatenwiki-p4g-aeon-arcana",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -27479,9 +28954,12 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 20,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
-    }
+      "status": "source_reviewed_same_arcana_fusion",
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The first-acquisition route for this same-Arcana-only result may require Triangle Spread; same-Arcana two-Persona recipes are indexed, but Triangle Spread is not. See SOURCES.md for the P4G-specific route references."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "triangle_spread_not_indexed",
+    "storyPrerequisiteStatus": "triangle_spread_or_existing_same_arcana_ingredient"
   },
   {
     "id": "take-minakata",
@@ -27594,9 +29072,15 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list",
+          "megatenwiki-p4g-jester-arcana",
+          "privespa-p4g-fusion-guide",
+          "mtwildwood-p4g-fusion-calculator",
+          "megatenwiki-p4g-aeon-arcana"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
+        "status": "source_reviewed_same_arcana_fusion",
         "lastChecked": "2026-11-29"
       },
       "fusion": {
@@ -27610,10 +29094,14 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide",
+          "megatenwiki-p4g-jester-arcana"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -27740,14 +29228,16 @@ const personaIndexData = [
     "minProtagonistLevel": 27,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "The first Persona of this Arcana is normally obtained through Triangle Spread; same-Arcana two-Persona recipes are also indexed and can be used once a Persona of that Arcana is available. Triangle Spread is outside this dataset, so the first-acquisition route is not covered here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Same-Arcana two-Persona recipes are indexed; first acquisition may require Triangle Spread, which is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -27761,11 +29251,18 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "megatenwiki-p4g-jester-arcana",
+      "privespa-p4g-fusion-guide",
+      "mtwildwood-p4g-fusion-calculator",
+      "megatenwiki-p4g-aeon-arcana",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -27776,9 +29273,12 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 27,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
-    }
+      "status": "source_reviewed_same_arcana_fusion",
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The first-acquisition route for this same-Arcana-only result may require Triangle Spread; same-Arcana two-Persona recipes are indexed, but Triangle Spread is not. See SOURCES.md for the P4G-specific route references."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "triangle_spread_not_indexed",
+    "storyPrerequisiteStatus": "triangle_spread_or_existing_same_arcana_ingredient"
   },
   {
     "id": "pale-rider",
@@ -27891,9 +29391,15 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list",
+          "megatenwiki-p4g-jester-arcana",
+          "privespa-p4g-fusion-guide",
+          "mtwildwood-p4g-fusion-calculator",
+          "megatenwiki-p4g-aeon-arcana"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
+        "status": "source_reviewed_same_arcana_fusion",
         "lastChecked": "2026-11-29"
       },
       "fusion": {
@@ -27907,10 +29413,14 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide",
+          "megatenwiki-p4g-jester-arcana"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -28040,14 +29550,16 @@ const personaIndexData = [
     "minProtagonistLevel": 34,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "The first Persona of this Arcana is normally obtained through Triangle Spread; same-Arcana two-Persona recipes are also indexed and can be used once a Persona of that Arcana is available. Triangle Spread is outside this dataset, so the first-acquisition route is not covered here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Same-Arcana two-Persona recipes are indexed; first acquisition may require Triangle Spread, which is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Physical offense",
@@ -28061,11 +29573,18 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "megatenwiki-p4g-jester-arcana",
+      "privespa-p4g-fusion-guide",
+      "mtwildwood-p4g-fusion-calculator",
+      "megatenwiki-p4g-aeon-arcana",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -28076,9 +29595,12 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 34,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
-    }
+      "status": "source_reviewed_same_arcana_fusion",
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The first-acquisition route for this same-Arcana-only result may require Triangle Spread; same-Arcana two-Persona recipes are indexed, but Triangle Spread is not. See SOURCES.md for the P4G-specific route references."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "triangle_spread_not_indexed",
+    "storyPrerequisiteStatus": "triangle_spread_or_existing_same_arcana_ingredient"
   },
   {
     "id": "loa",
@@ -28196,9 +29718,15 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list",
+          "gameriv-p4g-persona-list",
+          "megatenwiki-p4g-jester-arcana",
+          "privespa-p4g-fusion-guide",
+          "mtwildwood-p4g-fusion-calculator",
+          "megatenwiki-p4g-aeon-arcana"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
+        "status": "source_reviewed_same_arcana_fusion",
         "lastChecked": "2026-11-29"
       },
       "fusion": {
@@ -28212,10 +29740,14 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "velvetcalc-p4g-compendium",
+          "privespa-p4g-fusion-guide",
+          "megatenwiki-p4g-jester-arcana"
         ],
-        "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No maximum-Social-Link fusion gate applies to any in-scope base-level 1–40 result. Route-specific dungeon or fusion-method conditions are recorded separately."
       }
     },
     "inheritanceMatrix": {
@@ -28352,14 +29884,16 @@ const personaIndexData = [
     "minProtagonistLevel": 40,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_fusion_only",
     "acquisitionMethods": [
       "normal_fusion"
     ],
     "socialLinkRequirement": null,
-    "storyPrerequisites": [],
+    "storyPrerequisites": [
+      "The first Persona of this Arcana is normally obtained through Triangle Spread; same-Arcana two-Persona recipes are also indexed and can be used once a Persona of that Arcana is available. Triangle Spread is outside this dataset, so the first-acquisition route is not covered here."
+    ],
     "unlockConditions": [],
-    "storyGateNote": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included.",
+    "storyGateNote": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. Same-Arcana two-Persona recipes are indexed; first acquisition may require Triangle Spread, which is not included.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
     "role": "Setup / utility",
@@ -28373,11 +29907,18 @@ const personaIndexData = [
     "sources": [
       "mtwildwood-p4g-persona-index",
       "arcanafuse-p4g-persona-index",
-      "mtwildwood-p4g-persona-profiles",
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list",
+      "velvetcalc-p4g-compendium",
+      "megatenwiki-p4g-jester-arcana",
+      "privespa-p4g-fusion-guide",
+      "mtwildwood-p4g-fusion-calculator",
+      "megatenwiki-p4g-aeon-arcana",
+      "mtwildwood-p4g-persona-profiles"
     ],
     "sourceConflicts": [],
     "disagreements": [],
@@ -28388,8 +29929,11 @@ const personaIndexData = [
       ],
       "shuffleTimeLocations": [],
       "fusionMinimumProtagonistLevel": 40,
-      "status": "not_listed_in_consulted_dungeon_tables",
-      "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
-    }
+      "status": "source_reviewed_same_arcana_fusion",
+      "notes": "No maximum-Social-Link rank gate applies to any in-scope base-level 1–40 result. The first-acquisition route for this same-Arcana-only result may require Triangle Spread; same-Arcana two-Persona recipes are indexed, but Triangle Spread is not. See SOURCES.md for the P4G-specific route references."
+    },
+    "socialLinkRequirementStatus": "not_applicable_no_max_rank_gate_in_1_40_band",
+    "unlockConditionStatus": "triangle_spread_not_indexed",
+    "storyPrerequisiteStatus": "triangle_spread_or_existing_same_arcana_ingredient"
   }
 ];
