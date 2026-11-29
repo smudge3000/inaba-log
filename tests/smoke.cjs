@@ -144,15 +144,15 @@ check('explicit encounter confirmation reveals selected Persona identity',confir
 check('Persona detail renders natural skill progression and mechanics after confirmation',output().includes('Natural skill progression and mechanics')&&output().includes('Effect:'));
 check('encounter confirmation does not add top-level save fields',Object.keys(b.state).sort().join('|')===topLevelSaveKeys);
 const routeProfile=b.personaIndexData.find(p=>p.shuffleTimeDungeons?.length);
-b.confirmIdentityByName(routeProfile.name);
+b.confirmIdentityByName(routeProfile.name);handlers.click({target:{closest(){return {dataset:{act:'personaIndexSelect',id:routeProfile.id}}}}});
 check('confirmed Persona profile explains Social Link and dungeon-route conditions',output().includes('No maximum-rank Social Link gate applies')&&output().includes('Route prerequisite:')&&output().includes('Shuffle Time acquisition requires access to at least one listed dungeon'));
 b.removeIdentityConfirmation(routeProfile.name);
 const specialRouteProfile=b.personaIndexData.find(p=>p.specialFusionMethod==='cross_spread');
-b.confirmIdentityByName(specialRouteProfile.name);
+b.confirmIdentityByName(specialRouteProfile.name);handlers.click({target:{closest(){return {dataset:{act:'personaIndexSelect',id:specialRouteProfile.id}}}}});
 check('confirmed special-fusion profile displays its later unlock condition',output().includes('Cross Spread')&&output().includes('July 20'));
 b.removeIdentityConfirmation(specialRouteProfile.name);
 const disputedInheritanceProfile=b.personaIndexData.find(p=>p.inheritanceStatus==='source_disagreement');
-b.confirmIdentityByName(disputedInheritanceProfile.name);
+b.confirmIdentityByName(disputedInheritanceProfile.name);handlers.click({target:{closest(){return {dataset:{act:'personaIndexSelect',id:disputedInheritanceProfile.id}}}}});
 check('multi-source inheritance disagreement does not collapse alternatives into a false consensus',output().includes('Guide disagreement; sources differ on this category.'));
 b.removeIdentityConfirmation(disputedInheritanceProfile.name);
 
