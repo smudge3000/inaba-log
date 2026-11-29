@@ -304,7 +304,7 @@ check('conditional July slot is not labelled guaranteed available',a.linkStatus(
  check('October/November are included in identity masking catalog',html.includes('septemberCalendarData,octoberCalendarData,novemberCalendarData'));
  check('October/November detail cards render without named identities',(()=>{b.setDate('2011-10-21');const x=b.monthlyCalendarCard('2011-10-21');b.setDate('2011-11-22');const y=b.monthlyCalendarCard('2011-11-22');return x.includes('Daytime Social Link candidates')&&y.includes('Nighttime Social Link candidates')&&!b.linkDirectory.some(([arc,name])=>name&&(x+y).includes(name));})());
  check('October/November source links are present in Sources screen',html.includes('https://www.neoseeker.com/p4golden/October')&&html.includes('https://www.neoseeker.com/p4golden/November')&&html.includes('https://www.rpgsite.net/feature/9890-persona-4-golden-quests-guide-complete-quest-walkthroughs-and-rewards'));
- b.setDate('2011-05-23');b.go('Calendar');handlers.change({target:{id:'timelineMonth',value:'2011-10'}});
+ a.setDate('2011-05-23');a.go('Calendar');handlers.change({target:{id:'timelineMonth',value:'2011-10'}});
  handlers.click({target:{closest(){return {dataset:{act:'calendarDate',date:'2011-10-21'}}}}});
  check('October future date stays spoiler-gated at the May 23 checkpoint',output().includes('SPOILER ZONE')&&!output().includes('Knowledge 5 and Courage 5')&&!output().includes('Justice Arcana final progression checkpoint'));
  handlers.change({target:{id:'timelineReveal',checked:true}});
@@ -312,7 +312,7 @@ check('conditional July slot is not labelled guaranteed available',a.linkStatus(
  check('October detail appears only after explicit future reveal',output().includes('October daybook')&&output().includes('Knowledge 5')&&output().includes('Daytime Social Link candidates'));
  handlers.change({target:{id:'timelineMonth',value:'2011-11'}});
  check('November overview remains spoiler-gated when future reveal is reset',output().includes('Future details hidden')&&!output().includes('Time-limited quest reminder'));
- b.setDate('2011-05-23');b.go('Today');
+ a.setDate('2011-05-23');a.go('Today');
 
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
