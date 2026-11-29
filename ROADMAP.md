@@ -484,3 +484,15 @@ Implementation note: the current Social Links directory displays static unlock r
 June/July are now source-reconciled as far as published evidence permits, not fully in-game confirmed. The next calendar pair remains blocked until the user explicitly accepts this documented accuracy level.
 
 Implementation note: the v0.7.4 change is limited to weekly availability-status logic and tests. No date-specific candidate arrays, local-storage keys, save schema, JSON backup format, personal progress, or August/September calendar records were changed.
+
+## 2026-11-29 — Lightweight May source comparison and guide policy
+
+- [x] Establish Neoseeker as the default route-oriented day-by-day guide and Zoel/GameFAQs as a distinct second opinion.
+- [x] Keep guide candidate lists separate; no automatic union and no guaranteed-appearance claims.
+- [x] Record May 23–31 source disagreements, conditional job/invitation gates and in-game check notes using generic Arcana labels.
+- [x] Surface the two preferred walkthrough options in the Sources screen with spoiler cautions.
+- [x] Preserve the Golden calendar as supporting evidence for weather, fixed events and its separate availability matrix; retain SAMURAI GAMERS as a compact supplementary cross-check.
+- [x] Add regression coverage for May source labels and Sources-screen links.
+- [ ] User acceptance of the source-reviewed June/July pair remains required before August/September work.
+
+Implementation note: May's existing activities and candidate lists are preserved. The new date notes describe evidence status and uncertainty, not confirmed NPC appearances or the user's save state. The May review is source comparison, not in-game verification.
