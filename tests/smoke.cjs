@@ -546,6 +546,18 @@ if(provenanceMaskProfile&&unconfirmedSourceIdentity){
  provenanceMaskProfile.provenance.unlockConditions.sourceIds=originalSourceIds;
 }else check('Persona provenance source-ID masking fixture exists',false);
 
+const inheritanceMaskProfile=spoilerAuditApp.personaIndexData.find(p=>p.inheritanceStatus==='source_disagreement');
+if(inheritanceMaskProfile&&unconfirmedSourceIdentity){
+ const originalInheritanceNote=inheritanceMaskProfile.inheritanceNote;
+ inheritanceMaskProfile.inheritanceNote='Synthetic inheritance note '+unconfirmedSourceIdentity.name+' detail';
+ spoilerAuditApp.confirmIdentityByName(inheritanceMaskProfile.name);
+ spoilerAuditApp.go('Personas');tab('Index','personaTab');
+ handlers.click({target:{closest(){return {dataset:{act:'personaIndexSelect',id:inheritanceMaskProfile.id}}}}});
+ const inheritanceSurface=visibleSurface(output());
+ check('Inheritance research notes mask different unconfirmed identities',!hasIdentity(inheritanceSurface,unconfirmedSourceIdentity.name.toLowerCase())&&!inheritanceSurface.includes('Synthetic inheritance note'));
+ inheritanceMaskProfile.inheritanceNote=originalInheritanceNote;
+}else check('Inheritance note masking fixture exists',false);
+
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
