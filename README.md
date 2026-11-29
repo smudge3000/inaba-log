@@ -67,3 +67,7 @@ The June/July source reconciliation now also corrects the Social Links directory
 - The underlying datebook candidates remain source-attributed and conditional; these changes do not claim exact NPC appearances or rank-up guarantees.
 
 App version: v0.7.4. Service-worker cache: inaba-web-v074-june-july-availability-gates-1. The local-storage key and save format are unchanged. June/July source research is complete to the extent possible from published references; the July 12 weather conflict, July 15 route-specific invitation threshold, early-June multi-contact activation timing, and save-dependent conditions remain explicitly provisional or unverified. The user must accept June/July before calendar expansion.
+
+## Calendar source comparison policy (2026-11-29)
+
+Neoseeker is the default route-oriented day-by-day walkthrough; Zoel's GameFAQs guide is a second opinion for chronological details and alternate availability. Keep their candidate lists distinct. Neither guide is universally authoritative, and a guide-listed candidate is not a guaranteed appearance. The Golden calendar remains supporting evidence for weather, fixed events and its separate guidebook-derived availability matrix; SAMURAI GAMERS is a compact supplementary cross-check. Investigate disagreements further only when they affect a deadline, missable, unlock, prerequisite or major planning decision. Otherwise document the difference and check in-game. In-game observation takes precedence. See SOURCES.md for the May review and source roles.
