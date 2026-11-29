@@ -261,6 +261,15 @@ Do not overwrite the working curated recommendations or personal roster. Keep re
 
 ## 13. Acceptance criteria for the first release
 
+### Current candidate verification snapshot (2026-11-29)
+
+- Published main remains v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143.
+- Existing candidate branch: `audit/persona-acquisition-spoiler-guard-2026-11-29`; PR #33 remains open and unmerged. The last inspected documentation checkpoint is 8e3b8029452780ffd894ef4796b332264d468641; recheck the live PR HEAD before the next stage.
+- Last successful code test: GitHub Actions run 46319904450, 469/469 on code HEAD 963c184171b5c1ddaa291d534d6d2c083b302c15. Documentation-only run 46321860589 failed 468/469 because an unconfirmed late-game dungeon name appeared in README; correction and rerun are pending.
+- Manual candidate mobile/browser visual QA remains outstanding. The v0.8.0 candidate is not merged or live; GitHub Pages deployment remains unauthorized.
+- The source audit for skill-card acquisition and worked inheritance routes is a research checkpoint only. No card or chain dataset has been added. Preserve the nine provisional Ailment profiles, four disputed Support profiles, skill-name disagreement, 241-versus-240 count disagreement and Triangle Spread as outstanding priorities.
+
+
 - No non-Golden game data.
 - All included names, levels, stats, affinities and skills have traceable provenance.
 - Every Persona with P4G base level 1–40 inclusive is present, with the expected roster count independently cross-checked.
