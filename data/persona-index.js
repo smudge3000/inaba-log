@@ -2068,7 +2068,8 @@ const personaIndexData = [
           "rpgsite-p4g-margaret-fusion-guide",
           "gamefaqs-p4g-zoel-walkthrough",
           "gamefaqs-p4g-hurricanehaon-empress-guide",
-          "attackofthefanboy-p4g-cross-fusion-guide"
+          "attackofthefanboy-p4g-cross-fusion-guide",
+          "p4g-fusion-chart-special-spreads"
         ]
       }
     ],
@@ -2129,7 +2130,8 @@ const personaIndexData = [
           "rpgsite-p4g-margaret-fusion-guide",
           "gamefaqs-p4g-zoel-walkthrough",
           "gamefaqs-p4g-hurricanehaon-empress-guide",
-          "attackofthefanboy-p4g-cross-fusion-guide"
+          "attackofthefanboy-p4g-cross-fusion-guide",
+          "p4g-fusion-chart-special-spreads"
         ],
         "lastChecked": "2026-11-29",
         "note": "This fixed recipe requires the named special-fusion spread to be unlocked in the Velvet Room. P4G-specific guides agree on the spread requirement but disagree on the exact unlock date; no date is hard-coded."
@@ -26010,7 +26012,8 @@ const personaIndexData = [
           "rpgsite-p4g-margaret-fusion-guide",
           "gamefaqs-p4g-zoel-walkthrough",
           "gamefaqs-p4g-hurricanehaon-empress-guide",
-          "attackofthefanboy-p4g-cross-fusion-guide"
+          "attackofthefanboy-p4g-cross-fusion-guide",
+          "p4g-fusion-chart-special-spreads"
         ]
       }
     ],
@@ -26077,7 +26080,8 @@ const personaIndexData = [
           "rpgsite-p4g-margaret-fusion-guide",
           "gamefaqs-p4g-zoel-walkthrough",
           "gamefaqs-p4g-hurricanehaon-empress-guide",
-          "attackofthefanboy-p4g-cross-fusion-guide"
+          "attackofthefanboy-p4g-cross-fusion-guide",
+          "p4g-fusion-chart-special-spreads"
         ],
         "lastChecked": "2026-11-29",
         "note": "This fixed recipe requires the named special-fusion spread to be unlocked in the Velvet Room. P4G-specific guides agree on the spread requirement but disagree on the exact unlock date; no date is hard-coded."
