@@ -91,6 +91,14 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - [x] 101 simulated regression checks; existing save key and GitHub Pages hosting preserved
 - [ ] Verify actual Pages deployment and real devices; continue full dialogue and early-month schedule audit
 
+## v0.5.7 — Calendar usability and date recovery
+- [x] Mobile-friendly timeline with weather, events and time-slot summaries
+- [x] Nearby dates on Today; safe May landmarks visible without future-dialogue reveal
+- [x] Month jumping and separate date preview; explicit confirmation to change tracked date
+- [x] Preserve local save format and hide future dialogue unless requested
+- [x] 108 simulated regression checks passed
+- [ ] Verify on real devices and check remaining early-month and later-event source coverage
+
 ## Next — Complete daily calendar
 - [ ] Every date: free/restricted time, invitations, activities, availability, weather where known, fridge, shopping, fusion forecast and deadlines
 - [ ] Cross-link relevant answers, quest radar, books and special opportunities
