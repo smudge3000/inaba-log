@@ -310,7 +310,7 @@ The following describes known indexed coverage, not a claim that every record ha
 - The general calendar is assembled from legacy daily-life data, July-specific data and Social Link/dungeon expansions, and later-month schedule/weather data. The May daybook remains a separate dataset.
 - The May daybook covers May 23–31 (nine dates); June has 30 records; July has 31; August has 31; September has 30; October has 31; November has 30.
 - Date-specific daytime/nighttime candidates, optional hangouts, study activities and invitation triggers are source-supported route candidates, not guaranteed appearances. The source lists remain distinct and conditional.
-- Candidate names, Arcana labels and associated notes are displayed only after explicit encounter confirmation in the v0.8.0 candidate. The seven-day future-detail boundary is separate.
+- All 205 Persona names are searchable in the v0.8.0 Persona Index; 90 have full profiles and 115 remain summary-only. The ten user-known Social Link names may appear as name-only directory entries. Associated schedule candidates, Arcana-linked activity notes, character descriptions and all other unconfirmed identities remain behind explicit encounter/content gates. The seven-day future-detail boundary is separate.
 - Weather granularity differs by dataset and may distinguish morning, afternoon, and evening. Unknown weather must remain explicitly unknown.
 - The May datebook source review is complete to its documented scope, not in-game confirmation. June/July were accepted with source limitations; August/September and October/November were source-reviewed, not in-game-confirmed.
 
