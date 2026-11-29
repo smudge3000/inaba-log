@@ -139,20 +139,20 @@ const hiddenOutOfRangeIdentity=Object.values(b.personaFusionIngredientIndex).fin
 check('Fusion finder keeps out-of-range ingredient identities behind encounter confirmation',!!hiddenOutOfRangeIdentity&&!output().includes(hiddenOutOfRangeIdentity));
 check('fusion panel',output().includes('Reverse fusion · recipe finder'));tab('Levels','personaTab');check('level panel',output().includes('Best Personas by level'));tab('Index','personaTab');
 const firstUnconfirmedPersona=b.personaIndexData.find(p=>!b.identityIsConfirmed({name:p.name,type:'persona'}));
-check('Persona index keeps future identities behind encounter confirmation',!!firstUnconfirmedPersona&&!output().includes(firstUnconfirmedPersona.name));
-b.setPersonaIndexReveal(true);
 const firstIndexedPersona=firstUnconfirmedPersona?.name||'';
-check('Future reveal exposes only a count, not unconfirmed identity or profile details',!output().includes(firstIndexedPersona)&&output().includes('identifying profile details remain hidden until encounter confirmation'));
+check('Persona index keeps every indexed Persona name searchable while locking profile details',!!firstUnconfirmedPersona&&output().includes(firstIndexedPersona)&&!output().includes('Base stats'));
+b.setPersonaIndexReveal(true);
+check('Future-detail reveal is not needed for Persona names and does not unlock profile details',output().includes(firstIndexedPersona)&&!output().includes('Base stats')&&!output().includes('Field-level provenance'));
 const topLevelSaveKeys=Object.keys(b.state).sort().join('|');
 const confirmedResult=b.confirmIdentityByName(firstIndexedPersona);
 handlers.click({target:{closest(){return {dataset:{act:'personaIndexSelect',id:firstUnconfirmedPersona?.id}}}}});
-check('explicit encounter confirmation reveals selected Persona identity',confirmedResult&&!!firstIndexedPersona&&output().includes(firstIndexedPersona)&&output().includes('Base stats'));
+check('explicit encounter confirmation unlocks the selected Persona profile',confirmedResult&&!!firstIndexedPersona&&output().includes(firstIndexedPersona)&&output().includes('Base stats'));
 check('Persona detail renders natural skill progression and mechanics after confirmation',output().includes('Natural skill progression and mechanics')&&output().includes('Effect:'));
 check('encounter confirmation does not add top-level save fields',Object.keys(b.state).sort().join('|')===topLevelSaveKeys);
 b.removeIdentityConfirmation(firstIndexedPersona);
-const removalPass=!output().includes(firstIndexedPersona);
+const removalPass=output().includes(firstIndexedPersona)&&!output().includes('Base stats');
 if(!removalPass)console.log('DIAGNOSTIC persona confirmation removal',JSON.stringify({stillConfirmed:b.identityIsConfirmed({name:firstIndexedPersona,type:'persona'}),stillManuallyListed:b.state.reveal?.confirmedIdentities?.some(n=>String(n).toLowerCase()===firstIndexedPersona.toLowerCase())||false,nameStillRendered:output().includes(firstIndexedPersona),profileStillRendered:output().includes('Base stats'),htmlLength:output().length}));
-check('removing confirmation masks identity and profile again',removalPass);
+check('removing confirmation keeps the name visible but locks profile details again',removalPass);
 check('removing confirmation masks identity and profile again',!output().includes(firstIndexedPersona));
 check('Persona index contains the complete base-level 1–40 roster',b.personaIndexData.length===90&&output().includes('complete base-level 1–40 dataset contains 90 profiles'));
 check('Persona 1–40 profiles have complete five-stat and seven-affinity shapes',b.personaIndexData.every(p=>p.level>=1&&p.level<=40&&p.stats?.length===5&&Object.keys(p.affinities||{}).length===7&&['Physical','Fire','Ice','Electric','Wind','Light','Dark'].every(k=>['normal','weak','resist','null','repel','drain'].includes(p.affinities[k]))));
@@ -430,8 +430,13 @@ a.setPath('done.spoilerEncounter1Reached',false);
 a.quests.forEach(q=>a.setPath('quest.'+q[0],'Not started'));
 a.render();
 const safe=html=>a.spoilerSafeHtml(html);
-const pendingLink=a.linkDirectory.find(([arc,name,, ,days])=>Array.isArray(days)&&days.length>0&&!a.identityIsConfirmed({name,type:'social',arcana:arc}));
-check('Social Links directory hides unconfirmed records rather than masking names only',!!pendingLink&&!safe(a.socialDirectoryPage()).includes(pendingLink[0])&&!safe(a.socialDirectoryPage()).includes(pendingLink[4].join(',')));
+const knownSocialNames=['Yosuke','Chie','Yukiko','Nanako','Dojima','Marie','Adachi','Margaret','Kanji','Eri'];
+const knownSocialRecords=a.linkDirectory.filter(([arc,name])=>knownSocialNames.includes(name));
+const knownDirectory=safe(a.socialDirectoryPage());
+check('All ten user-known Social Link names are visible for navigation',knownSocialRecords.length===10&&knownSocialNames.every(name=>knownDirectory.includes(name)));
+check('Known Social Link names do not unlock their schedules, locations or requirements',knownSocialRecords.every(([arc,name,start,time,days,rain,loc,req])=>knownDirectory.includes(name)&&!knownDirectory.includes(loc)&&!knownDirectory.includes(req)));
+const pendingLink=a.linkDirectory.find(([arc,name,, ,days])=>Array.isArray(days)&&days.length>0&&!a.identityIsConfirmed({name,type:'social',arcana:arc})&&!knownSocialNames.includes(name));
+check('Other unconfirmed Social Link identities remain hidden',!!pendingLink&&!safe(a.socialDirectoryPage()).includes(pendingLink[1])&&!safe(a.socialDirectoryPage()).includes(pendingLink[4].join(',')));
 check('Plan daily schedule hides guide candidates without encounter confirmation',!safe(a.dailyScheduleCard('2011-05-26')).includes('Magician Arcana')&&!safe(a.dailyScheduleCard('2011-05-26')).includes('Jester Arcana'));
 const hiddenCalendarEntry=Object.entries(a.mayCalendarData).map(([d,x])=>[d,(x.interactions||[]).find(e=>!a.identityCandidateVisible(e))]).find(([d,e])=>!!e);check('Calendar hides unconfirmed named interactions and their associated details',!!hiddenCalendarEntry&&!safe(a.mayCalendarCard(hiddenCalendarEntry[0])).includes(hiddenCalendarEntry[1][0])&&!safe(a.mayCalendarCard(hiddenCalendarEntry[0])).includes(hiddenCalendarEntry[1][3]));
 const anchorText=String(a.timelineAnchors['2011-05-23']||''),hiddenTimelineIdentity=a.spoilerIdentityCatalog().find(x=>!a.identityIsConfirmed(x)&&anchorText.includes(x.name));check('Timeline removes character-specific note segments but preserves unrelated date notes',!!hiddenTimelineIdentity&&!a.timelineNotes('2011-05-23',true).join(' ').includes(hiddenTimelineIdentity.name)&&a.timelineNotes('2011-05-23',true).join(' ').includes('Quest 18'));
@@ -479,7 +484,8 @@ spoilerAuditApp.state.seen={};
 spoilerAuditApp.state.rescued=false;
 spoilerAuditApp.state.done={...(spoilerAuditApp.state.done||{}),spoilerEncounter1Reached:false,spoilerEncounter2Reached:false,spoilerOptionalEncounterReached:false,spoilerThirdDungeonReached:false,bathhouseFloorReached:0};
 spoilerAuditApp.render();
-const unconfirmedMaskProbe=spoilerAuditApp.spoilerIdentityCatalog().find(entry=>!spoilerAuditApp.identityIsConfirmed(entry)&&entry.name.length>=3);
+const knownSocialNameSet=new Set(['Yosuke','Chie','Yukiko','Nanako','Dojima','Marie','Adachi','Margaret','Kanji','Eri'].map(n=>n.toLowerCase()));
+const unconfirmedMaskProbe=spoilerAuditApp.spoilerIdentityCatalog().find(entry=>!spoilerAuditApp.identityIsConfirmed(entry)&&entry.name.length>=3&&entry.type!=='persona'&&!knownSocialNameSet.has(entry.name.toLowerCase()));
 if(unconfirmedMaskProbe){
  const probeName=unconfirmedMaskProbe.name.toUpperCase();
  const maskedProbe=spoilerAuditApp.spoilerSafeHtml('<button aria-label="Open '+probeName+'" title="'+probeName+'" placeholder="'+probeName+'">'+probeName+'</button><a href="https://example.test/'+encodeURIComponent(probeName)+'">Reference</a>');
@@ -498,8 +504,8 @@ if(acceptedHiddenQuest){
 for(const pageName of Object.values(spoilerAuditApp.sections).flat()){
  spoilerAuditApp.go(pageName);
  const surface=visibleSurface(output());
- const leaks=spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>!spoilerAuditApp.identityIsConfirmed(entry)&&hasIdentity(surface,entry.name));
- check('Rendered '+pageName+' screen masks all unconfirmed identities and accessible labels',leaks.length===0);
+ const leaks=spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>!spoilerAuditApp.identityIsConfirmed(entry)&&!(pageName==='Social links'&&entry.type==='social'&&knownSocialNameSet.has(entry.name.toLowerCase()))&&hasIdentity(surface,entry.name));
+ check('Rendered '+pageName+' screen masks all unconfirmed identities and accessible labels except the approved name-only Social Link list',leaks.length===0);
 }
 spoilerAuditApp.go('Today');
 for(const tabName of ['Overview','Plan','Battle','Collect','Guide']){
@@ -512,8 +518,8 @@ spoilerAuditApp.go('Personas');
 for(const tabName of ['Index','Build','Fusion','Levels']){
  tab(tabName,'personaTab');
  const surface=visibleSurface(output());
- const leaks=spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>!spoilerAuditApp.identityIsConfirmed(entry)&&hasIdentity(surface,entry.name));
- check('Persona '+tabName+' panel masks all unconfirmed identities',leaks.length===0);
+ const leaks=spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>!spoilerAuditApp.identityIsConfirmed(entry)&&!(tabName==='Index'&&entry.type==='persona')&&hasIdentity(surface,entry.name));
+ check('Persona '+tabName+' panel masks all unconfirmed identities except searchable Persona names in Index',leaks.length===0);
 }
 const disputedPoolProfile=spoilerAuditApp.personaIndexData.find(p=>p.shuffleTimeStatus==='source_disagreement'&&(p.shuffleTimeDungeons||[]).length>0);
 if(disputedPoolProfile){
