@@ -449,6 +449,37 @@ a.state.done.spoilerThirdDungeonReached=true;a.render();
 check('Later-area boss card remains generic after reaching the area',output().includes('Later-area boss reference')&&!output().includes('third boss name'));
 
 
+// Render every public screen from a clean, unconfirmed playthrough and inspect text plus accessible surfaces.
+const spoilerAuditApp=run(document,localStorage,window);
+spoilerAuditApp.state.date='2011-05-23';
+spoilerAuditApp.state.reveal={...(spoilerAuditApp.state.reveal||{}),confirmedIdentities:[]};
+spoilerAuditApp.state.links=Object.fromEntries(Object.keys(spoilerAuditApp.state.links||{}).map(k=>[k,0]));
+spoilerAuditApp.state.roster=[];
+spoilerAuditApp.state.seen={};
+spoilerAuditApp.state.rescued=false;
+spoilerAuditApp.state.done={...(spoilerAuditApp.state.done||{}),spoilerEncounter1Reached:false,spoilerEncounter2Reached:false,spoilerOptionalEncounterReached:false,spoilerThirdDungeonReached:false,bathhouseFloorReached:0};
+spoilerAuditApp.render();
+for(const pageName of Object.values(spoilerAuditApp.sections).flat()){
+ spoilerAuditApp.go(pageName);
+ const surface=visibleSurface(output());
+ const leaks=spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>!spoilerAuditApp.identityIsConfirmed(entry)&&hasIdentity(surface,entry.name));
+ check('Rendered '+pageName+' screen masks all unconfirmed identities and accessible labels',leaks.length===0);
+}
+spoilerAuditApp.go('Today');
+for(const tabName of ['Overview','Plan','Battle','Collect','Guide']){
+ tab(tabName);
+ const surface=visibleSurface(output());
+ const leaks=spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>!spoilerAuditApp.identityIsConfirmed(entry)&&hasIdentity(surface,entry.name));
+ check('Dashboard '+tabName+' panel masks all unconfirmed identities',leaks.length===0);
+}
+spoilerAuditApp.go('Personas');
+for(const tabName of ['Index','Build','Fusion','Levels']){
+ tab(tabName,'personaTab');
+ const surface=visibleSurface(output());
+ const leaks=spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>!spoilerAuditApp.identityIsConfirmed(entry)&&hasIdentity(surface,entry.name));
+ check('Persona '+tabName+' panel masks all unconfirmed identities',leaks.length===0);
+}
+
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
