@@ -566,7 +566,7 @@ function personaIndexPage(){
   const socialGate=selected.socialLinkRequirementNote||'No Persona-specific Social Link gate was identified in the consulted sources for this level band.';
   const storyGate=selected.storyPrerequisitesNote||'Story and route access conditions are not fully verified; do not infer them from date or level.';
   const unlockText=(selected.unlockConditions||[]).length?selected.unlockConditions.map(u=>u.spread+' · mandatory special-fusion option; menu and recipe availability are separate milestones, check in-game.').join('; '):(selected.unlockConditionsNote||'No additional individual unlock condition identified.');
-  const inheritanceNotice=selected.inheritanceStatus==='source_disagreement'||selected.inheritanceStatus==='provisional_single_source'?'<div class="notice">'+esc(selected.inheritanceNote||'Inheritance source disagreement; see Sources for both interpretations.')+'</div>':'';
+  const inheritanceNotice=selected.inheritanceStatus==='source_disagreement'||selected.inheritanceStatus==='provisional_single_source'?'<div class="notice">'+esc(safeIdentityText(selected.inheritanceNote||'Inheritance source disagreement; see Sources for both interpretations.','Inheritance note hidden until its referenced identities are confirmed.'))+'</div>':'';
   const fusionButton='<button data-act="pickrecipe" data-target="'+esc(selected.id)+'">Open complete fusion recipes →</button>';
   detail=card((selected.canonicalName||selected.name)+' · Lv '+selected.level,
    '<p><b>'+esc(selected.arcana)+' Arcana</b> · '+esc(fusionStatus)+'</p>'+
