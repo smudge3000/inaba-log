@@ -182,6 +182,7 @@ Prioritize P4G-specific sources:
 - ArcanaFuse P4G Persona list, fusion chart and calculator for independent cross-checking of stats, affinities and normal fusion.
 - Persona 4 Golden Wiki (mtwildwood) P4G Persona index and individual profiles for roster, profile, acquisition-method and fixed-special-fusion ingredient cross-checks; do not use its unrelated Persona 3 material as P4G evidence.
 - hXcHector's P4G Persona guide for aggregate acquisition methods and the general advanced-fusion menu timing.
+- GameFAQs P4G dungeon tables and GameRiv's aggregate Persona acquisition guide for independent dungeon-pool cross-checks; a missing entry in one guide is not proof of ineligibility.
 - GameFAQs and RPG Site P4G guides for specific special-fusion recipe availability and worked Empress Social Link chains.
 - The Megami Tensei Wiki Skill Inheritance page, dedicated ibunroku P4G database and P4G Fusion Simulator as inheritance-type/category cross-checks; the simulator does not resolve eligible-category matrices.
 - Megami Tensei Wiki's P4G Skill Cards list for future card names, Shuffle Time ranks, Chagall sources/levels and prices; this is not yet integrated.
@@ -196,7 +197,7 @@ The published main branch remains v0.7.9. This feature branch contains the focus
 - data/persona-index.js contains all 90 Golden Personas with base levels 1–40 inclusive. Each profile includes five stats, seven affinities, starting/natural skills and learn levels, inheritance type/categories, acquisition methods, protagonist fusion-level gate, explicit Shuffle Time status, Social Link requirement status, story-prerequisite status, unlock-condition status, spoiler metadata, editorial guidance and field-level provenance.
 - data/persona-skills.js contains 183 distinct natural skill definitions and 598 natural progression entries across the profiles. It does not contain a skill-card catalogue or per-card acquisition locations.
 - data/persona-fusion.js contains 6,160 normal two-Persona recipes across 88 normal-fusion-eligible results, two fixed special recipes, and a 205-entry ingredient catalog. Out-of-range ingredient records are summary-only. Triangle Spread remains deferred.
-- Acquisition audit: 75 profiles have listed Shuffle Time pools; 13 have source disagreements about whether a Shuffle Time route exists; one starting Persona and one fixed-special-fusion Persona have no Shuffle Time pool by design/not-applicable. Do not invent dungeon locations for the disputed 13.
+- Acquisition audit: 75 profiles have at least one source-listed Shuffle Time candidate pool; 14 have unresolved route-existence disagreements (13 with no candidate pool assigned and one with candidate locations opposed by a Fusion-only aggregate); two profiles are not applicable. Two additional source-listed profiles have location-only disagreements. Preserve each source claim and do not invent missing dungeon locations.
 - No max-Social-Link-only result occurs in the base-level 1–40 set: socialLinkRequirementStatus is not_required for all 90. No individual story prerequisite was identified for a normal fusion result: storyPrerequisitesStatus is none_identified. The two fixed special recipes require their respective Cross/Star Spread options. The general advanced-fusion menu is listed as opening July 10; the specific Cross/Star recipes are listed as available July 20. These are separate milestones, not a date disagreement.
 - Inheritance status: 77 profiles cross-checked, nine Ailment eligible-category sets provisional, four Support eligible-category sets disputed. A secondary P4G fusion dataset corroborates inheritance-type labels only; it does not resolve category eligibility.
 - One skill-name terminology disagreement and one normal-fusion recipe-count disagreement (241 versus 240) remain explicit. The selected matrix follows the documented formula-derived count and does not hide the source discrepancy.
@@ -242,8 +243,9 @@ Do not overwrite the working curated recommendations or personal roster. Keep re
 The 205-Persona compendium is not complete. The published v0.7.9 release contains the 90-profile base-level 1–40 foundation, natural skill data, normal fusion matrix, fixed special recipes and ingredient index. This feature branch proposes the focused acquisition/prerequisite audit and stronger screen-level spoiler gates for v0.8.0; it remains a candidate until explicitly merged and deployment-verified.
 
 The current audit explicitly distinguishes:
-- 75 listed Shuffle Time pools;
-- 13 source-disputed Shuffle Time routes;
+- 75 profiles with at least one source-listed Shuffle Time candidate pool (one candidate remains route-disputed);
+- 14 unresolved route-existence disagreements (13 with no candidate pool assigned and one with disputed candidate locations);
+- two additional source-listed profiles with location-only disagreements;
 - one starting Persona and one fixed-special-fusion Persona with no Shuffle Time pool by design/not-applicable;
 - no max-Social-Link-only unlock among the 90 profiles;
 - no individually identified story prerequisite for normal fusion results;
