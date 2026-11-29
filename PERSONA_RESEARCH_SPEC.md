@@ -96,6 +96,13 @@ A worked chain must be stored as a source-specific route, not as a universal rec
 - Alternate valid routes, source-specific disagreements, confidence and verification status.
 - A clear distinction between a worked guide route, a possible inherited skill, a manually selectable skill and a guaranteed outcome. Do not claim guaranteed inheritance unless the game's transfer rules and every step are verified.
 
+### Current source-research checkpoint — 2026-11-29
+
+Skill-card source comparisons now include the Megami Tensei Wiki catalogue, GameFAQs TenSquare3 and Raidramon0, the archived Steam guide, Bright Rock Media, Kamigame's Japanese P4G catalogue and individual MTWildwood item pages. Key unresolved differences: Hollow Forest rank 4–10 versus no Shuffle Time cards; Assault Dive rank 3 versus TenSquare3's additional rank-2 entry; Trafuri rank 4 versus Steam's rank 3; and three party-buff card prices ¥35,000 versus ¥25,000. First-acquisition exceptions and Tanaka alternatives are recorded in SOURCES.md, but the exact catalogue count and row-by-row donor verification remain outstanding. No skill-card data/UI is indexed.
+
+The RPG Site Empress worked routes for ranks 2–7 have been checked against the current normal fusion matrix and target inheritance categories. Confirmed route pairs include Archangel + Sylph and Ghoul + Obariyon -> Ippon-Datara; Anzu + Berith -> Matador; Matador + Ippon-Datara, Ares + Shiisaa and Ares + Legion -> Gdon; King Frost + Hua Po -> Kusi Mitama followed by the fixed Neko Shogun Cross Spread; Anzu + Sylph/Apsaras -> Jack Frost followed by the fixed Black Frost Star Spread; and Cu Sith + Taotie -> Ares followed by Ares + Black Frost -> Yatagarasu. These are source-backed worked examples, not guaranteed transfers or the only possible routes. Ranks 8–10 are out-of-range and remain provisional; Triangle Spread alternatives are excluded. No chain data/UI is indexed.
+
+
 ### Inheritance
 - Persona inheritance type
 - Eligible skill categories
