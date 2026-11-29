@@ -3,15 +3,16 @@
 ## Current verified handoff — 2026-11-29
 
 - Published `main`: v0.7.9 at `3739880e9645c2cbcaec81e757d013f4bbcf3143`.
-- Existing candidate branch: `audit/persona-acquisition-spoiler-guard-2026-11-29`; PR #33 is open and unmerged. Last verified checkpoint HEAD: `e381d88147a4110f5272e3d1634487b089d4dbde`; this passed the latest 469/469 smoke run. Recheck the live PR HEAD before the next stage.
-- Latest verified GitHub Actions run: `46322017069`, 469/469 with zero failures on PR #33 checkpoint HEAD `e381d88147a4110f5272e3d1634487b089d4dbde`. Previous documentation-only run `46321860589` failed 468/469 because an unconfirmed late-game dungeon name appeared in README; the wording was neutralized and the corrected run passed. No application code changed.
-- PRs #31 and #32 remain open and unmerged. Their differing acquisition classifications have been reconciled in PR #33; source disagreements remain explicit.
-- Candidate v0.8.0 is not live. No merge or deployment without explicit user authorization. GitHub Pages only; never use Netlify.
-- The latest confirmed in-game date is May 23, 2011. All 205 Persona names are searchable; only 90 have full level 1–40 profiles and 115 remain summary-only. Ten recognized Social Link names are name-only entries. Name visibility never confirms an encounter; detailed data remains gated and the seven-day future-detail boundary is unchanged.
-- The latest smoke suite uses a mocked DOM. Actual mobile/browser visual QA remains outstanding. The user reports prior mobile testing of the published site, but the candidate has not received manual visual QA.
-- The initial source audit for skill cards and worked inheritance chains has been recorded as a research checkpoint only. No card or chain dataset/UI has been added yet. Card rank, price and a late-game dungeon claims conflict; worked chains are being checked against local recipe and inheritance data.
-- Preserve local-storage key `inaba-log-v01`, save schema, stable IDs and JSON backup compatibility. Do not start fishing/bug-catching until all earlier Persona research priorities are satisfactorily addressed. Do not start December–January calendar research without separate authorization.
-
+- Existing feature branch: `audit/persona-acquisition-spoiler-guard-2026-11-29`.
+- Latest verified branch/PR #33 HEAD: `69dfbbc46f7298d164fe0ee4aa04594ace238fd1`. PR #33 remains OPEN and UNMERGED. PRs #31 and #32 also remain open and unmerged.
+- Latest GitHub Actions run: [46324443661](https://github.com/smudge3000/p0gger0n1/actions/runs/46324443661), **476/476 passed**, zero failures, on the exact HEAD above.
+- Candidate app version/cache: v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`. It is NOT live. No merge or deployment without explicit user authorization. GitHub Pages only; never use Netlify.
+- The Daily Plan has been redesigned as a date-first daybook using existing May–November records: date/weather overview, afternoon/evening candidate panels, editable saved plans, dated events, study/invitation opportunities, answers, books, accepted quest deadlines, missables, fusion forecasts and source-confidence notes where indexed. Missing data is labelled rather than guessed.
+- Existing `state.slots[date].Afternoon/Evening` plan fields, local-storage key `inaba-log-v01`, save schema, stable IDs and JSON backup compatibility are unchanged. No save migration or new progress field was added.
+- Latest confirmed in-game date remains May 23, 2011. All 205 Persona names are searchable; 90 profiles are full and 115 remain summary-only. Ten recognized Social Link names are name-only directory entries. Name visibility never confirms an encounter; detailed data remains encounter-gated and the seven-day future-detail boundary is unchanged.
+- The current smoke suite uses a mocked DOM. Candidate mobile/browser visual QA remains outstanding. The user has tested the published site on mobile, but that does not count as candidate visual QA.
+- Skill-card acquisition and recipe-specific inherited-skill research remain the next Persona priorities after this Daily Plan UI stage. They are research checkpoints only; no complete card catalogue or inheritance-chain dataset is claimed. Preserve the nine provisional Ailment profiles, four disputed Support profiles, terminology disagreement, 241-versus-240 count disagreement and Triangle Spread as unresolved work.
+- Do not start fishing/bug-catching until the earlier Persona priorities are satisfactorily addressed. Do not start December–January calendar research without separate authorization.
 
 > **Mandatory session-start instructions for AI assistants and automated coding agents working on Inaba Log.**
 >
@@ -1069,14 +1070,13 @@ This section supersedes older release, priority, Persona-coverage and next-task 
 ### Current candidate branch
 
 - Branch: `audit/persona-acquisition-spoiler-guard-2026-11-29`, targeting `main`.
-- Last verified functional/test commit: `96b27f96cab12b238b395cb1d857d8c8c6da7aec`.
-- Latest successful GitHub Actions smoke run: [46319726748](https://github.com/smudge3000/p0gger0n1/actions/runs/46319726748), on that commit, passed **469/469** with zero failures. It includes rendered-screen/accessibility/link checks, the name-only exceptions, quest acceptance and encounter gates, and a regression check for quest-journal search.
-- Candidate app/cache version: v0.8.0 / `inaba-web-v080-persona-acquisition-spoiler-guard-1`.
-- PR #33 is open and unmerged. The candidate includes the 90 full Persona profiles and 115 summary-only ingredient entries, with all 205 Persona names searchable. Ten player-known Social Link names appear as name-only directory entries; neither exception confirms an encounter or unlocks associated details.
-- PRs #31 and #32 remain open and unmerged as research proposals. Their descriptions now point to the source-by-source reconciliation in PR #33. Keep their historical branch data distinct; do not merge duplicates or treat disputed source claims as settled.
-- The live v0.7.9 site still has the older name-only guard. The v0.8.0 candidate is not live. Do not merge or deploy without the user's explicit authorization.
-- The smoke suite uses a mocked DOM. No assistant real-browser/mobile visual QA has been performed. The user has previously reported that the published site works on mobile, but that is not candidate visual QA.
-- The user's save key/schema, stable IDs, JSON backup compatibility and personal progress remain unchanged. GitHub Pages only; never use Netlify or Netlify previews.
+- Latest branch/PR #33 HEAD: `69dfbbc46f7298d164fe0ee4aa04594ace238fd1`.
+- Latest successful GitHub Actions run: [46324443661](https://github.com/smudge3000/p0gger0n1/actions/runs/46324443661), **476/476** with zero failures on that exact HEAD.
+- Candidate app/cache version: v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`.
+- PR #33 remains open and unmerged. PRs #31 and #32 remain open and unmerged research proposals.
+- The candidate is not live. Do not merge or deploy without explicit user authorization.
+- The smoke suite uses a mocked DOM. Candidate mobile/browser visual QA remains outstanding.
+- Existing save fields and compatibility are unchanged. GitHub Pages only.
 
 ### Persona data status
 
@@ -1114,7 +1114,11 @@ Do not begin December–January calendar research without separate authorization
 
 ### Required next-chat continuation prompt
 
-Continue Inaba Log from the live GitHub repository, not from assumptions. First read this entire AI_WORKING_README.md, README.md, ROADMAP.md, SOURCES.md and PERSONA_RESEARCH_SPEC.md. Verify `main` and the existing feature branch, PR #33, PRs #31/#32, the latest commit, GitHub Actions and deployment status before editing. Published main remains v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143. The existing candidate branch is `audit/persona-acquisition-spoiler-guard-2026-11-29`; PR #33 remains open/unmerged; last verified checkpoint HEAD was e381d88147a4110f5272e3d1634487b089d4dbde. Actions run 46322017069 passed 469/469 on that exact HEAD. The preceding docs-only run 46321860589 failed 468/469 due to one unconfirmed late-game dungeon name in README; neutral wording fixed it. Recheck the live PR HEAD before starting work. Candidate v0.8.0 is not live. Actual candidate mobile/browser visual QA remains outstanding.
+Continue Inaba Log from the live GitHub repository, not from assumptions. First read this entire AI_WORKING_README.md, README.md, ROADMAP.md, SOURCES.md and PERSONA_RESEARCH_SPEC.md. Verify main, the existing feature branch, PR #33, PRs #31/#32, latest commit, GitHub Actions and deployment status before editing. Published main remains v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143. Last recorded branch/PR #33 HEAD: 69dfbbc46f7298d164fe0ee4aa04594ace238fd1; Actions run 46324443661 passed 476/476 on that exact HEAD. Candidate v0.8.1 / inaba-web-v081-daily-plan-refresh-1 is not live. PR #33 remains open and unmerged. Recheck the live HEAD and Actions before proceeding. Candidate mobile/browser visual QA remains outstanding.
+
+The Daily Plan redesign is committed. It reuses existing May–November daybook data and preserves saved afternoon/evening fields. Do not treat this UI consolidation as new calendar research or as proof that missing dates/categories have been indexed. Missing information must remain labelled as unindexed. Preserve encounter confirmation and the seven-day future-detail boundary.
+
+
 
 Continue the Persona research in this order: skill-card locations; recipe-specific inherited-skill chains; nine provisional Ailment inheritance profiles; four disputed Support profiles; one skill-name terminology disagreement; 241-versus-240 recipe-count disagreement; then Triangle Spread. Do not begin fishing or bug-catching until all these earlier priorities are satisfactorily addressed. Do not begin December–January calendar research without separate authorization.
 
@@ -1139,4 +1143,4 @@ The two existing afternoon/evening plan fields continue to use the same `state.s
 - Plan now uses existing daybook data to show date overview, indexed weather, free-time status, daytime/nighttime candidates, personal task fields, daily events, optional activities, answers, books, accepted quest deadlines, missables, fusion forecast, planning notes and provenance.
 - Existing `state.slots[date].Afternoon/Evening` fields remain unchanged. No save migration or new personal-progress field.
 - This is a UI consolidation over existing May–November data, not a new calendar-research milestone. December–January remains unauthorized. Missing daily records remain explicitly unindexed.
-- Verify the current commit, PR #33 HEAD and its Actions run before any further research. Keep PR #33 open and unmerged; no deployment without explicit authorization.
+- Latest verified branch/PR #33 HEAD is `69dfbbc46f7298d164fe0ee4aa04594ace238fd1`; Actions run `46324443661` passed 476/476 on that exact HEAD. Verify the live commit, PR #33 HEAD and Actions run before any further research. Keep PR #33 open and unmerged; no deployment without explicit authorization.

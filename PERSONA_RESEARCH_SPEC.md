@@ -227,7 +227,7 @@ The published main branch remains v0.7.9. This feature branch contains the focus
 - data/persona-fusion.js contains 6,160 normal two-Persona recipes across 88 normal-fusion-eligible results, two fixed special recipes, and a 205-entry ingredient catalog. Out-of-range ingredient records are summary-only. Triangle Spread remains deferred.
 ### Reconciliation notes for PR #31 and PR #32
 
-PR #31 and PR #32 are both open research branches, not accepted data. The v0.8.0 candidate is the conservative reconciliation:
+PR #31 and PR #32 are both open research branches, not accepted data. The v0.8.1 candidate is the conservative reconciliation:
 
 - The 90-profile normal-fusion mode and acquisition-method fields are consistent across all three branches. Do not conflate normal-fusion eligibility with Shuffle Time availability.
 - PR #31 classified all 14 no-pool profiles as fusion-only; PR #32 refined that to 12 normal-fusion-only and two fixed-special-only. The candidate leaves 13 no-pool profiles unresolved because the P4G wiki/profile references and hXcHector aggregate route labels conflict, while GameFAQs supplies no exact dungeon pool. The affected profiles are Black Frost, Queen Mab, Undine, Fortuna, Taotie, Ame-no-Uzume, Narcissus, Sati, Raja Naga, Gurr, Take-Minakata, Pale Rider and Loa.
@@ -242,7 +242,7 @@ PR #31 and PR #32 are both open research branches, not accepted data. The v0.8.0
 - Skill-card locations and recipe-specific inherited-skill chains remain unindexed. The skill definitions are natural-skill data only; the pair matrix does not promise a specific inherited-skill chain. These are deferred enhancements, not silently marked complete.
 - All 205 Persona names are searchable in the Persona Index. Detailed fields for the 90 full profiles remain behind explicit encounter/roster confirmation; the other 115 ingredient records are summary-only. Ten user-known Social Link names may appear as name-only directory rows, but their schedules and associated details remain encounter-gated. Character-specific descriptions, schedules, candidate rows, quest details, search results, combat stats and recommendations are filtered at the screen/data level as well as through the global name guard. Dates, levels, routes and walkthroughs never establish that a character has been met. The seven-day future-detail boundary remains separate.
 - Published main: v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143. PR #28 merged as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. Main smoke run 46297433734 passed 386/386; GitHub Pages deployment run 46297433487 succeeded.
-- Latest completed PR #33 GitHub Actions smoke run 46319726748 on functional/test head `96b27f96cab12b238b395cb1d857d8c8c6da7aec` passed 469/469. This is a mocked-DOM regression suite, not real-browser visual QA. PR #33 remains open and unmerged; the v0.8.0 candidate is not live.
+- Latest verified PR #33 GitHub Actions run 46324443661 on branch/PR HEAD `69dfbbc46f7298d164fe0ee4aa04594ace238fd1` passed 476/476. This is a mocked-DOM regression suite, not real-browser visual QA. PR #33 remains open and unmerged; the v0.8.1 candidate is not live.
 - The user's save key/schema, roster, inventory, calendar progress and saved plans are not migrated or overwritten by this reference-data and spoiler-gating work. Public repository files are not encrypted.
 
 Do not overwrite the working curated recommendations or personal roster. Keep reference profiles, fusion ingredients and personal progress separate. Do not claim the all-205 compendium is complete.
@@ -266,7 +266,7 @@ Do not overwrite the working curated recommendations or personal roster. Keep re
 - Published main remains v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143.
 - Existing candidate branch: `audit/persona-acquisition-spoiler-guard-2026-11-29`; PR #33 remains open and unmerged. The last verified checkpoint HEAD is e381d88147a4110f5272e3d1634487b089d4dbde; recheck the live PR HEAD before the next stage.
 - Latest verified GitHub Actions run: 46322017069, 469/469 on checkpoint HEAD e381d88147a4110f5272e3d1634487b089d4dbde. The preceding docs-only run 46321860589 failed 468/469 due to one README spoiler-name leak; neutral wording fixed it.
-- Manual candidate mobile/browser visual QA remains outstanding. The v0.8.0 candidate is not merged or live; GitHub Pages deployment remains unauthorized.
+- Manual candidate mobile/browser visual QA remains outstanding. The v0.8.1 candidate is not merged or live; GitHub Pages deployment remains unauthorized.
 - The source audit for skill-card acquisition and worked inheritance routes is a research checkpoint only. No card or chain dataset has been added. Preserve the nine provisional Ailment profiles, four disputed Support profiles, skill-name disagreement, 241-versus-240 count disagreement and Triangle Spread as outstanding priorities.
 
 
