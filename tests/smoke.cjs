@@ -141,6 +141,8 @@ check('fusion panel',output().includes('Reverse fusion · recipe finder'));tab('
 const firstUnconfirmedPersona=b.personaIndexData.find(p=>!b.identityIsConfirmed({name:p.name,type:'persona'}));
 const firstIndexedPersona=firstUnconfirmedPersona?.name||'';
 check('Persona index keeps every indexed Persona name searchable while locking profile details',!!firstUnconfirmedPersona&&output().includes(firstIndexedPersona)&&!output().includes('Base stats'));
+const allIngredientNames=Object.values(b.personaFusionIngredientIndex).map(p=>p.name);
+check('Persona index exposes all 205 ingredient names for lookup',allIngredientNames.length===205&&allIngredientNames.every(name=>output().includes(name)));
 b.setPersonaIndexReveal(true);
 check('Future-detail reveal is not needed for Persona names and does not unlock profile details',output().includes(firstIndexedPersona)&&!output().includes('Base stats')&&!output().includes('Field-level provenance'));
 const topLevelSaveKeys=Object.keys(b.state).sort().join('|');
@@ -153,6 +155,11 @@ b.removeIdentityConfirmation(firstIndexedPersona);
 const removalPass=output().includes(firstIndexedPersona)&&!output().includes('Base stats');
 if(!removalPass)console.log('DIAGNOSTIC persona confirmation removal',JSON.stringify({stillConfirmed:b.identityIsConfirmed({name:firstIndexedPersona,type:'persona'}),stillManuallyListed:b.state.reveal?.confirmedIdentities?.some(n=>String(n).toLowerCase()===firstIndexedPersona.toLowerCase())||false,nameStillRendered:output().includes(firstIndexedPersona),profileStillRendered:output().includes('Base stats'),htmlLength:output().length}));
 check('removing confirmation keeps the name visible but locks profile details again',removalPass);
+const summaryOnlyIngredient=Object.values(b.personaFusionIngredientIndex).find(p=>!p.profileInScope);
+if(summaryOnlyIngredient){
+ handlers.click({target:{closest(){return {dataset:{act:'personaIndexSelect',id:summaryOnlyIngredient.id}}}}});
+ check('Out-of-scope Persona names remain searchable but are labelled summary-only',output().includes(summaryOnlyIngredient.name)&&output().includes('summary-only')&&!output().includes('Base stats'));
+}else check('Summary-only Persona ingredient fixture exists',false);
 check('removing confirmation masks identity and profile again',!output().includes(firstIndexedPersona));
 check('Persona index contains the complete base-level 1–40 roster',b.personaIndexData.length===90&&output().includes('complete base-level 1–40 dataset contains 90 profiles'));
 check('Persona 1–40 profiles have complete five-stat and seven-affinity shapes',b.personaIndexData.every(p=>p.level>=1&&p.level<=40&&p.stats?.length===5&&Object.keys(p.affinities||{}).length===7&&['Physical','Fire','Ice','Electric','Wind','Light','Dark'].every(k=>['normal','weak','resist','null','repel','drain'].includes(p.affinities[k]))));
