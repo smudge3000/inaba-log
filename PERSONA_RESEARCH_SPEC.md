@@ -203,7 +203,7 @@ The app retains its original curated Velvet Room recommendations and now include
 - All 90 full profiles and all 205 ingredient identities remain hidden until explicit encounter confirmation. Count-only reveal does not bypass identity confirmation.
 - Combined PR #28 was merged into main as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. Main is v0.7.9 and GitHub Pages deployment run 46297192089 succeeded.
 - The 1–40 profiles, skill catalogue and fusion matrix are integrated and published in v0.7.9, but the acceptance gate is not yet considered fully satisfied. The focused acquisition/prerequisite audit is being added on a GitHub feature branch; main remains unchanged until an authorized merge.
-- The current audit has identified 74 cross-checked Shuffle Time pools, one acquisition-source disagreement and 15 no-pool records whose starting/fusion-only routes are now classified. Two fixed special recipes require explicit spread-unlock metadata.
+- The current audit has identified 74 cross-checked Shuffle Time pools, one acquisition-source disagreement and 15 no-pool records whose starting/fusion-only routes are now classified. Two fixed special recipes require explicit spread-unlock metadata. PR #32 is open and the latest branch smoke run passed 393/393 (run 46301588640); this branch is not live.
 - Main-branch GitHub Actions passed 386/386 checks (run 46297433734), and GitHub Pages deployment run 46297433487 succeeded. The new branch must pass its own tests before PR review; no new deployment is claimed.
 - Skill-card locations and recipe-specific inherited-skill chains remain deferred, not falsely represented as complete.
 
