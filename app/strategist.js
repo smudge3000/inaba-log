@@ -1,6 +1,9 @@
 // Inaba Log strategist: derived recommendations, never writes to game saves.
 function strategistActive(){return state.date>='2011-05-19'&&state.date<='2011-06-04'&&!state.rescued}
-function strategistOpenQuests(){return quests.filter(q=>after(q[2])&&questVisible(q)&&!questExpired(q)&&!questComplete(q[0]))}
+function strategistOpenQuests(){
+ return quests.filter(q=>after(q[2])&&questVisible(q)&&!questExpired(q)&&!questComplete(q[0])&&questIdentityVisible(q));
+}
+
 function strategistCoverage(){
  const all=state.roster.flatMap(p=>trackedSkills(p));
  const has=(...names)=>names.some(n=>all.includes(n.toLowerCase()));
@@ -9,26 +12,28 @@ function strategistCoverage(){
  return {rows,recorded:state.roster.filter(p=>trackedSkills(p).length).length,total:state.roster.length};
 }
 function strategistBrief(){
- const ready=strategistOpenQuests().filter(q=>questStatus(q[0])==='Collected');
- const open=strategistOpenQuests().filter(q=>questStatus(q[0])==='Not started');
+ const visible=strategistOpenQuests(),ready=visible.filter(q=>questStatus(q[0])==='Collected');
+ const potential=quests.filter(q=>after(q[2])&&questVisible(q)&&!questExpired(q)&&!questComplete(q[0])&&questStatus(q[0])==='Not started').length;
  const urgent=[],recommended=[],optional=[];
- if(strategistActive()){const n=days(state.date,'2011-06-04');(n<=3?urgent:recommended).push(['Rescue deadline: '+n+' day(s) left','Known Bathhouse deadline; mark rescued once done.','Bosses']);if(Number(state.level)<24)recommended.push(['Prepare for the boss','Your tracked level is below the advisory Lv 24–27 range (Normal). Skills and supplies also matter.','Personas']);}
- const due=milestones.filter(x=>x[1]==='Missable'&&x[0]>=state.date&&days(state.date,x[0])<=2);
- for(const x of due)urgent.push(['Time-sensitive opportunity · '+dateLabel(x[0]),x[0]===state.date?x[2]+'. '+x[3]:'Check the missable radar; confirm availability in-game.','Missables']);
- const exp=strategistOpenQuests().filter(q=>q[8]&&days(state.date,q[8])<=3);
- for(const q of exp)urgent.push(['Quest '+q[0]+' deadline approaching','Check the journal and in-game conditions.','Quests']);
- if(ready.length)recommended.push([ready.length+' quest(s) ready to turn in',ready.slice(0,3).map(q=>'Q'+q[0]).join(', ')+' · based on your Collected statuses.','Quests']);
- if(answerRows(state.date).length)recommended.push(['Answers for today','School, cooking or homework solutions are indexed. Some activities are conditional.','Answers']);
- const c=cal[state.date];if(c&&state.style!=='Combat')recommended.push(['Check available activities',c[2]+' · availability can vary.','Social links']);
+ if(strategistActive()&&rescueIdentityConfirmed()){const n=days(state.date,'2011-06-04');(n<=3?urgent:recommended).push(['Confirmed story deadline: '+n+' day(s) left','Reminder based on your explicitly confirmed encounter. Mark complete only after the in-game event.','Today']);}
+ if(state.done?.spoilerEncounter1Reached&&Number(state.level)<24)recommended.push(['Review encounter preparation','Your tracked level is below the advisory Lv 24–27 range (Normal). Skills and supplies also matter.','Personas']);
+ const due=milestones.filter(x=>x[1]==='Missable'&&x[0]>=state.date&&days(state.date,x[0])<=2&&!hasUnconfirmedCharacterReference([x[1],x[2],x[3]].join(' ')));
+ for(const x of due)urgent.push(['Time-sensitive opportunity · '+dateLabel(x[0]),x[0]===state.date?safeIdentityText(x[2])+'. '+safeIdentityText(x[3]):'Check the missable radar; confirm availability in-game.','Missables']);
+ const exp=visible.filter(q=>q[8]&&days(state.date,q[8])<=3);
+ for(const q of exp)urgent.push(['Accepted quest deadline approaching','Check the journal and in-game conditions.','Quests']);
+ if(ready.length)recommended.push([ready.length+' confirmed quest(s) ready to turn in',ready.slice(0,3).map(q=>'Q'+q[0]).join(', ')+' · based on your Collected statuses.','Quests']);
+ if(answerRows(state.date).some(x=>!hasUnconfirmedCharacterReference(x.join(' '))))recommended.push(['Answers for today','School, cooking or homework solutions are indexed. Some activities are conditional.','Answers']);
+ const c=cal[state.date];if(c&&state.style!=='Combat')recommended.push(['Check available activities',safeIdentityText(c[2])+' · availability can vary.','Social links']);
  if(!strategistActive()&&Number(state.stats.Expression)<3)recommended.push(['Consider Expression training','Useful for family links; choose an activity available today.','Attributes']);
  if(!strategistActive()&&Number(state.stats.Knowledge)<3&&state.style!=='Combat')recommended.push(['Consider studying','Useful for exams and future link requirements.','Attributes']);
  const cov=strategistCoverage();if(cov.recorded<cov.total||!cov.total)optional.push(['Record your Persona skills','This lets the roster analyzer distinguish recorded coverage from unknown skills.','Personas']);
  else if(cov.rows.some(x=>!x[1]))optional.push(['Review missing recorded skill coverage','Not every role is needed on the protagonist; party skills also help.','Personas']);
- if(open.length)optional.push([open.length+' potentially available quest(s)','Based on date and tracked prerequisites, not live NPC availability.','Quests']);
- if(weatherFor(state.date)[0]==='Rain')optional.push(['Rainy-day options','Check Aiya, studying or the shrine when available.','Locations']);
- optional.push(['Save before risky encounters','Especially before bosses or long dungeon sessions.','My save']);
+ if(potential)optional.push([potential+' potential quest opportunities','Names and details stay hidden until you accept a request and confirm any associated encounter.','Quests']);
+ if(weatherFor(state.date)[0]==='Rain')optional.push(['Rainy-day options','Check shopping or studying when available.','Locations']);
+ optional.push(['Save before risky encounters','Especially before encounters you have reached and confirmed.','My save']);
  return {urgent,recommended,optional};
 }
+
 function strategistBriefCard(){
  const b=strategistBrief();
  const groups=[['Important','important',b.urgent],['Recommended','recommended',b.recommended],['Optional','optional',b.optional]];
@@ -54,7 +59,7 @@ function strategistCoverageCard(){
 const prepTasks=[['hp','Restore party HP and SP'],['supplies','Review recovery items and Goho-M'],['register','Register valuable Personas'],['coverage','Check elemental and support coverage'],['materials','Review accepted material quests'],['save','Save before risky encounters'],['return','Review quest materials before leaving']];
 function strategistPrep(){
  const prep=state.prep?.[state.date]||{},done=prepTasks.filter(([k])=>prep[k]).length;
- const mat=strategistOpenQuests().filter(q=>questStatus(q[0])==='Accepted'&&(/dungeon|castle|bathhouse|retain|fitting board|suspicious pole/i.test(q[4])));
+ const mat=strategistOpenQuests().filter(q=>questStatus(q[0])==='Accepted'&&questIdentityVisible(q)&&(/dungeon|castle|bathhouse|retain|fitting board|suspicious pole/i.test(q[4])));
  const supplies=['Goho-M','Revival Bead','SP items','HP items'].map(k=>[k,state.inventory?.[k]]);
  return heading('TV World','Dungeon preparation','Your tracked save · confirm actual supplies and dungeon access in-game.')+'<div class="grid">'+readiness()+card('Preparation checklist','<div class="big">'+done+'/'+prepTasks.length+'</div><progress value="'+done+'" max="'+prepTasks.length+'" style="width:100%"></progress>'+prepTasks.map(([k,n])=>'<label class="check"><input type="checkbox" data-field="prep.'+state.date+'.'+k+'" '+(prep[k]?'checked':'')+'>'+esc(n)+'</label>').join('')+'<p class="small">Checklist resets naturally on a new in-game date; stored separately from your plan.</p>')+card('Quest material radar',mat.length?mat.map(q=>'<div class="brief-item"><div><b>Q'+q[0]+' · '+esc(q[1])+'</b><p class="small">'+esc(q[4])+'</p></div></div>').join('')+'<button data-go="Quests">Quest journal →</button>':'<p>No accepted material quests match the current index. Check the journal before entering.</p><button data-go="Quests">Quest journal →</button>')+card('Supplies',supplies.map(([k,v])=>'<div class="row"><span>'+esc(k)+'</span><b>'+esc(v??'Unknown')+'</b></div>').join('')+'<button data-go="Inventory">Update inventory →</button>')+strategistCoverageCard()+card('Battle lookup','<p>Search by enemy or weakness. The first three dungeons have indexed enemies; later ones remain pending.</p><button data-go="Combat">Enemy database →</button><button data-go="Bosses">Boss guides →</button>')+'</div>';
 }
