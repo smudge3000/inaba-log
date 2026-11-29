@@ -90,7 +90,6 @@ Never claim a test, browser check, deployment, or merge succeeded unless the rel
 
 - The detailed day/night daybook covers May 23–July 31, 2011: nine May records, 30 June records, and 31 July records. August + September is the next planned pair, but must not start until June/July accuracy is accepted by the user.
 
-- The detailed day/night daybook covers May 23–July 31, 2011: nine May records, 30 June records, and 31 July records. August + September is the next planned pair, but must not start until June/July accuracy is accepted by the user.
 - The user has authorized planning and indexing both daytime and nighttime activities, important interactions, and relevant conditions for this range.
 - Keep the distinction between general game availability and eligibility in the user's personal save.
 - Do not assume the user's exact inventory, roster, jobs, Social Link ranks, attributes, dungeon conditions, or optional event history.
