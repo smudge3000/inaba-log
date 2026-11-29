@@ -348,7 +348,7 @@ function questPage(){
  const completed=quests.filter(q=>questComplete(q[0])).length,tabs=['Open','Accepted','Collected','Completed','Locked','Expired'];
  const candidates=quests.filter(q=>{const st=questStatus(q[0]);if(questTab==='Locked')return !!questLock(q)&&!questExpired(q);if(questTab==='Expired')return questExpired(q);if(questTab==='Completed')return st==='Completed';if(!questVisible(q)||questExpired(q)||st==='Completed')return false;return questTab==='Open'||st===questTab});
  const genericFuture=q=>!after(q[2])&&questStatus(q[0])==='Not started';
- const rows=candidates.filter(q=>genericFuture(q)||questIdentityVisible(q)),hiddenCount=candidates.length-rows.length;
+ let rows=candidates.filter(q=>genericFuture(q)||questIdentityVisible(q));const hiddenCount=candidates.length-rows.length;
  const query=questQuery.trim().toLowerCase();
  if(query)rows=rows.filter(x=>('q'+x[0]+' '+[x[1],x[3],x[4],x[5]].map(v=>safeIdentityText(v,'')).join(' ')).toLowerCase().includes(query));
  const cards=rows.map(q=>{
