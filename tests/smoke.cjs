@@ -220,9 +220,9 @@ check('July 26 date-specific Sun opportunity is not prematurely blocked by summe
 const deathLink=a.linkDirectory.find(x=>x[0]==='Death');
 a.setPath('links.Death',1);
 check('Death weekly estimate includes the July 18 public holiday',a.linkStatus(deathLink,'2011-07-18')==='Possible today');
-const strengthLink=a.linkDirectory.find(x=>x[0]==='Strength');
-a.setPath('links.Strength',1);
-check('conditional July slot is not labelled guaranteed available',a.linkStatus(strengthLink,'2011-07-02')==='Conditional: dungeon-clear state');
+const devilLink=a.linkDirectory.find(x=>x[0]==='Devil');
+a.setPath('links.Devil',1);
+check('conditional July slot is not labelled guaranteed available',a.linkStatus(devilLink,'2011-07-29')==='Conditional: dungeon-clear state');
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
