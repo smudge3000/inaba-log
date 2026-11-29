@@ -325,10 +325,10 @@ const personaIndexData = [
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "starting_persona",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": "Not applicable: starting Persona. No dungeon pool is expected; normal fusion is also available as an additional method."
@@ -691,10 +691,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -1045,10 +1045,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -1426,10 +1426,10 @@ const personaIndexData = [
       "status": "source_disagreement",
       "notes": "Megami Tensei Wiki's P4G aggregate and individual gameplay page list Steamy Bathhouse and Marukyu Striptease; GameFAQs and GameRiv list Marukyu Striptease only. Keep the additional Steamy Bathhouse claim as an unresolved location disagreement."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -1780,10 +1780,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -2207,10 +2207,10 @@ const personaIndexData = [
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "special_spread_unlock_is_recorded_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "source_reviewed",
     "unlockConditionsNote": "Requires Star Spread. The advanced fusion menu and this specific recipe become available on separate dates; check the Velvet Room in-game.",
     "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
@@ -2536,10 +2536,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -2884,10 +2884,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -3242,10 +3242,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -3600,10 +3600,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -3942,10 +3942,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -4308,10 +4308,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -4653,10 +4653,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -5012,10 +5012,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -5370,10 +5370,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -5735,10 +5735,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -6078,10 +6078,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -6425,10 +6425,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -6785,10 +6785,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -7129,10 +7129,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -7473,10 +7473,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -7827,10 +7827,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -8197,10 +8197,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -8557,10 +8557,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -8929,10 +8929,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -9287,10 +9287,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -9654,10 +9654,10 @@ const personaIndexData = [
       "status": "source_disagreement",
       "notes": "Megami Tensei Wiki's P4G aggregate lists Steamy Bathhouse and Marukyu Striptease; GameFAQs and GameRiv list Marukyu Striptease only. Keep the additional Steamy Bathhouse claim as an unresolved location disagreement."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -10014,10 +10014,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -10370,10 +10370,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -10741,10 +10741,10 @@ const personaIndexData = [
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
@@ -11099,10 +11099,10 @@ const personaIndexData = [
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
@@ -11437,10 +11437,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -11793,10 +11793,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -12143,10 +12143,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -12483,10 +12483,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -12821,10 +12821,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -13163,10 +13163,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -13520,10 +13520,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -13875,10 +13875,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -14246,10 +14246,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -14603,10 +14603,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -14958,10 +14958,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -15306,10 +15306,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -15657,10 +15657,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -16028,10 +16028,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -16370,10 +16370,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -16725,10 +16725,10 @@ const personaIndexData = [
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
@@ -17067,10 +17067,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -17415,10 +17415,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -17761,10 +17761,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -18115,10 +18115,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -18475,10 +18475,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -18831,10 +18831,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -19181,10 +19181,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -19542,10 +19542,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -19898,10 +19898,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -20250,10 +20250,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -20617,10 +20617,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -20992,10 +20992,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -21346,10 +21346,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -21705,10 +21705,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -22034,10 +22034,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -22380,10 +22380,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -22738,10 +22738,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -23095,10 +23095,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -23448,10 +23448,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -23804,10 +23804,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -24146,10 +24146,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -24493,10 +24493,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -24860,10 +24860,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -25219,10 +25219,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -25578,10 +25578,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -25949,10 +25949,10 @@ const personaIndexData = [
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
@@ -26324,10 +26324,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -26741,10 +26741,10 @@ const personaIndexData = [
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "special_spread_unlock_is_recorded_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "source_reviewed",
     "unlockConditionsNote": "Requires Cross Spread. The advanced fusion menu and this specific recipe become available on separate dates; check the Velvet Room in-game.",
     "shuffleTimeNote": "Not applicable: fixed special-fusion result. The consulted P4G Persona list and individual profile do not list a Shuffle Time pool."
@@ -27109,10 +27109,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -27480,10 +27480,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -27838,10 +27838,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -28198,10 +28198,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -28569,10 +28569,10 @@ const personaIndexData = [
       "status": "source_disagreement",
       "notes": "GameFAQs P4G dungeon-pool tables list candidate pools in Steamy Bathhouse and Marukyu Striptease, while the Megami Tensei Wiki P4G aggregate classifies this profile as Fusion-only. The Persona Wiki profile provides profile and fusion information but no Shuffle Time location; GameRiv has no matching acquisition row. Retain both claims and do not treat the candidate pools as settled."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -28927,10 +28927,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -29304,10 +29304,10 @@ const personaIndexData = [
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": null
@@ -29682,10 +29682,10 @@ const personaIndexData = [
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
@@ -30064,10 +30064,10 @@ const personaIndexData = [
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
@@ -30423,10 +30423,10 @@ const personaIndexData = [
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
@@ -30790,10 +30790,10 @@ const personaIndexData = [
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
@@ -31153,10 +31153,10 @@ const personaIndexData = [
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
@@ -31508,10 +31508,10 @@ const personaIndexData = [
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
@@ -31866,10 +31866,10 @@ const personaIndexData = [
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
@@ -32236,10 +32236,10 @@ const personaIndexData = [
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
     },
-    "socialLinkRequirementStatus": "not_required",
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
     "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
-    "storyPrerequisitesStatus": "none_identified",
-    "storyPrerequisitesNote": "No individual story prerequisite was identified for this result. Dungeon access and story progression affect route availability, but are separate from the fusion result itself.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
     "unlockConditionsStatus": "none_identified",
     "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
     "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
