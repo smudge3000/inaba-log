@@ -11,7 +11,7 @@ Inaba Log combines a date-based daybook, daily planning, quests, classroom and e
 - Open the [GitHub Pages site](https://smudge3000.github.io/p0gger0n1/).
 - Set your current in-game date to match your save.
 - Browse the Calendar without changing your saved date; use the explicit date action when you want to update it.
-- Future details more than seven in-game days ahead are hidden by default. The Calendar includes an explicit reveal control for users who choose to see them.
+- Future details more than seven in-game days ahead are hidden by default. The Calendar includes an explicit reveal control for users who choose to see them; confirming an identity does not bypass this separate future-detail boundary.
 - Treat Social Link schedules as candidates, not guarantees. Rank, weather, jobs, invitations, story progression, and dungeon completion can change availability.
 - Detailed daybook coverage currently spans May 23–July 31, 2011. June and July include separately indexed optional evening hangout and invitation records; these are route examples, not guaranteed appearances. Selected-date timeline notes use generic event-category wording and Arcana labels.
 - Your journal, plans, roster, and progress are stored locally in your browser. Export a JSON backup before changing devices or clearing browser data.
@@ -20,7 +20,7 @@ Inaba Log combines a date-based daybook, daily planning, quests, classroom and e
 
 This is an unofficial fan project. Game facts are independently summarized and cross-referenced in SOURCES.md. Coverage counts describe indexed records, not full accuracy or in-game verification. Unknown and conditional details are labelled rather than guessed.
 
-The app applies a conservative spoiler boundary. Future character and story details should remain hidden until the date is within the safe window or the player explicitly reveals future details. Do not assume a player's progress from the calendar date alone.
+The app masks unconfirmed character and story-related identities across rendered pages. An identity is shown only after an explicit encounter confirmation, a manually tracked Social Link rank, a roster entry, or a Seen flag. Boss and later-area guidance has separate reached-area gates. The seven-day future-detail boundary remains independent and cannot be bypassed by confirming an identity. Never infer that a player has met someone from the calendar date alone. This is a display safeguard, not encryption: the public repository's source files and client-side data can still be inspected by someone deliberately examining the code.
 
 ## Development
 
