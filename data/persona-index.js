@@ -535,6 +535,20 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "specialIngredients": [
+      "jack-frost",
+      "pyro-jack",
+      "king-frost",
+      "pixie",
+      "ghoul"
+    ],
+    "specialRecipeProvenance": {
+      "sources": [
+        "arcanafuse-persona-profile",
+        "megaten-fusion-tool-golden-special-recipes"
+      ],
+      "verification": "single_source_shared_upstream_not_independent"
     }
   },
   {
@@ -6641,6 +6655,19 @@ const personaIndexData = [
         "sources": [],
         "verification": "not_researched"
       }
+    },
+    "specialIngredients": [
+      "ara-mitama",
+      "nigi-mitama",
+      "kusi-mitama",
+      "saki-mitama"
+    ],
+    "specialRecipeProvenance": {
+      "sources": [
+        "arcanafuse-persona-profile",
+        "megaten-fusion-tool-golden-special-recipes"
+      ],
+      "verification": "single_source_shared_upstream_not_independent"
     }
   },
   {
