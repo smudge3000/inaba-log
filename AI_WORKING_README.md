@@ -1123,3 +1123,20 @@ Skill-card source audit: the Megami Tensei Wiki card catalogue, GameFAQs TenSqua
 Worked inheritance research: RPG Site and Zoel's GameFAQs guide cover the Empress requests; TenSquare3's chronological guide adds source-specific progression chains. Early normal recipes and their target skill-category eligibility have been checked against the current candidate data. The in-range Cross/Star ingredient sets match existing special recipe records. Higher-level requests still need additional validation. Triangle Spread alternatives are excluded. Store source-backed worked routes, not universal guarantees.
 
 Preserve all existing spoiler rules: all 205 Persona names searchable; 90 full profiles and 115 summary-only; ten user-known Social Link names are name-only entries; detailed information remains behind explicit encounter confirmation; name visibility never confirms an encounter; the seven-day future-detail boundary remains separate. The latest confirmed in-game date is May 23, 2011. Preserve `inaba-log-v01`, save schema, stable IDs and JSON backup compatibility. Do not merge or deploy without explicit user authorization. GitHub Pages only; never use Netlify. Work on the existing feature branch, use GitHub Actions, review complete diffs, and follow the streaming-safe stage/checkpoint protocol.
+
+
+## 2026-11-29 — Daily Plan redesign (candidate v0.8.1)
+
+The dashboard Plan tab is reorganized into a date-first daily companion using the existing May–November daybook and schedule data. It now presents weekday, weather by indexed time of day, afternoon/evening availability, separate editable plan slots, date-specific events, candidate activities, optional invitations, study opportunities, school/cooking answers, dated books, accepted quest deadlines, missables, fusion forecasts, planning notes and source-confidence details where those records exist.
+
+The redesign distinguishes general guide candidates from the user's personal eligibility and from their own saved task/checklist state. Candidate rows pass through the existing encounter-identity visibility filter; the date itself never confirms an encounter. Character-specific event notes, invitations, locations, quest details and source notes remain filtered. The seven-day future-detail boundary remains unchanged. Missing data is labelled as not indexed rather than interpreted as no activity.
+
+The two existing afternoon/evening plan fields continue to use the same `state.slots[date]` structure. No local-storage key, save schema, stable ID, JSON backup format, roster, inventory or personal progress field is changed. The app label/cache candidate is v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`; main remains v0.7.9 and the candidate is not live. The UI uses existing daybook data; this change does not claim new calendar research or December–January coverage.
+
+### Current candidate checkpoint after Daily Plan redesign
+
+- App candidate label/cache: v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`.
+- Plan now uses existing daybook data to show date overview, indexed weather, free-time status, daytime/nighttime candidates, personal task fields, daily events, optional activities, answers, books, accepted quest deadlines, missables, fusion forecast, planning notes and provenance.
+- Existing `state.slots[date].Afternoon/Evening` fields remain unchanged. No save migration or new personal-progress field.
+- This is a UI consolidation over existing May–November data, not a new calendar-research milestone. December–January remains unauthorized. Missing daily records remain explicitly unindexed.
+- Verify the current commit, PR #33 HEAD and its Actions run before any further research. Keep PR #33 open and unmerged; no deployment without explicit authorization.

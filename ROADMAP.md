@@ -631,3 +631,18 @@ Implementation notes and limits:
 - The feature does not create the fishing/bug-catching tracker or begin Persona research. The next major research milestone remains the complete P4G Persona base-level 1–40 roster/profile/fusion set; fishing/bug-catching remains blocked until that milestone is complete.
 - No local-storage key, save schema, stable ID, JSON backup/restore behavior, personal progress, or new top-level save field changes.
 - Main remains v0.7.7; v0.7.8 exists only on the open feature branch. No Pages deployment or real-browser visual inspection is claimed.
+
+
+## 2026-11-29 — Daily Plan redesign (candidate v0.8.1)
+
+The dashboard Plan tab is reorganized into a date-first daily companion using the existing May–November daybook and schedule data. It now presents weekday, weather by indexed time of day, afternoon/evening availability, separate editable plan slots, date-specific events, candidate activities, optional invitations, study opportunities, school/cooking answers, dated books, accepted quest deadlines, missables, fusion forecasts, planning notes and source-confidence details where those records exist.
+
+The redesign distinguishes general guide candidates from the user's personal eligibility and from their own saved task/checklist state. Candidate rows pass through the existing encounter-identity visibility filter; the date itself never confirms an encounter. Character-specific event notes, invitations, locations, quest details and source notes remain filtered. The seven-day future-detail boundary remains unchanged. Missing data is labelled as not indexed rather than interpreted as no activity.
+
+The two existing afternoon/evening plan fields continue to use the same `state.slots[date]` structure. No local-storage key, save schema, stable ID, JSON backup format, roster, inventory or personal progress field is changed. The app label/cache candidate is v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`; main remains v0.7.9 and the candidate is not live. The UI uses existing daybook data; this change does not claim new calendar research or December–January coverage.
+
+- [x] Replace the sparse two-input Plan view with a date-first overview, weather/time-slot summary, separate candidate-aware afternoon/evening editors and grouped daily detail sections.
+- [x] Reuse existing May–November daybook, answer, book, quest, milestone and source-confidence records; mark missing data explicitly.
+- [x] Preserve encounter confirmation, the seven-day future-detail boundary, existing saved plan fields and save/backup compatibility.
+- [x] Add regression coverage for May, June and August daily-plan rendering and preservation of existing plan state.
+- [ ] Verify the new candidate checkpoint in GitHub Actions and review the full diff before the next stage.

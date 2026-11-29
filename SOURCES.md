@@ -537,3 +537,19 @@ The 1–40 acquisition matrix keeps source claims separate rather than treating 
 ### Confidence and limitations
 
 These sources agree on the general distinction between free checks and time-consuming activities, but they do not provide one complete, date-aware inventory of every store, vending machine, garden vendor, weather exception, or optional errand for every save. The Quick Reference therefore provides a concise starting point and links to the existing detailed trackers. Unknown stock and save-dependent access remain explicitly conditional. This source review does not begin the deferred fishing/bug-catching tracker. The separate Persona 1–40 acquisition/prerequisite audit is documented in the current Persona research section at the top of this file.
+
+
+## 2026-11-29 — Daily Plan redesign (candidate v0.8.1)
+
+The dashboard Plan tab is reorganized into a date-first daily companion using the existing May–November daybook and schedule data. It now presents weekday, weather by indexed time of day, afternoon/evening availability, separate editable plan slots, date-specific events, candidate activities, optional invitations, study opportunities, school/cooking answers, dated books, accepted quest deadlines, missables, fusion forecasts, planning notes and source-confidence details where those records exist.
+
+The redesign distinguishes general guide candidates from the user's personal eligibility and from their own saved task/checklist state. Candidate rows pass through the existing encounter-identity visibility filter; the date itself never confirms an encounter. Character-specific event notes, invitations, locations, quest details and source notes remain filtered. The seven-day future-detail boundary remains unchanged. Missing data is labelled as not indexed rather than interpreted as no activity.
+
+The two existing afternoon/evening plan fields continue to use the same `state.slots[date]` structure. No local-storage key, save schema, stable ID, JSON backup format, roster, inventory or personal progress field is changed. The app label/cache candidate is v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`; main remains v0.7.9 and the candidate is not live. The UI uses existing daybook data; this change does not claim new calendar research or December–January coverage.
+
+### Data sources reused by the Plan view
+
+- May 23–31 uses the existing Golden calendar, Zoel/GameFAQs, Samurai Gamers, TenSquare3 and key-date comparison records documented in the May calendar source-audit sections above.
+- June and July reuse the Golden calendar, Samurai Gamers, TenSquare3, Neoseeker daily meeting lists and Zoel/GameFAQs chronological notes documented in their month sections.
+- August–November reuse Neoseeker route-specific daily candidates, Zoel chronological notes and the Golden calendar's separate weather/fixed-event matrix. Candidate lists remain source-attributed and are not guaranteed appearances.
+- Date-specific school/cooking answers reuse the existing answer catalogue; books and quest deadlines reuse the existing daily-life records and personal quest statuses. The Plan redesign does not create a second copy of those datasets or claim additional source verification.
