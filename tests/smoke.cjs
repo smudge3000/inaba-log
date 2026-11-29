@@ -175,8 +175,9 @@ check('Out-of-range fusion ingredients are summary-only, not full profiles',Obje
 check('All 90 Persona records have acquisition methods and protagonist fusion gates',b.personaIndexData.every(p=>p.acquisitionMethods?.length&&p.protagonistLevelGate===p.level));
 check('Persona acquisition categories match the Golden roster',b.personaIndexData.filter(p=>p.acquisitionMethods.includes('shuffle_time')).length===75&&b.personaIndexData.filter(p=>p.acquisitionMethods.includes('normal_fusion')).length===88&&b.personaIndexData.filter(p=>p.acquisitionMethods.includes('fixed_special_fusion')).length===2&&b.personaIndexData.filter(p=>p.acquisitionMethods.includes('starting_persona')).length===1);
 check('Persona acquisition and prerequisite states are explicit for all 90 profiles',b.personaIndexData.every(p=>p.shuffleTimeStatus&&p.socialLinkRequirementStatus==='not_required'&&p.storyPrerequisitesStatus==='none_identified'&&p.unlockConditionsStatus));
-check('Shuffle Time audit preserves 75 listed, 13 disputed and two not-applicable no-pool states',b.personaIndexData.filter(p=>p.shuffleTimeStatus==='listed_in_gamefaqs_dungeon_pool').length===75&&b.personaIndexData.filter(p=>p.shuffleTimeStatus==='source_disagreement').length===13&&b.personaIndexData.filter(p=>p.shuffleTimeStatus==='not_applicable_starting_persona').length===1&&b.personaIndexData.filter(p=>p.shuffleTimeStatus==='not_applicable_special_fusion').length===1);
+check('Shuffle Time audit preserves 75 source-listed candidates, 14 disputed route states and two not-applicable no-pool states',b.personaIndexData.filter(p=>(p.shuffleTimeDungeons||[]).length>0).length===75&&b.personaIndexData.filter(p=>p.shuffleTimeStatus==='listed_in_gamefaqs_dungeon_pool').length===74&&b.personaIndexData.filter(p=>p.shuffleTimeStatus==='source_disagreement').length===14&&b.personaIndexData.filter(p=>p.shuffleTimeStatus==='not_applicable_starting_persona').length===1&&b.personaIndexData.filter(p=>p.shuffleTimeStatus==='not_applicable_special_fusion').length===1);
 check('All 13 disputed Shuffle Time routes retain field-level conflict records',b.personaIndexData.filter(p=>(p.sourceConflicts||[]).some(x=>x.field==='shuffleTimeDungeons'&&x.status==='source_disagreement')).length===13);
+check('Three profile-level Shuffle Time location disagreements remain explicit',b.personaIndexData.filter(p=>(p.disagreements||[]).some(x=>x.field==='shuffleTimeLocations'&&x.status==='source_disagreement')).length===3);
 check('Special fusion timing separates general menu and specific recipe milestones',b.personaSpecialFusionRecipes.length===2&&b.personaSpecialFusionRecipes.every(r=>r.unlockCondition?.menuUnlockDate==='2011-07-10'&&r.unlockCondition?.recipeAvailabilityDate==='2011-07-20'&&r.unlockCondition?.timingStatus==='separate_milestones')&&b.personaIndexData.filter(p=>p.unlockConditionsStatus==='source_reviewed').length===2);
 check('No false special-fusion unlock-date conflict remains',b.personaIndexData.every(p=>!(p.sourceConflicts||[]).some(x=>x.field==='unlockConditions.date')));
 check('Inheritance type cross-checks do not erase nine provisional and four disputed category sets',b.personaIndexData.filter(p=>p.inheritanceStatus==='provisional_single_source').length===9&&b.personaIndexData.filter(p=>p.inheritanceStatus==='source_disagreement').length===4&&b.personaIndexData.filter(p=>p.inheritanceStatus==='provisional_single_source'||p.inheritanceStatus==='source_disagreement').every(p=>p.provenance.inheritance.sourceIds.includes('persona-fusion-simulator-p4g')));
@@ -495,6 +496,14 @@ for(const tabName of ['Index','Build','Fusion','Levels']){
  const leaks=spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>!spoilerAuditApp.identityIsConfirmed(entry)&&hasIdentity(surface,entry.name));
  check('Persona '+tabName+' panel masks all unconfirmed identities',leaks.length===0);
 }
+const disputedPoolProfile=spoilerAuditApp.personaIndexData.find(p=>p.shuffleTimeStatus==='source_disagreement'&&(p.shuffleTimeDungeons||[]).length>0);
+if(disputedPoolProfile){
+ spoilerAuditApp.confirmIdentityByName(disputedPoolProfile.name);
+ spoilerAuditApp.go('Personas');tab('Index','personaTab');
+ handlers.click({target:{closest(){return {dataset:{act:'personaIndexSelect',id:disputedPoolProfile.id}}}}});
+ check('Confirmed Persona profile labels disputed Shuffle Time pools as candidates',output().includes('Disputed candidate pools:')&&output().includes('Source-listed / disputed Shuffle Time pools'));
+}else check('Disputed Shuffle Time candidate fixture exists',false);
+
 
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
