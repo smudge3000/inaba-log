@@ -208,6 +208,7 @@ Planning note: current app data is a small curated starter set (9 Persona index 
 - [ ] Add complete lower-level fusion-ingredient records and the canonical 205-Persona index
 - [ ] Transcribe/cross-check natural skill progression and inheritance for the level 22–30 slice
 - [ ] Add complete normal and fixed-special recipes, fusion validation and detailed availability gates
-- [ ] Run smoke tests and real desktop/iPhone/offline checks
+- [x] Run mocked-browser regression suite (152/152 checks passed)
+- [ ] Real desktop/iPhone/offline checks
 
 Implementation note: this is a functioning first searchable slice, not a claim of complete compendium coverage. Unknown skill and recipe fields remain unfilled rather than guessed. The full mocked-browser regression suite now passes 152/152 checks, including the new Persona index count, default spoiler gate, reveal state and profile rendering. The suite also exposed and fixed a future-answer preview leak. Real-device checks have not yet been run.
