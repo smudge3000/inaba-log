@@ -32,7 +32,7 @@ The app masks unconfirmed character and story-related identities across rendered
 
 ## Persona research progress (2026-11-29)
 
-The Persona index now includes all **90 Golden Personas with canonical base levels 1–40 inclusive**. Each record has its Arcana, base level, five base stats, seven affinities, natural skill names and learn levels, inheritance type, and field-level provenance. The index displays the natural skill progression and keeps future records behind the existing reveal and identity-confirmation safeguards. This is a first structured research pass, **not completion of the 1–40 milestone**: skill mechanics, detailed inheritance restrictions, acquisition and story gates, full source cross-checking, and every valid normal/special fusion recipe for in-range results still need verification. Fishing and bug-catching remain blocked until the full milestone is complete.
+The Persona index now includes all **90 Golden Personas with canonical base levels 1–40 inclusive**. Each record has its Arcana, base level, five base stats, seven affinities, natural skill names and learn levels, 183 distinct skill definitions covering costs, effects and targets, source inheritance matrix weights, and field-level provenance. The index displays the natural skill progression and keeps future records behind the existing reveal and identity-confirmation safeguards. This is a first structured research pass, **not completion of the 1–40 milestone**: skill mechanics, detailed inheritance restrictions, acquisition and story gates, full source cross-checking, and every valid normal/special fusion recipe for in-range results still need verification. Fishing and bug-catching remain blocked until the full milestone is complete.
 
 ## Current research priorities
 
