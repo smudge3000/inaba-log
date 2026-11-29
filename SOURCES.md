@@ -413,3 +413,26 @@ The daybook stores the Golden calendar's three-period weather as supporting evid
 - Candidate sets remain Arcana-only in the new month data and are not guaranteed.
 - The user must not be asked to inspect the datebook for accuracy because doing so risks spoilers.
 - After every pair, re-audit every indexed month from May 23 through the end of the new pair, correcting older entries where the evidence supports a real correction.
+
+
+## 2026-11-29 — Daily-life Quick Reference source review
+
+### Activity and time-slot distinctions
+
+- [ArcanaFuse — Persona 4 Golden Beginner's Guide](https://arcanafuse.com/p4-golden/guides/beginners-guide/) (updated 2026-08-09; accessed 2026-11-29): used for the general two-free-time-period model, the distinction between no-slot checks and activities that consume a period, and the explicit examples of bug catching and planting/harvesting as no-slot actions. It also describes the home television as the multi-day weather forecast source. The guide is P4G-specific; its strategy recommendations are not treated as factual availability rules.
+- [GameFAQs — Persona 4 Golden Activities guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/activities), Hurricanehaon (version 1.00, updated 2024-09-02; accessed 2026-11-29): used for the activity categories and conditions covering bug catching, gardening, cooking, TV shopping, vending machines, the capsule machine, fishing and other optional systems. Its gardening section distinguishes planting/harvesting from garden maintenance, which consumes time. Its activity guide also notes weather and unlock conditions; these are summarized conservatively rather than copied as a full tracker.
+- [Neoseeker — Persona 4 Golden Walkthrough & Guide](https://www.neoseeker.com/p4golden/faqs/264246-persona-4-golden-a.html), KADFC (accessed 2026-11-29): cross-check for common daily routines such as shrine bug activity and purchasing seeds. The guide describes these as actions that do not spend a time period, while noting that gardening supplies and activity availability change as the game progresses. This is a route guide, not a complete universal inventory list.
+- [GameFAQs — Persona 4 Golden day-by-day walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/walkthrough) (accessed 2026-11-29): cross-check for the weekly TV-shopping broadcast, shopping errands, weather-sensitive activity notes and the distinction between free exploration checks and afternoon/evening activities. The guide contains character and story spoilers; only neutral activity categories are summarized in the app.
+
+### Quick Reference implementation scope
+
+- The Quick Reference reuses the existing in-app weather lookup, time-slot status, date-specific cooking answers, book catalog/radar, deadline data, and location directory. It does not introduce a second copy of those records.
+- No-slot examples are limited to checking the forecast/TV-shopping program, buying/checking supplies, the shrine bug activity when available, planting/harvesting after garden access, and classroom answers during the school-day schedule. The page labels the shrine activity as weather/unlock-dependent and does not imply that the same bug-catching method is available throughout the year.
+- Time-consuming examples include social activities, study/reading, jobs, cooking, fishing, the rainy-day diner challenge, and garden maintenance. Planting/harvesting are kept distinct from maintenance so the whole gardening system is not incorrectly described as free.
+- Weather guidance is advisory. Rain can restrict outdoor activities but is not presented as a universal ban; the rainy-day diner challenge uses a time slot, and the shrine bug exchange is not available in rain according to the activity walkthrough. Date-specific candidate and slot records remain the source of truth for a selected date.
+- The Quick Reference links to existing Books & jobs, Inventory, Quests, Locations, Answers, Calendar and Missables screens. It does not claim complete shop stock, every TV-shopping offer, vending-machine restock, every item price, or a full gardening/fishing/bug database.
+- No character identities, future story events, or unconfirmed encounter details are added. The existing rendered-output guard and seven-day future-detail boundary remain responsible for the final UI display.
+
+### Confidence and limitations
+
+These sources agree on the general distinction between free checks and time-consuming activities, but they do not provide one complete, date-aware inventory of every store, vending machine, garden vendor, weather exception, or optional errand for every save. The Quick Reference therefore provides a concise starting point and links to the existing detailed trackers. Unknown stock and save-dependent access remain explicitly conditional. This source review does not begin the deferred fishing/bug-catching tracker or the Persona 1–40 research milestone.
