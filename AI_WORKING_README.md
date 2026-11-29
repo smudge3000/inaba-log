@@ -315,14 +315,14 @@ Counts are inventory indicators only. They do not establish correctness, complet
 
 Verified repository baseline after PR #21 and PR #22:
 - Default branch and production branch: `main`.
-- Latest merged main SHA: `de8f753408c65ac8b6adc24f382502c2e658c5ae` (PR #22 squash merge). Recheck the live ref before any edit.
+- PR #22 squash merge commit: `de8f753408c65ac8b6adc24f382502c2e658c5ae`. Post-merge documentation synchronization was committed in `1750f95dc613da82607840cf01d56b05fff50cca` (AI handoff) and `de75a441a1bb77624e83f9df8eaf0bd41f617582` (roadmap). Always query the live `main` ref before further edits.
 - App release label: **v0.7.3**.
 - App service-worker cache key: `inaba-web-v073-july-study-invitation-qa-1`.
 - PR #21, **Add June/July day-night indexes and project-wide spoiler protection**, was squash-merged on 2026-11-29 as `49c92b13fd80a870c1b799816ec5ad5ff40e943a`.
 - PR #22, **Complete June/July source QA and activity reconciliation**, was squash-merged on 2026-11-29 as `de8f753408c65ac8b6adc24f382502c2e658c5ae`. PR head: `b32c69e287ecb7c38d4a0f86f48dde3d811e2431`; 24 commits, 8 files, +229 / -54.
 - PR #22 changed README.md, AI_WORKING_README.md, ROADMAP.md, SOURCES.md, tests/smoke.cjs, data/july-calendar.js, index.html, and sw.js.
 - PR #22 native Node v22.23.5 smoke suite: **276/276 passed** on PR head in run **46231138497**, job **141246968283**. Main-branch post-merge smoke suite: **276/276 passed** in run **46231518468**, job **141248159896**.
-- GitHub Pages deployment for the merge commit is run **46231518478**. At the time of this handoff synchronization, build succeeded and deployment was still running; recheck the live run before claiming deployment completion.
+- GitHub Pages deployment for the merge commit **succeeded** in run **46231518478**: build job **141248162948**, report-build-status job **141248196673**, and deploy job **141248196798** all completed successfully.
 - No Netlify preview was opened or used. GitHub Pages is the only production host; the pre-existing Netlify GitHub App may continue posting automated statuses.
 - Source review is substantially reconciled, but not in-game confirmation. July 12 evening weather, July 15 invitation eligibility, remaining save-dependent prerequisites, and real-device/offline checks remain outstanding.
 - The live site has not been visually inspected in a real browser/device in this session.
@@ -523,7 +523,7 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 - App version remains v0.7.3; cache key is `inaba-web-v073-july-study-invitation-qa-1`. No app logic, local-storage key, save schema, JSON backup format, or user progress changed.
 - PR #22 native smoke: run 46231138497, job 141246968283, Node v22.23.5, 276/276 passed.
 - Post-merge main smoke: run 46231518468, job 141248159896, Node v22.23.5, 276/276 passed.
-- GitHub Pages deployment run 46231518478 is associated with merge commit `de8f753408c65ac8b6adc24f382502c2e658c5ae`; check its final state before claiming publication is complete.
+- GitHub Pages deployment run 46231518478 for merge commit `de8f753408c65ac8b6adc24f382502c2e658c5ae` completed successfully: build job 141248162948, report-build-status job 141248196673, and deploy job 141248196798 all succeeded.
 - No real-browser visual inspection has been performed. Real iPhone, desktop browser, and offline checks remain outstanding.
 
 ### Research review status
@@ -573,7 +573,7 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 - The user explicitly asked to update the live site. PR #22 was therefore squash-merged into `main` as `de8f753408c65ac8b6adc24f382502c2e658c5ae`. This is permission for this specific PR only, not standing permission to merge future PRs.
 - The merged app is v0.7.3 with service-worker cache key `inaba-web-v073-july-study-invitation-qa-1`.
 - Native main-branch Node v22.23.5 smoke run `46231518468`, job `141248159896`: **276/276 passed**.
-- GitHub Pages run `46231518478` was still in progress when this section was written. Recheck it and update this section if its final status differs.
+- GitHub Pages run `46231518478` completed successfully: build job `141248162948`, report-build-status job `141248196673`, and deploy job `141248196798` all succeeded.
 - No real browser/device visual inspection or offline test has been performed. Do not claim that the page was visually inspected.
 - June/July source reconciliation is complete to the documented source-review level, but in-game verification is still outstanding. Keep July 12 weather and July 15 invitation eligibility unresolved.
 - The next pair is August + September, blocked until the user accepts June/July as accurate.
