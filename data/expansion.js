@@ -75,6 +75,13 @@ function linkStatus(l,d){
  if(!daysList.includes(dow))return 'Outside usual schedule';
  return rank===0?'Check unlock / schedule':'Possible today';
 }
+function directoryAvailabilityStatus(l,d){
+ const status=linkStatus(l,d),record=juneCalendarData?.[d]||julyCalendarData?.[d];
+ if(!record?.availabilitySource)return status;
+ const arc=l[0]+' Arcana',day=(record.dayLinks||[]).some(x=>x[0]===arc),night=(record.nightLinks||[]).some(x=>x[0]===arc);
+ const listed=day&&night?'Daily guide: daytime and nighttime':day?'Daily guide: daytime':night?'Daily guide: nighttime':'Not listed in daily guide';
+ return listed+' · weekly estimate: '+status;
+}
 function dayLinkRows(d){return linkDirectory.filter(l=>d>=l[2]).map(l=>[l,linkStatus(l,d)]).filter(([l,s])=>/Possible today|Check afternoon|Check evening|Check at home|Check daytime|Check unlock \/ schedule/.test(s))}
 function dailyScheduleCard(d){
  const r=scheduleDay(d);if(skippedLateDate(d))return card('Daily availability','<p>No regular playable day indexed between February 14 and March 20.</p>');
@@ -90,8 +97,8 @@ function dailyScheduleCard(d){
 function socialDirectoryPage(){
  const rows=linkDirectory.filter(l=>state.date>=l[2]||Number(state.links?.[l[0]]||0)>0);
  const names=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
- return heading('Daily life','Social links','Track ranks and check usual availability; future characters are hidden.')+dailyScheduleCard(state.date)+card('Link directory',rows.map(l=>{
- const [arc,n,start,time,ds,rain,loc,req]=l;const rank=Number(state.links?.[arc]||0);const status=linkStatus(l,state.date);
+ return heading('Daily life','Social links','The daily card uses date-specific walkthrough candidates; the directory below adds usual weekly estimates and special access.')+dailyScheduleCard(state.date)+card('Link directory',rows.map(l=>{
+ const [arc,n,start,time,ds,rain,loc,req]=l;const rank=Number(state.links?.[arc]||0);const status=directoryAvailabilityStatus(l,state.date);
  const matched=state.roster.filter(p=>{const known=personaData.find(x=>x[0].toLowerCase()===String(p.name).toLowerCase());return known?.[2]===arc||p.arcana===arc});
  return '<section class="answer-entry"><div class="row"><b>'+esc(n)+' · '+esc(arc)+'</b>'+select('links.'+arc,Array.from({length:11},(_,i)=>i),rank)+'</div><p>'+esc(status)+' · '+esc(time)+(ds.length?' · '+esc(ds.map(d=>names[d]).join(', ')):'')+'</p><p class="small">'+esc(loc)+' · '+esc(req)+'</p>'+(['Day','Night','Special','Variable night'].includes(time)?'<p class="small">Matching Arcana: '+esc(matched.length?matched.map(p=>p.name).join(', '):'Not identified in tracked roster (partial Persona index)')+'</p>':'')+rankChoiceCard(arc,rank)+'</section>';
  }).join(''))+card('Rank-up answers','<p>Eight links have next-rank choice cards above (Jester through rank 6). Other links use the external Golden guides for now. External guides can reveal future scenes; stop at your next rank.</p><p><a target="_blank" rel="noopener noreferrer" href="https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses">Rank-up response reference</a></p><p><a target="_blank" rel="noopener noreferrer" href="https://www.rpgsite.net/feature/9830-persona-4-golden-adachi-social-link-choices-unlock-guide">Jester choices and dates</a></p>');
