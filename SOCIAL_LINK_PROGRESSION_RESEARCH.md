@@ -193,10 +193,12 @@ Additional sources:
 - PlayStation Trophies, P4G key dates: https://www.playstationtrophies.org/game/persona-4-golden-ps4/guide/persona-4-golden-key-dates-list
 - Evergamer, Marie guide and source disagreement: https://persona4revival.evergamer.com/marie-social-link
 - ArcanaFuse, Nanako availability and Golden return: https://arcanafuse.com/p4-golden/social-links/nanako-dojima/
+- Quest Compendium, Dojima temporary story lockout and Golden January 24 return: https://questcompendium.com/guides/persona-4-golden/ryotaro-dojima/
 - Evergamer, social-link stat gates: https://persona4revival.evergamer.com/persona-4-social-links
 - Megami Tensei Wiki, social stat ranks: https://megatenwiki.com/wiki/Social_Stats
 - Evergamer, social stats and job gates: https://persona4revival.evergamer.com/social-stats
 - LastWord on Gaming, suggested boss levels: https://lastwordongaming.com/2023/02/15/persona-4-golden-recommended-boss-level-guide/
+- Evergamer, P4G boss level table cross-check: https://persona4revival.evergamer.com/persona-4-bosses
 - GameFAQs, party Social Link abilities: https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/gameplay-mechanics
 
 The implementation is candidate v0.8.4 on PR #33. The three Daily Plan panels are collapsible, source records remain separate from player progress, and no save schema or default state was changed. The October 31 permanent-missable claim was removed from the older datebook reminder list. The app's seven-day future-detail boundary and explicit encounter-confirmation safeguards remain independent.
