@@ -488,7 +488,7 @@ b.setDate('2011-05-24');b.go('Quick Reference');check('Quick Reference surfaces 
 b.setDate('2011-06-25');b.go('Quick Reference');check('Quick Reference adjusts weather advice for rain',output().includes('shrine bug exchange is not available in rain')&&output().includes('rainy-day diner challenge'));
 b.setDate('2011-05-23');b.go('Quick Reference');check('Quick Reference links back to the existing trackers',output().includes('data-go="Calendar"')&&output().includes('data-go="Books')&&output().includes('data-go="Inventory"')&&output().includes('data-go="Missables"'));
 check('Quick Reference page is included in the final rendered-output guard',html.includes("case'Quick Reference':content=quickReferencePage();break"));
-check('Quick Reference app version and offline cache match',html.includes('aria-label="App version 0.8.13">v0.8.13</span>')&&sw.includes('inaba-web-v0814-july-phone-source-note-1'));
+check('Quick Reference app version and offline cache match',html.includes('aria-label="App version 0.8.14">v0.8.14</span>')&&sw.includes('inaba-web-v0814-july-phone-source-note-1'));
 
 // Strict encounter-confirmation regression checks. Run these last so their isolated
 // state changes cannot affect the legacy persistence and calendar assertions above.
