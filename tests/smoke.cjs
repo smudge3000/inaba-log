@@ -645,7 +645,7 @@ a.setDate('2011-12-14');
 check('Marie conservative target stays hidden outside seven-day boundary',!a.socialPlanDeadlineGuide().includes('Dec 22'));
 a.setDate('2011-12-15');
 check('Marie conservative target and Golden route reward appear within seven days',a.socialPlanDeadlineGuide().includes('Dec 22')&&a.socialPlanDeadlineGuide().includes('Kaguya'));
-a.setDate('2011-12-23');check('Marie conservative target passing is not falsely treated as a hard cutoff',a.socialPlanDeadlineDescription(marieDeadline).includes('sources disagree on the final cutoff')&&!a.socialPlanDeadlineDescription(marieDeadline).includes('remaining link progression is locked'));a.setPath('links.Aeon',10);check('Marie target is recognized as met when the saved link is maxed',a.socialPlanDeadlineGuide().includes('conservative target was met'));a.setPath('links.Aeon',4);
+a.setDate('2011-12-23');check('Marie conservative target passing is not falsely treated as a hard cutoff',a.socialPlanDeadlineDescription(marieDeadline).includes('sources disagree on the final cutoff')&&!a.socialPlanDeadlineDescription(marieDeadline).includes('remaining link progression is locked'));a.setPath('links.Aeon',10);check('Marie maxed state avoids a false completion warning after the target date',a.socialPlanDeadlineDescription(marieDeadline).includes('tracked link is already maxed')&&!a.socialPlanDeadlineDescription(marieDeadline).includes('sources disagree on the final cutoff'));a.setPath('links.Aeon',4);
 a.setDate('2011-10-27');
 deadlineHtml=a.socialPlanDeadlineGuide();
 check('Nanako temporary lockout is not described as permanent and January return stays gated',deadlineHtml.includes('Nov 3')&&deadlineHtml.includes('Temporarily unavailable')&&!deadlineHtml.includes('Jan 23'));
