@@ -625,7 +625,7 @@ function personaIndexPage(){
  }):fullProfiles.map(p=>({...p,fullProfile:true}));
  const confirmed=p=>!!p.fullProfile&&identityIsConfirmed({name:p.name,type:'persona'});
  const confirmedProfiles=all.filter(confirmed);
- const normalizeSearch=value=>String(value||'').normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().trim();
+ const normalizeSearch=value=>String(value||'').toLowerCase().trim();
  const editDistance=(a,b)=>{
   if(Math.abs(a.length-b.length)>2)return 99;
   let previous=Array.from({length:b.length+1},(_,i)=>i);
