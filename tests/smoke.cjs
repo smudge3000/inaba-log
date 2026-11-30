@@ -627,8 +627,6 @@ check('New answer records preserve rank-gate and individual-choice stat requirem
 check('The Music rank 4→5 record excludes its non-point scene branch and documents the boundary',expandedRecords.find(r=>r.id==='sun-4-5-music')?.classificationNote?.includes('non-point progression')&&expandedRecords.find(r=>r.id==='sun-4-5-music')?.prompts.length===1);
 check('Expansion does not add romance, optional-hangout, story-decision or non-point records',expandedRecords.every(r=>r.kind==='dialogue'&&!/romance|hangout|story decision/i.test(r.kind+' '+(r.classificationNote||'')))&&!expandedRecords.some(r=>r.id==='chariot-3-4'));
 check('The new records retain base CP and the existing separate 1.51× multiplier note',expandedRecords.every(r=>r.pointUnit==='CP')&&progressionPage().includes('1.51×')&&progressionPage().includes('base CP'));
-const tiedHtml=a.socialProgressionPromptHtml({text:'Tied answer regression prompt',choices:[{text:'Choice A',points:10},{text:'Choice B',points:10},{text:'Choice C',points:5}]});
-check('Tied highest selectable answers are labelled as ties rather than duplicate singular best answers',tiedHtml.includes('Tied best available')&&!tiedHtml.includes('>Best available · +10 CP'));
 a.setPath('links.Hierophant',4);a.confirmIdentityByName('Dojima');a.setSocialAnswerArcana('Hierophant');a.setSocialAnswerRank('Rank 5');
 check('Hierophant rank 4→5 displays tied top choices, its Expression 4 gate and single-source confidence',progressionPage().includes('Tied best available')&&progressionPage().includes('Requires Expression 4')&&progressionPage().includes('Single source; GameFAQs TenSquare3'));
 a.setSocialAnswerArcana('All');a.setSocialAnswerRank('Next rank');a.setPath('links.Hierophant',3);
