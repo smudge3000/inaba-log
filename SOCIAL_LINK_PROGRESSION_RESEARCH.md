@@ -203,7 +203,7 @@ Additional sources:
 - Evergamer, P4G boss level table cross-check: https://persona4revival.evergamer.com/persona-4-bosses
 - GameFAQs, party Social Link abilities: https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/gameplay-mechanics
 
-The implementation is candidate v0.8.4 on PR #33. The three Daily Plan panels are collapsible, source records remain separate from player progress, and no top-level save schema or default state was changed. GitHub Actions run 46337464018 passed 542/542 on exact PR #33 code checkpoint 87c5ef9b92c847884a9520da58efea2e8d5938c2. The PR remains open/unmerged; no merge or deployment is authorized. The October 31 permanent-missable claim was removed from the older datebook reminder list. The app's seven-day future-detail boundary and explicit encounter-confirmation safeguards remain independent.
+The implementation is candidate v0.8.4 on PR #33. The three Daily Plan panels are collapsible, source records remain separate from player progress, and no top-level save schema or default state was changed. GitHub Actions run 46338099597 passed 545/545 on exact PR #33 code checkpoint 4eb4bf8d5ee29da85e707c6b449034c17a2fca9c. The PR remains open/unmerged; no merge or deployment is authorized. The October 31 permanent-missable claim was removed from the older datebook reminder list. The app's seven-day future-detail boundary and explicit encounter-confirmation safeguards remain independent.
 
 
 ## 2026-11-29 — Next-rank answer source verification follow-up
