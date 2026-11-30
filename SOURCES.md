@@ -44,7 +44,7 @@ No source in this batch is a direct North American Nintendo Switch observation. 
 
 The July 11–17 study entries are guide-supported candidates, not guaranteed daily availability. July 17 is a conditional entry because it requires accepting the July 15 phone invitation; its event and reward are nevertheless corroborated by multiple sources. July 16 remains a source conflict: Neoseeker includes Rise, while the XBSX and Vita references do not list a matching July 16 Rise study. Neither platform-limited source establishes North American Switch availability. Do not mark the other July dates verified-no-entry without category-complete source review.
 
-**Published v0.8.10 calendar coverage aggregate (192 dates × 13 categories = 2,496 records):** 2,003 not researched; 232 indexed/unverified; 79 verified no entry; 32 conditional; 58 source conflicts; 36 save-dependent; 56 cross-checked. These are distinct audit states, not interchangeable quality scores.
+**Published v0.8.11 calendar coverage aggregate (192 dates × 13 categories = 2,496 records):** 2,003 not researched; 232 indexed/unverified; 79 verified no entry; 24 conditional; 58 source conflicts; 36 save-dependent; 64 source-cross-checked. These are distinct audit states, not interchangeable quality scores.
 
 ## July 2011 optional evening hangouts (v0.8.11 published)
 

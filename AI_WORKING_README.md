@@ -27,8 +27,8 @@ This handoff supersedes older current snapshots below. Historical notes remain f
 - The other 29 July dates remain not researched for special day-off invitations. No absence is inferred.
 - Candidate aggregate: 2,003 not researched; 231 indexed/unverified; 79 verified no entry; 24 conditional; 59 source conflicts; 36 save-dependent; 64 source-cross-checked (2,496 total).
 - No save keys/schema, localStorage, JSON backup/restore, personal progress defaults or accepted-job defaults change. Preserve the current spoiler boundary and all existing source disagreements.
-- QA status at branch creation: source review is complete for the two existing event records; code/data-path review and exact-head automated tests remain to be completed. PR #46 is not yet open. v0.8.12 is not published. Visual QA has not been performed.
-- Next: finish the source/data-path/test review, create PR #46, require a successful Actions run for its exact current head, review all changed files, then follow the established merge and GitHub Pages verification safeguards. After merge, independently verify main SHA, Pages deployment, published version/cache and main smoke test. Do not ask the user to inspect inaccessible July dates.
+- QA status: source review is complete for the two existing event records; code/data-path review is complete for the nine changed files; exact-head automated tests are pending. PR #46 is open at head `8776406c7dba13ca89583191e60fe1e4c1eed3ff`. v0.8.12 is not published. Visual QA has not been performed.
+- Next: retrieve the exact-head Actions result, review any failures without relaxing coverage, then recheck the full diff and follow the established merge and GitHub Pages verification safeguards only after checks pass. After merge, independently verify main SHA, Pages deployment, published version/cache and main smoke test. Do not ask the user to inspect inaccessible July dates.
 
 ## Current user-facing communication requirements
 
