@@ -1,3 +1,28 @@
+# CURRENT HANDOFF — v0.8.5 published; June research next (2026-11-30)
+
+This handoff supersedes older "current" snapshots below. Historical notes remain for provenance; do not follow their obsolete branch, version, or next-task instructions.
+
+- **Published main:** `7a9299510224a3a032171a9ff5666937c2a7ce26`, release v0.8.5.
+- **Merged implementation:** PR [#35](https://github.com/smudge3000/p0gger0n1/pull/35), squash-merged successfully.
+- **GitHub Pages:** deployment run [46344155040](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155040) succeeded (build, report-build-status and deploy). Main-branch smoke run [46344155206](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155206) succeeded on the exact merge commit.
+- **Hosting:** GitHub Pages only. Never use Netlify or another host.
+- **Published app/cache:** v0.8.5 / `inaba-web-v085-calendar-coverage-audit-1`.
+- **Next research branch:** `research/june-category-data-2026-11-30`, created from the v0.8.5 main commit.
+- **Scope:** all existing daybook dates, 2011-05-23 through 2011-11-30 (192 dates); do not expand the date range.
+- **Implemented audit:** `data/calendar-coverage-audit.js` covers 13 categories across all 192 dates. Daily Plan shows per-date statuses and source notes; Coverage page shows aggregate counts.
+- **Audit states:** `not_researched`, `indexed_unverified`, `verified_no_entry`, `conditional_entry`, `source_conflict`, `save_dependent`, and `source_cross_checked`. Empty arrays and missing fields are never treated as verified absence. Only June special day-off invitations currently have source-reviewed absence (30 date/category rows); the June 12 regular invitation is separate.
+- **June source set:** Neoseeker monthly walkthrough (search-indexed daily content; direct fetch returned HTTP 403), SAMURAI GAMERS June walkthrough (directly inspected), and Megami Tensei Wiki Golden calendar (June schedule, availability matrix, Points and Stats, Fusion Forecast). Keep source scopes distinct; guide-route choices are candidates, not guarantees.
+- **June findings:** phone invitation timing conflict remains unresolved (existing datebook June 11 vs Golden calendar Phone 1 marker June 12); June 12 outing depends on accepting the invitation. Fourteen June fusion forecast dates, eight classroom/cooking answer dates, June 11/28 book restocks and June 5/12/19/26 TV-shopping dates are cross-checked. June 12/29 cooking wording differences are noted. Study opportunities and exact job shifts remain not researched.
+- **Golden calendar caveat:** it is guidebook-derived and warns of date discrepancies; availability depends on job acceptance and current dungeon completion.
+- **Save/spoiler safeguards:** do not add personal save progress to defaults. Accepted quest deadlines remain personalized to saved Accepted/Collected quest statuses. Preserve localStorage key `inaba-log-v01`, save schema, stable IDs, JSON backup/restore, plan slots, journal, encounter confirmation and the separate seven-day future-detail boundary. Ask before save/schema changes or material scope decisions.
+- **Workflow:** inspect current main/branch/PR/Actions before every continuation; use small source-verifiable batches; update AI_WORKING_README.md, README.md, ROADMAP.md and SOURCES.md; open PRs to main; merge after review and passing checks; verify GitHub Pages deployment. Never claim visual QA unless performed.
+- **User communication:** concise plain-language updates: what changed, why, what to check, and whether it is live. End each session with a fresh copy-ready continuation prompt.
+
+## Mandatory session-start protocol
+Read this file in full, then read ROADMAP.md and SOURCES.md in full. Verify the main smoke run and latest Pages deployment, inspect the new research branch, all calendar data modules, datebook builders, coverage audit, service worker and relevant tests before editing. Treat older handoffs and prompts below as historical unless they match this current section.
+
+---
+
 # CURRENT HANDOFF — Calendar completeness audit (2026-11-30)
 
 This handoff supersedes older "current" snapshots below. Historical notes remain for provenance; do not follow their obsolete branch, version, or next-task instructions.
@@ -1270,7 +1295,9 @@ Build a row-by-row card catalogue with stable card IDs, canonical P4G skill name
 PR #33 was merged to main as `348022c3dc8867b267f5d965140085b74c614b8b`. The GitHub Pages workflow `46341206460` completed with successful build, report and deploy jobs. The post-merge main smoke workflow `46341207225` also completed successfully. The final PR-head suite passed 565/565 on `9509cf4e7827d365c64745a188b393cabcc62725`; this is a mocked-DOM suite. The live URL could not be loaded in the verification session, so desktop/mobile visual QA remains unperformed. This note supersedes all pre-merge publication statements above or below; older entries are retained as historical records.
 
 
-## Required next-chat continuation prompt — PR #35 calendar audit
+
+
+## Required next-chat continuation prompt — June category data batch
 
 Continue Inaba Log calendar completeness research.
 
@@ -1278,21 +1305,23 @@ Repository: https://github.com/smudge3000/p0gger0n1
 Live site: https://smudge3000.github.io/p0gger0n1/  
 Default branch: `main`  
 Hosting: GitHub Pages ONLY. Never use Netlify.  
-Current published release: v0.8.4.  
-Active research branch: `research/calendar-date-completeness-2026-11-29`  
-Open PR: https://github.com/smudge3000/p0gger0n1/pull/35  
-Candidate: v0.8.5 / `inaba-web-v085-calendar-coverage-audit-1`.
+Published release: v0.8.5  
+Main merge commit: `7a9299510224a3a032171a9ff5666937c2a7ce26`  
+PR #35: merged — https://github.com/smudge3000/p0gger0n1/pull/35  
+Pages deployment: https://github.com/smudge3000/p0gger0n1/actions/runs/46344155040  
+Main smoke run: https://github.com/smudge3000/p0gger0n1/actions/runs/46344155206 (succeeded).  
+Next branch: `research/june-category-data-2026-11-30`.
 
-**Start by checking live GitHub state:** main SHA, research branch SHA, PR #35 head/base/mergeability, all current Actions checks and latest deployment. The last known main base is `6ea834fae10f3e8216ca13c922d8a0619a48f8ba`; never assume it is still current. Review the complete PR diff and test results before merging. User has authorized routine technical merges/publication after review and passing checks.
+**Start by checking live GitHub state:** main SHA, June research branch SHA, all PRs, Actions checks and latest Pages deployment. Do not assume the recorded SHA or run state is still current.
 
-**Scope:** all 192 currently indexed dates, May 23–November 30, 2011. Do not add December–January or other dates without separate authorization.
+**Scope:** all 192 indexed dates, May 23–November 30, 2011. The audit implementation is published in v0.8.5. Do not add dates outside this range.
 
-**Current implementation:** `data/calendar-coverage-audit.js` audits 13 categories across all 192 dates. Daily Plan shows per-date category states and provenance. Coverage page shows aggregate category counts. States are Not researched/not indexed, Indexed but unverified, Verified no entry, Conditional entry, Source conflict/alternate candidate, Save-dependent, and Cross-checked in multiple sources. Empty arrays never mean verified absence.
+**Current app:** `data/calendar-coverage-audit.js` tracks 13 categories; Daily Plan displays date-level statuses and Coverage page shows aggregate counts. Statuses: Not researched/not indexed; Indexed but unverified; Verified no entry; Conditional entry; Source conflict/alternate candidate; Save-dependent; Cross-checked in multiple sources. Empty arrays never prove absence.
 
-**June source work:** use Neoseeker, SAMURAI GAMERS and Megami Tensei Wiki Golden calendar as distinct evidence sources. June 11/12 phone-invitation timing remains a conflict: current datebook places the call June 11; Golden calendar matrix marks Phone 1 June 12. June 12 outing depends on accepting the call. June special day-off invitations are currently marked verified-no-entry based on the reviewed June schedule/walkthrough sources; the regular June 12 invite is separate. June fusion forecasts (14 dates), classroom/cooking answers (8 dates), book restocks (June 11/28) and TV-shopping offers (June 5/12/19/26) have cross-source classifications. Wording differences on June 12/29 cooking instructions remain noted. Neoseeker direct retrieval returned HTTP 403, but its indexed June walkthrough result was available. Golden calendar warns it is guidebook-derived and may contain date discrepancies. Exact job shifts remain not researched.
+**Next task:** finish source-verifiable June 1–30 research and populate actual verified entries. Prioritize study opportunities, optional evening hangouts, phone invitations, special day-off invitations, invitation conditions, other optional outings, missable reminders, classroom/cooking answers, books, fusion forecasts, source references, item-level shop stock and exact job shifts. Work category-by-category and date-by-date. Keep guide-route candidates distinct from guaranteed availability. Preserve the June 11/12 phone timing conflict until resolved. June day-off invitations are source-reviewed as absent in the three monthly source families; the June 12 regular invite is separate. Exact job shifts and study opportunities remain unresearched.
 
-**Next work:** finish source-verifiable June research category by category. Prioritize study opportunities, optional evening hangouts, invitation conditions, other optional outings, missables, full item-level shop stock, and exact job shifts. Do not infer job shifts from a job posting or a Social Link candidate. Verify phone and day-off categories independently. Keep walkthrough choices route-specific and conditional, never guaranteed. Then proceed month-by-month only after June is reconciled.
+**Sources:** Neoseeker June daily walkthrough (search-indexed content; direct fetch HTTP 403), SAMURAI GAMERS June walkthrough, Megami Tensei Wiki Golden calendar. The Golden calendar warns it is guidebook-derived and may contain date discrepancies. Cross-checked: 14 fusion forecast dates; 8 classroom/cooking answer dates; June 11/28 book restocks; June 5/12/19/26 TV-shopping dates. June 12/29 cooking wording differences are documented.
 
-**Safeguards:** no personal save progress in defaults; accepted quest deadlines remain personalized to saved Accepted/Collected quest statuses. Preserve localStorage key `inaba-log-v01`, existing save schema, stable IDs, JSON backup/restore, plan slots, journal, encounter confirmation and the separate seven-day future-detail boundary. Ask before any save/schema change or material product-scope decision. Never reveal future story content in chat or UI.
+**Safeguards:** no personal progress in defaults; accepted quest deadlines depend on the user's saved Accepted/Collected quest statuses. Preserve localStorage key `inaba-log-v01`, existing save schema, stable IDs, JSON backup/restore, plan slots, journal, encounter confirmation and the independent seven-day future-detail boundary. Ask before save/schema changes or material product-scope decisions. Never reveal future story content in chat or UI.
 
-**Documentation and communication:** read `AI_WORKING_README.md`, `ROADMAP.md` and `SOURCES.md` in full before editing; inspect all relevant calendar modules, datebook builders, coverage audit, service worker and tests. Update AI_WORKING_README.md, README.md, ROADMAP.md and SOURCES.md as work progresses. Give short plain-language updates: what changed, why, what to check, and whether it is live. Do not claim visual QA unless actually performed. End each session with a fresh copy-ready continuation prompt.
+**Documentation:** read AI_WORKING_README.md, ROADMAP.md and SOURCES.md in full before editing. Update all four project docs and the continuation prompt as work progresses. Give concise plain-language updates. Do not claim visual QA unless actually performed. Use GitHub PR/check/merge/GitHub Pages workflow only.

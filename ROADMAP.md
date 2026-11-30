@@ -784,3 +784,14 @@ The Golden calendar warns that its data is based on a Japanese guidebook and may
 - Preserve encounter confirmation and the seven-day future-detail boundary.
 - Keep route candidates separate; do not imply a walkthrough candidate is guaranteed.
 - Do not begin December–January or any other calendar expansion without separate authorization.
+
+
+## Current publication status — v0.8.5 (2026-11-30)
+
+PR #35 was squash-merged to `main` at `7a9299510224a3a032171a9ff5666937c2a7ce26`. GitHub Pages deployment run [46344155040](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155040) completed successfully. Main smoke run [46344155206](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155206) succeeded on the exact merge commit. The app/cache is v0.8.5 / `inaba-web-v085-calendar-coverage-audit-1`.
+
+The published audit covers 192 dates and 13 categories. June special day-off invitations have source-reviewed no-entry status across the month; June 11/12 phone timing remains a source conflict. Fourteen June fusion forecast dates, eight classroom/cooking answer dates, June 11/28 book restocks and June 5/12/19/26 TV-shopping dates have cross-source classifications. Study opportunities and exact job shifts remain not researched.
+
+### Next milestone: June category data population
+
+Continue on `research/june-category-data-2026-11-30`. Finish June 1–30 source comparison and add only source-verifiable entries for study opportunities, evening hangouts, phone invitations, invitation conditions, other optional outings, missables, book details, exact shop stock and job shifts. Preserve source disagreement and save-dependent conditions. Do not treat guide route choices as guaranteed. Update the per-date audit, tests and all handoff documents with each batch.
