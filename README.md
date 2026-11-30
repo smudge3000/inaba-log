@@ -8,7 +8,7 @@ Inaba Log combines a date-based daybook, daily planning, quests, classroom and e
 
 ## Current release and next update
 
-- **Published:** v0.8.9. PR #42 is merged as `7d83724d13adaf3fdec00e5a7587f46d7995eb21`; GitHub Pages deployment [46457247234](https://github.com/smudge3000/p0gger0n1/actions/runs/46457247234) succeeded and post-merge smoke run [46457248895](https://github.com/smudge3000/p0gger0n1/actions/runs/46457248895) passed 620/620.
+- **Published:** v0.8.9. PR #42 is merged as `7d83724d13adaf3fdec00e5a7587f46d7995eb21`; GitHub Pages deployment [46457926650](https://github.com/smudge3000/p0gger0n1/actions/runs/46457926650) succeeded and post-merge smoke run [46457926681](https://github.com/smudge3000/p0gger0n1/actions/runs/46457926681) passed 620/620.
 - **Next candidate:** branch `research/july-study-visibility-2026-11-30` prepares v0.8.10 with July study research and the revised reference-visibility policy. It is not published yet.
 - **Persona Index search:** all 205 canonical Persona names have native autocomplete suggestions and relevance-ranked partial/fuzzy matching. For example, `iz` and `izanagii` find Izanagi. The v0.8.10 candidate shows generic combat/fusion details for the 90 full profiles without encounter confirmation; acquisition, story and provenance details remain gated. The other 115 records remain summary-only. Candidate cache: `inaba-web-v0810-july-study-spoiler-policy-1`.
 
