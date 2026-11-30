@@ -27,8 +27,8 @@ This handoff supersedes older current snapshots below. Historical notes remain f
 - The other 29 July dates remain not researched for special day-off invitations. No absence is inferred.
 - Candidate aggregate: 2,003 not researched; 231 indexed/unverified; 79 verified no entry; 24 conditional; 59 source conflicts; 36 save-dependent; 64 source-cross-checked (2,496 total).
 - No save keys/schema, localStorage, JSON backup/restore, personal progress defaults or accepted-job defaults change. Preserve the current spoiler boundary and all existing source disagreements.
-- QA status: source review and code/data-path review are complete for the nine changed files; exact-current-head automated tests are pending. PR #46 is open. v0.8.12 is not published. Visual QA has not been performed.
-- Next: retrieve the exact-current-head Actions result, review any failures without relaxing coverage, then recheck the full diff and follow the established merge and GitHub Pages verification safeguards only after checks pass. After merge, independently verify main SHA, Pages deployment, published version/cache and main smoke test. Do not ask the user to inspect inaccessible July dates.
+- QA status: source review and code/data-path review are complete for the nine changed files. The application/data/test checkpoint `f0d0bb69b66253eab2110148d9eccf48f756a935` passed 643/643 in Actions run [46498060428](https://github.com/smudge3000/p0gger0n1/actions/runs/46498060428). A documentation-only synchronization follows that checkpoint and must pass its own exact-current-head Actions run before merge. PR #46 is open; v0.8.12 is not published. Visual QA has not been performed.
+- Next: verify the exact current PR head and its Actions result, review any failures without relaxing coverage, then recheck the full diff and follow the established merge and GitHub Pages verification safeguards only after checks pass. After merge, independently verify main SHA, Pages deployment, published version/cache and main smoke test. Do not ask the user to inspect inaccessible July dates.
 
 ## Current user-facing communication requirements
 
