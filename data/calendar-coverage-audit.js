@@ -20,6 +20,7 @@ const calendarCoverageSourceLabels = {
   keyDates: "Key-date reference",
   gamefaqs: "Zoel/GameFAQs chronological walkthrough",
   gamefaqsItems: "GameFAQs Item List",
+  megatenForeverMacho: "Megami Tensei Wiki Forever Macho item page",
   questGuide: "Quest guide",
   gamefaqsActivities: "GameFAQs Activities guide",
   itemsReference: "Items reference"
@@ -46,7 +47,7 @@ const juneShopStockAudit = {
   "2011-06-05": "TV Shopping: choose one bundle — Jingi Fundoshi + 2 Slimming Food (¥11,800), or Inaba Trout + 2 Amber Seema (¥2,980). Shiroku Store adds Ointment (¥1,600), Medical Kit (¥3,400), San-zun Tama (¥850), Dry Ice (¥850), Yashichi (¥850) and Tesla Coil (¥850). Published stock only; no purchase is recorded.",
   "2011-06-06": "The Golden calendar marks a Shiroku Pub product update. The consulted item guide describes the Pub's gem-for-weapon trades but does not identify a June 6 item-by-item stock change; retain the date as indexed, with exact stock unresolved.",
   "2011-06-10": "The Golden calendar marks another Shiroku Pub product update. No consulted source itemizes a separate June 10 stock change; do not infer new weapons from the general gem-trade list.",
-  "2011-06-11": "Yomenaido Bookstore restock: Forever Macho (¥1,200), 100 Ghost Stories (¥3,400) and Catching Bugs (¥1,800). Forever Macho's first-sale date conflicts: Neoseeker and TenSquare3 Books list June 11; an older GameFAQs Activities table lists June 1. If Okina City is unlocked after the required scooter rides, Croco Fur's first-visit stock includes Tsukesage (¥19,800); Agent Set's first-sale date conflicts between June 11 and June 19 sources. See the Books audit on both dates.",
+  "2011-06-11": "Yomenaido Bookstore restock: Forever Macho (¥1,200), 100 Ghost Stories (¥3,400) and Catching Bugs (¥1,800). The Golden-specific item page confirms Forever Macho starts June 11 in P4G; an older GameFAQs Activities table's June 1 date corresponds to original Persona 4. If Okina City is unlocked after the required scooter rides, Croco Fur's first-visit stock includes Tsukesage (¥19,800); Agent Set's first-sale date remains disputed between June 11 and June 19 sources. See the Books audit for the resolved game-version distinction."
   "2011-06-12": "TV Shopping: choose one bundle — Fire Suppressor + 2 Herbal Pill (¥4,980), or Balm of Life + 4 Curse Paper (¥2,980). The offer is a dated guide entry, not a purchase record.",
    "2011-06-19": "TV Shopping: choose one bundle — Power Belt + 2 Herbal Pill (¥4,980), or Huge Fish + 4 Ice Cube (¥9,800). If Okina City is unlocked, Croco Fur stock includes Cool Trunks (¥9,800), Summer Trunks (¥9,800), Striped Bikini (¥24,980) and Trim Bikini (¥24,980); Cleaning Uniform (¥14,800) requires the Hospital Janitor job. Agent Set (¥19,400) is dated June 19 by TenSquare3's Costume guide but June 11 by an older GameFAQs Activities table. Published stock only; no purchase is recorded.",
   "2011-06-26": "TV Shopping: choose one bundle — Myth-like Sword + 2 Herbal Pill (¥9,800), or 2 Purifying Salt (called Purified Salt in the GameFAQs Activities table) + 2 Segaki Rice. The second bundle is listed at ¥3,980 by GameFAQs Activities and the Golden calendar, but SAMURAI GAMERS lists ¥3,900; preserve the price/name conflict and check the in-game offer.",
@@ -56,7 +57,7 @@ const juneShopStockSources = {
   "2011-06-05": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
   "2011-06-06": ["Megami Tensei Wiki Golden calendar"],
   "2011-06-10": ["Megami Tensei Wiki Golden calendar"],
-  "2011-06-11": ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide","GameFAQs Activities guide","GameFAQs Costume Guide","Megami Tensei Wiki Golden calendar"],
+  "2011-06-11": ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide","GameFAQs Activities guide","GameFAQs Costume Guide","Megami Tensei Wiki Forever Macho item page","Megami Tensei Wiki Golden calendar"],
   "2011-06-12": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
    "2011-06-19": ["GameFAQs Activities guide","GameFAQs Costume Guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
   "2011-06-26": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
@@ -64,12 +65,12 @@ const juneShopStockSources = {
 };
 const juneBookDateAudit = {
   "2011-06-01": {
-    detail: "Alternate acquisition-date candidate: an older GameFAQs Activities table lists Forever Macho on June 1, while Neoseeker's June walkthrough and TenSquare3's Books table list June 11. The catalogue retains June 11 as the better-supported date; check in-game stock rather than treating June 1 as confirmed.",
-    sources: ["GameFAQs Activities guide","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide"]
+    detail: "The older GameFAQs Activities table lists Forever Macho on June 1, but the Golden-specific Megami Tensei Wiki item page distinguishes original Persona 4 (June 1) from Persona 4 Golden (June 11). Do not add Forever Macho to the June 1 Golden stock. The existing English Made Easy and Easy Origami records have their own May 20 stock-date note and remain unverified.",
+    sources: ["GameFAQs Activities guide","Megami Tensei Wiki Forever Macho item page","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide"]
   },
   "2011-06-11": {
-    detail: "The three listed bookstore books are Forever Macho, 100 Ghost Stories and Catching Bugs. Forever Macho's date conflicts: Neoseeker and TenSquare3 Books list June 11, while an older GameFAQs Activities table lists June 1. June 11 remains the better-supported catalogue date, not an in-game confirmation.",
-    sources: ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide","GameFAQs Activities guide","Megami Tensei Wiki Golden calendar"]
+    detail: "The three listed Golden bookstore books are Forever Macho (¥1,200), 100 Ghost Stories (¥3,400) and Catching Bugs (¥1,800). The Golden-specific Megami Tensei Wiki item page confirms Forever Macho starts June 11 in P4G; its June 1 date applies to original Persona 4. Neoseeker and TenSquare3 Books also list June 11. The Golden date is cross-checked, not in-game observed.",
+    sources: ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide","Megami Tensei Wiki Forever Macho item page","Megami Tensei Wiki Golden calendar","GameFAQs Activities guide"]
   }
 };
 function calendarCoverageJuneJobShiftRecord(date, record) {
@@ -127,7 +128,7 @@ function calendarCoverageForDate(date) {
     if (key === "classroomCooking" && answers.length) status = "indexed_unverified";
     if (key === "classroomCooking" && month === "06" && ["2011-06-08","2011-06-12","2011-06-13","2011-06-15","2011-06-20","2011-06-27","2011-06-29","2011-06-30"].includes(date)) status = "source_cross_checked";
     if (key === "books" && datedBooks.length) status = "indexed_unverified";
-    if (key === "books" && month === "06" && juneBookDateAudit[date]) status = "source_conflict";
+    if (key === "books" && month === "06" && date === "2011-06-11") status = "source_cross_checked";
     if (key === "books" && month === "06" && date === "2011-06-28") status = "source_cross_checked";
     if (key === "shopStock" && month === "06" && juneShopStockAudit[date]) status = "indexed_unverified";
     if (key === "shopStock" && month === "06" && ["2011-06-11","2011-06-19"].includes(date)) status = "source_conflict";
