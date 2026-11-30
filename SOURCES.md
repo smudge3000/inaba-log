@@ -2,6 +2,25 @@
 
 Inaba Log is an unofficial fan-made Persona 4 Golden companion. Data entries are factual game mechanics, short answer labels, and independently summarized activity descriptions; no guide prose or artwork is imported. External sites may reveal future story events.
 
+## May 25 night-job posting cross-check (2026-11-30)
+
+The May 25 daybook entry previously omitted the new Pub Dishwasher job and incorrectly described the already-existing Origami Crane Folder as one of the newly posted night jobs. The corrected entry now lists all three night jobs and preserves the Pub Dishwasher requirement disagreement.
+
+- **Neoseeker May walkthrough** (indexed excerpts; direct page retrieval returned 403) lists Pub Dishwasher, Hospital Janitor and Tutor as the three new night jobs on May 25. It says Pub Dishwasher requires Understanding to be Reliable, Hospital Janitor requires Diligence to be Strong, and Tutor requires Understanding to be Saintly. Pub Dishwasher is taken at Shiroku Pub at night; Hospital Janitor and Tutor are accessed from the Central Shopping District bus stop at night.
+- **Zoel / GameFAQs Golden walkthrough** lists Hospital Janitor and Tutor on May 25 but does not list Pub Dishwasher. Its guide identifies itself as a PlayStation Vita guide, so preserve this as a platform-limited omission rather than proof the job is absent in the North American Switch release.
+- **Megami Tensei Wiki Part-Time Jobs** lists the Golden-only Dishwasher as available from May 25, daily evenings at Shiroku Pub, with Understanding Rank 2; Hospital Janitor requires Diligence Rank 3 and runs Wednesday/Thursday/Friday evenings; Tutor requires Understanding Rank 5 and runs Tuesday/Thursday/Saturday evenings.
+- **RPG Site Part-Time Jobs** independently lists Pub Dishwasher from May 25 on any night, Hospital Janitor on Wednesday/Thursday/Friday (Diligence Rank 3), and Tutor on Tuesday/Thursday/Saturday (Understanding Rank 5). It does not state a Pub Dishwasher stat gate.
+
+**Retain the Pub Dishwasher requirement conflict:** Megami Tensei Wiki says Understanding Rank 2; Neoseeker says Reliable (Rank 3); RPG Site gives no stat requirement. Do not silently choose one. Use the in-game job prompt as final authority.
+
+The Envelope Folder, Translator and Origami Crane Folder are pre-existing work-table jobs from April 23, not new May 25 night jobs. Translator requires Knowledge Rank 2; Crane Folder requires Diligence Rank 2. Distinguish job posting/application, accepting the job, each actual shift, permission to leave home at night, and the Social Link's own rank/shift prerequisites. This correction does **not** complete the May 25–31 job-shift audit or establish which shifts the user's save can take.
+
+Source register:
+- [Neoseeker — Persona 4 Golden May walkthrough](https://www.neoseeker.com/p4golden/May) (indexed excerpt; direct retrieval returned 403).
+- [Zoel — Persona 4 Golden walkthrough, GameFAQs](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387) (Vita guide; May 25 lists Hospital Janitor and Tutor).
+- [Megami Tensei Wiki — Part-Time Jobs](https://megatenwiki.com/wiki/Part-Time_Jobs) (Golden-specific job schedule and stat requirements).
+- [RPG Site — Persona 4 Golden Part Time Jobs](https://www.rpgsite.net/feature/9822-persona-4-golden-part-time-jobs-every-job-requirements-rewards) (job dates, workdays and gates).
+
 ## May 23–June 30 completeness audit kickoff (2026-11-30)
 
 The current research priority is a source-by-source completeness audit of all 39 existing dates from May 23 through June 30 across the 13 calendar categories. This is not a claim that the existing records are complete.
