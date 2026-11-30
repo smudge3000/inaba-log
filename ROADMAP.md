@@ -46,7 +46,7 @@ Public research documents use neutral D01–D10 labels. Exact unconfirmed story-
 
 ### Current project state
 
-- PR #42 squash-merged v0.8.9 to main at `7d83724d13adaf3fdec00e5a7587f46d7995eb21`; PRs #38, #39, #40, #41 and #42 are merged. The v0.8.10 candidate is on `research/july-study-visibility-2026-11-30` and awaits test/PR review.
+- PR #42 squash-merged v0.8.9 to main at `7d83724d13adaf3fdec00e5a7587f46d7995eb21`; PRs #38, #39, #40, #41 and #42 are merged. PR #44 is open from `research/july-study-visibility-2026-11-30` with v0.8.10 candidate changes; latest head `b8e6c998dfb81bd355b42c8a15a3750ed79e6cf3` is awaiting final CI. It is not published.
 - PR #28 was squash-merged as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. It contains the Daily-life Quick Reference and Persona 1–40 foundation.
 - GitHub Pages deployment [46457926650](https://github.com/smudge3000/p0gger0n1/actions/runs/46457926650) succeeded for v0.8.9; post-merge main smoke run [46457926681](https://github.com/smudge3000/p0gger0n1/actions/runs/46457926681) passed 620/620. Previous v0.8.8 deployment 46453752265 also succeeded.
 - Published service-worker cache is `inaba-web-v089-persona-smart-search-1`; previous v0.8.8 cache was `inaba-web-v088-july-classroom-cooking-answers-1`. GitHub Pages only; do not use Netlify, previews or Netlify workflows.
