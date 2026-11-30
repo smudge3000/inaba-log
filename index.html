@@ -525,15 +525,15 @@ const fusionRecipes={
 let fusionTarget='rakshasa',fusionOwnedOnly=false;
 function fusionFinder(){
  const allProfiles=Array.isArray(personaIndexData)?personaIndexData:[];
- const confirmedProfiles=allProfiles.filter(p=>identityIsConfirmed({name:p.name,type:'persona'}));
- const legacyNames=Object.keys(fusionRecipes||{}).filter(n=>!allProfiles.some(p=>p.name===n||p.canonicalName===n)&&identityIsConfirmed({name:n,type:'persona'}));
- const targetProfile=confirmedProfiles.find(p=>p.id===fusionTarget||p.name===fusionTarget||p.canonicalName===fusionTarget)||confirmedProfiles[0]||null;
+ const fullProfiles=allProfiles.filter(p=>!!p.fullProfile);
+ const legacyNames=Object.keys(fusionRecipes||{}).filter(n=>!allProfiles.some(p=>p.name===n||p.canonicalName===n));
+ const targetProfile=fullProfiles.find(p=>p.id===fusionTarget||p.name===fusionTarget||p.canonicalName===fusionTarget)||fullProfiles[0]||null;
  const selectedLegacyName=String(fusionTarget||'').startsWith('legacy:')?String(fusionTarget).slice(7):null;
  const legacyName=selectedLegacyName&&legacyNames.includes(selectedLegacyName)?selectedLegacyName:(!targetProfile&&legacyNames.includes(fusionTarget)?fusionTarget:null);
  const legacyTarget=legacyName?personaData.find(x=>x[0]===legacyName):null;
- let optionHtml='<option value="">Choose a confirmed target</option>';
- confirmedProfiles.forEach(p=>{optionHtml+='<option value="'+esc(p.id)+'" '+(targetProfile&&targetProfile.id===p.id?'selected':'')+'>'+esc(p.canonicalName||p.name)+' · Lv '+p.level+' · '+esc(p.arcana)+'</option>';});
- legacyNames.forEach(n=>{optionHtml+='<option value="legacy:'+esc(n)+'" '+(legacyName===n?'selected':'')+'>'+esc(n)+'</option>';});
+ let optionHtml='<option value="">Choose a Persona fusion target</option>';
+ fullProfiles.forEach(p=>{optionHtml+='<option data-visible-identity-name="true" value="'+esc(p.id)+'" '+(targetProfile&&targetProfile.id===p.id?'selected':'')+'>'+esc(p.canonicalName||p.name)+' · Lv '+p.level+' · '+esc(p.arcana)+'</option>';});
+ legacyNames.forEach(n=>{optionHtml+='<option data-visible-identity-name="true" value="legacy:'+esc(n)+'" '+(legacyName===n?'selected':'')+'>'+esc(n)+'</option>';});
  const ingredientIndex=personaFusionIngredientIndex||{};
  const ownedItem=item=>{
   if(!item)return null;
@@ -542,9 +542,8 @@ function fusionFinder(){
  };
  const ingredientLabel=id=>{
   const item=ingredientIndex[id];if(!item)return 'Unknown ingredient';
-  if(!identityIsConfirmed({name:item.name,type:'persona'}))return 'Unconfirmed ingredient';
   const own=ownedItem(item);
-  return esc(item.name)+' · Lv '+item.level+' · '+esc(item.arcana)+(item.profileInScope?'':' · ingredient summary only')+(own?.favorite?' ★':'');
+  return '<span data-visible-identity-name="true">'+esc(item.name)+'</span> · Lv '+item.level+' · '+esc(item.arcana)+(item.profileInScope?'':' · ingredient summary only')+(own?.favorite?' ★':'');
  };
  let body='';
  if(targetProfile){
