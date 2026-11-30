@@ -19,11 +19,11 @@ This handoff supersedes older current snapshots below. Historical notes remain f
 
 ## Current task — Persona Index autocomplete and fuzzy search (v0.8.9 development)
 
-- Branch: `feat/persona-smart-search-2026-11-30` (based on main after v0.8.8 publication).
+- PR #42: https://github.com/smudge3000/p0gger0n1/pull/42 (open, targeting main); branch: `feat/persona-smart-search-2026-11-30` (based on main after v0.8.8 publication).
 - Proposed app version: v0.8.9; service-worker cache: `inaba-web-v089-persona-smart-search-1`.
 - The Persona Index search now provides a native datalist of the 205 canonical names, relevance-ranked exact/prefix/word-prefix/substring/subsequence matching and conservative edit-distance tolerance for small typos. Example: `iz` and `izanagii` should find Izanagi.
 - Searchable details remain spoiler-gated: unconfirmed Persona searches use names, Arcana and approved aliases only; skills, affinities, acquisition and locations are searchable only after encounter confirmation. The suggestion list is names-only and does not confirm encounters.
-- Tests added for the 205-name suggestion list, the `iz` prefix and typo-tolerant Izanagi match. The latest branch smoke run is still running at handoff time; retrieve its final result before opening/merging PR.
+- Tests added for the 205-name suggestion list, the `iz` prefix and typo-tolerant Izanagi match. Push smoke run 46456597758 passed 620/620 on `3e827fbfb56e27882048d4e7a4eb2241e936fff7`. The PR-triggered smoke run is being checked separately before merge.
 - No Persona data records, save keys/schema, localStorage, JSON backup/restore, player defaults, encounter-confirmation behavior or seven-day future-detail boundary are changed.
 - The user's requested future generalization is a reusable search pattern for other app indexes, but do not expand beyond the Persona Index in this batch.
 
