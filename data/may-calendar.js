@@ -123,9 +123,11 @@ const mayCalendarData = {
       
     ],
     nightLinks:[["Dojima","Dojima residence","Hierophant link."],["Shu","Tutor route","Requires Tutor job."]],
+    phoneInvitations:[["Strength-club phone invitation (Daisuke/Kou route)","Evening at home · May 28","Conditional; may invite the player to May 29","Zoel's Vita guide specifically names Daisuke; the GameFAQs Switch/XBSX guide describes a Strength call from Daisuke or Kou depending on the club route. Accepting the call is the trigger, not the May 29 outing or the Golden Calendar special invite."]],
+    invitationTriggers:[["Strength-club call eligibility","May 28 evening","Source conflict · route/rank/dungeon dependent","Zoel's Vita guide says Daisuke's call is random and does not occur above Strength Rank 4. GameFAQs Switch/XBSX sources distinguish Kou/Basketball (no call at Rank 4 or higher) from Daisuke/Soccer (no route-specific Rank 4 gate, but no call if maxed). The Switch/XBSX guide also requires the Steamy Bathhouse cleared before the May 29 outing. Preserve the differing route/rank rules; do not collapse them into one gate."]],
     interactions:[
       ["Fusion forecast · King Frost","Velvet Room","Conditional","Fuse King Frost to receive Growth 1."],
-      ["Daisuke phone call","Evening at home","Conditional","A call may invite you to spend the next day with the Strength club. Accept if offered and you want the May 29 event / Witch Detective book. The call is conditional and will not trigger if the Strength link is already above rank 4."]
+
     ],
     priorities:["If Daisuke calls, accept the invitation if you want the optional May 29 event and book opportunity."]
   },
@@ -134,13 +136,16 @@ const mayCalendarData = {
     verification: mayCalendarVerification,
     dayLinks:[
       ["Yosuke","Junes","Schedule candidate."],["Margaret","Velvet Room","Requires Empress link unlocked."],
-      ["Fox","Tatsuhime Shrine","Fox request activity."],["Strength club","Telephone / invitation","Only if the May 28 invitation was received and accepted."]
+      ["Fox","Tatsuhime Shrine","Fox request activity."],
     ],
     nightLinks:[["Dojima","Dojima residence","Hierophant link."]],
+    phoneInvitations:[["Strength Phone1 marker (Golden Calendar)","May 29 · call target/date not specified","Indexed marker only","The Golden Calendar availability table marks Strength Phone1 on May 29, but does not identify the caller or target day. Preserve this separately from the May 28 Daisuke/Kou call; do not assign it to the Witch Detective outing without corroboration."]],
+    invitationTriggers:[["Golden Calendar Strength Phone1 marker","May 29","Target unresolved","The Golden Calendar's Phone1 marker is distinct from its Special Chariot/Strength invite. The table does not identify call content, target date or its relationship to the May 28 call."]],
+    dayOffInvites:[["Strength-club day-off outing · Witch Detective","May 29 daytime · meeting point not specified by the guides","Requires accepted May 28 call and Steamy Bathhouse cleared","If the May 28 call was received and accepted, the Strength-club outing can occur. The Golden Calendar choice table says choose 'Sure' then 'Thanks' to receive Witch Detective. Route-specific call rank gates conflict across Zoel's Vita guide and GameFAQs Switch/XBSX sources; see the May 28 invitation trigger. This is the accepted activity, not the phone call itself."]],
+    optionalOutings:[["Special Chariot / Strength invitation","May 29 daytime · Golden Calendar special invite","Only if Kanji has been rescued","The Golden Calendar lists +10 points each for Chariot and Strength, conditional on Kanji having been rescued. Keep this separate from the May 28 phone trigger and the Witch Detective day-off outing. The sources do not establish whether it uses the same time slot; do not double-count it as a second guaranteed appointment."]],
+    missables:["Witch Detective book — missable reward from the May 29 Strength-club outing; requires the accepted May 28 call and Steamy Bathhouse cleared. Choose 'Sure' then 'Thanks' per the Golden Calendar. The Kanji-rescue condition is documented for the separate Golden Calendar Chariot/Strength invite; the consulted sources do not establish it as a requirement for the phone-triggered book event."],
     eveningHangouts:[["Yukiko","Shopping District","Optional evening hangout; listed separately from regular Social Link availability."]],
     interactions:[
-      ["Strength club day-off event","Daytime","Conditional","A separate event triggered by accepting Daisuke’s May 28 phone invitation. The walkthrough says it may not trigger if Strength is already above rank 4. The Witch Detective book is tied to the event; follow the in-game dialogue prompt because guides differ in how they label the invitation and response."],
-      ["Special Chariot / Strength invitation","Daytime","Conditional","The Golden calendar lists a special invite for Chariot and Strength, conditional on Kanji having been rescued. This is separate from an ordinary weekly hangout."],
       ["TV Shopping","At home / Sunday","Available","Order the weekly TV-shopping items if desired; the offer is time-limited to the Sunday broadcast."]
     ],
     priorities:["If Kanji is still not rescued, the special Chariot/Strength invite is unavailable.","If the Daisuke call was accepted, prioritize the event if you want the missable Witch Detective book."]
