@@ -28,10 +28,10 @@ Read this file in full, then read ROADMAP.md and SOURCES.md in full, inspect the
 
 ## Current verified handoff — v0.8.5 publication and v0.8.6 research (2026-11-30)
 
-- **Published release:** v0.8.5 is merged to `main` at `7a9299510224a3a032171a9ff5666937c2a7ce26`; PR #35 is closed and merged.
-- **GitHub Pages:** deployment run [46344155040](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155040) succeeded. Post-merge main smoke run [46344155206](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155206) passed 586/586. Real-browser desktop/mobile visual QA remains outstanding.
+- **Published app:** v0.8.5 was introduced by PR #35 at `7a9299510224a3a032171a9ff5666937c2a7ce26`.
+- **Current main:** documentation-only PR #36 is merged; main HEAD is `a2365fd7bc99ecfaaf97eb0906caaf3de2e2aa9b`. Latest GitHub Pages deployment [46424071355](https://github.com/smudge3000/p0gger0n1/actions/runs/46424071355) succeeded and post-PR #36 main smoke run [46424072034](https://github.com/smudge3000/p0gger0n1/actions/runs/46424072034) passed. The PR #35 implementation smoke run [46344155206](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155206) passed 586/586. Real-browser desktop/mobile visual QA remains outstanding.
 - **Published app/cache:** v0.8.5 / `inaba-web-v085-calendar-coverage-audit-1`.
-- **Current research:** branch `research/calendar-june-category-batch-2026-11-30`, candidate v0.8.6 / `inaba-web-v086-june-category-research-1`; not live until PR review, merge and Pages deployment.
+- **Current research:** branch `research/calendar-june-category-batch-2026-11-30`, based on current main `a2365fd7bc99ecfaaf97eb0906caaf3de2e2aa9b`, candidate v0.8.6 / `inaba-web-v086-june-category-research-1`; not live until PR review, merge and Pages deployment.
 - **Calendar audit:** 192 dates × 13 categories = 2,496 date/category checks. The Daily Plan shows per-date states and provenance. Do not equate a missing field with no availability.
 - **June batch:** source-scoped absence for June study/day-off invite categories; seven evening hangouts; phone timing conflict June 11/12; conditional June 12 outing; missables June 4/11/12/17; books reconciled; 13 fusion forecasts cross-checked and June 27 disputed; eight classroom/cooking dates cross-checked; shop-stock and job-shift candidates added with conditions. See SOURCES.md for detailed evidence.
 - **Source constraints:** Neoseeker June direct retrieval returned HTTP 403; indexed excerpts only. Guide candidates are not guaranteed appearances. Keep source disagreements visible.
@@ -1274,7 +1274,10 @@ Repository: https://github.com/smudge3000/p0gger0n1
 Live site: https://smudge3000.github.io/p0gger0n1/  
 Default branch: `main`  
 Hosting: GitHub Pages ONLY. Never use Netlify.  
-Published release: v0.8.5, main commit `7a9299510224a3a032171a9ff5666937c2a7ce26`.  
+Published app: v0.8.5, implementation commit `7a9299510224a3a032171a9ff5666937c2a7ce26`.  
+Current main HEAD: `a2365fd7bc99ecfaaf97eb0906caaf3de2e2aa9b` (documentation-only PR #36 merged).  
+Latest Pages deployment: https://github.com/smudge3000/p0gger0n1/actions/runs/46424071355 (success).  
+Latest main smoke run: https://github.com/smudge3000/p0gger0n1/actions/runs/46424072034 (success).  
 Active branch: `research/calendar-june-category-batch-2026-11-30`.  
 Candidate app/cache: v0.8.6 / `inaba-web-v086-june-category-research-1`.  
 Scope: 192 existing dates, May 23–November 30, 2011.  
