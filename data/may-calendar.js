@@ -186,7 +186,6 @@ const mayCalendarData = {
 // not claims that a job was accepted or that a shift was completed in the player's save.
 function mayJobShiftRows(date, record) {
   const weekday = record.weekday;
-  const afternoonWeather = String(record.weather?.[1] || "");
   const rows = [
     ["At-home worktable jobs", "Dojima Residence · protagonist's desk · any day", "Potential work · not a new May 25 job", "Envelope Constructor is a daily paid option; Translator requires Knowledge Rank 2; Origami Crane Folder requires Diligence Rank 2 and is unpaid. These are pre-existing home jobs, separate from the three night jobs posted May 25."]
   ];
@@ -194,7 +193,7 @@ function mayJobShiftRows(date, record) {
     rows.push(["Assistant Day Care Caretaker", "Afternoon · South Shopping District Bus Stop → Day Care", "Potential shift · weather and accepted-job dependent", "Daycare shifts are Monday, Friday and Saturday in good weather. The May 23 and May 27 afternoon forecasts are Cloudy after morning Rain; whether earlier rain blocks the later shift is not established, so check the in-game job prompt. May 28 and May 30 have no afternoon rain marker. Eri's Temperance link starts after two completed daycare shifts; the shift itself and link activation are separate."]);
   }
   if (date >= "2011-05-25") {
-    rows.push(["Pub Dishwasher", "Night · Shiroku Pub, Central Shopping District", "Potential shift · job gate disputed", "Available any night from May 25. Understanding requirement conflicts: Megami Tensei Wiki says Rank 2; Neoseeker indexed excerpt says Reliable / Rank 3; RPG Site states no requirement. Salary figures also differ across sources; do not publish one definitive gate or pay. No Social Link is attached to this job."]);
+    rows.push(["Pub Dishwasher", "Night · Shiroku Pub, Central Shopping District", "Potential shift · job gate disputed", "Available any night from May 25, but only after accepting the job at Shiroku Pub. Understanding requirement conflicts: Megami Tensei Wiki says Rank 2; Neoseeker indexed excerpt says Reliable / Rank 3; RPG Site states no requirement. Salary figures also differ across sources; do not publish one definitive gate or pay. No Social Link is attached to this job."]);
     if (["Wednesday", "Thursday", "Friday"].includes(weekday)) {
       rows.push(["Hospital Janitor", "Night · South Shopping District Bus Stop → Hospital", "Potential shift · Diligence Rank 3 / Strong required", "Wednesday, Thursday and Friday nights. The first shift, second shift and Sayoko's Devil-link activation are distinct: the Golden calendar footnote says the link starts after the second hospital shift. Whether the player has accepted the job or completed an earlier shift is save-dependent."]);
     }
