@@ -75,7 +75,7 @@ const juneBookDateAudit = {
 function calendarCoverageJuneJobShiftRecord(date, record) {
   const weekday = record?.weekday || "";
   const weather = Array.isArray(record?.weather) ? record.weather : [];
-  const rainy = weather.some(period => /rain/i.test(String(period)));
+  const rainy = /rain/i.test(String(weather[1] || ""));
   const candidates = [];
   if (["Monday","Friday","Saturday"].includes(weekday) && !rainy) candidates.push("Potential job shift: Daycare Assistant (daytime; Monday/Friday/Saturday, not in rain).");
   if (["Wednesday","Thursday","Friday"].includes(weekday)) candidates.push("Potential job shift: Hospital Janitor (evening; Wednesday/Thursday/Friday; requires the accepted job and Diligence Rank Strong).");
@@ -177,7 +177,7 @@ function calendarCoverageForDate(date) {
       detail = calendarCoverageHasContent(value) ? "" : "Not researched or not indexed for this date. Empty arrays are not verified absences.";
       if (key === "studyActivities" && month === "06" && !calendarCoverageHasContent(value)) {
         detail = "No separate Study marker appears in the June availability matrix, and no dated study/group-study opportunity is listed in the June walkthrough summaries reviewed. This is a source-scoped absence; ordinary at-home studying and other activities are separate.";
-        sourceLabels = ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
+        sourceLabels = ["Zoel/GameFAQs chronological walkthrough","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
       } else if (key === "dayOffInvites" && month === "06" && !calendarCoverageHasContent(value)) {
         detail = "No Special Social Link Invite/day-off invitation is listed in the June event schedule or reviewed invitation index. The Golden calendar matrix's 'Special' marker means Jester-only rank-dependent availability, not a special day-off invitation. The June 12 regular invitation is a separate category. This is a source-scoped absence, not a guarantee about every possible save route.";
         sourceLabels = ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar","TenSquare3 Social Activities Breakdown"];
