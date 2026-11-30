@@ -764,3 +764,28 @@ Check platform/version sensitivity where relevant, especially calendar and event
 The user cannot inspect future dates on the live site until their playthrough reaches them. The assistant is responsible for verifying those dates; user confirmation must not be requested for inaccessible dates. For each future-date data change, verify source provenance, exact calendar mapping, prerequisites, route/save conditions, the data-to-rendering path (including relevant datebook builders and `dailyPlanDatebookContent()`), coverage-audit classification, automated regression tests, spoiler safety, and missing/duplicate/misdated records. If a route-specific outcome cannot be independently reproduced, retain its conditional or save-dependent status. Do not turn an empty field into evidence of absence.
 
 Report four evidence types separately: (1) source verification, (2) code/data-path verification, (3) automated test verification, and (4) visual QA. A mocked-DOM test or successful GitHub Pages deployment is not visual QA. Claim visual QA only after an actual browser/device inspection, and state the environment checked. Future-date QA responsibility and the North American Switch target must be repeated in all future continuation prompts and kept consistent across README.md, ROADMAP.md, SOURCES.md and AI_WORKING_README.md.
+
+## July 2011 — fusion forecast category audit (2026-11-30)
+
+### Sources and platform assessment
+
+- [SAMURAI GAMERS — Persona 4 Golden July walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-july-walkthrough/) (accessed 2026-11-30): directly inspected. Its July summary lists the dated fusion forecasts, conditions and effects, alongside the monthly calendar. It is a general English P4G walkthrough, not a Switch-only guide.
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) (accessed 2026-11-30): July schedule and Fusion Forecast table reviewed. It is Golden-specific but guidebook-derived; its own caveat about possible date discrepancies remains applicable.
+- [TenSquare3 — Daily Fusion Forecast, GameFAQs](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/daily-fusion-forecast) (guide version 2.8.7, updated 2025-12-18; accessed 2026-11-30): dated July forecast conditions/effects. The guide is also listed from the [North American Switch GameFAQs game page](https://gamefaqs.gamespot.com/switch/371758-persona-4-golden/faqs/81937), but the guide page itself labels its platform XBSX. Treat it as a shared P4G English reference with an explicit platform-metadata caveat, not as unambiguous Switch-only evidence.
+- [SlashGear — Persona 4 Golden Switch Review](https://www.slashgear.com/1179687/persona-4-golden-switch-review-as-good-as-ever/) (Rob Rich, 2023-01-26; accessed 2026-11-30): describes the Switch release as a port of the Golden/Vita version with no significant content differences and identifies the suspend-save option as the notable Switch addition. This supports broad content parity but is not a mechanical test of each forecast; it does not erase the GameFAQs guide's platform-label caveat.
+- [Persona 4 Golden Persona name reference — Pyro Jack](https://persona.mtwildwood.net/personas/pyro-jack/) (accessed 2026-11-30): the language table identifies Pyro Jack as the English name and ジャックランタン as Japanese; Jack-o'-Lantern is an alternate French/Italian name. Used only to reconcile the July 24 naming alias, not as a date source.
+
+### Category findings
+
+The 14 indexed July forecast dates are July 1, 4, 5, 8, 9, 12, 14, 15, 16, 18, 24, 26, 29 and 30.
+
+- **13 dates are source-cross-checked:** July 1, 4, 5, 8, 9, 12, 14, 15, 16, 24, 26, 29 and 30. The Golden calendar and SAMURAI GAMERS agree on the dates/effects; TenSquare3 provides a third comparison for all listed dates except July 1. Conditions include Unicorn on July 12, a Sun-Arcana material on July 29, and the other date-specific skill/stat changes.
+- **July 18 remains a source conflict:** the Golden calendar and TenSquare3 list Flauros and Power Charge; SAMURAI GAMERS lists the same Persona condition but calls the added skill “Charge.” The app retains the North American English wording “Power Charge” while keeping the terminology disagreement visible. No in-game observation is claimed.
+- **July 24 naming difference is reconciled:** the Golden calendar and TenSquare3 use “Pyro Jack”; SAMURAI GAMERS uses “Jack-o'-Lantern.” The English-name reference identifies Pyro Jack as the English name for ジャックランタン, so this is treated as a naming alias, not a different fusion condition.
+- July 1 is not listed in TenSquare3's forecast table, but both SAMURAI GAMERS and the Golden calendar list the stats-increase forecast. Absence from the third table is not contrary evidence.
+
+The app's July forecast details now name the material and effect where supported. The coverage audit records 13 source-cross-checked rows and one source-conflict row for this category. These are source classifications, not player-save confirmation. Other July categories remain under-researched or indexed/unverified until their own batches are completed.
+
+### Scope and limitations
+
+This batch changes only July fusion forecast descriptions, source provenance and audit classifications. It does not verify classroom answers, shop stock, books, jobs, invitations, optional outings or daily meeting availability. The Switch port comparison supports broad P4G content parity, but the GameFAQs guide's XBSX heading remains explicitly documented. No save data, accepted jobs, personal progress, schema, localStorage key, JSON backup format or spoiler boundary changed. No visual QA or in-game observation is claimed.
