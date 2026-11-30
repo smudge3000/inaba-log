@@ -676,7 +676,9 @@ Validation for stage 3: GitHub Actions run 46340223785 passed **565/565** smoke 
 
 PR #35 is merged to main at 7a9299510224a3a032171a9ff5666937c2a7ce26. GitHub Pages deployment run [46344155040](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155040) succeeded. Post-merge main smoke run [46344155206](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155206) passed **586/586**. The June category batch is being prepared on research/calendar-june-category-batch-2026-11-30 as candidate v0.8.6; it is not live until its PR is reviewed, merged and deployed. Real-browser visual QA remains outstanding.
 
-The v0.8.4 candidate is now published. PR #33 merged to `main` at `348022c3dc8867b267f5d965140085b74c614b8b`; GitHub Pages deployment run 46341206460 completed successfully, and post-merge smoke run 46341207225 completed successfully. The final PR-head suite passed 565/565 on `9509cf4e7827d365c64745a188b393cabcc62725` using a mocked DOM. The actual live URL could not be loaded during the verification session, so visual desktop/mobile QA is not claimed. Historical pre-merge candidate statements in older dated entries are retained as historical snapshots.
+### Historical v0.8.4 release record
+
+PR #33 merged to `main` at `348022c3dc8867b267f5d965140085b74c614b8b`; GitHub Pages deployment run 46341206460 completed successfully, and post-merge smoke run 46341207225 completed successfully. The final PR-head suite passed 565/565 on `9509cf4e7827d365c64745a188b393cabcc62725` using a mocked DOM. The actual live URL could not be loaded during that verification session, so visual desktop/mobile QA was not claimed. This is a historical release record; v0.8.5 is the current published release.
 
 
 ## Calendar completeness research — June 2011 (2026-11-30)
