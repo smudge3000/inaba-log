@@ -2,9 +2,10 @@
 
 This handoff supersedes older current snapshots below. Historical notes remain for provenance; never follow their obsolete branch, version, merge or next-task instructions.
 
-- **Published main:** v0.8.5 at `7a9299510224a3a032171a9ff5666937c2a7ce26`; PR #35 is merged.
-- **Post-merge checks:** GitHub Pages deployment run [46344155040](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155040) succeeded. Main smoke run [46344155206](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155206) passed **586/586**. Real-browser visual QA remains outstanding.
-- **Research branch:** `research/calendar-june-category-batch-2026-11-30`, based on published v0.8.5 main. Candidate app/cache: v0.8.6 / `inaba-web-v086-june-category-research-1`. This candidate is not live until PR review, merge and successful GitHub Pages deployment.
+- **Published app:** v0.8.5 implementation merged by PR #35 at `7a9299510224a3a032171a9ff5666937c2a7ce26`.
+- **Current main:** `a2365fd7bc99ecfaaf97eb0906caaf3de2e2aa9b`; documentation-only PR #36 is merged. Main smoke run [46424072034](https://github.com/smudge3000/p0gger0n1/actions/runs/46424072034) passed; latest Pages deployment [46424071355](https://github.com/smudge3000/p0gger0n1/actions/runs/46424071355) succeeded. The v0.8.5 app behavior is unchanged by PR #36.
+- **Earlier release checks:** PR #35 post-merge smoke run [46344155206](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155206) passed 586/586; deployment [46344155040](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155040) succeeded. Real-browser visual QA remains outstanding.
+- **Research branch:** `research/calendar-june-category-batch-2026-11-30`, based on current main `a2365fd7bc99ecfaaf97eb0906caaf3de2e2aa9b`. Candidate app/cache: v0.8.6 / `inaba-web-v086-june-category-research-1`. This candidate is not live until PR review, merge and successful GitHub Pages deployment.
 - **Hosting:** GitHub Pages only. Never use Netlify or another host.
 - **Scope:** all currently indexed daybook dates, 2011-05-23 through 2011-11-30 (192 dates). The audit tracks 13 categories per date (2,496 date/category checks). Do not expand beyond this range without separate authorization.
 - **Published audit:** `data/calendar-coverage-audit.js` provides per-date status/provenance in the Daily Plan. Empty arrays/absent fields remain Not researched unless the relevant source scope supports a verified absence. Statuses: `not_researched`, `indexed_unverified`, `verified_no_entry`, `conditional_entry`, `source_conflict`, `save_dependent`, and `source_cross_checked`.
