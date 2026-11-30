@@ -668,3 +668,6 @@ The app displays the new records only when their rank is next according to the p
 Primary source: GameFAQs TenSquare3, *Social Links - Rank Up Events: Base Values and Responses*, P4G guide version 2.8.7, updated 2025-12-18: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses
 
 Added three records: Magician 5→6, Justice 4→5 and Jester 4→5. Exact prompt/answer wording and CP values remain single-source. Justice 4→5 includes an automatic +5 CP scene beat that is documented but excluded from selectable answers; its rank-level Expression 5 gate is separate from the individual Understanding 3 option requirement. Chariot 3→4 remains deferred for relationship-sensitive classification. No romance, optional hangout, day-off, story-decision, quest or non-point category was added. Matching-Arcana 1.51× remains a separate modifier.
+
+ 
+Validation for stage 3: GitHub Actions run 46340223785 passed **565/565** smoke checks with zero failures on exact PR branch head `c1193ce49e7b5e4d9163078b88f4b7b51af46d46`. Exact CP values remain single-source; automated tests do not constitute in-game verification.

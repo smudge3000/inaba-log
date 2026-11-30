@@ -268,3 +268,6 @@ The answer finder now contains **20 total records**: the original nine, eight st
 
 Primary source: GameFAQs TenSquare3, *Social Links - Rank Up Events: Base Values and Responses*, https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses
 
+
+ 
+Validation: GitHub Actions run 46340223785 passed **565/565** smoke checks with zero failures on exact PR branch head `c1193ce49e7b5e4d9163078b88f4b7b51af46d46`. The test suite uses a mocked DOM; this does not claim real-browser or mobile visual QA.

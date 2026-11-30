@@ -743,7 +743,7 @@ Next priority: continue filling remaining source-verifiable CP-bearing rank-up d
 - [x] Document and exclude the automatic +5 CP Justice scene beat from selectable answers.
 - [x] Keep exact CP confidence single-source; do not claim an independent numerical cross-check.
 - [x] Keep relationship-sensitive Chariot 3→4 and all romance/optional/non-point categories deferred.
-- [ ] Run final native GitHub Actions suite on the updated branch head and review the complete diff.
+- [x] Run the final native GitHub Actions suite on exact branch head `c1193ce49e7b5e4d9163078b88f4b7b51af46d46`: **565/565 passed**, zero failures, run [46340223785](https://github.com/smudge3000/p0gger0n1/actions/runs/46340223785). Review the complete diff.
 - [ ] PR #33 remains open/unmerged; no merge or deployment has been performed or authorized.
 
 The answer finder now contains 20 total rank/progression records. The app remains candidate v0.8.4; the service-worker cache is refreshed to `inaba-web-v084-social-answer-expansion-2`.
