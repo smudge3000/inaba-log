@@ -65,7 +65,7 @@ const juneShopStockSources = {
 };
 const juneBookDateAudit = {
   "2011-06-01": {
-    detail: "The older GameFAQs Activities table lists Forever Macho on June 1, but the Golden-specific Megami Tensei Wiki item page distinguishes original Persona 4 (June 1) from Persona 4 Golden (June 11). Do not add Forever Macho to the June 1 Golden stock. The existing English Made Easy and Easy Origami records have their own May 20 stock-date note and remain unverified.",
+    detail: "English Made Easy (¥3,200) and Easy Origami (¥3,000) are both listed as June 1 bookstore stock by GameFAQs Activities and TenSquare3 Books. The older GameFAQs Activities table also lists Forever Macho on June 1, but the Golden-specific Megami Tensei Wiki item page distinguishes original Persona 4 (June 1) from Persona 4 Golden (June 11); do not add Forever Macho to June 1 Golden stock.",
     sources: ["GameFAQs Activities guide","Megami Tensei Wiki Forever Macho item page","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide"]
   },
   "2011-06-11": {
@@ -128,7 +128,7 @@ function calendarCoverageForDate(date) {
     if (key === "classroomCooking" && answers.length) status = "indexed_unverified";
     if (key === "classroomCooking" && month === "06" && ["2011-06-08","2011-06-12","2011-06-13","2011-06-15","2011-06-20","2011-06-27","2011-06-29","2011-06-30"].includes(date)) status = "source_cross_checked";
     if (key === "books" && datedBooks.length) status = "indexed_unverified";
-    if (key === "books" && month === "06" && date === "2011-06-11") status = "source_cross_checked";
+    if (key === "books" && month === "06" && ["2011-06-01","2011-06-11"].includes(date)) status = "source_cross_checked";
     if (key === "books" && month === "06" && date === "2011-06-28") status = "source_cross_checked";
     if (key === "shopStock" && month === "06" && juneShopStockAudit[date]) status = "indexed_unverified";
     if (key === "shopStock" && month === "06" && ["2011-06-11","2011-06-19"].includes(date)) status = "source_conflict";
