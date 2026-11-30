@@ -729,7 +729,7 @@ function personaIndexPage(){
  }else if(selected?.fullProfile)detail='<div class="notice">This Persona has a name-only/summary entry; its complete profile is not indexed in the current research scope.</div>';
  const rows=filtered.map(p=>{
   const name='<button class="searchhit" data-act="personaIndexSelect" data-id="'+esc(p.id)+'"><b><span data-visible-identity-name="true">'+esc(p.canonicalName||p.name)+'</span></b></button>';
-  if(!p.fullProfile)return [name,'Lv '+p.level,esc(p.arcana),'<span class="small">Ingredient summary only</span>','—'];
+  if(!p.fullProfile)return [name,'Lv '+p.level,esc(p.arcana),'<span class="small">Summary-only ingredient</span>','—'];
   return [name,'Lv '+p.level,esc(p.arcana),'<span class="small">Full generic profile</span>',(p.skillProgression||[]).length+' natural skills'];
  });
  const rowContent=rows.length?tbl(['Persona','Base level','Arcana','Reference coverage','Natural skills'],rows):'<div class="notice">No Persona names match these filters.</div>';
