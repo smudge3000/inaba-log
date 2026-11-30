@@ -18,7 +18,8 @@ const calendarCoverageSourceLabels = {
   tenSquareBooks: "TenSquare3 Books guide",
   gamefaqsCostumes: "GameFAQs Costume Guide",
   keyDates: "Key-date reference",
-  gamefaqs: "GameFAQs walkthrough",
+  gamefaqs: "Zoel/GameFAQs chronological walkthrough",
+  gamefaqsItems: "GameFAQs Item List",
   questGuide: "Quest guide",
   gamefaqsActivities: "GameFAQs Activities guide",
   itemsReference: "Items reference"
@@ -47,19 +48,17 @@ const juneShopStockAudit = {
   "2011-06-10": "The Golden calendar marks another Shiroku Pub product update. No consulted source itemizes a separate June 10 stock change; do not infer new weapons from the general gem-trade list.",
   "2011-06-11": "Yomenaido Bookstore restock: Forever Macho (¥1,200), 100 Ghost Stories (¥3,400) and Catching Bugs (¥1,800). Forever Macho's first-sale date conflicts: Neoseeker and TenSquare3 Books list June 11; an older GameFAQs Activities table lists June 1. Croco Fur's first-visit stock includes Tsukesage (¥19,800); Agent Set's first-sale date conflicts between June 11 and June 19 sources. See the Books audit on both dates.",
   "2011-06-12": "TV Shopping: choose one bundle — Fire Suppressor + 2 Herbal Pill (¥4,980), or Balm of Life + 4 Curse Paper (¥2,980). The offer is a dated guide entry, not a purchase record.",
-  "2011-06-13": "The Golden calendar lists summer uniforms, summer clothes and summer uniforms with glasses becoming available. Exact shop stock/price details are not itemized in the consulted monthly sources.",
-  "2011-06-19": "TV Shopping: choose one bundle — Power Belt + 2 Herbal Pill (¥4,980), or Huge Fish + 4 Ice Cube (¥9,800). Croco Fur stock includes Cool Trunks (¥9,800), Summer Trunks (¥9,800), Striped Bikini (¥24,980) and Trim Bikini (¥24,980); Cleaning Uniform (¥14,800) requires the Hospital Janitor job. Agent Set (¥19,400) is dated June 19 by TenSquare3's Costume guide but June 11 by an older GameFAQs Activities table. Published stock only; no purchase is recorded.",
+   "2011-06-19": "TV Shopping: choose one bundle — Power Belt + 2 Herbal Pill (¥4,980), or Huge Fish + 4 Ice Cube (¥9,800). Croco Fur stock includes Cool Trunks (¥9,800), Summer Trunks (¥9,800), Striped Bikini (¥24,980) and Trim Bikini (¥24,980); Cleaning Uniform (¥14,800) requires the Hospital Janitor job. Agent Set (¥19,400) is dated June 19 by TenSquare3's Costume guide but June 11 by an older GameFAQs Activities table. Published stock only; no purchase is recorded.",
   "2011-06-26": "TV Shopping: choose one bundle — Myth-like Sword + 2 Herbal Pill (¥9,800), or 2 Purifying Salt + 2 Segaki Rice (¥3,980). The offer is a dated guide entry, not a purchase record.",
   "2011-06-28": "Yomenaido Bookstore restock: Short on Cash (¥1,500) and Expert Fishing (¥4,800). Cross-listed in the Golden calendar and GameFAQs book references."
 };
 const juneShopStockSources = {
   "2011-06-05": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
-  "2011-06-06": ["Megami Tensei Wiki Golden calendar","GameFAQs Activities guide"],
-  "2011-06-10": ["Megami Tensei Wiki Golden calendar","GameFAQs Activities guide"],
+  "2011-06-06": ["Megami Tensei Wiki Golden calendar"],
+  "2011-06-10": ["Megami Tensei Wiki Golden calendar"],
   "2011-06-11": ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide","GameFAQs Activities guide","GameFAQs Costume Guide","Megami Tensei Wiki Golden calendar"],
   "2011-06-12": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
-  "2011-06-13": ["Megami Tensei Wiki Golden calendar","SAMURAI GAMERS June walkthrough"],
-  "2011-06-19": ["GameFAQs Activities guide","GameFAQs Costume Guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
+   "2011-06-19": ["GameFAQs Activities guide","GameFAQs Costume Guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
   "2011-06-26": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
   "2011-06-28": ["GameFAQs Activities guide","TenSquare3 Books guide","Megami Tensei Wiki Golden calendar"]
 };
@@ -103,6 +102,7 @@ function calendarCoverageHasContent(value) {
 }
 function calendarCoverageStatusForEntry(value, date, categoryKey) {
   if (categoryKey === "phoneInvitations" && (date === "2011-06-11" || date === "2011-06-12")) return "source_conflict";
+  if (categoryKey === "invitationTriggers" && date === "2011-06-11") return "source_conflict";
   const text = Array.isArray(value) ? value.flat(Infinity).join(" ") : String(value || "");
   if (/source conflict|guide disagreement|alternate candidate|differs across|disagree/i.test(text)) return "source_conflict";
   if (/save-dependent|depends on your save|prior phone|accepted invitation|job shift|current dungeon|rank requirement|route condition|if the .* invitation|requires .* rank/i.test(text)) return "save_dependent";
@@ -136,7 +136,7 @@ function calendarCoverageForDate(date) {
     if (key === "fusionForecast" && month === "06" && calendarCoverageHasContent(value)) status = "indexed_unverified";
     if (key === "fusionForecast" && month === "06" && [2,3,4,7,9,10,12,13,14,21,24,27,28,30].some(day => date === "2011-06-"+String(day).padStart(2,"0"))) {
       status = "source_cross_checked";
-      sourceLabels = ["SAMURAI GAMERS June","Megami Tensei Wiki Golden calendar"];
+      sourceLabels = ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
     }
     rows.push({key,label,status,detail:detail || (status === "not_researched" ? "Not researched or not indexed for this date. No absence is implied." : "An entry exists in the current index; independent category-level verification is still required."),sources:sourceLabels});
   };
@@ -149,7 +149,7 @@ function calendarCoverageForDate(date) {
       detail = answers.length ? "A date-specific classroom or cooking answer is indexed; verify wording, time period and source agreement." : "";
       if (date === "2011-06-12") detail = "The cooking method is listed by both June guides; the English wording varies slightly (mash/smash while hot). Treat the in-game lunch prompt as final.";
       if (date === "2011-06-29") detail = "The cooking method is listed by both June guides; wording varies slightly around cutting the opening and checking for juice. Treat the in-game lunch prompt as final.";
-      sourceLabels = month === "06" ? ["SAMURAI GAMERS","Megami Tensei Wiki"] : [];
+      sourceLabels = month === "06" ? ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"] : [];
     } else if (key === "books") {
       if (month === "06" && juneBookDateAudit[date]) {
         value = juneBookDateAudit[date].detail;
