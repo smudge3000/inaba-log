@@ -724,7 +724,7 @@ The audit's source_cross_checked state means multiple consulted sources support 
 
 ### Aggregate audit totals at this candidate
 
-Across 192 dates × 13 categories (2,496 rows): 2,022 not researched/not indexed; 264 indexed but unverified; 60 verified no entry; 32 conditional; 56 source conflicts; 36 save-dependent; 26 cross-checked in multiple sources. These are audit classifications, not a claim that the underlying game content is complete.
+Across 192 dates × 13 categories (2,496 rows): 2,022 not researched/not indexed; 263 indexed but unverified; 60 verified no entry; 32 conditional; 56 source conflicts; 36 save-dependent; 27 cross-checked in multiple sources. These are audit classifications, not a claim that the underlying game content is complete.
 
 ### Additional sources consulted
 
