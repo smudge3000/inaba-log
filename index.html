@@ -400,7 +400,7 @@ function mayCalendarOverview(){
  const rows=Object.entries(mayCalendarData);
  return card('May 23–31 · day and night activity index',
  '<p class="small">Nine dates indexed with daytime and evening interactions, one-off events, weather, conditions and planning notes. Select a date to open its full entry.</p>'+
- rows.map(([d,x])=>{const hidden=spoilerFar(d)&&!timelineReveal,events=(x.interactions||[]).filter(row=>identityCandidateVisible(row,d)).map(e=>dailyPlanReferenceText(e[0],d)).filter(Boolean);return '<div class="row"><button data-act="calendarDate" data-date="'+esc(d)+'">'+esc(dateLabel(d))+' →</button><span class="small">'+esc(hidden?'Future details hidden':events.length?events.join(' · '):(x.interactions?.length?'Future event details hidden':'No named event indexed'))+'</span></div>'}).join('')+
+ rows.map(([d,x])=>{const hidden=spoilerFar(d)&&!timelineReveal,events=[...(x.interactions||[]),...(x.phoneInvitations||[]),...(x.invitationTriggers||[]),...(x.dayOffInvites||[]),...(x.optionalOutings||[])].filter(row=>identityCandidateVisible(row,d)).map(e=>dailyPlanReferenceText(e[0],d)).filter(Boolean);return '<div class="row"><button data-act="calendarDate" data-date="'+esc(d)+'">'+esc(dateLabel(d))+' →</button><span class="small">'+esc(hidden?'Future details hidden':events.length?events.join(' · '):(x.interactions?.length?'Future event details hidden':'No named event indexed'))+'</span></div>'}).join('')+
  '<p class="small">The current May 23 starting point keeps later details spoiler-gated by the existing seven-day rule. Encounter confirmation is a separate requirement.</p>','full');
 }
 
