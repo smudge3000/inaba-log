@@ -3,8 +3,8 @@
 ## Current verified handoff — 2026-11-30
 
 - Published main: v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143. GitHub Pages is the only production host.
-- Current development branch: audit/persona-acquisition-spoiler-guard-2026-11-29. Latest verified branch HEAD: f79f67c79f1619c883e305720160fc11922aba4d.
-- Daily Plan application update: code commit b3d0460c9fbd656abd8625db7b6a0fc8b9c6a817, followed by test-assertion correction commit f79f67c79f1619c883e305720160fc11922aba4d. Latest GitHub Actions run [46329524703](https://github.com/smudge3000/p0gger0n1/actions/runs/46329524703) passed 491/491 on exact HEAD f79f67c79f1619c883e305720160fc11922aba4d.
+- Current development branch: audit/persona-acquisition-spoiler-guard-2026-11-29. Latest verified application/test checkpoint: f79f67c79f1619c883e305720160fc11922aba4d. Latest documentation synchronization HEAD: fa24a91bd4f9f5e87f72d2d1adf6725768b5ae90.
+- Daily Plan application update: code commit b3d0460c9fbd656abd8625db7b6a0fc8b9c6a817, followed by test-assertion correction commit f79f67c79f1619c883e305720160fc11922aba4d. GitHub Actions run [46329524703](https://github.com/smudge3000/p0gger0n1/actions/runs/46329524703) passed 491/491 on application/test checkpoint f79f67c79f1619c883e305720160fc11922aba4d. The latest documentation-only HEAD fa24a91bd4f9f5e87f72d2d1adf6725768b5ae90 was also verified by run [46329718323](https://github.com/smudge3000/p0gger0n1/actions/runs/46329718323), 491/491 passed.
 - Candidate app/cache: v0.8.2 / inaba-web-v082-daily-plan-navigation-1. Candidate is NOT live. Main remains v0.7.9.
 - PR #33 is OPEN and UNMERGED. PRs #31 and #32 are also OPEN and UNMERGED research proposals. Do not merge, close, reset, revert, force-push, or deploy without explicit user authorization.
 - Chat 1/Chat 2 reconciliation found no competing application implementations. Chat 1's Daily Plan and spoiler-guard implementation is retained; Chat 2's five-file documentation and additional acquisition/Empress research notes are retained. Chat 2's final commit is documentation-only.
