@@ -23,7 +23,9 @@ const calendarCoverageSourceLabels = {
   megatenForeverMacho: "Megami Tensei Wiki Forever Macho item page",
   questGuide: "Quest guide",
   gamefaqsActivities: "GameFAQs Activities guide",
-  itemsReference: "Items reference"
+  itemsReference: "Items reference",
+  tenSquareFusionSwitch: "TenSquare3 Daily Fusion Forecast (GameFAQs Switch listing; guide heading says XBSX)",
+  personaEnglishName: "Persona 4 Golden English Persona-name reference"
 };
 function calendarCoverageSourceDisplay(sourceId) {
   return calendarCoverageSourceLabels[sourceId] || sourceId;
@@ -73,6 +75,24 @@ const juneBookDateAudit = {
     sources: ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide","Megami Tensei Wiki Forever Macho item page","Megami Tensei Wiki Golden calendar","GameFAQs Activities guide"]
   }
 };
+
+const julyFusionForecastAudit = {
+  "2011-07-01": {status:"source_cross_checked",detail:"July 1 stats-increase forecast is listed by both SAMURAI GAMERS and the Golden calendar. TenSquare3's dated forecast table does not list July 1; that omission is not treated as contrary evidence.",sources:["samuraiJuly","goldenCalendar"]},
+  "2011-07-04": {status:"source_cross_checked",detail:"Random skill-change forecast is cross-listed in the Golden calendar, SAMURAI GAMERS and TenSquare3's P4G fusion-forecast table.",sources:["samuraiJuly","goldenCalendar","tenSquareFusionSwitch"]},
+  "2011-07-05": {status:"source_cross_checked",detail:"Fusing an Emperor-Arcana Persona adds a Support skill. Cross-listed in the Golden calendar, SAMURAI GAMERS and TenSquare3.",sources:["samuraiJuly","goldenCalendar","tenSquareFusionSwitch"]},
+  "2011-07-08": {status:"source_cross_checked",detail:"No special material is required; the forecast increases stats. Cross-listed in the Golden calendar, SAMURAI GAMERS and TenSquare3.",sources:["samuraiJuly","goldenCalendar","tenSquareFusionSwitch"]},
+  "2011-07-09": {status:"source_cross_checked",detail:"No special material is required; the forecast increases stats. Cross-listed in the Golden calendar, SAMURAI GAMERS and TenSquare3.",sources:["samuraiJuly","goldenCalendar","tenSquareFusionSwitch"]},
+  "2011-07-12": {status:"source_cross_checked",detail:"Use Unicorn as a fusion material; the forecast increases stats and adds a Fire skill. Cross-listed in the Golden calendar, SAMURAI GAMERS and TenSquare3.",sources:["samuraiJuly","goldenCalendar","tenSquareFusionSwitch"]},
+  "2011-07-14": {status:"source_cross_checked",detail:"No special material is required; a random skill changes. Cross-listed in the Golden calendar, SAMURAI GAMERS and TenSquare3.",sources:["samuraiJuly","goldenCalendar","tenSquareFusionSwitch"]},
+  "2011-07-15": {status:"source_cross_checked",detail:"No special material is required; a random skill changes. Cross-listed in the Golden calendar, SAMURAI GAMERS and TenSquare3.",sources:["samuraiJuly","goldenCalendar","tenSquareFusionSwitch"]},
+  "2011-07-16": {status:"source_cross_checked",detail:"No special material is required; the forecast increases stats. Cross-listed in the Golden calendar, SAMURAI GAMERS and TenSquare3.",sources:["samuraiJuly","goldenCalendar","tenSquareFusionSwitch"]},
+  "2011-07-18": {status:"source_conflict",detail:"The Golden calendar and TenSquare3 list Flauros as the fusion condition and Power Charge as the added skill. SAMURAI GAMERS lists the same Persona condition but calls the skill 'Charge'. Keep the North American English wording Power Charge while preserving the source terminology disagreement; do not claim the in-game forecast was personally observed.",sources:["samuraiJuly","goldenCalendar","tenSquareFusionSwitch"]},
+  "2011-07-24": {status:"source_cross_checked",detail:"Use Pyro Jack as a fusion material to add an Ice skill. The Golden calendar and TenSquare3 use the North American English name Pyro Jack; SAMURAI GAMERS calls the same Persona Jack-o'-Lantern. The English/Japanese-name reference confirms Pyro Jack is the English name for ジャックランタン, so this is a naming alias rather than a different fusion condition.",sources:["samuraiJuly","goldenCalendar","tenSquareFusionSwitch","personaEnglishName"]},
+  "2011-07-26": {status:"source_cross_checked",detail:"No special material is required; the forecast increases stats. Cross-listed in the Golden calendar, SAMURAI GAMERS and TenSquare3.",sources:["samuraiJuly","goldenCalendar","tenSquareFusionSwitch"]},
+  "2011-07-29": {status:"source_cross_checked",detail:"Use a Sun-Arcana Persona as a fusion material to add Growth 2. Cross-listed in the Golden calendar, SAMURAI GAMERS and TenSquare3.",sources:["samuraiJuly","goldenCalendar","tenSquareFusionSwitch"]},
+  "2011-07-30": {status:"source_cross_checked",detail:"No special material is required; a random skill changes. Cross-listed in the Golden calendar, SAMURAI GAMERS and TenSquare3.",sources:["samuraiJuly","goldenCalendar","tenSquareFusionSwitch"]}
+};
+
 function calendarCoverageJuneJobShiftRecord(date, record) {
   const weekday = record?.weekday || "";
   const weather = Array.isArray(record?.weather) ? record.weather : [];
@@ -200,6 +220,13 @@ function calendarCoverageForDate(date) {
       }
     }
     push(key,label,value,detail,sourceLabels);
+  }
+  if (month === "07" && julyFusionForecastAudit[date]) {
+    const row = rows.find(x => x.key === "fusionForecast");
+    const audit = julyFusionForecastAudit[date];
+    row.status = audit.status;
+    row.detail = audit.detail;
+    row.sources = audit.sources.map(calendarCoverageSourceDisplay);
   }
   if (date === "2011-06-11") {
     const row = rows.find(x => x.key === "phoneInvitations");
