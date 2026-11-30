@@ -758,6 +758,17 @@ const julyNoAnswerCoverage=julyNoAnswerDates.map(d=>a.calendarCoverageForDate(d)
 check('All 12 July dates with answer records are source-cross-checked',julyAnswerCoverage.length===12&&julyAnswerCoverage.every(x=>x?.status==='source_cross_checked'));
 check('All 19 other July dates are source-reviewed absences for this answer category only',julyNoAnswerCoverage.length===19&&julyNoAnswerCoverage.every(x=>x?.status==='verified_no_entry')&&julyNoAnswerCoverage.every(x=>/source-scoped absence/.test(x.detail)));
 check('July 23 final exam day has no classroom/cooking answer row and does not absorb story dialogue options',b.answerRows('2011-07-23').length===0&&a.calendarCoverageForDate('2011-07-23').categories.find(x=>x.key==='classroomCooking')?.status==='verified_no_entry'&&a.calendarCoverageForDate('2011-07-23').categories.find(x=>x.key==='classroomCooking')?.detail.includes('Post-exam dialogue options are a separate'));
+a.setDate('2011-06-26');
+const july4BeyondBoundary=a.dailyPlanDatebookContent('2011-07-04');
+check('July 4 classroom answer remains hidden eight days ahead by the seven-day future-detail boundary',july4BeyondBoundary.includes('Detailed daily activities remain hidden')&&!july4BeyondBoundary.includes('Pascal'));
+a.setDate('2011-06-27');
+const july4WithinBoundary=a.dailyPlanDatebookContent('2011-07-04');
+check('July 4 classroom answer becomes visible at the seven-day boundary without changing its date',july4WithinBoundary.includes('Pascal'));
+a.setDate('2011-05-26');a.setFuture(false);
+check('Future July academic answers stay excluded from the answer finder unless the explicit future-answer toggle is enabled',!a.answerPage().includes('Daigaku-imo'));
+a.setFuture(true);
+check('Explicit future-answer toggle reveals academic/cooking records without changing saved progress',a.answerPage().includes('Daigaku-imo'));
+a.setFuture(false);
 check('July 13 spelling variation is documented while the consistently supported answer remains canonical',a.calendarCoverageForDate('2011-07-13').categories.find(x=>x.key==='classroomCooking')?.detail.includes('Sphenopalatine ganglion neuralgia')&&b.answerRows('2011-07-13').some(x=>x[4]==='Sphenopalatine ganglioneuralgia'));
 check('July answer provenance exposes Vita/XBSX source limitations and broad-only Switch parity',a.calendarCoverageForDate('2011-07-06').categories.find(x=>x.key==='classroomCooking')?.sources.some(x=>x.includes('Vita'))&&a.calendarCoverageForDate('2011-07-06').categories.find(x=>x.key==='classroomCooking')?.sources.some(x=>x.includes('XBSX'))&&a.calendarCoverageForDate('2011-07-06').categories.find(x=>x.key==='classroomCooking')?.detail.includes('No Switch-specific in-game observation'));
 const julyCoverageDates=a.calendarCoverageAllDates().filter(d=>d.startsWith('2011-07-'));
@@ -773,6 +784,7 @@ a.setDate('2011-05-26');
 
 const calendarCoveragePage=a.coveragePage();
 check('Coverage roadmap shows the aggregate 192-date, 13-category calendar audit',calendarCoveragePage.includes('Calendar completeness · 192 dates')&&calendarCoveragePage.includes('Study opportunities')&&calendarCoveragePage.includes('Part-time job shifts')&&calendarCoveragePage.includes('Verified no entry'));
+check('v0.8.8 app labels and service-worker cache are synchronized',html.includes('App version 0.8.8')&&html.includes('v0.8.8')&&sw.includes('inaba-web-v088-july-classroom-cooking-answers-1')&&!sw.includes('inaba-web-v087-july-fusion-forecast-1'));
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
