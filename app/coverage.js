@@ -69,11 +69,11 @@ function coveragePage(){
  const rows=coverageAudit(),calendarSummary=calendarCoverageAuditSummary();
  const calendarRows=calendarCoverageCategoryDefinitions.map(([key,label])=>{
   const x=calendarSummary.byCategory[key];
-  return [label,x.not_researched,x.indexed_unverified,x.conditional_entry,x.source_conflict,x.save_dependent,x.verified_no_entry];
+  return [label,x.not_researched,x.indexed_unverified,x.conditional_entry,x.source_conflict,x.save_dependent,x.source_cross_checked,x.verified_no_entry];
  });
  const calendarCard=card('Calendar completeness · '+calendarSummary.dateCount+' dates',
   '<p class="small">May 23–November 30, 2011. Counts describe research/indexing states, not gameplay completion. Browse an individual date in Daily Plan for its source notes.</p>'+
-  tbl(['Category','Not researched','Indexed · unverified','Conditional','Source conflict','Save-dependent','Verified no entry'],calendarRows)+
+  tbl(['Category','Not researched','Indexed · unverified','Conditional','Source conflict','Save-dependent','Cross-checked','Verified no entry'],calendarRows)+
   '<p class="small">An empty field is not a verified absence. Verified-no-entry counts remain zero until the relevant sources explicitly support that conclusion.</p><button data-go="Plan">Browse dates in Daily Plan →</button>');
  return heading('Reference / development','Content coverage','Counts are calculated from the current app data. Indexed does not mean complete or verified.')+
  dailyGapCard()+calendarCard+['Daily life','TV World','Velvet Room','Completion'].map(g=>card(esc(g),rows.filter(r=>r.group===g).map(r=>'<section class="coverage-audit-entry"><div class="row"><b>'+esc(r.name)+'</b><span class="coverage-state">'+esc(r.status)+'</span></div><p>'+esc(r.count)+'</p><p class="small">'+esc(r.detail)+'</p><button data-go="'+esc(r.page)+'">Open reference →</button></section>').join(''))).join('')+
