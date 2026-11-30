@@ -76,15 +76,13 @@ const juneBookDateAudit = {
 function calendarCoverageJuneJobShiftRecord(date, record) {
   const weekday = record?.weekday || "";
   const weather = Array.isArray(record?.weather) ? record.weather : [];
-  const rainy = /rain/i.test(String(weather[1] || ""));
-  const candidates = [];
-  if (["Monday","Friday","Saturday"].includes(weekday) && !rainy) candidates.push("Potential job shift: Daycare Assistant (daytime; Monday/Friday/Saturday, not in rain).");
-  if (["Wednesday","Thursday","Friday"].includes(weekday)) candidates.push("Potential job shift: Hospital Janitor (evening; Wednesday/Thursday/Friday; requires the accepted job and Diligence Rank Strong).");
-  if (["Tuesday","Thursday","Saturday"].includes(weekday)) candidates.push("Potential job shift: Tutoring (evening; Tuesday/Thursday/Saturday; requires the accepted job and Understanding Rank Saintly).");
-  const detail = candidates.length
-    ? "Weekly timetable candidates: " + candidates.join(" ") + " Actual availability still depends on accepting the job, meeting its stat gate, and having a free time slot; fixed story events can block a listed shift. Daily worktable jobs and Pub dishwashing are separate recurring options."
-    : "No off-site shift is listed by the consulted weekly timetable for this weekday/weather. Daily worktable jobs and Pub dishwashing are separate recurring options; this does not mean no work is available.";
-  return {value:candidates,detail,sources:["GameFAQs Activities guide"]};
+  const rainyAfternoon = /rain/i.test(String(weather[1] || ""));
+  const candidates = ["Potential job shift: Shiroku Pub Dishwasher (daily evenings; requires Understanding Rank 2; Friday/Saturday/Sunday include a pay bonus)."];
+  if (["Monday","Friday","Saturday"].includes(weekday) && !rainyAfternoon) candidates.push("Potential job shift: Daycare Assistant (Monday/Friday/Saturday afternoons in good weather).");
+  if (["Wednesday","Thursday","Friday"].includes(weekday)) candidates.push("Potential job shift: Hospital Janitor (Wednesday/Thursday/Friday evenings; requires Diligence Rank 3 / Strong).");
+  if (["Tuesday","Thursday","Saturday"].includes(weekday)) candidates.push("Potential job shift: Tutoring (Tuesday/Thursday/Saturday evenings; requires Understanding Rank 5 / Saintly).");
+  const detail = "Weekly timetable candidates: " + candidates.join(" ") + " Daily worktable options are Envelope Folder (daily), Translator (daily; Knowledge Rank 2) and Crane Folder (daily; Diligence Rank 2). Actual availability depends on accepting each job, meeting its stat gate, and having a free time slot; fixed story events can block a listed shift. These are reference candidates, not confirmed shifts in the user's save.";
+  return {value:candidates,detail,sources:["Megami Tensei Wiki Part-Time Jobs","GameFAQs Activities guide"]};
 }
 function calendarCoverageDatebookRecord(date) {
   if (typeof mayCalendarData !== "undefined" && mayCalendarData[date]) return mayCalendarData[date];
