@@ -24,7 +24,7 @@ This batch updates the `studyActivities` category for July 11–17 only. The oth
 | Date | Indexed opportunity | Audit state | Evidence and limitations |
 |---|---|---|---|
 | July 11 | Group study during the fixed daytime story event | Source-cross-checked | Neoseeker and Ludo both describe studying with the group. This is not an extra free-time appointment. |
-| July 12 | After-school study with Yosuke, Chie or Yukiko | Source-cross-checked | Neoseeker lists the three candidates; TenSquare3 independently indexes July 12 study events for Yosuke and Yukiko. Ludo's at-home evening study is a separate activity. |
+| July 12 | After-school study with Yosuke, Chie or Yukiko | Source-cross-checked | Neoseeker lists the three candidates; TenSquare3's XBSX per-Social-Link tables independently index July 12 Study entries under Yosuke, Chie and Yukiko. Ludo's at-home evening study is a separate activity. |
 | July 13 | Study with Kanji | Source-cross-checked | Neoseeker and Ludo both list the study opportunity. Ludo also records a separate at-home study session. |
 | July 14 | Study with Yukiko | Source-cross-checked | Neoseeker lists Yukiko; TenSquare3's optional-events table also indexes a Yukiko study event. |
 | July 15 | Study with Rise; Knowledge only, no relationship points | Source-cross-checked | Neoseeker and Ludo agree on the Knowledge-only nature. The separate room-entry invitation for July 17 must not be conflated with this study. |
