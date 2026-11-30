@@ -18,7 +18,7 @@ Inaba Log combines a date-based daybook, daily planning, quests, classroom and e
 
 ## Current playthrough and verification status
 
-The latest user-provided in-game checkpoint is **May 28, 2011 · Lv 30**; this is context only and is not seeded into app state. The user reports that the live site works and has tested it on mobile. June/July source research was accepted with documented limitations; August/September are source-reviewed but not represented as in-game-confirmed. See [AI_WORKING_README.md](AI_WORKING_README.md) for the operational handoff, user workflow preferences, and verification rules.
+The latest user-provided in-game checkpoint is **May 28, 2011 · Lv 30**; this is context only and is not seeded into app state. The user previously reported that the site worked on mobile; this predates v0.8.4 and is not visual QA for the current release. June/July source research was accepted with documented limitations; August/September are source-reviewed but not represented as in-game-confirmed. See [AI_WORKING_README.md](AI_WORKING_README.md) for the operational handoff, user workflow preferences, and verification rules.
 
 ## Calendar expansion sequence
 
@@ -32,7 +32,7 @@ The published v0.8.4 release includes the identity-name guard and screen-level f
 
 ## Persona research progress (2026-11-29)
 
-The published v0.7.9 main branch contains the core base-level 1–40 Persona foundation: **90 full Persona profiles**, **598 natural skill progression rows**, **183 natural skill definitions**, **6,160 normal two-Persona recipes**, **two fixed special recipes**, and a **205-entry ingredient index**. The all-205 full compendium is still a later milestone. Triangle Spread is not included.
+The v0.7.9 release introduced the core base-level 1–40 Persona foundation: **90 full Persona profiles**, **598 natural skill progression rows**, **183 natural skill definitions**, **6,160 normal two-Persona recipes**, **two fixed special recipes**, and a **205-entry ingredient index**. The all-205 full compendium is still a later milestone. Triangle Spread is not included.
 
 The focused acquisition/prerequisite audit, screen-level spoiler safeguards, Daily Plan redesign, Social Link answer finder and three progression panels are published in v0.8.4. PR #33 merged to `main` at `348022c3dc8867b267f5d965140085b74c614b8b`. GitHub Pages deployment run [46341206460](https://github.com/smudge3000/p0gger0n1/actions/runs/46341206460) completed successfully, and post-merge main smoke run [46341207225](https://github.com/smudge3000/p0gger0n1/actions/runs/46341207225) completed successfully. The final PR-head mocked-DOM suite [46340453991](https://github.com/smudge3000/p0gger0n1/actions/runs/46340453991) passed **565/565** on exact tested branch checkpoint `9509cf4e7827d365c64745a188b393cabcc62725`. Real-browser/mobile visual QA remains outstanding because the live URL could not be retrieved during the verification session.
 
@@ -45,7 +45,7 @@ Inheritance status remains explicit: 77 profiles cross-checked, nine provisional
 
 Skill-card locations and recipe-specific inherited-skill chains are **not indexed**. The 183 skill definitions are natural-skill data only; the fusion matrix stores ingredient pairs and result eligibility, not guaranteed inherited-skill paths. These are deferred enhancements, not silently marked complete.
 
-The v0.8.4 candidate also removes date-based Social Link visibility and filters associated character details across the Social Links, Plan, Calendar, Persona, Search, Quest, Combat, Tier List and strategist surfaces. Existing saved plans, journal, roster and stats remain intact; optional generic encounter-confirmation booleans are written only after explicit user action inside the existing state.done object. No top-level save migration or default personal progress is added.
+Published v0.8.4 also removes date-based Social Link visibility and filters associated character details across the Social Links, Plan, Calendar, Persona, Search, Quest, Combat, Tier List and strategist surfaces. Existing saved plans, journal, roster and stats remain intact; optional generic encounter-confirmation booleans are written only after explicit user action inside the existing state.done object. No top-level save migration or default personal progress is added.
 
 ## Development
 
@@ -69,7 +69,7 @@ PR [#28](https://github.com/smudge3000/p0gger0n1/pull/28) merged into `main` as 
 The June/July accuracy review has been extended to distinguish actual schedule gates from point bonuses and route-dependent invitations. New source checks confirm that the July 15 Strength-Arcana phone trigger has conflicting published rank conditions across club variants and walkthrough routes; no universal rank threshold is safe to encode. Matching-Arcana Personas improve relationship points but are not themselves an availability gate. The July 12 evening-weather disagreement remains unresolved. Calendar-matrix markers, daily walkthrough candidates, and weekly schedule estimates remain separate evidence types. No app code, calendar data, save format, version, or service-worker cache changed in this research-only follow-up. See SOURCES.md and AI_WORKING_README.md for the source-by-source findings and remaining checks.
 
 
-The v0.7.9 Social Links directory still has a date-based visibility limitation. The v0.8.4 candidate removes date-based reveal and shows directory entries only after an explicit encounter confirmation or recorded rank. Once visible, weekly schedules and unlock/job requirements remain advisory: job-shift completion, route choice, multi-contact unlock flags and current-dungeon state are not all represented in the personal save.
+The v0.7.9 Social Links directory had a date-based visibility limitation. Published v0.8.4 removes date-based reveal and shows directory entries only after an explicit encounter confirmation or recorded rank. Once visible, weekly schedules and unlock/job requirements remain advisory: job-shift completion, route choice, multi-contact unlock flags and current-dungeon state are not all represented in the personal save.
 
 ## Historical release note — v0.7.4 June/July availability-gate correction (2026-11-29)
 
@@ -154,18 +154,18 @@ The Plan view now has its own previous/next date browsing controls and a calenda
 
 Activity candidates, study opportunities, invitations and secondary datebook material are grouped into collapsible sections. Date-specific suggested checks are surfaced above the schedule, while source/confidence and missing-information details remain available below. The datebook is reorganized into a selected-date view with events, optional opportunities, answers/books/quests, deadlines, fusion forecast, missables and source/coverage details. Candidate counts are computed only from visible entries so hidden encounter details do not leak through counts.
 
-The candidate app label is v0.8.2 and the service-worker cache key is inaba-web-v082-daily-plan-navigation-1. Existing save compatibility is unchanged: inaba-log-v01, state.slots[date].Afternoon/Evening, state.journal, stable IDs and JSON backup/restore remain intact. No new player-progress fields or migration were introduced. The first post-change run 46329403539 identified two stale test expectations (489 passed, two failed); those assertions were updated without relaxing coverage. GitHub Actions run 46329524703 then passed **491/491** on exact commit f79f67c79f1619c883e305720160fc11922aba4d. The suite is mocked-DOM, not real-device visual QA. This does not add new calendar data or authorize December–January research. No merge or deployment is authorized.
+Historical candidate app label at that checkpoint was v0.8.2 and the service-worker cache key is inaba-web-v082-daily-plan-navigation-1. Existing save compatibility is unchanged: inaba-log-v01, state.slots[date].Afternoon/Evening, state.journal, stable IDs and JSON backup/restore remain intact. No new player-progress fields or migration were introduced. The first post-change run 46329403539 identified two stale test expectations (489 passed, two failed); those assertions were updated without relaxing coverage. GitHub Actions run 46329524703 then passed **491/491** on exact commit f79f67c79f1619c883e305720160fc11922aba4d. The suite is mocked-DOM, not real-device visual QA. This does not add new calendar data or authorize December–January research. No merge or deployment is authorized.
 
 
 ## Social Link and progression research (candidate handoff)
 
-The research handoff [SOCIAL_LINK_PROGRESSION_RESEARCH.md](SOCIAL_LINK_PROGRESSION_RESEARCH.md) now documents the source-backed deadline, stat and level references implemented in the v0.8.4 Daily Plan panels, alongside next-rank answer provenance and source disagreements. The candidate is under review in PR #33; no published-site change or save migration is included.
+The research handoff [SOCIAL_LINK_PROGRESSION_RESEARCH.md](SOCIAL_LINK_PROGRESSION_RESEARCH.md) now documents the source-backed deadline, stat and level references implemented in the v0.8.4 Daily Plan panels, alongside next-rank answer provenance and source disagreements. Historical pre-merge note: this research was then under review in PR #33; it is now included in the published release.
 
 ## v0.8.4 candidate — Daily Plan progression references
 
 The open development candidate adds three collapsed references beneath the existing date-first Daily Plan: Social Link priorities/deadlines, social-stat milestones, and protagonist level readiness. The references derive from the player's saved ranks, stats, level and explicit encounter confirmations; they do not seed or overwrite personal progress. Deadline classifications distinguish hard continuation cutoffs, temporary story lockouts with Golden returns, conservative targets and broad final-availability windows. Date-specific future details remain behind the independent seven-day boundary. Level guidance shows only the current explicitly confirmed encounter band and the next broad range, without inferring encounters from date or level.
 
-The existing Social Link answer finder remains the foundation. Basketball and Music route-specific answer data stays isolated, and the existing save format (inaba-log-v01), afternoon/evening plan slots, journal and JSON backup/restore are preserved. Candidate v0.8.4 is not live; PR #33 remains open and unmerged. GitHub Pages remains the only hosting target.
+The existing Social Link answer finder remains the foundation. Basketball and Music route-specific answer data stays isolated, and the existing save format (inaba-log-v01), afternoon/evening plan slots, journal and JSON backup/restore are preserved. Historical pre-merge note: candidate v0.8.4 had not yet been merged or published. GitHub Pages remains the only hosting target.
 
 
 ## 2026-11-29 — Next-rank answer source verification follow-up
