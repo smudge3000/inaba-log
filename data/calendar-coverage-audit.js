@@ -42,7 +42,10 @@ const calendarCoverageSourceLabels = {
   megatenCooking: "Megami Tensei Wiki Persona 4 Golden Cooking list",
   ludoJuly: "Ludo.guide Persona 4 Golden July walkthrough (community-verified; July 1–16)",
   tenSquareOptionalEventsXbsx: "TenSquare3 Optional Events guide (XBSX heading; shared P4G reference only)",
-  steamJulyGuide: "Steam Community Persona 4 Golden achievement walkthrough (community guide)"
+  steamJulyGuide: "Steam Community Persona 4 Golden achievement walkthrough (community guide)",
+  kadfcVita: "KADFC Persona 4 Golden walkthrough (Vita guide)",
+  playstationTrophiesPs4: "PlayStationTrophies Persona 4 Golden trophy guide (PS4 reference)",
+  gamefaqsSwitchListedVitaGuide: "GameFAQs guide listed under Switch; guide body identifies Vita"
 };
 function calendarCoverageSourceDisplay(sourceId) {
   return calendarCoverageSourceLabels[sourceId] || sourceId;
@@ -120,6 +123,15 @@ const julyEveningHangoutsAudit = {
 const julyDayOffInvitesAudit = {
   "2011-07-03": {status:"source_conflict",detail:"Neoseeker's July walkthrough places the Ayane/Yumi and Daisuke day-off event on Sunday, July 3; the Golden calendar independently marks a July 3 Special Social Link Invite for Strength and Sun (+10 each, with the Sun bonus tied to Ayane). TenSquare3's Day Off Invites index lists Ayane and Daisuke as 07/02 Sunday, but July 2, 2011 was Saturday. Preserve this date/weekday discrepancy rather than silently rewriting the source; July 3 remains the event date supported by Neoseeker and the Golden calendar. The July 2 Sun phone trigger is a separate record. No direct North American Switch observation is claimed.",sources:["neoseekerJuly","tenSquareDayOffInvites","goldenCalendarDayOffInvites"]},
   "2011-07-17": {status:"conditional_entry",detail:"Neoseeker and TenSquare3 both describe the July 17 group event involving Kou/Daisuke, Chie and Yukiko; the Golden calendar marks Strength, Priestess and Chariot special-invite bonuses on July 17. This is the same group-study event recorded in studyActivities, not a second appointment. It requires accepting the July 15 invitation. Published references disagree on the Strength-rank condition across club variants, so retain the event as conditional and do not add a universal rank gate. These are cross-checked Golden guide references, not direct North American Switch observations.",sources:["neoseekerJuly","tenSquareDayOffInvites","goldenCalendarDayOffInvites","samuraiJuly"]}
+};
+
+const julyPhoneInvitationsAudit = {
+  "2011-07-02": {status:"source_conflict",detail:"Zoel's chronological Persona 4 Golden Vita walkthrough places the Sun-Arcana activity on July 3 and labels it available by a 'Phone Call from Yesterday', supporting July 2 as the invitation trigger; Neoseeker's July walkthrough also supports the prior-day call. The Golden calendar's Japanese guidebook-derived availability matrix places a Phone1 marker on July 3 under a different Arcana column, and its legend defines Phone1 as a call marker. TenSquare3's XBSX optional-events tables separately list a July 3 Phone Call relationship-point entry conditioned on accepting the Sun invite; that row does not establish that the original invitation trigger moves to July 3. Keep the existing July 2 trigger and July 3 accepted activity, while preserving the matrix alignment conflict. No direct North American Switch observation is claimed.",sources:["zoelJulyVita","neoseekerJuly","goldenCalendar","tenSquareOptionalEventsXbsx"]},
+  "2011-07-15": {status:"source_conflict",detail:"The room-entry call is consistently placed on July 15 for the conditional July 17 event, but published eligibility notes do not reconcile into one Strength-rank threshold. Zoel's older Vita walkthrough gives a narrow rank window; TenSquare3's XBSX optional-events tables list different conditions for the Football and Basketball club variants (below Rank 10 for one, below Rank 4 or above Rank 7 for the other); KADFC's Vita walkthrough and the PS4 trophy guide describe the Basketball restriction around ranks 5–6 without establishing the same rule for Soccer. A maxed link is also reported as ineligible. Preserve route-specific disagreement, keep the call on July 15 and the accepted activity on July 17, and do not encode a universal prerequisite. These are supplementary Golden references, not direct North American Switch observations.",sources:["neoseekerJuly","zoelJulyVita","tenSquareOptionalEventsXbsx","kadfcVita","playstationTrophiesPs4"]}
+};
+const julyInvitationTriggersAudit = {
+  "2011-07-02": {status:"source_conflict",detail:"This trigger note concerns the July 2 Sun-Arcana invitation only. Zoel's P4G Vita walkthrough describes the July 3 activity as following a phone call from the previous day; the Golden calendar's July 3 Phone1 marker appears under a different Arcana column, and TenSquare3's XBSX optional-events table separately lists a July 3 phone-call relationship-point entry after accepting the Sun invite. Retain July 2 as the trigger and July 3 as the activity date; do not repurpose the day-off index's separate July 2 weekday/date mismatch as phone evidence. The Golden-calendar alignment remains unresolved.",sources:["zoelJulyVita","neoseekerJuly","goldenCalendar","tenSquareOptionalEventsXbsx"]},
+  "2011-07-15": {status:"source_conflict",detail:"The July 15 room-entry check is the trigger condition for the July 17 invitation, not the July 17 event itself. Guides disagree about Strength-rank eligibility across the Football/Soccer and Basketball variants. Keep the trigger on July 15, leave the rank gate unresolved, and do not turn the July 17 study/day-off event into a second appointment.",sources:["neoseekerJuly","zoelJulyVita","tenSquareOptionalEventsXbsx","kadfcVita","playstationTrophiesPs4"]}
 };
 
 const julyClassroomCookingAudit = {
@@ -210,6 +222,8 @@ function calendarCoverageForDate(date) {
     if (key === "jobShifts" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "studyActivities" && month === "07" && julyStudyActivitiesAudit[date]) status = julyStudyActivitiesAudit[date].status;
     if (key === "eveningHangouts" && month === "07" && julyEveningHangoutsAudit[date]) status = julyEveningHangoutsAudit[date].status;
+    if (key === "phoneInvitations" && month === "07" && julyPhoneInvitationsAudit[date]) status = julyPhoneInvitationsAudit[date].status;
+    if (key === "invitationTriggers" && month === "07" && julyInvitationTriggersAudit[date]) status = julyInvitationTriggersAudit[date].status;
     if (key === "dayOffInvites" && month === "07" && julyDayOffInvitesAudit[date]) status = julyDayOffInvitesAudit[date].status;
     if (key === "classroomCooking" && answers.length) status = "indexed_unverified";
     if (key === "classroomCooking" && month === "06" && ["2011-06-08","2011-06-12","2011-06-13","2011-06-15","2011-06-20","2011-06-27","2011-06-29","2011-06-30"].includes(date)) status = "source_cross_checked";
@@ -238,7 +252,13 @@ function calendarCoverageForDate(date) {
     let value = record ? record[field] : null;
     let detail = "";
     let sourceLabels = [];
-    if (key === "dayOffInvites" && month === "07" && julyDayOffInvitesAudit[date]) {
+    if (key === "phoneInvitations" && month === "07" && julyPhoneInvitationsAudit[date]) {
+      detail = julyPhoneInvitationsAudit[date].detail;
+      sourceLabels = julyPhoneInvitationsAudit[date].sources.map(calendarCoverageSourceDisplay);
+    } else if (key === "invitationTriggers" && month === "07" && julyInvitationTriggersAudit[date]) {
+      detail = julyInvitationTriggersAudit[date].detail;
+      sourceLabels = julyInvitationTriggersAudit[date].sources.map(calendarCoverageSourceDisplay);
+    } else if (key === "dayOffInvites" && month === "07" && julyDayOffInvitesAudit[date]) {
       detail = julyDayOffInvitesAudit[date].detail;
       sourceLabels = julyDayOffInvitesAudit[date].sources.map(calendarCoverageSourceDisplay);
     } else if (key === "eveningHangouts" && month === "07" && julyEveningHangoutsAudit[date]) {
