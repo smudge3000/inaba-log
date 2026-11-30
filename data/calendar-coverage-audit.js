@@ -130,7 +130,7 @@ function calendarCoverageForDate(date) {
     if (key === "books" && month === "06" && date === "2011-06-28") status = "source_cross_checked";
     if (key === "shopStock" && month === "06" && juneShopStockAudit[date]) status = "indexed_unverified";
     if (key === "shopStock" && month === "06" && ["2011-06-11","2011-06-19"].includes(date)) status = "source_conflict";
-    if (key === "shopStock" && month === "06" && ["2011-06-05","2011-06-12"].includes(date)) status = "source_cross_checked";
+    if (key === "shopStock" && month === "06" && ["2011-06-05","2011-06-12","2011-06-28"].includes(date)) status = "source_cross_checked";
     if (key === "shopStock" && month === "06" && date === "2011-06-26") status = "source_conflict";
     if (key === "walkthroughReferences" && sources.length) status = sourceConflict ? "source_conflict" : "indexed_unverified";
     if (key === "fusionForecast" && month === "06" && calendarCoverageHasContent(value)) status = "indexed_unverified";
