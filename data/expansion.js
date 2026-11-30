@@ -25,7 +25,7 @@ const linkDirectory=[
 ['Justice','Nanako','2011-05-03','Variable night',[],null,'Living room','Availability depends on story and dungeon; Expression gates'],
 ['Hermit','Fox','2011-05-05','Quest',[],null,'Shrine','Complete ema requests; reporting can spend time'],
 ['Fortune','Naoto','2011-10-21','Day',[1,2,3,6],null,'Classroom 1F / floodplain','Knowledge 5 and Courage 5; seek man in black','Knowledge',5],
-['Strength','Sports club','2011-04-19','Day',[2,4,6],false,'School gym entrance','Join basketball or soccer; school and exams affect schedule'],
+['Strength','Kou/Daisuke','2011-04-19','Day',[2,4,6],false,'School gym entrance','Join basketball or soccer; school and exams affect schedule'],
 ['Hanged Man','Naoki','2011-06-10','Day',[1,2,3,4],false,'North shopping district','Talk on three occasions; Understanding 3','Understanding',3],
 ['Death','Hisano','2011-06-05','Day',[0],false,'Riverbank','Devil rank 4; Sundays and holidays'],
 ['Temperance','Eri','2011-04-25','Day',[1,5,6],false,'South shopping district bus stop','Work at daycare twice'],
@@ -33,7 +33,7 @@ const linkDirectory=[
 ['Tower','Shu','2011-05-26','Night',[2,4,6],true,'South shopping district bus stop','Tutor job; Understanding 5','Understanding',5],
 ['Star','Teddie','2011-06-24','Story',[],null,'Automatic','Advances through story'],
 ['Moon','Ai','2011-04-26','Day',[3,4,5],false,'Classroom 1F','Strength rank 4; Courage 3; accept invitation','Courage',3],
-['Sun','Cultural club','2011-04-25','Day',[1,2,4],true,'Practice building 1F','Join music or drama; exams and breaks affect schedule'],
+['Sun','Ayane/Yumi','2011-04-25','Day',[1,2,4],true,'Practice building 1F','Join music or drama; exams and breaks affect schedule'],
 ['Judgement','Story link','2011-12-03','Story',[],null,'Automatic','Advances through story'],
 ['Jester','Adachi','2011-05-13','Special',[],null,'Junes by day / south shopping district by night','Rank 6 by November 1; fixed dates'],
 ['Aeon','Marie','2011-04-18','Day',[3,6,0],false,'Velvet Room entrance','Talk to Marie; holidays and December affect schedule']
