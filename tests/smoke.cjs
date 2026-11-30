@@ -49,7 +49,7 @@ check('Quest journal search remains functional with spoiler-filtered rows',quest
 a.setQuestQuery('');a.setTab('Open');
 check('May 24 lunch prerequisite is documented',a.mayCalendarData['2011-05-24'].interactions.some(x=>x[0].includes('Sweet & Sour Pork')&&x[3].length>0));
 check('May 25 new night jobs indexed',a.mayCalendarData['2011-05-25'].interactions.some(x=>x[0].includes('New night jobs')));
- check('May 25 lists Pub Dishwasher and preserves its disputed Understanding requirement',a.mayCalendarData['2011-05-25'].interactions.some(x=>x[0]==='New night jobs posted'&&x[3].includes('Pub Dishwasher')&&x[3].includes('Rank 2 in Megami Tensei Wiki')&&x[3].includes('Reliable (Rank 3)')&&x[3].includes('pre-existing work-table job')));
+ check('May 25 lists Pub Dishwasher and preserves its disputed Understanding requirement',a.mayCalendarData['2011-05-25'].interactions.some(x=>x[0]==='New night jobs posted'&&x[3].includes('Pub Dishwasher')&&x[3].includes('Rank 2 in Megami Tensei Wiki')&&x[3].includes('Reliable/Rank 3')&&x[3].includes('pre-existing work-table job')));
 check('May 26 classroom answer indexed',a.mayCalendarData['2011-05-26'].interactions.some(x=>x[0].includes('Classroom answer')));
 check('May 29 Witch Detective condition indexed',a.mayCalendarData['2011-05-29'].interactions.some(x=>x[0].includes('day-off event')&&x[3].includes('Witch Detective')));
 check('May 31 lunch prerequisite is documented',a.mayCalendarData['2011-05-31'].interactions.some(x=>x[0].includes('Yakiniku Bento')&&x[3].length>0));
