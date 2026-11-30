@@ -135,7 +135,7 @@ The published v0.7.9 site still has the older identity-name guard until this can
 
 ### User's latest confirmed playthrough checkpoint and working preferences (2026-11-29)
 
-- **Current in-game date: May 23, 2011.** This is the user's latest explicitly confirmed playthrough date. Treat it as a checkpoint, not proof that any particular character, event, dungeon, rank, or prerequisite has been encountered or completed.
+- **Current in-game date: May 28, 2011.** This is the user's latest explicitly confirmed playthrough date. Treat it as a checkpoint, not proof that any particular character, event, dungeon, rank, or prerequisite has been encountered or completed.
 - Do not infer progress beyond what the user explicitly confirms. The calendar date alone never confirms an identity or story event.
 - The user has personally confirmed that the live site works and that their testing so far has been on mobile. Do not keep asking them to prove that the site works or request screenshots as a prerequisite to continuing research.
 - Desktop-browser and offline checks have not been reported as completed. These are useful technical QA items, but they are not blockers for source research or game-accuracy work and must not be presented as tasks the user needs to perform.
@@ -265,7 +265,7 @@ A mocked-DOM or simulated test is not a real browser/device test. A successful P
 - The user is not expected to know coding, Git, repository structure, or test tooling. Handle technical work autonomously and explain outcomes in plain language; do not delegate routine code/repository checks to the user.
 - The user's priority is game accuracy. Do not make visual QA, desktop testing, or offline testing a prerequisite for continuing source research unless the specific task actually depends on it.
 - The user reports that the live site works and has personally tested it on mobile. Do not ask for screenshots or repeat requests for the user to confirm basic site functionality. Desktop and offline testing remain unreported, not user-assigned tasks.
-- The latest confirmed in-game date is May 23, 2011. Ask for gameplay observations only when the user has reached a relevant date or event and an in-game check is genuinely necessary.
+- The latest confirmed in-game date is May 28, 2011. Ask for gameplay observations only when the user has reached a relevant date or event and an in-game check is genuinely necessary.
 
 - Be friendly, direct, and manageable in scope.
 - Do not address the user by name.
@@ -413,7 +413,7 @@ Verified published baseline on 2026-11-29:
 - Main smoke run 46297433734 passed 386/386. GitHub Pages deployment run 46297433487 completed successfully.
 - GitHub Pages is the only production host. Do not use Netlify or Netlify previews.
 - The live v0.7.9 has the older identity-name guard. The stricter screen-level spoiler filtering described above is part of the v0.8.0 candidate, not the live site.
-- The user's latest explicitly confirmed in-game checkpoint remains May 23, 2011.
+- The user's latest explicitly confirmed in-game checkpoint is May 28, 2011.
 - No real-browser visual inspection, independent desktop QA or offline visual QA is claimed. The smoke suite uses a mocked DOM.
 - No save key, schema, stable ID, JSON backup format, personal roster, inventory or calendar progress was changed by PR #28.
 
@@ -1218,3 +1218,17 @@ Build a row-by-row card catalogue with stable card IDs, canonical P4G skill name
 - GameFAQs CP values are base values; show the 1.51× matching Arcana Persona bonus separately. The answer UI shows stat-gated best choices alongside viable alternatives and never guarantees an immediate rank-up.
 - New reference data lives in `data/social-progression.js`; UI logic lives in `app/social-progression.js`. `inaba-log-v01`, `state.slots`, `state.journal`, stable IDs and JSON backup/restore remain unchanged.
 - Historical next-step note, superseded by v0.8.4: the deadline/stat/level panels are implemented and covered by regression tests. Continue source-verified next-rank answer expansion, update PR #33 with the final Actions result, and keep December–January calendar expansion, fishing/bug-catching research, merge and deployment out of scope.
+
+
+## 2026-11-29 — Social Link answer expansion, stage 2
+
+- Verified PR #33 is open/unmerged and the existing development branch is the active work branch. No main-branch change, merge, deployment or hosting change was made.
+- Added eight subsequent CP-bearing rank-up dialogue records in `data/social-progression.js`: Magician 4→5, Priestess 4→5, Hierophant 4→5, Justice 3→4, Strength 4→5 (Basketball/Kou), Temperance 3→4, Sun 4→5 (Music/Ayane), and Jester 3→4.
+- The new records preserve the source-listed prompt wording, answer alternatives, base CP values, rank mappings and applicable stat requirements. Each is explicitly marked `single_source` because exact CP values are taken from GameFAQs TenSquare3 and have not been independently cross-checked answer-by-answer.
+- Updated `app/social-progression.js` to distinguish tied selectable-best answers and display explicit CP confidence. The 1.51× matching-Arcana Persona multiplier remains separate from base CP.
+- The Music rank 4→5 record omits the scene-level Talk/Leave branch because it is non-point progression; its subsequent CP-bearing dialogue is indexed. Chariot 3→4 is deferred because its source section contains a relationship-sensitive scene choice needing separate classification.
+- Updated regression tests for the eight exact rank mappings, branch isolation, source confidence, gate/choice requirements, excluded categories, separate multiplier, tied-best labels and rendered Hierophant rank 4→5 output.
+- Updated `SOCIAL_LINK_PROGRESSION_RESEARCH.md`, `SOURCES.md`, `ROADMAP.md`, `PERSONA_RESEARCH_SPEC.md`, and `README.md` in the same branch.
+- Candidate app/cache remain v0.8.4 / `inaba-web-v084-daily-progression-1`; no save key/schema, personal progress, plan slots, journal, backup/restore, stable IDs, encounter confirmation or seven-day boundary were changed.
+- Full smoke suite and complete PR diff review are pending after this documentation synchronization. Do not report passing tests until the new Actions run is observed.
+- Next priority: continue source-verifiable CP-bearing rank-up dialogue coverage. Keep romance/friendship outcomes, optional hangouts, day-off invitations, story decisions, automatic progression, quests and non-point choices in separate classifications. Do not start December–January calendar, fishing or bug-catching work. PR #33 remains open/unmerged; no deployment or merge is authorized.
