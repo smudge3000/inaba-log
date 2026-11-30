@@ -21,8 +21,8 @@ This section supersedes older handoffs below. Historical checkpoints remain for 
 ## Current May 28–29 invitation audit
 
 - Active branch: `audit/may28-29-invitation-events-2026-11-30`. Always verify the latest branch head before testing or merging.
-- May 28 phone invitation and its trigger conditions are now separate records. Zoel's Vita guide says a random Daisuke call does not occur above Strength Rank 4; GameFAQs Switch/XBSX sources distinguish Kou/Basketball (Rank 4+ gate) from Daisuke/Soccer (no Rank 4 gate, but no call if maxed). The route/rank conflict is preserved.
-- May 29 accepted Strength-club day-off outing is separate from the May 28 phone call. The Witch Detective book is a missable reward; the Switch/XBSX guide requires Steamy Bathhouse cleared, and the Golden Calendar choice table says "Sure" then "Thanks".
+- May 28 phone invitation and its trigger conditions are now separate records. Zoel's Vita guide says a random Daisuke call does not occur above Strength Rank 4; GameFAQs Vita/XBSX sources distinguish Kou/Basketball (Rank 4+ gate) from Daisuke/Soccer (no Rank 4 gate, but no call if maxed). The route/rank conflict is preserved.
+- May 29 accepted Strength-club day-off outing is separate from the May 28 phone call. The Witch Detective book is a missable reward; the Vita/XBSX guide requires Steamy Bathhouse cleared, and the Golden Calendar choice table says "Sure" then "Thanks".
 - The Golden Calendar also marks Strength Phone1 on May 29, but does not identify caller or target date. This marker is separate from the May 28 call.
 - The Golden Calendar's special Chariot/Strength invite (+10 each) is a separate conditional event requiring Kanji rescued. Do not merge its rescue gate into the Witch Detective outing or double-count it as a guaranteed second appointment; the source relationship/time slot is unresolved.
 - Neoseeker's direct May page returns 403; use indexed excerpts only. Zoel is a Vita guide; TenSquare3 is XBSX; the Golden Calendar is Japanese guidebook-derived. Preserve these platform/source limitations.
