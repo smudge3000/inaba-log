@@ -53,10 +53,11 @@ const socialPlanSources={
  keyDates:{label:'PlayStation Trophies · Golden key dates',url:'https://www.playstationtrophies.org/game/persona-4-golden-ps4/guide/persona-4-golden-key-dates-list'},
  marie:{label:'Evergamer · Marie Social Link guide',url:'https://persona4revival.evergamer.com/marie-social-link'},
  nanako:{label:'ArcanaFuse · Nanako Social Link guide',url:'https://arcanafuse.com/p4-golden/social-links/nanako-dojima/'},
- dojima:{label:'Evergamer · Social Link stat requirements',url:'https://persona4revival.evergamer.com/persona-4-social-links'},
+ dojima:{label:'Quest Compendium · Dojima Social Link',url:'https://questcompendium.com/guides/persona-4-golden/ryotaro-dojima/'},
  stats:{label:'Megami Tensei Wiki · Social Stats',url:'https://megatenwiki.com/wiki/Social_Stats'},
  jobs:{label:'Evergamer · Social Stats and jobs',url:'https://persona4revival.evergamer.com/social-stats'},
  level:{label:'LastWord on Gaming · Recommended boss levels',url:'https://lastwordongaming.com/2023/02/15/persona-4-golden-recommended-boss-level-guide/'},
+ levelOverview:{label:'Evergamer · Golden boss level table',url:'https://persona4revival.evergamer.com/persona-4-bosses'},
  party:{label:'GameFAQs · Social Link abilities',url:'https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/gameplay-mechanics'}
 };
 const socialProgressionDeadlineData=[
