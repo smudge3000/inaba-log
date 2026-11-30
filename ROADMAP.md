@@ -688,3 +688,20 @@ Next implementation phase: add a normalized source-backed dataset and integrate 
 - Story progression, quest-based progression, disputed data and unindexed data are labelled instead of fabricated.
 - The answer finder does not promise an immediate rank-up and does not expose details beyond the tracked next rank or the independent seven-day future-detail boundary.
 - Deadline, stat milestone and protagonist-level reference data are staged separately for the next Plan integration step.
+
+## 2026-11-30 — Daily Plan progression integration (candidate v0.8.4)
+
+- [x] Audit the staged Social Link deadline, stat milestone and protagonist level reference arrays against the progression research handoff and independent P4G sources.
+- [x] Separate four deadline classes: hard continuation cutoff, temporary story lockout with Golden return, conservative completion target and broad final-availability window.
+- [x] Remove the unsupported October 31 permanent-missable Justice reminder; the Golden return is represented as a temporary lockout instead.
+- [x] Add collapsible Social Link priority/deadline, social-stat milestone and protagonist-level readiness panels beneath the existing daily plan.
+- [x] Derive stat progress from the existing saved stat ranks; never estimate daily stat gains or guaranteed rank-up dates.
+- [x] Gate identity-specific deadline rewards and later stat gates behind encounter confirmation and the independent seven-day future-detail boundary.
+- [x] Gate level bands behind explicit encounter flags and show only the current confirmed band plus the next broad progression window. Never infer encounter access from date, level or area.
+- [x] Preserve the existing inaba-log-v01 save key, state.slots[date].Afternoon/Evening, state.journal, stable IDs and JSON backup/restore.
+- [x] Keep the player's reported save snapshot out of default state and reference data.
+- [ ] Verify the final Actions run on the synchronized documentation checkpoint and inspect the complete PR diff.
+- [ ] Real-browser/device visual QA remains unclaimed; the automated suite uses a mocked DOM.
+- [ ] PR #33 remains open/unmerged; no deployment or merge is authorized.
+
+Implementation files: data/social-progression.js, app/social-plan.js, index.html, sw.js and tests/smoke.cjs. Social Link answer coverage remains a source-backed first stage; unindexed answers are not fabricated. Fishing/bug-catching and December–January calendar expansion remain out of scope.
