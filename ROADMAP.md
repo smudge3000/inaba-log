@@ -22,7 +22,7 @@ Only after these Persona research priorities are satisfactorily addressed may fi
 
 ### v0.8.10 candidate — July study opportunities and reference visibility
 
-- July 11–15 and July 17 study records are source-cross-checked with platform caveats; July 16 remains indexed/unverified because the exact candidate list lacks North American Switch-specific corroboration. No absence is inferred for the other July dates.
+- July 11–15 and July 17 study records are source-cross-checked with platform caveats; July 16 retains its source-conflict classification because guides disagree about Rise, while the Vita-only reference is explicitly excluded from Switch-equivalence claims. No absence is inferred for the other July dates.
 - Proposed aggregate for 2,496 date/category rows: 2,003 not researched; 233 indexed/unverified; 79 verified no entry; 31 conditional; 57 source conflicts; 36 save-dependent; 57 cross-checked. These classifications remain distinct.
 - Generic Persona combat/fusion reference data and generic enemy combat data are visible without encounter confirmation. Bathhouse enemy names appear only for floors explicitly marked reached. Persona acquisition/story/provenance fields, later-area progression gates and boss/story-specific details remain protected.
 - Daily Plan names, interaction candidates, conditions and activity details are visible for the tracked in-game day and the next seven in-game days. Time-sensitive missable reminders remain visible beyond seven days; other future daily details remain hidden.
