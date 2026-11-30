@@ -4,7 +4,7 @@ Inaba Log is an unofficial fan-made Persona 4 Golden companion. Data entries are
 
 ## May–June job-shift audit correction — 2026-11-30
 
-Date-specific potential shifts are now generated for May 23–31 as well as June 1–30. The daily list distinguishes at-home work-table jobs from afternoon Daycare Assistant shifts and the three May 25 night jobs. A candidate shift is not evidence that the player applied, accepted the job, meets the gate, received permission to leave home at night or completed work.
+Date-specific potential shifts are indexed for May 23–31 and June 1–30. The Daily Plan distinguishes at-home work-table jobs from afternoon Daycare Assistant shifts and the three May 25 night jobs. A candidate shift is not evidence that the player applied, accepted the job, meets the gate, received permission to leave home at night or completed work.
 
 - Envelope Constructor / Folder: daily at the work table; no stat gate in the consulted guide tables; raises Diligence.
 - Translator: daily at the work table; Knowledge Rank 2; raises Expression.
@@ -14,7 +14,7 @@ Date-specific potential shifts are now generated for May 23–31 as well as June
 - Hospital Janitor: Wednesday/Thursday/Friday nights from May 25; Diligence Rank 3 / Strong; bus to hospital; raises Courage; Sayoko's Devil link starts on the second hospital shift. The job is listed as available in rainy weather.
 - Tutor: Tuesday/Thursday/Saturday nights from May 25; Understanding Rank 5 / Saintly; bus to the tutor workplace; raises Expression and Knowledge; leads to Shu's Tower link.
 
-The June shift audit previously stated the Pub Dishwasher Understanding Rank 2 requirement as if uncontested. That was too definite. The date-level job-shift category now exposes the Dishwasher gate conflict on every date where the job is available, while retaining the weekday and weather-based candidate schedules for other jobs. The aggregate remains 2,496 date/category checks; the classifications change because the unresolved Dishwasher gate is now visible rather than silently represented as a settled requirement.
+The earlier June shift audit stated the Pub Dishwasher Understanding Rank 2 requirement as if uncontested. That was too definite. The date-level job-shift category now exposes the Dishwasher gate conflict on every date where the job is available, while retaining weekday and weather-based candidates for other jobs. The 2,496 date/category row total is unchanged; classifications shift because the unresolved gate is now visible.
 
 Sources: [Megami Tensei Wiki Part-Time Jobs](https://megatenwiki.com/wiki/Part-Time_Jobs); [GameFAQs Activities guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/activities); [RPG Site part-time jobs guide](https://www.rpgsite.net/feature/9822-persona-4-golden-part-time-jobs-every-job-requirements-rewards); [Neoseeker May walkthrough](https://www.neoseeker.com/p4golden/May) and [June walkthrough](https://www.neoseeker.com/p4golden/June) (indexed excerpts; direct monthly-page retrieval returned 403).
 
@@ -1118,3 +1118,21 @@ The answers are cross-checked as Persona 4 Golden English game data. Direct Nort
 PR #41 was squash-merged to main at `2089e14c1b88161d512f5f5c7bd6a8fd841ec3b6`. Its PR smoke run 46453334693 passed 617/617. The main-branch audit totals are 2,003 not researched, 238 indexed/unverified, 79 verified no entry, 32 conditional, 57 source conflicts, 36 save-dependent and 51 source-cross-checked (2,496 total). The v0.8.8 app/cache is published on GitHub Pages: deployment 46453752265 succeeded and post-merge main smoke 46453753212 passed.
 
 This batch updates only July classroom/exam/cooking answer provenance and coverage classifications. It does not modify personal progress, accepted jobs, save keys/schema, localStorage compatibility, JSON backup/restore, encounter confirmation or the seven-day future-detail boundary. No visual QA or in-game observation is claimed.
+
+## June 1–30 named meeting candidates and location cross-check (2026-11-30)
+
+The June daily candidate arrays now translate the Neoseeker daily walkthrough's Arcana labels into named people and location guidance. This is a data-labeling improvement, not a claim that all Social Links are guaranteed to appear or that all 13 calendar categories are complete.
+
+- [Neoseeker — Persona 4 Golden June walkthrough](https://www.neoseeker.com/p4golden/June) (indexed search excerpts accessed 2026-11-30; direct page retrieval returned 403). Its daily "Daytime Meetings" and "Night Meetings" lists supply the date-by-date candidate names/Arcana. These are route candidates, not proof of guaranteed availability.
+- [hXcHector — Persona 4 Golden Social Links](https://www.hxchector.com/persona-4-golden-walkthrough/social-links/) (accessed 2026-11-30). Supplies character identities and location alternatives, including school floors, Shopping District locations, the Dojima residence, job bus stop and Samegawa Flood Plain.
+- [Steam Community — True Ending Guide (Social Links)](https://steamcommunity.com/sharedfiles/filedetails/?id=2512372178) (accessed 2026-11-30). Supplementary schedule/location cross-check. Its Sun club location says Practice Building 2F, while hXcHector lists Practice Building 1F; the data preserves the floor disagreement rather than choosing one.
+- [Megami Tensei Wiki — Golden Calendar](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) (accessed 2026-11-30). Supports date/time availability markers and explains that party-member/school-friend night availability represents Shopping District evening hangouts. The page itself warns that its matrix is Japanese guidebook-derived and can contain date discrepancies.
+- [GameFAQs — TenSquare3 June walkthrough](https://gamefaqs.gamespot.com/switch/371758-persona-4-golden/faqs/81937/june) (accessed 2026-11-30). Useful chronological examples and cross-checks, but its guide heading explicitly says XBSX. Do not call it direct North American Switch observation.
+
+### Mapping and limitations
+
+The daily candidate rows now use names such as Yukiko, Ai, Kou/Daisuke, Marie, Sayoko, Chie, Nanako, Shu, Dojima, Hisano, Eri, Kanji, Naoki and Adachi, with location text and prerequisites. The Strength route remains Kou (Basketball) versus Daisuke (Soccer); the Sun route remains Ayane (Music) versus Yumi (Drama). Only the character matching the player's club is available. The two club branches are not merged into one guaranteed character.
+
+Night listings for party members and school friends are described as optional evening hangouts where appropriate, not automatically as Social Link rank-up events. Job-linked entries identify the Bus Stop and the relevant Daycare, Hospital Janitor or Tutor job; appearing in a guide list does not prove the player's job was accepted or the shift is personally available. Adachi's day/night locations remain distinct and rank-dependent. Dojima/Nanako share the family evening and availability depends on who is home. Hisano requires Devil Rank 4 and a Sunday/holiday. Ai requires Strength Rank 4 and Courage Rank 3. Naoki requires the post-June-8 introduction and repeated conversations; the link itself requires Understanding Rank 3.
+
+The June candidate lists remain source-attributed and conditional. Neoseeker's direct page is blocked, and the location sources are general English Golden guides/community references, not direct North American/USA Switch observations. This batch does not complete June's other 12 audit categories, nor does it verify every rank-specific location or save-dependent appearance.
