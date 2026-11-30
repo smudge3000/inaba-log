@@ -1,39 +1,41 @@
-# CURRENT HANDOFF — PR #54 merged; May–June source audit in progress (2026-11-30)
+# CURRENT HANDOFF — PR #54 and #55 merged; May–June completeness audit active (2026-11-30)
 
 This section supersedes the older current handoff below. Historical checkpoints are retained for provenance only; never follow obsolete branch, version, merge or next-task instructions.
 
 ## Verified repository / publication checkpoint
 
-- Repository: https://github.com/smudge3000/p0gger0n1; default branch main; GitHub Pages ONLY. Never use Netlify.
-- PR #54: https://github.com/smudge3000/p0gger0n1/pull/54 — merged.
-- Final PR head: ae4a1aa corrected in final commit b164a658c5417d2b4659f88b00f29deabe6d3037; merge commit and current main: 84af622fafaed91259a95235901122d3eed5f2da.
-- Earlier PR smoke run #1103 on head ae4a1aa2927700b199b697b92d291744770ea9ee failed 655/656 because its Pub Dishwasher assertion expected different wording from the entry. The final PR added commit b164a658 to correct the assertion wording; do not describe run #1103 as passing.
-- Post-merge main smoke run https://github.com/smudge3000/p0gger0n1/actions/runs/46518547125 passed 656/656 on merge commit 84af622fafaed91259a95235901122d3eed5f2da.
-- GitHub Pages build/deploy run https://github.com/smudge3000/p0gger0n1/actions/runs/46518544348 succeeded for that same merge commit. Live URL browser fetch was unavailable; deployment is verified, but live visual inspection and runtime service-worker verification are not claimed.
-- PR #54 changed data/may-calendar.js, tests/smoke.cjs, SOURCES.md, and AI_WORKING_README.md. It adds Pub Dishwasher, distinguishes the three new night jobs from pre-existing Origami Crane Folder, and preserves the Understanding requirement disagreement. It does not finish the May 23–31 job-shift audit or the 39-date/13-category audit.
-- Current calendar audit aggregate remains 2,496 rows: 2,003 not researched; 228 indexed/unverified; 79 verified no entry; 24 conditional; 62 source conflicts; 36 save-dependent; 64 source-cross-checked.
+- Repository: https://github.com/smudge3000/p0gger0n1; default branch `main`; GitHub Pages ONLY. Never use Netlify.
+- PR #54: https://github.com/smudge3000/p0gger0n1/pull/54 — merged at `84af622fafaed91259a95235901122d3eed5f2da`. Its final PR smoke passed 656/656; post-merge main smoke #1105 and Pages deployment #104 succeeded.
+- PR #55: https://github.com/smudge3000/p0gger0n1/pull/55 — merged at `c763fa322454e395ba49f832caa5c61e26ace2a4`.
+- PR #55 exact final head `a32b9b72cefc0019a2d1ec7fa1a2f4e0dc9b4369); PR smoke #1115 passed 657/657: https://github.com/smudge3000/p0gger0n1/actions/runs/46519664402
+- Post-merge main smoke #1117 passed on merge commit `c763fa322454e395ba49f832caa5c61e26ace2a4`: https://github.com/smudge3000/p0gger0n1/actions/runs/46519895574
+- GitHub Pages deployment #106 succeeded on the same merge commit: https://github.com/smudge3000/p0gger0n1/actions/runs/46519893985
+- Current `main`: `c763fa322454e395ba49f832caa5c61e26ace2a4`. Deployment is verified; live-site visual inspection/runtime cache verification was unavailable, so do not claim visual QA.
+- PR #55 replaces June 1–30 generic Arcana-only daily meeting labels with named candidate/location guidance, preserves Basketball/Soccer and Music/Drama routes, documents the Practice Building floor disagreement, and preserves identity/spoiler confirmation compatibility. It does not complete all 13 June categories.
+- PR #54 corrected May 25's three new night jobs and the Pub Dishwasher source conflict. It did not finish the May 23–31 job-shift audit.
 
-## Current research progress — first source comparison checkpoint
+## Current research progress
 
-- May 23–31 candidate lists have now been compared between Neoseeker indexed excerpts and Zoel's explicitly Vita guide. They disagree on several dates; source-specific lists must remain distinct. Direct Neoseeker May and June pages return 403, so their content is based on indexed excerpts, not direct page inspection.
-- May 25 three new night jobs: Pub Dishwasher, Hospital Janitor, Tutor. Origami Crane Folder is pre-existing work-table work. Pub Dishwasher stat gate remains disputed (Megami Tensei Wiki Understanding Rank 2; Neoseeker Reliable/Rank 3; RPG Site no gate stated). Do not publish one definitive salary yet.
-- Hospital Janitor schedule: Wed/Thu/Fri nights, Diligence 3 / Strong, Courage, Sayoko Devil link; P4G Golden calendar footnote says Devil link begins on the second hospital shift. Tutor: Tue/Thu/Sat nights, Understanding 5 / Saintly, Shu Tower link. Pub Dishwasher: daily / any night per job sources. Shift schedule, application/acceptance, permission to leave home, completed shift and link activation remain separate states.
-- Neoseeker says a player with a night-only job should speak to Dojima on May 26 to gain permission to leave at night while he is home.
-- June 1 comparison: Neoseeker lists daytime Yukiko, Ai, Kou/Daisuke and Marie; night Sayoko and Chie. Zoel lists daytime Yukiko, Strength club, Eri, Margaret and Fox; night Sayoko, with Chie separately as a Shopping District hangout. Current June data is generic Neoseeker Arcana pools, not named characters/locations. Keep the source lists independent.
-- Detailed source-by-source findings and URLs are recorded in the new May 23–31 / June 1 section of SOURCES.md. This is a research checkpoint only, not a completeness claim.
+- June 1–30 now has named candidate/location guidance for all 30 dates. These are Neoseeker indexed-excerpt candidates cross-referenced with hXcHector and Steam Social Link locations; direct Neoseeker access remains 403. They are conditional guide-listed candidates, not guaranteed appearances or direct North American Switch observations. The other 12 categories still require date-by-date audit.
+- May 23–31 job shift work is in progress on branch `audit/may23-31-job-shifts-2026-11-30`. Current branch head before PR/test handoff: `aca43deba1fd28058bab0defaa036d4afb9edc2e` (verify latest branch head before use).
+- The May shift matrix distinguishes Daycare (Mon/Fri/Sat afternoons, weather-dependent), Pub Dishwasher (any night from May 25; Understanding gate conflict), Hospital Janitor (Wed/Thu/Fri nights, Diligence 3), Tutor (Tue/Thu/Sat nights, Understanding 5), and daily at-home worktable jobs. It separately records May 25 postings/applications and May 26 Dojima night-exit permission. Job posting, application/acceptance, eligible shift, completed shift, night permission and Social Link activation remain separate states.
+- May 23, 27 and 28 have morning Rain with Cloudy/Clear afternoons; sources say Daycare is unavailable in rain but do not establish whether earlier rain blocks the later shift. Keep those shifts conditional.
+- May 25 Pub Dishwasher gate remains disputed: Understanding Rank 2 (Megami Tensei Wiki), Reliable/Rank 3 (Neoseeker indexed excerpt), no gate stated (RPG Site). Do not silently resolve.
+- Neoseeker May and June direct pages return 403; use indexed excerpts only and disclose the limitation. Zoel is a Vita guide; TenSquare3 is XBSX; Golden calendar is Japanese guidebook-derived. Do not equate them with direct North American/USA Switch observation.
+- Preserve the separate Neoseeker and Zoel candidate lists for May 23–31. Preserve all known June conflicts: June 11/12 Priestess phone trigger; June 11/19 Agent Set, Tsukesage and Cleaning Uniform; June 26 TV Shopping price/name; June 27 Jester/Hunger fusion; June 6/10 Pub markers without item-level confirmation.
 
 ## Immediate next tasks
 
-1. Finish May 23–31 audit across all 13 categories, with priority on missing/alternate day and night candidates, exact locations, job shift availability vs application/acceptance, Dojima permission, Devil second-shift activation, phone triggers and missable Witch Detective book. Do not manufacture an exhaustive merged candidate list.
-2. Continue June 1–30 named-person/location reconstruction and all 13 categories. Preserve the June 11/12 Priestess phone-trigger disagreement; June 11/19 Agent Set, Tsukesage and Cleaning Uniform date/prerequisite disagreements; June 26 TV Shopping price/name conflict; June 27 Jester/Hunger fusion disagreement; June 6/10 Pub stock markers without item-level confirmation.
-3. Update source provenance and coverage classifications only where evidence supports it. Do not mark empty arrays as verified absence without a source-complete review.
-4. Preserve July work: July 2 Sun invitation trigger / July 3 activity; both Strength-club July 3 phone entries; separate Sun-table July 3 call; July 15 Strength invitation / July 17 event; club-branch rank disagreements; one July 17 group-study appointment.
-5. When research is ready for a data change, use a focused feature branch/PR, update README.md, ROADMAP.md, SOURCES.md and this handoff, inspect all relevant data/rendering/audit paths, and add regression tests. Exact PR-head smoke must pass before merge. After merge verify main smoke and GitHub Pages deployment independently.
+1. Finish the current May 23–31 job-shift branch: verify the exact latest head, run the full smoke workflow, inspect logs, correct any test/data issues, update README.md, ROADMAP.md, SOURCES.md and this handoff, then create a focused PR. Do not merge until the exact PR head passes. After merge, verify main smoke and GitHub Pages deployment independently.
+2. Continue the full May 23–31 audit across all 13 categories: named daytime/nighttime candidates and exact locations; Social Link prerequisites/ranks; club-route differences; job posting/application/acceptance/shift progression; Dojima permission; phone triggers; day-off invitations; missables (including Witch Detective book); classroom/cooking/study; books; fusion forecasts; shop stock/TV Shopping; source references.
+3. Continue June 1–30 across all 13 categories. The named candidate mapping is one completed improvement, not full-month completeness. Preserve all listed source disagreements and candidate-source boundaries.
+4. Preserve July research: July 2 Sun invitation trigger / July 3 activity; both distinct July 3 Strength-club phone-call entries; separate Sun-table July 3 call; July 15 Strength invitation / July 17 activity; Football/Basketball rank disagreements; one July 17 group-study appointment.
+5. Keep all 39 dates from 2011-05-23 through 2011-06-30 under audit; do not manufacture an exhaustive combined roster or mark empty arrays verified absent without source-complete evidence.
 
 ## Permanent safeguards
 
-- Target North American/USA Nintendo Switch Persona 4 Golden. Zoel is Vita, Neoseeker monthly pages are currently available through indexed excerpts only, TenSquare3 is XBSX, and the Golden calendar is Japanese guidebook-derived; preserve those limitations. Do not silently equate platforms.
-- Spoiler-free planning with maximum seven-day-ahead detail. Never ask the user to inspect inaccessible future dates; own all future-date source, data, prerequisite, rendering and regression QA.
+- Target North American/USA Nintendo Switch Persona 4 Golden. Keep platform/source limitations explicit.
+- Maximum seven-day-ahead spoiler boundary. Never ask the user to inspect inaccessible future dates; own all source, data, prerequisite, rendering and regression QA.
 - No save/schema migration without asking. Preserve localStorage, JSON backup/restore, personal progress defaults, encounter confirmation and accepted-quest deadline personalization. Do not add personal job acceptance/progress to defaults.
 - Never fabricate evidence, locations, NPC appearances, absences or guaranteed availability. Preserve source conflicts and distinct event types.
 - GitHub Pages only; never Netlify. Verify exact tested PR head before merge and independently verify post-merge main smoke and Pages deployment.
