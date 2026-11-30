@@ -2,7 +2,7 @@
 
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
 
-## Current priorities and next research sequence (2026-11-29)
+## Current priorities and next research sequence (2026-11-29; v0.8.4 published)
 
 This is the authoritative forward-looking priority order. Older roadmap entries below are historical records and must not override this status. Any older May 23 playthrough checkpoint below is superseded by the user's May 28, 2011 update.
 
@@ -19,7 +19,7 @@ Only after these Persona research priorities are satisfactorily addressed may fi
 
 ### Persona 1–40 acceptance gate
 
-**Status: Core data foundation published in v0.7.9. Candidate v0.8.4 is under review in PR #33. The Social Link answer finder and collapsible deadline/stat/level progression panels are implemented on the existing branch. GitHub Actions run 46339196533 passed **556/556** on exact tested branch checkpoint `9b7c601da82594c16a9ea8f1a1b3c2d2a58cf453`; zero failures. PR #33 is open and unmerged; v0.8.4 is not live. The suite is mocked-DOM and candidate browser/mobile visual QA remains outstanding. Recheck the live head and latest run before editing.
+**Current status: v0.8.4 is published on `main` at `348022c3dc8867b267f5d965140085b74c614b8b`. PR #33 is closed and merged. GitHub Pages deployment run [46341206460](https://github.com/smudge3000/p0gger0n1/actions/runs/46341206460) completed successfully, and post-merge main smoke run [46341207225](https://github.com/smudge3000/p0gger0n1/actions/runs/46341207225) completed successfully. The final PR-head mocked-DOM suite [46340453991](https://github.com/smudge3000/p0gger0n1/actions/runs/46340453991) passed 565/565 on `9509cf4e7827d365c64745a188b393cabcc62725`. Live desktop/mobile visual QA remains outstanding because the published URL could not be retrieved in the verification session. Candidate v0.8.4 is now the published release, not an unmerged candidate.
 
 The candidate also separates name visibility from encounter confirmation: all 205 Persona names are searchable, with 90 full profiles and 115 summary-only ingredient records; ten user-known Social Link names appear as name-only directory entries. Associated schedules, profile details and story-specific information remain gated.
 
@@ -34,11 +34,11 @@ Public research documents use neutral D01–D10 labels. Exact unconfirmed story-
 
 ### Current project state
 
-- Published main is v0.7.9 at commit 3739880e9645c2cbcaec81e757d013f4bbcf3143.
+- Published main is v0.8.4 at commit `348022c3dc8867b267f5d965140085b74c614b8b` (parent `3739880e9645c2cbcaec81e757d013f4bbcf3143`).
 - PR #28 was squash-merged as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. It contains the Daily-life Quick Reference and Persona 1–40 foundation.
 - GitHub Pages deployment run 46297433487 completed successfully. Latest main smoke run 46297433734 passed 386/386.
 - Published service-worker cache is inaba-web-v079-persona-1-40-complete-1. GitHub Pages only; do not use Netlify, previews or Netlify workflows.
-- Current feature branch: audit/persona-acquisition-spoiler-guard-2026-11-29; open PR #33 targets main. Latest tested branch checkpoint: `9b7c601da82594c16a9ea8f1a1b3c2d2a58cf453`; Actions run 46339196533 passed 556/556. Candidate app/cache version: v0.8.4 / inaba-web-v084-social-answer-expansion-1. PRs #31 and #32 remain open and unmerged research proposals; their differing classifications are reconciled in PR #33 while source disagreements remain explicit. The latest branch-head and Actions checkpoint must be verified before further work. The candidate is not live and no merge/deployment is authorized.
+- v0.8.4 release app/cache: `v0.8.4` / `inaba-web-v084-social-answer-expansion-2`. PR #33 merged as `348022c3dc8867b267f5d965140085b74c614b8b`; Pages deploy run 46341206460 succeeded. The final PR-head suite passed 565/565 on `9509cf4e7827d365c64745a188b393cabcc62725`; the post-merge main smoke run 46341207225 succeeded. PRs #31 and #32 remain separate research proposals; their differing classifications are reconciled in the published release while source disagreements remain explicit. Real-browser/mobile visual QA is still outstanding.
 
 - The candidate adds screen-level filtering so unconfirmed character descriptions, schedules, candidate rows, quest details, search results, combat stats and recommendations are hidden rather than only name-masked. It also makes all 205 Persona names searchable and shows ten player-known Social Link names as name-only directory entries; associated details remain encounter-gated. The live v0.7.9 still has the older identity-name guard; do not claim the stronger filtering is live yet.
 - No top-level save schema, save key, stable IDs or JSON backup format changed. Optional generic encounter-confirmation booleans are stored in the existing state.done object only after explicit user action. Reference data remains separate from personal save data.
@@ -703,7 +703,7 @@ Next implementation phase: add a normalized source-backed dataset and integrate 
 - [x] Keep the player's reported save snapshot out of default state and reference data.
 - [x] Verify the final Actions run on the synchronized documentation checkpoint and inspect the complete PR diff.
 - [ ] Real-browser/device visual QA remains unclaimed; the automated suite uses a mocked DOM.
-- [ ] PR #33 remains open/unmerged; no deployment or merge is authorized.
+- [x] PR #33 merged as `348022c3dc8867b267f5d965140085b74c614b8b`; GitHub Pages deployment run 46341206460 succeeded. Live visual QA remains outstanding.
 
 Implementation files: data/social-progression.js, app/social-plan.js, index.html, sw.js and tests/smoke.cjs. Social Link answer coverage remains a source-backed first stage; unindexed answers are not fabricated. Fishing/bug-catching and December–January calendar expansion remain out of scope.
 
@@ -744,6 +744,10 @@ Next priority: continue filling remaining source-verifiable CP-bearing rank-up d
 - [x] Keep exact CP confidence single-source; do not claim an independent numerical cross-check.
 - [x] Keep relationship-sensitive Chariot 3→4 and all romance/optional/non-point categories deferred.
 - [x] Run the final native GitHub Actions suite on application/test checkpoint `c1193ce49e7b5e4d9163078b88f4b7b51af46d46`: **565/565 passed**, zero failures, run [46340223785](https://github.com/smudge3000/p0gger0n1/actions/runs/46340223785). Review the complete diff.
-- [ ] PR #33 remains open/unmerged; no merge or deployment has been performed or authorized.
+- [x] Historical pre-merge status superseded: PR #33 was merged and the GitHub Pages deployment succeeded. See current release status at the top of this roadmap.
 
 The answer finder now contains 20 total rank/progression records. The app remains candidate v0.8.4; the service-worker cache is refreshed to `inaba-web-v084-social-answer-expansion-2`.
+
+## Current publication status — v0.8.4 (2026-11-29)
+
+PR #33 is merged to `main` at `348022c3dc8867b267f5d965140085b74c614b8b`. GitHub Pages deployment `46341206460` and post-merge main smoke run `46341207225` both succeeded. The Social Link answer finder contains 20 progression records; the three Daily Plan progression references are published. The final PR-head mocked-DOM suite passed 565/565. Real-browser desktop/mobile QA is still outstanding. Older candidate/open/unmerged statements in dated entries are historical snapshots only.
