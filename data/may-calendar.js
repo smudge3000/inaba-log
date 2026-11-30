@@ -180,3 +180,36 @@ const mayCalendarData = {
     priorities:["If Kanji is not rescued, the Yakiniku cooking event is unavailable in the current save state."]
   }
 };
+
+
+// Date-specific job opportunities for May 23–31. These are conditional opportunities,
+// not claims that a job was accepted or that a shift was completed in the player's save.
+function mayJobShiftRows(date, record) {
+  const weekday = record.weekday;
+  const afternoonWeather = String(record.weather?.[1] || "");
+  const rows = [
+    ["At-home worktable jobs", "Dojima Residence · protagonist's desk · any day", "Potential work · not a new May 25 job", "Envelope Constructor is a daily paid option; Translator requires Knowledge Rank 2; Origami Crane Folder requires Diligence Rank 2 and is unpaid. These are pre-existing home jobs, separate from the three night jobs posted May 25."]
+  ];
+  if (["Monday", "Friday", "Saturday"].includes(weekday)) {
+    rows.push(["Assistant Day Care Caretaker", "Afternoon · South Shopping District Bus Stop → Day Care", "Potential shift · weather and accepted-job dependent", "Daycare shifts are Monday, Friday and Saturday in good weather. The May 23 and May 27 afternoon forecasts are Cloudy after morning Rain; whether earlier rain blocks the later shift is not established, so check the in-game job prompt. May 28 and May 30 have no afternoon rain marker. Eri's Temperance link starts after two completed daycare shifts; the shift itself and link activation are separate."]);
+  }
+  if (date >= "2011-05-25") {
+    rows.push(["Pub Dishwasher", "Night · Shiroku Pub, Central Shopping District", "Potential shift · job gate disputed", "Available any night from May 25. Understanding requirement conflicts: Megami Tensei Wiki says Rank 2; Neoseeker indexed excerpt says Reliable / Rank 3; RPG Site states no requirement. Salary figures also differ across sources; do not publish one definitive gate or pay. No Social Link is attached to this job."]);
+    if (["Wednesday", "Thursday", "Friday"].includes(weekday)) {
+      rows.push(["Hospital Janitor", "Night · South Shopping District Bus Stop → Hospital", "Potential shift · Diligence Rank 3 / Strong required", "Wednesday, Thursday and Friday nights. The first shift, second shift and Sayoko's Devil-link activation are distinct: the Golden calendar footnote says the link starts after the second hospital shift. Whether the player has accepted the job or completed an earlier shift is save-dependent."]);
+    }
+    if (["Tuesday", "Thursday", "Saturday"].includes(weekday)) {
+      rows.push(["Tutor", "Night · South Shopping District Bus Stop → Shu's home", "Potential shift · Understanding Rank 5 / Saintly required", "Tuesday, Thursday and Saturday nights. Neoseeker's Shu guide says the Tower link begins after the first tutoring day; do not confuse the job application with the first completed shift or the link's later rank meetings."]);
+    }
+  }
+  if (date === "2011-05-25") {
+    rows.push(["New night-job postings", "Town Bulletin Board / Shiroku Pub / South Shopping District Bus Stop", "Applications available · not a shift", "Pub Dishwasher can be taken at Shiroku Pub at night; Hospital Janitor and Tutor are accessed via the Bus Stop after applying. Hospital Janitor requires Diligence 3; Tutor requires Understanding 5; Pub Dishwasher's gate is disputed. Wednesday allows a Hospital shift and Pub shift tonight, but not a Tutor shift."]);
+  }
+  if (date === "2011-05-26") {
+    rows.push(["Dojima night-exit permission", "Dojima Residence · evening", "Separate permission interaction · not a shift", "If at least one night-only job has been accepted, speak with Dojima today. Neoseeker and the GameFAQs Switch walkthrough say this grants permission to leave at night even when Dojima is home. This does not apply for a job merely being posted or viewed; acceptance and the conversation are separate."]);
+  }
+  return rows;
+}
+for (const [date, record] of Object.entries(mayCalendarData)) {
+  record.jobShifts = mayJobShiftRows(date, record);
+}
