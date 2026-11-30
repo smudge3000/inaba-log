@@ -1,0 +1,140 @@
+// INABA LOG — per-date calendar completeness audit.
+// Reference-only metadata. Never write this data into the player's save.
+// An empty/missing source field is NOT evidence that an activity is unavailable.
+const calendarCoverageSourceCatalog = {
+  neoseeker: { label: "Neoseeker monthly walkthrough", url: "https://www.neoseeker.com/p4golden/June" },
+  samurai: { label: "SAMURAI GAMERS monthly walkthrough", url: "https://samurai-gamers.com/persona-4-golden/p4g-june-walkthrough/" },
+  golden: { label: "Megami Tensei Wiki Golden calendar", url: "https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden" }
+};
+const calendarCoverageCategoryDefinitions = [
+  ["studyActivities","Study opportunities","studyActivities"],
+  ["eveningHangouts","Optional evening hangouts","eveningHangouts"],
+  ["phoneInvitations","Phone invitations","phoneInvitations"],
+  ["dayOffInvites","Special day-off invitations","dayOffInvites"],
+  ["invitationTriggers","Invitation conditions","invitationTriggers"],
+  ["optionalOutings","Other optional outings","optionalOutings"],
+  ["missables","Missable reminders","missables"],
+  ["classroomCooking","Classroom and cooking answers","answers"],
+  ["books","Books","books"],
+  ["fusionForecast","Fusion forecasts","fusionForecast"],
+  ["walkthroughReferences","Date-specific walkthrough/source references","sources"],
+  ["shopStock","Shop stock and TV shopping","shopStock"],
+  ["jobShifts","Part-time job shifts","jobShifts"]
+];
+const juneShopStockAudit = {
+  "2011-06-05": "TV-shopping offers are listed by SAMURAI GAMERS; exact stock is source-indexed, not confirmed in-game.",
+  "2011-06-06": "A general-store restock is listed in the Golden calendar; item-by-item stock is not yet reconciled.",
+  "2011-06-10": "A pub restock is listed in the Golden calendar; item-by-item stock is not yet reconciled.",
+  "2011-06-11": "A bookstore restock is listed in the Golden calendar; title and price reconciliation remains open.",
+  "2011-06-12": "Mail-order offers are listed by SAMURAI GAMERS; treat the published offer as a dated guide entry, not a purchase record.",
+  "2011-06-19": "TV-shopping and a store restock are listed; exact stock is not fully reconciled.",
+  "2011-06-26": "TV-shopping offers are listed by SAMURAI GAMERS; exact stock is source-indexed, not confirmed in-game.",
+  "2011-06-28": "A bookstore restock is listed in the Golden calendar; title and price reconciliation remains open."
+};
+function calendarCoverageDatebookRecord(date) {
+  if (typeof mayCalendarData !== "undefined" && mayCalendarData[date]) return mayCalendarData[date];
+  if (typeof juneCalendarData !== "undefined" && juneCalendarData[date]) return juneCalendarData[date];
+  if (typeof julyCalendarData !== "undefined" && julyCalendarData[date]) return julyCalendarData[date];
+  if (typeof augustCalendarData !== "undefined" && augustCalendarData[date]) return augustCalendarData[date];
+  if (typeof septemberCalendarData !== "undefined" && septemberCalendarData[date]) return septemberCalendarData[date];
+  if (typeof octoberCalendarData !== "undefined" && octoberCalendarData[date]) return octoberCalendarData[date];
+  if (typeof novemberCalendarData !== "undefined" && novemberCalendarData[date]) return novemberCalendarData[date];
+  return null;
+}
+function calendarCoverageHasContent(value) {
+  if (Array.isArray(value)) return value.length > 0;
+  if (typeof value === "string") return value.trim().length > 0;
+  return value !== null && value !== undefined && value !== false;
+}
+function calendarCoverageStatusForEntry(value, date, categoryKey) {
+  if (categoryKey === "phoneInvitations" && (date === "2011-06-11" || date === "2011-06-12")) return "source_conflict";
+  const text = Array.isArray(value) ? value.flat(Infinity).join(" ") : String(value || "");
+  if (/source conflict|guide disagreement|alternate candidate|differs across|disagree/i.test(text)) return "source_conflict";
+  if (/save-dependent|depends on your save|prior phone|accepted invitation|job shift|current dungeon|rank requirement|route condition|if the .* invitation|requires .* rank/i.test(text)) return "save_dependent";
+  if (/conditional|candidate|not guaranteed|may arrive|if .*accepted|prerequisite/i.test(text)) return "conditional_entry";
+  return "indexed_unverified";
+}
+function calendarCoverageForDate(date) {
+  const record = calendarCoverageDatebookRecord(date);
+  const month = date.slice(5,7);
+  const sources = record?.verification?.sources || [];
+  const dateNote = record?.verification?.dateNotes?.[date] || {};
+  const sourceConflict = (dateNote.labels || []).some(x => /disagreement|alternate/i.test(x));
+  const answers = typeof answerRows === "function" ? answerRows(date) : [];
+  const datedBooks = typeof books !== "undefined" && Array.isArray(books) ? books.filter(x => x[0] === date) : [];
+  const rows = [];
+  const push = (key,label,value,detail,sourceLabels=[]) => {
+    let status = calendarCoverageHasContent(value) ? calendarCoverageStatusForEntry(value,date,key) : "not_researched";
+    if (key === "phoneInvitations" && (date === "2011-06-11" || date === "2011-06-12")) status = "source_conflict";
+    if (key === "classroomCooking" && answers.length) status = "indexed_unverified";
+    if (key === "books" && datedBooks.length) status = "indexed_unverified";
+    if (key === "shopStock" && month === "06" && juneShopStockAudit[date]) status = "indexed_unverified";
+    if (key === "walkthroughReferences" && sources.length) status = sourceConflict ? "source_conflict" : "indexed_unverified";
+    if (key === "fusionForecast" && month === "06" && calendarCoverageHasContent(value)) status = "indexed_unverified";
+    rows.push({key,label,status,detail:detail || (status === "not_researched" ? "Not researched or not indexed for this date. No absence is implied." : "An entry exists in the current index; independent category-level verification is still required."),sources:sourceLabels});
+  };
+  for (const [key,label,field] of calendarCoverageCategoryDefinitions) {
+    let value = record ? record[field] : null;
+    let detail = "";
+    let sourceLabels = [];
+    if (key === "classroomCooking") {
+      value = answers;
+      detail = answers.length ? "A date-specific classroom or cooking answer is indexed; verify wording, time period and source agreement." : "";
+      sourceLabels = month === "06" ? ["SAMURAI GAMERS","Megami Tensei Wiki"] : [];
+    } else if (key === "books") {
+      value = datedBooks;
+      detail = datedBooks.length ? "A dated book entry exists; verify first availability, stock, price and acquisition route." : "";
+    } else if (key === "walkthroughReferences") {
+      value = sources.length || record?.availabilitySource;
+      detail = value ? (record?.availabilityNotes || dateNote.note || "A monthly/datebook source reference is attached; daily candidate lists remain route-specific.") : "";
+      sourceLabels = month === "06" ? ["Neoseeker","SAMURAI GAMERS","Megami Tensei Wiki"] : sources;
+    } else if (key === "shopStock") {
+      value = month === "06" ? juneShopStockAudit[date] : null;
+      detail = juneShopStockAudit[date] || "";
+      sourceLabels = detail ? ["SAMURAI GAMERS","Megami Tensei Wiki"] : [];
+    } else if (key === "jobShifts") {
+      value = null;
+      detail = "Exact shift dates, accepted-job prerequisites and completion state are not comprehensively indexed. Do not infer a shift from a job posting or a Social Link candidate.";
+    } else {
+      detail = calendarCoverageHasContent(value) ? "" : "Not researched or not indexed for this date. Empty arrays are not verified absences.";
+      sourceLabels = calendarCoverageHasContent(value) && month === "06" ? ["Neoseeker","SAMURAI GAMERS","Megami Tensei Wiki"] : [];
+    }
+    push(key,label,value,detail,sourceLabels);
+  }
+  if (date === "2011-06-11") {
+    const row = rows.find(x => x.key === "phoneInvitations");
+    row.detail = "Source conflict: the existing index places the call on June 11, while the Golden calendar matrix marks Phone 1 on June 12. Preserve both claims; call timing and invitation availability are not settled.";
+    row.sources = ["Existing datebook","Megami Tensei Wiki"];
+  }
+  if (date === "2011-06-12") {
+    const row = rows.find(x => x.key === "phoneInvitations");
+    row.detail = "Source conflict: the Golden calendar matrix marks Phone 1 on June 12, while the existing datebook records the call on June 11. The June 12 outing is separately conditional on accepting the prior call.";
+    row.sources = ["Existing datebook","Megami Tensei Wiki"];
+  }
+  if (date === "2011-06-12") {
+    const row = rows.find(x => x.key === "invitationTriggers");
+    row.status = "save_dependent";
+    row.detail = "The indexed outing depends on accepting the invitation. Exact call timing remains disputed; do not show it as guaranteed.";
+    row.sources = ["Existing datebook","Megami Tensei Wiki"];
+  }
+  return {date,month,weekday:record?.weekday || "",categories:rows,sourceNote:dateNote.note || record?.availabilityNotes || "",monthSources:month === "06" ? ["Neoseeker","SAMURAI GAMERS","Megami Tensei Wiki"] : sources};
+}
+function calendarCoverageAllDates() {
+  const dates = [];
+  for (let month=5;month<=11;month++) {
+    const year=2011,days=new Date(Date.UTC(year,month,0)).getUTCDate();
+    const first=month===5?23:1,last=month===11?30:days;
+    for(let day=first;day<=last;day++) dates.push("2011-"+String(month).padStart(2,"0")+"-"+String(day).padStart(2,"0"));
+  }
+  return dates;
+}
+function calendarCoverageAuditSummary() {
+  const dates=calendarCoverageAllDates(),summary={dateCount:dates.length,categoryCount:calendarCoverageCategoryDefinitions.length,byCategory:{},byStatus:{}};
+  for(const [key,label] of calendarCoverageCategoryDefinitions) {
+    const counts={not_researched:0,indexed_unverified:0,verified_no_entry:0,conditional_entry:0,source_conflict:0,save_dependent:0};
+    dates.forEach(date=>{const row=calendarCoverageForDate(date).categories.find(x=>x.key===key);if(row)counts[row.status]=(counts[row.status]||0)+1;});
+    summary.byCategory[key]={label,...counts};
+    Object.entries(counts).forEach(([status,count])=>summary.byStatus[status]=(summary.byStatus[status]||0)+count);
+  }
+  return summary;
+}
