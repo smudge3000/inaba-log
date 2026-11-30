@@ -92,6 +92,7 @@ function socialPlanLevelGuide(){
  let status='';
  if(current.max!==null&&level>current.max)status='<p class="weak">You are already above this recommended range. More grinding for this encounter is unnecessary.</p>';
  else if(level<current.min)status='<p class="small">Below the broad suggested range. Consider equipment, skills and party condition before deciding whether more experience would help.</p>';
+ else if(current.max===null)status='<p class="weak">At or above this suggested threshold. More grinding for this progression window is unnecessary.</p>';
  else status='<p class="weak">Within the broad suggested range. Preparation still matters more than matching a number exactly.</p>';
  let html='<div class="row"><b>Current confirmed encounter · '+reached+'</b><span class="pill">'+esc(socialPlanLevelRange(current))+'</span></div><p class="small">Your saved level: '+level+'. These ranges are advisory, not mandatory gates.</p>'+status;
  if(next)html+='<div class="row"><b>Next broad progression window</b><span class="pill">'+esc(socialPlanLevelRange(next))+'</span></div>'+(next.alternateBossLevel?'<p class="small">One guide lists the encounter level around Lv '+next.alternateBossLevel+'.</p>':'')+check('spoilerEncounter'+(reached+1)+'Reached','I have reached the next major encounter');
