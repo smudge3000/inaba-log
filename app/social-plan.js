@@ -45,7 +45,8 @@ function socialPlanDeadlineDescription(r){
  }
  if(r.kind==='conservative-target'){
   if(spoilerFar(date))return 'Conservative completion target · date and route reward details unlock within seven in-game days.';
-  if(state.date>r.date&&Number(state.links?.[r.arcana]||0)<10)return 'The conservative target has passed, but sources disagree on the final cutoff. Do not treat this date alone as proof the link is unavailable; check your current story progression.';
+  if(state.date>r.date&&Number(state.links?.[r.arcana]||0)>=10)return 'Your tracked link is already maxed, so the conservative target was met. The Old Bamboo Comb enables Kaguya fusion and the Golden bonus route.';
+  if(state.date>r.date)return 'The conservative target has passed, but sources disagree on the final cutoff. Do not treat this date alone as proof the link is unavailable; check your current story progression.';
   return 'Aim to reach max rank by '+dateLabel(r.date)+'. This is a conservative target, not a universally confirmed hard cutoff. The reward enables Kaguya fusion and unlocks the Golden bonus route.';
  }
  if(r.kind==='temporary-story-lockout'){
@@ -53,12 +54,13 @@ function socialPlanDeadlineDescription(r){
   const lockoutNear=!spoilerFar(r.lockoutAfter);
   const returnNear=!spoilerFar(r.returns);
   if(!lockoutPassed&&!lockoutNear)return 'Temporary story interruption · dates and return details unlock within seven in-game days.';
+  if(state.date>=r.returns)return 'The temporary story lockout ended; this link returned in Golden on '+dateLabel(r.returns)+'. Normal schedules and prerequisites still apply.';
   const startText='Temporarily unavailable after '+dateLabel(r.lockoutAfter)+'.';
   return startText+(returnNear?' Returns in Golden on '+dateLabel(r.returns)+'.':' The January return date remains hidden until it is within seven in-game days.');
  }
  if(r.kind==='general-availability-window'){
   if(spoilerFar(r.date))return 'Broad final availability window · date unlocks within seven in-game days. Individual schedules and prerequisites still apply.';
-  return 'Broad final availability window: '+dateLabel(r.date)+'. This is not a guarantee that every optional link is available or completable on that date.';
+  return state.date>r.date?'The broad final availability window ('+dateLabel(r.date)+') has passed. Individual link status still depends on its rank, story progression and prerequisites.':'Broad final availability window: '+dateLabel(r.date)+'. This is not a guarantee that every optional link is available or completable on that date.';
  }
  return 'Availability details are not indexed.';
 }
