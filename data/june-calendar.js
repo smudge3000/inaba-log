@@ -166,7 +166,7 @@ function juneNamedMeetingRows(arcanas, date, slot) {
     if (arcana === "Magician" && slot === "Nighttime") place = "Central Shopping District · optional evening hangout (exact point not specified by the daily guide)";
     if (arcana === "Chariot" && slot === "Nighttime") place = "Shopping District South · optional evening hangout";
     if (arcana === "Priestess" && slot === "Nighttime") place = "Shopping District South · optional evening hangout";
-    const kind = ["Magician", "Priestess", "Chariot", "Moon"].includes(arcana) && slot === "Nighttime"
+    const kind = ["Magician", "Priestess", "Chariot", "Moon", "Strength", "Sun", "Emperor"].includes(arcana) && slot === "Nighttime"
       ? " Neoseeker lists an evening candidate; the Golden calendar describes party-member/school-friend appearances as evening hangouts, not necessarily a Social Link rank-up."
       : "";
     return [name, place, "Neoseeker June daily walkthrough candidate; conditional, not guaranteed. " + condition + kind];
