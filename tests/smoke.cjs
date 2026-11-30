@@ -695,6 +695,25 @@ a.setPath('done',{});
 check('Daily Plan progression references remain collapsible and integrated below the daily schedule',a.socialPlanProgressionPanels().includes('<details')&&a.socialPlanProgressionPanels().includes('Social-stat milestones')&&a.socialPlanProgressionPanels().includes('Protagonist level readiness'));
 check('New progression panels do not add a save key or replace plan and journal data',Object.keys(memory).every(k=>k==='inaba-log-v01')&&Array.isArray(a.state.journal)&&a.state.slots&&a.state.slots['2011-05-26']);
 
+
+const followupIds=['magician-5-6','justice-4-5','jester-4-5'];
+const followupRecords=followupIds.map(id=>a.socialProgressionAnswers.find(r=>r.id===id));
+check('Stage 3 adds the three audited rank mappings with complete prompt and choice coverage',followupRecords.every(Boolean)&&followupRecords.map(r=>r.rankFrom+'-'+r.rankTo).join('|')==='5-6|4-5|4-5'&&followupRecords.map(r=>r.prompts.length).join(',')==='2,5,3'&&followupRecords.map(r=>r.prompts.reduce((n,p)=>n+p.choices.length,0)).join(',')==='6,14,7');
+check('Stage 3 preserves every prompt maximum and all source-listed zero-point alternatives',followupRecords.map(r=>r.prompts.map(p=>Math.max(...p.choices.map(c=>c.points))).join(',')).join('|')==='15,15|10,15,5,5,15|15,0,0');
+check('Stage 3 records retain single-source CP confidence and the Nanako Expression 5 rank gate',followupRecords.every(r=>r.source==='gamefaqs'&&r.confidence==='single_source'&&r.pointUnit==='CP')&&followupRecords.find(r=>r.id==='justice-4-5')?.gate?.stat==='Expression'&&followupRecords.find(r=>r.id==='justice-4-5')?.gate?.rank===5);
+check('Nanako Understanding 3 applies only to the highest selectable-answer option',followupRecords.find(r=>r.id==='justice-4-5')?.prompts.find(p=>p.text==='What should you do?')?.choices.find(c=>c.text==='Listen to her talk')?.requires?.rank===3);
+check('Nanako automatic scene CP is documented separately and not treated as a selectable answer',followupRecords.find(r=>r.id==='justice-4-5')?.classificationNote?.includes('automatic +5 CP')&&followupRecords.find(r=>r.id==='justice-4-5')?.prompts.every(p=>!p.choices.some(c=>c.text.includes('Thank you, big bro'))));
+check('Stage 3 adds no relationship-sensitive, romance, optional-hangout or non-point records',followupRecords.every(r=>r.kind==='dialogue'&&!/romance|relationship route|hangout|story decision/i.test(r.kind+' '+(r.classificationNote||'')))&&!followupRecords.some(r=>r.id==='chariot-3-4'));
+a.setPath('links.Magician',5);a.confirmIdentityByName('Yosuke');a.setSocialAnswerArcana('Magician');a.setSocialAnswerRank('Rank 6');
+check('Magician rank 5→6 becomes available at the correct saved rank',progressionPage().includes('But hey, I&#39;m glad you were there! Thanks.')&&progressionPage().includes('No problem')&&progressionPage().includes('+15 CP'));
+a.setSocialAnswerArcana('All');a.setSocialAnswerRank('Next rank');a.setPath('links.Magician',3);
+a.setPath('links.Justice',4);a.confirmIdentityByName('Nanako');a.setSocialAnswerArcana('Justice');a.setSocialAnswerRank('Rank 5');a.setPath('stats.Expression',2);a.setPath('stats.Understanding',2);
+check('Nanako rank 4→5 shows its Expression 5 gate and preserves the Understanding-locked 15 CP answer',progressionPage().includes('Requires Expression 5')&&progressionPage().includes('Listen to her talk')&&progressionPage().includes('Highest-point option · locked · +15 CP')&&progressionPage().includes('automatic +5 CP scene beat'));
+a.setSocialAnswerArcana('All');a.setSocialAnswerRank('Next rank');a.setPath('links.Justice',3);
+a.setPath('links.Jester',4);a.confirmIdentityByName('Adachi');a.setSocialAnswerArcana('Jester');a.setSocialAnswerRank('Rank 5');
+check('Jester rank 4→5 displays every source-listed prompt and alternative',progressionPage().includes('efficient here')&&progressionPage().includes('draw a flower on')&&progressionPage().includes('damper on her choices')&&progressionPage().includes('You take that back'));
+a.setSocialAnswerArcana('All');a.setSocialAnswerRank('Next rank');a.setPath('links.Jester',2);
+
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');

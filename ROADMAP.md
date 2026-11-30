@@ -733,3 +733,17 @@ Primary answer source: https://gamefaqs.gamespot.com/xbox-series-x/370653-person
 - [x] Inspect the complete update diff and verify PR #33 remains open/unmerged; no deployment or merge.
 
 Next priority: continue filling remaining source-verifiable CP-bearing rank-up dialogue records. Do not expand into romance/friendship outcomes, optional hangouts, day-off invitations, story decisions, automatic progression, quests or non-point choices until those categories have their own schemas and source audits. Do not start December–January calendar, fishing or bug-catching research.
+
+ 
+## 2026-11-29 — Social Link answer coverage, stage 3
+
+- [x] Add Magician 5→6, Justice 4→5 and Jester 4→5 from the P4G-specific GameFAQs TenSquare3 answer table.
+- [x] Preserve all source-listed selectable prompts and alternatives, including zero-point choices.
+- [x] Keep Justice's Expression 5 rank gate separate from its Understanding 3 answer-choice requirement.
+- [x] Document and exclude the automatic +5 CP Justice scene beat from selectable answers.
+- [x] Keep exact CP confidence single-source; do not claim an independent numerical cross-check.
+- [x] Keep relationship-sensitive Chariot 3→4 and all romance/optional/non-point categories deferred.
+- [ ] Run final native GitHub Actions suite on the updated branch head and review the complete diff.
+- [ ] PR #33 remains open/unmerged; no merge or deployment has been performed or authorized.
+
+The answer finder now contains 20 total rank/progression records. The app remains candidate v0.8.4; the service-worker cache is refreshed to `inaba-web-v084-social-answer-expansion-2`.

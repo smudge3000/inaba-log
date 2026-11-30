@@ -6,7 +6,7 @@
 - Development branch: audit/persona-acquisition-spoiler-guard-2026-11-29. Latest tested branch checkpoint: 9b7c601da82594c16a9ea8f1a1b3c2d2a58cf453.
 - PR #33 is OPEN and UNMERGED, targeting main. Do not merge, close, reset, revert, force-push or deploy without explicit user authorization.
 - Candidate app version: v0.8.4. Service-worker cache: inaba-web-v084-social-answer-expansion-1. Candidate is NOT live.
-- Social Link answer finder stage 1 is retained and extended as the foundation. It supports character, Arcana, rank, prompt and answer search; next-rank selection; club-specific Basketball and Music branches; base CP plus separate 1.51× matching-Arcana Persona note; stat-gated alternatives; and distinct story, quest, disputed and unindexed progression states. Current tracked links in the user's supplied save have next-rank reference coverage. Do not fabricate missing answers.
+- Social Link answer finder is retained and extended as the foundation, with 20 total progression records including 11 later-rank dialogue additions across stages 2 and 3. It supports character, Arcana, rank, prompt and answer search; next-rank selection; club-specific Basketball and Music branches; base CP plus separate 1.51× matching-Arcana Persona note; stat-gated alternatives; and distinct story, quest, disputed and unindexed progression states. Current tracked links in the user's supplied save have next-rank reference coverage. Do not fabricate missing answers.
 - Daily Plan progression panels are implemented in app/social-plan.js and integrated beneath the existing date-first plan as three collapsed references: Social Link priorities/deadlines, social-stat milestones and protagonist level readiness.
 - Deadline classifications are distinct: Adachi/Jester Rank 6 by Nov 1 is a hard continuation cutoff; Marie/Aeon Dec 22 is a conservative target, not a universal hard cutoff; Nanako/Justice and Dojima/Hierophant have temporary story lockouts with Golden returns Jan 23 and Jan 24; Feb 5 is a broad final-availability window. The unsupported Oct 31 permanent-missable Justice reminder was removed.
 - Social-stat progress is calculated from saved state.stats ranks. Required gates, recommended targets, optional goals and the disputed Understanding 3 requirement remain distinct. Expression 4/5 are rank-gated; Knowledge 5 + Courage 5 by Oct 21 remains behind the seven-day future-detail boundary. No daily stat gains or guaranteed rank-up dates are inferred.
@@ -1232,3 +1232,16 @@ Build a row-by-row card catalogue with stable card IDs, canonical P4G skill name
 - Candidate app/cache remain v0.8.4 / `inaba-web-v084-social-answer-expansion-1`; no save key/schema, personal progress, plan slots, journal, backup/restore, stable IDs, encounter confirmation or seven-day boundary were changed.
 - The full smoke suite passed 556/556 with zero failures in Actions run 46339196533 on exact tested checkpoint `9b7c601da82594c16a9ea8f1a1b3c2d2a58cf453`. The new data/app/test diff from the prior `f9a24...` checkpoint was reviewed. The suite uses a mocked DOM; no real browser/device visual QA is claimed.
 - Next priority: continue source-verifiable CP-bearing rank-up dialogue coverage. Keep romance/friendship outcomes, optional hangouts, day-off invitations, story decisions, automatic progression, quests and non-point choices in separate classifications. Do not start December–January calendar, fishing or bug-catching work. PR #33 remains open/unmerged; no deployment or merge is authorized.
+
+
+## 2026-11-29 — Social Link rank-up dialogue expansion, stage 3
+
+- Added three source-backed CP-bearing records in `data/social-progression.js`: Magician 5→6, Justice 4→5 and Jester 4→5.
+- GameFAQs TenSquare3 is the primary source for exact prompt wording, selectable alternatives and base CP. All three remain explicitly single-source for exact CP.
+- Justice 4→5 includes five selectable prompts and fourteen answer choices. Its Expression 5 rank gate is stored separately from the Understanding 3 requirement on one 15 CP answer. The source's automatic +5 CP scene beat is documented but not misrepresented as a selectable answer.
+- Jester 4→5 includes all three source-listed prompts and all seven answer alternatives, including zero-point options.
+- Chariot 3→4 remains deferred for relationship-sensitive classification. No romance/friendship routes, optional hangouts, day-off invitations, story decisions, quests or non-point interactions were added.
+- Total answer/progression records: 20 (nine initial records, eight stage-2 additions, three stage-3 additions). Matching-Arcana 1.51× remains separate from base CP.
+- Candidate app version remains v0.8.4. Service-worker cache is now `inaba-web-v084-social-answer-expansion-2`. No save key/schema, saved progress, plan slots, journal, backup/restore or stable IDs changed.
+- Stage-3 regression assertions were added; final native Actions result is pending on the new branch head. The suite uses a mocked DOM, not real-browser visual QA.
+- PR #33 remains open and unmerged. No merge, deployment, main-branch change or hosting change was made.

@@ -245,3 +245,26 @@ The next indexed rank-up dialogue stage adds eight records beyond the initial ne
 These records are available only when the user's explicitly tracked rank makes that rank the next eligible record, and the existing identity/branch gates pass. The expansion does not seed or alter personal progress.
 
 Romance outcomes, relationship flags, optional hangouts, day-off invitations, story decisions, automatic progression, quest progression and unrelated non-point choices remain separate research categories. They are not inferred from the rank-up answer table and are not included in this expansion.
+
+## 10. Expanded source-verified rank-up dialogue coverage, stage 3 (2026-11-29)
+
+Three additional CP-bearing rank-up records have been added from the GameFAQs TenSquare3 P4G answer table:
+
+| Record ID | Rank mapping | Coverage |
+|---|---|---|
+| `magician-5-6` | Magician 5→6 | Two selectable dialogue prompts, six answer choices |
+| `justice-4-5` | Justice 4→5 | Five selectable dialogue prompts, fourteen answer choices; Expression 5 rank gate |
+| `jester-4-5` | Jester 4→5 | Three selectable dialogue prompts, seven answer choices |
+
+### Source treatment and exclusions
+
+- Exact prompt wording, selectable alternatives and base CP are single-source from GameFAQs TenSquare3. The records retain `confidence:'single_source'`; no independent exact-CP cross-check is claimed.
+- The Justice 4→5 source row includes an automatic +5 CP scene beat before the selectable prompts. It is documented but excluded from the answer choices because the player does not select it.
+- The Justice 4→5 rank-level Expression 5 gate is separate from the individual Understanding 3 requirement on the 15 CP “Listen to her talk” answer.
+- The Jester 4→5 record preserves all three source-listed prompts, including zero-point alternatives.
+- Chariot 3→4 remains deferred because its scene contains a relationship-sensitive choice. No romance/friendship route, optional hangout, day-off invitation, story decision, quest or other non-point interaction was added.
+
+The answer finder now contains **20 total records**: the original nine, eight stage-2 additions and these three stage-3 additions. Matching-Arcana 1.51× remains separate from base CP. The records appear only when the player's saved rank makes the mapped rank next and existing encounter safeguards pass.
+
+Primary source: GameFAQs TenSquare3, *Social Links - Rank Up Events: Base Values and Responses*, https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses
+

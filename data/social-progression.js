@@ -72,6 +72,23 @@ const socialProgressionAnswers=[
   {text:'I bet Dojima-san tells you all the time what a great help you are!',choices:[{text:'Yeah, he does',points:0},{text:'No',points:5}]},
   {text:"Wow! you're the best, Adachi-san!",choices:[{text:'That was a surprise',points:15},{text:'You like magic tricks?',points:10}]}
  ]},
+
+ {id:'magician-5-6',arcana:'Magician',character:'Yosuke',rankFrom:5,rankTo:6,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',prompts:[
+  {text:"But hey, I'm glad you were there! Thanks.",choices:[{text:'No problem',points:15},{text:'Tell me next time!',points:5},{text:'It was fun',points:10}]},
+  {text:"So... there's no need to bother with outsiders.",choices:[{text:"You're right",points:10},{text:"Man, you're mature",points:15},{text:'No need to hold back',points:5}]}
+ ]},
+ {id:'justice-4-5',arcana:'Justice',character:'Nanako',rankFrom:4,rankTo:5,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',gate:{stat:'Expression',rank:5},classificationNote:'The source also lists an automatic +5 CP scene beat before the selectable prompts. It is not a dialogue answer and is intentionally excluded from the selectable-answer list.',prompts:[
+  {text:'Nanako is nodding her head cheerfully.',choices:[{text:'Why all these questions?',points:0},{text:'Is there anything else?',points:10}]},
+  {text:'What happens to a person... when they die?',choices:[{text:'They disappear',points:0},{text:'They go to heaven',points:15},{text:"I don't know",points:5}]},
+  {text:'Why do bad people do bad things?',choices:[{text:'They have no choice',points:0},{text:'Because they enjoy it',points:0},{text:"I don't know",points:5}]},
+  {text:'Are bad people more important to Dad than I am?',choices:[{text:"That's not true",points:0},{text:"He's protecting everyone",points:0},{text:"He's protecting you",points:5}]},
+  {text:'What should you do?',choices:[{text:'Talk with her',points:10},{text:'Put her to bed',points:0},{text:'Listen to her talk',points:15,requires:{stat:'Understanding',rank:3}}]}
+ ]},
+ {id:'jester-4-5',arcana:'Jester',character:'Adachi',rankFrom:4,rankTo:5,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',prompts:[
+  {text:"Don't worry about that. We have to be efficient here.",choices:[{text:"You're right",points:15},{text:"She won't learn anything that way",points:0},{text:"Is that how you do your job, too?",points:0}]},
+  {text:"What about you? Don't you have anything you want me to draw a flower on?",choices:[{text:'Nope, nothing',points:0},{text:"I don't want one",points:0}]},
+  {text:"Eeesh. That's certainly going to put a damper on her choices.",choices:[{text:'What do you mean?',points:0},{text:'You take that back',points:0}]}
+ ]},
  {id:'fool-3-4',arcana:'Fool',character:'Investigation team',rankFrom:3,rankTo:4,kind:'story',status:'story',note:'This link advances through story progression. No selectable dialogue-answer sequence is indexed here.'},
  {id:'magician-3-4',arcana:'Magician',character:'Yosuke',rankFrom:3,rankTo:4,kind:'dialogue',source:'gamefaqs',pointUnit:'CP',prompts:[
   {text:"Phew, I'm beat... I am not the complaints department...",choices:[{text:'That must be hard',points:5},{text:"Don't strain yourself",points:5},{text:"You're incredible",points:10}]},
