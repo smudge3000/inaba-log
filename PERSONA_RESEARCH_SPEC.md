@@ -227,7 +227,7 @@ Use at least two independent sources for high-impact mechanics or disputed data 
 
 ## 11. Current repository baseline
 
-The published main branch remains v0.7.9. The feature branch contains the focused acquisition/prerequisite audit, project-wide screen-level spoiler gates, Social Link answer finder and Daily Plan progression panels for candidate v0.8.4. It is not live until the user explicitly authorizes a merge and the GitHub Pages deployment is verified.
+Historical pre-merge snapshot: at the time this note was written, main was v0.7.9 and the v0.8.4 feature branch had not yet been merged. Superseded by the current v0.8.4 publication status at the end of this specification.
 
 - personaData still contains 9 curated Persona recommendations used by existing build guidance; do not overwrite the user's roster or these editorial picks.
 - data/persona-index.js contains all 90 Golden Personas with base levels 1–40 inclusive. Each profile includes five stats, seven affinities, starting/natural skills and learn levels, inheritance type/categories, acquisition methods, protagonist fusion-level gate, explicit Shuffle Time status, Social Link requirement status, story-prerequisite status, unlock-condition status, spoiler metadata, editorial guidance and field-level provenance.
@@ -271,10 +271,10 @@ Do not overwrite the working curated recommendations or personal roster. Keep re
 
 ### Current candidate verification snapshot (2026-11-29)
 
-- Published main remains v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143.
-- Existing candidate branch: `audit/persona-acquisition-spoiler-guard-2026-11-29`; PR #33 remains open and unmerged. Candidate v0.8.4 / inaba-web-v084-social-answer-expansion-1 includes the Social Link answer finder and collapsible Daily Plan progression panels. Actions run 46339196533 passed 556/556 on exact tested branch checkpoint `9b7c601da82594c16a9ea8f1a1b3c2d2a58cf453`.
+- Historical checkpoint only: published main was v0.7.9 at `3739880e9645c2cbcaec81e757d013f4bbcf3143` before the v0.8.4 merge.
+- Historical pre-merge checkpoint: branch `audit/persona-acquisition-spoiler-guard-2026-11-29` carried candidate v0.8.4 / `inaba-web-v084-social-answer-expansion-1`; PR #33 was later merged and the published cache is `inaba-web-v084-social-answer-expansion-2`. Earlier run 46339196533 passed 556/556 on its exact tested checkpoint.
 - Earlier v0.8.1 application and documentation checkpoints passed 487/487 in runs 46325351644 and 46326605588. Those historical counts are superseded by the v0.8.4 regression suite; verify the latest Actions run on the current PR head before further edits.
-- Manual candidate mobile/browser visual QA remains outstanding. The v0.8.4 candidate is not merged or live; GitHub Pages deployment remains unauthorized.
+- Manual desktop/mobile browser visual QA remains outstanding. v0.8.4 is now merged and Pages deployment succeeded; the live URL could not be retrieved during verification.
 - The source audit for skill-card acquisition and worked inheritance routes is a research checkpoint only. No card or chain dataset has been added. Preserve the nine provisional Ailment profiles, four disputed Support profiles, skill-name disagreement, 241-versus-240 count disagreement and Triangle Spread as outstanding priorities.
 
 
@@ -419,3 +419,7 @@ Requirements for continued expansion:
 - Keep later-rank records hidden until they are the player's next eligible rank and all existing identity/branch gates pass.
 
 The second batch does not alter the local save schema, player progress, daily plan, journal, backup/restore behavior or publication state.
+
+## Current release status — v0.8.4 (2026-11-29)
+
+The focused acquisition/prerequisite audit, screen-level spoiler gates, Social Link answer finder and Daily Plan progression panels are published in v0.8.4. PR #33 merged to `main` at `348022c3dc8867b267f5d965140085b74c614b8b`. GitHub Pages deployment run 46341206460 and post-merge main smoke run 46341207225 completed successfully. Final PR-head mocked-DOM run 46340453991 passed 565/565 on `9509cf4e7827d365c64745a188b393cabcc62725`. Real-browser/mobile visual QA remains outstanding because the live URL could not be retrieved in the verification session. Earlier candidate/unmerged statements below are historical snapshots; do not treat them as current release status.
