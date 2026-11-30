@@ -144,7 +144,10 @@ function dailyPlanTextRows(items,emptyText='No entries indexed for this date.',d
 function dailyPlanSlotEditor(d,slot,record){
  const isDay=slot==='Afternoon',field='slots.'+d+'.'+slot,day=state.slots?.[d]||{},saved=day[slot]||{},futureHidden=spoilerFar(d);
  let candidates=record?(record[isDay?'dayLinks':'nightLinks']||[]):[];
- if(!record)candidates=dayLinkRows(d).filter(([l])=>futureHidden?identityIsConfirmed({name:l[1],type:'social',arcana:l[0]}):true).map(([l,status])=>[l[1],l[6],status]);
+ if(!record?.availabilitySource&&!candidates.length)candidates=dayLinkRows(d).filter(([l,status])=>{
+  if(l[3]==='Special')return isDay?/afternoon|daytime/i.test(status):/evening|night/i.test(status);
+  return isDay?l[3]==='Day':l[3]==='Night'||l[3]==='Variable night';
+ }).filter(([l])=>futureHidden?identityIsConfirmed({name:l[1],type:'social',arcana:l[0]}):true).map(([l,status])=>[l[1],l[6],status]);
  const status=dailyPlanSlotStatus(d,slot,record),visibleCount=futureHidden?0:candidates.filter(x=>identityCandidateVisible(x,d)).length;
  const candidateHtml=futureHidden?spoilerNotice('Date-specific activity candidates remain hidden beyond the seven-day future-detail boundary.'):'<details class="daily-plan-accordion daily-plan-candidate-accordion"><summary>Activity candidates'+(visibleCount?' · '+visibleCount:'')+'</summary><div class="daily-plan-candidates">'+dailyPlanCandidateRows(candidates,record?'No date-specific candidates indexed.':'Exact date-specific candidates are not indexed; check the general schedule.',d)+'</div></details>';
  return '<section class="daily-plan-slot"><div class="daily-plan-slot-head"><div><h3>'+slot+'</h3><p class="small">'+(isDay?'After school · daytime activities':'Evening · nighttime activities')+'</p></div><span class="pill">'+esc(status)+'</span></div>'+candidateHtml+'<label class="check daily-plan-done"><input type="checkbox" data-field="'+field+'.done" '+(saved.done?'checked':'')+'>Mark this time slot complete</label><label class="small" for="plan-'+(isDay?'afternoon':'evening')+'">My plan / notes</label><input id="plan-'+(isDay?'afternoon':'evening')+'" class="plan-input" aria-label="'+slot+' plan" data-field="'+field+'.task" placeholder="Add your activity, goal or reminder…" value="'+esc(saved.task||'')+'"></section>';
@@ -369,15 +372,15 @@ function mayEventRows(rows,date=state.date){
 function mayCalendarCard(d){
  const x=mayCalendarData?.[d];if(!x)return '';
  if(spoilerFar(d)&&!timelineReveal)return card('May daybook · '+esc(dateLabel(d)),spoilerNotice('Detailed activity and interaction notes are hidden until this date is closer, or you explicitly reveal future details.'));
- const w=x.weather||['Not indexed','Not indexed','Not indexed'],audit=x.verification||{},events=(x.interactions||[]).filter(row=>identityCandidateVisible(row,d)),foxLine=!spoilerFar(d)||identityIsConfirmed({name:'Fox',type:'social',arcana:'Hermit'})?'<b>Fox:</b> '+dailyPlanReferenceText(x.fox,d):'<b>Shrine activity:</b> details hidden until encounter confirmation.';
+ const w=x.weather||['Not indexed','Not indexed','Not indexed'],audit=x.verification||{},events=(x.interactions||[]).filter(row=>identityCandidateVisible(row,d)),foxLine=!spoilerFar(d)||identityIsConfirmed({name:'Fox',type:'social',arcana:'Hermit'})?'<b>Fox:</b> '+dailyPlanReferenceText(x.fox,d):'<b>Shrine activity:</b> details hidden until encounter confirmation.',dayCandidates=x.dayLinks?.length?x.dayLinks:monthlyCandidateRows(d,'day'),nightCandidates=x.nightLinks?.length?x.nightLinks:monthlyCandidateRows(d,'night');
  return card('May daybook · '+esc(dateLabel(d)),
  '<h3>Guide comparison</h3><p class="small">'+esc(safeIdentitySegments(audit.dateNotes?.[d]?.labels?.join(' · ')||'Check in-game'))+' · '+esc(safeIdentityText(audit.dateNotes?.[d]?.note||audit.guidePolicy))+'</p>'+
  '<p><b>Weather:</b> Morning '+esc(w[0])+' · Afternoon '+esc(w[1])+' · Evening '+esc(w[2])+'</p>'+
  '<p><b>Free time:</b> Day '+esc(x.freeTime.day)+' · Night '+esc(x.freeTime.night)+' · '+foxLine+'</p>'+
  '<h3>Verification &amp; source quality</h3><p class="small">Weather: '+esc(audit.weather||'unverified')+' · Fixed daily events: '+esc(audit.dailyEvents||'unverified')+' · Social Link schedules: '+esc(audit.socialLinks||'unverified')+'</p>'+
  '<p class="small">'+esc(safeIdentityText(audit.note||'Check prerequisites and in-game availability before planning around a candidate.'))+'</p>'+
- '<h3>Daytime Social Link candidates</h3>'+mayActivityRows(x.dayLinks,d)+
- '<h3>Nighttime Social Link candidates</h3>'+mayActivityRows(x.nightLinks,d)+
+ '<h3>Daytime Social Link candidates</h3>'+mayActivityRows(dayCandidates,d)+
+ '<h3>Nighttime Social Link candidates</h3>'+mayActivityRows(nightCandidates,d)+
  (x.eveningHangouts?.length?'<h3>Optional evening hangouts</h3>'+mayActivityRows(x.eveningHangouts,d):'')+
  '<h3>Important events and one-time interactions</h3>'+mayEventRows(events.map(e=>e[0]==='Classroom answer'&&d>state.date&&!timelineReveal?[e[0],e[1],'Hidden','The answer text stays hidden until this date arrives or you explicitly reveal future details.']:e),d)+
  '<h3>Planning notes</h3><ul>'+x.priorities.filter(p=>!spoilerFar(d)||!hasUnconfirmedCharacterReference(p)).map(p=>'<li>'+dailyPlanReferenceText(p,d)+'</li>').join('')+'</ul>'+
