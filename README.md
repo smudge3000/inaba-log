@@ -160,3 +160,9 @@ The candidate app label is v0.8.2 and the service-worker cache key is inaba-web-
 ## Social Link and progression research (candidate handoff)
 
 A new research handoff, [SOCIAL_LINK_PROGRESSION_RESEARCH.md](SOCIAL_LINK_PROGRESSION_RESEARCH.md), documents source-backed Social Link rank answers, deadline distinctions, social-stat gates and approximate protagonist level pacing for the next Daily Plan integration. This is research only; no new UI, player save fields, migration or published-site change is included. See the research file for source disagreements and spoiler-safe integration requirements.
+
+## v0.8.4 candidate — Daily Plan progression references
+
+The open development candidate adds three collapsed references beneath the existing date-first Daily Plan: Social Link priorities/deadlines, social-stat milestones, and protagonist level readiness. The references derive from the player's saved ranks, stats, level and explicit encounter confirmations; they do not seed or overwrite personal progress. Deadline classifications distinguish hard continuation cutoffs, temporary story lockouts with Golden returns, conservative targets and broad final-availability windows. Date-specific future details remain behind the independent seven-day boundary. Level guidance shows only the current explicitly confirmed encounter band and the next broad range, without inferring encounters from date or level.
+
+The existing Social Link answer finder remains the foundation. Basketball and Music route-specific answer data stays isolated, and the existing save format (inaba-log-v01), afternoon/evening plan slots, journal and JSON backup/restore are preserved. Candidate v0.8.4 is not live; PR #33 remains open and unmerged. GitHub Pages remains the only hosting target.
