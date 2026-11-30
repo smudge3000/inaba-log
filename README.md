@@ -35,7 +35,7 @@ The current authorized priority remains calendar completeness research across th
 Inaba Log distinguishes generic gameplay reference information from story and route revelations.
 
 - **Personas:** the 90 full profiles show generic stats, affinities, natural skills, inheritance rules and normal/special fusion ingredients without encounter confirmation. The 115 summary-only ingredient records remain name/level/Arcana entries; missing profile fields are not invented.
-- **Enemies:** generic enemy names, levels, HP and weaknesses are visible in currently available indexed dungeons without marking an encounter Seen. Seen remains a personal progress tracker. Later-area data and boss/story-specific details retain their existing progression safeguards.
+- **Enemies:** generic enemy names, levels, HP and weaknesses are visible in currently available indexed dungeons without marking an encounter Seen. Bathhouse floor lists show enemy names only for floors marked reached. Seen remains a personal progress tracker. Later-area data and boss/story-specific details retain their existing progression safeguards.
 - **Daily Plan:** people, interaction candidates, activity details, conditions and missable reminders are visible for the tracked in-game day and up to seven days ahead, without identity confirmation. Details beyond that boundary remain hidden.
 - **Story-specific information:** acquisition routes, Persona story prerequisites, provenance and major unencountered story revelations remain protected. Public source files and client-side data are not encrypted.
 
