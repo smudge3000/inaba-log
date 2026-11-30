@@ -20,6 +20,7 @@ const octNovCalendar=fs.readFileSync('data/october-november-calendar.js','utf8')
 const lateCalendar=fs.readFileSync('data/late-calendar.js','utf8');
 const socialProgressionData=fs.readFileSync('data/social-progression.js','utf8');
 const socialProgressionApp=fs.readFileSync('app/social-progression.js','utf8');
+const socialPlanApp=fs.readFileSync('app/social-plan.js','utf8');
 const script=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)][0][1];
 new Function(sw);
 const nodes=new Map(),handlers={};
@@ -29,8 +30,8 @@ const document={querySelector(k){if(!nodes.has(k))nodes.set(k,node());return nod
 const memory=new Map([['inaba-log-v01',JSON.stringify({date:'2011-05-26',level:25,roster:[{name:'Test Persona',level:15,favorite:true}],quest:{6:'Completed',18:'Accepted'},slots:{'2011-05-26':{Afternoon:{task:'Test',done:true}}}})]]);
 const localStorage={getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v)};
 const window={scrollTo(){}};
-const run=new Function('document','localStorage','window',data+'\n'+bathhouse+'\n'+personaIndex+'\n'+personaSkills+'\n'+personaFusion+'\n'+mayCalendar+'\n'+lateCalendar+'\n'+socialProgressionData+'\n'+expansion+'\n'+juneCalendar+'\n'+julyCalendar+'\n' +augSepCalendar+'\n'+octNovCalendar+'\n'+strategist+'\n'+coverage+'\n'+socialProgressionApp+'\n'+script+`
-return {get state(){return state},go,render,shiftDay,shiftPlanPreview,get planPreviewDate(){return planPreviewDate},setPlanPreviewDate(d){planPreviewDate=d;render()},answerPage,calendar,today,todayAnswers,quickReferencePage,questSummary,questPage,answerRows,weatherFor,sections,schoolAnswers,quests,questStatus,dateLabel,dailyWeather,julyFacts,extraSchedule,books,spoilerFar,deadlineRows,coverageAudit,dateCoverageGaps,timelineNotes,timelineAnchors,timelineSlot,rankChoices,rankChoiceCard,linkDirectory,thirdShadows,bathhouseFloors,slotStatus,linkStatus,dungeonAvailable,strategistBrief,strategistCoverage,strategistFillPlan,strategistPrep,setPath,save,setDate(d){state.date=d;viewMonth='';calendarPreview='';render()},setQuery(v){answerQuery=v;render()},setMode(v){answerMode=v;render()},setFuture(v){answerFuture=v;render()},setTab(t){questTab=t;render()},setQuestQuery(v){questQuery=v;render()},setPersonaIndexReveal(v){personaIndexReveal=v;render()},mayCalendarData,juneCalendarData,julyCalendarData,augustCalendarData,septemberCalendarData,octoberCalendarData,novemberCalendarData,monthlyCalendarCard,mayCalendarCard,dailyScheduleCard,dailyPlanCandidateRows,dailyPlanEventRows,socialDirectoryPage,socialProgressionPage,socialProgressionAnswers,setSocialAnswerRank(v){socialAnswerRank=v},setSocialAnswerArcana(v){socialAnswerArcana=v;socialAnswerRank='Next rank'},setSocialAnswerQuery(v){socialAnswerQuery=v},personaLevelGuide,skillCoach,searchPage,combat,readiness,attrs,inv,locationPage,battleObjectives,tierListsPage,spoilerSafeHtml,spoilerIdentityCatalog,identityIsConfirmed,hasUnconfirmedCharacterReference,safeIdentityText,identityCandidateVisible,questIdentityVisible,rescueIdentityConfirmed,confirmIdentityByName,removeIdentityConfirmation,personaIndexData,personaSkillCatalog,skillProfiles,setCoachSkill(v){coachSkill=v},setCoachTarget(v){coachTarget=v},personaFusionRecipes,personaFusionIngredientIndex,personaSpecialFusionRecipes,personaFusionResearchMeta,personaData,bathhouseFloorGuide}`);
+const run=new Function('document','localStorage','window',data+'\n'+bathhouse+'\n'+personaIndex+'\n'+personaSkills+'\n'+personaFusion+'\n'+mayCalendar+'\n'+lateCalendar+'\n'+socialProgressionData+'\n'+expansion+'\n'+juneCalendar+'\n'+julyCalendar+'\n' +augSepCalendar+'\n'+octNovCalendar+'\n'+strategist+'\n'+coverage+'\n'+socialProgressionApp+'\n'+socialPlanApp+'\n'+script+`
+return {get state(){return state},go,render,shiftDay,shiftPlanPreview,get planPreviewDate(){return planPreviewDate},setPlanPreviewDate(d){planPreviewDate=d;render()},answerPage,calendar,today,todayAnswers,quickReferencePage,questSummary,questPage,answerRows,weatherFor,sections,schoolAnswers,quests,questStatus,dateLabel,dailyWeather,julyFacts,extraSchedule,books,spoilerFar,deadlineRows,coverageAudit,dateCoverageGaps,timelineNotes,timelineAnchors,timelineSlot,rankChoices,rankChoiceCard,linkDirectory,thirdShadows,bathhouseFloors,slotStatus,linkStatus,dungeonAvailable,strategistBrief,strategistCoverage,strategistFillPlan,strategistPrep,setPath,save,setDate(d){state.date=d;viewMonth='';calendarPreview='';render()},setQuery(v){answerQuery=v;render()},setMode(v){answerMode=v;render()},setFuture(v){answerFuture=v;render()},setTab(t){questTab=t;render()},setQuestQuery(v){questQuery=v;render()},setPersonaIndexReveal(v){personaIndexReveal=v;render()},mayCalendarData,juneCalendarData,julyCalendarData,augustCalendarData,septemberCalendarData,octoberCalendarData,novemberCalendarData,monthlyCalendarCard,mayCalendarCard,dailyScheduleCard,dailyPlanCandidateRows,dailyPlanEventRows,socialDirectoryPage,socialProgressionPage,socialProgressionAnswers,socialPlanProgressionPanels,socialPlanDeadlineGuide,socialPlanStatGuide,socialPlanLevelGuide,socialPlanLevelRange,socialPlanMilestoneVisible,socialProgressionDeadlineData,socialStatMilestones,protagonistLevelBands,milestones,setSocialAnswerRank(v){socialAnswerRank=v},setSocialAnswerArcana(v){socialAnswerArcana=v;socialAnswerRank='Next rank'},setSocialAnswerQuery(v){socialAnswerQuery=v},personaLevelGuide,skillCoach,searchPage,combat,readiness,attrs,inv,locationPage,battleObjectives,tierListsPage,spoilerSafeHtml,spoilerIdentityCatalog,identityIsConfirmed,hasUnconfirmedCharacterReference,safeIdentityText,identityCandidateVisible,questIdentityVisible,rescueIdentityConfirmed,confirmIdentityByName,removeIdentityConfirmation,personaIndexData,personaSkillCatalog,skillProfiles,setCoachSkill(v){coachSkill=v},setCoachTarget(v){coachTarget=v},personaFusionRecipes,personaFusionIngredientIndex,personaSpecialFusionRecipes,personaFusionResearchMeta,personaData,bathhouseFloorGuide}`);
 const a=run(document,localStorage,window),output=()=>document.querySelector('#main').innerHTML;
 const confirmReferencedIdentities=(app,value)=>{const source=JSON.stringify(value).toLowerCase();app.spoilerIdentityCatalog().filter(entry=>source.includes(entry.name.toLowerCase())).forEach(entry=>app.confirmIdentityByName(entry.name));};
 const tab=(id,action='homeTab')=>handlers.click({target:{closest(sel){return sel==='button'?{dataset:{act:action,tab:id}}:null}}});
@@ -611,6 +612,60 @@ check('Story, quest and disputed rank data are labelled instead of guessed',prog
 check('Magician next-rank answers are source-backed',progressionPage().includes('You&#39;re incredible')&&progressionPage().includes('+10 CP'));
 check('Nanako next-rank answers retain the disputed Expression gate',progressionPage().includes('Dad&#39;ll be disappointed')&&progressionPage().includes('Disputed gate')&&progressionPage().includes('Requires Expression 3'));
 check('Social Link finder does not add save fields or replace existing plan/journal data',Object.keys(memory).every(k=>k==='inaba-log-v01')&&Array.isArray(a.state.journal)&&a.state.slots&&a.state.slots['2011-05-26']);
+
+
+a.setDate('2011-05-28');
+a.setPath('done',{});
+a.setPath('level',30);
+const deadlines=a.socialProgressionDeadlineData;
+const adachiDeadline=deadlines.find(x=>x.id==='jester-hard'),marieDeadline=deadlines.find(x=>x.id==='aeon-conservative'),nanakoLock=deadlines.find(x=>x.id==='justice-lockout'),dojimaLock=deadlines.find(x=>x.id==='hierophant-lockout');
+check('Deadline classifications distinguish hard, conservative, temporary and general windows',adachiDeadline?.kind==='hard-cutoff'&&marieDeadline?.kind==='conservative-target'&&nanakoLock?.kind==='temporary-story-lockout'&&dojimaLock?.kind==='temporary-story-lockout'&&deadlines.some(x=>x.kind==='general-availability-window'));
+check('Adachi Rank 6 is a hard November 1 continuation cutoff',adachiDeadline?.date==='2011-11-01'&&adachiDeadline?.targetRank===6);
+check('Marie December 22 remains a conservative target, not a hard cutoff',marieDeadline?.date==='2011-12-22'&&marieDeadline?.kind!=='hard-cutoff');
+check('Nanako lockout is temporary and Golden return is January 23',nanakoLock?.lockoutAfter==='2011-11-03'&&nanakoLock?.returns==='2012-01-23');
+check('Dojima lockout is temporary and Golden return is January 24',dojimaLock?.lockoutAfter==='2011-11-02'&&dojimaLock?.returns==='2012-01-24');
+check('No permanent October 31 Justice missable claim remains in datebook milestones',!a.milestones.some(x=>x[0]==='2011-10-31'&&/Justice|Nanako/i.test(x[2]||'')));
+check('Social-stat targets cover all five saved stats and disputed Understanding remains classified', ['Knowledge','Courage','Expression','Understanding','Diligence'].every(s=>a.socialStatMilestones.some(m=>m.stat===s))&&a.socialStatMilestones.find(m=>m.stat==='Understanding'&&m.rank===3)?.kind==='disputed-requirement');
+a.setPath('stats.Expression',2);
+let statGuide=a.socialPlanStatGuide();
+check('Social-stat progress is calculated from saved ranks',statGuide.includes('Expression')&&statGuide.includes('Rank 2 / 5')&&statGuide.includes('1 rank to target'));
+a.setPath('stats.Expression',3);statGuide=a.socialPlanStatGuide();
+check('Social-stat target status updates when the saved rank changes',statGuide.includes('Rank 3 / 5')&&statGuide.includes('Target met'));
+a.setDate('2011-10-13');
+check('October 21 Fortune milestone remains hidden outside seven-day boundary',!a.socialPlanStatGuide().includes('Oct 21'));
+a.setDate('2011-10-14');
+check('October 21 Fortune milestone appears inside seven-day boundary',a.socialPlanStatGuide().includes('Oct 21'));
+a.setDate('2011-10-24');
+let deadlineHtml=a.socialPlanDeadlineGuide();
+check('Hard deadline details stay hidden more than seven days ahead',!deadlineHtml.includes('Nov 1')&&!deadlineHtml.includes('Magatsu-Izanagi'));
+a.setDate('2011-10-25');deadlineHtml=a.socialPlanDeadlineGuide();
+check('Adachi hard cutoff and fusion reward appear within seven days after encounter confirmation',deadlineHtml.includes('Nov 1')&&deadlineHtml.includes('Rank 6')&&deadlineHtml.includes('Magatsu-Izanagi'));
+a.setDate('2011-12-14');
+check('Marie conservative target stays hidden outside seven-day boundary',!a.socialPlanDeadlineGuide().includes('Dec 22'));
+a.setDate('2011-12-15');
+check('Marie conservative target and Golden route reward appear within seven days',a.socialPlanDeadlineGuide().includes('Dec 22')&&a.socialPlanDeadlineGuide().includes('Kaguya'));
+a.setDate('2011-10-27');
+deadlineHtml=a.socialPlanDeadlineGuide();
+check('Nanako temporary lockout is not described as permanent and January return stays gated',deadlineHtml.includes('Nov 3')&&deadlineHtml.includes('Temporarily unavailable')&&!deadlineHtml.includes('Jan 23'));
+a.setDate('2012-01-16');
+check('Nanako January 23 return appears only within seven days',a.socialPlanDeadlineGuide().includes('Jan 23'));
+a.setDate('2011-10-26');
+check('Dojima temporary lockout date appears within seven days',a.socialPlanDeadlineGuide().includes('Nov 2'));
+a.setDate('2012-01-17');
+check('Dojima January 24 return appears only within seven days',a.socialPlanDeadlineGuide().includes('Jan 24'));
+check('Party Social Link value explains follow-up, recovery, survival and Persona rewards',a.socialPlanDeadlineGuide().includes('follow-up attacks')&&a.socialPlanDeadlineGuide().includes('recovery and survival assists')&&a.socialPlanDeadlineGuide().includes('ultimate Persona fusion rewards'));
+check('Level reference ranges use advisory labels',a.socialPlanLevelRange(a.protagonistLevelBands[0])==='Lv 12–15'&&a.socialPlanLevelRange(a.protagonistLevelBands[3])==='Around Lv 45'&&a.socialPlanLevelRange(a.protagonistLevelBands[7])==='Around Lv 80');
+a.setDate('2011-05-28');a.setPath('level',30);a.setPath('done',{});
+let levelGuide=a.socialPlanLevelGuide();
+check('Level guidance requires explicit encounter confirmation, not date or level',!levelGuide.includes('Lv 23–28')&&levelGuide.includes('I have reached the first major encounter'));
+a.setPath('done.spoilerEncounter1Reached',true);levelGuide=a.socialPlanLevelGuide();
+check('Only current and next level bands appear after first encounter confirmation',levelGuide.includes('Lv 12–15')&&levelGuide.includes('Lv 23–28')&&!levelGuide.includes('Lv 35–40')&&!levelGuide.includes('Around Lv 45'));
+a.setPath('done.spoilerEncounter2Reached',true);levelGuide=a.socialPlanLevelGuide();
+check('Level guide advances to second current band and third next window only',levelGuide.includes('Current confirmed encounter · 2')&&levelGuide.includes('Lv 23–28')&&levelGuide.includes('Lv 35–40')&&!levelGuide.includes('Lv 50–55'));
+check('Level 30 above the confirmed second range does not recommend unnecessary grinding',levelGuide.includes('already above this recommended range')&&levelGuide.includes('unnecessary'));
+a.setPath('done',{});
+check('Daily Plan progression references remain collapsible and integrated below the daily schedule',a.socialPlanProgressionPanels().includes('<details')&&a.socialPlanProgressionPanels().includes('Social-stat milestones')&&a.socialPlanProgressionPanels().includes('Protagonist level readiness'));
+check('New progression panels do not add a save key or replace plan and journal data',Object.keys(memory).every(k=>k==='inaba-log-v01')&&Array.isArray(a.state.journal)&&a.state.slots&&a.state.slots['2011-05-26']);
 
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
