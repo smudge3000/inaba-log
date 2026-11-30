@@ -197,7 +197,7 @@ The Daily Plan includes a per-date **Calendar coverage audit** for the existing 
 
 An empty or missing field does not mean nothing happens that day. In particular, a guide's silence is not proof of no availability. Accepted quest deadlines remain personalized to the player's saved quest statuses. This is a research and reference-data improvement; it does not change the player's save format or add personal progress to defaults.
 
-PR #35 merged to main at 7a9299510224a3a032171a9ff5666937c2a7ce26. Post-merge smoke run 46344155206 passed 586/586 and GitHub Pages deployment 46344155040 succeeded. Real-browser visual QA remains outstanding. GitHub Pages is the only host.
+PR #35 merged the v0.8.5 app at 7a9299510224a3a032171a9ff5666937c2a7ce26. Documentation-only PR #36 then merged to main at a2365fd7bc99ecfaaf97eb0906caaf3de2e2aa9b. Main smoke run 46424072034 passed and latest GitHub Pages deployment 46424071355 succeeded; the original v0.8.5 implementation smoke run 46344155206 passed 586/586. Real-browser visual QA remains outstanding. GitHub Pages is the only host.
 
 ## June category research batch (candidate v0.8.6)
 
