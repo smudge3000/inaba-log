@@ -147,6 +147,10 @@ function dailyPlanEventRows(items,date=state.date){
 }
 function dailyPlanTextRows(items,emptyText='No entries indexed for this date.',date=state.date){
  const rows=(items||[]).filter(x=>!spoilerFar(date));
+ return rows.length?'<ul>'+rows.map(x=>'<li>'+dailyPlanDetailText(x,date)+'</li>').join('')+'</ul>':'<p class="small">'+((items||[]).length?'Some details remain hidden beyond the seven-day future-detail boundary.':emptyText)+'</p>';
+}
+function dailyPlanWindowTextRows(items,emptyText='No entries indexed for this date.',date=state.date){
+ const rows=(items||[]).filter(x=>!spoilerFar(date));
  return rows.length?'<ul>'+rows.map(x=>'<li>'+dailyPlanWindowDetailText(x,date)+'</li>').join('')+'</ul>':'<p class="small">'+((items||[]).length?'Some details remain hidden beyond the seven-day future-detail boundary.':emptyText)+'</p>';
 }
 function dailyPlanSlotEditor(d,slot,record){
@@ -190,10 +194,10 @@ function dailyPlanDatebookContent(d){
  const answers=answerRows(d);
  const booksHtml=booksToday.length?'<div class="daily-plan-subsection"><h4>Books available today</h4>'+booksToday.map(b=>'<article class="daily-plan-entry"><b>'+esc(b[1])+'</b><p class="small">'+esc(b[2])+' · '+b[3]+' chapters'+(b[4]?' · ¥'+Number(b[4]).toLocaleString('en-US'):' · Quest / event reward')+'</p>'+(b[5]?'<p>'+dailyPlanReferenceText(b[5],d)+'</p>':'')+'</article>').join('')+'</div>':'';
  const questsHtml=questDeadlines.length?'<div class="daily-plan-subsection"><h4>Your accepted quests due today</h4>'+questDeadlines.map(q=>'<article class="daily-plan-entry"><b>Q'+q[0]+' · '+dailyPlanReferenceText(q[1],d)+'</b><p>'+dailyPlanReferenceText(q[4],d)+'</p></article>').join('')+'<button data-go="Quests">Open quest journal →</button></div>':'';
- const milestoneHtml=todayMilestones.length?'<div class="daily-plan-subsection"><h4>Deadlines and one-time milestones</h4>'+dailyPlanTextRows(todayMilestones.map(x=>x[1]+': '+x[2]+(x[3]?' · '+x[3]:'')),'No deadlines or one-time milestones indexed for this date.',d)+'</div>':'';
+ const milestoneHtml=todayMilestones.length?'<div class="daily-plan-subsection"><h4>Deadlines and one-time milestones</h4>'+dailyPlanWindowTextRows(todayMilestones.map(x=>x[1]+': '+x[2]+(x[3]?' · '+x[3]:'')),'No deadlines or one-time milestones indexed for this date.',d)+'</div>':'';
  const answerHtml=answers.length?'<div class="daily-plan-subsection"><h4>School and cooking answers</h4>'+answerCards(answers)+'<button data-go="Answers">Open answer finder →</button></div>':'';
  const forecast=record.fusionForecast?'<details class="daily-plan-accordion"><summary>Fusion forecast</summary><p>'+dailyPlanReferenceText(record.fusionForecast,d)+'</p></details>':'';
- const missables=Array.isArray(record.missables)&&record.missables.length?'<details class="daily-plan-accordion"><summary>Missables and deadline reminders <span class="small">· '+record.missables.length+'</span></summary>'+dailyPlanTextRows(record.missables,'No missable reminders indexed for this date.',d)+'</details>':'';
+ const missables=Array.isArray(record.missables)&&record.missables.length?'<details class="daily-plan-accordion"><summary>Missables and deadline reminders <span class="small">· '+record.missables.length+'</span></summary>'+dailyPlanWindowTextRows(record.missables,'No missable reminders indexed for this date.',d)+'</details>':'';
 
  const sourceStatus='<details class="daily-plan-accordion"><summary>Sources and confidence</summary><p><b>Weather:</b> '+esc(safeIdentityText(audit.weather||'Not independently verified'))+'</p><p><b>Fixed events:</b> '+esc(safeIdentityText(audit.dailyEvents||'Not independently verified'))+'</p><p><b>Social Link schedules:</b> '+esc(safeIdentityText(audit.socialLinks||'Not independently verified'))+'</p><p><b>Date-specific walkthrough:</b> '+esc(safeIdentityText(record.availabilitySource||'Not attached to this date'))+'</p>'+(record.availabilityNotes?'<p>'+esc(safeIdentityText(record.availabilityNotes))+'</p>':'')+(dateNote.labels?.length?'<p><b>Guide comparison:</b> '+esc(safeIdentitySegments(dateNote.labels.join(' · ')))+'</p>':'<p><b>Guide comparison:</b> No date-specific comparison note recorded.</p>')+(dateNote.note?'<p>'+esc(safeIdentityText(dateNote.note))+'</p>':'')+(audit.guidePolicy?'<p class="small">'+esc(safeIdentityText(audit.guidePolicy))+'</p>':'')+(audit.note?'<p class="small">'+esc(safeIdentityText(audit.note))+'</p>':'')+'</details>';
  const coverageStatusLabels={not_researched:'Not researched / not indexed',indexed_unverified:'Indexed but unverified',verified_no_entry:'Verified no entry',conditional_entry:'Conditional entry',source_conflict:'Source conflict / alternate candidate',save_dependent:'Save-dependent information',source_cross_checked:'Cross-checked in multiple sources'};
@@ -220,7 +224,7 @@ function dailyPlanner(){
  const weather=futureHidden?['Hidden','Hidden','Hidden']:(record?.weather||weatherFor(d)),weatherLabels=weather.length===3?['Morning','Afternoon','Evening']:['Afternoon','Evening'];
  const weatherHtml=weather.map((w,i)=>'<div class="daily-plan-weather-item"><span class="small">'+weatherLabels[i]+'</span><b>'+esc(safeIdentityText(w))+'</b></div>').join('');
  const done=slots.filter(k=>day[k]?.done).length,visiblePriorities=futureHidden?[]:(record?.priorities||[]);
- const priorityHtml=visiblePriorities.length?'<section class="daily-plan-section daily-plan-priorities"><h3>Suggested checks</h3>'+dailyPlanTextRows(visiblePriorities,'No date-specific suggested checks indexed.',d)+'</section>':'';
+ const priorityHtml=visiblePriorities.length?'<section class="daily-plan-section daily-plan-priorities"><h3>Suggested checks</h3>'+dailyPlanWindowTextRows(visiblePriorities,'No date-specific suggested checks indexed.',d)+'</section>':'';
  const dateNav='<div class="daily-plan-date-nav"><button data-act="planPrev" aria-label="Previous in-game date">← Previous</button><div><span class="eyebrow">Viewing date</span><b>'+esc(dateLabel(d))+'</b><span class="small">Save date: '+esc(dateLabel(state.date))+'</span></div><button data-act="planNext" aria-label="Next in-game date">Next →</button></div>';
  const dateActions='<div class="daily-plan-date-actions"><button data-act="planCalendar">Browse calendar</button>'+(isPreview?'<button data-act="planReturn">Return to save date</button>':'')+'</div>'+(isPreview?'<p class="small daily-plan-preview-note">You are browsing another date. Your tracked game date and existing progress are unchanged; plans saved for this date remain available.</p>':'');
  const overview='<section class="daily-plan-overview"><div><span class="eyebrow">'+esc(weekday)+' · INABA DATEBOOK</span><h2>Your day at a glance</h2><p class="small">Weather and time availability are general game references. Your own save, rank, route and prerequisites can change what is possible.</p></div><div class="daily-plan-weather">'+weatherHtml+'</div><div class="daily-plan-free-time"><div><span class="small">Afternoon</span><b>'+esc(dailyPlanSlotStatus(d,'Afternoon',record))+'</b></div><div><span class="small">Evening</span><b>'+esc(dailyPlanSlotStatus(d,'Evening',record))+'</b></div></div></section>';
@@ -360,7 +364,7 @@ function monthlyCalendarCard(d){
  (visibleList(x.optionalOutings).length?'<h3>Other optional outings</h3>'+mayActivityRows(visibleList(x.optionalOutings),d):'')+
  (x.fusionForecast?'<h3>Fusion forecast</h3><p>'+esc(safeIdentityText(x.fusionForecast))+'</p>':'')+
  (safeList(x.missables).length?'<h3>Missables &amp; deadlines</h3><ul>'+safeList(x.missables).map(m=>'<li>'+dailyPlanDetailText(m,d,true)+'</li>').join('')+'</ul>':'')+
- '<h3>Planning notes</h3><ul>'+safeList(x.priorities).map(p=>'<li>'+dailyPlanWindowDetailText(p,d)+'</li>').join('')+'</ul>'+
+ '<h3>Planning notes</h3><ul>'+safeList(x.priorities).map(p=>'<li>'+dailyPlanDetailText(p,d)+'</li>').join('')+'</ul>'+
  '<p class="small">Within seven days, generic interaction names and details are shown without encounter confirmation. Candidate schedules remain conditional on rank, job, weather, invitations, dungeon-clear and fixed-event requirements. Story/route details remain protected. Choose one activity per time slot.</p>','full');
 }
 
@@ -393,7 +397,7 @@ function mayCalendarCard(d){
  (x.invitationTriggers?.length?'<h3>Invitation triggers</h3>'+mayEventRows(x.invitationTriggers,d):'')+
  (x.dayOffInvites?.length?'<h3>Day-off invitations and activities</h3>'+mayEventRows(x.dayOffInvites,d):'')+
  (x.optionalOutings?.length?'<h3>Optional outings</h3>'+mayEventRows(x.optionalOutings,d):'')+
- (x.missables?.length?'<h3>Missables</h3>'+dailyPlanTextRows(x.missables,'No missable reminders indexed for this date.',d):'')+
+ (x.missables?.length?'<h3>Missables</h3>'+dailyPlanWindowTextRows(x.missables,'No missable reminders indexed for this date.',d):'')+
  (x.eveningHangouts?.length?'<h3>Optional evening hangouts</h3>'+mayActivityRows(x.eveningHangouts,d):'')+
  '<h3>Important events and one-time interactions</h3>'+mayEventRows(events.map(e=>e[0]==='Classroom answer'&&d>state.date&&!timelineReveal?[e[0],e[1],'Hidden','The answer text stays hidden until this date arrives or you explicitly reveal future details.']:e),d)+
  '<h3>Planning notes</h3><ul>'+x.priorities.filter(p=>!spoilerFar(d)||!hasUnconfirmedCharacterReference(p)).map(p=>'<li>'+dailyPlanWindowDetailText(p,d)+'</li>').join('')+'</ul>'+
