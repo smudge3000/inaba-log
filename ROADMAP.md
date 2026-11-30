@@ -658,7 +658,7 @@ Daily Plan progress-state details: personal activities are derived from the exis
 
 - Chat 1 and Chat 2 were reconciled against Git history. The latest pre-refresh development checkpoint was 74d124b03197ec37e3ca6935fc4be876cd7a78e7, a direct child of Chat 1's a5de2092558cdfb05dc0742bdc98b818a370e9e5. The final Chat 2 commit changes only the five synchronized documentation files; the Daily Plan application implementation is retained without duplication.
 - GitHub Actions run 46326809312 passed 487/487 on exact pre-refresh HEAD 74d124b03197ec37e3ca6935fc4be876cd7a78e7. This documentation refresh itself requires a new Actions run before it is treated as verified.
-- PR #33 remains open/unmerged; PRs #31 and #32 remain open/unmerged. Candidate v0.8.1 / inaba-web-v081-daily-plan-refresh-1 is not live. Main remains v0.7.9. No merge or deployment is authorized.
+- Historical pre-merge checkpoint: PR #33 and PRs #31/#32 were then open. Main was v0.7.9, and the v0.8.1 candidate was not live. PR #33 has since been merged as v0.8.4; see current publication status above.
 - Next authorized feature work: polish the Daily Plan for date-first navigation, clear daily priorities, better grouping/collapsible supporting detail and easier mobile scanning; preserve saved afternoon/evening plans, journal, backup compatibility and all spoiler gates; source-audit Social Link answers/availability, highlighting important max-rank priorities and genuine time limits; build clearly labelled recommended protagonist-level pacing and preferred social-stat targets by date/month. Recommendations are not mandatory game mechanics and must state source/confidence.
 - The last recorded playthrough checkpoint is May 23, 2011. Ask for the user's current in-game date and protagonist level before personalizing a route or claiming save eligibility. Do not infer encountered characters from date, level or walkthrough expectations.
 - Keep the older Persona research sequence intact after this requested progression work: skill-card acquisition, recipe-specific inheritance chains, nine provisional Ailment profiles, four disputed Support profiles, skill-name terminology, 241-versus-240 recipe count, then Triangle Spread. Fishing/bug-catching and December–January calendar research remain unauthorized.
@@ -690,7 +690,7 @@ Next implementation phase: add a normalized source-backed dataset and integrate 
 - The answer finder does not promise an immediate rank-up and does not expose details beyond the tracked next rank or the independent seven-day future-detail boundary.
 - Deadline, stat milestone and protagonist-level reference data are integrated into the collapsible v0.8.4 Daily Plan progression panels.
 
-## 2026-11-30 — Daily Plan progression integration (candidate v0.8.4)
+## Historical pre-merge implementation — Daily Plan progression integration (candidate v0.8.4)
 
 - [x] Audit the staged Social Link deadline, stat milestone and protagonist level reference arrays against the progression research handoff and independent P4G sources.
 - [x] Separate four deadline classes: hard continuation cutoff, temporary story lockout with Golden return, conservative completion target and broad final-availability window.
@@ -746,7 +746,7 @@ Next priority: continue filling remaining source-verifiable CP-bearing rank-up d
 - [x] Run the final native GitHub Actions suite on application/test checkpoint `c1193ce49e7b5e4d9163078b88f4b7b51af46d46`: **565/565 passed**, zero failures, run [46340223785](https://github.com/smudge3000/p0gger0n1/actions/runs/46340223785). Review the complete diff.
 - [x] Historical pre-merge status superseded: PR #33 was merged and the GitHub Pages deployment succeeded. See current release status at the top of this roadmap.
 
-The answer finder now contains 20 total rank/progression records. The app remains candidate v0.8.4; the service-worker cache is refreshed to `inaba-web-v084-social-answer-expansion-2`.
+The answer finder contains 20 total rank/progression records. The app/cache at that checkpoint was candidate v0.8.4 / `inaba-web-v084-social-answer-expansion-2`; it has since been published, as recorded in the current publication status above.
 
 ## Current publication status — v0.8.4 (2026-11-29)
 
