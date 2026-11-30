@@ -189,3 +189,12 @@ The Social Link answer finder now indexes 20 source-backed progression records, 
 ## v0.8.4 publication verification (2026-11-29)
 
 The v0.8.4 release is merged and deployed through GitHub Pages. Merge commit: `348022c3dc8867b267f5d965140085b74c614b8b`. Pages workflow `46341206460` succeeded, including build and deploy jobs. Post-merge main smoke run `46341207225` succeeded. The actual live URL could not be retrieved during this verification session, so this README does not claim real-browser visual QA. Historical pre-merge notes below remain historical snapshots.
+
+
+## Calendar coverage audit (v0.8.5 candidate)
+
+The Daily Plan now includes a per-date **Calendar coverage audit** for the existing May 23–November 30, 2011 daybook. It tracks 13 information categories and distinguishes information that has not been researched from entries that are indexed but still need verification, conditional opportunities, source disagreements, save-dependent conditions, entries cross-checked across multiple guides, and source-reviewed absences where the consulted schedule explicitly lists no entry.
+
+An empty or missing field does not mean nothing happens that day. In particular, a guide's silence is not proof of no availability. Accepted quest deadlines remain personalized to the player's saved quest statuses. This is a research and reference-data improvement; it does not change the player's save format or add personal progress to defaults.
+
+The v0.8.5 candidate is being developed on the calendar research branch. It is not live until the PR is reviewed, merged and the GitHub Pages deployment succeeds. GitHub Pages is the only host.

@@ -66,8 +66,16 @@ function coverageHome(){
  '<details><summary>See counts & upcoming content</summary>'+rows.map(r=>'<div class="coverage-audit-row"><div><b>'+esc(r.name)+'</b><p class="small">'+esc(r.count)+'</p></div><span class="coverage-state">'+esc(r.status)+'</span></div>').join('')+'</details><button data-go="Coverage">Open full coverage roadmap →</button>','full');
 }
 function coveragePage(){
- const rows=coverageAudit();
+ const rows=coverageAudit(),calendarSummary=calendarCoverageAuditSummary();
+ const calendarRows=calendarCoverageCategoryDefinitions.map(([key,label])=>{
+  const x=calendarSummary.byCategory[key];
+  return [label,x.not_researched,x.indexed_unverified,x.conditional_entry,x.source_conflict,x.save_dependent,x.source_cross_checked,x.verified_no_entry];
+ });
+ const calendarCard=card('Calendar completeness · '+calendarSummary.dateCount+' dates',
+  '<p class="small">May 23–November 30, 2011. Counts describe research/indexing states, not gameplay completion. Browse an individual date in Daily Plan for its source notes.</p>'+
+  tbl(['Category','Not researched','Indexed · unverified','Conditional','Source conflict','Save-dependent','Cross-checked','Verified no entry'],calendarRows)+
+  '<p class="small">An empty field is not a verified absence. Verified-no-entry counts appear only where the consulted sources explicitly support that conclusion.</p><button data-go="Plan">Browse dates in Daily Plan →</button>');
  return heading('Reference / development','Content coverage','Counts are calculated from the current app data. Indexed does not mean complete or verified.')+
- dailyGapCard()+['Daily life','TV World','Velvet Room','Completion'].map(g=>card(esc(g),rows.filter(r=>r.group===g).map(r=>'<section class="coverage-audit-entry"><div class="row"><b>'+esc(r.name)+'</b><span class="coverage-state">'+esc(r.status)+'</span></div><p>'+esc(r.count)+'</p><p class="small">'+esc(r.detail)+'</p><button data-go="'+esc(r.page)+'">Open reference →</button></section>').join(''))).join('')+
+ dailyGapCard()+calendarCard+['Daily life','TV World','Velvet Room','Completion'].map(g=>card(esc(g),rows.filter(r=>r.group===g).map(r=>'<section class="coverage-audit-entry"><div class="row"><b>'+esc(r.name)+'</b><span class="coverage-state">'+esc(r.status)+'</span></div><p>'+esc(r.count)+'</p><p class="small">'+esc(r.detail)+'</p><button data-go="'+esc(r.page)+'">Open reference →</button></section>').join(''))).join('')+
  card('How to read this','<p><b>Indexed:</b> a broad reference list exists; factual audit still pending. <b>Partial:</b> only some fields or records are present. <b>Not indexed:</b> no dedicated database yet. <b>Needs audit:</b> validation remains. No overall percentage is estimated because most game-wide totals are not yet verified.</p>');
 }

@@ -675,3 +675,41 @@ Validation for stage 3: GitHub Actions run 46340223785 passed **565/565** smoke 
 ## Current release and verification status — v0.8.4 (2026-11-29)
 
 The v0.8.4 candidate is now published. PR #33 merged to `main` at `348022c3dc8867b267f5d965140085b74c614b8b`; GitHub Pages deployment run 46341206460 completed successfully, and post-merge smoke run 46341207225 completed successfully. The final PR-head suite passed 565/565 on `9509cf4e7827d365c64745a188b393cabcc62725` using a mocked DOM. The actual live URL could not be loaded during the verification session, so visual desktop/mobile QA is not claimed. Historical pre-merge candidate statements in older dated entries are retained as historical snapshots.
+
+
+## Calendar completeness research — June 2011 (2026-11-30)
+
+### Source roles and limits
+
+- **Neoseeker — June walkthrough:** https://www.neoseeker.com/p4golden/June  
+  Intended route-oriented daily candidate source for daytime/nighttime meetings and optional route choices. Direct retrieval returned HTTP 403 during this session; the search-indexed excerpt is available. Do not describe the page as fully inspected or treat a search snippet as exhaustive.
+- **SAMURAI GAMERS — June walkthrough:** https://samurai-gamers.com/persona-4-golden/p4g-june-walkthrough/  
+  Directly inspected. Its dated summary includes weather, selected fixed events, fusion forecasts, classroom answers, cooking prompts, TV-shopping offers and quest/shop milestones. The page itself describes a month guide and a suggested completion route; its actions are not universal availability guarantees. See its June Summary and June Strategy Summary.
+- **Megami Tensei Wiki — Calendar in Persona 4 Golden:** https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden  
+  Directly inspected. June schedule and availability matrix, Points and Stats, and Fusion Forecast sections were reviewed. The page explicitly warns that it is based on the Japanese Complete Guide and may contain date discrepancies; availability also depends on picked-up part-time jobs and current-dungeon completion. Its matrix markers are a different evidence type from route walkthrough candidate lists.
+
+### June discrepancy: phone invitation date
+
+The current datebook records a phone invitation at home on June 11 for a conditional June 12 outing. The Megami Tensei Wiki availability matrix marks Phone 1 on June 12. These claims are not reconciled. Keep June 11 and June 12 visibly marked as a source conflict, retain the June 12 outing as conditional on accepting the invitation, and do not shift the call date or present it as guaranteed. Further investigation should check the original guide source and independent walkthrough descriptions without assuming the matrix marker is error-free.
+
+### Category-level findings and remaining work
+
+- **Fusion forecasts:** the current June module has 14 dated forecasts. The Golden calendar's June Fusion Forecast table lists the corresponding forecast dates and conditions. This supports the existing indexed entries but does not establish in-game confirmation or verify every displayed effect/translation.
+- **Classroom and cooking:** SAMURAI GAMERS and the Golden calendar's Points and Stats section provide dated answer/cooking evidence. Existing answer records should be compared line by line for exact wording, time period and result. A missing entry in the current answer catalogue is not proof that no answer exists.
+- **Shop stock:** SAMURAI GAMERS lists dated TV-shopping/mail-order offers; the Golden calendar lists several shop restocks. The current audit marks only dates with explicit dated evidence as indexed; item-by-item stock, prices and alternate offers still need reconciliation.
+- **Optional hangouts and invitations:** keep ordinary evening candidate lists, special invitations, phone calls and accepted invitation outings as separate categories. The June 11/12 timing conflict remains open.
+- **Study opportunities:** no category-wide absence conclusion is made. A lack of a structured study field is Not researched / not indexed, not Verified no entry.
+- **Job shifts:** exact dates, shift outcomes and prerequisites are not comprehensively indexed. Do not infer a shift from a job posting or from a Social Link candidate.
+- **Missables:** existing reminders are candidates to verify, not proof that the reminder set is complete.
+- **Books:** dated book records need separate checking against bookstore restocks, quest rewards and other acquisition routes.
+
+### Audit policy
+
+The new per-date audit distinguishes: Not researched / not indexed; Indexed but unverified; Verified no entry; Conditional entry; Source conflict / alternate candidate; Save-dependent information; and Cross-checked in multiple sources. The audit is reference data only. It does not change personal progress or quest status. An empty array never counts as verified absence.
+
+
+### June cross-source classifications
+
+The first audit pass now distinguishes entries corroborated by more than one consulted source from entries that are merely indexed. The June fusion forecast dates (2, 3, 4, 7, 9, 10, 12, 13, 14, 21, 24, 27, 28 and 30) are listed in both SAMURAI GAMERS and the Golden calendar. Dated classroom/cooking answers on June 8, 12, 13, 15, 20, 27, 29 and 30 are also present in both. The June 12 and June 29 cooking instructions use slightly different English wording between sources; retain the in-game prompt as the final authority. TV-shopping offer dates June 5, 12, 19 and 26 are cross-listed; exact item stock remains source-derived rather than in-game confirmed. The June 11 and June 28 book entries are cross-referenced against the listed bookstore restocks.
+
+The audit's `source_cross_checked` state means multiple consulted sources support the dated entry. It does not mean the event was observed in the user's save or that every route prerequisite has been verified. The June day-off invitation category is currently `verified_no_entry` for all 30 dates because the full June schedule and the two monthly walkthroughs were checked and no special/day-off invite is listed; the June 12 regular invite remains separate. This is absence from the consulted source set, not a universal claim about every save or route.
