@@ -2,13 +2,48 @@
 
 Inaba Log is an unofficial fan-made Persona 4 Golden companion. Data entries are factual game mechanics, short answer labels, and independently summarized activity descriptions; no guide prose or artwork is imported. External sites may reveal future story events.
 
-## Persona Index search behavior (UI-only update, 2026-11-30)
+## Persona Index search behavior and reference visibility (v0.8.10 candidate)
 
-Published v0.8.9 adds browser-native autocomplete suggestions for the existing 205 Persona names and relevance-ranked matching for partial names, prefixes, ordered character subsequences and small spelling errors. Searchable fields remain limited to public name/Arcana/alias fields plus detail fields only after the relevant Persona is encounter-confirmed. Suggestions expose names only, matching the existing name-only navigation exception; they do not reveal stats, skills, acquisition, locations or story details. This is a search/UI enhancement over the already indexed dataset, not new game-data research. It changes no source claims, Persona facts, save data or schema. PR #42 merged at `7d83724d13adaf3fdec00e5a7587f46d7995eb21`; GitHub Pages deployment 46457247234 succeeded and main smoke 46457248895 passed 620/620.
+The published v0.8.9 Persona Index provides browser-native autocomplete suggestions for all 205 canonical Persona names and relevance-ranked exact/prefix/word-prefix/substring/subsequence matching plus conservative typo tolerance. Example: `iz` and `izanagii` find Izanagi. The v0.8.10 candidate keeps this name-only suggestion behavior and makes generic reference data available without encounter confirmation for the 90 full profiles: base stats, affinities, natural skills, inheritance rules and fusion ingredients. The 115 remaining ingredient records are still summary-only. Acquisition routes, story prerequisites, Shuffle Time locations, source disagreements and field-level provenance remain encounter-gated. Search suggestions and generic reference fields do not count as encounter confirmation.
 
 ## Display and spoiler boundary
 
-The app may expose Persona names from the 205-entry ingredient index for catalogue navigation, but this does not mean all 205 have full profiles or verified acquisition routes. Only 90 base-level 1–40 records have full profiles; 115 remain summary-only. The ten Social Link names the user explicitly recognizes are shown as name-only directory entries. Encounter confirmation is still required before displaying associated schedules, prerequisites, locations, quest/story details or other character-specific information. This display policy does not change source confidence or convert a source-listed candidate into an in-game-confirmed fact.
+Inaba Log distinguishes generic gameplay reference information from story/route revelations.
+
+- **Persona reference:** generic stats, affinities, natural skills, inheritance and fusion ingredients are visible for the 90 full profiles. Acquisition routes, Social Link/story prerequisites, Shuffle Time locations and provenance remain encounter-gated. The 115 summary-only records do not gain invented details.
+- **Enemy reference:** generic enemy names, levels, HP and weaknesses are visible in currently available indexed dungeons without a Seen flag. Seen remains personal progress tracking. Later-area sections and boss/story-specific details retain progression safeguards.
+- **Daily Plan:** names, interaction candidates, conditions, activity details and missable reminders are visible for the tracked in-game day and up to seven days ahead without identity confirmation. Details beyond seven days remain hidden.
+- **Story protection:** major unencountered story revelations and story/route-specific information remain protected.
+
+These are display rules, not source-confidence changes. A guide-listed candidate is not guaranteed availability, and source-reviewed information is not in-game confirmation. The v0.8.10 candidate changes no save keys/schema, localStorage compatibility, JSON backup/restore, personal progress defaults or accepted-job defaults. The public source files and client-side data are not encrypted.
+
+## July 2011 study opportunities (v0.8.10 candidate)
+
+This batch updates the `studyActivities` category for July 11–17 only. The other 24 July dates remain not researched for this category; no absence is inferred. The audit keeps source-cross-checked, indexed/unverified, conditional, save-dependent and verified-no-entry states distinct.
+
+| Date | Indexed opportunity | Audit state | Evidence and limitations |
+|---|---|---|---|
+| July 11 | Group study during the fixed daytime story event | Source-cross-checked | Neoseeker and Ludo both describe studying with the group. This is not an extra free-time appointment. |
+| July 12 | After-school study with Yosuke, Chie or Yukiko | Source-cross-checked | Neoseeker lists the three candidates; TenSquare3 independently indexes July 12 study events for Yosuke and Yukiko. Ludo's at-home evening study is a separate activity. |
+| July 13 | Study with Kanji | Source-cross-checked | Neoseeker and Ludo both list the study opportunity. Ludo also records a separate at-home study session. |
+| July 14 | Study with Yukiko | Source-cross-checked | Neoseeker lists Yukiko; TenSquare3's optional-events table also indexes a Yukiko study event. |
+| July 15 | Study with Rise; Knowledge only, no relationship points | Source-cross-checked | Neoseeker and Ludo agree on the Knowledge-only nature. The separate room-entry invitation for July 17 must not be conflated with this study. |
+| July 16 | Study with Yosuke, Chie, Rise or Kanji | Indexed/unverified | Neoseeker lists four candidates; TenSquare3 indexes a Study event but does not identify participants. Exact candidate availability is not independently verified for the North American Switch release. |
+| July 17 | Conditional group study with Kou/Daisuke, Chie and Yukiko; “I'm allergic to math” awards Poly-land | Source-cross-checked | Neoseeker, SAMURAI GAMERS and a community achievement walkthrough support the event. It requires accepting the July 15 invitation and is not a separate free-time appointment. |
+
+### July study source register
+
+- [Neoseeker — Persona 4 Golden July walkthrough](https://www.neoseeker.com/p4golden/July) (accessed 2026-11-30; indexed content; direct page retrieval returned 403): date-specific candidates and study details for July 11–17. The indexed page is a general Golden walkthrough, not a North American Switch in-game test.
+- [Ludo.guide — Persona 4 Golden July walkthrough](https://origin.ludo.guide/guide/persona-4-golden/story-progression-walkthrough/july) (accessed 2026-11-30; community verified; covers July 1–16): corroborates July 11 group study, July 13 Kanji study, July 15 Rise study, and separates home study from after-school study. It does not cover July 17.
+- [GameFAQs — TenSquare3, Social Links Optional Events](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses) (accessed 2026-11-30; guide heading explicitly XBSX): indexes July 12, July 14 and July 16 study events for Yosuke/Yukiko. It does not independently confirm every candidate listed in the Neoseeker guide and is not Switch-specific verification.
+- [SAMURAI GAMERS — Persona 4 Golden July calendar](https://samurai-gamers.com/persona-4-golden-p4g/calendar-july/) (accessed 2026-11-30; general Golden calendar reference): supplementary cross-check for the July 15 invitation / July 17 book event. Not a Switch-specific in-game observation.
+- [Steam Community — 100% Achievements Guide for Persona 4 Golden](https://steamcommunity.com/sharedfiles/filedetails/?id=2314361996) (accessed 2026-11-30; PC/community achievement guide): supplementary cross-check for the July 17 study-group event and Poly-land reward. Not a Switch-specific in-game observation.
+
+No source in this batch is a direct North American Nintendo Switch observation. Neoseeker and Ludo are used as general English Golden references; TenSquare3 explicitly identifies its guide as XBSX; the Steam walkthrough is a PC/community source. Platform limitations remain explicit. No PS Vita guide is used to establish this batch's classifications. The Switch port review supports broad Golden content parity only, not fact-specific calendar equivalence.
+
+The July 11–17 study entries are not guaranteed daily availability. July 17 is conditional on accepting the July 15 phone invitation; preserve that dependency in the day-off invitation and missable-book records. July 16 remains indexed/unverified. Do not mark the other July dates verified-no-entry without category-complete source review.
+
+**Proposed v0.8.10 calendar coverage aggregate (192 dates × 13 categories = 2,496 records):** 2,003 not researched; 233 indexed/unverified; 79 verified no entry; 31 conditional; 57 source conflicts; 36 save-dependent; 57 cross-checked. These are distinct audit states, not interchangeable quality scores.
 
 ## Persona 4 Golden research — base levels 1–40 (2026-11-29)
 
