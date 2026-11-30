@@ -1,38 +1,54 @@
-# CURRENT HANDOFF — v0.8.14 published; v0.8.15 July 3 call reconciliation candidate (2026-11-30)
+# CURRENT HANDOFF — v0.8.15 published; May–June completeness audit next (2026-11-30)
 
 This handoff supersedes older current snapshots below. Historical notes remain for provenance; never follow their obsolete branch, version, merge or next-task instructions.
 
 ## Current repository and publication checkpoint
 
-- Repository: smudge3000/p0gger0n1; default branch main; GitHub Pages only. Never use Netlify.
-- Published application release: v0.8.14.
-- PR #49 merged to main at `9227e881f7433999ef79dc8b4a4bffa5009b11d9`; Pages deployment 46507173421 succeeded; post-merge main smoke 46507176071 passed 655/655.
-- Published service-worker cache: `inaba-web-v0814-july-phone-source-note-1`.
-- PR #51 is the current v0.8.15 correction candidate on `fix/july3-phone-call-source-reconcile-v0815`. Candidate cache: `inaba-web-v0815-july3-call-source-reconcile-1`. Exact PR-head Actions pending.
-- PRs #31 and #32 remain open and untouched.
-- Latest user progress update: playthrough is in July 2011, but the exact in-game day was not specified. Do not infer which July dates have been reached or ask the user to inspect inaccessible future dates.
-- Published 2,496-row calendar aggregate: 2,003 not researched; 229 indexed/unverified; 79 verified no entry; 24 conditional; 61 source conflicts; 36 save-dependent; 64 source-cross-checked. Candidate v0.8.15 changes no coverage status or aggregate.
-- July 2 remains the Sun-Arcana phone trigger for the July 3 activity; the Golden calendar's July 3 Phone1 marker remains ambiguous. TenSquare3's XBSX optional-events guide has two July 3 Phone Call entries across its Social Link tables: both Strength club variants list +10 Sun-Arcana CP conditioned on choosing “Accept Sun invite”; the Sun (Ayane) table separately lists +10 Strength CP with no condition. Neither row explicitly identifies itself as the original July 2 invitation call or a follow-up.
-- July 15 remains the Strength-Arcana room-entry trigger for July 17; rank eligibility conflicts across Football/Soccer and Basketball variants and no universal gate is encoded. July 17 studyActivities/dayOffInvites remain one conditional event, not two appointments. July 1 optional movie message and July 3 weekday discrepancy remain in their separate categories.
-- No direct North American/USA Nintendo Switch observation is claimed. Neoseeker is supported by indexed excerpts (direct page retrieval 403); Zoel/KADFC are Vita guides; TenSquare3 is an XBSX guide; PlayStationTrophies is PS4; the Golden calendar is Japanese guidebook-derived and warns of discrepancies. A GameFAQs guide listed under Switch identifies itself as Vita in its body.
-- No save/schema/localStorage/JSON backup changes, no personal progress or accepted-job defaults. The seven-day future-detail boundary is unchanged. No visual QA has been performed.
-- The user cannot independently inspect future dates beyond their current in-game progress. The assistant owns future-date source, code/data-path and automated-test QA; never ask the user to visually confirm inaccessible future dates.
+- Repository: smudge3000/p0gger0n1; default branch `main`; GitHub Pages only. Never use Netlify.
+- Published application release: v0.8.15.
+- PR [#51](https://github.com/smudge3000/p0gger0n1/pull/51) squash-merged to `main` at `a555412b83dccbc2e148836eca7bff0b6afcc30b`.
+- Exact PR-head Actions run [46512693596](https://github.com/smudge3000/p0gger0n1/actions/runs/46512693596) passed 655/655.
+- Post-merge `main` smoke run [46513013690](https://github.com/smudge3000/p0gger0n1/actions/runs/46513013690) succeeded. GitHub Pages deployment [46513008566](https://github.com/smudge3000/p0gger0n1/actions/runs/46513008566) succeeded for the same merge commit.
+- Merged `index.html` identifies v0.8.15; merged `sw.js` contains `inaba-web-v0815-july3-call-source-reconcile-1`. The live URL and runtime service-worker cache could not be independently fetched in this session. Do not claim live runtime inspection or visual QA.
+- PR #51 records both distinct July 3 TenSquare3 XBSX Phone Call entries: the Strength club tables list +10 Sun-Arcana CP conditioned on accepting the Sun invite; the Sun (Ayane) table separately lists +10 Strength CP with no listed condition. Neither row is explicitly identified as the original July 2 invitation call. Keep the relationship unresolved.
+- Published 2,496-row calendar aggregate remains: 2,003 not researched; 229 indexed/unverified; 79 verified no entry; 24 conditional; 61 source conflicts; 36 save-dependent; 64 source-cross-checked. PR #51 changes no coverage classification or aggregate.
+- Latest user progress context places the playthrough in July 2011, exact in-game day unspecified. Do not infer which July dates have been reached or ask the user to inspect inaccessible future dates.
+- No direct North American/USA Nintendo Switch observation is claimed. Neoseeker is supported by indexed excerpts where direct retrieval is blocked; Zoel is a Vita guide; TenSquare3 is explicitly XBSX; the Golden calendar is Japanese guidebook-derived and warns of discrepancies.
+- No save/schema/localStorage/JSON backup changes, no personal progress or accepted-job defaults. Preserve encounter confirmation, accepted-quest deadline personalization and the independent seven-day future-detail boundary. No visual QA has been performed.
 
-## Current correction — July 3 phone-call source reconciliation (candidate v0.8.15)
+## Next research task — May 23–31 and all of June
 
-- The published v0.8.14 note captured the unconditioned Sun-table July 3 Phone Call (+10 Strength CP) but omitted the separate Strength-club entries.
-- Candidate v0.8.15 records both: Strength Football and Basketball tables each list a July 3 Phone Call awarding +10 Sun-Arcana CP when the Sun invite is accepted; the Sun (Ayane) table separately lists a July 3 Phone Call awarding +10 Strength CP with no condition.
-- Neither entry explicitly says whether it is the July 2 invitation call or a separate follow-up. Preserve this uncertainty; do not move the phone invitation trigger from July 2 or the accepted activity from July 3.
-- `data/calendar-coverage-audit.js` contains generic, spoiler-safe wording for the app's date detail. `SOURCES.md` records the exact source table distinctions. `index.html` and `sw.js` are updated to candidate v0.8.15 and its new cache.
-- No coverage classifications, calendar rows, event counts or 2,496-row aggregate change. No save state, schema, localStorage, JSON backup/restore, personal defaults, accepted-job defaults, encounter confirmation or seven-day spoiler boundary changes.
-- Source verification and code/data-path review are complete; automated PR-head Actions pending. Visual QA has not been performed.
+Audit all 39 dates from 2011-05-23 through 2011-06-30 across all 13 calendar categories before returning to the remaining July research. Do not expand the calendar date range.
 
-## Next research task — remaining July invitation conditions
+- May has nine existing date records with named daytime/nighttime candidates and locations. Verify the candidates and locations individually, including rank/schedule prerequisites, route alternatives, job-linked links, and one-time events. Do not assume the current lists are exhaustive or guaranteed.
+- June has 30 indexed date records. Its current day/night candidate pools are generic Arcana labels derived from the Neoseeker June walkthrough, not named individual characters and locations. This is a major completeness gap: a date record or generic Arcana list does not prove that the actual named candidates are complete.
+- June v0.8.6 is a published first category batch, not proof that all June categories or named NPC/location schedules are complete. Audit all 13 categories for every date: study, evening hangouts, phone invitations, day-off invitations, invitation triggers, optional outings, missables, classroom/cooking, books, fusion forecasts, source references, shop stock/TV Shopping, and job shifts.
+- Check Basketball/Football and Music/Drama variants; rank requirements and schedules; job applications, shifts and job-linked links; classroom questions, exams, homework, cooking and studying; dungeon deadlines, rescue/clear-dependent activities; quests and one-time interactions; books, shops and restocks; invitations, hangouts and outings; weather and fixed schedule restrictions.
+- Preserve known June conflicts: June 11/12 Priestess phone trigger; June 11/19 Agent Set, Tsukesage and Cleaning Uniform dates/prerequisites; June 26 TV Shopping name/price; June 27 Jester-versus-Hunger fusion condition; June 6/10 Pub restock markers without item-level detail.
+- Do not fill empty arrays to make dates appear complete. Do not invent NPC appearances, locations, absences or guaranteed availability. Keep source-reviewed guide evidence separate from direct North American/USA Switch observation. Record each source independently and preserve disagreements.
+- June source limitations and detailed checklist are recorded in SOURCES.md. May 23–31 source roles and date-specific notes are in SOURCES.md and `data/may-calendar.js`; June data is in `data/june-calendar.js`.
 
-- Continue with the remaining July `invitationTriggers` / invitation-condition records after v0.8.15 is merged and verified. Keep the July 1 optional movie message distinct from the July 2 and July 15 phone triggers, and do not merge conditions into dayOffInvites or optionalOutings.
-- Do not re-audit the June 11 → June 12 Priestess call in this July batch. Do not expand the date range or fill empty July dates without source evidence.
-- Preserve all save/schema/localStorage/JSON backup safeguards, accepted-quest deadline personalization, no personal progress defaults, encounter confirmation and the seven-day future-detail boundary.
-- Continue to report source verification, code/data-path verification, automated tests and visual QA separately. After any GitHub update, provide a fresh copy-ready continuation prompt.
+## Preserve outstanding July work
+
+- July 2 Sun phone invitation trigger and July 3 accepted activity.
+- Both distinct July 3 Strength-club phone-call entries and the separate Sun-table July 3 call.
+- July 15 Strength invitation trigger and July 17 activity.
+- Football/Basketball rank disagreements.
+- Single July 17 group-study appointment; do not create a second appointment from duplicate category indexing.
+- Keep phone invitations, invitation triggers, day-off invitations, hangouts and outings separate.
+
+## Permanent project safeguards
+
+- Target North American/USA Nintendo Switch Persona 4 Golden. Never ask the user to inspect inaccessible future dates.
+- Spoiler-free daily planning; maximum seven-day-ahead detail boundary.
+- No save/schema migration without asking first. Preserve `inaba-log-v01`, localStorage, JSON backup/restore and personal progress defaults.
+- Preserve encounter confirmation and accepted-quest deadline personalization. Do not add accepted-job or other personal progress defaults.
+- Use GitHub feature branches and focused PRs. Verify the exact tested PR head before merging; after merge independently verify main smoke and Pages deployment.
+- GitHub Pages only. Never Netlify.
+- Never fabricate source evidence, NPC appearances, absences or guaranteed availability; never silently resolve source disagreements.
+- Own future-date QA: source provenance, exact date mapping, prerequisites, route conditions, data builders, Daily Plan rendering, audit classifications and automated regression coverage.
+- Start every update with a plain-English TL;DR. Explain technical terms. Report completed work, uncertainty, test results, deployment and live-site checks separately.
+- MANDATORY: after every substantial GitHub update, provide a fresh, complete, copy-ready continuation prompt for the next chat.
 
 ## Current user-facing communication requirements
 

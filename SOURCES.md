@@ -2,6 +2,34 @@
 
 Inaba Log is an unofficial fan-made Persona 4 Golden companion. Data entries are factual game mechanics, short answer labels, and independently summarized activity descriptions; no guide prose or artwork is imported. External sites may reveal future story events.
 
+## May 23–June 30 completeness audit kickoff (2026-11-30)
+
+The current research priority is a source-by-source completeness audit of all 39 existing dates from May 23 through June 30 across the 13 calendar categories. This is not a claim that the existing records are complete.
+
+### Current indexed data versus verified completeness
+
+- `data/may-calendar.js` contains nine date records (May 23–31) with named daytime and nighttime candidates, locations, optional hangouts, interactions and date-specific notes. The existing lists are route candidates, not guarantees or a proven exhaustive list. Verify each named candidate, location, rank requirement, route choice and time-slot condition separately.
+- `data/june-calendar.js` contains 30 date records with weather triplets, free-time flags, daily summaries, selected fusion forecasts, missable notes, seven optional evening-hangout route examples, and the June 11 phone-trigger / June 12 conditional outing records. Its daytime/nighttime candidate pools are currently generic Arcana labels derived from the Neoseeker June daily walkthrough, not named individual characters and locations. The Arcana pools must not be presented as proof that every person or location has been indexed.
+- June's initial category batch was published in v0.8.6. That release included selected study, hangout, invitation, missable, classroom/cooking, book, fusion, shop-stock and job-shift records. Publication of that batch does not establish completeness of all 30 dates or all 13 categories.
+- The per-date coverage audit has 13 separate categories: study activities, evening hangouts, phone invitations, special day-off invitations, invitation triggers, optional outings, missables, classroom/cooking, books, fusion forecasts, walkthrough/source references, shop stock and job shifts. A generic Arcana candidate, indexed date, or empty array does not establish a named character/location, a verified absence, or guaranteed availability.
+
+### Audit checklist and evidence policy
+
+For every date, check named daytime/nighttime candidates and locations; Basketball/Football and Music/Drama route alternatives; Social Link rank and schedule requirements; job applications, accepted jobs, shift completion and job-linked links; classroom questions, exams, homework, cooking and study; dungeon deadlines, rescue and clear-dependent activities; quests, one-time interactions and missables; books, shop inventory/restocks and TV Shopping; phone invitations, day-off invitations, hangouts and outings as separate event types; weather restrictions and fixed daily schedule changes.
+
+Use Neoseeker as a route-oriented candidate source where accessible/indexed, Zoel as a separate chronological second opinion with its platform limits explicit, the Golden calendar as guidebook-derived supporting evidence, and SAMURAI GAMERS / relevant category-specific sources as independent cross-checks. Do not collapse sources into one synthetic exhaustive schedule. Record exactly what each source says, preserve disagreements, and distinguish source-reviewed guide evidence from direct North American/USA Nintendo Switch observation. Broad Switch-port parity claims are not date-specific verification.
+
+### Known June conflicts to retain
+
+- June 11 versus June 12 Priestess phone trigger: Zoel's chronological guide places the call on June 11; the Golden calendar matrix marks Phone 1 on June 12. June 12 outing remains conditional on accepting the call.
+- June 11 / June 19 clothing dates and requirements: Agent Set, Tsukesage and Cleaning Uniform claims differ among GameFAQs Activities, the separate GameFAQs Item List and TenSquare3 Costumes; the Janitor job gate wording also differs.
+- June 26 TV Shopping: ¥3,980 versus ¥3,900 and Purified Salt versus Purifying Salt wording.
+- June 27 fusion forecast: Golden calendar Jester versus SAMURAI GAMERS Hunger Arcana.
+- June 6 and June 10 Shiroku Pub update markers do not identify exact item-level restocks in the currently consulted sources.
+
+Do not resolve these by guessing. Add a source-complete no-entry classification only when the relevant category has actually been checked; otherwise preserve not researched, indexed/unverified, conditional, save-dependent or source-conflict states. No direct Switch observation is implied by this audit kickoff.
+
+
 ## Persona Index search behavior and reference visibility (v0.8.10 published)
 
 The published v0.8.9 Persona Index provides browser-native autocomplete suggestions for all 205 canonical Persona names and relevance-ranked exact/prefix/word-prefix/substring/subsequence matching plus conservative typo tolerance. Example: `iz` and `izanagii` find Izanagi. Published v0.8.10 keeps this name-only suggestion behavior and makes generic reference data available without encounter confirmation for the 90 full profiles: base stats, affinities, natural skills, inheritance rules and fusion ingredients. The 115 remaining ingredient records are still summary-only. Acquisition routes, story prerequisites, Shuffle Time locations, source disagreements and field-level provenance remain encounter-gated. Search suggestions and generic reference fields do not count as encounter confirmation.
