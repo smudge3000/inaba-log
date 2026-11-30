@@ -37,7 +37,7 @@ Locations and availability in the walkthrough lists are not always identical; wh
 - [Neoseeker — May walkthrough](https://www.neoseeker.com/p4golden/May): indexed excerpts used for May 23–31 candidate lists and job/permission notes; direct page retrieval returned 403.
 - [Zoel — GameFAQs Persona 4 Golden guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387): explicitly Vita guide; May 23–31 daily lists, Daisuke phone call/event and book condition, and job application notes.
 - [Megami Tensei Wiki — Persona 4 Golden calendar](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden): Japanese guidebook-derived calendar; warns of date/availability discrepancies; schedule, May 26 Devil-link footnote, special invite, lunch, fusion and other fixed-date markers.
-- [Megami Tensei Wiki — Part-Time Jobs](https://megatenwiki.com/wiki/Part_Time_Jobs): Golden-only Dishwasher, job requirements and shift weekdays.
+- [Megami Tensei Wiki — Part-Time Jobs](https://megatenwiki.com/wiki/Part-Time_Jobs): Golden-only Dishwasher, job requirements and shift weekdays.
 - [RPG Site — Persona 4 Golden part-time jobs](https://www.rpgsite.net/feature/9822-persona-4-golden-part-time-jobs-every-job-requirements-rewards): job dates, workdays, salary ranges and stat requirements.
 
 ## June 1 named-candidate comparison — 2026-11-30
