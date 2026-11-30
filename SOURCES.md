@@ -717,6 +717,6 @@ The audit's `source_cross_checked` state means multiple consulted sources suppor
 
 ## v0.8.5 calendar audit publication — 2026-11-30
 
-PR #35 was squash-merged at `7a9299510224a3a032171a9ff5666937c2a7ce26`. GitHub Pages deployment run 46344155040 succeeded. Main smoke run 46344155206 was in progress at handoff; verify its final conclusion.
+PR #35 was squash-merged at `7a9299510224a3a032171a9ff5666937c2a7ce26`. GitHub Pages deployment run 46344155040 succeeded. Main smoke run 46344155206 succeeded on the exact merge commit.
 
 The published audit covers 192 dates and 13 categories. June day-off invitations are currently source-reviewed as absent in the three monthly sources checked; this is not a universal claim about every save route. The June 12 regular invitation remains separate. The June 11/12 phone timing disagreement remains unresolved. Fourteen June fusion forecast dates, eight classroom/cooking answer dates, June 11/28 book restocks and June 5/12/19/26 TV-shopping dates are cross-checked. Exact job shifts and study opportunities remain not researched. See the current handoff and continuation prompt in AI_WORKING_README.md.
