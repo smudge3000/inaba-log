@@ -732,6 +732,9 @@ check('June book dates remain separately source-attributed',a.calendarCoverageFo
 check('June 5 shop stock has date-specific source evidence',a.calendarCoverageForDate('2011-06-05').categories.find(x=>x.key==='shopStock')?.status==='source_cross_checked');
 check('Job shifts remain not researched instead of inferred from job availability',a.calendarCoverageForDate('2011-06-05').categories.find(x=>x.key==='jobShifts')?.status==='not_researched');
 check('June date-specific source references retain all three requested source families',a.calendarCoverageForDate('2011-06-05').monthSources.join('|')==='Neoseeker|SAMURAI GAMERS|Megami Tensei Wiki');
+check('June day-off source-reviewed absence retains all three provenance references',a.calendarCoverageForDate('2011-06-12').categories.find(x=>x.key==='dayOffInvites')?.sources.length===3);
+check('June fusion forecast provenance names only the two cross-checking sources',a.calendarCoverageForDate('2011-06-02').categories.find(x=>x.key==='fusionForecast')?.sources.join('|')==='SAMURAI GAMERS June|Megami Tensei Wiki Golden calendar');
+check('June book and TV-shopping provenance is date-specific',a.calendarCoverageForDate('2011-06-11').categories.find(x=>x.key==='books')?.sources.length===2&&a.calendarCoverageForDate('2011-06-05').categories.find(x=>x.key==='shopStock')?.sources.length===3);
 a.setDate('2011-06-11');
 const juneCoverageHtml=a.dailyPlanDatebookContent('2011-06-11');
 check('Daily Plan renders category-specific coverage states and provenance',juneCoverageHtml.includes('Calendar coverage audit')&&juneCoverageHtml.includes('Source conflict / alternate candidate')&&juneCoverageHtml.includes('Not researched / not indexed')&&juneCoverageHtml.includes('Accepted quest deadlines remain personalized'));
