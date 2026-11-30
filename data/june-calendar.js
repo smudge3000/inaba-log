@@ -93,3 +93,89 @@ for(const [day,[dayArcana,nightArcana,note]] of Object.entries(juneDailyMeetings
  record.availabilitySource="Neoseeker June daily walkthrough";
  record.availabilityNotes=note;
 }
+
+
+// Named candidates are mapped from Neoseeker's date-specific June meeting lists.
+// Locations use independent Social Link location references; alternate club routes and
+// source-level location differences remain explicit. A listed candidate is not guaranteed.
+const juneNamedCandidateMap = {
+  Magician: [
+    ["Yosuke", "Classroom Building 2F (school days) / Junes or Shopping District North (days off)", "Magician route; exact day-off meeting point can vary. Evening listings are optional hangouts, not automatically rank-up events."]
+  ],
+  Priestess: [
+    ["Yukiko", "Classroom Building 1F (school days) / Shopping District South (days off)", "Priestess route; rank progression depends on the current rank and a matching Persona."]
+  ],
+  Emperor: [
+    ["Kanji", "Practice Building 1F (school days) / Shopping District North near Tatsumi Textiles (days off)", "Emperor link becomes available from June 9 after the schoolgirl introduction; rain and story state can affect availability."]
+  ],
+  Hierophant: [
+    ["Dojima", "Dojima Residence · living room", "Night availability depends on whether Dojima is home; Nanako and Dojima compete for the same family evening."]
+  ],
+  Chariot: [
+    ["Chie", "Yasogami High · school rooftop (school days) / Shopping District South (days off)", "Daytime Social Link candidate. Night listings are optional evening hangouts, not automatically rank-up events."]
+  ],
+  Justice: [
+    ["Nanako", "Dojima Residence · living room", "Night availability varies with Dojima's schedule and story/dungeon state."]
+  ],
+  Strength: [
+    ["Kou/Daisuke", "Yasogami High · Sports Field by the Emergency Exit on Tue/Thu/Sat when not raining; Classroom Building 2F for other school-day meetings / Shopping District North on days off", "Kou Ichijo is the Basketball route; Daisuke Nagase is the Soccer route. Only the character matching the player's joined club is available."]
+  ],
+  "Hanged Man": [
+    ["Naoki", "Yasogami High · Classroom Building 1F (initial conversations) / Shopping District North near Konishi Liquor (later meetings)", "Requires the post-June-8 introduction and repeated conversations; the Social Link itself requires Understanding Rank 3."]
+  ],
+  Death: [
+    ["Hisano", "Samegawa Flood Plain · Riverbank", "Sunday/holiday daytime route; requires Devil Social Link Rank 4 before the Death link can begin."]
+  ],
+  Temperance: [
+    ["Eri", "South Shopping District · Bus Stop (Daycare job)", "Requires accepting the Daycare job; Monday, Friday and Saturday shifts. A meeting-list entry does not prove the job was accepted."]
+  ],
+  Devil: [
+    ["Sayoko", "South Shopping District · Bus Stop (Hospital Janitor job)", "Requires accepting the Hospital Janitor job; Wednesday, Thursday and Friday night shifts. The Devil link begins after the required initial work progression."]
+  ],
+  Tower: [
+    ["Shu", "South Shopping District · Bus Stop (Tutor job)", "Requires accepting the Tutor job; Tuesday, Thursday and Saturday night shifts. The Tower link is job-gated."]
+  ],
+  Sun: [
+    ["Ayane/Yumi", "Yasogami High · Practice Building (floor differs across location references)", "Ayane Matsunaga is the Music route; Yumi Ozawa is the Drama route. Only the character matching the joined club is available. hXcHector lists Practice Building 1F; the Steam schedule lists 2F. Preserve the floor disagreement."]
+  ],
+  Moon: [
+    ["Ai", "Yasogami High · Classroom Building 1F near the shoe lockers", "Requires Strength Social Link Rank 4 and Courage Rank 3 to begin; daytime cut-class invitations are conditional. Evening candidate listings are hangouts, not automatically rank-up events."]
+  ],
+  Jester: [
+    ["Adachi", "Junes Department Store (daytime) / Shopping District South near the gas station (night)", "Jester availability changes by rank and story progression; day/night candidates are not interchangeable."]
+  ],
+  Aeon: [
+    ["Marie", "Shopping District South · outside the Velvet Room", "Requires the Aeon link to be unlocked; poem/Velvet Room interactions and outdoor meeting candidates are distinct."]
+  ]
+};
+function juneNamedMeetingRows(arcanas, date, slot) {
+  const weekday = new Date(date + "T12:00:00Z").getUTCDay();
+  const schoolDay = weekday >= 1 && weekday <= 5;
+  return arcanas.flatMap(arcana => (juneNamedCandidateMap[arcana] || []).map(([name, location, condition]) => {
+    let place = location;
+    if (arcana === "Magician" && !schoolDay) place = "Junes Department Store / Shopping District North";
+    if (arcana === "Priestess" && !schoolDay) place = "Shopping District South";
+    if (arcana === "Chariot" && !schoolDay) place = "Shopping District South";
+    if (arcana === "Strength" && !schoolDay) place = "Shopping District North";
+    if (arcana === "Emperor" && !schoolDay) place = "Shopping District North near Tatsumi Textiles";
+    if (arcana === "Jester") place = slot === "Daytime" ? "Junes Department Store" : "Shopping District South near the gas station";
+    if (["Justice", "Hierophant"].includes(arcana)) place = "Dojima Residence · living room";
+    if (["Devil", "Tower", "Temperance"].includes(arcana)) place = "South Shopping District · Bus Stop / relevant job site";
+    if (arcana === "Sun") place = schoolDay ? "Yasogami High · Practice Building (1F/2F source disagreement)" : "Club-route availability is school-day dependent; no off-day location assumed";
+    if (["Moon", "Magician", "Strength", "Sun", "Emperor"].includes(arcana) && slot === "Nighttime") place = "Central Shopping District · optional evening hangout (exact point not specified by the daily guide)";
+    if (arcana === "Chariot" && slot === "Nighttime") place = "Shopping District South · optional evening hangout";
+    if (arcana === "Priestess" && slot === "Nighttime") place = "Shopping District South · optional evening hangout";
+    const kind = ["Magician", "Priestess", "Chariot", "Moon", "Strength", "Sun", "Emperor"].includes(arcana) && slot === "Nighttime"
+      ? " Neoseeker lists an evening candidate; the Golden calendar describes party-member/school-friend appearances as evening hangouts, not necessarily a Social Link rank-up."
+      : "";
+    return [name, place, "Neoseeker June daily walkthrough candidate; conditional, not guaranteed. " + condition + kind];
+  }));
+}
+for (const [day, [dayArcanas, nightArcanas]] of Object.entries(juneDailyMeetings)) {
+  const date = "2011-06-" + day;
+  const record = juneCalendarData[date];
+  record.dayLinks = juneNamedMeetingRows(dayArcanas, date, "Daytime");
+  record.nightLinks = juneNamedMeetingRows(nightArcanas, date, "Nighttime");
+  record.availabilitySource = "Neoseeker June daily walkthrough; locations cross-referenced against hXcHector Social Links and Steam Community schedule (location caveats retained)";
+  record.availabilityNotes += " Named candidates replace generic Arcana labels. Club routes remain alternatives; candidate lists are source-listed opportunities, not guaranteed appearances or confirmed rank-up availability.";
+}
