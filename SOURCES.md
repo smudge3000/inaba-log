@@ -2,6 +2,22 @@
 
 Inaba Log is an unofficial fan-made Persona 4 Golden companion. Data entries are factual game mechanics, short answer labels, and independently summarized activity descriptions; no guide prose or artwork is imported. External sites may reveal future story events.
 
+## May–June job-shift audit correction — 2026-11-30
+
+Date-specific potential shifts are indexed for May 23–31 and June 1–30. The Daily Plan distinguishes at-home work-table jobs from afternoon Daycare Assistant shifts and the three May 25 night jobs. A candidate shift is not evidence that the player applied, accepted the job, meets the gate, received permission to leave home at night or completed work.
+
+- Envelope Constructor / Folder: daily at the work table; no stat gate in the consulted guide tables; raises Diligence.
+- Translator: daily at the work table; Knowledge Rank 2; raises Expression.
+- Origami Crane Folder: daily at the work table; Diligence Rank 2; raises Understanding; unpaid. It is not a new May 25 night job.
+- Daycare Assistant: Monday/Friday/Saturday afternoons in good weather; rain blocks the shift; raises Understanding; Eri's Temperance link starts on the second shift. Some guide tables differ on the application stat wording.
+- Pub Dishwasher: any night from May 25 at Shiroku Pub; raises Diligence and another stat. The Understanding gate remains a source conflict: Megami Tensei Wiki and GameFAQs Activities list Rank 2; Neoseeker's indexed excerpt says Reliable / Rank 3; RPG Site does not list a gate. Pay also differs by source (Megami Tensei Wiki ¥1,500–3,000 plus a ¥2,000 Fri/Sat/Sun bonus; RPG Site and GameFAQs Activities ¥2,000–4,000).
+- Hospital Janitor: Wednesday/Thursday/Friday nights from May 25; Diligence Rank 3 / Strong; bus to hospital; raises Courage; Sayoko's Devil link starts on the second hospital shift. The job is listed as available in rainy weather.
+- Tutor: Tuesday/Thursday/Saturday nights from May 25; Understanding Rank 5 / Saintly; bus to the tutor workplace; raises Expression and Knowledge; leads to Shu's Tower link.
+
+The earlier June shift audit stated the Pub Dishwasher Understanding Rank 2 requirement as if uncontested. That was too definite. The date-level job-shift category now exposes the Dishwasher gate conflict on every date where the job is available, while retaining weekday and weather-based candidates for other jobs. The 2,496 date/category row total is unchanged; classifications shift because the unresolved gate is now visible.
+
+Sources: [Megami Tensei Wiki Part-Time Jobs](https://megatenwiki.com/wiki/Part-Time_Jobs); [GameFAQs Activities guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/activities); [RPG Site part-time jobs guide](https://www.rpgsite.net/feature/9822-persona-4-golden-part-time-jobs-every-job-requirements-rewards); [Neoseeker May walkthrough](https://www.neoseeker.com/p4golden/May) and [June walkthrough](https://www.neoseeker.com/p4golden/June) (indexed excerpts; direct monthly-page retrieval returned 403).
+
 ## May 23–31 candidate and night-job cross-check — 2026-11-30
 
 This is a first source-reconciliation checkpoint, not a declaration that the May calendar is complete. The May 23–31 walkthrough candidate lists must remain separate because Neoseeker and Zoel often disagree. Neoseeker's direct monthly page currently returns HTTP 403; the details below use indexed search excerpts. Zoel's GameFAQs guide is explicitly a PlayStation Vita guide (version 0.83, updated 2013-01-14), so it is supplementary evidence, not direct North American Switch confirmation. The Megami Tensei Wiki Golden calendar is based on a Japanese P4G guidebook and itself warns that dates and availability may differ.

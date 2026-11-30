@@ -1,3 +1,44 @@
+# CURRENT HANDOFF — PR #55/#56 merged; PR #57 job-shift audit in progress (2026-11-30)
+
+## Verified publication checkpoint
+
+- PR #54 merged at 84af622fafaed91259a95235901122d3eed5f2da. Post-merge main smoke 656/656: https://github.com/smudge3000/p0gger0n1/actions/runs/46518547125. GitHub Pages deployment: https://github.com/smudge3000/p0gger0n1/actions/runs/46518544348.
+- PR #56 documentation checkpoint merged at cd55d8c2e81f35eccc60d18a03025d668ce8779f. Exact PR smoke 656/656: https://github.com/smudge3000/p0gger0n1/actions/runs/46519271867. Post-merge main smoke 656/656: https://github.com/smudge3000/p0gger0n1/actions/runs/46519488370. GitHub Pages deployment succeeded: https://github.com/smudge3000/p0gger0n1/actions/runs/46519486306.
+- PR #55 June named-candidate improvement merged at c763fa322454e395ba49f832caa5c61e26ace2a4. Exact PR-head smoke 657/657: https://github.com/smudge3000/p0gger0n1/actions/runs/46519664402. Post-merge main smoke 657/657: https://github.com/smudge3000/p0gger0n1/actions/runs/46519895574. GitHub Pages deployment succeeded: https://github.com/smudge3000/p0gger0n1/actions/runs/46519893985.
+- Current main: c763fa322454e395ba49f832caa5c61e26ace2a4. GitHub Pages only; never use Netlify. Live browser fetch is unavailable, so no live visual QA is claimed.
+
+## June named candidates — completed improvement, not full audit
+
+- PR #55 replaced the June 1–30 generic Arcana candidate labels with named candidates and location guidance. It keeps Kou (Basketball) vs Daisuke (Soccer) and Ayane (Music) vs Yumi (Drama) as route alternatives; only the joined route applies. It separates optional evening hangouts from rank-up meetings where appropriate and preserves the Sun club 1F/2F location disagreement.
+- Sources: Neoseeker June daily meeting lists (indexed excerpts only; direct page returns 403), hXcHector Social Link location guide, Steam Community schedule, and the Japanese guidebook-derived Golden calendar. These are not direct North American Switch observations. Candidate lists remain conditional, not guaranteed.
+- PR #55 only improves candidate labels and locations. It does not complete the other 12 categories for June or the 13-category May 23–31 audit.
+
+## PR #57 — potential job-shift audit
+
+- PR: https://github.com/smudge3000/p0gger0n1/pull/57. Branch: feat/may-june-job-shift-audit-2026-11-30.
+- Latest code head before this documentation sync: 81239043eba26b2b27734131084ab040151c3dbd. Exact PR synthetic-merge smoke run https://github.com/smudge3000/p0gger0n1/actions/runs/46520243213 passed 664/664; branch push smoke https://github.com/smudge3000/p0gger0n1/actions/runs/46520232517 passed 663/663. This documentation sync advances the head, so rerun and verify the new exact head before merge.
+- Adds date-specific potential shifts for May 23–31 and June 1–30, including daily work-table options, weather-dependent Daycare Assistant afternoons and the Pub Dishwasher / Hospital Janitor / Tutor night schedules. Daily Plan now displays potential shifts with location, prerequisites and date-slot restrictions.
+- Corrects the prior June job-shift audit that treated Pub Dishwasher Understanding Rank 2 as settled. Gate disagreement: Megami Tensei Wiki and GameFAQs Activities say Rank 2; Neoseeker indexed excerpt says Reliable / Rank 3; RPG Site does not state a gate. Salary also differs. Keep both conflicts visible.
+- Job posting, application, acceptance, stat gate, Dojima permission to leave home at night, completed work shift and job-linked Social Link activation are distinct. Candidate shifts are reference data only, not personal save state. Origami Crane Folder is a daily at-home work-table activity, not a new May 25 night job.
+- The first PR #57 test run failed two assertions (May 23 weather expectation and an over-specific Pub Dishwasher display string); both assertions were corrected. Do not report the earlier 660/662 run as a pass. Latest exact PR-head run is 664/664 as above.
+
+## Immediate next tasks
+
+1. Complete PR #57 final documentation sync, rerun exact-head smoke, review the full diff and confirm the head SHA has not moved. Merge only after a successful exact-head run.
+2. After merge, independently verify main smoke and GitHub Pages deployment. Do not claim live visual QA unless the live site can actually be loaded.
+3. Finish May 23–31 across all 13 categories: named day/night candidates and locations, source-specific alternate lists, job shifts, job applications/acceptance, Dojima night permission, Devil second-shift activation, phone triggers, invitations, books, classroom, shopping, fusion and one-time events.
+4. Continue June 1–30 across all 13 categories. Named candidates/locations are now indexed; audit the remaining categories date-by-date. Preserve June 11/12 Priestess phone timing; June 11/19 Agent Set, Tsukesage and Cleaning Uniform dates/requirements; June 26 TV Shopping price/name; June 27 Jester/Hunger fusion condition; June 6/10 Pub stock markers without item-level confirmation.
+5. Preserve July work: July 2 Sun trigger / July 3 activity; both Strength-club July 3 phone entries; separate Sun-table July 3 call; July 15 Strength invitation / July 17 event; Football/Basketball rank disagreement; one July 17 group-study appointment.
+
+## Permanent safeguards
+
+- Target North American/USA Nintendo Switch Persona 4 Golden. Neoseeker May/June pages use indexed excerpts because direct fetch returns 403; Zoel is Vita; TenSquare3 is XBSX; Golden calendar is Japanese guidebook-derived; hXcHector/Steam/Siliconera are general English P4G location references. Preserve platform/source limits.
+- Seven-day maximum future spoiler boundary. Never ask the user to inspect inaccessible future dates. Preserve localStorage, JSON backup/restore, personal progress defaults, encounter confirmation and accepted-quest deadline personalization. No save/schema migration without asking.
+- Never fabricate evidence, locations, NPC appearances, absences or guaranteed availability. Preserve source conflicts and distinct event types. Job schedules are candidates, not personal job state.
+- GitHub feature branches and focused PRs; exact tested-head verification; independent post-merge main smoke and GitHub Pages deployment. GitHub Pages only; never Netlify.
+- Start substantial updates with a plain-English TL;DR and finish with a fresh complete copy-ready continuation prompt.
+
+---
 # CURRENT HANDOFF — PR #54 merged; May–June source audit in progress (2026-11-30)
 
 This section supersedes the older current handoff below. Historical checkpoints are retained for provenance only; never follow obsolete branch, version, merge or next-task instructions.
