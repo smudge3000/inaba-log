@@ -67,10 +67,14 @@ function calendarCoverageForDate(date) {
     let status = calendarCoverageHasContent(value) ? calendarCoverageStatusForEntry(value,date,key) : "not_researched";
     if (key === "phoneInvitations" && (date === "2011-06-11" || date === "2011-06-12")) status = "source_conflict";
     if (key === "classroomCooking" && answers.length) status = "indexed_unverified";
+    if (key === "classroomCooking" && month === "06" && ["2011-06-08","2011-06-12","2011-06-13","2011-06-15","2011-06-20","2011-06-27","2011-06-29","2011-06-30"].includes(date)) status = "source_cross_checked";
     if (key === "books" && datedBooks.length) status = "indexed_unverified";
+    if (key === "books" && month === "06" && ["2011-06-11","2011-06-28"].includes(date)) status = "source_cross_checked";
     if (key === "shopStock" && month === "06" && juneShopStockAudit[date]) status = "indexed_unverified";
+    if (key === "shopStock" && month === "06" && ["2011-06-05","2011-06-12","2011-06-19","2011-06-26"].includes(date)) status = "source_cross_checked";
     if (key === "walkthroughReferences" && sources.length) status = sourceConflict ? "source_conflict" : "indexed_unverified";
     if (key === "fusionForecast" && month === "06" && calendarCoverageHasContent(value)) status = "indexed_unverified";
+    if (key === "fusionForecast" && month === "06" && [2,3,4,7,9,10,12,13,14,21,24,27,28,30].some(day => date === "2011-06-"+String(day).padStart(2,"0"))) status = "source_cross_checked";
     rows.push({key,label,status,detail:detail || (status === "not_researched" ? "Not researched or not indexed for this date. No absence is implied." : "An entry exists in the current index; independent category-level verification is still required."),sources:sourceLabels});
   };
   for (const [key,label,field] of calendarCoverageCategoryDefinitions) {
@@ -131,7 +135,7 @@ function calendarCoverageAllDates() {
 function calendarCoverageAuditSummary() {
   const dates=calendarCoverageAllDates(),summary={dateCount:dates.length,categoryCount:calendarCoverageCategoryDefinitions.length,byCategory:{},byStatus:{}};
   for(const [key,label] of calendarCoverageCategoryDefinitions) {
-    const counts={not_researched:0,indexed_unverified:0,verified_no_entry:0,conditional_entry:0,source_conflict:0,save_dependent:0};
+    const counts={not_researched:0,indexed_unverified:0,verified_no_entry:0,conditional_entry:0,source_conflict:0,save_dependent:0,source_cross_checked:0};
     dates.forEach(date=>{const row=calendarCoverageForDate(date).categories.find(x=>x.key===key);if(row)counts[row.status]=(counts[row.status]||0)+1;});
     summary.byCategory[key]={label,...counts};
     Object.entries(counts).forEach(([status,count])=>summary.byStatus[status]=(summary.byStatus[status]||0)+count);
