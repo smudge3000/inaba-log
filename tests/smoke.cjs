@@ -70,6 +70,9 @@ const savedMayInviteDate=b.state.date;b.setDate('2011-05-28');const may28InviteP
 check('Daily Plan displays the May 28 phone call and trigger separately',may28InvitePlan.includes('Phone invitations')&&may28InvitePlan.includes('Invitation conditions')&&may28InvitePlan.includes('Daisuke/Kou'));
 check('Daily Plan displays May 29 day-off, Golden Calendar outing and missable as separate categories',may29InvitePlan.includes('Phone invitations')&&may29InvitePlan.includes('Special day-off invitations')&&may29InvitePlan.includes('Invitation conditions')&&may29InvitePlan.includes('Other optional outings')&&may29InvitePlan.includes('Witch Detective'));
 check('May 29 invitation and book details remain hidden beyond the seven-day boundary',!farMay29InvitePlan.includes('Witch Detective')&&!farMay29InvitePlan.includes('Daisuke/Kou')&&!farMay29InvitePlan.includes('Special Chariot'));
+const may28CalendarCard=a.mayCalendarCard('2011-05-28');const may29CalendarCard=a.mayCalendarCard('2011-05-29');
+check('May calendar card renders phone invitations and trigger conditions as separate sections',may28CalendarCard.includes('Phone invitations')&&may28CalendarCard.includes('Invitation triggers')&&may28CalendarCard.includes('Daisuke/Kou'));
+check('May calendar card renders day-off outing, Golden Calendar special invite and missable separately',may29CalendarCard.includes('Day-off invitations and activities')&&may29CalendarCard.includes('Optional outings')&&may29CalendarCard.includes('Missables')&&may29CalendarCard.includes('Witch Detective'));
 
 check('May 30 fixed-date opportunity remains separately documented',a.mayCalendarData['2011-05-30'].interactions.some(x=>x[0].includes('fixed-date opportunity'))&&!a.mayCalendarData['2011-05-30'].dayLinks.some(x=>a.mayCalendarData['2011-05-30'].nightLinks.some(y=>y[0]===x[0])));
 check('May 31 optional evening hangout is separately indexed',a.mayCalendarData['2011-05-31'].eveningHangouts?.length>0);
