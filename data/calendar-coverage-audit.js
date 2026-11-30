@@ -16,6 +16,7 @@ const calendarCoverageSourceLabels = {
   zoelWalkthrough: "Zoel/GameFAQs chronological walkthrough",
   socialActivities: "TenSquare3 Social Activities Breakdown",
   tenSquareBooks: "TenSquare3 Books guide",
+  gamefaqsCostumes: "GameFAQs Costume Guide",
   keyDates: "Key-date reference",
   gamefaqs: "GameFAQs walkthrough",
   questGuide: "Quest guide",
@@ -44,10 +45,10 @@ const juneShopStockAudit = {
   "2011-06-05": "TV Shopping: choose one bundle — Jingi Fundoshi + 2 Slimming Food (¥11,800), or Inaba Trout + 2 Amber Seema (¥2,980). Shiroku Store adds Ointment (¥1,600), Medical Kit (¥3,400), San-zun Tama (¥850), Dry Ice (¥850), Yashichi (¥850) and Tesla Coil (¥850). Published stock only; no purchase is recorded.",
   "2011-06-06": "The Golden calendar marks a Shiroku Pub product update. The consulted item guide describes the Pub's gem-for-weapon trades but does not identify a June 6 item-by-item stock change; retain the date as indexed, with exact stock unresolved.",
   "2011-06-10": "The Golden calendar marks another Shiroku Pub product update. No consulted source itemizes a separate June 10 stock change; do not infer new weapons from the general gem-trade list.",
-  "2011-06-11": "Yomenaido Bookstore restock: Forever Macho (¥1,200), 100 Ghost Stories (¥3,400) and Catching Bugs (¥1,800). Forever Macho's first-sale date conflicts: Neoseeker and TenSquare3 Books list June 11; an older GameFAQs Activities table lists June 1. See the Books audit on both dates.",
+  "2011-06-11": "Yomenaido Bookstore restock: Forever Macho (¥1,200), 100 Ghost Stories (¥3,400) and Catching Bugs (¥1,800). Forever Macho's first-sale date conflicts: Neoseeker and TenSquare3 Books list June 11; an older GameFAQs Activities table lists June 1. Croco Fur's first-visit stock includes Tsukesage (¥19,800); Agent Set's first-sale date conflicts between June 11 and June 19 sources. See the Books audit on both dates.",
   "2011-06-12": "TV Shopping: choose one bundle — Fire Suppressor + 2 Herbal Pill (¥4,980), or Balm of Life + 4 Curse Paper (¥2,980). The offer is a dated guide entry, not a purchase record.",
   "2011-06-13": "The Golden calendar lists summer uniforms, summer clothes and summer uniforms with glasses becoming available. Exact shop stock/price details are not itemized in the consulted monthly sources.",
-  "2011-06-19": "TV Shopping: choose one bundle — Power Belt + 2 Herbal Pill (¥4,980), or Huge Fish + 4 Ice Cube (¥9,800). Croco Fur clothing updates include Cool Trunks (¥9,800), Summer Trunks (¥9,800), Striped Bikini (¥24,980) and Trim Bikini (¥24,980). Published stock only; no purchase is recorded.",
+  "2011-06-19": "TV Shopping: choose one bundle — Power Belt + 2 Herbal Pill (¥4,980), or Huge Fish + 4 Ice Cube (¥9,800). Croco Fur stock includes Cool Trunks (¥9,800), Summer Trunks (¥9,800), Striped Bikini (¥24,980) and Trim Bikini (¥24,980); Cleaning Uniform (¥14,800) requires the Hospital Janitor job. Agent Set (¥19,400) is dated June 19 by TenSquare3's Costume guide but June 11 by an older GameFAQs Activities table. Published stock only; no purchase is recorded.",
   "2011-06-26": "TV Shopping: choose one bundle — Myth-like Sword + 2 Herbal Pill (¥9,800), or 2 Purifying Salt + 2 Segaki Rice (¥3,980). The offer is a dated guide entry, not a purchase record.",
   "2011-06-28": "Yomenaido Bookstore restock: Short on Cash (¥1,500) and Expert Fishing (¥4,800). Cross-listed in the Golden calendar and GameFAQs book references."
 };
@@ -55,10 +56,10 @@ const juneShopStockSources = {
   "2011-06-05": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
   "2011-06-06": ["Megami Tensei Wiki Golden calendar","GameFAQs Activities guide"],
   "2011-06-10": ["Megami Tensei Wiki Golden calendar","GameFAQs Activities guide"],
-  "2011-06-11": ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide","GameFAQs Activities guide","Megami Tensei Wiki Golden calendar"],
+  "2011-06-11": ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide","GameFAQs Activities guide","GameFAQs Costume Guide","Megami Tensei Wiki Golden calendar"],
   "2011-06-12": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
   "2011-06-13": ["Megami Tensei Wiki Golden calendar","SAMURAI GAMERS June walkthrough"],
-  "2011-06-19": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
+  "2011-06-19": ["GameFAQs Activities guide","GameFAQs Costume Guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
   "2011-06-26": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
   "2011-06-28": ["GameFAQs Activities guide","TenSquare3 Books guide","Megami Tensei Wiki Golden calendar"]
 };
@@ -129,7 +130,8 @@ function calendarCoverageForDate(date) {
     if (key === "books" && month === "06" && juneBookDateAudit[date]) status = "source_conflict";
     if (key === "books" && month === "06" && date === "2011-06-28") status = "source_cross_checked";
     if (key === "shopStock" && month === "06" && juneShopStockAudit[date]) status = "indexed_unverified";
-    if (key === "shopStock" && month === "06" && ["2011-06-05","2011-06-12","2011-06-19","2011-06-26"].includes(date)) status = "source_cross_checked";
+    if (key === "shopStock" && month === "06" && ["2011-06-11","2011-06-19"].includes(date)) status = "source_conflict";
+    if (key === "shopStock" && month === "06" && ["2011-06-05","2011-06-12","2011-06-26"].includes(date)) status = "source_cross_checked";
     if (key === "walkthroughReferences" && sources.length) status = sourceConflict ? "source_conflict" : "indexed_unverified";
     if (key === "fusionForecast" && month === "06" && calendarCoverageHasContent(value)) status = "indexed_unverified";
     if (key === "fusionForecast" && month === "06" && [2,3,4,7,9,10,12,13,14,21,24,27,28,30].some(day => date === "2011-06-"+String(day).padStart(2,"0"))) {
