@@ -618,6 +618,22 @@ a.setSocialAnswerArcana('All');a.confirmIdentityByName('Chie');a.setSocialAnswer
 a.setSocialAnswerArcana('All');
 check('Social Link finder does not add save fields or replace existing plan/journal data',Object.keys(memory).every(k=>k==='inaba-log-v01')&&Array.isArray(a.state.journal)&&a.state.slots&&a.state.slots['2011-05-26']);
 
+const expandedIds=['magician-4-5','priestess-4-5','hierophant-4-5','justice-3-4','strength-4-5-basketball','temperance-3-4','sun-4-5-music','jester-3-4'];
+const expandedRecords=expandedIds.map(id=>a.socialProgressionAnswers.find(r=>r.id===id));
+check('Next-stage answer expansion adds eight exact rank mappings without replacing existing records',expandedRecords.every(Boolean)&&expandedRecords.map(r=>r.rankFrom+'-'+r.rankTo).join('|')==='4-5|4-5|4-5|3-4|4-5|3-4|4-5|3-4');
+check('Every newly expanded CP record has explicit single-source GameFAQs provenance and confidence',expandedRecords.every(r=>r.source==='gamefaqs'&&r.confidence==='single_source'&&a.socialProgressionSources[r.source]?.url.includes('gamefaqs.gamespot.com')));
+check('New Basketball and Music answers remain explicitly tied to their selected branches',expandedRecords.find(r=>r.arcana==='Strength')?.branch==='basketball'&&expandedRecords.find(r=>r.arcana==='Sun')?.branch==='music'&&expandedRecords.find(r=>r.arcana==='Strength')?.character==='Kou'&&expandedRecords.find(r=>r.arcana==='Sun')?.character==='Ayane');
+check('New answer records preserve rank-gate and individual-choice stat requirements',expandedRecords.find(r=>r.id==='hierophant-4-5')?.gate?.stat==='Expression'&&expandedRecords.find(r=>r.id==='hierophant-4-5')?.gate?.rank===4&&expandedRecords.find(r=>r.id==='sun-4-5-music')?.prompts[0].choices.find(x=>x.text==="It's okay to mess up")?.requires?.rank===3);
+check('The Music rank 4→5 record excludes its non-point scene branch and documents the boundary',expandedRecords.find(r=>r.id==='sun-4-5-music')?.classificationNote?.includes('non-point progression')&&expandedRecords.find(r=>r.id==='sun-4-5-music')?.prompts.length===1);
+check('Expansion does not add romance, optional-hangout, story-decision or non-point records',expandedRecords.every(r=>r.kind==='dialogue'&&!/romance|hangout|story decision/i.test(r.kind+' '+(r.classificationNote||'')))&&!expandedRecords.some(r=>r.id==='chariot-3-4'));
+check('The new records retain base CP and the existing separate 1.51× multiplier note',expandedRecords.every(r=>r.pointUnit==='CP')&&progressionPage().includes('1.51×')&&progressionPage().includes('base CP'));
+const tiedHtml=a.socialProgressionPromptHtml({text:'Tied answer regression prompt',choices:[{text:'Choice A',points:10},{text:'Choice B',points:10},{text:'Choice C',points:5}]});
+check('Tied highest selectable answers are labelled as ties rather than duplicate singular best answers',tiedHtml.includes('Tied best available')&&!tiedHtml.includes('>Best available · +10 CP'));
+a.setPath('links.Hierophant',4);a.confirmIdentityByName('Dojima');a.setSocialAnswerArcana('Hierophant');a.setSocialAnswerRank('Rank 5');
+check('Hierophant rank 4→5 displays tied top choices, its Expression 4 gate and single-source confidence',progressionPage().includes('Tied best available')&&progressionPage().includes('Requires Expression 4')&&progressionPage().includes('Single source; GameFAQs TenSquare3'));
+a.setSocialAnswerArcana('All');a.setSocialAnswerRank('Next rank');a.setPath('links.Hierophant',3);
+
+
 
 a.setDate('2011-05-28');
 a.setPath('done',{});
