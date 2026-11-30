@@ -21,7 +21,7 @@ The catalogue ambition remains all 205 Golden Personas. The first complete Perso
 
 ### Persona Index search behavior
 
-The Persona Index should support responsive lookup across all 205 canonical Persona names without weakening encounter-confirmation safeguards. Provide browser-native name suggestions while typing, relevance-ranked partial/prefix matching, and conservative tolerance for small spelling errors. Search ranking may use public name, canonical name, Arcana and approved aliases for every record; skills, affinities, acquisition and other profile fields may participate only after that Persona's encounter is confirmed. Suggestions are name-only navigation and never count as encounter confirmation. A match or suggestion must not reveal profile details, story associations, acquisition locations or future content. Keep the current 90 full-profile / 115 summary-only distinction intact.
+The published v0.8.9 Persona Index supports responsive lookup across all 205 canonical Persona names without weakening encounter-confirmation safeguards. Provide browser-native name suggestions while typing, relevance-ranked partial/prefix matching, and conservative tolerance for small spelling errors. Search ranking may use public name, canonical name, Arcana and approved aliases for every record; skills, affinities, acquisition and other profile fields may participate only after that Persona's encounter is confirmed. Suggestions are name-only navigation and never count as encounter confirmation. A match or suggestion must not reveal profile details, story associations, acquisition locations or future content. Keep the current 90 full-profile / 115 summary-only distinction intact.
 
 ## 2. Player-specific progress and privacy
 

@@ -8,8 +8,8 @@ Inaba Log combines a date-based daybook, daily planning, quests, classroom and e
 
 ## Current release and next update
 
-- **Published:** v0.8.8. PR #41 is merged; GitHub Pages deployment [46453752265](https://github.com/smudge3000/p0gger0n1/actions/runs/46453752265) succeeded and post-merge smoke run [46453753212](https://github.com/smudge3000/p0gger0n1/actions/runs/46453753212) passed.
-- **In development:** Persona Index autocomplete and relevance-ranked fuzzy search in [PR #42](https://github.com/smudge3000/p0gger0n1/pull/42), branch `feat/persona-smart-search-2026-11-30`, prepared as v0.8.9 with service-worker cache `inaba-web-v089-persona-smart-search-1`. It adds name suggestions across the 205-entry index, partial-prefix matching and small typo tolerance while keeping unconfirmed profile details hidden. Push smoke run 46456597758 passed 620/620; publication is pending PR review/merge.
+- **Published:** v0.8.9. PR #42 is merged as `7d83724d13adaf3fdec00e5a7587f46d7995eb21`; GitHub Pages deployment [46457247234](https://github.com/smudge3000/p0gger0n1/actions/runs/46457247234) succeeded and post-merge smoke run [46457248895](https://github.com/smudge3000/p0gger0n1/actions/runs/46457248895) passed 620/620.
+- **Persona Index search:** all 205 canonical Persona names have native autocomplete suggestions and relevance-ranked partial/fuzzy matching. For example, `iz` and `izanagii` find Izanagi. Profile-detail search remains encounter-gated; suggestions expose names only. Service-worker cache: `inaba-web-v089-persona-smart-search-1`.
 
 ## Using the guide
 
