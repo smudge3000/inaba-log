@@ -19,7 +19,7 @@ Only after these Persona research priorities are satisfactorily addressed may fi
 
 ### Persona 1–40 acceptance gate
 
-**Status: Core data foundation published in v0.7.9. Candidate v0.8.4 is under review in PR #33. The Social Link answer finder and collapsible deadline/stat/level progression panels are implemented on the existing branch. GitHub Actions run 46338099597 passed **545/545** on exact PR #33 code checkpoint 4eb4bf8d5ee29da85e707c6b449034c17a2fca9c; zero failures. PR #33 is open and unmerged; v0.8.4 is not live. The suite is mocked-DOM and candidate browser/mobile visual QA remains outstanding. Recheck the live head and latest run before editing.
+**Status: Core data foundation published in v0.7.9. Candidate v0.8.4 is under review in PR #33. The Social Link answer finder and collapsible deadline/stat/level progression panels are implemented on the existing branch. GitHub Actions run 46339196533 passed **556/556** on exact tested branch checkpoint `9b7c601da82594c16a9ea8f1a1b3c2d2a58cf453`; zero failures. PR #33 is open and unmerged; v0.8.4 is not live. The suite is mocked-DOM and candidate browser/mobile visual QA remains outstanding. Recheck the live head and latest run before editing.
 
 The candidate also separates name visibility from encounter confirmation: all 205 Persona names are searchable, with 90 full profiles and 115 summary-only ingredient records; ten user-known Social Link names appear as name-only directory entries. Associated schedules, profile details and story-specific information remain gated.
 
@@ -38,7 +38,7 @@ Public research documents use neutral D01–D10 labels. Exact unconfirmed story-
 - PR #28 was squash-merged as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. It contains the Daily-life Quick Reference and Persona 1–40 foundation.
 - GitHub Pages deployment run 46297433487 completed successfully. Latest main smoke run 46297433734 passed 386/386.
 - Published service-worker cache is inaba-web-v079-persona-1-40-complete-1. GitHub Pages only; do not use Netlify, previews or Netlify workflows.
-- Current feature branch: audit/persona-acquisition-spoiler-guard-2026-11-29; open PR #33 targets main. Latest verified application-code checkpoint: 4eb4bf8d5ee29da85e707c6b449034c17a2fca9c; Actions run 46338099597 passed 545/545 on that exact code checkpoint. Candidate app/cache version: v0.8.4 / inaba-web-v084-social-answer-expansion-1. PRs #31 and #32 remain open and unmerged research proposals; their differing classifications are reconciled in PR #33 while source disagreements remain explicit. The latest branch-head and Actions checkpoint must be verified before further work. The candidate is not live and no merge/deployment is authorized.
+- Current feature branch: audit/persona-acquisition-spoiler-guard-2026-11-29; open PR #33 targets main. Latest tested branch checkpoint: `9b7c601da82594c16a9ea8f1a1b3c2d2a58cf453`; Actions run 46339196533 passed 556/556. Candidate app/cache version: v0.8.4 / inaba-web-v084-social-answer-expansion-1. PRs #31 and #32 remain open and unmerged research proposals; their differing classifications are reconciled in PR #33 while source disagreements remain explicit. The latest branch-head and Actions checkpoint must be verified before further work. The candidate is not live and no merge/deployment is authorized.
 
 - The candidate adds screen-level filtering so unconfirmed character descriptions, schedules, candidate rows, quest details, search results, combat stats and recommendations are hidden rather than only name-masked. It also makes all 205 Persona names searchable and shows ten player-known Social Link names as name-only directory entries; associated details remain encounter-gated. The live v0.7.9 still has the older identity-name guard; do not claim the stronger filtering is live yet.
 - No top-level save schema, save key, stable IDs or JSON backup format changed. Optional generic encounter-confirmation booleans are stored in the existing state.done object only after explicit user action. Reference data remains separate from personal save data.
@@ -729,7 +729,7 @@ Primary answer source: https://gamefaqs.gamespot.com/xbox-series-x/370653-person
 - [x] Distinguish tied selectable-best answers from a singular best answer and from higher stat-locked answers.
 - [x] Keep the Basketball and Music branches isolated.
 - [x] Exclude non-point scene choices and defer the relationship-sensitive Chariot 3→4 event for separate classification.
-- [ ] Run the complete smoke suite and inspect the complete PR diff after documentation synchronization.
-- [ ] Keep PR #33 open/unmerged; no deployment or merge.
+- [x] Run the complete smoke suite: Actions run 46339196533 passed 556/556, zero failures, on exact tested checkpoint `9b7c601da82594c16a9ea8f1a1b3c2d2a58cf453`.
+- [x] Inspect the complete update diff and verify PR #33 remains open/unmerged; no deployment or merge.
 
 Next priority: continue filling remaining source-verifiable CP-bearing rank-up dialogue records. Do not expand into romance/friendship outcomes, optional hangouts, day-off invitations, story decisions, automatic progression, quests or non-point choices until those categories have their own schemas and source audits. Do not start December–January calendar, fishing or bug-catching research.
