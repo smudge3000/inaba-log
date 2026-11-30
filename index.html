@@ -739,8 +739,8 @@ function identityIsConfirmed(entry){
  const normalized=new Set(variants.filter(Boolean).map(n=>String(n).trim().toLowerCase()));
  if(confirmedIdentityNames().some(n=>normalized.has(String(n).trim().toLowerCase())))return true;
  if(entry.type==='social'&&entry.arcana&&Number(state.links?.[entry.arcana]||0)>0)return true;
-  if(entry.type==='story'&&String(entry.name||'').toLowerCase().startsWith('kou')&&state.club==='Basketball'&&Number(state.links?.Strength||0)>0)return true;
-  if(entry.type==='story'&&String(entry.name||'').toLowerCase().startsWith('ayane')&&state.culture==='Music'&&Number(state.links?.Sun||0)>0)return true;
+  if(String(entry.name||'').toLowerCase().startsWith('kou')&&state.club==='Basketball'&&Number(state.links?.Strength||0)>0)return true;
+  if(String(entry.name||'').toLowerCase().startsWith('ayane')&&state.culture==='Music'&&Number(state.links?.Sun||0)>0)return true;
  if(entry.type==='persona'&&state.roster?.some(p=>normalized.has(String(p.name||'').trim().toLowerCase())))return true;
  if(entry.type==='encounter'&&Object.entries(state.seen||{}).some(([k,v])=>v&&k.toLowerCase().endsWith(' '+entry.name.toLowerCase())))return true;
  return false;
