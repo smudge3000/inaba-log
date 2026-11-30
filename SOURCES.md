@@ -44,7 +44,7 @@ No source in this batch is a direct North American Nintendo Switch observation. 
 
 The July 11–17 study entries are guide-supported candidates, not guaranteed daily availability. July 17 is a conditional entry because it requires accepting the July 15 phone invitation; its event and reward are nevertheless corroborated by multiple sources. July 16 remains a source conflict: Neoseeker includes Rise, while the XBSX and Vita references do not list a matching July 16 Rise study. Neither platform-limited source establishes North American Switch availability. Do not mark the other July dates verified-no-entry without category-complete source review.
 
-**Published v0.8.12 calendar coverage aggregate (192 dates × 13 categories = 2,496 records):** 2,003 not researched; 231 indexed/unverified; 79 verified no entry; 24 conditional; 59 source conflicts; 36 save-dependent; 64 source-cross-checked. These are distinct audit states, not interchangeable quality scores.
+**Published v0.8.13 calendar coverage aggregate (192 dates × 13 categories = 2,496 records):** 2,003 not researched; 229 indexed/unverified; 79 verified no entry; 24 conditional; 61 source conflicts; 36 save-dependent; 64 source-cross-checked. These are distinct audit states, not interchangeable quality scores.
 
 ## July 2011 optional evening hangouts (v0.8.11 published)
 
@@ -103,7 +103,7 @@ This batch audits the two existing July `dayOffInvites` records only. It does no
 - [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) (accessed 2026-11-30; Japanese complete-guidebook-derived calendar): July 3 lists Strength and Sun special invite bonuses, with the Sun bonus tied to Ayane; July 15 records the room-entry invite for July 17; July 17 lists Strength, Priestess and Chariot special-invite bonuses. The page warns that date discrepancies may exist.
 - [SAMURAI GAMERS — Persona 4 Golden July walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-july-walkthrough/) (accessed 2026-11-30): supplementary cross-check for July 17 event and Poly-land reward; not a direct North American Switch observation.
 
-## July 2011 phone invitations (candidate v0.8.13)
+## July 2011 phone invitations (v0.8.13 published)
 
 This batch audits the two existing July `phoneInvitations` records (July 2 and July 15) and their corresponding `invitationTriggers` notes. It does not add phone invitations, move accepted activities, or merge phone calls with day-off events, study opportunities, ordinary Social Link availability, evening hangouts or other outings.
 
@@ -131,7 +131,7 @@ This batch audits the two existing July `phoneInvitations` records (July 2 and J
 - The July 1 optional movie message remains an `invitationTriggers` / `optionalOutings` matter, not a phone invitation. June 11 → June 12 is outside this batch.
 - Only the July 2 phone-invitation and invitation-trigger rows change classification, from indexed/unverified to source conflict. July 15 remains source-conflicted. The other 29 July phone-invitation dates remain not researched; no empty arrays are converted to verified absences.
 - **Platform and confidence:** sources are Persona 4 Golden references, but include Vita, XBSX, PS4 and a Japanese guidebook-derived calendar. The Switch-listed GameFAQs page's guide body identifies Vita. Broad Golden equivalence is supplementary only; no direct North American/USA Nintendo Switch observation is claimed. Source verification is separate from in-game encounter confirmation and save-specific availability.
-- **Candidate v0.8.13 aggregate (192 dates × 13 categories = 2,496 rows):** 2,003 not researched; 229 indexed/unverified; 79 verified no entry; 24 conditional; 61 source conflicts; 36 save-dependent; 64 source-cross-checked. No save keys/schema, localStorage, JSON backup/restore, personal defaults or service-worker offline behavior beyond the cache version changes.
+- **Published v0.8.13 aggregate (192 dates × 13 categories = 2,496 rows):** 2,003 not researched; 229 indexed/unverified; 79 verified no entry; 24 conditional; 61 source conflicts; 36 save-dependent; 64 source-cross-checked. PR #48 was squash-merged at `648bfafd285bb95cc3e4590e8f80cec4ae6d55c9`; GitHub Pages deployment [46505096465](https://github.com/smudge3000/p0gger0n1/actions/runs/46505096465) succeeded and post-merge main smoke [46505098116](https://github.com/smudge3000/p0gger0n1/actions/runs/46505098116) passed 655/655. Published cache: `inaba-web-v0813-july-phone-invitations-1`. No save keys/schema, localStorage, JSON backup/restore, personal defaults or service-worker offline behavior beyond the cache version change. Visual QA has not been performed.
 
 ## Persona 4 Golden research — base levels 1–40 (2026-11-29)
 
