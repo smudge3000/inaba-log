@@ -129,7 +129,7 @@ function dailyPlanReferenceText(value,date){
 }
 function dailyPlanDetailText(value,date){
  const text=String(value||'');
- return esc(safeIdentityText(text));
+ return spoilerFar(date)?esc(safeIdentityText(text)):'<span data-visible-identity-name="true">'+esc(text)+'</span>';
 }
 function dailyPlanCandidateRows(items,emptyText='No candidates indexed for this time slot.',date=state.date){
  const rows=Array.isArray(items)?items:[],visible=rows.filter(x=>identityCandidateVisible(x,date));
