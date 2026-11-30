@@ -169,6 +169,8 @@ function dailyPlanDatebookContent(d){
  const audit=record.verification||{},dateNote=audit.dateNotes?.[d]||{},events=Array.isArray(record.interactions)?record.interactions:[];
  const studyVisible=Array.isArray(record.studyActivities)?record.studyActivities.filter(x=>identityCandidateVisible(x,d)):[];
  const studyHtml=studyVisible.length?'<details class="daily-plan-accordion"><summary>Study opportunities · '+studyVisible.length+'</summary><div class="daily-plan-subsection">'+dailyPlanCandidateRows(record.studyActivities,'No study opportunities indexed for this date.',d)+'</div></details>':'';
+ const jobShiftRows=Array.isArray(record.jobShifts)?record.jobShifts.filter(x=>identityCandidateVisible(x,d)):[];
+ const jobShiftsHtml=jobShiftRows.length?'<details class="daily-plan-accordion"><summary>Job postings, shifts and night access · '+jobShiftRows.length+'</summary>'+dailyPlanEventRows(record.jobShifts,d)+'</details>':'';
  const extras=[
   ['Optional evening hangouts',record.eveningHangouts],
   ['Phone invitations',record.phoneInvitations],
@@ -198,7 +200,7 @@ function dailyPlanDatebookContent(d){
  const fox=record.fox&&identityIsConfirmed({name:'Fox',type:'social',arcana:'Hermit'})?'<p><b>Shrine availability:</b> '+esc(record.fox)+'</p>':'';
  const eventHtml=events.length?dailyPlanEventRows(events,d):'<p class="small">No fixed events or one-time interactions indexed for this date.</p>';
  const otherToday=(answerHtml||booksHtml||questsHtml||milestoneHtml)?'<details class="daily-plan-accordion"><summary>Answers, books, quests and deadlines</summary><div class="daily-plan-subsection">'+answerHtml+booksHtml+questsHtml+milestoneHtml+'</div></details>':'';
- return '<section class="daily-plan-section daily-plan-daybook"><div class="daily-plan-section-heading"><div><span class="eyebrow">Selected date</span><h3>What is happening</h3></div><span class="pill">Date-specific entry</span></div><h4>Events and one-time interactions</h4>'+eventHtml+fox+studyHtml+extrasHtml+otherToday+forecast+missables+coverageHtml+sourceStatus+'</section>';
+ return '<section class="daily-plan-section daily-plan-daybook"><div class="daily-plan-section-heading"><div><span class="eyebrow">Selected date</span><h3>What is happening</h3></div><span class="pill">Date-specific entry</span></div><h4>Events and one-time interactions</h4>'+eventHtml+fox+studyHtml+jobShiftsHtml+extrasHtml+otherToday+forecast+missables+coverageHtml+sourceStatus+'</section>';
 }
 function dailyPlanProgressContent(d,day){
  const slots=['Afternoon','Evening'];
