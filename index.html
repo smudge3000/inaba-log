@@ -786,8 +786,10 @@ function identityIsConfirmed(entry){
  if(entry.type==='social'&&entry.arcana&&Number(state.links?.[entry.arcana]||0)>0)return true;
   const identityName=String(entry.name||'').trim().toLowerCase();
   const confirmedNames=confirmedIdentityNames().map(n=>String(n||'').trim().toLowerCase());
-  if(['kou','daisuke'].includes(identityName)&&confirmedNames.includes('kou/daisuke'))return true;
-  if(['ayane','yumi'].includes(identityName)&&confirmedNames.includes('ayane/yumi'))return true;
+  if(['kou','daisuke'].includes(identityName)&&(confirmedNames.includes('kou/daisuke')||confirmedNames.includes('sports club')))return true;
+  if(['ayane','yumi'].includes(identityName)&&(confirmedNames.includes('ayane/yumi')||confirmedNames.includes('cultural club')))return true;
+  if(identityName==='kou/daisuke'&&confirmedNames.includes('sports club'))return true;
+  if(identityName==='ayane/yumi'&&confirmedNames.includes('cultural club'))return true;
   if(identityName==='kou'&&state.club==='Basketball'&&Number(state.links?.Strength||0)>0)return true;
   if(identityName==='daisuke'&&state.club==='Soccer'&&Number(state.links?.Strength||0)>0)return true;
   if(identityName==='ayane'&&state.culture==='Music'&&Number(state.links?.Sun||0)>0)return true;
