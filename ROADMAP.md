@@ -891,3 +891,8 @@ Primary answer references are RPG Site, Push Square, PC Gamer, SAMURAI GAMERS, G
 PR #54 is merged and independently verified on main: smoke 656/656 (https://github.com/smudge3000/p0gger0n1/actions/runs/46518547125); GitHub Pages deployment successful (https://github.com/smudge3000/p0gger0n1/actions/runs/46518544348). The May 25 Pub Dishwasher correction is published, but May 23–31 job shifts and named candidates are not fully audited.
 
 Next: finish all 13 categories across May 23–31, then continue June 1–30. Preserve Neoseeker and Zoel as separate candidate lists; Neoseeker pages currently require indexed excerpts (direct fetch 403), and Zoel is explicitly a Vita guide. June still has generic Arcana pools instead of complete named-person/location lists. Keep source disagreements, conditional/save-dependent availability, phone triggers, invitations, hangouts and outings distinct. Do not mark an empty category as verified absent without source-complete evidence. See SOURCES.md and the current handoff in AI_WORKING_README.md.
+
+
+## Active priority — May–June job-shift and named-candidate completeness (2026-11-30)
+
+The date-level job-shift audit is being corrected for May 23–31 and June 1–30. The Pub Dishwasher gate disagreement must remain explicit. Next reconstruct named candidates and actual locations for June 1–30 using Neoseeker's indexed daily lists and independently attributed Zoel/Siliconera location evidence. Preserve all 13 audit categories and existing June conflicts; do not combine source-specific rosters or infer availability from weekly schedules alone.
