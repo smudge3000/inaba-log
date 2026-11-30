@@ -376,7 +376,7 @@ function mayEventRows(rows,date=state.date){
 function mayCalendarCard(d){
  const x=mayCalendarData?.[d];if(!x)return '';
  if(spoilerFar(d)&&!timelineReveal)return card('May daybook · '+esc(dateLabel(d)),spoilerNotice('Detailed activity and interaction notes are hidden until this date is closer, or you explicitly reveal future details.'));
- const w=x.weather||['Not indexed','Not indexed','Not indexed'],audit=x.verification||{},events=(x.interactions||[]).filter(row=>identityCandidateVisible(row,d)),foxLine=!spoilerFar(d)||identityIsConfirmed({name:'Fox',type:'social',arcana:'Hermit'})?'<b>Fox:</b> '+dailyPlanReferenceText(x.fox,d):'<b>Shrine activity:</b> details hidden until encounter confirmation.',dayCandidates=x.dayLinks?.length?x.dayLinks:monthlyCandidateRows(d,'day'),nightCandidates=x.nightLinks?.length?x.nightLinks:monthlyCandidateRows(d,'night');
+ const w=x.weather||['Not indexed','Not indexed','Not indexed'],audit=x.verification||{},events=(x.interactions||[]).filter(row=>identityCandidateVisible(row,d)),foxLine=!spoilerFar(d)||identityIsConfirmed({name:'Fox',type:'social',arcana:'Hermit'})?'<b>Fox:</b> '+dailyPlanDetailText(x.fox,d):'<b>Shrine activity:</b> details hidden until encounter confirmation.',dayCandidates=x.dayLinks?.length?x.dayLinks:monthlyCandidateRows(d,'day'),nightCandidates=x.nightLinks?.length?x.nightLinks:monthlyCandidateRows(d,'night');
  return card('May daybook · '+esc(dateLabel(d)),
  '<h3>Guide comparison</h3><p class="small">'+esc(safeIdentitySegments(audit.dateNotes?.[d]?.labels?.join(' · ')||'Check in-game'))+' · '+esc(safeIdentityText(audit.dateNotes?.[d]?.note||audit.guidePolicy))+'</p>'+
  '<p><b>Weather:</b> Morning '+esc(w[0])+' · Afternoon '+esc(w[1])+' · Evening '+esc(w[2])+'</p>'+
