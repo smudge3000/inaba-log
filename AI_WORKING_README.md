@@ -1186,3 +1186,11 @@ The first authorized Persona research priority has started: **skill-card acquisi
 ### Next step
 
 Build a row-by-row card catalogue with stable card IDs, canonical P4G skill names, source-specific Shuffle Time rank claims, source-specific dungeon pools, Chagall donor and exact learn level, first-acquisition exclusivity, Marie repeat-purchase price, Tanaka alternatives, confidence and unresolved disagreements. Do not merge the sources into a single “correct” rank where they disagree. After card rows are reconciled, add the data module and tests. Then proceed to recipe-specific inherited-skill chains. Do not start fishing or bug-catching, and do not begin December–January calendar research without authorization.
+
+
+### Public-documentation spoiler QA recovery checkpoint
+
+- The first source-note validation run, 46326240893, passed 486/487; the only failure was the existing public-documentation identity guard. The new source notes had exposed unconfirmed dungeon/location labels in SOURCES.md and README.md.
+- Fixed the leak by using neutral source identifiers D01–D10 across all five documentation files. Source links and rank claims remain intact. The public-name assertion was not weakened or deleted.
+- Final source-audit documentation checkpoint: branch commit d22ad6da2b2b37a1625a7924ce79cbe8be60cfdb; Actions run 46326448423 passed 487/487. All changes since application-code checkpoint 0365e563af83cd5a10b2e78eb7100b35c053b14a are documentation-only.
+- PR #33 remains open and unmerged; candidate v0.8.1 is not live. Recheck the current PR head and latest Actions run before the next edit.
