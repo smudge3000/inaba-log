@@ -706,3 +706,10 @@ The current datebook records a phone invitation at home on June 11 for a conditi
 ### Audit policy
 
 The new per-date audit distinguishes: Not researched / not indexed; Indexed but unverified; Verified no entry; Conditional entry; Source conflict / alternate candidate; and Save-dependent information. The audit is reference data only. It does not change personal progress or quest status. An empty array never counts as verified absence.
+
+
+### June cross-source classifications
+
+The first audit pass now distinguishes entries corroborated by more than one consulted source from entries that are merely indexed. The June fusion forecast dates (2, 3, 4, 7, 9, 10, 12, 13, 14, 21, 24, 27, 28 and 30) are listed in both SAMURAI GAMERS and the Golden calendar. Dated classroom/cooking answers on June 8, 12, 13, 15, 20, 27, 29 and 30 are also present in both. The June 12 and June 29 cooking instructions use slightly different English wording between sources; retain the in-game prompt as the final authority. TV-shopping offer dates June 5, 12, 19 and 26 are cross-listed; exact item stock remains source-derived rather than in-game confirmed. The June 11 and June 28 book entries are cross-referenced against the listed bookstore restocks.
+
+The audit's `source_cross_checked` state means multiple consulted sources support the dated entry. It does not mean the event was observed in the user's save or that every route prerequisite has been verified.
