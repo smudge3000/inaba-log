@@ -729,17 +729,17 @@ check('June 12 optional outing is retained as a conditional entry',a.calendarCov
 check('June fusion forecast dates are cross-checked between SAMURAI GAMERS and the Golden calendar',a.calendarCoverageForDate('2011-06-02').categories.find(x=>x.key==='fusionForecast')?.status==='source_cross_checked'&&a.calendarCoverageForDate('2011-06-30').categories.find(x=>x.key==='fusionForecast')?.status==='source_cross_checked');
 check('June classroom and cooking answer dates are source-cross-checked',a.calendarCoverageForDate('2011-06-08').categories.find(x=>x.key==='classroomCooking')?.status==='source_cross_checked'&&a.calendarCoverageForDate('2011-06-12').categories.find(x=>x.key==='classroomCooking')?.status==='source_cross_checked');
 check('June book dates remain separately source-attributed',a.calendarCoverageForDate('2011-06-11').categories.find(x=>x.key==='books')?.status==='source_cross_checked'&&a.calendarCoverageForDate('2011-06-28').categories.find(x=>x.key==='books')?.status==='source_cross_checked');
-check('June 5 shop stock has date-specific source evidence',a.calendarCoverageForDate('2011-06-05').categories.find(x=>x.key==='shopStock')?.status==='indexed_unverified');
+check('June 5 shop stock has date-specific source evidence',a.calendarCoverageForDate('2011-06-05').categories.find(x=>x.key==='shopStock')?.status==='source_cross_checked');
 check('Job shifts remain not researched instead of inferred from job availability',a.calendarCoverageForDate('2011-06-05').categories.find(x=>x.key==='jobShifts')?.status==='not_researched');
 check('June date-specific source references retain all three requested source families',a.calendarCoverageForDate('2011-06-05').monthSources.join('|')==='Neoseeker|SAMURAI GAMERS|Megami Tensei Wiki');
 a.setDate('2011-06-11');
 const juneCoverageHtml=a.dailyPlanDatebookContent('2011-06-11');
 check('Daily Plan renders category-specific coverage states and provenance',juneCoverageHtml.includes('Calendar coverage audit')&&juneCoverageHtml.includes('Source conflict / alternate candidate')&&juneCoverageHtml.includes('Not researched / not indexed')&&juneCoverageHtml.includes('Accepted quest deadlines remain personalized'));
-check('Coverage audit is reference-only and does not add or mutate save fields',Object.keys(memory).length===1&&[...memory.keys()].every(k=>k==='inaba-log-v01')&&Object.keys(a.state).every(k=>!['calendarCoverage','calendarAudit','coverageAudit'].includes(k)));
+check('Coverage audit is reference-only and does not add or mutate save fields',memory.size===1&&[...memory.keys()].every(k=>k==='inaba-log-v01')&&Object.keys(a.state).every(k=>!['calendarCoverage','calendarAudit','coverageAudit'].includes(k)));
 a.setDate('2011-05-26');
 
 const calendarCoveragePage=a.coveragePage();
-check('Coverage roadmap shows the aggregate 192-date, 13-category calendar audit',calendarCoveragePage.includes('Calendar completeness · 192 dates')&&calendarCoveragePage.includes('Study opportunities')&&calendarCoveragePage.includes('Job shifts')&&calendarCoveragePage.includes('Verified no entry'));
+check('Coverage roadmap shows the aggregate 192-date, 13-category calendar audit',calendarCoveragePage.includes('Calendar completeness · 192 dates')&&calendarCoveragePage.includes('Study opportunities')&&calendarCoveragePage.includes('Part-time job shifts')&&calendarCoveragePage.includes('Verified no entry'));
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
