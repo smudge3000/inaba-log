@@ -95,6 +95,7 @@ function socialPlanLevelGuide(){
  else if(current.max===null)status='<p class="weak">At or above this suggested threshold. More grinding for this progression window is unnecessary.</p>';
  else status='<p class="weak">Within the broad suggested range. Preparation still matters more than matching a number exactly.</p>';
  let html='<div class="row"><b>Current confirmed encounter · '+reached+'</b><span class="pill">'+esc(socialPlanLevelRange(current))+'</span></div><p class="small">Your saved level: '+level+'. These ranges are advisory, not mandatory gates.</p>'+status;
+ if(current.alternateBossLevel)html+='<p class="small">One guide lists the encounter level around Lv '+current.alternateBossLevel+'.</p>';
  if(next)html+='<div class="row"><b>Next broad progression window</b><span class="pill">'+esc(socialPlanLevelRange(next))+'</span></div>'+(next.alternateBossLevel?'<p class="small">One guide lists the encounter level around Lv '+next.alternateBossLevel+'.</p>':'')+check('spoilerEncounter'+(reached+1)+'Reached','I have reached the next major encounter');
  else html+='<p class="small">All indexed progression bands have an explicit encounter confirmation.</p>';
  html+='<p class="small">Only the current confirmed band and the next broad range are shown. No boss, dungeon, mechanic or later encounter name is inferred from your date or level.</p><p class="small">Source: '+socialPlanSourceLinks(['level','levelOverview'])+'</p>';
