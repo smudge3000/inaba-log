@@ -1193,3 +1193,15 @@ Build a row-by-row card catalogue with stable card IDs, canonical P4G skill name
 - Fixed the leak by using neutral source identifiers D01–D10 across all five documentation files. Source links and rank claims remain intact. The public-name assertion was not weakened or deleted.
 - Final source-audit documentation checkpoint before the latest alias/count and recovery-note updates: branch commit d22ad6da2b2b37a1625a7924ce79cbe8be60cfdb; Actions run 46326448423 passed 487/487. Latest docs checkpoint a5de2092558cdfb05dc0742bdc98b818a370e9e5 also passed 487/487 in run 46326605588. All changes since application-code checkpoint 0365e563 are documentation-only.
 - PR #33 remains open and unmerged; candidate v0.8.1 is not live. Recheck the current PR head and latest Actions run before the next edit.
+
+
+## 2026-11-29 — Social Link progression research checkpoint
+
+- Added `SOCIAL_LINK_PROGRESSION_RESEARCH.md` as a source-backed research handoff for the next Daily Plan integration session.
+- Working save context supplied in chat: May 28, 2011, protagonist Lv 30; Basketball/Kou and Music/Ayane branches; current ranks Fool 3, Magician 3, Priestess 3, Hierophant 3, Chariot 2, Justice 2, Hermit 2, Strength 3, Temperance 2, Sun 3, Jester 2, Aeon 4; all five stats rank 2. This is not app seed data and must not be silently written into a user's local save.
+- Research includes next-rank answer choices for the current links, hard vs conservative deadlines, Nanako/Dojima temporary story lockout and Golden January return, stat gate ladder, and approximate boss-level bands.
+- Important immediate targets from the supplied save: Expression 3 (Dojima progression), Knowledge 3 (Margaret unlock if encountered), Diligence 3 (hospital job), Courage 3 (best answer branches for Chie/Ayane and later Moon access). Hanged Man Understanding 3 is disputed across sources.
+- At Lv 30, the user is above the common Lv 23–28 recommendation for the current second-dungeon boss. Do not recommend unnecessary grinding. The next broad boss band is approximately Lv 35–40, subject to encounter and spoiler gates.
+- Deadline interpretation: Adachi rank 6 by Nov 1 is a hard continuation cutoff; Marie Dec 22 is a conservative target; Nanako and Dojima are temporarily story-locked in November and return Jan 23/24 in Golden, so Oct 31 is not a permanent missable cutoff.
+- No app UI or save schema changed in this research-only step. Next session should integrate a normalized, source-backed dataset into the Plan and Social Links views, preserve localStorage/save compatibility, and add tests for deadlines, rank answers, stat requirements, club branches and spoiler boundaries.
+- Source disagreement and confidence notes are in the research file. Do not expand December–January calendar data, start fishing/bug-catching research, merge PR #33, or deploy without separate authorization.
