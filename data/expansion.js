@@ -46,6 +46,7 @@ function julyDay(d){return d.startsWith('2011-07-')?julyFacts[Number(d.slice(-2)
 function expandedWeather(d){const j=juneCalendarData?.[d];if(j)return [j.weather[1],j.weather[2]];const r=julyDay(d);return r?[julyWeatherNames[r[0]],julyWeatherNames[r[1]]]:null}
 function scheduleDay(d){return juneDay(d)||julyDay(d)||laterDay(d)}
 function slotStatus(d,slot){const r=scheduleDay(d);return skippedLateDate(d)?'R':r?r[slot==='Afternoon'?2:3]:null}
+function freeTime(d,slot){const may=mayCalendarData?.[d]?.freeTime?.[slot];if(may)return may;const code=slotStatus(d,slot==='day'?'Afternoon':'Evening');return code?slotLabels[code]||'Not indexed':'Not indexed'}
 function linkStatus(l,d){
  const [arc,name,start,time,daysList,rain,loc,req,stat,min]=l;
  const rank=Number(state.links?.[arc]||0);
@@ -87,28 +88,44 @@ function directoryAvailabilityStatus(l,d){
 }
 function dayLinkRows(d){return linkDirectory.filter(l=>d>=l[2]).map(l=>[l,linkStatus(l,d)]).filter(([l,s])=>/Possible today|Check afternoon|Check evening|Check at home|Check daytime|Check unlock \/ schedule/.test(s))}
 function dailyScheduleCard(d){
- const r=scheduleDay(d);if(skippedLateDate(d))return card('Daily availability','<p>No regular playable day indexed between February 14 and March 20.</p>');
- const indexed=juneCalendarData?.[d]||julyCalendarData?.[d];
- const slots=r?'<div class="row"><b>Afternoon</b><span>'+esc(slotLabels[r[2]])+'</span></div><div class="row"><b>Evening</b><span>'+esc(slotLabels[r[3]])+'</span></div>'+(r[4]?'<p>'+esc(r[4])+'</p>':''):'<p class="small">Exact time-slot restrictions not yet indexed for this date.</p>';
- if(indexed?.availabilitySource){
-  const rows=items=>(items&&items.length?items.map(x=>'<div class="row"><span><b>'+esc(x[0])+'</b><br><span class="small">'+esc(x[2]||'Date-specific guide candidate; conditions apply.')+'</span></span></div>').join(''):'<p class="small">No standard meetings listed for this slot.</p>');
-  return card('Daily availability',slots+'<h3>Daytime candidates</h3>'+rows(indexed.dayLinks)+'<h3>Nighttime candidates</h3>'+rows(indexed.nightLinks)+(indexed.studyActivities?.length?'<h3>Study opportunities</h3>'+rows(indexed.studyActivities):'')+(indexed.availabilityNotes?'<p class="small">'+esc(indexed.availabilityNotes)+'</p>':'')+'<p class="small">Source: '+esc(indexed.availabilitySource)+'. Candidate lists, not guaranteed appearances. Rank, weather, job, invitation, dungeon-clear and fixed-event conditions may change access. The directory below shows usual weekly patterns and special access.</p><button data-go="Social links">Social link directory →</button>');
+ const indexed=juneCalendarData?.[d]||julyCalendarData?.[d]||augustCalendarData?.[d]||septemberCalendarData?.[d]||octoberCalendarData?.[d]||novemberCalendarData?.[d];
+ if(indexed){
+  const visible=items=>(items||[]).filter(identityCandidateVisible);
+  const rows=items=>{const shown=visible(items);return shown.length?shown.map(x=>'<div class="row"><span><b>'+esc(x[0])+'</b><br><span class="small">'+esc(x[1])+'</span><br><span class="small">'+esc(safeIdentityText(x[2]||''))+'</span></span></div>').join(''):'<p class="small">No encounter-confirmed candidates to display. Guide-sourced character details remain hidden until you confirm meeting the person.</p>'};
+  return card('Daily availability · '+dateLabel(d),'<p><b>Weather:</b> '+esc(indexed.weather.join(' · '))+'</p><p><b>Free time:</b> Day '+esc(indexed.freeTime.day)+' · Night '+esc(indexed.freeTime.night)+'</p><p><b>Daily source:</b> '+esc(safeIdentityText(indexed.availabilitySource||'Source not specified'))+'</p><p><b>Source status:</b> '+esc(safeIdentityText(indexed.availabilityNotes||'Candidate schedules are conditional; confirm in-game.'))+'</p><h3>Daytime candidates</h3>'+rows(indexed.dayLinks)+'<h3>Nighttime candidates</h3>'+rows(indexed.nightLinks)+(indexed.studyActivities?.length?'<h3>Study opportunities</h3>'+rows(indexed.studyActivities):'')+'<p class="small">Only encounters you have explicitly confirmed are shown. Dates and walkthroughs do not count as encounter confirmation.</p>');
  }
- const candidates=dayLinkRows(d);
- return card('Daily availability',slots+'<h3>Possible social links</h3>'+(candidates.length?candidates.map(([l,status])=>'<div class="row"><span>'+esc(l[1])+' · '+esc(l[0])+'</span><span class="small">'+esc(status)+'</span></div>').join(''):'<p>No candidates in the usual schedule; check in-game for exceptions.</p>')+'<p class="small">Weekly estimates, not guaranteed NPC availability. Story progress, school breaks, rain and rank can override. Bring a matching Arcana Persona when appropriate.</p><button data-go="Social links">Social link directory →</button>');
+ const candidates=dayLinkRows(d).filter(([l])=>identityIsConfirmed({name:l[1],type:'social',arcana:l[0]}));
+ const r=scheduleDay(d),slots=r?'<p><b>Free time:</b> Day '+esc(slotLabels[r[2]])+' · Night '+esc(slotLabels[r[3]])+'</p>'+(r[4]?'<p>'+esc(safeIdentityText(r[4]))+'</p>':''):'<p class="small">Exact time-slot restrictions are not indexed for this date.</p>';
+ return card('Daily availability · '+dateLabel(d),'<p><b>Weather:</b> '+esc(weatherFor(d).join(' · '))+'</p>'+slots+'<p><b>Encounter-confirmed Social Links:</b> '+(candidates.length?candidates.map(([l,s])=>esc(l[1])+' ('+esc(s)+')').join(' · '):'None to display yet')+'</p><p class="small">Guide-sourced candidates stay hidden until you confirm meeting the corresponding person. A calendar date alone never confirms an encounter.</p>');
 }
 function socialDirectoryPage(){
- const rows=linkDirectory.filter(l=>state.date>=l[2]||Number(state.links?.[l[0]]||0)>0);
- const names=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
- return heading('Daily life','Social links','The daily card uses date-specific walkthrough candidates; the directory below adds usual weekly estimates and special access.')+dailyScheduleCard(state.date)+card('Link directory',rows.map(l=>{
- const [arc,n,start,time,ds,rain,loc,req]=l;const rank=Number(state.links?.[arc]||0);const status=directoryAvailabilityStatus(l,state.date);
- const matched=state.roster.filter(p=>{const known=personaData.find(x=>x[0].toLowerCase()===String(p.name).toLowerCase());return known?.[2]===arc||p.arcana===arc});
- return '<section class="answer-entry"><div class="row"><b>'+esc(n)+' · '+esc(arc)+'</b>'+select('links.'+arc,Array.from({length:11},(_,i)=>i),rank)+'</div><p>'+esc(status)+' · '+esc(time)+(ds.length?' · '+esc(ds.map(d=>names[d]).join(', ')):'')+'</p><p class="small">'+esc(loc)+' · '+esc(req)+'</p>'+(['Day','Night','Special','Variable night'].includes(time)?'<p class="small">Matching Arcana: '+esc(matched.length?matched.map(p=>p.name).join(', '):'Not identified in tracked roster (partial Persona index)')+'</p>':'')+rankChoiceCard(arc,rank)+'</section>';
- }).join(''))+card('Rank-up answers','<p>Eight links have next-rank choice cards above (Jester through rank 6). Other links use the external Golden guides for now. External guides can reveal future scenes; stop at your next rank.</p><p><a target="_blank" rel="noopener noreferrer" href="https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses">Rank-up response reference</a></p><p><a target="_blank" rel="noopener noreferrer" href="https://www.rpgsite.net/feature/9830-persona-4-golden-adachi-social-link-choices-unlock-guide">Jester choices and dates</a></p>');
+ const knownNames=new Set(['Yosuke','Chie','Yukiko','Nanako','Dojima','Marie','Adachi','Margaret','Kanji','Eri'].map(n=>n.toLowerCase()));
+ const rows=linkDirectory.filter(([arc,n])=>identityIsConfirmed({name:n,type:'social',arcana:arc})||knownNames.has(String(n).toLowerCase()));
+ const confirmedRows=rows.filter(([arc,n])=>identityIsConfirmed({name:n,type:'social',arcana:arc}));
+ const knownOnlyRows=rows.filter(([arc,n])=>!identityIsConfirmed({name:n,type:'social',arcana:arc}));
+ const nameOnly=([arc,n])=>'<div class="fusion-recipe"><div class="row"><b><span data-visible-identity-name="true">'+esc(n)+'</span></b><span class="pill">'+esc(arc)+'</span></div><p class="small">Name visible · encounter details locked</p><p class="small">Schedules, rank choices, locations and character-specific requirements appear after you confirm meeting this person.</p></div>';
+ const confirmedCards=confirmedRows.map(l=>{
+  const [arc,n,start,time,daysList,rain,loc,req,stat,min]=l;
+  const rank=Number(state.links[arc]||0),futureHidden=spoilerFar(start);
+  const status=futureHidden?'Future availability hidden until within seven days.':linkStatus(l,state.date);
+  const timeText=futureHidden?'Hidden until within seven days':time;
+  const startText=futureHidden?'Hidden until within seven days':dateLabel(start);
+  const dayNames=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  const scheduleText=futureHidden?'Hidden until within seven days':(Array.isArray(daysList)&&daysList.length?daysList.map(d=>dayNames[d]).join(', '):time);
+  const locationText=futureHidden?'Hidden until within seven days':safeIdentityText(loc,'Location details hidden until encounter confirmation.');
+  const rainText=futureHidden?'':rain===true?'Can meet in rain':rain===false?'Usually unavailable in rain':'Weather/condition-dependent';
+  const sensitiveRoute=/\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June|July|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\b|\b(?:girl|boy|man|woman|stranger|unknown person)\b/i.test(req||'');
+  const routeText=futureHidden||sensitiveRoute||hasUnconfirmedCharacterReference(req)?'Additional route details hidden until they fall within the seven-day window or the relevant encounter is confirmed.':safeIdentityText(req,'Additional route details hidden until encounter confirmation.');
+  const statText=!futureHidden&&stat?esc(stat)+' '+esc(min):'';
+  const matched=state.roster.filter(p=>p.arcana===arc).map(p=>esc(p.name)+' · Lv '+esc(p.level)).join(', ');
+  return '<div class="fusion-recipe"><div class="row"><b>'+esc(n)+'</b><span class="pill">'+esc(arc)+'</span></div><p class="small">'+esc(timeText)+' · Starts '+esc(startText)+' · '+esc(scheduleText)+'</p><p>'+esc(locationText)+' · '+esc(status)+(rainText?' · '+esc(rainText):'')+'</p>'+(statText?'<p class="small">Stat gate: '+statText+'</p>':'')+'<p class="small">'+esc(routeText)+'</p><label class="small">Rank '+select('links.'+arc,Array.from({length:11},(_,i)=>i),rank)+'</label>'+(matched?'<p class="small">Matching Personas in your roster: '+matched+'</p>':'')+rankChoiceCard(arc,rank)+'</div>';
+ });
+ const directoryContent=[...knownOnlyRows.map(nameOnly),...confirmedCards];
+ return heading('Daily life','Social Links','Known names are available for navigation. Schedules and character-specific details remain encounter-gated.')+
+ dailyScheduleCard(state.date)+card('Answer finder','<p>Look up the next rank-up dialogue, stat-gated alternatives and source notes for encounter-confirmed links.</p><button class="primary" data-go="Social Link answers">Open Social Link answer finder →</button>')+card('Social Link directory',directoryContent.join(''),'full')+
+ card('Weekly schedule estimates','<p class="small">Weekly schedules are shown only for encounter-confirmed links. They are separate from date-specific guide candidates and are not guaranteed appearances or rank-ups.</p>')+
+ '<p class="small">Knowing a character’s name does not confirm meeting them. Only a recorded Social Link rank or explicit encounter confirmation unlocks schedules, rank choices, locations and associated details. The seven-day future-detail boundary remains separate.</p>';
 }
+
+
 function dungeonAvailable(d){return d==='Marukyu'?state.date>='2011-06-25'&&!!state.done?.spoilerThirdDungeonReached:true}
-function thirdBossCard(){
- if(!dungeonAvailable('Marukyu'))return '';
- const reached=!!state.done?.spoilerEncounter3Reached;
- return card('Later encounter guidance',check('spoilerEncounter3Reached','I have reached this encounter')+(reached?'<p>Suggested level: 35–36 on Normal. Prepare for consecutive encounters, save first, and keep healing / SP supplies ready.</p><details><summary>Reveal encounter tactics</summary><p>Survive the opening sequence, avoid the encounter’s resisted element, guard against charged attacks, maintain attack debuffs, and protect allies with relevant weaknesses.</p></details><p class="small">Optional revisit guidance is available only after you confirm that you have reached the optional encounter.</p>':'<p class="small">Later encounter details remain hidden until you confirm that you have reached this encounter.</p>'));
-}

@@ -106,10 +106,12 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "hxc-p4g-persona-guide",
+          "megatenwiki-p4g-persona-list"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "not_applicable",
+        "lastChecked": "2026-11-29",
+        "note": "Starting Persona; no Shuffle Time dungeon pool expected."
       },
       "fusion": {
         "sourceIds": [
@@ -122,10 +124,43 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
+          "hxc-p4g-persona-guide",
           "megatenwiki-p4g-persona-list"
         ],
+        "status": "not_applicable",
+        "lastChecked": "2026-11-29",
+        "note": "Starting Persona."
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
         "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -249,7 +284,7 @@ const personaIndexData = [
     "minProtagonistLevel": 1,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_starting_persona",
     "acquisitionMethods": [
       "starting_persona",
       "normal_fusion"
@@ -289,7 +324,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 1,
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "starting_persona",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": "Not applicable: starting Persona. No dungeon pool is expected; normal fusion is also available as an additional method."
   },
   {
     "id": "yomotsu-shikome",
@@ -394,15 +436,17 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "provisional_single_source",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The P4G Fusion Simulator independently corroborates the Ailment inheritance-type label. Exact eligible-category membership remains provisional because the simulator does not expose a category matrix and the main P4G chart omits the Ailment row."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -422,6 +466,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -476,7 +551,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; the eligible-category set is provisional from the dedicated ibunroku P4G chart. The independent P4G Fusion Simulator also labels this inheritance type Ailment, but does not publish the category matrix, so it does not resolve the remaining category uncertainty.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -615,7 +690,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 7,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "obariyon",
@@ -733,7 +815,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -753,6 +836,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -930,7 +1044,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 13,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "legion",
@@ -1040,15 +1161,17 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "provisional_single_source",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The P4G Fusion Simulator independently corroborates the Ailment inheritance-type label. Exact eligible-category membership remains provisional because the simulator does not expose a category matrix and the main P4G chart omits the Ailment row."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -1068,6 +1191,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -1120,7 +1274,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; the eligible-category set is provisional from the dedicated ibunroku P4G chart. The independent P4G Fusion Simulator also labels this inheritance type Ailment, but does not publish the category matrix, so it does not resolve the remaining category uncertainty.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -1237,7 +1391,9 @@ const personaIndexData = [
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list"
     ],
     "sourceConflicts": [],
     "disagreements": [
@@ -1245,6 +1401,16 @@ const personaIndexData = [
         "field": "inheritanceEligibleCategories",
         "status": "provisional_single_source",
         "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+      },
+      {
+        "field": "shuffleTimeLocations",
+        "status": "source_disagreement",
+        "note": "Megami Tensei Wiki's P4G aggregate and individual gameplay page list Steamy Bathhouse and Marukyu Striptease; GameFAQs and GameRiv list Marukyu Striptease only. Keep the additional Steamy Bathhouse claim as an unresolved location disagreement.",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "gameriv-p4g-persona-list"
+        ]
       }
     ],
     "lastChecked": "2026-11-29",
@@ -1257,9 +1423,16 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 21,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "status": "source_disagreement",
+      "notes": "Megami Tensei Wiki's P4G aggregate and individual gameplay page list Steamy Bathhouse and Marukyu Striptease; GameFAQs and GameRiv list Marukyu Striptease only. Keep the additional Steamy Bathhouse claim as an unresolved location disagreement."
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "ose",
@@ -1377,7 +1550,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -1397,6 +1571,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -1574,7 +1779,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 31,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "black-frost",
@@ -1697,10 +1909,14 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "P4G sources disagree on whether this profile has a Shuffle Time acquisition route; no specific dungeon pool is confirmed."
       },
       "fusion": {
         "sourceIds": [
@@ -1713,10 +1929,45 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "Megami Tensei Wiki and GameFAQs dungeon tables omit a specific pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse."
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
         ],
         "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "The advanced 4–6 fusion menu is listed for July 10; this specific recipe is listed for July 20. The two dates describe separate milestones."
       }
     },
     "specialIngredients": [
@@ -1888,13 +2139,30 @@ const personaIndexData = [
     "minProtagonistLevel": 38,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "source_disagreement",
     "acquisitionMethods": [
       "fixed_special_fusion"
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
-    "unlockConditions": [],
+    "unlockConditions": [
+      {
+        "id": "star-spread-unlocked",
+        "type": "special_fusion",
+        "spread": "Star Spread",
+        "mandatory": true,
+        "menuUnlockDate": "2011-07-10",
+        "recipeAvailabilityDate": "2011-07-20",
+        "timingStatus": "separate_milestones",
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "note": "The advanced 4–6 Persona fusion menu opens July 10; this specific fixed special-fusion recipe is listed as available July 20. These are separate milestones, not a source disagreement. Check the Velvet Room in-game."
+      }
+    ],
     "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
@@ -1915,7 +2183,19 @@ const personaIndexData = [
       "gamefaqs-p4g-dungeons",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "sourceConflicts": [],
+    "sourceConflicts": [
+      {
+        "field": "shuffleTimeDungeons",
+        "status": "source_disagreement",
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "note": "Megami Tensei Wiki P4G location/profile references show fusion-only or no Shuffle Time pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse. GameFAQs dungeon tables do not identify a specific dungeon. No pool is added pending independent confirmation."
+      }
+    ],
     "disagreements": [],
     "lastChecked": "2026-11-29",
     "acquisition": {
@@ -1926,7 +2206,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 38,
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "special_spread_unlock_is_recorded_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "source_reviewed",
+    "unlockConditionsNote": "Requires Star Spread. The advanced fusion menu and this specific recipe become available on separate dates; check the Velvet Room in-game.",
+    "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
   },
   {
     "id": "pixie",
@@ -2034,7 +2321,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -2054,6 +2342,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -2216,7 +2535,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 2,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "orobas",
@@ -2329,7 +2655,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -2349,6 +2676,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -2525,7 +2883,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 8,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "jack-frost",
@@ -2643,7 +3008,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -2663,6 +3029,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -2844,7 +3241,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 16,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "hua-po",
@@ -2962,7 +3366,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -2982,6 +3387,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -3163,7 +3599,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 25,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "pyro-jack",
@@ -3276,7 +3719,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -3296,6 +3740,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -3466,7 +3941,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 32,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "dis",
@@ -3584,7 +4066,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -3604,6 +4087,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -3793,7 +4307,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 39,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "saki-mitama",
@@ -3906,7 +4427,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -3926,6 +4448,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -4099,7 +4652,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 11,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "sarasvati",
@@ -4217,7 +4777,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -4237,6 +4798,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -4419,7 +5011,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 17,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "high-pixie",
@@ -4537,7 +5136,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -4557,6 +5157,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -4738,7 +5369,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 22,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "ganga",
@@ -4856,7 +5494,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -4876,6 +5515,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -5064,7 +5734,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 29,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "parvati",
@@ -5177,7 +5854,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -5197,6 +5875,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -5368,7 +6077,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 37,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "senri",
@@ -5481,7 +6197,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -5501,6 +6218,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -5676,7 +6424,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 9,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "yaksini",
@@ -5794,7 +6549,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -5814,6 +6570,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -5997,7 +6784,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 18,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "titania",
@@ -6110,7 +6904,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -6130,6 +6925,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -6302,7 +7128,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 26,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "gorgon",
@@ -6415,7 +7248,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -6435,6 +7269,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -6607,7 +7472,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 34,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "oberon",
@@ -6725,7 +7597,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -6745,6 +7618,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -6922,7 +7826,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 12,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "king-frost",
@@ -7045,7 +7956,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -7065,6 +7977,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -7253,7 +8196,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 22,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "setanta",
@@ -7371,7 +8321,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -7391,6 +8342,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -7574,7 +8556,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 34,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "omoikane",
@@ -7697,7 +8686,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -7717,6 +8707,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -7907,7 +8928,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 7,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "anzu",
@@ -8025,7 +9053,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -8045,6 +9074,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -8226,7 +9286,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 15,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "shiisaa",
@@ -8344,7 +9411,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -8364,6 +9432,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -8525,10 +9624,23 @@ const personaIndexData = [
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "gameriv-p4g-persona-list"
     ],
     "sourceConflicts": [],
-    "disagreements": [],
+    "disagreements": [
+      {
+        "field": "shuffleTimeLocations",
+        "status": "source_disagreement",
+        "note": "Megami Tensei Wiki's P4G aggregate lists Steamy Bathhouse and Marukyu Striptease; GameFAQs and GameRiv list Marukyu Striptease only. Keep the additional Steamy Bathhouse claim as an unresolved location disagreement.",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "gameriv-p4g-persona-list"
+        ]
+      }
+    ],
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
@@ -8539,9 +9651,16 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 21,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "status": "source_disagreement",
+      "notes": "Megami Tensei Wiki's P4G aggregate lists Steamy Bathhouse and Marukyu Striptease; GameFAQs and GameRiv list Marukyu Striptease only. Keep the additional Steamy Bathhouse claim as an unresolved location disagreement."
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "unicorn",
@@ -8659,7 +9778,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -8679,6 +9799,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -8862,7 +10013,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 29,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "flauros",
@@ -8980,7 +10138,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -9000,6 +10159,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -9179,7 +10369,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 36,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "queen-mab",
@@ -9297,10 +10494,14 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "P4G sources disagree on whether this profile has a Shuffle Time acquisition route; no specific dungeon pool is confirmed."
       },
       "fusion": {
         "sourceIds": [
@@ -9313,10 +10514,45 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "Megami Tensei Wiki and GameFAQs dungeon tables omit a specific pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse."
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
         ],
         "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -9454,7 +10690,7 @@ const personaIndexData = [
     "minProtagonistLevel": 25,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "source_disagreement",
     "acquisitionMethods": [
       "normal_fusion"
     ],
@@ -9481,7 +10717,19 @@ const personaIndexData = [
       "gamefaqs-p4g-dungeons",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "sourceConflicts": [],
+    "sourceConflicts": [
+      {
+        "field": "shuffleTimeDungeons",
+        "status": "source_disagreement",
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "note": "Megami Tensei Wiki P4G location/profile references show fusion-only or no Shuffle Time pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse. GameFAQs dungeon tables do not identify a specific dungeon. No pool is added pending independent confirmation."
+      }
+    ],
     "disagreements": [],
     "lastChecked": "2026-11-29",
     "acquisition": {
@@ -9492,7 +10740,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 25,
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
   },
   {
     "id": "undine",
@@ -9605,10 +10860,14 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "P4G sources disagree on whether this profile has a Shuffle Time acquisition route; no specific dungeon pool is confirmed."
       },
       "fusion": {
         "sourceIds": [
@@ -9621,10 +10880,45 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "Megami Tensei Wiki and GameFAQs dungeon tables omit a specific pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse."
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
         ],
         "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -9754,7 +11048,7 @@ const personaIndexData = [
     "minProtagonistLevel": 33,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "source_disagreement",
     "acquisitionMethods": [
       "normal_fusion"
     ],
@@ -9781,7 +11075,19 @@ const personaIndexData = [
       "gamefaqs-p4g-dungeons",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "sourceConflicts": [],
+    "sourceConflicts": [
+      {
+        "field": "shuffleTimeDungeons",
+        "status": "source_disagreement",
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "note": "Megami Tensei Wiki P4G location/profile references show fusion-only or no Shuffle Time pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse. GameFAQs dungeon tables do not identify a specific dungeon. No pool is added pending independent confirmation."
+      }
+    ],
     "disagreements": [],
     "lastChecked": "2026-11-29",
     "acquisition": {
@@ -9792,7 +11098,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 33,
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
   },
   {
     "id": "slime",
@@ -9905,7 +11218,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -9925,6 +11239,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -10091,7 +11436,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 2,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "nata-taishi",
@@ -10209,7 +11561,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -10229,6 +11582,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -10408,7 +11792,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 6,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "eligor",
@@ -10526,7 +11917,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -10546,6 +11938,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -10719,7 +12142,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 12,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "ara-mitama",
@@ -10832,7 +12262,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -10852,6 +12283,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -11020,7 +12482,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 18,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "ares",
@@ -11133,7 +12602,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -11153,6 +12623,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -11319,7 +12820,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 25,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "angel",
@@ -11432,7 +12940,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -11452,6 +12961,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -11622,7 +13162,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 4,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "archangel",
@@ -11740,7 +13287,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -11760,6 +13308,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -11940,7 +13519,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 11,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "principality",
@@ -12058,7 +13644,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -12078,6 +13665,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -12256,7 +13874,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 19,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "power",
@@ -12379,7 +14004,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -12399,6 +14025,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -12588,7 +14245,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 27,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "virtue",
@@ -12706,7 +14370,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -12726,6 +14391,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -12906,7 +14602,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 33,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "dominion",
@@ -13024,7 +14727,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -13044,6 +14748,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -13222,7 +14957,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 38,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "forneus",
@@ -13335,7 +15077,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -13355,6 +15098,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -13531,7 +15305,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 6,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "ippon-datara",
@@ -13644,7 +15425,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -13664,6 +15446,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -13843,7 +15656,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 17,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "lamia",
@@ -13953,15 +15773,17 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "provisional_single_source",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The P4G Fusion Simulator independently corroborates the Ailment inheritance-type label. Exact eligible-category membership remains provisional because the simulator does not expose a category matrix and the main P4G chart omits the Ailment row."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -13981,6 +15803,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -14033,7 +15886,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; the eligible-category set is provisional from the dedicated ibunroku P4G chart. The independent P4G Fusion Simulator also labels this inheritance type Ailment, but does not publish the category matrix, so it does not resolve the remaining category uncertainty.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -14174,7 +16027,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 26,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "mothman",
@@ -14287,7 +16147,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -14307,6 +16168,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -14477,7 +16369,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 33,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "fortuna",
@@ -14590,10 +16489,14 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "P4G sources disagree on whether this profile has a Shuffle Time acquisition route; no specific dungeon pool is confirmed."
       },
       "fusion": {
         "sourceIds": [
@@ -14606,10 +16509,45 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "Megami Tensei Wiki and GameFAQs dungeon tables omit a specific pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse."
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
         ],
         "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -14736,7 +16674,7 @@ const personaIndexData = [
     "minProtagonistLevel": 35,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "source_disagreement",
     "acquisitionMethods": [
       "normal_fusion"
     ],
@@ -14763,7 +16701,19 @@ const personaIndexData = [
       "gamefaqs-p4g-dungeons",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "sourceConflicts": [],
+    "sourceConflicts": [
+      {
+        "field": "shuffleTimeDungeons",
+        "status": "source_disagreement",
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "note": "Megami Tensei Wiki P4G location/profile references show fusion-only or no Shuffle Time pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse. GameFAQs dungeon tables do not identify a specific dungeon. No pool is added pending independent confirmation."
+      }
+    ],
     "disagreements": [],
     "lastChecked": "2026-11-29",
     "acquisition": {
@@ -14774,7 +16724,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 35,
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
   },
   {
     "id": "sandman",
@@ -14887,7 +16844,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -14907,6 +16865,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -15077,7 +17066,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 5,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "valkyrie",
@@ -15190,7 +17186,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -15210,6 +17207,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -15386,7 +17414,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 8,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "titan",
@@ -15499,7 +17534,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -15519,6 +17555,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -15693,7 +17760,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 14,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "rakshasa",
@@ -15811,7 +17885,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -15831,6 +17906,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -16008,7 +18114,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 23,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "kusi-mitama",
@@ -16126,7 +18239,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -16146,6 +18260,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -16329,7 +18474,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 28,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "oni",
@@ -16447,7 +18599,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -16467,6 +18620,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -16646,7 +18830,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 30,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "berith",
@@ -16764,7 +18955,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -16784,6 +18976,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -16957,7 +19180,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 15,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "yomotsu-ikusa",
@@ -17062,15 +19292,17 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "provisional_single_source",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The P4G Fusion Simulator independently corroborates the Ailment inheritance-type label. Exact eligible-category membership remains provisional because the simulator does not expose a category matrix and the main P4G chart omits the Ailment row."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -17090,6 +19322,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -17145,7 +19408,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; the eligible-category set is provisional from the dedicated ibunroku P4G chart. The independent P4G Fusion Simulator also labels this inheritance type Ailment, but does not publish the category matrix, so it does not resolve the remaining category uncertainty.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -17278,7 +19541,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 22,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "makami",
@@ -17396,7 +19666,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -17416,6 +19687,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -17595,7 +19897,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 27,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "orthrus",
@@ -17708,7 +20017,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -17728,6 +20038,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -17908,7 +20249,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 39,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "ghoul",
@@ -18018,15 +20366,17 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "provisional_single_source",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The P4G Fusion Simulator independently corroborates the Ailment inheritance-type label. Exact eligible-category membership remains provisional because the simulator does not expose a category matrix and the main P4G chart omits the Ailment row."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -18046,6 +20396,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -18098,7 +20479,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; the eligible-category set is provisional from the dedicated ibunroku P4G chart. The independent P4G Fusion Simulator also labels this inheritance type Ailment, but does not publish the category matrix, so it does not resolve the remaining category uncertainty.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -18235,7 +20616,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 9,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "mokoi",
@@ -18345,15 +20733,17 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "source_disagreement",
         "lastChecked": "2026-11-29",
-        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
+        "note": "The P4G Fusion Simulator independently corroborates the Support inheritance-type label but does not expose category eligibility. It therefore does not resolve the conflict between the broader Megami Tensei Wiki P4G chart and the narrower ibunroku P4G chart."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -18373,6 +20763,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -18432,7 +20853,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "source_disagreement",
-    "inheritanceNote": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type.",
+    "inheritanceNote": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type. The independent P4G Fusion Simulator corroborates the Support type label but does not publish category eligibility, so the category disagreement remains unresolved.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -18570,7 +20991,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 14,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "matador",
@@ -18688,7 +21116,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -18708,6 +21137,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -18885,7 +21345,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 24,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "samael",
@@ -19003,7 +21470,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -19023,6 +21491,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -19205,7 +21704,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 36,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "apsaras",
@@ -19313,7 +21819,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -19333,6 +21840,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -19495,7 +22033,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 4,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "sylph",
@@ -19608,7 +22153,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -19628,6 +22174,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -19802,7 +22379,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 11,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "xiezhai",
@@ -19920,7 +22504,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -19940,6 +22525,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -20121,7 +22737,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 16,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "nigi-mitama",
@@ -20239,7 +22862,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -20259,6 +22883,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -20439,7 +23094,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 23,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "mithra",
@@ -20557,7 +23219,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -20577,6 +23240,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -20753,7 +23447,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 31,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "genbu",
@@ -20871,7 +23572,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -20891,6 +23593,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -21070,7 +23803,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 40,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "ukobach",
@@ -21183,7 +23923,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -21203,6 +23944,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -21373,7 +24145,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 3,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "lilim",
@@ -21486,7 +24265,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -21506,6 +24286,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -21681,7 +24492,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 10,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "vetala",
@@ -21791,15 +24609,17 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "provisional_single_source",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The P4G Fusion Simulator independently corroborates the Ailment inheritance-type label. Exact eligible-category membership remains provisional because the simulator does not expose a category matrix and the main P4G chart omits the Ailment row."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -21819,6 +24639,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -21871,7 +24722,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; the eligible-category set is provisional from the dedicated ibunroku P4G chart. The independent P4G Fusion Simulator also labels this inheritance type Ailment, but does not publish the category matrix, so it does not resolve the remaining category uncertainty.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -22008,7 +24859,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 19,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "incubus",
@@ -22113,15 +24971,17 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "provisional_single_source",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The P4G Fusion Simulator independently corroborates the Ailment inheritance-type label. Exact eligible-category membership remains provisional because the simulator does not expose a category matrix and the main P4G chart omits the Ailment row."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -22141,6 +25001,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -22193,7 +25084,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; the eligible-category set is provisional from the dedicated ibunroku P4G chart. The independent P4G Fusion Simulator also labels this inheritance type Ailment, but does not publish the category matrix, so it does not resolve the remaining category uncertainty.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -22327,7 +25218,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 28,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "pazuzu",
@@ -22445,7 +25343,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -22465,6 +25364,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -22647,7 +25577,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 37,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "taotie",
@@ -22765,10 +25702,14 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "P4G sources disagree on whether this profile has a Shuffle Time acquisition route; no specific dungeon pool is confirmed."
       },
       "fusion": {
         "sourceIds": [
@@ -22781,10 +25722,45 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "Megami Tensei Wiki and GameFAQs dungeon tables omit a specific pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse."
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
         ],
         "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -22922,7 +25898,7 @@ const personaIndexData = [
     "minProtagonistLevel": 35,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "source_disagreement",
     "acquisitionMethods": [
       "normal_fusion"
     ],
@@ -22949,7 +25925,19 @@ const personaIndexData = [
       "gamefaqs-p4g-dungeons",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "sourceConflicts": [],
+    "sourceConflicts": [
+      {
+        "field": "shuffleTimeDungeons",
+        "status": "source_disagreement",
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "note": "Megami Tensei Wiki P4G location/profile references show fusion-only or no Shuffle Time pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse. GameFAQs dungeon tables do not identify a specific dungeon. No pool is added pending independent confirmation."
+      }
+    ],
     "disagreements": [],
     "lastChecked": "2026-11-29",
     "acquisition": {
@@ -22960,7 +25948,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 35,
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
   },
   {
     "id": "kaiwan",
@@ -23070,15 +26065,17 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "source_disagreement",
         "lastChecked": "2026-11-29",
-        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
+        "note": "The P4G Fusion Simulator independently corroborates the Support inheritance-type label but does not expose category eligibility. It therefore does not resolve the conflict between the broader Megami Tensei Wiki P4G chart and the narrower ibunroku P4G chart."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -23098,6 +26095,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -23157,7 +26185,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "source_disagreement",
-    "inheritanceNote": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type.",
+    "inheritanceNote": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type. The independent P4G Fusion Simulator corroborates the Support type label but does not publish category eligibility, so the category disagreement remains unresolved.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -23295,7 +26323,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 24,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "neko-shogun",
@@ -23405,18 +26440,22 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "source_disagreement",
         "lastChecked": "2026-11-29",
-        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
+        "note": "The P4G Fusion Simulator independently corroborates the Support inheritance-type label but does not expose category eligibility. It therefore does not resolve the conflict between the broader Megami Tensei Wiki P4G chart and the narrower ibunroku P4G chart."
       },
       "acquisition": {
         "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "mtwildwood-p4g-persona-profiles",
           "gamefaqs-p4g-dungeons"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "not_applicable",
+        "lastChecked": "2026-11-29",
+        "note": "Fixed special fusion; no Shuffle Time pool listed in the P4G location references."
       },
       "fusion": {
         "sourceIds": [
@@ -23429,10 +26468,44 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "megatenwiki-p4g-persona-list",
+          "mtwildwood-p4g-persona-profiles",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "not_applicable",
+        "lastChecked": "2026-11-29",
+        "note": "Fixed special fusion; no Shuffle Time pool listed."
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
         ],
         "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "The advanced 4–6 fusion menu is listed for July 10; this specific recipe is listed for July 20. The two dates describe separate milestones."
       }
     },
     "specialIngredients": [
@@ -23505,7 +26578,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "source_disagreement",
-    "inheritanceNote": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type.",
+    "inheritanceNote": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type. The independent P4G Fusion Simulator corroborates the Support type label but does not publish category eligibility, so the category disagreement remains unresolved.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -23606,13 +26679,30 @@ const personaIndexData = [
     "minProtagonistLevel": 32,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "not_applicable_special_fusion",
     "acquisitionMethods": [
       "fixed_special_fusion"
     ],
     "socialLinkRequirement": null,
     "storyPrerequisites": [],
-    "unlockConditions": [],
+    "unlockConditions": [
+      {
+        "id": "cross-spread-unlocked",
+        "type": "special_fusion",
+        "spread": "Cross Spread",
+        "mandatory": true,
+        "menuUnlockDate": "2011-07-10",
+        "recipeAvailabilityDate": "2011-07-20",
+        "timingStatus": "separate_milestones",
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "note": "The advanced 4–6 Persona fusion menu opens July 10; this specific fixed special-fusion recipe is listed as available July 20. These are separate milestones, not a source disagreement. Check the Velvet Room in-game."
+      }
+    ],
     "storyGateNote": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table.",
     "spoilerTier": "future",
     "displayEligibility": "identity_confirmed_or_explicit_reveal; unconfirmed names remain masked",
@@ -23650,7 +26740,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 32,
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "special_spread_unlock_is_recorded_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "source_reviewed",
+    "unlockConditionsNote": "Requires Cross Spread. The advanced fusion menu and this specific recipe become available on separate dates; check the Velvet Room in-game.",
+    "shuffleTimeNote": "Not applicable: fixed special-fusion result. The consulted P4G Persona list and individual profile do not list a Shuffle Time pool."
   },
   {
     "id": "andras",
@@ -23768,7 +26865,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -23788,6 +26886,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -23979,7 +27108,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 20,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "nozuchi",
@@ -24089,15 +27225,17 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "provisional_single_source",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The P4G Fusion Simulator independently corroborates the Ailment inheritance-type label. Exact eligible-category membership remains provisional because the simulator does not expose a category matrix and the main P4G chart omits the Ailment row."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -24117,6 +27255,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -24169,7 +27338,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; the eligible-category set is provisional from the dedicated ibunroku P4G chart. The independent P4G Fusion Simulator also labels this inheritance type Ailment, but does not publish the category matrix, so it does not resolve the remaining category uncertainty.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -24310,7 +27479,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 27,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "yamata-no-orochi",
@@ -24423,7 +27599,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -24443,6 +27620,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -24629,7 +27837,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 34,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "cu-sith",
@@ -24747,7 +27962,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -24767,6 +27983,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -24950,7 +28197,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 10,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "phoenix",
@@ -25068,7 +28322,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -25088,6 +28343,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -25224,7 +28510,7 @@ const personaIndexData = [
       "Marukyu Striptease"
     ],
     "earliestShuffleDungeon": "Steamy Bathhouse",
-    "shuffleTimeStatus": "listed_in_gamefaqs_dungeon_pool",
+    "shuffleTimeStatus": "source_disagreement",
     "acquisitionMethods": [
       "normal_fusion",
       "shuffle_time"
@@ -25250,10 +28536,25 @@ const personaIndexData = [
       "megaten-fusion-tool-p4g-skill-data",
       "megatenwiki-p4g-inheritance",
       "gamefaqs-p4g-dungeons",
-      "arcanafuse-p4g-fusion-chart"
+      "arcanafuse-p4g-fusion-chart",
+      "megatenwiki-p4g-persona-list",
+      "persona-mtwildwood-p4g-persona-profiles",
+      "gameriv-p4g-persona-list"
     ],
     "sourceConflicts": [],
-    "disagreements": [],
+    "disagreements": [
+      {
+        "field": "shuffleTimeLocations",
+        "status": "source_disagreement",
+        "note": "GameFAQs P4G dungeon-pool tables list candidate pools in Steamy Bathhouse and Marukyu Striptease, while the Megami Tensei Wiki P4G aggregate classifies this profile as Fusion-only. The Persona Wiki profile provides profile and fusion information but no Shuffle Time location; GameRiv has no matching acquisition row. Retain both claims and do not treat the candidate pools as settled.",
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "persona-mtwildwood-p4g-persona-profiles",
+          "gameriv-p4g-persona-list"
+        ]
+      }
+    ],
     "lastChecked": "2026-11-29",
     "acquisition": {
       "methods": [
@@ -25265,9 +28566,16 @@ const personaIndexData = [
         "Marukyu Striptease"
       ],
       "fusionMinimumProtagonistLevel": 20,
-      "status": "listed_in_gamefaqs_dungeon_pool",
-      "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+      "status": "source_disagreement",
+      "notes": "GameFAQs P4G dungeon-pool tables list candidate pools in Steamy Bathhouse and Marukyu Striptease, while the Megami Tensei Wiki P4G aggregate classifies this profile as Fusion-only. The Persona Wiki profile provides profile and fusion information but no Shuffle Time location; GameRiv has no matching acquisition row. Retain both claims and do not treat the candidate pools as settled."
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "gdon",
@@ -25385,7 +28693,8 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -25405,6 +28714,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -25586,7 +28926,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 31,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "yatagarasu",
@@ -25696,15 +29043,17 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "source_disagreement",
         "lastChecked": "2026-11-29",
-        "note": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type."
+        "note": "The P4G Fusion Simulator independently corroborates the Support inheritance-type label but does not expose category eligibility. It therefore does not resolve the conflict between the broader Megami Tensei Wiki P4G chart and the narrower ibunroku P4G chart."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "gamefaqs-p4g-dungeons",
+          "megatenwiki-p4g-persona-list"
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
@@ -25724,6 +29073,37 @@ const personaIndexData = [
         ],
         "status": "source_reviewed",
         "lastChecked": "2026-11-29"
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
+        ],
+        "status": "source_reviewed",
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -25783,7 +29163,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "source_disagreement",
-    "inheritanceNote": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type.",
+    "inheritanceNote": "ibunroku's P4G chart lists a narrower Support inheritance set; the Megami Tensei Wiki P4G chart treats Support and Almighty as the same all-category type. The independent P4G Fusion Simulator corroborates the Support type label but does not publish category eligibility, so the category disagreement remains unresolved.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -25923,7 +29303,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 40,
       "status": "listed_in_gamefaqs_dungeon_pool",
       "notes": "No individual maximum-Social-Link fusion unlock is recorded for this base-level band in the consulted Golden unlock table."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "dungeon_access_is_story_dependent_and_tracked_separately",
+    "storyPrerequisitesNote": "Dungeon and ingredient access can depend on story progression; these route conditions are not a separate Persona-specific story prerequisite.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": null
   },
   {
     "id": "ame-no-uzume",
@@ -26041,10 +29428,14 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "P4G sources disagree on whether this profile has a Shuffle Time acquisition route; no specific dungeon pool is confirmed."
       },
       "fusion": {
         "sourceIds": [
@@ -26057,10 +29448,45 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "Megami Tensei Wiki and GameFAQs dungeon tables omit a specific pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse."
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
         ],
         "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -26199,7 +29625,7 @@ const personaIndexData = [
     "minProtagonistLevel": 18,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "source_disagreement",
     "acquisitionMethods": [
       "normal_fusion"
     ],
@@ -26226,7 +29652,19 @@ const personaIndexData = [
       "gamefaqs-p4g-dungeons",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "sourceConflicts": [],
+    "sourceConflicts": [
+      {
+        "field": "shuffleTimeDungeons",
+        "status": "source_disagreement",
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "note": "Megami Tensei Wiki P4G location/profile references show fusion-only or no Shuffle Time pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse. GameFAQs dungeon tables do not identify a specific dungeon. No pool is added pending independent confirmation."
+      }
+    ],
     "disagreements": [
       {
         "field": "canonicalName",
@@ -26243,7 +29681,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 18,
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
   },
   {
     "id": "narcissus",
@@ -26353,18 +29798,23 @@ const personaIndexData = [
       "inheritance": {
         "sourceIds": [
           "megatenwiki-p4g-inheritance",
-          "ibunroku-p4g-inheritance"
+          "ibunroku-p4g-inheritance",
+          "persona-fusion-simulator-p4g"
         ],
         "status": "provisional_single_source",
         "lastChecked": "2026-11-29",
-        "note": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart."
+        "note": "The P4G Fusion Simulator independently corroborates the Ailment inheritance-type label. Exact eligible-category membership remains provisional because the simulator does not expose a category matrix and the main P4G chart omits the Ailment row."
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "P4G sources disagree on whether this profile has a Shuffle Time acquisition route; no specific dungeon pool is confirmed."
       },
       "fusion": {
         "sourceIds": [
@@ -26377,10 +29827,45 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "Megami Tensei Wiki and GameFAQs dungeon tables omit a specific pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse."
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
         ],
         "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -26433,7 +29918,7 @@ const personaIndexData = [
       "Passive"
     ],
     "inheritanceStatus": "provisional_single_source",
-    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; this category set is provisional from the dedicated ibunroku P4G chart.",
+    "inheritanceNote": "The Megami Tensei Wiki P4G chart omits an Ailment inheritance row; the eligible-category set is provisional from the dedicated ibunroku P4G chart. The independent P4G Fusion Simulator also labels this inheritance type Ailment, but does not publish the category matrix, so it does not resolve the remaining category uncertainty.",
     "inheritanceAlternatives": [
       {
         "sourceId": "ibunroku-p4g-inheritance",
@@ -26522,7 +30007,7 @@ const personaIndexData = [
     "minProtagonistLevel": 24,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "source_disagreement",
     "acquisitionMethods": [
       "normal_fusion"
     ],
@@ -26549,7 +30034,19 @@ const personaIndexData = [
       "gamefaqs-p4g-dungeons",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "sourceConflicts": [],
+    "sourceConflicts": [
+      {
+        "field": "shuffleTimeDungeons",
+        "status": "source_disagreement",
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "note": "Megami Tensei Wiki P4G location/profile references show fusion-only or no Shuffle Time pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse. GameFAQs dungeon tables do not identify a specific dungeon. No pool is added pending independent confirmation."
+      }
+    ],
     "disagreements": [
       {
         "field": "inheritanceEligibleCategories",
@@ -26566,7 +30063,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 24,
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
   },
   {
     "id": "sati",
@@ -26679,10 +30183,14 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "P4G sources disagree on whether this profile has a Shuffle Time acquisition route; no specific dungeon pool is confirmed."
       },
       "fusion": {
         "sourceIds": [
@@ -26695,10 +30203,45 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "Megami Tensei Wiki and GameFAQs dungeon tables omit a specific pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse."
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
         ],
         "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -26829,7 +30372,7 @@ const personaIndexData = [
     "minProtagonistLevel": 31,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "source_disagreement",
     "acquisitionMethods": [
       "normal_fusion"
     ],
@@ -26856,7 +30399,19 @@ const personaIndexData = [
       "gamefaqs-p4g-dungeons",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "sourceConflicts": [],
+    "sourceConflicts": [
+      {
+        "field": "shuffleTimeDungeons",
+        "status": "source_disagreement",
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "note": "Megami Tensei Wiki P4G location/profile references show fusion-only or no Shuffle Time pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse. GameFAQs dungeon tables do not identify a specific dungeon. No pool is added pending independent confirmation."
+      }
+    ],
     "disagreements": [],
     "lastChecked": "2026-11-29",
     "acquisition": {
@@ -26867,7 +30422,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 31,
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
   },
   {
     "id": "raja-naga",
@@ -26985,10 +30547,14 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "P4G sources disagree on whether this profile has a Shuffle Time acquisition route; no specific dungeon pool is confirmed."
       },
       "fusion": {
         "sourceIds": [
@@ -27001,10 +30567,45 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "Megami Tensei Wiki and GameFAQs dungeon tables omit a specific pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse."
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
         ],
         "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -27138,7 +30739,7 @@ const personaIndexData = [
     "minProtagonistLevel": 37,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "source_disagreement",
     "acquisitionMethods": [
       "normal_fusion"
     ],
@@ -27165,7 +30766,19 @@ const personaIndexData = [
       "gamefaqs-p4g-dungeons",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "sourceConflicts": [],
+    "sourceConflicts": [
+      {
+        "field": "shuffleTimeDungeons",
+        "status": "source_disagreement",
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "note": "Megami Tensei Wiki P4G location/profile references show fusion-only or no Shuffle Time pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse. GameFAQs dungeon tables do not identify a specific dungeon. No pool is added pending independent confirmation."
+      }
+    ],
     "disagreements": [],
     "lastChecked": "2026-11-29",
     "acquisition": {
@@ -27176,7 +30789,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 37,
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
   },
   {
     "id": "gurr",
@@ -27294,10 +30914,14 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "P4G sources disagree on whether this profile has a Shuffle Time acquisition route; no specific dungeon pool is confirmed."
       },
       "fusion": {
         "sourceIds": [
@@ -27310,10 +30934,45 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "Megami Tensei Wiki and GameFAQs dungeon tables omit a specific pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse."
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
         ],
         "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -27443,7 +31102,7 @@ const personaIndexData = [
     "minProtagonistLevel": 20,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "source_disagreement",
     "acquisitionMethods": [
       "normal_fusion"
     ],
@@ -27470,7 +31129,19 @@ const personaIndexData = [
       "gamefaqs-p4g-dungeons",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "sourceConflicts": [],
+    "sourceConflicts": [
+      {
+        "field": "shuffleTimeDungeons",
+        "status": "source_disagreement",
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "note": "Megami Tensei Wiki P4G location/profile references show fusion-only or no Shuffle Time pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse. GameFAQs dungeon tables do not identify a specific dungeon. No pool is added pending independent confirmation."
+      }
+    ],
     "disagreements": [],
     "lastChecked": "2026-11-29",
     "acquisition": {
@@ -27481,7 +31152,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 20,
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
   },
   {
     "id": "take-minakata",
@@ -27594,10 +31272,14 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "P4G sources disagree on whether this profile has a Shuffle Time acquisition route; no specific dungeon pool is confirmed."
       },
       "fusion": {
         "sourceIds": [
@@ -27610,10 +31292,45 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "Megami Tensei Wiki and GameFAQs dungeon tables omit a specific pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse."
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
         ],
         "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -27740,7 +31457,7 @@ const personaIndexData = [
     "minProtagonistLevel": 27,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "source_disagreement",
     "acquisitionMethods": [
       "normal_fusion"
     ],
@@ -27767,7 +31484,19 @@ const personaIndexData = [
       "gamefaqs-p4g-dungeons",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "sourceConflicts": [],
+    "sourceConflicts": [
+      {
+        "field": "shuffleTimeDungeons",
+        "status": "source_disagreement",
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "note": "Megami Tensei Wiki P4G location/profile references show fusion-only or no Shuffle Time pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse. GameFAQs dungeon tables do not identify a specific dungeon. No pool is added pending independent confirmation."
+      }
+    ],
     "disagreements": [],
     "lastChecked": "2026-11-29",
     "acquisition": {
@@ -27778,7 +31507,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 27,
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
   },
   {
     "id": "pale-rider",
@@ -27891,10 +31627,14 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "P4G sources disagree on whether this profile has a Shuffle Time acquisition route; no specific dungeon pool is confirmed."
       },
       "fusion": {
         "sourceIds": [
@@ -27907,10 +31647,45 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "Megami Tensei Wiki and GameFAQs dungeon tables omit a specific pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse."
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
         ],
         "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -28040,7 +31815,7 @@ const personaIndexData = [
     "minProtagonistLevel": 34,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "source_disagreement",
     "acquisitionMethods": [
       "normal_fusion"
     ],
@@ -28067,7 +31842,19 @@ const personaIndexData = [
       "gamefaqs-p4g-dungeons",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "sourceConflicts": [],
+    "sourceConflicts": [
+      {
+        "field": "shuffleTimeDungeons",
+        "status": "source_disagreement",
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "note": "Megami Tensei Wiki P4G location/profile references show fusion-only or no Shuffle Time pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse. GameFAQs dungeon tables do not identify a specific dungeon. No pool is added pending independent confirmation."
+      }
+    ],
     "disagreements": [],
     "lastChecked": "2026-11-29",
     "acquisition": {
@@ -28078,7 +31865,14 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 34,
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
   },
   {
     "id": "loa",
@@ -28196,10 +31990,14 @@ const personaIndexData = [
       },
       "acquisition": {
         "sourceIds": [
-          "gamefaqs-p4g-dungeons"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
         ],
-        "status": "not_listed_in_consulted_dungeon_tables",
-        "lastChecked": "2026-11-29"
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "P4G sources disagree on whether this profile has a Shuffle Time acquisition route; no specific dungeon pool is confirmed."
       },
       "fusion": {
         "sourceIds": [
@@ -28212,10 +32010,45 @@ const personaIndexData = [
       },
       "availability": {
         "sourceIds": [
-          "megatenwiki-p4g-persona-list"
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "source_disagreement",
+        "lastChecked": "2026-11-29",
+        "note": "Megami Tensei Wiki and GameFAQs dungeon tables omit a specific pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse."
+      },
+      "socialLinkRequirement": {
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide"
+        ],
+        "status": "cross_checked",
+        "lastChecked": "2026-11-29",
+        "note": "No max-Social-Link-only result occurs in the base-level 1–40 profile set."
+      },
+      "storyPrerequisites": {
+        "sourceIds": [
+          "megatenwiki-p4g-persona-list",
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-dungeons"
         ],
         "status": "source_reviewed",
-        "lastChecked": "2026-11-29"
+        "lastChecked": "2026-11-29",
+        "note": "No individual story prerequisite was identified for the Persona result; dungeon access and story progress remain route conditions."
+      },
+      "unlockConditions": {
+        "sourceIds": [
+          "hxc-p4g-persona-guide",
+          "gamefaqs-p4g-special-fusion",
+          "rpgsite-p4g-special-fusion",
+          "mtwildwood-p4g-persona-profiles"
+        ],
+        "status": "none_identified",
+        "lastChecked": "2026-11-29",
+        "note": "No additional individual unlock condition identified for this acquisition method."
       }
     },
     "inheritanceMatrix": {
@@ -28352,7 +32185,7 @@ const personaIndexData = [
     "minProtagonistLevel": 40,
     "shuffleTimeDungeons": [],
     "earliestShuffleDungeon": null,
-    "shuffleTimeStatus": "not_listed_in_consulted_dungeon_tables",
+    "shuffleTimeStatus": "source_disagreement",
     "acquisitionMethods": [
       "normal_fusion"
     ],
@@ -28379,7 +32212,19 @@ const personaIndexData = [
       "gamefaqs-p4g-dungeons",
       "arcanafuse-p4g-fusion-chart"
     ],
-    "sourceConflicts": [],
+    "sourceConflicts": [
+      {
+        "field": "shuffleTimeDungeons",
+        "status": "source_disagreement",
+        "sourceIds": [
+          "mtwildwood-p4g-persona-index",
+          "megatenwiki-p4g-persona-list",
+          "gamefaqs-p4g-dungeons",
+          "hxc-p4g-persona-guide"
+        ],
+        "note": "Megami Tensei Wiki P4G location/profile references show fusion-only or no Shuffle Time pool; hXcHector's aggregate table lists Shuffle or Shuffle/Fuse. GameFAQs dungeon tables do not identify a specific dungeon. No pool is added pending independent confirmation."
+      }
+    ],
     "disagreements": [],
     "lastChecked": "2026-11-29",
     "acquisition": {
@@ -28390,6 +32235,13 @@ const personaIndexData = [
       "fusionMinimumProtagonistLevel": 40,
       "status": "not_listed_in_consulted_dungeon_tables",
       "notes": "Same-Arcana-only two-Persona results in the 1–40 band; initial ingredient access may be story/Arcana dependent. Triangle Spread is not included."
-    }
+    },
+    "socialLinkRequirementStatus": "no_persona_specific_social_link_gate_found_in_consulted_sources",
+    "socialLinkRequirementNote": "Cross-checked: no base-level 1–40 profile is a max-Social-Link fusion reward. The strongest Persona unlocked by maxing an Arcana sits above this level band.",
+    "storyPrerequisitesStatus": "ingredient_access_is_route_dependent_no_persona_specific_story_gate_found",
+    "storyPrerequisitesNote": "Same-Arcana-only normal fusion applies; ingredient access may depend on the available Arcana and story route. Triangle Spread is not included.",
+    "unlockConditionsStatus": "none_identified",
+    "unlockConditionsNote": "No additional individual unlock condition identified beyond the documented acquisition method and protagonist level gate.",
+    "shuffleTimeNote": "Source disagreement: the Megami Tensei Wiki P4G Persona list and individual profile fields indicate fusion-only or no Shuffle Time pool, while hXcHector's aggregate method table lists Shuffle or Shuffle/Fuse. The consulted GameFAQs dungeon tables do not identify a specific dungeon pool. Keep Shuffle Time unconfirmed; do not invent a dungeon."
   }
 ];

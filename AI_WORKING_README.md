@@ -1,5 +1,24 @@
 # AI Working README
 
+## Current verified handoff — 2026-11-30
+
+- Published main remains v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143. GitHub Pages is the only production host.
+- Development branch: audit/persona-acquisition-spoiler-guard-2026-11-29. Latest application/test checkpoint: c1193ce49e7b5e4d9163078b88f4b7b51af46d46. Subsequent commits in this session are documentation-only.
+- PR #33 is OPEN and UNMERGED, targeting main. Do not merge, close, reset, revert, force-push or deploy without explicit user authorization.
+- Candidate app version: v0.8.4. Service-worker cache: inaba-web-v084-social-answer-expansion-2. Candidate is NOT live.
+- Social Link answer finder is retained and extended as the foundation, with 20 total progression records including 11 later-rank dialogue additions across stages 2 and 3. It supports character, Arcana, rank, prompt and answer search; next-rank selection; club-specific Basketball and Music branches; base CP plus separate 1.51× matching-Arcana Persona note; stat-gated alternatives; and distinct story, quest, disputed and unindexed progression states. Current tracked links in the user's supplied save have next-rank reference coverage. Do not fabricate missing answers.
+- Daily Plan progression panels are implemented in app/social-plan.js and integrated beneath the existing date-first plan as three collapsed references: Social Link priorities/deadlines, social-stat milestones and protagonist level readiness.
+- Deadline classifications are distinct: Adachi/Jester Rank 6 by Nov 1 is a hard continuation cutoff; Marie/Aeon Dec 22 is a conservative target, not a universal hard cutoff; Nanako/Justice and Dojima/Hierophant have temporary story lockouts with Golden returns Jan 23 and Jan 24; Feb 5 is a broad final-availability window. The unsupported Oct 31 permanent-missable Justice reminder was removed.
+- Social-stat progress is calculated from saved state.stats ranks. Required gates, recommended targets, optional goals and the disputed Understanding 3 requirement remain distinct. Expression 4/5 are rank-gated; Knowledge 5 + Courage 5 by Oct 21 remains behind the seven-day future-detail boundary. No daily stat gains or guaranteed rank-up dates are inferred.
+- Level ranges are advisory: 12–15, 23–28, 35–40, around 45, 50–55, 60+, 75+, and around 80 (one guide lists the final boss around 90). The UI shows only the current explicitly confirmed encounter range and the next broad range, with no later boss/dungeon names. It never infers encounter access from date or level. Existing encounter flags are used for the first two; later generic confirmations are optional booleans under the existing state.done object, created only by explicit user action.
+- Preserve localStorage key inaba-log-v01, state.slots[date].Afternoon, state.slots[date].Evening, state.journal, stable IDs, existing JSON backup/restore, calendar browsing and preview behavior. No top-level save schema change, migration, personal-progress defaults or reset. Reference data is separate from personal progress.
+- User-supplied current-save context (May 28, Lv 30, Basketball and Music club selections, link ranks and stat ranks) is context only. Never add it to initial application state. The user's Lv 30 is already above the common Lv 23–28 second-boss recommendation; do not recommend unnecessary grinding.
+- Regression suite: **565/565 passed**, zero failures, in Actions run [46340223785](https://github.com/smudge3000/p0gger0n1/actions/runs/46340223785) on application/test checkpoint `c1193ce49e7b5e4d9163078b88f4b7b51af46d46`. Coverage includes all 11 later-rank dialogue additions across stages 2 and 3, answer coverage shape, branch isolation, stat gates, source confidence, tied-best rendering, deadline classifications, seven-day boundaries, encounter confirmations, save compatibility and JSON backup/restore. No existing test was weakened.
+- Six documentation/research files are synchronized: README.md, ROADMAP.md, SOURCES.md, PERSONA_RESEARCH_SPEC.md, AI_WORKING_README.md and SOCIAL_LINK_PROGRESSION_RESEARCH.md. The five research/overview docs received the source-verification follow-up after the tested code checkpoint; this AI handoff was refreshed last.
+- Older May 23, 2011 checkpoint references in historical sections below are superseded by the user's May 28, 2011 update; treat them as historical snapshots only.
+- Real browser/mobile visual QA has NOT been performed. The smoke suite uses a mocked DOM. Do not claim actual visual QA.
+- Do not begin December–January calendar expansion, fishing research or bug-catching research. Do not use Netlify. No merge or deployment is authorized.
+
 > **Mandatory session-start instructions for AI assistants and automated coding agents working on Inaba Log.**
 >
 > Read this file in full at the beginning of every repository editing session, before proposing or making changes. Then inspect the current repository state and the specific files relevant to the task. This document is a durable checklist, not a substitute for inspecting the code.
@@ -26,12 +45,21 @@
    - Relevant data modules, app code, service worker, and tests.
 4. Inspect the existing implementation and save/data structures. Do not assume prior descriptions fully describe current code.
 5. State the proposed scope and files to change before substantial edits. Do not silently expand scope.
-6. Work from a branch created from the latest `main`. Keep changes focused and reviewable.
+6. Continue on the existing feature branch unless there is a compelling, documented reason to create another branch. Keep changes focused and reviewable.
 7. Run appropriate tests and syntax checks. Inspect the full diff for regressions, accidental data changes, spoiler leakage, and unrelated formatting churn.
 8. Open or update a pull request targeting `main`, with a useful summary and test results.
 9. Leave PRs open for the user's review. Never merge on the user's behalf without explicit approval. PR #21 was merged by the repository owner on 2026-11-29. This is a completed historical action, not standing permission; never merge a future PR without explicit user approval.
 10. After an authorized merge, verify the merge commit and GitHub Pages workflow/deployment status. Only claim the live site was visually inspected if it was actually opened and checked in a real browser/device.
 11. MANDATORY: after every GitHub update, provide a fresh, copy-ready continuation prompt for the next chat. This applies after every branch/PR update and every completed or merged update. Never wait for the user to ask. Include branch, PR, commit/merge state, version/cache changes, changed files, tests, deployment state, limitations, and next steps.
+
+### Streaming-safe execution protocol
+
+- Work in small, independently verifiable stages. Avoid enormous tool outputs and unrelated multi-task operations.
+- Send concise user-visible checkpoints between major stages, stating only confirmed progress.
+- After interruption or a failed tool call, inspect the latest branch, commit, files and Actions state before resuming. Never repeat work without checking.
+- Record meaningful decisions and completed work in the relevant README/spec/source documents before closing a stage.
+- Commit completed stages to the existing feature branch. Verify the exact commit and its GitHub Actions result before proceeding.
+- Do not sacrifice source quality, provenance or spoiler safeguards for speed. Do not claim a tool call succeeded until its result is verified.
 
 Never claim a test, browser check, deployment, or merge succeeded unless the relevant result was actually observed. Clearly distinguish automated/mock tests from real browser/device verification.
 
@@ -41,13 +69,22 @@ Never claim a test, browser check, deployment, or merge succeeded unless the rel
 
 ### Character and encounter protection (strict default)
 
-- Do not openly mention, name, describe, identify, or discuss any character, person, group, or story-related entity unless the user has explicitly confirmed that they have already met or encountered them in their own playthrough.
+- Do not openly describe, identify, or discuss an unconfirmed character, person, group, or story-related entity. Names may be displayed only after explicit encounter confirmation or under the separate name-only exceptions below; name visibility never confirms an encounter or unlocks associated details.
 - Treat every unconfirmed character as a spoiler by default, even if a public guide lists them, they appear in a calendar, their appearance seems minor, or the information is commonly known.
 - Never assume the user has met someone based on the in-game date, level, dungeon progress, a guide's recommended route, or expected game progression.
 - If an entry includes an unconfirmed character or story-related detail, do not display it. Omit it or keep it behind a genuinely safe, explicit gate.
 - Do not reveal a character's name in a spoiler warning, tooltip, notification, search result, autocomplete suggestion, calendar preview, recommendation, citation summary, or example. Use neutral wording such as **"Hidden content"** or **"Unconfirmed encounter."**
 - Do not ask whether the user has met someone by naming them. Ask only when the confirmation is necessary for a feature the user requested, and phrase the question without exposing the identity.
 - The user should never have to read detailed research notes or skip a message to avoid discovering whether it contains spoilers.
+
+### Explicit name-only exceptions (user-confirmed knowledge, 2026-11-29)
+
+The user explicitly recognizes these ten Social Link character names: **Yosuke, Chie, Yukiko, Nanako, Dojima, Marie, Adachi, Margaret, Kanji and Eri**.
+
+- These names may appear in the Social Links directory as name-only navigation entries. Until the user separately confirms meeting a character, do not show that person's schedule, availability dates, location, rank choices, invitation, prerequisites, quest details, story notes or other associated information.
+- All 205 Persona names in the existing fusion ingredient index may appear in the Persona Index and be searchable. Show only name, base level and Arcana for lookup. The 90 full base-level 1–40 profiles still require encounter confirmation or roster presence before showing stats, skills, affinities, acquisition details, recommendations or provenance. The other 115 remain explicitly labelled summary-only; do not imply they have full profiles.
+- Keep name visibility separate from `identityIsConfirmed()`, Social Link rank state, roster state and Seen flags. Never write these name-only exceptions into `state.reveal.confirmedIdentities`.
+- Do not use the name-only exceptions to reveal datebook candidates, future activities, source IDs, link destinations or descriptive text. The seven-day future-detail boundary and every encounter/content gate remain unchanged.
 
 ### Story and progression protection
 
@@ -61,7 +98,7 @@ Never claim a test, browser check, deployment, or merge succeeded unless the rel
 - Do not weaken spoiler controls to improve database completeness or convenience.
 - When in doubt, leave it out. The user's confirmed playthrough knowledge is the authority.
 
-### Implemented project-wide display safeguards (v0.7.2)
+### Historical baseline: name masking (v0.7.2, still in published v0.7.9)
 
 - `spoilerIdentityCatalog()` gathers identities from the Social Link directory, daybook activity records, Persona datasets, fusion references, enemy datasets, and named encounter/location records.
 - `identityIsConfirmed()` permits an identity only when it is manually listed in `state.reveal.confirmedIdentities`, the user has recorded a Social Link rank above zero for its Arcana, the Persona is present in the user's roster, or the matching encounter is marked Seen. These are explicit player-entered records; never infer them from the calendar date or player level.
@@ -73,12 +110,32 @@ Never claim a test, browser check, deployment, or merge succeeded unless the rel
 - This is a normal-use UI safeguard, not encryption. The project is static and public; the raw repository files and client-side data can still be inspected deliberately. Do not claim otherwise.
 - Regression tests cover all primary application sections, including dashboard/Plan, Social Links, Calendar (including explicit future reveal), global search, Answers, Attributes, Quests, Books & jobs, Locations, Skills, Inventory, Tier lists, Coverage, My journey, every Persona subview, Combat, Bosses, Sources, Missables, My Save, the legacy lite page, and public documentation/test fixtures. Test visible text, accessible labels, and active link destinations; internal `data-*` attributes may retain stable lookup keys for backward-compatible state handling.
 
+### v0.8.0 candidate extension: screen-level encounter confirmation (not live yet)
+
+The current feature branch extends the older name-only guard. A global text mask is not enough when the surrounding description, schedule, location, recommendation or metadata still exposes the same unconfirmed identity.
+
+The candidate filters associated character-specific content before rendering:
+- The ten user-known Social Link names appear as name-only directory rows; other unconfirmed entries stay hidden. Schedules, rank choices, locations and associated details still require encounter confirmation; the calendar date never reveals a directory row.
+- Plan and selected-date daybook candidates, interactions, Arcana labels and associated notes are filtered.
+- Timeline notes, deadline reminders, strategist briefings and quest recommendations omit unconfirmed identity references.
+- Unaccepted quest details are hidden; accepted details that still reference an unconfirmed encounter remain hidden.
+- All 205 Persona names are searchable in the Persona Index; 90 full profiles unlock detailed fields only after explicit Persona confirmation/roster presence, while 115 remain summary-only. Level recommendations, Skill Coach and Persona tier lists still require confirmation.
+- Global search excludes unconfirmed Persona, encounter, quest and answer details.
+- Combat hides level, HP, weakness and tactical notes until the encounter is explicitly marked Seen; encounter-specific readiness requires an explicit reached-encounter flag.
+- Today statistics and rescue/boss-specific reminders do not infer story progress from date or level.
+- Location and quick-reference surfaces avoid unconfirmed character references.
+- The seven-day future-detail boundary remains independent; an explicit future reveal does not bypass identity confirmation.
+- Persona provenance source IDs and inheritance research notes must pass through identity masking too; a confirmed Persona profile can still reference a different unconfirmed character or story entity.
+- No new save key, top-level save field, migration or personal-progress mutation is introduced. Public source files remain inspectable and are not encrypted.
+
+The published v0.7.9 site still has the older identity-name guard until this candidate is explicitly authorized, merged and deployment-verified. Do not describe the stronger screen-level protection as live before then.
+
 
 ## 4. Current authorized work and playthrough context
 
 ### User's latest confirmed playthrough checkpoint and working preferences (2026-11-29)
 
-- **Current in-game date: May 23, 2011.** This is the user's latest explicitly confirmed playthrough date. Treat it as a checkpoint, not proof that any particular character, event, dungeon, rank, or prerequisite has been encountered or completed.
+- **Current in-game date: May 28, 2011.** This is the user's latest explicitly confirmed playthrough date. Treat it as a checkpoint, not proof that any particular character, event, dungeon, rank, or prerequisite has been encountered or completed.
 - Do not infer progress beyond what the user explicitly confirms. The calendar date alone never confirms an identity or story event.
 - The user has personally confirmed that the live site works and that their testing so far has been on mobile. Do not keep asking them to prove that the site works or request screenshots as a prerequisite to continuing research.
 - Desktop-browser and offline checks have not been reported as completed. These are useful technical QA items, but they are not blockers for source research or game-accuracy work and must not be presented as tasks the user needs to perform.
@@ -88,7 +145,7 @@ Never claim a test, browser check, deployment, or merge succeeded unless the rel
 - Continue to distinguish source-supported findings, automated test coverage, user-reported site behavior, and actual in-game observations. Never relabel one as another.
 - June/July acceptance was granted on 2026-11-29 with documented source limitations. Do not ask the user to inspect calendars or verify future dates when doing so could spoil their playthrough. In-game observations may be incorporated only when the user naturally reaches the relevant date and can report them without being exposed to future details.
 
-- The detailed day/night daybook covers May 23–November 30, 2011: 192 records. October/November are source-reviewed, not in-game-confirmed. The next pair is December + January, only after the user explicitly authorizes it.
+- The detailed day/night daybook covers May 23–November 30, 2011: 192 records. October/November are source-reviewed, not in-game-confirmed. December + January is a future calendar pair requiring separate explicit authorization; it is not the next project task.
 
 - The user has authorized planning and indexing both daytime and nighttime activities, important interactions, and relevant conditions for this range.
 - Keep the distinction between general game availability and eligibility in the user's personal save.
@@ -208,7 +265,7 @@ A mocked-DOM or simulated test is not a real browser/device test. A successful P
 - The user is not expected to know coding, Git, repository structure, or test tooling. Handle technical work autonomously and explain outcomes in plain language; do not delegate routine code/repository checks to the user.
 - The user's priority is game accuracy. Do not make visual QA, desktop testing, or offline testing a prerequisite for continuing source research unless the specific task actually depends on it.
 - The user reports that the live site works and has personally tested it on mobile. Do not ask for screenshots or repeat requests for the user to confirm basic site functionality. Desktop and offline testing remain unreported, not user-assigned tasks.
-- The latest confirmed in-game date is May 23, 2011. Ask for gameplay observations only when the user has reached a relevant date or event and an in-game check is genuinely necessary.
+- The latest confirmed in-game date is May 28, 2011. Ask for gameplay observations only when the user has reached a relevant date or event and an in-game check is genuinely necessary.
 
 - Be friendly, direct, and manageable in scope.
 - Do not address the user by name.
@@ -275,17 +332,15 @@ Other entry points:
 The following describes known indexed coverage, not a claim that every record has been independently verified. Recount from source files/tests before changing data or publishing new coverage claims.
 
 ### Daily-life and calendar data
+
 - Calendar navigation supports the regular route from **April 11, 2011 through March 20, 2012**, with non-regular playable-date gaps and restrictions handled separately.
-- The general calendar is assembled from the legacy `cal` and `dailyWeather` data in `data/daily-life.js`, July-specific data and Social Link/dungeon expansions in `data/expansion.js`, and later-month compressed schedule/weather data in `data/late-calendar.js`.
+- The detailed day/night daybook spans **May 23–November 30, 2011 (192 indexed dates)**. October/November are source-reviewed, not in-game-confirmed. December–January is a future pair requiring separate authorization and is not the next project task.
+- The general calendar is assembled from legacy daily-life data, July-specific data and Social Link/dungeon expansions, and later-month schedule/weather data. The May daybook remains a separate dataset.
+- The May daybook covers May 23–31 (nine dates); June has 30 records; July has 31; August has 31; September has 30; October has 31; November has 30.
+- Date-specific daytime/nighttime candidates, optional hangouts, study activities and invitation triggers are source-supported route candidates, not guaranteed appearances. The source lists remain distinct and conditional.
+- All 205 Persona names are searchable in the v0.8.0 Persona Index; 90 have full profiles and 115 remain summary-only. The ten user-known Social Link names may appear as name-only directory entries. Associated schedule candidates, Arcana-linked activity notes, character descriptions and all other unconfirmed identities remain behind explicit encounter/content gates. The seven-day future-detail boundary is separate.
 - Weather granularity differs by dataset and may distinguish morning, afternoon, and evening. Unknown weather must remain explicitly unknown.
-- The detailed May daybook is a separate dataset in `data/may-calendar.js`, not a replacement for the general calendar.
-- The May daybook covers **May 23–31, 2011 (nine dates)** with day/night availability, weather, daytime and nighttime candidates, optional evening hangouts, one-off interactions, priorities, prerequisites, source IDs, and verification metadata.
-- The June daybook covers **June 1–30, 2011 (30 dates)** with three-slot weather, date-specific day/night free-time restrictions, daily event notes, source confidence, and date-specific daytime/nighttime Arcana candidate arrays transcribed from the Neoseeker daily walkthrough.
-- The July daybook covers **July 1–31, 2011 (31 dates)** with three-slot weather, exam and fixed-event flags, conditional dungeon-clear evenings, daily event notes, source confidence, and date-specific daytime/nighttime Arcana candidate arrays transcribed from the Neoseeker daily walkthrough.
-- May schedule candidates are source-supported, not guaranteed NPC appearances. Weather and fixed daily events are marked cross-checked; exact Social Link schedule appearances remain unverified in-game. Keep these confidence levels separate.
-- The May daybook has a dedicated "Optional evening hangouts" section. Do not fold those into regular Social Link availability.
-- The May date-specific schedule reconciliation is complete at the source-review level, not at the in-game-verification level. Some guides disagree, and rank, job, weather, school, and dungeon state can affect availability.
-- The current detailed daybook ends **September 30, 2011**. Continue later pairs as October + November, December + January, then February + March, subject to explicit user authorization for each pair. Every pair requires a cumulative audit from May 23 through the end of the newly completed pair.
+- The May datebook source review is complete to its documented scope, not in-game confirmation. June/July were accepted with source limitations; August/September and October/November were source-reviewed, not in-game-confirmed.
 
 ### Other daily-life reference data
 Known counts from the roadmap and existing data work:
@@ -310,12 +365,30 @@ Counts are inventory indicators only. They do not establish correctness, complet
 - Do not add later dungeon or story details to user-facing explanations unless explicitly authorized and safe under the character rule.
 
 ### Persona / Velvet Room
-- `data/persona-index.js` is a normalized first searchable slice of **20 Persona 4 Golden records**, covering base levels 22–30. It includes stable IDs, names, Arcana, five base stats, selected affinity fields, acquisition/location notes, source IDs, and spoiler tiers.
-- The index is not the canonical 205-Persona compendium. Required lower-level ingredients, full natural skill progression, complete inheritance data, complete normal fusion recipes, and fixed special fusion coverage remain incomplete.
-- The current Persona UI includes Roster, Builds, Fusion, Levels, and the searchable Index/profile experience. Existing curated Persona recommendations, recipe starters, skill coaching, ownership/favorite tracking, player-level gates, ingredient matching, and inheritance checks must be preserved.
-- Do not assume the user's complete inventory or compendium. Known remembered Personas are not a complete roster.
-- Read `PERSONA_RESEARCH_SPEC.md` before all Persona/fusion work.
-- **Documentation discrepancy to resolve:** section 11 of `PERSONA_RESEARCH_SPEC.md` still describes an earlier nine-record Persona starter set, while the current roadmap and `data/persona-index.js` describe 20 records. The current code contains 20. Update the spec's baseline wording when Persona research is next touched, after inspecting the live implementation. Do not silently treat this discrepancy as evidence of additional coverage.
+
+- data/persona-index.js contains 90 full Persona 4 Golden profiles with base levels 1–40 inclusive. Each profile includes canonical identity, Arcana, base level, five stats, seven affinities, natural skill progression, inheritance metadata, acquisition methods, protagonist fusion-level gate, explicit Shuffle Time status, Social Link requirement status, story-prerequisite status, unlock-condition status, spoiler metadata, editorial guidance and field-level provenance.
+- data/persona-skills.js contains 183 natural skill definitions and 598 natural progression entries. It does not contain a skill-card catalogue or per-card acquisition locations.
+- data/persona-fusion.js contains 6,160 normal two-Persona recipes across 88 normal-fusion-eligible results, two fixed special recipes, and a 205-entry ingredient index. Out-of-range ingredient records remain summary-only. Triangle Spread is deferred.
+- Acquisition audit in the v0.8.0 candidate: 75 profiles have at least one source-listed Shuffle Time candidate pool; 14 have unresolved route-existence disagreements (13 without a candidate pool assigned and one with candidate locations opposed by a Fusion-only aggregate); two profiles are not applicable. Two additional source-listed profiles have location-only disagreements. Preserve all source conflicts; do not invent missing locations.
+### Reconciliation of open acquisition research PRs #31 and #32
+
+The current v0.8.0 candidate is the conservative reconciliation; do not copy either research PR's classifications wholesale.
+
+- The 90-profile fusion matrix is consistent across PRs #31, #32 and #33: `normalFusionMode` and `acquisitionMethods` do not differ. The debate is about Shuffle Time route evidence, not whether a Persona can be normally fused.
+- PR #31 labels 75 profiles as listed in GameFAQs dungeon pools and treats the 14 no-pool records as fusion-only, plus the starting Persona. PR #32 changes the 75 into 74 cross-checked plus one disputed pool and classifies the 15 no-pool records as 12 normal-fusion-only, two fixed-special-fusion-only and one starting Persona.
+- PR #33 keeps 74 candidate pools as source-listed in GameFAQs and one as disputed (Phoenix), yielding 75 profiles with at least one source-listed candidate pool. It does not convert the 13 remaining no-pool profiles into confirmed fusion-only routes because the Megami Tensei Wiki P4G aggregate/profile references say fusion-only or no Shuffle Time pool, while hXcHector's aggregate table says Shuffle or Shuffle/Fuse; GameFAQs does not identify an exact dungeon for those records. The 13 are Black Frost, Queen Mab, Undine, Fortuna, Taotie, Ame-no-Uzume, Narcissus, Sati, Raja Naga, Gurr, Take-Minakata, Pale Rider and Loa. Phoenix is the fourteenth route-existence disagreement: GameFAQs lists two candidate dungeon pools, while the Megami Tensei Wiki aggregate says Fusion-only. Keep both claims visible in the research record without surfacing the dungeon names in spoiler-sensitive public documentation.
+- The two not-applicable records are Izanagi (starting Persona) and Neko Shogun (fixed special fusion). Do not confuse Shuffle Time availability with normal-fusion eligibility.
+- Two additional location-only disagreements remain for Legion and Shiisaa: one source adds an earlier-dungeon candidate to the later-dungeon location listed by two other sources. These are not additional route-existence disagreements; exact dungeon names remain out of this spoiler-sensitive summary.
+- PR #31 marked nine Ailment inheritance records as unresolved and treated four Support records as reconciled using Privespa/atwiki. PR #32 and #33 instead retain nine Ailment category sets as provisional from the dedicated ibunroku chart and four Support category sets as disputed. Keep the v0.8.0 treatment: the independent P4G Fusion Simulator corroborates inheritance-type labels but does not publish the eligible-category matrix, so it cannot resolve the remaining matrix disagreements. The nine provisional Ailment profiles are Yomotsu-Shikome, Legion, Lamia, Yomotsu-Ikusa, Ghoul, Vetala, Incubus, Nozuchi and Narcissus. The four disputed Support profiles are Mokoi, Kaiwan, Neko Shogun and Yatagarasu.
+- PR #33 adds scoped prerequisite status fields for all 90 profiles. "No Persona-specific Social Link gate found" means none was identified in the consulted sources for this indexed level band; it is not a universal claim about every route. Story/route access, fusion-menu access and specific special-recipe availability remain separate milestones.
+- Keep the July 10 general advanced-fusion menu milestone separate from July 20 Cross/Star recipe availability. Do not collapse them into one disputed date.
+
+- Prerequisites: all 90 have no Persona-specific Social Link gate identified in consulted sources for this level band; story/route statuses distinguish 75 dungeon-access-dependent, 12 ingredient-access route-dependent, two special-spread unlocks and one starting Persona. All 90 record a minimum protagonist fusion level equal to base level; 88 have no additional Persona-specific unlock identified, while two special-fusion results record separate spread-menu and recipe-availability milestones.
+- No max-Social-Link-only result occurs in the base-level 1–40 set. socialLinkRequirementStatus is no_persona_specific_social_link_gate_found_in_consulted_sources for all 90; this is scoped to the consulted sources and level band, not a universal claim. No individual story prerequisite was identified for normal fusion results. The two fixed special recipes require their Cross/Star Spread options; the general advanced-fusion menu is listed for July 10 and the specific recipes for July 20. These are separate milestones, not contradictory dates.
+- Inheritance status: 77 profiles cross-checked, nine provisional Ailment eligible-category sets, and four disputed Support eligible-category sets. The secondary P4G fusion dataset corroborates type labels only, not eligible-category matrices.
+- One skill-name terminology disagreement (Panic Boost / Confuse Boost) and one normal-fusion recipe-count disagreement (241 versus 240) remain explicit. The formula-derived 241 matrix is retained with the disagreement visible.
+- Skill-card locations and recipe-specific inherited-skill chains remain unindexed. The current natural skill data and ingredient-pair matrix do not represent those features as complete.
+- Read PERSONA_RESEARCH_SPEC.md before all Persona/fusion work. Do not assume the user's complete inventory or compendium. Keep general reference data separate from the user's personal roster and save.
 
 ## 17. Existing planner, save, and privacy behavior
 
@@ -331,29 +404,18 @@ Counts are inventory indicators only. They do not establish correctness, complet
 
 ## 18. Current release baseline and last completed work
 
-Verified repository baseline after PR #21 and PR #22:
-- Default branch and production branch: `main`.
-- PR #22 squash merge commit: `de8f753408c65ac8b6adc24f382502c2e658c5ae`. Post-merge documentation synchronization was committed in `1750f95dc613da82607840cf01d56b05fff50cca` (AI handoff) and `de75a441a1bb77624e83f9df8eaf0bd41f617582` (roadmap). Always query the live `main` ref before further edits.
-- App release label: **v0.7.3**.
-- App service-worker cache key: `inaba-web-v073-july-study-invitation-qa-1`.
-- PR #21, **Add June/July day-night indexes and project-wide spoiler protection**, was squash-merged on 2026-11-29 as `49c92b13fd80a870c1b799816ec5ad5ff40e943a`.
-- PR #22, **Complete June/July source QA and activity reconciliation**, was squash-merged on 2026-11-29 as `de8f753408c65ac8b6adc24f382502c2e658c5ae`. PR head: `b32c69e287ecb7c38d4a0f86f48dde3d811e2431`; 24 commits, 8 files, +229 / -54.
-- PR #22 changed README.md, AI_WORKING_README.md, ROADMAP.md, SOURCES.md, tests/smoke.cjs, data/july-calendar.js, index.html, and sw.js.
-- PR #22 native Node v22.23.5 smoke suite: **276/276 passed** on PR head in run **46231138497**, job **141246968283**. Main-branch post-merge smoke suite: **276/276 passed** in run **46231518468**, job **141248159896**.
-- GitHub Pages deployment for the merge commit **succeeded** in run **46231518478**: build job **141248162948**, report-build-status job **141248196673**, and deploy job **141248196798** all completed successfully.
-- No Netlify preview was opened or used. GitHub Pages is the only production host; the pre-existing Netlify GitHub App may continue posting automated statuses.
-- Source review is substantially reconciled, but not in-game confirmation. July 12 evening weather, July 15 invitation eligibility, remaining save-dependent prerequisites, and real-device/offline checks remain outstanding.
-- The live site has not been visually inspected in a real browser/device in this session.
-
-- PR #18 merge commit: `1dac3a57330dff723a6c5bfca020f5dcdfb6e22c`.
-- PR #18 changed `data/may-calendar.js`, `index.html`, `sw.js`, `SOURCES.md`, `ROADMAP.md`, and `tests/smoke.cjs`.
-- PR #18 added a separate optional evening hangout section, reconciled duplicated/weakly supported time-slot placements, clarified rank-dependent timing, preserved a source disagreement as a review candidate, and documented that remaining in-game spot checks are outstanding.
-- PR #18 test evidence: 179/179 checks passed in a mocked JavaScript harness. This was **not** native Node execution and **not** a real browser/device test.
-- JavaScript syntax checks passed for the changed May data, inline app script, and service worker.
-- GitHub Pages workflow for the app update completed successfully (run ID `46220566275`), but that does not prove a human visually inspected the rendered site.
-- The live site was not independently visually inspected in that session. The user should verify the current page on an actual phone/browser when practical.
-
-This working README was added in **PR #19**, merged to `main` with commit `9d063b20a890bc4cc50448f8a0f73cb88c981f97`. That was documentation-only and did not change the app version or cache key.
+Verified published baseline on 2026-11-29:
+- Default and production branch: main.
+- Published app version: v0.7.9.
+- Main commit: 3739880e9645c2cbcaec81e757d013f4bbcf3143.
+- PR #28, Daily-life Quick Reference plus Persona 1–40 foundation, was squash-merged as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad.
+- Published service-worker cache key: inaba-web-v079-persona-1-40-complete-1.
+- Main smoke run 46297433734 passed 386/386. GitHub Pages deployment run 46297433487 completed successfully.
+- GitHub Pages is the only production host. Do not use Netlify or Netlify previews.
+- The live v0.7.9 has the older identity-name guard. The stricter screen-level spoiler filtering described above is part of the v0.8.0 candidate, not the live site.
+- The user's latest explicitly confirmed in-game checkpoint is May 28, 2011.
+- No real-browser visual inspection, independent desktop QA or offline visual QA is claimed. The smoke suite uses a mocked DOM.
+- No save key, schema, stable ID, JSON backup format, personal roster, inventory or calendar progress was changed by PR #28.
 
 ## 19. Current research sources and source-document rules
 
@@ -367,19 +429,27 @@ This working README was added in **PR #19**, merged to `main` with commit `9d063
 - Never copy guide prose or artwork. Summarize facts independently and check licensing before importing third-party data.
 - External sources may contain major spoilers or unconfirmed characters. Research privately and only surface safe, verified information.
 
-## 20. Current priorities and known unfinished work (post-merge v0.7.3)
+## 20. Current priorities and known unfinished work (2026-11-29)
 
-PR #22 is now merged. The next work is remaining June/July in-game and device verification, not an immediate new month expansion.
+The authoritative next sequence is also recorded at the top of ROADMAP.md.
 
-1. **June/July date-specific availability QA:** finish checking rank, matching-Persona, job, weather, fixed-event, invitation, unlock, and dungeon-clear prerequisites. Keep daily walkthrough candidates conditional, not guaranteed.
-2. **Optional activity QA:** verify the non-exhaustive June/July evening hangouts, phone invitations, day-off interactions, and room-entry triggers. Keep the July 2 weekday discrepancy and July 12 evening-weather disagreement visible.
-3. **In-game confirmation:** confirm June/July dates and conditions in-game where possible. Source cross-checking is not in-game verification; do not label the pair fully confirmed until the user accepts the result.
-4. **User-side and offline QA:** inspect on a real iPhone and desktop browser; test mobile layout, selected-date navigation, the seven-day spoiler boundary, Plan/Social Links, offline behavior, service-worker refresh, save persistence, and JSON backup/restore.
-5. **Next calendar pair:** August + September is next, but it is blocked until June/July are source-reviewed, checked in-game where possible, and accepted by the user as accurate. Then proceed in pairs: October + November, December + January, February + March. Verify and accept each pair before starting the next.
-6. **Persona database research:** continue the 90-record base-level 1–40 first pass. Complete skill definitions/mechanics, inheritance categories and restrictions, acquisition/story/level/Social Link gates, independent field checks, and every valid normal/special recipe producing an in-range result. Do not start Triangle Spread.
-7. **Other reference gaps:** use ROADMAP.md and app/coverage.js as the current checklist for weather, answers, Social Link exceptions, drops, equipment, materials, and other daily-life systems.
+1. Finish the focused Persona acquisition/prerequisite audit and project-wide screen-level spoiler gates on the v0.8.0 candidate branch. Do not call it accepted or live until CI passes, the user authorizes the merge, and GitHub Pages deployment is verified.
+2. After that work is accepted and merged, begin the fishing and bug-catching tracker.
+3. Gardening and harvest planner.
+4. Shopping and item guide.
+5. Search improvements and connected trackers.
+6. Remaining Persona levels toward the all-205 compendium.
+7. Optional activities and collections.
+8. December–January calendar expansion remains a separate authorization gate and is not the next project task.
 
-Do not silently reorder or expand this queue. The paired calendar sequence is planned, but the August/September work must not start before the June/July confirmation gate. Ask before beginning a materially different workstream.
+Unfinished Persona work:
+- 14 route-existence disagreements remain unresolved: 13 profiles have no candidate pool assigned and Phoenix has disputed candidate pools. Two additional location-only disagreements affect Legion and Shiisaa. Do not invent dungeon pools or flatten source claims.
+- Nine Ailment eligible-category sets remain provisional; four Support category sets remain disputed.
+- One skill-name terminology disagreement and one 241-versus-240 recipe-count disagreement remain documented.
+- Skill-card locations and recipe-specific inherited-skill chains are not integrated.
+- Triangle Spread and the remaining 115 full Persona profiles remain deferred.
+
+Do not silently reorder this queue or use the live v0.7.9 site as evidence that the v0.8.0 screen-level spoiler fix is already deployed.
 
 ## 21. Documentation is part of every site update
 
@@ -598,7 +668,7 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 
 
 
-## 31. PR #23 merge and current handoff state (2026-11-29)
+## 31. Historical PR #23 merge snapshot (2026-11-29; superseded by section 34)
 
 - PR #23, **Record May 23 playthrough checkpoint and accuracy-first workflow**, was explicitly authorized by the user and squash-merged into `main`.
 - PR: https://github.com/smudge3000/p0gger0n1/pull/23
@@ -615,7 +685,7 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 
 
 
-## 32. June/July prerequisite and route-condition research follow-up (2026-11-29)
+## 32. Historical June/July prerequisite and route-condition research follow-up (2026-11-29)
 
 ### New source findings
 
@@ -658,7 +728,7 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 - The current Social Links directory stores static unlock requirements and weekly estimates. Its status helper checks some rank/stat gates, weekday patterns, rain, and fixed dates, but does not track completed job shifts, selected club route, multi-contact unlock flags, or all dungeon-clear prerequisites. The current save has no structured job/club progress fields. Do not label a weekly estimate as guaranteed availability.
 - Do not add job/route state or new save fields as part of this source-only follow-up. If later approved, use optional nested progress and preserve legacy saves, JSON backup/restore, offline behavior, and project-wide spoiler gating.
 
-## 33. June/July source-reconciliation closure and v0.7.4 availability correction (2026-11-29)
+## 33. Historical June/July source-reconciliation closure and v0.7.4 availability correction (2026-11-29)
 
 ### Source review completed to the limits of available evidence
 
@@ -987,19 +1057,191 @@ This earlier handoff predates PR #28 and is retained as history. For the current
 4. Do not begin fishing/bug-catching tracker work until Persona 1–40 is fully researched, validated, integrated and documented. Do not begin December + January calendar research without explicit authorization.
 5. Latest confirmed in-game checkpoint remains **May 23, 2011**. Never infer later progress or expose unconfirmed identities.
 
-## 13. Current Persona research and publication status (2026-11-29)
+## 34. Authoritative current repository and Persona handoff (2026-11-29)
 
-- Feature merge: PR #28 (Daily-life Quick Reference + Persona 1–40) was squash-merged as `c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad`. The current source of truth is `main`.
-- App version: v0.7.9. Service-worker cache: `inaba-web-v079-persona-1-40-complete-1`.
-- GitHub Pages deployment run 46297192089 completed successfully. Main-branch GitHub Actions smoke run 46297192168 passed **386/386**.
-- data/persona-index.js contains 90 full base-level 1–40 profiles and 598 natural skill progression rows. Each profile has five stats, seven affinities, inheritance type/categories, acquisition methods, Shuffle Time pools, protagonist-level gate, Social Link/story notes, editorial guidance, spoiler tier and field-level provenance.
-- data/persona-skills.js contains 183 distinct natural skill definitions with categories/elements, effects, targets, costs, skill-card notes and inheritance compatibility.
-- data/persona-fusion.js contains 6,160 normal two-Persona recipes across 88 normal-fusion results, two fixed special recipes, and a 205-entry ingredient catalog. Out-of-range ingredient records are summary-only. Triangle Spread is deferred.
-- Source review: 77 inheritance profiles cross-checked, nine provisional because of a missing Ailment row in the main P4G chart, and four source disagreements retained in profile data. One skill-name terminology disagreement and one fusion recipe-count disagreement are explicitly surfaced. The Megaten Fusion Tool 23×23 Golden fusion chart is excluded from recipe generation because it differs from ArcanaFuse's current 24×24 chart.
-- Acquisition coverage: 75 profiles have listed Shuffle Time pools, 88 are normal-fusion eligible, two are fixed special-fusion-only, and one is the starting Persona. Method counts overlap. All result fusion-level gates equal the Persona's base level.
-- Spoiler protection: all 90 full profiles and all 205 ingredient identities remain masked until explicit encounter confirmation. The count-only future reveal does not bypass identity confirmation. Source data remains public and is not encrypted.
-- No local save key, schema, stable ID, JSON backup format, personal roster or playthrough progress changed.
-- No real-browser visual inspection was performed; automated tests use the mocked DOM. Do not claim mobile/desktop visual QA.
-- Next project priority: fishing and bug-catching tracker. Do not begin December/January datebook expansion without separate authorization.
-- GitHub Pages only. No Netlify workflows, previews or deployments.
+This section supersedes older release, priority, Persona-coverage and next-task statements in earlier sections. Historical entries remain for audit history; always inspect the live main branch before editing.
 
+### Published baseline
+
+- Repository: https://github.com/smudge3000/p0gger0n1
+- Live site: https://smudge3000.github.io/p0gger0n1/
+- Main commit: 3739880e9645c2cbcaec81e757d013f4bbcf3143.
+- PR #28 is merged as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad.
+- Published app version: v0.7.9.
+- Published service-worker cache: inaba-web-v079-persona-1-40-complete-1.
+- Main smoke run 46297433734 passed 386/386. GitHub Pages deployment run 46297433487 completed successfully.
+- GitHub Pages only. Do not use Netlify, Netlify previews or Netlify workflows.
+
+### Current candidate branch
+
+- Branch: `audit/persona-acquisition-spoiler-guard-2026-11-29`, targeting `main`.
+- Latest verified candidate checkpoint: `9dfe5985b1e9b1ed4974e0f848638b83278df4f6`.
+- Latest successful GitHub Actions run: [46324645565](https://github.com/smudge3000/p0gger0n1/actions/runs/46324645565), **476/476** with zero failures on candidate checkpoint `9dfe5985b1e9b1ed4974e0f848638b83278df4f6`.
+- Candidate app/cache version: v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`.
+- PR #33 remains open and unmerged. PRs #31 and #32 remain open and unmerged research proposals.
+- The candidate is not live. Do not merge or deploy without explicit user authorization.
+- The smoke suite uses a mocked DOM. Candidate mobile/browser visual QA remains outstanding.
+- Existing save fields and compatibility are unchanged. GitHub Pages only.
+
+### Persona data status
+
+- 90 full profiles, base levels 1–40 inclusive.
+- 598 natural skill progression rows; 183 natural skill definitions.
+- 6,160 normal two-Persona recipes across 88 normal-fusion-eligible results; two fixed special recipes; 205-entry ingredient index. Triangle Spread is not included.
+- Acquisition: 75 profiles have source-listed Shuffle Time candidate pools; 14 route-existence disagreements remain (13 without a candidate pool assigned, one with disputed candidate pools); two profiles are not applicable. Two additional source-listed profiles have location-only disagreements. Do not invent locations or flatten alternate claims. Social Link review found no Persona-specific gate in consulted sources for this band; story/route status is 75 dungeon access, 12 ingredient-route access, two special-spread unlocks and one starting Persona. All 90 record a minimum protagonist fusion level equal to base level.
+- socialLinkRequirementStatus is no_persona_specific_social_link_gate_found_in_consulted_sources for all 90. This is scoped to the consulted sources and level band, not a universal claim. storyPrerequisitesStatus distinguishes starting-Persona, dungeon/ingredient route access and special-spread unlocks; no individual story prerequisite was identified for normal-fusion results. The two fixed special recipes require Cross/Star Spread. The general advanced-fusion menu is listed as opening July 10; the specific recipes are listed as available July 20. These are separate milestones, not contradictory dates.
+- Inheritance: 77 cross-checked; nine provisional Ailment category sets; four disputed Support category sets. The secondary P4G fusion dataset corroborates inheritance-type labels only, not category matrices.
+- One skill-name terminology disagreement (Panic Boost / Confuse Boost) and one normal-fusion recipe-count disagreement (241 vs 240) remain explicit.
+- Skill-card locations and recipe-specific inherited-skill chains are not indexed. The 183 skills are natural-skill data only; the pair matrix is not a skill-transfer chain planner.
+- The all-205 full compendium is not complete.
+
+### Save, spoiler and QA rules
+
+- Latest explicitly confirmed in-game date: May 23, 2011. Never infer later progress or that any person has been met from date, level, route or guide.
+- Never reveal, name or describe an unconfirmed person/character. Hide associated schedule, location, quest, story, skill/build, combat and recommendation details, not just the name.
+- Explicit future reveal never bypasses encounter confirmation. Preserve the seven-day future-detail boundary separately.
+- No changes to local-storage key inaba-log-v01, top-level save schema, stable IDs, JSON backup/restore compatibility or personal progress.
+- Public source files are not encrypted.
+- Automated smoke tests use a mocked DOM. Do not claim real desktop/mobile/offline visual QA unless performed.
+
+### Current next sequence
+
+1. Reconcile and index the P4G skill-card catalogue: first-acquisition routes, Shuffle Time rank/dungeon evidence, Chagall Persona/level, Marie prices, Tanaka alternatives and source conflicts.
+2. Add curated recipe-specific inherited-skill chains, checking every intermediate recipe, skill donor, level/card source and receiving inheritance category. Do not represent a guide route as a universal planner.
+3. Resolve or explicitly retain the nine provisional Ailment inheritance profiles.
+4. Resolve or explicitly retain the four disputed Support inheritance profiles.
+5. Reconcile the skill-name terminology disagreement.
+6. Reconcile the 241-versus-240 recipe-count disagreement.
+7. Research Triangle Spread only after the preceding work is satisfactorily addressed.
+8. Only then begin fishing and bug-catching, followed by gardening and other roadmap items.
+
+Do not begin December–January calendar research without separate authorization. The latest confirmed in-game date remains May 23, 2011.
+
+### Required next-chat continuation prompt
+
+Continue Inaba Log from the live GitHub repository. Last verified PR #33 HEAD was `a5de2092558cdfb05dc0742bdc98b818a370e9e5`; Actions run 46326605588 passed 487/487 on that exact documentation-synchronized checkpoint. The latest application-code checkpoint remains 0365e563af83cd5a10b2e78eb7100b35c053b14a and passed 487/487 in run 46325351644. Recheck the actual current branch head and latest Actions run before editing.
+
+The Daily Plan redesign is committed. It reuses existing May–November daybook data and preserves saved afternoon/evening fields. Do not treat this UI consolidation as new calendar research or as proof that missing dates/categories have been indexed. Missing information must remain labelled as unindexed. Preserve encounter confirmation and the seven-day future-detail boundary.
+
+
+
+Continue the Persona research in this order: skill-card locations; recipe-specific inherited-skill chains; nine provisional Ailment inheritance profiles; four disputed Support profiles; one skill-name terminology disagreement; 241-versus-240 recipe-count disagreement; then Triangle Spread. Do not begin fishing or bug-catching until all these earlier priorities are satisfactorily addressed. Do not begin December–January calendar research without separate authorization.
+
+Skill-card source audit: the Megami Tensei Wiki catalogue, GameFAQs TenSquare3 and Raidramon0 guides, HayateButler's Steam guide, Bright Rock Media, Kamigame's Japanese P4G catalogue, AppMedia's per-floor tables, Koro's checklist and individual MTWildwood item pages provide useful but conflicting records. D09 is listed as ranks 4–10 by TenSquare3/Bright Rock but as having no Shuffle Time cards by Raidramon0/Steam/Koro; AppMedia has no D09 rank table. Assault Dive is rank 3 in most sources but TenSquare3 also lists rank 2; Trafuri is rank 4 in most sources, rank 3 in Steam and rank 2 in Koro. Matarukaja/Marakukaja/Masukukaja are ¥35,000 in TenSquare3, Kamigame and individual item pages, while the Megami Tensei Wiki aggregate table says ¥25,000. Japanese シシリディ is the English Nervundi alias, not a separate card. The Steam guide is flagged as removed, so retain it as archived secondary evidence. The natural-skill dataset has 183 definitions and no card locations. The English Megami Tensei Wiki table has 220 rows by category count, but unique card count and row-by-row reconciliation remain outstanding; do not claim the catalogue is indexed or complete.
+
+Worked inheritance research: RPG Site's P4G Empress guide supplies worked routes for ranks 2–10. Ranks 2–7 have been cross-checked against the current 6,160 normal two-Persona matrix, the two fixed special recipes and target inheritance categories. Verified in-range examples include Ippon-Datara/Sukukaja, Matador/Mahama, Gdon/Rampage, Neko Shogun/Bufula, Black Frost/Auto-Sukukaja and Yatagarasu/Megido. Ranks 8–10 target out-of-range summary-only Personas and remain provisional. Triangle Spread alternatives are excluded. Store source-backed worked routes, not universal guarantees.
+
+Public documentation must use neutral D01–D10 references for unconfirmed story locations. Exact names belong only in app data and must be shown through existing confirmation safeguards. The public-documentation leak test is intentional; do not weaken it or add unconfirmed locations to a public allowlist.
+Preserve all existing spoiler rules: all 205 Persona names searchable; 90 full profiles and 115 summary-only; ten user-known Social Link names are name-only entries; detailed information remains behind explicit encounter confirmation; name visibility never confirms an encounter; the seven-day future-detail boundary remains separate. The latest confirmed in-game date is May 23, 2011. Preserve `inaba-log-v01`, save schema, stable IDs and JSON backup compatibility. Do not merge or deploy without explicit user authorization. GitHub Pages only; never use Netlify. Work on the existing feature branch, use GitHub Actions, review complete diffs, and follow the streaming-safe stage/checkpoint protocol.
+
+
+## 2026-11-29 — Daily Plan redesign (candidate v0.8.1)
+
+The dashboard Plan tab is reorganized into a date-first daily companion using the existing May–November daybook and schedule data. It now presents weekday, weather by indexed time of day, afternoon/evening availability, separate editable plan slots, date-specific events, candidate activities, optional invitations, study opportunities, school/cooking answers, dated books, accepted quest deadlines, missables, fusion forecasts, planning notes and source-confidence details where those records exist.
+
+The redesign distinguishes general guide candidates from the user's personal eligibility and from their own saved task/checklist state. Candidate rows pass through the existing encounter-identity visibility filter; the date itself never confirms an encounter. Character-specific event notes, invitations, locations, quest details and source notes remain filtered. The seven-day future-detail boundary remains unchanged. Missing data is labelled as not indexed rather than interpreted as no activity.
+
+The two existing afternoon/evening plan fields continue to use the same `state.slots[date]` structure. No local-storage key, save schema, stable ID, JSON backup format, roster, inventory or personal progress field is changed. The app label/cache candidate is v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`; main remains v0.7.9 and the candidate is not live. The UI uses existing daybook data; this change does not claim new calendar research or December–January coverage.
+
+### Current candidate checkpoint after Daily Plan redesign
+
+- App candidate label/cache: v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`; published main remains v0.7.9.
+- Last verified PR #33 HEAD: `a5de2092558cdfb05dc0742bdc98b818a370e9e5`; Actions run 46326605588 passed **487/487** on that exact documentation-synchronized checkpoint. Latest application-code checkpoint 0365e563 passed 487/487 in run 46325351644; no app code has changed since.
+- The Plan combines daily overview, weather and time availability, candidate-aware afternoon/evening editors, a datebook, personal progress and journal, reminders and quick errands. Existing saved activity fields and completion checkboxes are retained.
+- Journal notes are date-stamped in the existing `state.journal` array and can be removed with the existing delete control. Do not add a new journal or plan save field.
+- Missing-data messages distinguish unindexed dates/categories, categories with no entries in the current daybook, and unverified information. Shop stock and job shifts remain incomplete; missing records never imply no activity.
+- Candidate rows and associated notes remain encounter-filtered. The seven-day future-detail boundary remains independent and unchanged.
+- Existing `state.slots[date].Afternoon/Evening`, `state.journal`, local-storage key `inaba-log-v01`, save schema, stable IDs and JSON backup compatibility remain unchanged. No save migration or new personal-progress field.
+- This is UI consolidation over existing May–November data, not a new calendar-research milestone. December–January remains unauthorized. Candidate is not merged or live; no deployment without explicit authorization.
+
+
+## 35. Skill-card acquisition location research checkpoint (2026-11-29)
+
+The first authorized Persona research priority has started: **skill-card acquisition locations**. This is a source-audit stage only. No skill-card dataset, search UI or new script has been added yet. Keep the card index separate from the 183 natural-skill definitions; missing natural-skill data is not proof that a card does not exist.
+
+### Sources added or cross-checked
+
+- Megami Tensei Wiki P4G skill-card table: candidate card names, Shuffle Time ranks, Marie repeat-purchase prices, Chagall donor Persona/learn level and first-acquisition footnotes; it cites the 2012 Japanese Complete Guide, pp. 376–403.
+- GameFAQs TenSquare3 and Raidramon0: English card catalogues, rank/dungeon summaries and donor learn levels. Their dungeon-range claims differ on D09.
+- HayateButler Steam guide: rank pools, explicit low-rank-drop caveat, Chagall list and Marie re-purchase behavior. The page is currently flagged as removed; treat as archived secondary evidence.
+- Bright Rock Media and Kamigame: additional rank, donor and price cross-checks; Kamigame is Japanese.
+- AppMedia Japanese P4G dungeon pages: independent floor-specific Shuffle Time rank tables for D01, D02, D03, D04, D05, D06, D07/Mandala, D09 and D10.
+- Koro The Silver Wolf's Steam 100% Skill Cards Checklist and linked Google Sheet: compiled card list, Chagall donors/learn levels and per-card rank claims. The author says it compiles several guides and credits Jakkufurosuto for location information; do not treat it as an independent primary source.
+
+### Dungeon rank claims to preserve
+
+- AppMedia: Yukiko Castle floors 1–3 rank 1, floors 4–7 ranks 1–2; Bathhouse all floors 1–3; Marukyu floors 1–2 ranks 1–3 and floors 3–10 ranks 1–4; D04 ranks 2–6; D05 B1–B2 ranks 3–6 and B3–B8 ranks 3–7; D06 1st/2nd D06 ranks 4–7 and 4th–9th D06 ranks 4–10 (3rd D06 is omitted, do not infer); D07 ranks 5–10 and D08 ranks 4–10; Yomotsu floors 1–6/8 ranks 5–10 and floor 7 ranks 7–10. AppMedia does not show a skill-card rank table for D09.
+- GameFAQs TenSquare3 and the HayateButler Steam guide summarize Marukyu as 2–4 and D04 as 3–6; AppMedia includes rank 1 in early Marukyu floors and rank 2 in D04. Preserve both.
+- English guides often group D07 and Mandala as one 4–10 location; AppMedia separates them, with rank 4 only in Mandala and rank 5–10 in D07.
+- D06: AppMedia includes rank 10 on later floors; English guides list 4–9. D09: TenSquare3/Bright Rock list 4–10; Raidramon0, Steam, Koro and AppMedia's missing table support no card availability. Do not mark this resolved.
+- Steam says lower-rank cards can still drop in later dungeons at low probability even when omitted from its displayed rank bands. Keep this note separate from the standard rank table.
+
+### Per-card conflicts and acquisition mechanics
+
+- Assault Dive: rank 3 is supported by most sources, but TenSquare3 also lists rank 2.
+- Trafuri: rank 4 in Megami Tensei Wiki, TenSquare3, Kamigame and AppMedia; rank 3 in the HayateButler Steam guide; rank 2 in Koro's checklist. Keep all claims.
+- Three party-wide buff card prices have a ¥35,000 versus ¥25,000 disagreement. Do not silently replace the aggregate table's ¥25,000 values.
+- Megami Tensei Wiki footnotes classify 15 cards as Shuffle-Time-only, five as Chagall-only and two additional Tanaka offers (Growth 2 and Auto-Mataru). Treat as candidate classifications pending row-by-row reconciliation.
+- Steam says Chagall Cafe in Okina City unlocks after three scooter outings, is visited during the day for ¥5,000 and allows one eligible Persona card extraction per visit; first visit yields Dia. It says extracted card icons disappear, but a re-summoned Persona can be used again. Marie registration/re-purchase is a repeat route, not first acquisition. Keep these as source claims until in-game verification.
+- Tanaka Sunday TV shopping offers are additional first-acquisition routes, not Marie prices. Do not expand into December–January calendar research; the January timing claim remains unverified in this stage.
+
+### Next step
+
+Build a row-by-row card catalogue with stable card IDs, canonical P4G skill names, source-specific Shuffle Time rank claims, source-specific dungeon pools, Chagall donor and exact learn level, first-acquisition exclusivity, Marie repeat-purchase price, Tanaka alternatives, confidence and unresolved disagreements. Do not merge the sources into a single “correct” rank where they disagree. After card rows are reconciled, add the data module and tests. Then proceed to recipe-specific inherited-skill chains. Do not start fishing or bug-catching, and do not begin December–January calendar research without authorization.
+
+
+### Public-documentation spoiler QA recovery checkpoint
+
+- The first source-note validation run, 46326240893, passed 486/487; the only failure was the existing public-documentation identity guard. The new source notes had exposed unconfirmed dungeon/location labels in SOURCES.md and README.md.
+- Fixed the leak by using neutral source identifiers D01–D10 across all five documentation files. Source links and rank claims remain intact. The public-name assertion was not weakened or deleted.
+- Final source-audit documentation checkpoint before the latest alias/count and recovery-note updates: branch commit d22ad6da2b2b37a1625a7924ce79cbe8be60cfdb; Actions run 46326448423 passed 487/487. Latest docs checkpoint a5de2092558cdfb05dc0742bdc98b818a370e9e5 also passed 487/487 in run 46326605588. All changes since application-code checkpoint 0365e563 are documentation-only.
+- PR #33 remains open and unmerged; candidate v0.8.1 is not live. Recheck the current PR head and latest Actions run before the next edit.
+
+
+## 2026-11-29 — Social Link progression research checkpoint
+
+- Added `SOCIAL_LINK_PROGRESSION_RESEARCH.md` as a source-backed research handoff for the next Daily Plan integration session.
+- Working save context supplied in chat: May 28, 2011, protagonist Lv 30; Basketball/Basketball branch and Music/Music branch branches; current ranks Fool 3, Magician 3, Priestess 3, Hierophant 3, Chariot 2, Justice 2, Hermit 2, Strength 3, Temperance 2, Sun 3, Jester 2, Aeon 4; all five stats rank 2. This is not app seed data and must not be silently written into a user's local save.
+- Research includes next-rank answer choices for the current links, hard vs conservative deadlines, Nanako/Dojima temporary story lockout and Golden January return, stat gate ladder, and approximate boss-level bands.
+- Important immediate targets from the supplied save: Expression 3 (Dojima progression), Knowledge 3 (Margaret unlock if encountered), Diligence 3 (hospital job), Courage 3 (best Chariot and Music-branch answer options, plus later Moon access). Hanged Man Understanding 3 is disputed across sources.
+- At Lv 30, the user is above the common Lv 23–28 recommendation for the current second-dungeon boss. Do not recommend unnecessary grinding. The next broad boss band is approximately Lv 35–40, subject to encounter and spoiler gates.
+- Deadline interpretation: Adachi rank 6 by Nov 1 is a hard continuation cutoff; Marie Dec 22 is a conservative target; Nanako and Dojima are temporarily story-locked in November and return Jan 23/24 in Golden, so Oct 31 is not a permanent missable cutoff.
+- Historical research-only checkpoint: no app UI or save schema changed at that point. Superseded by the v0.8.4 Daily Plan progression implementation documented above. Preserve localStorage/save compatibility and the encounter/seven-day spoiler boundaries.
+- Source disagreement and confidence notes are in the research file. Do not expand December–January calendar data, start fishing/bug-catching research, merge PR #33, or deploy without separate authorization.
+
+
+## 2026-11-29 — Social Link answer finder implementation
+
+- Added a source-backed next-rank answer finder to the existing Social Links workflow. Search covers character, Arcana, rank, prompt and answer; the default view is each tracked link's next rank.
+- Added verified current-rank records for the supported links, including the Magician rank 3→4 answers and Justice rank 2→3 answers with the Expression gate explicitly marked disputed. Story/quest/unindexed states remain distinct where dialogue answers are not appropriate or not yet reconciled.
+- Basketball and Music answer records are selected through existing `state.club` and `state.culture` fields. Their character names remain hidden unless the matching branch and a positive Strength/Sun rank are both explicitly tracked. Do not mix the alternate club branches.
+- GameFAQs CP values are base values; show the 1.51× matching Arcana Persona bonus separately. The answer UI shows stat-gated best choices alongside viable alternatives and never guarantees an immediate rank-up.
+- New reference data lives in `data/social-progression.js`; UI logic lives in `app/social-progression.js`. `inaba-log-v01`, `state.slots`, `state.journal`, stable IDs and JSON backup/restore remain unchanged.
+- Historical next-step note, superseded by v0.8.4: the deadline/stat/level panels are implemented and covered by regression tests. Continue source-verified next-rank answer expansion, update PR #33 with the final Actions result, and keep December–January calendar expansion, fishing/bug-catching research, merge and deployment out of scope.
+
+
+## 2026-11-29 — Social Link answer expansion, stage 2
+
+- Verified PR #33 is open/unmerged and the existing development branch is the active work branch. No main-branch change, merge, deployment or hosting change was made.
+- Added eight subsequent CP-bearing rank-up dialogue records in `data/social-progression.js`: Magician 4→5, Priestess 4→5, Hierophant 4→5, Justice 3→4, Strength 4→5 (Basketball branch), Temperance 3→4, Sun 4→5 (Music branch), and Jester 3→4.
+- The new records preserve the source-listed prompt wording, answer alternatives, base CP values, rank mappings and applicable stat requirements. Each is explicitly marked `single_source` because exact CP values are taken from GameFAQs TenSquare3 and have not been independently cross-checked answer-by-answer.
+- Updated `app/social-progression.js` to distinguish tied selectable-best answers and display explicit CP confidence. The 1.51× matching-Arcana Persona multiplier remains separate from base CP.
+- The Music rank 4→5 record omits the scene-level Talk/Leave branch because it is non-point progression; its subsequent CP-bearing dialogue is indexed. Chariot 3→4 is deferred because its source section contains a relationship-sensitive scene choice needing separate classification.
+- Updated regression tests for the eight exact rank mappings, branch isolation, source confidence, gate/choice requirements, excluded categories, separate multiplier, tied-best labels and rendered Hierophant rank 4→5 output.
+- Updated `SOCIAL_LINK_PROGRESSION_RESEARCH.md`, `SOURCES.md`, `ROADMAP.md`, `PERSONA_RESEARCH_SPEC.md`, and `README.md` in the same branch.
+- Candidate app/cache remain v0.8.4 / `inaba-web-v084-social-answer-expansion-1`; no save key/schema, personal progress, plan slots, journal, backup/restore, stable IDs, encounter confirmation or seven-day boundary were changed.
+- The full smoke suite passed 556/556 with zero failures in Actions run 46339196533 on exact tested checkpoint `9b7c601da82594c16a9ea8f1a1b3c2d2a58cf453`. The new data/app/test diff from the prior `f9a24...` checkpoint was reviewed. The suite uses a mocked DOM; no real browser/device visual QA is claimed.
+- Next priority: continue source-verifiable CP-bearing rank-up dialogue coverage. Keep romance/friendship outcomes, optional hangouts, day-off invitations, story decisions, automatic progression, quests and non-point choices in separate classifications. Do not start December–January calendar, fishing or bug-catching work. PR #33 remains open/unmerged; no deployment or merge is authorized.
+
+
+## 2026-11-29 — Social Link rank-up dialogue expansion, stage 3
+
+- Added three source-backed CP-bearing records in `data/social-progression.js`: Magician 5→6, Justice 4→5 and Jester 4→5.
+- GameFAQs TenSquare3 is the primary source for exact prompt wording, selectable alternatives and base CP. All three remain explicitly single-source for exact CP.
+- Justice 4→5 includes five selectable prompts and fourteen answer choices. Its Expression 5 rank gate is stored separately from the Understanding 3 requirement on one 15 CP answer. The source's automatic +5 CP scene beat is documented but not misrepresented as a selectable answer.
+- Jester 4→5 includes all three source-listed prompts and all seven answer alternatives, including zero-point options.
+- Chariot 3→4 remains deferred for relationship-sensitive classification. No romance/friendship routes, optional hangouts, day-off invitations, story decisions, quests or non-point interactions were added.
+- Total answer/progression records: 20 (nine initial records, eight stage-2 additions, three stage-3 additions). Matching-Arcana 1.51× remains separate from base CP.
+- Candidate app version remains v0.8.4. Service-worker cache is now `inaba-web-v084-social-answer-expansion-2`. No save key/schema, saved progress, plan slots, journal, backup/restore or stable IDs changed.
+- Stage-3 regression assertions passed as part of the full **565/565** native Node smoke suite in Actions run [46340223785](https://github.com/smudge3000/p0gger0n1/actions/runs/46340223785) on exact branch head `c1193ce49e7b5e4d9163078b88f4b7b51af46d46`. The suite uses a mocked DOM, not real-browser visual QA.
+- PR #33 remains open and unmerged. No merge, deployment, main-branch change or hosting change was made.

@@ -1143,6 +1143,9 @@ const personaSkillCatalog = [
   {
     "id": "confuse-boost",
     "name": "Confuse Boost",
+    "sourceNameVariants": ["Panic Boost"],
+    "terminologyStatus": "source_disagreement",
+    "terminologyNote": "ArcanaFuse uses Panic Boost; other P4G references use Confuse Boost for the same learned level and effect. Retain Confuse Boost as the canonical P4G English label and preserve Panic Boost as a source variant.",
     "category": "Passive",
     "element": "pas",
     "target": "-",
@@ -1184,6 +1187,7 @@ const personaSkillCatalog = [
     "sourceDataset": "P4 base skill data used by P4G",
     "sourceIds": [
       "megaten-fusion-tool-p4g-skill-data",
+      "arcanafuse-p4g-skill-data",
       "mtwildwood-p4g-persona-profiles"
     ],
     "verificationStatus": "source_reviewed",
