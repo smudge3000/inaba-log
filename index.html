@@ -525,7 +525,7 @@ const fusionRecipes={
 let fusionTarget='rakshasa',fusionOwnedOnly=false;
 function fusionFinder(){
  const allProfiles=Array.isArray(personaIndexData)?personaIndexData:[];
- const fullProfiles=allProfiles.filter(p=>!!p.fullProfile);
+ const fullProfiles=allProfiles;
  const legacyNames=Object.keys(fusionRecipes||{}).filter(n=>!allProfiles.some(p=>p.name===n||p.canonicalName===n));
  const targetProfile=fullProfiles.find(p=>p.id===fusionTarget||p.name===fusionTarget||p.canonicalName===fusionTarget)||fullProfiles[0]||null;
  const selectedLegacyName=String(fusionTarget||'').startsWith('legacy:')?String(fusionTarget).slice(7):null;
