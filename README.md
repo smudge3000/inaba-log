@@ -206,3 +206,9 @@ June's first research batch covers study opportunities, optional evening hangout
 Current audit totals across 2,496 date/category rows: 2,022 not researched, 263 indexed/unverified, 60 verified no entry, 32 conditional, 56 source conflicts, 36 save-dependent and 27 cross-checked. These are research classifications, not a claim that the whole date range is complete.
 
 No personal progress, accepted jobs or quest state is added to app defaults. The seven-day future-detail boundary, encounter confirmation, save key, JSON backup/restore and localStorage compatibility remain unchanged.
+
+## Research target and future-date verification (2026-11-30)
+
+Inaba Log's research target is **Persona 4 Golden, North American/USA release, Nintendo Switch**. North American PS Vita guides are supplementary only when the relevant information is established to match the Switch version. Platform differences and unresolved equivalence must be documented. Do not substitute original Persona 4 or assume Japanese-release information applies to the North American Switch release.
+
+The user cannot inspect future dates on the live site until their own playthrough reaches them. The assistant is responsible for checking inaccessible future dates and must not ask the user to visually confirm them. Future-date QA includes source provenance, correct date mapping, prerequisites and route/save conditions, the data-to-rendering path, coverage classifications, automated tests, and spoiler/duplicate/missing-date checks. Source verification, code verification, automated tests and visual QA are reported separately. Visual QA is never claimed unless a real browser/device inspection was performed. The user may verify dates already reached in-game; future-date checks remain the assistant's responsibility.

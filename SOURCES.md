@@ -750,3 +750,17 @@ Across 192 dates × 13 categories (2,496 rows): 2,022 not researched/not indexed
 ### Source and safety limits
 
 Neoseeker's June page still returns HTTP 403 to direct retrieval; only its indexed excerpts were used. The Golden calendar is guidebook-derived and warns of possible date discrepancies. The audit remains reference-only. No personal progress, accepted job, quest state, save schema or localStorage field was added. The seven-day future-detail boundary, encounter confirmation, quest-state personalization and spoiler filtering remain unchanged.
+
+## Permanent platform and future-date QA source policy (2026-11-30)
+
+### Target release
+
+The target is **Persona 4 Golden, North American/USA release, Nintendo Switch**. Source selection and adjudication must answer for that version. Prefer direct Switch-specific evidence when available. North American PS Vita sources may be used as supporting evidence only when the specific fact is shown to be equivalent between Vita and Switch. A guide being labelled Persona 4 Golden is not, by itself, proof of platform equivalence. Record the source's stated platform, region, date/access method and relevant section. Where platform-specific evidence is unavailable, label the claim as indirect evidence and retain uncertainty; do not silently promote it to Switch-verified.
+
+Check platform/version sensitivity where relevant, especially calendar and event timing, Social Link availability and invitation conditions, classroom/dialogue answers, shop inventory and prices, fusion forecasts, special outings and mechanics. Do not substitute original Persona 4 data. Do not assume Japanese-release dates, localization or content apply unchanged to the North American Switch release. If independent evidence establishes equivalence for a category or mechanic, document the basis and scope of that equivalence rather than making a blanket claim for the entire game.
+
+### Future-date verification
+
+The user cannot inspect future dates on the live site until their playthrough reaches them. The assistant is responsible for verifying those dates; user confirmation must not be requested for inaccessible dates. For each future-date data change, verify source provenance, exact calendar mapping, prerequisites, route/save conditions, the data-to-rendering path (including relevant datebook builders and `dailyPlanDatebookContent()`), coverage-audit classification, automated regression tests, spoiler safety, and missing/duplicate/misdated records. If a route-specific outcome cannot be independently reproduced, retain its conditional or save-dependent status. Do not turn an empty field into evidence of absence.
+
+Report four evidence types separately: (1) source verification, (2) code/data-path verification, (3) automated test verification, and (4) visual QA. A mocked-DOM test or successful GitHub Pages deployment is not visual QA. Claim visual QA only after an actual browser/device inspection, and state the environment checked. Future-date QA responsibility and the North American Switch target must be repeated in all future continuation prompts and kept consistent across README.md, ROADMAP.md, SOURCES.md and AI_WORKING_README.md.
