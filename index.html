@@ -80,7 +80,7 @@ header .version{display:inline-block;white-space:nowrap;font-size:11px;font-weig
 <script src="./data/june-calendar.js"></script>
 <script src="./data/july-calendar.js"></script>
 <script src="./data/august-september-calendar.js"></script>
-<script src="./data/october-november-calendar.js"></script>
+<script src="./data/october-november-calendar.js"></script><script src="./data/calendar-coverage-audit.js"></script>
 <script src="./app/strategist.js"></script>
 <script src="./app/coverage.js"></script>
 <script src="./app/social-progression.js"></script>
@@ -177,15 +177,11 @@ function dailyPlanDatebookContent(d){
  const missables=Array.isArray(record.missables)&&record.missables.length?'<details class="daily-plan-accordion"><summary>Missables and deadline reminders <span class="small">· '+record.missables.length+'</span></summary>'+dailyPlanTextRows(record.missables)+'</details>':'';
 
  const sourceStatus='<details class="daily-plan-accordion"><summary>Sources and confidence</summary><p><b>Weather:</b> '+esc(safeIdentityText(audit.weather||'Not independently verified'))+'</p><p><b>Fixed events:</b> '+esc(safeIdentityText(audit.dailyEvents||'Not independently verified'))+'</p><p><b>Social Link schedules:</b> '+esc(safeIdentityText(audit.socialLinks||'Not independently verified'))+'</p><p><b>Date-specific walkthrough:</b> '+esc(safeIdentityText(record.availabilitySource||'Not attached to this date'))+'</p>'+(record.availabilityNotes?'<p>'+esc(safeIdentityText(record.availabilityNotes))+'</p>':'')+(dateNote.labels?.length?'<p><b>Guide comparison:</b> '+esc(safeIdentitySegments(dateNote.labels.join(' · ')))+'</p>':'<p><b>Guide comparison:</b> No date-specific comparison note recorded.</p>')+(dateNote.note?'<p>'+esc(safeIdentityText(dateNote.note))+'</p>':'')+(audit.guidePolicy?'<p class="small">'+esc(safeIdentityText(audit.guidePolicy))+'</p>':'')+(audit.note?'<p class="small">'+esc(safeIdentityText(audit.note))+'</p>':'')+'</details>';
- const coverage=[];
- [['Study opportunities','studyActivities'],['Optional evening hangouts','eveningHangouts'],['Phone invitations','phoneInvitations'],['Special day-off invitations','dayOffInvites'],['Invitation conditions','invitationTriggers'],['Other optional outings','optionalOutings'],['Missable reminders','missables'],['Planning notes and conditions','priorities']].forEach(([label,key])=>{if(!Array.isArray(record[key]))coverage.push(label+' · not indexed for this date');else if(!record[key].length)coverage.push(label+' · no entries listed in this daybook')});
- if(!answers.length)coverage.push('Classroom and cooking answers · no date-specific answer indexed');
- if(!booksToday.length)coverage.push('Books · no dated book entry indexed');
- if(!questDeadlines.length)coverage.push('Accepted quest deadlines · none recorded in your current save for this date');
- if(!record.fusionForecast)coverage.push('Fusion forecast · not indexed for this date');
- if(!record.availabilitySource)coverage.push('Date-specific walkthrough · not attached');
- coverage.push('Shop stock and job shifts · shown only where a date-specific source records them; neither is comprehensively indexed');
- const coverageHtml='<details class="daily-plan-accordion"><summary>Missing or unverified information <span class="small">· '+coverage.length+'</span></summary><ul>'+coverage.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul><p class="small">These are limits in the current index, not proof that no activity or opportunity exists.</p></details>';
+ const coverageAudit=calendarCoverageForDate(d);
+ const coverageStatusLabels={not_researched:'Not researched / not indexed',indexed_unverified:'Indexed but unverified',verified_no_entry:'Verified no entry',conditional_entry:'Conditional entry',source_conflict:'Source conflict / alternate candidate',save_dependent:'Save-dependent information'};
+ const coverageRows=coverageAudit.categories.filter(x=>!hasUnconfirmedCharacterReference(x.detail)).map(x=>'<div class="coverage-audit-row"><div><b>'+esc(x.label)+'</b><p class="small">'+esc(safeIdentityText(x.detail))+'</p>'+(x.sources?.length?'<p class="small">Sources: '+esc(x.sources.join(' · '))+'</p>':'')+'</div><span class="coverage-state">'+esc(coverageStatusLabels[x.status]||'Not researched')+'</span></div>').join('');
+ const coverageCounts=coverageAudit.categories.reduce((out,x)=>(out[x.status]=(out[x.status]||0)+1,out),{});
+ const coverageHtml='<details class="daily-plan-accordion"><summary>Calendar coverage audit <span class="small">· '+coverageAudit.categories.length+' categories</span></summary><p class="small">An empty or missing field is not proof that nothing happens. The statuses below describe research and indexing, not your personal completion.</p>'+coverageRows+'<p class="small">Accepted quest deadlines remain personalized to quests marked Accepted or Collected in your save; they are not guide defaults.</p></details>';
  const fox=record.fox&&identityIsConfirmed({name:'Fox',type:'social',arcana:'Hermit'})?'<p><b>Shrine availability:</b> '+esc(record.fox)+'</p>':'';
  const eventHtml=events.length?dailyPlanEventRows(events):'<p class="small">No fixed events or one-time interactions indexed for this date.</p>';
  const otherToday=(answerHtml||booksHtml||questsHtml||milestoneHtml)?'<details class="daily-plan-accordion"><summary>Answers, books, quests and deadlines</summary><div class="daily-plan-subsection">'+answerHtml+booksHtml+questsHtml+milestoneHtml+'</div></details>':'';
