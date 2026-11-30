@@ -1182,7 +1182,7 @@ const schoolAnswers=[
   "Cooking",
   1,
   2,
-  "Deep fry",
+  "Deep fry them",
   "Daigaku-imo"
  ],
  [
@@ -1263,7 +1263,7 @@ const schoolAnswers=[
   1,
   1,
   "First option (top)",
-  "Kanji illustration"
+  "Kobo's kanji mistake"
  ],
  [
   "2011-07-20",

@@ -2,11 +2,11 @@
 
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
 
-## Current priorities and next research sequence (2026-11-30; v0.8.6 published)
+## Current priorities and next research sequence (2026-11-30; v0.8.7 published)
 
 This is the authoritative forward-looking priority order. Older roadmap entries below are historical records and must not override this status. Any older May 23 playthrough checkpoint below is superseded by the user's May 28, 2011 update.
 
-**Current priority:** continue the existing 192-date calendar completeness audit (May 23–November 30, 2011) in source-verifiable monthly/category batches. The June category batch is published in v0.8.6; July 2011 is next. Do not expand beyond the existing date range. After all dates have been researched, resume the Persona and Social Link research sequence below.
+**Current priority:** continue the existing 192-date calendar completeness audit (May 23–November 30, 2011) in source-verifiable monthly/category batches. June is published in v0.8.6; July fusion forecasts are published in v0.8.7; July classroom/cooking answers are the current reviewed batch. Do not expand beyond the existing date range. After the remaining calendar categories have been researched, resume the Persona and Social Link research sequence below.
 
 1. **Social Link next-rank answer expansion.** The first-stage finder now has a next-rank state for each of the user's currently tracked links, including dialogue, story, quest-based and story-locked states. Continue verifying every relevant prompt, best answer, base CP, matching-Persona multiplier, stat requirement and viable alternative against P4G-specific sources. Preserve Basketball/Music branch separation; do not fabricate missing records.
 2. **Skill-card acquisition research and indexing.** Reconcile the full P4G card catalogue, first-acquisition methods, Shuffle Time rank/dungeon evidence, Chagall Persona/level sources, Marie prices, Tanaka alternatives and source conflicts. AppMedia's per-floor rank tables and Koro's compiled checklist are recorded in SOURCES.md alongside GameFAQs, Steam, Bright Rock and Megami Tensei Wiki claims. The full per-card dataset and UI are not yet indexed. Preserve encounter and seven-day spoiler gates.
@@ -21,7 +21,7 @@ Only after these Persona research priorities are satisfactorily addressed may fi
 
 ### Persona 1–40 acceptance gate
 
-**Current status: v0.8.6 is published.** PR #37 merged the June category batch to `main` at `bea9491bc75bbc5e17ff4ef98bab47d56883c9a3`. GitHub Pages deployment [46427371986](https://github.com/smudge3000/p0gger0n1/actions/runs/46427371986) succeeded; post-merge main smoke run [46427372608](https://github.com/smudge3000/p0gger0n1/actions/runs/46427372608) passed 592/592. Published app/cache: `v0.8.6` / `inaba-web-v086-june-category-research-1`. Real-browser desktop/mobile visual QA remains outstanding.
+**Current app release: v0.8.7 is published.** The Persona foundation and June category batch were published earlier; PR #37 merged the June category batch to `main` at `bea9491bc75bbc5e17ff4ef98bab47d56883c9a3`. GitHub Pages deployment [46427371986](https://github.com/smudge3000/p0gger0n1/actions/runs/46427371986) succeeded; post-merge main smoke run [46427372608](https://github.com/smudge3000/p0gger0n1/actions/runs/46427372608) passed 592/592. Published app/cache: `v0.8.6` / `inaba-web-v086-june-category-research-1`. Real-browser desktop/mobile visual QA remains outstanding.
 
 The published release also separates name visibility from encounter confirmation: all 205 Persona names are searchable, with 90 full profiles and 115 summary-only ingredient records; ten user-known Social Link names appear as name-only directory entries. Associated schedules, profile details and story-specific information remain gated.
 
@@ -36,10 +36,10 @@ Public research documents use neutral D01–D10 labels. Exact unconfirmed story-
 
 ### Current project state
 
-- Published main is v0.8.6; PR #37 merged at `bea9491bc75bbc5e17ff4ef98bab47d56883c9a3`.
+- Published main is v0.8.7; latest main commit is `c3dc53d1a35a0c79f288d8c4181bb152cde32679`; application release commit is `7ca3a098fcac0ed6564a7966c9ea9d2e7d890cff`. PRs #38, #39 and #40 are merged.
 - PR #28 was squash-merged as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. It contains the Daily-life Quick Reference and Persona 1–40 foundation.
-- GitHub Pages deployment 46427371986 succeeded and post-merge main smoke run 46427372608 passed 592/592 for the v0.8.6 release.
-- Published service-worker cache is `inaba-web-v086-june-category-research-1`. GitHub Pages only; do not use Netlify, previews or Netlify workflows.
+- Latest GitHub Pages deployment 46439098830 succeeded and latest main smoke run 46439099904 passed 596/596 for the v0.8.7 release.
+- Published service-worker cache is `inaba-web-v087-july-fusion-forecast-1`. GitHub Pages only; do not use Netlify, previews or Netlify workflows.
 - v0.8.6 release app/cache: `v0.8.6` / `inaba-web-v086-june-category-research-1`. PR #37 merged as `bea9491bc75bbc5e17ff4ef98bab47d56883c9a3`; Pages deploy 46427371986 succeeded and main smoke 46427372608 passed 592/592. Real-browser/mobile visual QA is still outstanding.
 
 - The published v0.8.6 retains screen-level filtering so unconfirmed character descriptions, schedules, candidate rows, quest details, search results, combat stats and recommendations are hidden rather than only name-masked. It also makes all 205 Persona names searchable and shows ten player-known Social Link names as name-only directory entries; associated details remain encounter-gated.
@@ -805,3 +805,12 @@ All calendar and game-mechanics research must target **Persona 4 Golden, North A
 - No save/schema/localStorage/JSON backup, personal progress, accepted-job defaults, encounter confirmation or seven-day future-detail boundary changes. No visual QA or in-game confirmation is claimed.
 
 Published v0.8.7 audit totals across 2,496 rows: 2,022 not researched; 250 indexed/unverified; 60 verified no entry; 32 conditional; 57 source conflicts; 36 save-dependent; 39 cross-checked. The prior v0.8.6 aggregate remains in its historical release section; these revised totals reflect the published July forecast batch.
+
+
+## July classroom and cooking answers — research branch under review (2026-11-30)
+
+The existing `schoolAnswers` dataset contains 17 July answer records across 12 dates: six classroom-answer dates, three cooking-preparation dates and four exam dates (two questions each). July 6's cooking answer is expanded to the full successful option wording, “Deep fry them.” Cooking records are attached to the evening preparation date; the meal is for the following day. July 14 has both a classroom and a cooking record.
+
+The category audit source-cross-checks all 12 dates with records and marks the other 19 July dates as source-scoped verified absences. July 23 is the fifth/final exam day but has no selectable test-question record; story/dialogue choices remain separate. The July 13 spelling variation and July 20 top-option/glyph difference are documented without claiming Switch-specific glyph confirmation.
+
+Primary answer references are RPG Site, Push Square, PC Gamer, SAMURAI GAMERS, GameFAQs school/Activities guides and Megami Tensei Wiki's Golden cooking index. Vita and XBSX source labels are not treated as Switch-specific evidence. Switch-port reviews support broad content parity only, not direct per-answer testing. The branch is `research/july-classroom-cooking-answers-2026-11-30`; the application labels are prepared for v0.8.8 with cache `inaba-web-v088-july-classroom-cooking-answers-1`. PR #41 smoke run 46453334693 passed 617/617. Proposed 2,496-row totals are 2,003 not researched, 238 indexed/unverified, 79 verified no entry, 32 conditional, 57 source conflicts, 36 save-dependent and 51 cross-checked. The published v0.8.7 totals remain the live baseline until merge and successful GitHub Pages publication. Code/data-path verification is complete; visual QA has not been performed. The source audit changes no save state, schema, localStorage key, backup format or spoiler boundary.

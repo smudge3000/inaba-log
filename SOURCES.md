@@ -794,3 +794,83 @@ The app's July forecast details now name the material and effect where supported
 ### Scope and limitations
 
 This batch changes only July fusion forecast descriptions, source provenance and audit classifications. It does not verify classroom answers, shop stock, books, jobs, invitations, optional outings or daily meeting availability. The Switch port comparison supports broad P4G content parity, but the GameFAQs guide's XBSX heading remains explicitly documented. No save data, accepted jobs, personal progress, schema, localStorage key, JSON backup format or spoiler boundary changed. No visual QA or in-game observation is claimed.
+
+
+## July 2011 — classroom, exam and cooking answer category audit (2026-11-30)
+
+### Source register and platform assessment
+
+- [RPG Site — Persona 4 Golden school and exam answers](https://www.rpgsite.net/feature/9825-persona-4-golden-answers-school-class-quiz-classroom-test-and-exam-questions-and-solutions) (accessed 2026-11-30): complete English Golden answer index for classroom questions and exams. It lists the July classroom dates and the July 19–23 final-exam sequence, including no selectable question on the fifth exam day. It is not a Switch-only in-game test.
+- [Push Square — Persona 4 Golden exam answers](https://www.pushsquare.com/guides/persona-4-golden-exam-answers-all-school-and-test-questions-answered) (accessed 2026-11-30): independent Golden school/exam answer index. It agrees with the classroom answers July 4, 7 and 13–16 and the four exam question days July 19–22. Platform is not treated as Switch-specific evidence.
+- [PC Gamer — Persona 4 Golden classroom quiz answers](https://www.pcgamer.com/persona-4-golden-classroom-quiz-answers/) (accessed 2026-11-30): independent English classroom/exam answer cross-check for the six July classroom dates and July 19–22 exam answers.
+- [SAMURAI GAMERS — Persona 4 Golden July walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-july-walkthrough/) (accessed 2026-11-30): directly inspected month summary. It lists the July 4, 7 and 13–16 classroom answers; boxed-lunch preparations July 6, 12 and 14; and the four exam question days July 19–22. It is a general English Golden walkthrough, not a Switch-only guide.
+- [GameFAQs — Persona 4 Golden School Questions guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/68731) (accessed 2026-11-30): direct dated classroom and exam cross-check. Vita-specific source; supplementary only. A separate [GameFAQs game page listed under Nintendo Switch](https://gamefaqs.gamespot.com/switch/371758-persona-4-golden/faqs/65652) surfaced under a Switch URL, but its guide heading explicitly says “VITA” and the author describes playing the Vita version. Do not treat the page's Switch game listing as proof that the guide itself is Switch-specific.
+- [GameFAQs — Persona 4 Golden Activities guide, Cooking](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/activities) (accessed 2026-11-30): complete dated cooking list. It agrees on July 6 Daigaku-imo / Deep fry them, July 12 Pudding / Vanilla extract and July 14 Fried Chicken / Potato starch. Vita-specific supplementary source.
+- [TenSquare3 — Boxed Lunches (Bento Box), GameFAQs](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/boxed-lunches-bento-box) (accessed 2026-11-30): independent cooking answer cross-check for the same three dates. The guide heading says XBSX; it is a shared English Golden reference with a platform caveat, not Switch-confirmed evidence.
+- [Megami Tensei Wiki — Cooking](https://megatenwiki.com/wiki/Cooking) (accessed 2026-11-30): Golden cooking table independently lists the July 6 and July 12 meals and methods; the July 14 date is cross-checked by GameFAQs Activities, TenSquare3 and SAMURAI GAMERS.
+- [GameRiv — Persona 4 Golden classroom answers](https://gameriv.com/persona-4-golden-all-classroom-answers/) (accessed 2026-11-30): secondary spelling comparison for July 13. It renders the medical term as “Sphenopalatine ganglion neuralgia”; RPG Site, Push Square, PC Gamer, SAMURAI GAMERS and the GameFAQs school guide use “Sphenopalatine ganglioneuralgia.” Retain the consistently sourced answer wording; the variant is not established as a separate in-game option.
+- [RPG Site — Persona 4 Golden Switch impressions](https://www.rpgsite.net/feature/13687-persona-4-golden-has-finally-come-out-on-a-portable-system-switch-impressions) and [SlashGear — Persona 4 Golden Switch review](https://www.slashgear.com/1179687/persona-4-golden-switch-review-as-good-as-ever/) (accessed 2026-11-30): broad Switch-port parity context. These reviews describe the Switch release as a port of Golden's existing content, but neither tests each classroom answer or cooking choice. They do not convert Vita/XBSX guides into direct Switch observations.
+
+### Date mapping and findings
+
+The current `schoolAnswers` data contains **17 records across 12 dates**:
+
+| Date | Category | Indexed answer | Choice |
+| --- | --- | --- | --- |
+| July 4 | Classroom | Pascal | 1 |
+| July 6 | Cooking preparation | Daigaku-imo — Deep fry them | 2 |
+| July 7 | Classroom | The U.S. Declaration of Independence | 3 |
+| July 12 | Cooking preparation | Pudding — Vanilla extract | 3 |
+| July 13 | Classroom | Sphenopalatine ganglioneuralgia | 3 |
+| July 14 | Classroom | Kuukai | 1 |
+| July 14 | Cooking preparation | Fried Chicken — Potato starch | 3 |
+| July 15 | Classroom | The equator | 1 |
+| July 16 | Classroom | He has no mustache | 1 |
+| July 19 | Exam Q1 / Q2 | Cheerfulness in a group / Balance Beam | 3 / 1 |
+| July 20 | Exam Q1 / Q2 | First option (top) / Meiji | 1 / 2 |
+| July 21 | Exam Q1 / Q2 | King of Hearts / Pascal | 3 / 1 |
+| July 22 | Exam Q1 / Q2 | Pis Pis River / The U.S. Declaration of Independence | 3 / 3 |
+
+Cooking dates are the evening when the player prepares the lunch, not the following date when it is eaten: July 6 prepares lunch for July 7, July 12 for July 13, and July 14 for July 15. July 14 legitimately has both a classroom question and a cooking-preparation record. Do not collapse the two entries or shift the cooking record to the lunch-consumption date.
+
+The audit source-cross-checks the 12 dates with records and records source-scoped verified no-entry status on the other 19 July dates: July 1–3, 5, 8–11, 17–18 and 23–31. These are absences only for the classroom/exam/cooking-answer category, not claims that nothing else happens on those dates. The complete RPG Site and Push Square school/exam answer indexes, the GameFAQs School Questions and Activities guides, and SAMURAI GAMERS' day-by-day July summary were reviewed together. July 23 is the fifth/final exam day, but no selectable test-question row is listed; post-exam dialogue options in walkthroughs are story/dialogue content and are intentionally not added to `schoolAnswers`.
+
+### Exact question / prompt verification
+
+The source guides preserve the full classroom and exam questions; the app intentionally keeps short topic labels rather than transcribing every prompt. The verified July prompts are:
+
+| Date | Question / cooking prompt | Verified answer |
+| --- | --- | --- |
+| July 4 | Who said, “Man is but a reed, the most feeble thing in nature; but he is a thinking reed”? | Pascal |
+| July 6 | Daigaku-imo: choose the preparation method for a great-success lunch | Deep fry them |
+| July 7 | What is the beginning of “Gakumon no Susume” a reference to? | The U.S. Declaration of Independence |
+| July 12 | Pudding: choose the preparation method for a great-success lunch | Vanilla extract |
+| July 13 | What is the medical term for brainfreeze? | Sphenopalatine ganglioneuralgia |
+| July 14 | Which famous Heian-ero monk famously used a wrong version of the kanji? | Kuukai |
+| July 14 | Fried Chicken: choose the preparation method for a great-success lunch | Potato starch |
+| July 15 | Which line can a typhoon never cross? | The equator |
+| July 16 | What makes the king of hearts look different from the other kings in a standard deck of cards? | He has no mustache |
+| July 19, Q1 | What is morale? | Cheerfulness in a group |
+| July 19, Q2 | What sport is “heikin-dai”? | Balance Beam |
+| July 20, Q1 | “Even Kobo made mistakes in writing.” Which kanji did he make a mistake on? | First option (top); SAMURAI GAMERS transcribes 応 |
+| July 20, Q2 | In which period did Japan first implement bonus pay? | Meiji |
+| July 21, Q1 | Which king in a deck of cards is missing a mustache? | King of Hearts |
+| July 21, Q2 | Who said, “Man is but a reed, the most feeble thing in nature; but he is a thinking reed”? | Pascal |
+| July 22, Q1 | Which one of these is the name of a real river? | Pis Pis River |
+| July 22, Q2 | What is the beginning of “Gakumon no Susume” a reference to? | The U.S. Declaration of Independence |
+
+The three cooking entries are fridge prompts to prepare the following day's lunch, not classroom questions. The app's existing topic labels remain concise summaries, not full question transcriptions.
+
+### Terminology and unresolved details
+
+- July 13: retain “Sphenopalatine ganglioneuralgia.” GameRiv uses “Sphenopalatine ganglion neuralgia”; the majority of independently consulted answer references agree on the former. Do not create an alternate answer option without in-game evidence.
+- July 20: SAMURAI GAMERS transcribes the top answer choice as 応, while RPG Site and GameFAQs identify it only as the first/top option. Keep the data as “First option (top)” until the glyph is independently confirmed for the North American Switch release; do not silently promote a single-guide transcription to Switch-confirmed wording.
+- Cooking answer records list the successful method only. Favorite Social Link recipients differ among guides and are not part of this answer category; do not add favorite-recipient claims to the answer data from this batch.
+
+### Switch applicability and confidence
+
+The answers are cross-checked as Persona 4 Golden English game data. Direct North American Switch in-game observation was not available for these exact prompts. The GameFAQs school and Activities references identify themselves as Vita; the TenSquare3 lunch guide identifies itself as XBSX; SAMURAI GAMERS and the other answer pages are general Golden guides. Switch-port reviews support broad content parity, not answer-by-answer equivalence testing. Therefore “source-cross-checked” means independent Golden answer references agree, while Switch applicability is supported by broad port-parity evidence and remains not directly tested for each item. Do not describe these as Switch-observed answers.
+
+The PR #41 smoke run 46453334693 passed 617/617. The resulting proposed whole-audit totals are 2,003 not researched, 238 indexed/unverified, 79 verified no entry, 32 conditional, 57 source conflicts, 36 save-dependent and 51 source-cross-checked (2,496 total). These totals become published only after merge and successful GitHub Pages deployment.
+
+This batch updates only July classroom/exam/cooking answer provenance and coverage classifications. It does not modify personal progress, accepted jobs, save keys/schema, localStorage compatibility, JSON backup/restore, encounter confirmation or the seven-day future-detail boundary. No visual QA or in-game observation is claimed.
