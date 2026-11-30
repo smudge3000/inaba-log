@@ -44,7 +44,7 @@ No source in this batch is a direct North American Nintendo Switch observation. 
 
 The July 11–17 study entries are not guaranteed daily availability. July 17 is conditional on accepting the July 15 phone invitation; preserve that dependency in the day-off invitation and missable-book records. July 16 remains a source conflict: guides disagree about Rise, and the Vita-only guide is not treated as Switch-equivalent evidence. Do not mark the other July dates verified-no-entry without category-complete source review.
 
-**Proposed v0.8.10 calendar coverage aggregate (192 dates × 13 categories = 2,496 records):** 2,003 not researched; 233 indexed/unverified; 79 verified no entry; 31 conditional; 57 source conflicts; 36 save-dependent; 57 cross-checked. These are distinct audit states, not interchangeable quality scores.
+**Proposed v0.8.10 calendar coverage aggregate (192 dates × 13 categories = 2,496 records):** 2,003 not researched; 232 indexed/unverified; 79 verified no entry; 31 conditional; 58 source conflicts; 36 save-dependent; 57 cross-checked. These are distinct audit states, not interchangeable quality scores.
 
 ## Persona 4 Golden research — base levels 1–40 (2026-11-29)
 
