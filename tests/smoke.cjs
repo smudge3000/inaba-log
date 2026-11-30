@@ -595,6 +595,10 @@ check('Social Link answer finder uses tracked next-rank values',progressionPage(
 check('Basketball branch data is shown only for the selected sports club',!!sportsRecord&&progressionPage().includes('Basketball club')&&progressionPage().includes(sportsRecord.character));
 a.setPath('club','Soccer');check('Unselected sports branch answers stay hidden',!progressionPage().includes(sportsRecord.character));
 a.setPath('club','Basketball');
+
+console.log('SOCIAL_MUSIC_DIAG',JSON.stringify({culture:a.state.culture,sun:a.state.links.Sun,rawBranch:a.socialProgressionPage().includes('Music club'),rawCharacter:a.socialProgressionPage().includes(musicRecord.character),safeBranch:progressionPage().includes('Music club'),safeCharacter:progressionPage().includes(musicRecord.character)}));
+console.log('SOCIAL_STAT_DIAG',JSON.stringify({courage:a.state.stats.Courage,rawGate:a.socialProgressionPage().includes('Requires Courage 3'),rawAlternative:a.socialProgressionPage().includes("It's very feminine"),safeGate:progressionPage().includes('Requires Courage 3'),safeAlternative:progressionPage().includes("It's very feminine")}));
+
 check('Music branch data is shown only for the selected cultural club',!!musicRecord&&progressionPage().includes('Music club')&&progressionPage().includes(musicRecord.character));
 a.setPath('culture','Drama');check('Unselected cultural branch answers stay hidden',!progressionPage().includes(musicRecord.character));
 a.setPath('culture','Music');
