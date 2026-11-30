@@ -4,7 +4,7 @@ This handoff supersedes older current snapshots below. Historical notes remain f
 
 ## Current candidate — July fusion forecast batch (2026-11-30)
 
-- Published main remains v0.8.6 until the candidate PR is merged and Pages deployment is verified. Documentation policy PR #38 has been merged to main at f36025cfc72edb793332bbac36de94c676e35bae; its Pages deployment succeeded. Main smoke workflow is still being checked.
+- Published main remains v0.8.6 until the candidate PR is merged and Pages deployment is verified. Documentation policy PR #38 has been merged to main at f36025cfc72edb793332bbac36de94c676e35bae; its Pages deployment [46437328342](https://github.com/smudge3000/p0gger0n1/actions/runs/46437328342) succeeded; main smoke [46437329713](https://github.com/smudge3000/p0gger0n1/actions/runs/46437329713) passed.
 - July research branch: research/july-fusion-forecast-audit-2026-11-30. Candidate app/cache: v0.8.7 / inaba-web-v087-july-fusion-forecast-1.
 - First batch scope is July fusion forecasts only: 13 of 14 indexed dates are source-cross-checked; July 18 retains Power Charge vs Charge source terminology conflict. July 24 Pyro Jack / Jack-o'-Lantern is reconciled as an English/localized name alias. See SOURCES.md for platform caveats and exact source roles.
 - The TenSquare3 GameFAQs guide is linked from the Switch game page but its own guide heading says XBSX. Treat it as a shared P4G English cross-reference with an explicit platform caveat, supported by broad Switch/Vita Golden content-parity reporting, not as unambiguous Switch-only evidence.
