@@ -82,11 +82,11 @@ const socialStatMilestones=[
 ];
 const protagonistLevelBands=[
  {stage:1,min:12,max:15,kind:'recommended-range',source:'level',sourceIds:['level','levelOverview'],confidence:'medium'},
- {stage:2,min:23,max:28,kind:'recommended-range',source:'level'},
- {stage:3,min:35,max:40,kind:'recommended-range',source:'level'},
- {stage:4,min:45,max:45,kind:'approximate-target',source:'level'},
- {stage:5,min:50,max:55,kind:'recommended-range',source:'level'},
- {stage:6,min:60,max:null,kind:'minimum-range',source:'level'},
- {stage:7,min:75,max:null,kind:'minimum-range',source:'level'},
- {stage:8,min:80,max:80,kind:'recommended-target',alternateBossLevel:90,source:'level'}
+ {stage:2,min:23,max:28,kind:'recommended-range',source:'level',sourceIds:['level','levelOverview'],confidence:'medium'},
+ {stage:3,min:35,max:40,kind:'recommended-range',source:'level',sourceIds:['level','levelOverview'],confidence:'medium'},
+ {stage:4,min:45,max:45,kind:'approximate-target',source:'level',sourceIds:['level','levelOverview'],confidence:'medium'},
+ {stage:5,min:50,max:55,kind:'recommended-range',source:'level',sourceIds:['level','levelOverview'],confidence:'medium'},
+ {stage:6,min:60,max:null,kind:'minimum-range',source:'level',sourceIds:['level','levelOverview'],confidence:'medium'},
+ {stage:7,min:75,max:null,kind:'minimum-range',source:'level',sourceIds:['level','levelOverview'],confidence:'medium'},
+ {stage:8,min:80,max:80,kind:'recommended-target',alternateBossLevel:90,source:'level',sourceIds:['level','levelOverview'],confidence:'medium'}
 ];
