@@ -36,6 +36,42 @@ const socialProgressionAnswers=[
   {text:'When I was in high school, I never gave cooking a single thought.',choices:[{text:'What did you do instead?',points:0},{text:'What kind of student were you?',points:0},{text:'I was a big...kelp?',points:0}]},
   {text:'But that works out when you\'re a student.',choices:[{text:'Is having a job hard?',points:0},{text:"You don't enjoy yourself now?",points:0}]}
  ]},
+ {id:'magician-4-5',arcana:'Magician',character:'Yosuke',rankFrom:4,rankTo:5,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',prompts:[
+  {text:'So...? You keep the goods under your futon?',choices:[{text:'Of Course',points:15},{text:'Huh?',points:10},{text:"What, don't you",points:5}]},
+  {text:'So, you ever invited a girl in here?',choices:[{text:'I have',points:5},{text:"I haven't",points:5},{text:'I will soon',points:15}]}
+ ]},
+ {id:'priestess-4-5',arcana:'Priestess',character:'Yukiko',rankFrom:4,rankTo:5,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',prompts:[
+  {text:'Then the furniture department. I want to look at the desks. Those and the lamps...',choices:[{text:"What's all this for?",points:5},{text:'Can you carry all that?',points:0}]},
+  {text:'Those people are from some TV station. They wanted to cover the Amagi Inn...',choices:[{text:'Sounds good to me',points:0},{text:'You said no?',points:0}]},
+  {text:"...I'd feel better about leaving.",choices:[{text:'Are you serious?',points:0},{text:"That's selfish",points:0}]}
+ ]},
+ {id:'hierophant-4-5',arcana:'Hierophant',character:'Dojima',rankFrom:4,rankTo:5,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',gate:{stat:'Expression',rank:4},prompts:[
+  {text:"Oh... Sorry, I wasn't talking about you.",choices:[{text:'Looking for something?',points:0},{text:'Can I help?',points:10},{text:'Working at home?',points:5}]},
+  {text:"It's late. Go to sleep.",choices:[{text:'Are you okay?',points:10},{text:'What was that about?',points:5},{text:'But Nanako',points:10}]}
+ ]},
+ {id:'justice-3-4',arcana:'Justice',character:'Nanako',rankFrom:3,rankTo:4,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',prompts:[
+  {text:'Nanako is nodding her head cheerfully.',choices:[{text:'Why all these questions?',points:0},{text:'Is there anything else?',points:10}]},
+  {text:'What happens to a person... when they die?',choices:[{text:'They disappear',points:0},{text:'They go to heaven',points:15},{text:"I don't know",points:5}]},
+  {text:'Why do bad people do bad things?',choices:[{text:'They have no choice',points:0},{text:'Because they enjoy it',points:0},{text:"I don't know",points:5}]},
+  {text:"Are bad people more important to Dad than I am?",choices:[{text:"That's not true",points:0},{text:"He's protecting everyone",points:0},{text:"He's protecting you",points:5}]}
+ ]},
+ {id:'strength-4-5-basketball',arcana:'Strength',character:'Kou',branch:'basketball',branchLabel:'Basketball club',rankFrom:4,rankTo:5,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',prompts:[
+  {text:'Hey. Practice over already?',choices:[{text:"It's been over for hours",points:0},{text:"You've got some nerve",points:5},{text:'Something Wrong',points:5}]},
+  {text:"But me, I'm feeling like I've sunk to the bottom of the ocean.",choices:[{text:'Get a grip, man',points:0},{text:'You just need a rest',points:5},{text:"Let's do something fun",points:5}]}
+ ]},
+ {id:'temperance-3-4',arcana:'Temperance',character:'Eri',rankFrom:3,rankTo:4,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',prompts:[
+  {text:"I should have known better than to try. We’re not related, so there’s nothing I can do about it…",choices:[{text:"So, Yuuta can't love you...",points:0},{text:"So, you can't love Yuuta?",points:0}]},
+  {text:"Doesn't that make you feel better? Isn't that a wonderful idea?",choices:[{text:"You're right...",points:15},{text:"It's a boring idea",points:0},{text:"It's not a good idea",points:0}]},
+  {text:'Honestly, though... I just want to go back to the city.',choices:[{text:"Why don't you go back?",points:0},{text:"Why don't you take Yuuta?",points:0},{text:'Just let it go',points:5}]},
+  {text:"Please, don't tell Yuu-kun... Or the other mothers.",choices:[{text:"I won't",points:0},{text:'Why would I?',points:0}]}
+ ]},
+ {id:'sun-4-5-music',arcana:'Sun',character:'Ayane',branch:'music',branchLabel:'Music club',rankFrom:4,rankTo:5,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',classificationNote:'The scene-level “Talk to her” / “Leave her alone” choice is non-point progression, so it is intentionally excluded. This record contains the subsequent CP-bearing dialogue only.',prompts:[
+  {text:"I can't... I can't do it...",choices:[{text:"Don't worry, you can do it",points:5,statGains:['Expression']},{text:'But who else is there?',points:0,statGains:['Courage']},{text:"It's okay to mess up",points:15,requires:{stat:'Understanding',rank:3}}]}
+ ]},
+ {id:'jester-3-4',arcana:'Jester',character:'Adachi',rankFrom:3,rankTo:4,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',prompts:[
+  {text:'I bet Dojima-san tells you all the time what a great help you are!',choices:[{text:'Yeah, he does',points:0},{text:'No',points:5}]},
+  {text:"Wow! you're the best, Adachi-san!",choices:[{text:'That was a surprise',points:15},{text:'You like magic tricks?',points:10}]}
+ ]},
  {id:'fool-3-4',arcana:'Fool',character:'Investigation team',rankFrom:3,rankTo:4,kind:'story',status:'story',note:'This link advances through story progression. No selectable dialogue-answer sequence is indexed here.'},
  {id:'magician-3-4',arcana:'Magician',character:'Yosuke',rankFrom:3,rankTo:4,kind:'dialogue',source:'gamefaqs',pointUnit:'CP',prompts:[
   {text:"Phew, I'm beat... I am not the complaints department...",choices:[{text:'That must be hard',points:5},{text:"Don't strain yourself",points:5},{text:"You're incredible",points:10}]},
