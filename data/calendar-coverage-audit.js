@@ -253,6 +253,7 @@ function calendarCoverageForDate(date) {
     if (key === "invitationTriggers" && date === "2011-05-28") status = "source_conflict";
     if (key === "optionalOutings" && date === "2011-05-29") status = "source_conflict";
     if (key === "phoneInvitations" && date === "2011-05-29") status = "indexed_unverified";
+    if ((key === "dayOffInvites" || key === "missables") && date === "2011-05-29") status = "save_dependent";
     if (key === "dayOffInvites" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "studyActivities" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "jobShifts" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
