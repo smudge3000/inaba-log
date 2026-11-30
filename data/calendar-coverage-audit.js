@@ -66,7 +66,7 @@ function calendarCoverageForDate(date) {
   const push = (key,label,value,detail,sourceLabels=[]) => {
     let status = calendarCoverageHasContent(value) ? calendarCoverageStatusForEntry(value,date,key) : "not_researched";
     if (key === "phoneInvitations" && (date === "2011-06-11" || date === "2011-06-12")) status = "source_conflict";
-    if (key === "dayOffInvites" && month === "06") status = "verified_no_entry";
+    if (key === "dayOffInvites" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "classroomCooking" && answers.length) status = "indexed_unverified";
     if (key === "classroomCooking" && month === "06" && ["2011-06-08","2011-06-12","2011-06-13","2011-06-15","2011-06-20","2011-06-27","2011-06-29","2011-06-30"].includes(date)) status = "source_cross_checked";
     if (key === "books" && datedBooks.length) status = "indexed_unverified";
@@ -108,7 +108,7 @@ function calendarCoverageForDate(date) {
       detail = "Exact shift dates, accepted-job prerequisites and completion state are not comprehensively indexed. Do not infer a shift from a job posting or a Social Link candidate.";
     } else {
       detail = calendarCoverageHasContent(value) ? "" : "Not researched or not indexed for this date. Empty arrays are not verified absences.";
-      if (key === "dayOffInvites" && month === "06") {
+      if (key === "dayOffInvites" && month === "06" && !calendarCoverageHasContent(value)) {
         detail = "No special/day-off invitation entry appears in the June monthly schedule and walkthrough sources reviewed. The June 12 regular invitation is a separate category. This is a source-index absence, not a guarantee about every possible save route.";
         sourceLabels = ["Neoseeker June","SAMURAI GAMERS June","Megami Tensei Wiki Golden calendar"];
       } else {
