@@ -106,8 +106,8 @@ function deadlineRows(all=false){
  return milestones.filter(x=>x[0]>=state.date&&(all||days(state.date,x[0])<=14))
   .filter(x=>!(state.rescued&&x[0]==='2011-06-04'))
   .map(x=>{
-   const far=spoilerFar(x[0]),hidden=far;
-   return [far?'Beyond next 7 days':esc(dateLabel(x[0])),far?'Future reminder':dailyPlanReferenceText(x[1],x[0]),hidden?'Future opportunity hidden':dailyPlanReferenceText(x[2],x[0]),hidden?'Details hidden until within seven days.':dailyPlanReferenceText(x[3],x[0]),far?'Later':days(state.date,x[0])+'d'];
+   const far=spoilerFar(x[0]),missable=x[1]==='Missable',hidden=far&&!missable;
+   return [far?'Beyond next 7 days':esc(dateLabel(x[0])),far?(missable?'Missable reminder':'Future reminder'):dailyPlanReferenceText(x[1],x[0]),hidden?'Future opportunity hidden':dailyPlanReferenceText(x[2],x[0],missable),hidden?'Details hidden until within seven days.':dailyPlanReferenceText(x[3],x[0],missable),far?'Later':days(state.date,x[0])+'d'];
   });
 }
 
@@ -123,9 +123,9 @@ function dailyPlanSlotStatus(d,slot,record=dailyPlanRecord(d)){
  const code=slotStatus(d,slot);
  return code?slotLabels[code]||'Conditional':'Not indexed';
 }
-function dailyPlanReferenceText(value,date){
+function dailyPlanReferenceText(value,date,allowFar=false){
  const text=String(value||'');
- return spoilerFar(date)?esc(safeIdentityText(text)):'<span data-visible-identity-name="true">'+esc(text)+'</span>';
+ return spoilerFar(date)&&!allowFar?esc(safeIdentityText(text)):'<span data-visible-identity-name="true">'+esc(text)+'</span>';
 }
 function dailyPlanCandidateRows(items,emptyText='No candidates indexed for this time slot.',date=state.date){
  const rows=Array.isArray(items)?items:[],visible=rows.filter(x=>identityCandidateVisible(x,date));
@@ -137,9 +137,9 @@ function dailyPlanEventRows(items,date=state.date){
  if(!visible.length)return '<p class="small">'+(rows.length?'Details are hidden beyond the seven-day future-detail boundary.':'No events indexed for this date.')+'</p>';
  return visible.map(x=>'<article class="daily-plan-entry"><div class="row"><b>'+dailyPlanReferenceText(x[0],date)+'</b>'+(x[2]?'<span class="pill">'+dailyPlanReferenceText(x[2],date)+'</span>':'')+'</div>'+(x[1]?'<p class="small"><b>When / location:</b> '+dailyPlanReferenceText(x[1],date)+'</p>':'')+(x[3]?'<p><b>Details / conditions:</b> '+dailyPlanReferenceText(x[3],date)+'</p>':'')+'</article>').join('');
 }
-function dailyPlanTextRows(items,emptyText='No entries indexed for this date.',date=state.date){
- const rows=(items||[]).filter(x=>spoilerFar(date)?!hasUnconfirmedCharacterReference(String(x)):true);
- return rows.length?'<ul>'+rows.map(x=>'<li>'+dailyPlanReferenceText(x,date)+'</li>').join('')+'</ul>':'<p class="small">'+((items||[]).length?'Some details remain hidden beyond the seven-day future-detail boundary.':emptyText)+'</p>';
+function dailyPlanTextRows(items,emptyText='No entries indexed for this date.',date=state.date,allowFar=false){
+ const rows=(items||[]).filter(x=>spoilerFar(date)&&!allowFar?!hasUnconfirmedCharacterReference(String(x)):true);
+ return rows.length?'<ul>'+rows.map(x=>'<li>'+dailyPlanReferenceText(x,date,allowFar)+'</li>').join('')+'</ul>':'<p class="small">'+((items||[]).length?'Some details remain hidden beyond the seven-day future-detail boundary.':emptyText)+'</p>';
 }
 function dailyPlanSlotEditor(d,slot,record){
  const isDay=slot==='Afternoon',field='slots.'+d+'.'+slot,day=state.slots?.[d]||{},saved=day[slot]||{},futureHidden=spoilerFar(d);
@@ -151,7 +151,10 @@ function dailyPlanSlotEditor(d,slot,record){
 }
 function dailyPlanDatebookContent(d){
  const record=dailyPlanRecord(d);
- if(spoilerFar(d))return '<section class="daily-plan-section daily-plan-daybook"><h3>Things happening today</h3>'+spoilerNotice('Detailed daily activities remain hidden beyond the seven-day future-detail boundary.')+'</section>';
+ if(spoilerFar(d)){
+  const missables=Array.isArray(record?.missables)?record.missables:[];
+  return '<section class="daily-plan-section daily-plan-daybook"><h3>Things happening today</h3>'+spoilerNotice('General daily interaction details remain hidden beyond seven in-game days. Time-sensitive missable reminders remain visible so they are not accidentally missed.')+(missables.length?'<details class="daily-plan-accordion" open><summary>Missable reminders · '+missables.length+'</summary>'+dailyPlanTextRows(missables,'No missable reminders indexed for this date.',d,true)+'</details>':'')+'</section>';
+ }
  if(!record){
   const r=scheduleDay(d),weather=weatherFor(d);
   const freeTime=r?'Afternoon '+(slotLabels[r[2]]||'Unverified')+' · Evening '+(slotLabels[r[3]]||'Unverified'):'Exact time-slot restrictions are not indexed.';
