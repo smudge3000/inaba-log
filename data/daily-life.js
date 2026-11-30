@@ -1182,7 +1182,7 @@ const schoolAnswers=[
   "Cooking",
   1,
   2,
-  "Deep fry",
+  "Deep fry them",
   "Daigaku-imo"
  ],
  [
