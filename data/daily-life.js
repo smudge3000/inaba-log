@@ -1263,7 +1263,7 @@ const schoolAnswers=[
   1,
   1,
   "First option (top)",
-  "Kanji illustration"
+  "Kobo's kanji mistake"
  ],
  [
   "2011-07-20",
