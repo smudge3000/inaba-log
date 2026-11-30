@@ -227,19 +227,19 @@ The next indexed rank-up dialogue stage adds eight records beyond the initial ne
 | `priestess-4-5` | Priestess 4→5 | — | Three prompts; zero-point alternatives retained |
 | `hierophant-4-5` | Hierophant 4→5 | — | Expression 4 rank gate; tied highest answers retained |
 | `justice-3-4` | Justice 3→4 | — | Four dialogue prompts; automatic scene CP is not treated as an answer |
-| `strength-4-5-basketball` | Strength 4→5 | Basketball / Kou | Basketball data only; soccer data remains separate |
+| `strength-4-5-basketball` | Strength 4→5 | Basketball branch | Basketball data only; soccer data remains separate |
 | `temperance-3-4` | Temperance 3→4 | — | Four CP-bearing prompts |
-| `sun-4-5-music` | Sun 4→5 | Music / Ayane | CP-bearing dialogue only; Music data remains separate from Drama |
+| `sun-4-5-music` | Sun 4→5 | Music branch | CP-bearing dialogue only; Music data remains separate from Drama |
 | `jester-3-4` | Jester 3→4 | — | Two CP-bearing prompts |
 
 ### Provenance and confidence
 
 - Primary CP source: GameFAQs, TenSquare3, *Social Links - Rank Up Events: Base Values and Responses*, version 2.8.7, updated 2025-12-18: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses
-- The new records use `source: gamefaqs` and `confidence: single_source`. This is intentional: no independent P4G source has been recorded that independently verifies the exact CP value for every new answer. Do not upgrade these records to cross-checked or in-game-checked without evidence.
+- The new records use `source: gamefaqs` and `confidence: single_source` for exact CP values. RPG Site independently corroborates the Hierophant 4→5 Expression 4 gate and the relative best choices, but its compact score scale does not independently verify GameFAQs's exact base CP values. Do not upgrade the CP confidence to cross-checked or in-game-checked without matching-unit evidence.
 - The source's 1.51× matching-Arcana Persona multiplier remains a separate modifier. Stored answer values remain base CP.
 - The UI derives selectable-best and tied-best labels from the currently available choices. A stat-locked option is not described as the selectable best; lower, tied and higher locked options remain distinct.
 - The Hierophant 4→5 rank-level Expression 4 gate is stored separately from choice-level requirements. The Sun Music 4→5 Understanding 3 requirement applies only to the individual top-scoring answer.
-- The Music scene's “Talk to her” / “Leave her alone” choice is excluded because it is a non-point scene branch. Its subsequent CP-bearing dialogue is indexed. The Basketball branch remains Kou-only.
+- The Music scene's “Talk to her” / “Leave her alone” choice is excluded because it is a non-point scene branch. Its subsequent CP-bearing dialogue is indexed. The Basketball branch remains isolated from the soccer branch.
 - Chariot 3→4 is intentionally not included in this batch: its source section includes a relationship-sensitive scene choice that needs a separate classification audit before it can be indexed safely.
 
 These records are available only when the user's explicitly tracked rank makes that rank the next eligible record, and the existing identity/branch gates pass. The expansion does not seed or alter personal progress.
