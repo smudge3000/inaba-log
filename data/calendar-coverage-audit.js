@@ -181,6 +181,21 @@ function calendarCoverageJuneJobShiftRecord(date, record) {
   const detail = "Weekly timetable candidates: " + candidates.join(" ") + " Daily worktable options are Envelope Folder (daily), Translator (daily; Knowledge Rank 2) and Crane Folder (daily; Diligence Rank 2). Actual availability depends on accepting each job, meeting its stat gate, and having a free time slot; fixed story events can block a listed shift. These are reference candidates, not confirmed shifts in the user's save.";
   return {value:candidates,detail,sources:["Megami Tensei Wiki Part-Time Jobs","GameFAQs Activities guide"]};
 }
+const mayJobShiftAudit = {
+  "2011-05-23": {status:"save_dependent",detail:"Potential Daycare Assistant afternoon shift (Monday) and daily home worktable jobs. The afternoon forecast is Cloudy after morning Rain, so the no-rain daycare condition is not fully resolved for this date. Actual availability depends on the job having been accepted, the weather gate and a free daytime slot; Eri's link requires two completed shifts.",sources:["RPG Site Part-Time Jobs","Megami Tensei Wiki Part-Time Jobs","Steam Community Social Links guide"]},
+  "2011-05-24": {status:"save_dependent",detail:"No external Daycare/Hospital/Tutor/Pub shift is on this Tuesday before the May 25 night-job posting. Daily home worktable jobs remain possible: Envelope Constructor, Translator (Knowledge 2) and Origami Crane Folder (Diligence 2). Actual work depends on prior application, stat gates and a free slot.",sources:["Megami Tensei Wiki Part-Time Jobs","RPG Site Part-Time Jobs"]},
+  "2011-05-25": {status:"source_conflict",detail:"New night jobs post today. Potential Pub Dishwasher and Hospital Janitor shifts are both on their first eligible night; Tutor can be applied for but Wednesday is not a Tutor shift day. Pub Dishwasher's Understanding gate conflicts (Rank 2 in Megami Tensei Wiki, Reliable/Rank 3 in Neoseeker, none stated by RPG Site); salary also differs. Hospital Janitor requires Diligence 3. A job posting/application is not proof of acceptance or a completed shift. Daily home worktable jobs remain separate.",sources:["Neoseeker May walkthrough (indexed excerpts; direct page retrieval blocked)","RPG Site Part-Time Jobs","Megami Tensei Wiki Part-Time Jobs","Megami Tensei Wiki Golden calendar"]},
+  "2011-05-26": {status:"save_dependent",detail:"Potential Pub Dishwasher, Hospital Janitor and Tutor night shifts (Thursday). Hospital Janitor requires Diligence 3; Tutor requires Understanding 5. If a night-only job was accepted, Neoseeker and the GameFAQs Nintendo Switch walkthrough say to speak with Dojima today for permission to leave at night while he is home; this is a separate interaction, not a shift. The Hospital Janitor's second-shift Devil-link activation depends on whether a first shift was completed May 25. Rain-related restrictions on job shifts versus Social Link meetings are not fully reconciled.",sources:["Neoseeker May walkthrough (indexed excerpts; direct page retrieval blocked)","GameFAQs RagingTasmanian Nintendo Switch walkthrough","RPG Site Part-Time Jobs","Megami Tensei Wiki Part-Time Jobs","Megami Tensei Wiki Golden calendar","Steam Community Social Links guide"]},
+  "2011-05-27": {status:"save_dependent",detail:"Potential Daycare Assistant (Friday afternoon), Hospital Janitor (Friday night) and Pub Dishwasher (any night) shifts. Daycare's afternoon forecast is Cloudy after morning Rain; the exact effect of earlier rain on the later shift is not established. Hospital requires Diligence 3. Pub Dishwasher's stat gate remains disputed. Actual shifts depend on acceptance and free slots.",sources:["RPG Site Part-Time Jobs","Megami Tensei Wiki Part-Time Jobs","Neoseeker May walkthrough (indexed excerpts; direct page retrieval blocked)"]},
+  "2011-05-28": {status:"save_dependent",detail:"Potential Daycare Assistant (Saturday afternoon), Tutor (Saturday night) and Pub Dishwasher (any night) shifts. Daycare is not marked rainy in the afternoon. Tutor requires Understanding 5; Pub Dishwasher's stat gate remains disputed. Eri's link and job shifts remain separate; the Temperance link requires two completed daycare shifts.",sources:["RPG Site Part-Time Jobs","Megami Tensei Wiki Part-Time Jobs","Steam Community Social Links guide"]},
+  "2011-05-29": {status:"save_dependent",detail:"Pub Dishwasher is the only newly posted external job with a Sunday-night shift. Daily home worktable jobs remain possible. No Hospital Janitor, Tutor or Daycare shift is on the published weekday schedule. Pub acceptance and its disputed Understanding gate remain save/source dependent.",sources:["RPG Site Part-Time Jobs","Megami Tensei Wiki Part-Time Jobs"]},
+  "2011-05-30": {status:"save_dependent",detail:"Potential Daycare Assistant (Monday afternoon) and Pub Dishwasher (any night) shifts, plus daily home worktable jobs. Daycare is not marked rainy in the afternoon. Actual work depends on accepted-job state and available time.",sources:["RPG Site Part-Time Jobs","Megami Tensei Wiki Part-Time Jobs"]},
+  "2011-05-31": {status:"save_dependent",detail:"Potential Tutor (Tuesday night) and Pub Dishwasher (any night) shifts, plus daily home worktable jobs. Tutor requires Understanding 5; Pub Dishwasher's stat gate remains disputed. No Daycare or Hospital Janitor shift is on the published weekday schedule.",sources:["RPG Site Part-Time Jobs","Megami Tensei Wiki Part-Time Jobs"]}
+};
+function calendarCoverageMayJobShiftRecord(date, record) {
+  const audit = mayJobShiftAudit[date];
+  return audit ? {value:record?.jobShifts || null, detail:audit.detail, sources:audit.sources} : null;
+}
 function calendarCoverageDatebookRecord(date) {
   if (typeof mayCalendarData !== "undefined" && mayCalendarData[date]) return mayCalendarData[date];
   if (typeof juneCalendarData !== "undefined" && juneCalendarData[date]) return juneCalendarData[date];
@@ -217,6 +232,7 @@ function calendarCoverageForDate(date) {
   const push = (key,label,value,detail,sourceLabels=[]) => {
     let status = calendarCoverageHasContent(value) ? calendarCoverageStatusForEntry(value,date,key) : "not_researched";
     if (key === "phoneInvitations" && (date === "2011-06-11" || date === "2011-06-12")) status = "source_conflict";
+    if (key === "jobShifts" && month === "05" && mayJobShiftAudit[date]) status = mayJobShiftAudit[date].status;
     if (key === "dayOffInvites" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "studyActivities" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "jobShifts" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
@@ -302,7 +318,7 @@ function calendarCoverageForDate(date) {
       detail = juneShopStockAudit[date] || "";
       sourceLabels = juneShopStockSources[date] || [];
     } else if (key === "jobShifts") {
-      const shiftRecord = month === "06" ? calendarCoverageJuneJobShiftRecord(date, record) : null;
+      const shiftRecord = month === "06" ? calendarCoverageJuneJobShiftRecord(date, record) : month === "05" ? calendarCoverageMayJobShiftRecord(date, record) : null;
       value = shiftRecord ? shiftRecord.value : null;
       detail = shiftRecord ? shiftRecord.detail : "Exact shift dates, accepted-job prerequisites and completion state are not yet indexed for this month. Do not infer a shift from a job posting or a Social Link candidate.";
       sourceLabels = shiftRecord ? shiftRecord.sources : [];
