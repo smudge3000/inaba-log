@@ -11,7 +11,7 @@ The published v0.8.9 Persona Index provides browser-native autocomplete suggesti
 Inaba Log distinguishes generic gameplay reference information from story/route revelations.
 
 - **Persona reference:** generic stats, affinities, natural skills, inheritance and fusion ingredients are visible for the 90 full profiles. Acquisition routes, Social Link/story prerequisites, Shuffle Time locations and provenance remain encounter-gated. The 115 summary-only records do not gain invented details.
-- **Enemy reference:** generic enemy names, levels, HP and weaknesses are visible in currently available indexed dungeons without a Seen flag. Seen remains personal progress tracking. Later-area sections and boss/story-specific details retain progression safeguards.
+- **Enemy reference:** generic enemy names, levels, HP and weaknesses are visible in currently available indexed dungeons without a Seen flag. Bathhouse floor lists show names only for floors explicitly marked reached. Seen remains personal progress tracking. Later-area sections and boss/story-specific details retain progression safeguards.
 - **Daily Plan:** names, interaction candidates, conditions, activity details and missable reminders are visible for the tracked in-game day and up to seven days ahead without identity confirmation. Details beyond seven days remain hidden.
 - **Story protection:** major unencountered story revelations and story/route-specific information remain protected.
 
