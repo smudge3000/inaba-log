@@ -672,7 +672,9 @@ Added three records: Magician 5→6, Justice 4→5 and Jester 4→5. Exact promp
  
 Validation for stage 3: GitHub Actions run 46340223785 passed **565/565** smoke checks with zero failures on application/test checkpoint `c1193ce49e7b5e4d9163078b88f4b7b51af46d46`. Exact CP values remain single-source; automated tests do not constitute in-game verification.
 
-## Current release and verification status — v0.8.4 (2026-11-29)
+## Current release and verification status — v0.8.5 (2026-11-30)
+
+PR #35 is merged to main at 7a9299510224a3a032171a9ff5666937c2a7ce26. GitHub Pages deployment run [46344155040](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155040) succeeded. Post-merge main smoke run [46344155206](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155206) passed **586/586**. The June category batch is being prepared on research/calendar-june-category-batch-2026-11-30 as candidate v0.8.6; it is not live until its PR is reviewed, merged and deployed. Real-browser visual QA remains outstanding.
 
 The v0.8.4 candidate is now published. PR #33 merged to `main` at `348022c3dc8867b267f5d965140085b74c614b8b`; GitHub Pages deployment run 46341206460 completed successfully, and post-merge smoke run 46341207225 completed successfully. The final PR-head suite passed 565/565 on `9509cf4e7827d365c64745a188b393cabcc62725` using a mocked DOM. The actual live URL could not be loaded during the verification session, so visual desktop/mobile QA is not claimed. Historical pre-merge candidate statements in older dated entries are retained as historical snapshots.
 
@@ -694,14 +696,15 @@ The current datebook records a phone invitation at home on June 11 for a conditi
 
 ### Category-level findings and remaining work
 
-- **Fusion forecasts:** the current June module has 14 dated forecasts. The Golden calendar's June Fusion Forecast table lists the corresponding forecast dates and conditions. This supports the existing indexed entries but does not establish in-game confirmation or verify every displayed effect/translation.
-- **Classroom and cooking:** SAMURAI GAMERS and the Golden calendar's Points and Stats section provide dated answer/cooking evidence. Existing answer records should be compared line by line for exact wording, time period and result. A missing entry in the current answer catalogue is not proof that no answer exists.
-- **Shop stock:** SAMURAI GAMERS lists dated TV-shopping/mail-order offers; the Golden calendar lists several shop restocks. The current audit marks only dates with explicit dated evidence as indexed; item-by-item stock, prices and alternate offers still need reconciliation.
-- **Optional hangouts and invitations:** keep ordinary evening candidate lists, special invitations, phone calls and accepted invitation outings as separate categories. The June 11/12 timing conflict remains open.
-- **Study opportunities:** no category-wide absence conclusion is made. A lack of a structured study field is Not researched / not indexed, not Verified no entry.
-- **Job shifts:** exact dates, shift outcomes and prerequisites are not comprehensively indexed. Do not infer a shift from a job posting or from a Social Link candidate.
-- **Missables:** existing reminders are candidates to verify, not proof that the reminder set is complete.
-- **Books:** dated book records need separate checking against bookstore restocks, quest rewards and other acquisition routes.
+- **Fusion forecasts:** the June module has 14 dated forecasts. Thirteen dates (2, 3, 4, 7, 9, 10, 12, 13, 14, 21, 24, 28 and 30) are supported by both SAMURAI GAMERS and the Golden calendar. June 27 remains a condition conflict: the Golden calendar lists a Jester-Arcana material, while SAMURAI GAMERS lists Hunger-Arcana. Keep the current Jester wording as a candidate only.
+- **Classroom and cooking:** eight dated June answer/cooking records (June 8, 12, 13, 15, 20, 27, 29 and 30) are present in both SAMURAI GAMERS and the Golden calendar's Points and Stats section. June 12 and June 29 cooking wording varies slightly; the in-game prompt remains authoritative.
+- **Shop stock:** June TV Shopping dates are June 5, 12, 19 and 26. June 5, 12 and 19 bundles are cross-listed; June 26's second bundle price is disputed (¥3,980 in GameFAQs/Golden calendar vs ¥3,900 in SAMURAI GAMERS, with Purified/Purifying Salt wording). June 5 Shiroku Store items are itemized. June 6 and 10 Shiroku Pub updates are indexed, but the exact date-specific item changes remain unresolved. June 11 and 28 bookstore stock is itemized. Croco Fur dates and prices are listed separately; the Agent Set date remains disputed (June 11 vs June 19), and Cleaning Uniform requires the Hospital Janitor job.
+- **Optional hangouts and invitations:** the seven June evening-hangout dates in the current data match the TenSquare3 Social Activities Breakdown. Keep these separate from ordinary evening Social Link candidates. The June 11/12 phone timing conflict remains open; the June 12 outing depends on accepting the invitation.
+- **Study opportunities:** June is source-reviewed as having no separate Study marker in the Golden calendar availability matrix and no dated study/group-study opportunity in the monthly walkthrough summaries consulted. This is a June/source-scoped absence only; ordinary at-home studying and other activities are separate. Do not generalize to other months.
+- **Special day-off invitations:** all 30 June dates are verified-no-entry after checking the June event schedule, monthly walkthrough sources and TenSquare3 invitation index. The Golden calendar matrix's “Special” marker means Jester-only rank-dependent availability, not a Special Social Link Invite. The June 12 regular invitation is a separate category.
+- **Job shifts:** June potential off-site shifts are now mapped from the weekly timetable: Daycare Assistant on Monday/Friday/Saturday in non-rainy afternoon weather; Hospital Janitor on Wednesday/Thursday/Friday evenings (Diligence Rank Strong); Tutor on Tuesday/Thursday/Saturday evenings (Understanding Rank Saintly). These are conditional candidates only: accepted-job state, stat gates and story-occupied slots still matter. Daily worktable jobs and Pub dishwashing are separate recurring options.
+- **Missables:** June reminders are recorded for the June 4 deadline, the June 11 phone trigger, the conditional June 12 outing and the June 17 Courage-gated interaction. June 8's optional boss availability is not categorized as a missable deadline.
+- **Books:** June 1 English Made Easy and Easy Origami, June 11 Forever Macho/100 Ghost Stories/Catching Bugs, and June 28 Short on Cash/Expert Fishing are now source-attributed. The Golden-specific Forever Macho item page explicitly distinguishes original Persona 4 (June 1) from Persona 4 Golden (June 11), resolving the apparent date conflict.
 
 ### Audit policy
 
@@ -710,6 +713,34 @@ The new per-date audit distinguishes: Not researched / not indexed; Indexed but 
 
 ### June cross-source classifications
 
-The first audit pass now distinguishes entries corroborated by more than one consulted source from entries that are merely indexed. The June fusion forecast dates (2, 3, 4, 7, 9, 10, 12, 13, 14, 21, 24, 27, 28 and 30) are listed in both SAMURAI GAMERS and the Golden calendar. Dated classroom/cooking answers on June 8, 12, 13, 15, 20, 27, 29 and 30 are also present in both. The June 12 and June 29 cooking instructions use slightly different English wording between sources; retain the in-game prompt as the final authority. TV-shopping offer dates June 5, 12, 19 and 26 are cross-listed; exact item stock remains source-derived rather than in-game confirmed. The June 11 and June 28 book entries are cross-referenced against the listed bookstore restocks.
+The first audit pass distinguishes corroborated entries from entries that are merely indexed. Thirteen June fusion forecast conditions are cross-listed; June 27 remains a Jester-versus-Hunger source conflict. Eight classroom/cooking dates are cross-listed, with wording variations on June 12 and June 29. TV Shopping dates June 5, 12, 19 and 26 are all indexed; June 26's second-bundle price/name remains disputed. The June 1, 11 and 28 bookstore entries have been reconciled against the TenSquare3 Books guide and the Golden-specific item references. In particular, the Forever Macho item page explicitly gives June 1 for original Persona 4 and June 11 for Persona 4 Golden.
 
-The audit's `source_cross_checked` state means multiple consulted sources support the dated entry. It does not mean the event was observed in the user's save or that every route prerequisite has been verified. The June day-off invitation category is currently `verified_no_entry` for all 30 dates because the full June schedule and the two monthly walkthroughs were checked and no special/day-off invite is listed; the June 12 regular invite remains separate. This is absence from the consulted source set, not a universal claim about every save or route.
+The audit's source_cross_checked state means multiple consulted sources support the dated entry. It does not mean the event was observed in the user's save or that every route prerequisite has been verified. The June day-off invitation category is verified_no_entry for all 30 dates based on the June event schedule, monthly walkthroughs and TenSquare3 Social Activities Breakdown. The Golden calendar's “Special” matrix marker is Jester-only rank-dependent availability, not a special invitation. The June 12 regular invite remains separate. This is absence from the consulted source set, not a universal claim about every save or route.
+
+
+## June category research batch — candidate v0.8.6 (2026-11-30)
+
+### Additional sources consulted
+
+- **TenSquare3 — Social Activities Breakdown:** https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-activities-breakdown. The seven June optional-evening-hangout dates match the current indexed June keys. The same guide separately indexes special day-off invitations; no June special invite is listed.
+- **TenSquare3 — Books:** https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/books. June 1 stock includes English Made Easy and Easy Origami; June 11 includes Forever Macho, 100 Ghost Stories and Catching Bugs; June 28 includes Short on Cash and Expert Fishing.
+- **Megami Tensei Wiki — Forever Macho:** https://megatenwiki.com/wiki/Forever_Macho. Its Obtaining table explicitly separates original Persona 4 (June 1) from Persona 4 Golden (June 11). This resolves the apparent Forever Macho date conflict rather than leaving it as an unresolved Golden discrepancy.
+- **GameFAQs — Activities:** https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/activities. Used for Shiroku Store stock, weekly job days, TV Shopping bundles, books and the older costume/item schedule. Its Forever Macho June 1 line is superseded for P4G by the Golden-specific item page and TenSquare3 Books.
+- **GameFAQs — Item List:** https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/item-list. Used for item and costume date cross-checks.
+- **TenSquare3 — Costumes:** https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/costumes. Used for Croco Fur prices and Agent Set date; its Agent Set June 19 date differs from the older GameFAQs Activities/Costume records that list June 11.
+- **Quest Compendium — Part-Time Jobs:** https://questcompendium.com/guides/persona-4-golden/part-time-jobs/ and **Megami Tensei Wiki — Part-Time Jobs:** https://megatenwiki.com/wiki/Part-Time_Jobs. These corroborate the weekly timetable and rank/weather requirements. Datebook shifts remain candidates, not guaranteed work sessions.
+
+### June batch decisions
+
+- June study opportunities and special day-off invitations are now source-scoped verified-no-entry categories for June only. The former is not a claim that at-home studying is unavailable. The latter is not a claim that ordinary invitations do not exist.
+- The seven optional evening hangout dates remain route-specific candidates, attributed to TenSquare3 rather than generic monthly walkthrough labels.
+- The June 11/12 phone call timing remains a source conflict. The invitation trigger, acceptance condition and June 12 outing are separate audit rows.
+- The June 4 deadline, June 11 phone trigger, June 12 conditional outing and June 17 Courage-gated interaction are the June missable reminders. The June 8 optional boss availability remains an event note, not a deadline.
+- June 1/11/28 books are cross-referenced. Forever Macho is June 11 in P4G; the June 1 date belongs to original Persona 4. June 1 English Made Easy/Easy Origami stock is also cross-listed.
+- June 27 fusion condition remains disputed (Jester vs Hunger Arcana). June 26 TV Shopping price/name remains disputed (¥3,980 vs ¥3,900; Purified vs Purifying Salt).
+- June shop entries now itemize the June 5 Shiroku Store additions and TV Shopping bundles, June 11/28 bookstore stock, and Croco Fur availability/prices. June 6/10 Shiroku Pub restock dates remain indexed but lack a verified item-by-item change list. Agent Set availability is disputed between June 11 and June 19; Cleaning Uniform requires the Hospital Janitor job.
+- June part-time shift candidates are mapped from weekday/weather tables. Daycare is Monday/Friday/Saturday in non-rainy afternoon weather; Hospital Janitor is Wednesday/Thursday/Friday evenings with Diligence Rank Strong; Tutoring is Tuesday/Thursday/Saturday evenings with Understanding Rank Saintly. Job acceptance and free time remain save-/event-dependent; the app does not store the user's accepted jobs.
+
+### Source and safety limits
+
+Neoseeker's June page still returns HTTP 403 to direct retrieval; only its indexed excerpts were used. The Golden calendar is guidebook-derived and warns of possible date discrepancies. The audit remains reference-only. No personal progress, accepted job, quest state, save schema or localStorage field was added. The seven-day future-detail boundary, encounter confirmation, quest-state personalization and spoiler filtering remain unchanged.
