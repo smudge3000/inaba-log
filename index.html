@@ -177,7 +177,7 @@ function dailyPlanDatebookContent(d){
   ['Other optional outings',record.optionalOutings]
  ].filter(([,items])=>Array.isArray(items)&&items.length);
  const extrasVisible=extras.reduce((n,[,items])=>n+items.filter(x=>identityCandidateVisible(x,d)).length,0);
- const extrasHtml=extras.length?'<details class="daily-plan-accordion"><summary>Invitations and optional activities'+(extrasVisible?' · '+extrasVisible:'')+'</summary>'+extras.map(([label,items])=>'<div class="daily-plan-subsection"><h4>'+esc(label)+'</h4>'+dailyPlanCandidateRows(items,'No entries indexed for this date.',d)+'</div>').join('')+'</details>':'';
+ const extrasHtml=extras.length?'<details class="daily-plan-accordion"><summary>Invitations and optional activities'+(extrasVisible?' · '+extrasVisible:'')+'</summary>'+extras.map(([label,items])=>'<div class="daily-plan-subsection"><h4>'+esc(label)+'</h4>'+(items.some(x=>Array.isArray(x)&&x.length>3)?dailyPlanEventRows(items,d):dailyPlanCandidateRows(items,'No entries indexed for this date.',d))+'</div>').join('')+'</details>':'';
  const jobShiftAudit=coverageAudit.categories.find(x=>x.key==='jobShifts'),jobShiftRows=Array.isArray(jobShiftAudit?.value)?jobShiftAudit.value:[];
  const jobShiftHtml=jobShiftRows.length?'<details class="daily-plan-accordion"><summary>Potential part-time job shifts · '+jobShiftRows.length+'</summary>'+dailyPlanCandidateRows(jobShiftRows,'No potential job shifts indexed for this date.',d)+'<p class="small">These are possible schedule slots, not confirmation that a job was accepted or worked. Check the job requirement, Dojima\'s night permission and story-time restrictions.</p></details>':'';
  const booksToday=books.filter(b=>b[0]===d);
