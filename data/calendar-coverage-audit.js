@@ -4,6 +4,8 @@
 const calendarCoverageSourceLabels = {
   goldenCalendar: "Megami Tensei Wiki Golden calendar",
   samuraiMay: "SAMURAI GAMERS May walkthrough",
+  samuraiJune: "SAMURAI GAMERS June walkthrough",
+  neoseekerJune: "Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)",
   samuraiJuly: "SAMURAI GAMERS July walkthrough",
   neoseekerJuly: "Neoseeker July walkthrough",
   neoseekerAugust: "Neoseeker August walkthrough",
@@ -12,11 +14,12 @@ const calendarCoverageSourceLabels = {
   neoseekerNovember: "Neoseeker November walkthrough",
   zoel: "Zoel/GameFAQs chronological walkthrough",
   zoelWalkthrough: "Zoel/GameFAQs chronological walkthrough",
-  socialActivities: "Social Activities reference",
+  socialActivities: "TenSquare3 Social Activities Breakdown",
+  tenSquareBooks: "TenSquare3 Books guide",
   keyDates: "Key-date reference",
   gamefaqs: "GameFAQs walkthrough",
   questGuide: "Quest guide",
-  gamefaqsActivities: "GameFAQs activities reference",
+  gamefaqsActivities: "GameFAQs Activities guide",
   itemsReference: "Items reference"
 };
 function calendarCoverageSourceDisplay(sourceId) {
@@ -38,15 +41,50 @@ const calendarCoverageCategoryDefinitions = [
   ["jobShifts","Part-time job shifts","jobShifts"]
 ];
 const juneShopStockAudit = {
-  "2011-06-05": "TV-shopping offers are listed by SAMURAI GAMERS; exact stock is source-indexed, not confirmed in-game.",
-  "2011-06-06": "A general-store restock is listed in the Golden calendar; item-by-item stock is not yet reconciled.",
-  "2011-06-10": "A pub restock is listed in the Golden calendar; item-by-item stock is not yet reconciled.",
-  "2011-06-11": "A bookstore restock is listed in the Golden calendar; title and price reconciliation remains open.",
-  "2011-06-12": "Mail-order offers are listed by SAMURAI GAMERS; treat the published offer as a dated guide entry, not a purchase record.",
-  "2011-06-19": "TV-shopping and a store restock are listed; exact stock is not fully reconciled.",
-  "2011-06-26": "TV-shopping offers are listed by SAMURAI GAMERS; exact stock is source-indexed, not confirmed in-game.",
-  "2011-06-28": "A bookstore restock is listed in the Golden calendar; title and price reconciliation remains open."
+  "2011-06-05": "TV Shopping: choose one bundle — Jingi Fundoshi + 2 Slimming Food (¥11,800), or Inaba Trout + 2 Amber Seema (¥2,980). Shiroku Store adds Ointment (¥1,600), Medical Kit (¥3,400), San-zun Tama (¥850), Dry Ice (¥850), Yashichi (¥850) and Tesla Coil (¥850). Published stock only; no purchase is recorded.",
+  "2011-06-06": "The Golden calendar marks a Shiroku Pub product update. The consulted item guide describes the Pub's gem-for-weapon trades but does not identify a June 6 item-by-item stock change; retain the date as indexed, with exact stock unresolved.",
+  "2011-06-10": "The Golden calendar marks another Shiroku Pub product update. No consulted source itemizes a separate June 10 stock change; do not infer new weapons from the general gem-trade list.",
+  "2011-06-11": "Yomenaido Bookstore restock: Forever Macho (¥1,200), 100 Ghost Stories (¥3,400) and Catching Bugs (¥1,800). Forever Macho's first-sale date conflicts: Neoseeker and TenSquare3 Books list June 11; an older GameFAQs Activities table lists June 1. See the Books audit on both dates.",
+  "2011-06-12": "TV Shopping: choose one bundle — Fire Suppressor + 2 Herbal Pill (¥4,980), or Balm of Life + 4 Curse Paper (¥2,980). The offer is a dated guide entry, not a purchase record.",
+  "2011-06-13": "The Golden calendar lists summer uniforms, summer clothes and summer uniforms with glasses becoming available. Exact shop stock/price details are not itemized in the consulted monthly sources.",
+  "2011-06-19": "TV Shopping: choose one bundle — Power Belt + 2 Herbal Pill (¥4,980), or Huge Fish + 4 Ice Cube (¥9,800). Croco Fur clothing updates include Cool Trunks (¥9,800), Summer Trunks (¥9,800), Striped Bikini (¥24,980) and Trim Bikini (¥24,980). Published stock only; no purchase is recorded.",
+  "2011-06-26": "TV Shopping: choose one bundle — Myth-like Sword + 2 Herbal Pill (¥9,800), or 2 Purifying Salt + 2 Segaki Rice (¥3,980). The offer is a dated guide entry, not a purchase record.",
+  "2011-06-28": "Yomenaido Bookstore restock: Short on Cash (¥1,500) and Expert Fishing (¥4,800). Cross-listed in the Golden calendar and GameFAQs book references."
 };
+const juneShopStockSources = {
+  "2011-06-05": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
+  "2011-06-06": ["Megami Tensei Wiki Golden calendar","GameFAQs Activities guide"],
+  "2011-06-10": ["Megami Tensei Wiki Golden calendar","GameFAQs Activities guide"],
+  "2011-06-11": ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide","GameFAQs Activities guide","Megami Tensei Wiki Golden calendar"],
+  "2011-06-12": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
+  "2011-06-13": ["Megami Tensei Wiki Golden calendar","SAMURAI GAMERS June walkthrough"],
+  "2011-06-19": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
+  "2011-06-26": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
+  "2011-06-28": ["GameFAQs Activities guide","TenSquare3 Books guide","Megami Tensei Wiki Golden calendar"]
+};
+const juneBookDateAudit = {
+  "2011-06-01": {
+    detail: "Alternate acquisition-date candidate: an older GameFAQs Activities table lists Forever Macho on June 1, while Neoseeker's June walkthrough and TenSquare3's Books table list June 11. The catalogue retains June 11 as the better-supported date; check in-game stock rather than treating June 1 as confirmed.",
+    sources: ["GameFAQs Activities guide","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide"]
+  },
+  "2011-06-11": {
+    detail: "The three listed bookstore books are Forever Macho, 100 Ghost Stories and Catching Bugs. Forever Macho's date conflicts: Neoseeker and TenSquare3 Books list June 11, while an older GameFAQs Activities table lists June 1. June 11 remains the better-supported catalogue date, not an in-game confirmation.",
+    sources: ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide","GameFAQs Activities guide","Megami Tensei Wiki Golden calendar"]
+  }
+};
+function calendarCoverageJuneJobShiftRecord(date, record) {
+  const weekday = record?.weekday || "";
+  const weather = Array.isArray(record?.weather) ? record.weather : [];
+  const rainy = weather.some(period => /rain/i.test(String(period)));
+  const candidates = [];
+  if (["Monday","Friday","Saturday"].includes(weekday) && !rainy) candidates.push("Potential job shift: Daycare Assistant (daytime; Monday/Friday/Saturday, not in rain).");
+  if (["Wednesday","Thursday","Friday"].includes(weekday)) candidates.push("Potential job shift: Hospital Janitor (evening; Wednesday/Thursday/Friday; requires the accepted job and Diligence Rank Strong).");
+  if (["Tuesday","Thursday","Saturday"].includes(weekday)) candidates.push("Potential job shift: Tutoring (evening; Tuesday/Thursday/Saturday; requires the accepted job and Understanding Rank Saintly).");
+  const detail = candidates.length
+    ? "Weekly timetable candidates: " + candidates.join(" ") + " Actual availability still depends on accepting the job, meeting its stat gate, and having a free time slot; fixed story events can block a listed shift. Daily worktable jobs and Pub dishwashing are separate recurring options."
+    : "No off-site shift is listed by the consulted weekly timetable for this weekday/weather. Daily worktable jobs and Pub dishwashing are separate recurring options; this does not mean no work is available.";
+  return {value:candidates,detail,sources:["GameFAQs Activities guide"]};
+}
 function calendarCoverageDatebookRecord(date) {
   if (typeof mayCalendarData !== "undefined" && mayCalendarData[date]) return mayCalendarData[date];
   if (typeof juneCalendarData !== "undefined" && juneCalendarData[date]) return juneCalendarData[date];
@@ -83,10 +121,13 @@ function calendarCoverageForDate(date) {
     let status = calendarCoverageHasContent(value) ? calendarCoverageStatusForEntry(value,date,key) : "not_researched";
     if (key === "phoneInvitations" && (date === "2011-06-11" || date === "2011-06-12")) status = "source_conflict";
     if (key === "dayOffInvites" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
+    if (key === "studyActivities" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
+    if (key === "jobShifts" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "classroomCooking" && answers.length) status = "indexed_unverified";
     if (key === "classroomCooking" && month === "06" && ["2011-06-08","2011-06-12","2011-06-13","2011-06-15","2011-06-20","2011-06-27","2011-06-29","2011-06-30"].includes(date)) status = "source_cross_checked";
     if (key === "books" && datedBooks.length) status = "indexed_unverified";
-    if (key === "books" && month === "06" && ["2011-06-11","2011-06-28"].includes(date)) status = "source_cross_checked";
+    if (key === "books" && month === "06" && juneBookDateAudit[date]) status = "source_conflict";
+    if (key === "books" && month === "06" && date === "2011-06-28") status = "source_cross_checked";
     if (key === "shopStock" && month === "06" && juneShopStockAudit[date]) status = "indexed_unverified";
     if (key === "shopStock" && month === "06" && ["2011-06-05","2011-06-12","2011-06-19","2011-06-26"].includes(date)) status = "source_cross_checked";
     if (key === "walkthroughReferences" && sources.length) status = sourceConflict ? "source_conflict" : "indexed_unverified";
@@ -108,27 +149,44 @@ function calendarCoverageForDate(date) {
       if (date === "2011-06-29") detail = "The cooking method is listed by both June guides; wording varies slightly around cutting the opening and checking for juice. Treat the in-game lunch prompt as final.";
       sourceLabels = month === "06" ? ["SAMURAI GAMERS","Megami Tensei Wiki"] : [];
     } else if (key === "books") {
-      value = datedBooks;
-      detail = datedBooks.length ? "A dated book entry exists; verify first availability, stock, price and acquisition route." : "";
-      sourceLabels = datedBooks.length && month === "06" ? ["Neoseeker June","Megami Tensei Wiki Golden calendar"] : [];
+      if (month === "06" && juneBookDateAudit[date]) {
+        value = juneBookDateAudit[date].detail;
+        detail = juneBookDateAudit[date].detail;
+        sourceLabels = juneBookDateAudit[date].sources;
+      } else {
+        value = datedBooks;
+        detail = datedBooks.length ? "A dated book entry exists; verify first availability, stock, price and acquisition route." : "";
+        sourceLabels = datedBooks.length && month === "06" ? ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","Megami Tensei Wiki Golden calendar"] : [];
+      }
     } else if (key === "walkthroughReferences") {
       value = sources.length || record?.availabilitySource;
       detail = value ? (record?.availabilityNotes || dateNote.note || "A monthly/datebook source reference is attached; daily candidate lists remain route-specific.") : "";
-      sourceLabels = month === "06" ? ["Neoseeker June","SAMURAI GAMERS June","Megami Tensei Wiki Golden calendar"] : sources.map(calendarCoverageSourceDisplay);
+      sourceLabels = sources.map(calendarCoverageSourceDisplay);
     } else if (key === "shopStock") {
       value = month === "06" ? juneShopStockAudit[date] : null;
       detail = juneShopStockAudit[date] || "";
-      sourceLabels = !detail ? [] : ["2011-06-05","2011-06-12","2011-06-19","2011-06-26"].includes(date) ? ["Neoseeker June","SAMURAI GAMERS June","Megami Tensei Wiki Golden calendar"] : ["Megami Tensei Wiki Golden calendar"];
+      sourceLabels = juneShopStockSources[date] || [];
     } else if (key === "jobShifts") {
-      value = null;
-      detail = "Exact shift dates, accepted-job prerequisites and completion state are not comprehensively indexed. Do not infer a shift from a job posting or a Social Link candidate.";
+      const shiftRecord = month === "06" ? calendarCoverageJuneJobShiftRecord(date, record) : null;
+      value = shiftRecord ? shiftRecord.value : null;
+      detail = shiftRecord ? shiftRecord.detail : "Exact shift dates, accepted-job prerequisites and completion state are not yet indexed for this month. Do not infer a shift from a job posting or a Social Link candidate.";
+      sourceLabels = shiftRecord ? shiftRecord.sources : [];
     } else {
       detail = calendarCoverageHasContent(value) ? "" : "Not researched or not indexed for this date. Empty arrays are not verified absences.";
-      if (key === "dayOffInvites" && month === "06" && !calendarCoverageHasContent(value)) {
-        detail = "No special/day-off invitation entry appears in the June monthly schedule and walkthrough sources reviewed. The June 12 regular invitation is a separate category. This is a source-index absence, not a guarantee about every possible save route.";
-        sourceLabels = ["Neoseeker June","SAMURAI GAMERS June","Megami Tensei Wiki Golden calendar"];
+      if (key === "studyActivities" && month === "06" && !calendarCoverageHasContent(value)) {
+        detail = "No separate Study marker appears in the June availability matrix, and no dated study/group-study opportunity is listed in the June walkthrough summaries reviewed. This is a source-scoped absence; ordinary at-home studying and other activities are separate.";
+        sourceLabels = ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
+      } else if (key === "dayOffInvites" && month === "06" && !calendarCoverageHasContent(value)) {
+        detail = "No Special Social Link Invite/day-off invitation is listed in the June event schedule or reviewed invitation index. The Golden calendar matrix's 'Special' marker means Jester-only rank-dependent availability, not a special day-off invitation. The June 12 regular invitation is a separate category. This is a source-scoped absence, not a guarantee about every possible save route.";
+        sourceLabels = ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar","TenSquare3 Social Activities Breakdown"];
+      } else if (key === "eveningHangouts" && calendarCoverageHasContent(value) && month === "06") {
+        sourceLabels = ["TenSquare3 Social Activities Breakdown"];
+      } else if (["phoneInvitations","invitationTriggers","optionalOutings"].includes(key) && month === "06" && (calendarCoverageHasContent(value) || date === "2011-06-12")) {
+        sourceLabels = ["Zoel/GameFAQs chronological walkthrough","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","Megami Tensei Wiki Golden calendar"];
+      } else if (key === "missables" && calendarCoverageHasContent(value) && month === "06") {
+        sourceLabels = ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
       } else {
-        sourceLabels = calendarCoverageHasContent(value) && month === "06" ? ["Neoseeker","SAMURAI GAMERS","Megami Tensei Wiki"] : [];
+        sourceLabels = calendarCoverageHasContent(value) && month === "06" ? sources.map(calendarCoverageSourceDisplay) : [];
       }
     }
     push(key,label,value,detail,sourceLabels);
@@ -136,12 +194,12 @@ function calendarCoverageForDate(date) {
   if (date === "2011-06-11") {
     const row = rows.find(x => x.key === "phoneInvitations");
     row.detail = "Source conflict: the existing index places the call on June 11, while the Golden calendar matrix marks Phone 1 on June 12. Preserve both claims; call timing and invitation availability are not settled.";
-    row.sources = ["Existing datebook","Neoseeker June","Megami Tensei Wiki Golden calendar"];
+    row.sources = ["Existing datebook","Zoel/GameFAQs chronological walkthrough","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","Megami Tensei Wiki Golden calendar"];
   }
   if (date === "2011-06-12") {
     const row = rows.find(x => x.key === "phoneInvitations");
     row.detail = "Source conflict: the Golden calendar matrix marks Phone 1 on June 12, while the existing datebook records the call on June 11. The June 12 outing is separately conditional on accepting the prior call.";
-    row.sources = ["Existing datebook","Megami Tensei Wiki"];
+    row.sources = ["Existing datebook","Zoel/GameFAQs chronological walkthrough","Megami Tensei Wiki Golden calendar"];
   }
   if (date === "2011-06-12") {
     const row = rows.find(x => x.key === "invitationTriggers");
@@ -149,7 +207,7 @@ function calendarCoverageForDate(date) {
     row.detail = "The indexed outing depends on accepting the invitation. Exact call timing remains disputed; do not show it as guaranteed.";
     row.sources = ["Existing datebook","Megami Tensei Wiki"];
   }
-  return {date,month,weekday:record?.weekday || "",categories:rows,sourceNote:dateNote.note || record?.availabilityNotes || "",monthSources:month === "06" ? ["Neoseeker","SAMURAI GAMERS","Megami Tensei Wiki"] : sources};
+  return {date,month,weekday:record?.weekday || "",categories:rows,sourceNote:dateNote.note || record?.availabilityNotes || "",monthSources:month === "06" ? sources.map(calendarCoverageSourceDisplay) : sources};
 }
 function calendarCoverageAllDates() {
   const dates = [];
