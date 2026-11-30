@@ -612,6 +612,10 @@ check('Hermit uses quest progression instead of fabricated dialogue',progression
 check('Story, quest and disputed rank data are labelled instead of guessed',progressionPage().includes('Story progression')&&progressionPage().includes('Quest-based progression')&&progressionPage().includes('Source disagreement'));
 check('Magician next-rank answers are source-backed',progressionPage().includes('You&#39;re incredible')&&progressionPage().includes('+10 CP'));
 check('Nanako next-rank answers retain the disputed Expression gate',progressionPage().includes('Dad&#39;ll be disappointed')&&progressionPage().includes('Disputed gate')&&progressionPage().includes('Requires Expression 3'));
+a.confirmIdentityByName('Adachi');a.setSocialAnswerArcana('Jester');check('Adachi rank 2→3 includes all source-listed dialogue alternatives',progressionPage().includes('I was a big...kelp?')&&progressionPage().includes('+0 CP'));
+a.setSocialAnswerArcana('All');a.confirmIdentityByName('Nanako');a.setSocialAnswerArcana('Justice');check('A stat-locked zero-point alternative is not mislabeled as the highest answer',progressionPage().includes('Hear her out')&&progressionPage().includes('Locked option · +0 CP')&&!progressionPage().includes('Highest-point option · locked · +0 CP'));
+a.setSocialAnswerArcana('All');a.confirmIdentityByName('Chie');a.setSocialAnswerArcana('Chariot');check('A genuinely higher stat-gated answer is marked as locked top choice',progressionPage().includes('Highest-point option · locked · +15 CP'));
+a.setSocialAnswerArcana('All');
 check('Social Link finder does not add save fields or replace existing plan/journal data',Object.keys(memory).every(k=>k==='inaba-log-v01')&&Array.isArray(a.state.journal)&&a.state.slots&&a.state.slots['2011-05-26']);
 
 
