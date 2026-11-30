@@ -1,4 +1,4 @@
-# CURRENT HANDOFF — v0.8.12 published; next category: July phone invitations (2026-11-30)
+# CURRENT HANDOFF — v0.8.12 published; v0.8.13 phone-invitation candidate (2026-11-30)
 
 This handoff supersedes older current snapshots below. Historical notes remain for provenance; never follow their obsolete branch, version, merge or next-task instructions.
 
@@ -6,26 +6,35 @@ This handoff supersedes older current snapshots below. Historical notes remain f
 
 - Repository: smudge3000/p0gger0n1; default branch main; GitHub Pages only. Never use Netlify.
 - Published application release: v0.8.12.
-- v0.8.12 merge commit: `729011b87399a6b012c9eedf18ea9e2fe0681eb4` (PR #46, squash merge).
-- GitHub Pages deployment [46498908282](https://github.com/smudge3000/p0gger0n1/actions/runs/46498908282) succeeded; post-merge main smoke run [46498910657](https://github.com/smudge3000/p0gger0n1/actions/runs/46498910657) passed 646/646.
+- Current main checkpoint before this candidate: `d8cda67f1af4ad11c92503e7cefbb7cc58ae8232`. v0.8.12 application merge: `729011b87399a6b012c9eedf18ea9e2fe0681eb4` (PR #46); PR #47 is the documentation publication synchronization.
+- Published v0.8.12 GitHub Pages deployment [46498908282](https://github.com/smudge3000/p0gger0n1/actions/runs/46498908282) succeeded; post-merge main smoke run [46498910657](https://github.com/smudge3000/p0gger0n1/actions/runs/46498910657) passed 646/646.
 - Published service-worker cache: `inaba-web-v0812-july-day-off-invites-1`.
 - PRs #31 and #32 remain open and untouched.
 - Latest user progress update: playthrough is in July 2011, but the exact in-game day was not specified. Do not infer which July dates have been reached or ask the user to inspect inaccessible future dates.
-- Published 2,496-row calendar aggregate: 2,003 not researched; 231 indexed/unverified; 79 verified no entry; 24 conditional; 59 source conflicts; 36 save-dependent; 64 source-cross-checked.
-- v0.8.11 publishes the eight-date July evening-hangout route audit. v0.8.12 publishes the July 3 and July 17 special day-off invitation audit: July 3 remains a source conflict because TenSquare3 labels July 2 as Sunday; July 17 remains conditional on accepting the July 15 invitation and has unresolved club-specific rank conditions. The other 29 July dates remain not researched for special day-off invitations.
-- The active calendar priority is to continue July category research in small, source-verifiable batches. The next category is **phone invitations**, auditing the existing July 2 and July 15 trigger records separately from the July 3 and July 17 accepted activities. Preserve the ambiguous Golden calendar July 3 Phone1 marker and all route/rank conditions; do not treat phone triggers as event dates.
+- Published v0.8.12 calendar aggregate: 2,003 not researched; 231 indexed/unverified; 79 verified no entry; 24 conditional; 59 source conflicts; 36 save-dependent; 64 source-cross-checked (2,496 rows).
+- Candidate branch: `research/july-phone-invitations-v0813`. Candidate application label: v0.8.13. Candidate service-worker cache: `inaba-web-v0813-july-phone-invitations-1`. This branch is not merged or published yet.
+- Candidate v0.8.13 audits the two existing July phone invitations and their trigger notes. July 2 remains the Sun-Arcana phone trigger for the July 3 activity; the Golden calendar's July 3 Phone1 marker and a separate TenSquare3 July 3 phone-call relationship-point entry remain explicitly distinguished. July 15 remains the Strength-Arcana room-entry trigger for July 17; rank eligibility conflicts across the Football/Soccer and Basketball variants and no universal gate is encoded.
+- Candidate 2,496-row aggregate: 2,003 not researched; 229 indexed/unverified; 79 verified no entry; 24 conditional; 61 source conflicts; 36 save-dependent; 64 source-cross-checked. Only the two July 2 phoneInvitations/invitationTriggers rows change from indexed/unverified to source conflict; July 15 remains source-conflicted.
+- The July 17 studyActivities and dayOffInvites records remain one conditional group-study event, not two appointments. The July 3 day-off weekday/date discrepancy stays in its own dayOffInvites category. July 1's optional movie message remains a separate trigger/outings matter.
+- No direct North American/USA Nintendo Switch observation is claimed. Neoseeker is supported by indexed excerpts (direct page retrieval 403); Zoel/KADFC are Vita guides; TenSquare3 is an XBSX guide; PlayStationTrophies is PS4; the Golden calendar is Japanese guidebook-derived and warns of discrepancies. A GameFAQs guide listed under Switch identifies itself as Vita in its body.
 - No save/schema/localStorage/JSON backup changes, no personal progress or accepted-job defaults. The seven-day future-detail boundary remains in force. No visual QA has been performed; do not claim otherwise.
 - The user cannot independently inspect future dates beyond their current in-game progress. The assistant owns future-date source, code/data-path and automated-test QA; never ask the user to visually confirm inaccessible future dates.
 
-## Next research task — July phone invitations (not yet started)
+## Completed research batch — July phone invitations (candidate v0.8.13)
 
-- Read README.md, ROADMAP.md and SOURCES.md in full, then inspect the current July phoneInvitations, invitationTriggers and dayOffInvites records and their coverage states.
-- July 2: the existing Sun-Arcana phone invitation is received on July 2 and unlocks the July 3 day-off interaction. Keep the phone trigger on July 2 and the accepted event on July 3. The Golden calendar's July 3 Phone1 marker appears under a different Arcana column than the day-by-day walkthrough evidence; preserve the conflict rather than moving the trigger.
-- July 15: the existing Strength-Arcana room-entry/phone invitation is received on July 15 and unlocks the conditional July 17 group study/day-off event. Keep the phone trigger on July 15 and the accepted event on July 17. Published guides disagree about the Strength-rank threshold across club variants; do not invent a universal gate.
-- The June 11 → June 12 Priestess call is outside this July batch. Do not expand the date range or fill empty July dates without source evidence.
-- Keep phoneInvitations, invitationTriggers, dayOffInvites and studyActivities distinct even where they refer to the same sequence.
-- Platform limits remain: Neoseeker is a Golden walkthrough with indexed excerpt support and direct page retrieval 403; TenSquare3 identifies its guide as XBSX; the Golden calendar is Japanese guidebook-derived and warns of discrepancies; Vita/PS4/PC evidence may supplement only where relevant Golden equivalence is established. No direct North American Switch observation is claimed.
-- No research branch or PR exists yet for this phone-invitation batch. Create a focused branch from current main only after reviewing the complete source register and current category data. Do not bump the app version or change code/data until the source batch is ready.
+- README.md, ROADMAP.md, SOURCES.md and this handoff were reviewed before implementation; the existing July records, coverage audit, Daily Plan rendering path and regression suite were inspected.
+- July 2: Zoel's P4G Vita guide describes the July 3 Sun-Arcana activity as available by a phone call from the previous day, supporting July 2 as trigger. Neoseeker supports the prior-day call. The Golden calendar places Phone1 on July 3 under a different Arcana column; TenSquare3 separately lists a July 3 phone-call relationship-point entry after accepting the Sun invite. Keep the existing July 2 trigger and July 3 activity; record the unresolved marker alignment as a source conflict.
+- July 15: keep the room-entry/phone trigger on July 15 and the accepted activity on July 17. Zoel, TenSquare3, KADFC and PlayStationTrophies give incompatible rank conditions across club variants. Do not add a universal Strength-rank prerequisite.
+- `data/july-calendar.js` retains one phoneInvitations record on each trigger date. July 2's invitationTriggers note now describes the Phone1 marker ambiguity rather than duplicating the July 3 day-off weekday discrepancy.
+- `data/calendar-coverage-audit.js` now supplies date-specific source details and coverage statuses for the two phone invitation records and their corresponding trigger notes. The July 1 movie trigger remains separate. The July 3 dayOffInvites and July 17 study/dayOff rows are not moved or duplicated.
+- `index.html` labels the candidate v0.8.13. `sw.js` uses `inaba-web-v0813-july-phone-invitations-1`. The smoke suite adds tests for trigger/event date separation, Phone1 and club-rank source conflicts, category separation, unchanged event counts, the unchanged 2,496-row total and seven-day detail protection.
+- No data was added to personal save state. No schema, localStorage key, JSON backup/restore, accepted-quest deadline logic, encounter confirmation, personal defaults or accepted-job defaults changed.
+- Candidate verification status: source review complete; code/data-path and automated Actions verification pending on the exact PR head; visual QA not performed. Do not describe this candidate as published until merge, successful Pages deployment and independent post-merge smoke verification.
+
+## Next research task — remaining July invitation conditions
+
+- Continue with the remaining July `invitationTriggers` / invitation-condition records in a separate small batch. Keep the July 1 optional movie message distinct from the July 2 and July 15 phone triggers, and do not merge conditions into dayOffInvites or optionalOutings.
+- Do not re-audit the June 11 → June 12 Priestess call in this July batch. Do not expand the date range or fill empty July dates without source evidence.
 - Preserve all save/schema/localStorage/JSON backup safeguards, accepted-quest deadline personalization, no personal progress defaults, encounter confirmation and the seven-day future-detail boundary.
 - Continue to report source verification, code/data-path verification, automated tests and visual QA separately. After any GitHub update, provide a fresh copy-ready continuation prompt.
 
