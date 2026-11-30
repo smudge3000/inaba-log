@@ -127,19 +127,23 @@ function dailyPlanReferenceText(value,date,allowFar=false){
  const text=String(value||'');
  return spoilerFar(date)&&!allowFar?esc(safeIdentityText(text)):'<span data-visible-identity-name="true">'+esc(text)+'</span>';
 }
+function dailyPlanDetailText(value,date,allowFar=false){
+ const text=String(value||'');
+ return spoilerFar(date)&&allowFar?esc(text):esc(safeIdentityText(text));
+}
 function dailyPlanCandidateRows(items,emptyText='No candidates indexed for this time slot.',date=state.date){
  const rows=Array.isArray(items)?items:[],visible=rows.filter(x=>identityCandidateVisible(x,date));
  if(!visible.length)return '<p class="small">'+(rows.length?'Candidate details are hidden beyond the seven-day future-detail boundary.':emptyText)+'</p>';
- return visible.map(x=>'<article class="daily-plan-entry"><div class="row"><b>'+dailyPlanReferenceText(x[0],date)+'</b><span class="pill">Guide candidate</span></div>'+(x[1]?'<p class="small"><b>Location / timing:</b> '+dailyPlanReferenceText(x[1],date)+'</p>':'')+(x[2]?'<p><b>Conditions / guide note:</b> '+dailyPlanReferenceText(x[2],date)+'</p>':'')+'</article>').join('');
+ return visible.map(x=>'<article class="daily-plan-entry"><div class="row"><b>'+dailyPlanReferenceText(x[0],date)+'</b><span class="pill">Guide candidate</span></div>'+(x[1]?'<p class="small"><b>Location / timing:</b> '+dailyPlanDetailText(x[1],date)+'</p>':'')+(x[2]?'<p><b>Conditions / guide note:</b> '+dailyPlanDetailText(x[2],date)+'</p>':'')+'</article>').join('');
 }
 function dailyPlanEventRows(items,date=state.date){
  const rows=Array.isArray(items)?items:[],visible=rows.filter(x=>identityCandidateVisible(x,date));
  if(!visible.length)return '<p class="small">'+(rows.length?'Details are hidden beyond the seven-day future-detail boundary.':'No events indexed for this date.')+'</p>';
- return visible.map(x=>'<article class="daily-plan-entry"><div class="row"><b>'+dailyPlanReferenceText(x[0],date)+'</b>'+(x[2]?'<span class="pill">'+dailyPlanReferenceText(x[2],date)+'</span>':'')+'</div>'+(x[1]?'<p class="small"><b>When / location:</b> '+dailyPlanReferenceText(x[1],date)+'</p>':'')+(x[3]?'<p><b>Details / conditions:</b> '+dailyPlanReferenceText(x[3],date)+'</p>':'')+'</article>').join('');
+ return visible.map(x=>'<article class="daily-plan-entry"><div class="row"><b>'+dailyPlanReferenceText(x[0],date)+'</b>'+(x[2]?'<span class="pill">'+dailyPlanDetailText(x[2],date)+'</span>':'')+'</div>'+(x[1]?'<p class="small"><b>When / location:</b> '+dailyPlanDetailText(x[1],date)+'</p>':'')+(x[3]?'<p><b>Details / conditions:</b> '+dailyPlanDetailText(x[3],date)+'</p>':'')+'</article>').join('');
 }
 function dailyPlanTextRows(items,emptyText='No entries indexed for this date.',date=state.date,allowFar=false){
  const rows=(items||[]).filter(x=>spoilerFar(date)&&!allowFar?!hasUnconfirmedCharacterReference(String(x)):true);
- return rows.length?'<ul>'+rows.map(x=>'<li>'+dailyPlanReferenceText(x,date,allowFar)+'</li>').join('')+'</ul>':'<p class="small">'+((items||[]).length?'Some details remain hidden beyond the seven-day future-detail boundary.':emptyText)+'</p>';
+ return rows.length?'<ul>'+rows.map(x=>'<li>'+dailyPlanDetailText(x,date,allowFar)+'</li>').join('')+'</ul>':'<p class="small">'+((items||[]).length?'Some details remain hidden beyond the seven-day future-detail boundary.':emptyText)+'</p>';
 }
 function dailyPlanSlotEditor(d,slot,record){
  const isDay=slot==='Afternoon',field='slots.'+d+'.'+slot,day=state.slots?.[d]||{},saved=day[slot]||{},futureHidden=spoilerFar(d);
@@ -313,7 +317,7 @@ function nearbyTimeline(){
 }
 function mayActivityRows(rows,date=state.date){
  const visible=(rows||[]).filter(x=>identityCandidateVisible(x,date));
- return visible.length?visible.map(([name,place,note])=>'<div class="row"><span><b>'+dailyPlanReferenceText(name,date)+'</b><br><span class="small">'+dailyPlanReferenceText(place,date)+'</span><br><span class="small">'+dailyPlanReferenceText(note,date)+'</span></span></div>').join(''):'<p class="small">'+((rows||[]).length?'Future interaction details remain hidden beyond seven days.':'No candidates indexed for this date.')+'</p>';
+ return visible.length?visible.map(([name,place,note])=>'<div class="row"><span><b>'+dailyPlanReferenceText(name,date)+'</b><br><span class="small">'+dailyPlanDetailText(place,date)+'</span><br><span class="small">'+dailyPlanDetailText(note,date)+'</span></span></div>').join(''):'<p class="small">'+((rows||[]).length?'Future interaction details remain hidden beyond seven days.':'No candidates indexed for this date.')+'</p>';
 }
 
 function monthlyCandidateRows(d,slot){
@@ -351,8 +355,8 @@ function monthlyCalendarCard(d){
  (visibleList(x.invitationTriggers).length?'<h3>Invitation trigger notes</h3>'+mayActivityRows(visibleList(x.invitationTriggers),d):'')+
  (visibleList(x.optionalOutings).length?'<h3>Other optional outings</h3>'+mayActivityRows(visibleList(x.optionalOutings),d):'')+
  (x.fusionForecast?'<h3>Fusion forecast</h3><p>'+esc(safeIdentityText(x.fusionForecast))+'</p>':'')+
- (safeList(x.missables).length?'<h3>Missables &amp; deadlines</h3><ul>'+safeList(x.missables).map(m=>'<li>'+dailyPlanReferenceText(m,d)+'</li>').join('')+'</ul>':'')+
- '<h3>Planning notes</h3><ul>'+safeList(x.priorities).map(p=>'<li>'+dailyPlanReferenceText(p,d)+'</li>').join('')+'</ul>'+
+ (safeList(x.missables).length?'<h3>Missables &amp; deadlines</h3><ul>'+safeList(x.missables).map(m=>'<li>'+dailyPlanDetailText(m,d,true)+'</li>').join('')+'</ul>':'')+
+ '<h3>Planning notes</h3><ul>'+safeList(x.priorities).map(p=>'<li>'+dailyPlanDetailText(p,d)+'</li>').join('')+'</ul>'+
  '<p class="small">Within seven days, generic interaction names and details are shown without encounter confirmation. Candidate schedules remain conditional on rank, job, weather, invitations, dungeon-clear and fixed-event requirements. Story/route details remain protected. Choose one activity per time slot.</p>','full');
 }
 
@@ -366,7 +370,7 @@ function monthlyCalendarOverview(month,data){
 
 function mayEventRows(rows,date=state.date){
  const visible=(rows||[]).filter(x=>identityCandidateVisible(x,date));
- return visible.length?visible.map(([name,slot,status,note])=>'<section class="answer-entry"><div class="row"><b>'+dailyPlanReferenceText(name,date)+'</b><span class="pill">'+dailyPlanReferenceText(status,date)+'</span></div><p class="small">'+dailyPlanReferenceText(slot,date)+'</p><p>'+dailyPlanReferenceText(note,date)+'</p></section>').join(''):'<p class="small">'+((rows||[]).length?'Future event details remain hidden beyond seven days.':'No events indexed for this date.')+'</p>';
+ return visible.length?visible.map(([name,slot,status,note])=>'<section class="answer-entry"><div class="row"><b>'+dailyPlanReferenceText(name,date)+'</b><span class="pill">'+dailyPlanDetailText(status,date)+'</span></div><p class="small">'+dailyPlanDetailText(slot,date)+'</p><p>'+dailyPlanDetailText(note,date)+'</p></section>').join(''):'<p class="small">'+((rows||[]).length?'Future event details remain hidden beyond seven days.':'No events indexed for this date.')+'</p>';
 }
 
 function mayCalendarCard(d){
@@ -383,7 +387,7 @@ function mayCalendarCard(d){
  '<h3>Nighttime Social Link candidates</h3>'+mayActivityRows(nightCandidates,d)+
  (x.eveningHangouts?.length?'<h3>Optional evening hangouts</h3>'+mayActivityRows(x.eveningHangouts,d):'')+
  '<h3>Important events and one-time interactions</h3>'+mayEventRows(events.map(e=>e[0]==='Classroom answer'&&d>state.date&&!timelineReveal?[e[0],e[1],'Hidden','The answer text stays hidden until this date arrives or you explicitly reveal future details.']:e),d)+
- '<h3>Planning notes</h3><ul>'+x.priorities.filter(p=>!spoilerFar(d)||!hasUnconfirmedCharacterReference(p)).map(p=>'<li>'+dailyPlanReferenceText(p,d)+'</li>').join('')+'</ul>'+
+ '<h3>Planning notes</h3><ul>'+x.priorities.filter(p=>!spoilerFar(d)||!hasUnconfirmedCharacterReference(p)).map(p=>'<li>'+dailyPlanDetailText(p,d)+'</li>').join('')+'</ul>'+
  '<p class="small">Within seven days, generic interaction names and details are shown without encounter confirmation. Optional hangouts and phone invitations remain separate from regular rank-up availability. Rank, job, dungeon-clear, weather and fixed-event conditions can change availability. Story/route details remain protected. Choose one activity per time slot.</p>','full');
 }
 
