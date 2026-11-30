@@ -10,9 +10,10 @@ function socialProgressionRankAvailable(r){return Number(r.rankTo)<=Number(state
 function socialProgressionPromptHtml(prompt){
  const choices=prompt.choices||[],available=choices.filter(c=>!c.requires||Number(state.stats?.[c.requires.stat]||0)>=c.requires.rank),maxAvailable=available.length?Math.max(...available.map(c=>Number(c.points)||0)):null;
  return '<div class="answer-entry"><b>'+esc(prompt.text)+'</b>'+choices.map(c=>{
-  const locked=!!c.requires&&Number(state.stats?.[c.requires.stat]||0)<c.requires.rank,best=!locked&&maxAvailable!==null&&Number(c.points)===maxAvailable&&maxAvailable>0;
+  const locked=!!c.requires&&Number(state.stats?.[c.requires.stat]||0)<c.requires.rank,points=Number(c.points)||0,best=!locked&&maxAvailable!==null&&points===maxAvailable&&maxAvailable>0;
+  const lockedLabel=locked&&maxAvailable!==null&&points>maxAvailable?'Highest-point option · locked':locked&&maxAvailable!==null&&points===maxAvailable&&points>0?'Ties best available · locked':'Locked option';
   const requirement=c.requires?' · Requires '+esc(c.requires.stat)+' '+esc(c.requires.rank):'',gain=c.statGains?.length?' · Stat gain: '+esc(c.statGains.join(', ')):'';
-  return '<div class="row"><span>'+esc(c.text)+(requirement?'<span class="small">'+requirement+'</span>':'')+(gain?'<span class="small">'+gain+'</span>':'')+'</span><b>'+(locked?'Highest option · locked':best?'Best available':'Alternative')+' · +'+esc(c.points)+' CP</b></div>';
+  return '<div class="row"><span>'+esc(c.text)+(requirement?'<span class="small">'+requirement+'</span>':'')+(gain?'<span class="small">'+gain+'</span>':'')+'</span><b>'+(locked?lockedLabel:best?'Best available':'Alternative')+' · +'+esc(c.points)+' CP</b></div>';
  }).join('')+(prompt.sceneStatGain?'<p class="small">Scene stat gain: '+esc(prompt.sceneStatGain)+'</p>':'')+'</div>';
 }
 function socialProgressionRecordHtml(r){
