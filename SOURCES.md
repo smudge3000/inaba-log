@@ -4,7 +4,7 @@ Inaba Log is an unofficial fan-made Persona 4 Golden companion. Data entries are
 
 ## Persona Index search behavior (UI-only update, 2026-11-30)
 
-The v0.8.9 development branch adds browser-native autocomplete suggestions for the existing 205 Persona names and relevance-ranked matching for partial names, prefixes, ordered character subsequences and small spelling errors. Searchable fields remain limited to public name/Arcana/alias fields plus detail fields only after the relevant Persona is encounter-confirmed. Suggestions expose names only, matching the existing name-only navigation exception; they do not reveal stats, skills, acquisition, locations or story details. This is a search/UI enhancement over the already indexed dataset, not new game-data research. It changes no source claims, Persona facts, save data or schema.
+Published v0.8.9 adds browser-native autocomplete suggestions for the existing 205 Persona names and relevance-ranked matching for partial names, prefixes, ordered character subsequences and small spelling errors. Searchable fields remain limited to public name/Arcana/alias fields plus detail fields only after the relevant Persona is encounter-confirmed. Suggestions expose names only, matching the existing name-only navigation exception; they do not reveal stats, skills, acquisition, locations or story details. This is a search/UI enhancement over the already indexed dataset, not new game-data research. It changes no source claims, Persona facts, save data or schema. PR #42 merged at `7d83724d13adaf3fdec00e5a7587f46d7995eb21`; GitHub Pages deployment 46457247234 succeeded and main smoke 46457248895 passed 620/620.
 
 ## Display and spoiler boundary
 
