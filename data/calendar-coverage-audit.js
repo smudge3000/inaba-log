@@ -16,6 +16,8 @@ const calendarCoverageSourceLabels = {
   zoel: "Zoel/GameFAQs chronological walkthrough",
   zoelWalkthrough: "Zoel/GameFAQs chronological walkthrough",
   socialActivities: "TenSquare3 Social Activities Breakdown (XBSX guide; one route example)",
+  tenSquareDayOffInvites: "TenSquare3 Social Activities Breakdown (XBSX guide; day-off invitation index)",
+  goldenCalendarDayOffInvites: "Megami Tensei Wiki Golden calendar (Japanese guidebook-derived; Special Invite markers)",
   steamSocialLinkSchedule: "HayateButler Steam Community Complete Social Link Schedule (removed Steam community page; supplementary only)",
   goldenCalendarEveningHangouts: "Megami Tensei Wiki Golden calendar (Japanese guidebook-derived; date-specific evening availability and Shopping District context)",
   tenSquareBooks: "TenSquare3 Books guide",
@@ -115,6 +117,11 @@ const julyEveningHangoutsAudit = {
   "2011-07-25": {status:"source_cross_checked",detail:"The date/Arcana pair in the one-route candidate list is corroborated by the Golden calendar's date-specific evening-availability matrix; the Steam Community per-Social-Link schedule provides an additional, currently removed community-guide cross-check. This verifies the listed route candidate only, not guaranteed availability or an exhaustive set. The removed Steam community guide describes evening hangouts as classmates-only, non-rank-up interactions that are unavailable if you spent time with the classmate during the day; treat this rule as supplementary, not Switch-confirmed. Rank, route and prior-hangout conditions may apply. The Golden calendar's legend maps evening availability to the Shopping District; exact sub-area is not confirmed. TenSquare3 is XBSX; the Golden calendar is Japanese guidebook-derived and warns of discrepancies; the Steam page is a removed PC community guide. No North American Switch observation is claimed.",sources:["socialActivities","steamSocialLinkSchedule","goldenCalendarEveningHangouts"]}
 };
 
+const julyDayOffInvitesAudit = {
+  "2011-07-03": {status:"source_conflict",detail:"Neoseeker's July walkthrough places the Ayane/Yumi and Daisuke day-off event on Sunday, July 3; the Golden calendar independently marks a July 3 Special Social Link Invite for Strength and Sun (+10 each, with the Sun bonus tied to Ayane). TenSquare3's Day Off Invites index lists Ayane and Daisuke as 07/02 Sunday, but July 2, 2011 was Saturday. Preserve this date/weekday discrepancy rather than silently rewriting the source; July 3 remains the event date supported by Neoseeker and the Golden calendar. The July 2 Sun phone trigger is a separate record. No direct North American Switch observation is claimed.",sources:["neoseekerJuly","tenSquareDayOffInvites","goldenCalendarDayOffInvites"]},
+  "2011-07-17": {status:"conditional_entry",detail:"Neoseeker and TenSquare3 both describe the July 17 group event involving Kou/Daisuke, Chie and Yukiko; the Golden calendar marks Strength, Priestess and Chariot special-invite bonuses on July 17. This is the same group-study event recorded in studyActivities, not a second appointment. It requires accepting the July 15 invitation. Published references disagree on the Strength-rank condition across club variants, so retain the event as conditional and do not add a universal rank gate. These are cross-checked Golden guide references, not direct North American Switch observations.",sources:["neoseekerJuly","tenSquareDayOffInvites","goldenCalendarDayOffInvites","samuraiJuly"]}
+};
+
 const julyClassroomCookingAudit = {
   "2011-07-04": {status:"source_cross_checked",detail:"Classroom answer: Pascal (choice 1). RPG Site, Push Square, PC Gamer, SAMURAI GAMERS and the GameFAQs Golden school guide agree. The GameFAQs guide body identifies itself as VITA; Switch port reviews support broad content parity only, not direct testing of this question on Switch.",sources:["rpgSiteAnswers","pushSquareAnswers","pcGamerAnswers","gamefaqsVitaAnswers","samuraiJuly"]},
   "2011-07-06": {status:"source_cross_checked",detail:"Cooking preparation date: Daigaku-imo; choose Deep fry them (choice 2). This prepares lunch for July 7. SAMURAI GAMERS, the GameFAQs Activities guide (Vita), TenSquare3 (XBSX heading) and the Golden Cooking list agree. No Switch-specific in-game observation is claimed.",sources:["samuraiJuly","gamefaqsActivitiesVita","tenSquare3LunchXbsx","megatenCooking"]},
@@ -203,6 +210,7 @@ function calendarCoverageForDate(date) {
     if (key === "jobShifts" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "studyActivities" && month === "07" && julyStudyActivitiesAudit[date]) status = julyStudyActivitiesAudit[date].status;
     if (key === "eveningHangouts" && month === "07" && julyEveningHangoutsAudit[date]) status = julyEveningHangoutsAudit[date].status;
+    if (key === "dayOffInvites" && month === "07" && julyDayOffInvitesAudit[date]) status = julyDayOffInvitesAudit[date].status;
     if (key === "classroomCooking" && answers.length) status = "indexed_unverified";
     if (key === "classroomCooking" && month === "06" && ["2011-06-08","2011-06-12","2011-06-13","2011-06-15","2011-06-20","2011-06-27","2011-06-29","2011-06-30"].includes(date)) status = "source_cross_checked";
     if (key === "classroomCooking" && month === "07" && answers.length && julyClassroomCookingAudit[date]?.status === "source_cross_checked") status = "source_cross_checked";
@@ -230,7 +238,10 @@ function calendarCoverageForDate(date) {
     let value = record ? record[field] : null;
     let detail = "";
     let sourceLabels = [];
-    if (key === "eveningHangouts" && month === "07" && julyEveningHangoutsAudit[date]) {
+    if (key === "dayOffInvites" && month === "07" && julyDayOffInvitesAudit[date]) {
+      detail = julyDayOffInvitesAudit[date].detail;
+      sourceLabels = julyDayOffInvitesAudit[date].sources.map(calendarCoverageSourceDisplay);
+    } else if (key === "eveningHangouts" && month === "07" && julyEveningHangoutsAudit[date]) {
       detail = julyEveningHangoutsAudit[date].detail;
       sourceLabels = julyEveningHangoutsAudit[date].sources.map(calendarCoverageSourceDisplay);
     } else if (key === "studyActivities" && month === "07" && julyStudyActivitiesAudit[date]) {
