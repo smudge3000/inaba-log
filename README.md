@@ -198,3 +198,8 @@ The Daily Plan now includes a per-date **Calendar coverage audit** for the exist
 An empty or missing field does not mean nothing happens that day. In particular, a guide's silence is not proof of no availability. Accepted quest deadlines remain personalized to the player's saved quest statuses. This is a research and reference-data improvement; it does not change the player's save format or add personal progress to defaults.
 
 The v0.8.5 candidate is being developed on the calendar research branch. It is not live until the PR is reviewed, merged and the GitHub Pages deployment succeeds. GitHub Pages is the only host.
+
+
+## v0.8.5 publication verification (2026-11-30)
+
+The calendar coverage audit is published. PR #35 was squash-merged at `7a9299510224a3a032171a9ff5666937c2a7ce26`. GitHub Pages deployment run `46344155040` succeeded. Main smoke run `46344155206` was still in progress when this note was written; its final result should be checked in GitHub Actions. The release includes the 192-date, 13-category audit, per-date Daily Plan states, aggregate Coverage counts and June source provenance. GitHub Pages remains the only host.
