@@ -2,6 +2,16 @@
 
 This handoff supersedes older current snapshots below. Historical notes remain for provenance; never follow their obsolete branch, version, merge or next-task instructions.
 
+## Current candidate — July fusion forecast batch (2026-11-30)
+
+- Published main remains v0.8.6 until the candidate PR is merged and Pages deployment is verified. Documentation policy PR #38 has been merged to main at f36025cfc72edb793332bbac36de94c676e35bae; its Pages deployment [46437328342](https://github.com/smudge3000/p0gger0n1/actions/runs/46437328342) succeeded; main smoke [46437329713](https://github.com/smudge3000/p0gger0n1/actions/runs/46437329713) passed.
+- July research branch: research/july-fusion-forecast-audit-2026-11-30. PR #39 is open for review: https://github.com/smudge3000/p0gger0n1/pull/39. Candidate app/cache: v0.8.7 / inaba-web-v087-july-fusion-forecast-1. PR smoke run 46438219187 passed 596/596 on merge candidate 128bf6252eb6e5575c126485c9a25883ca94f6bf. The only later branch-head change was this AI_WORKING_README handoff update; no application or test files changed after the successful run.
+- First batch scope is July fusion forecasts only: 12 of 14 indexed dates are source-cross-checked; July 1 remains indexed/unverified because no second North American/English P4G source confirms it; July 18 retains Power Charge vs Charge source terminology conflict. July 24 Pyro Jack / Jack-o'-Lantern is reconciled as an English/localized name alias. See SOURCES.md for platform caveats and exact source roles.
+- Previously indexed July daytime/nighttime candidate arrays remain general-guide evidence, not Switch-specific in-game confirmation. Their route and rank conditions remain conditional.
+- The TenSquare3 GameFAQs guide is linked from the Switch game page but its own guide heading says XBSX. Treat it as a shared P4G English cross-reference with an explicit platform caveat, supported by broad Switch/Vita Golden content-parity reporting, not as unambiguous Switch-only evidence.
+- Candidate aggregate: 2,022 not researched; 250 indexed/unverified; 60 verified no entry; 32 conditional; 57 source conflicts; 36 save-dependent; 39 cross-checked. These are candidate totals, not published main totals.
+- No other July category is being marked complete by this batch. No save, schema, localStorage, JSON backup, personal progress, accepted job, or spoiler-boundary change. No in-game or visual QA is claimed.
+
 ## Mandatory research target and future-date QA requirements (2026-11-30)
 
 **Game/version target:** Research Persona 4 Golden, North American/USA release, Nintendo Switch, as the user's playing version. Prefer evidence specific to that release. North American PS Vita material is supplementary only after relevant equivalence with Switch is established. Do not silently treat Vita and Switch as interchangeable. Check possible differences in calendar/event timing, Social Link availability and invitations, answers, shop stock/prices, fusion forecasts, outings and mechanics. If equivalence cannot be established, label the evidence and uncertainty. Do not substitute original Persona 4 or assume Japanese-release details apply to the North American Switch release.
