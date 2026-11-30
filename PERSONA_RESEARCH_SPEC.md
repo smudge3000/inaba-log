@@ -380,3 +380,13 @@ The new `SOCIAL_LINK_PROGRESSION_RESEARCH.md` is a companion research scope, not
 The first answer-finder stage is implemented in `data/social-progression.js` and `app/social-progression.js`. Reference records remain separate from personal progress. The finder defaults to the next rank derived from `state.links`, supports Arcana/rank/search filtering, and displays base CP, matching-Persona multiplier notes, stat gates, alternatives, and provenance. Basketball and Music branch data are selected from the existing `state.club` and `state.culture` fields; branch-specific identity visibility also requires the corresponding tracked Arcana rank. No save migration or new state fields are introduced.
 
 The current stage does not yet complete the deadline, stat-target or protagonist-level Plan panels. Those should use the reference arrays in `data/social-progression.js` and retain hard/advisory/disputed classifications. Preserve the independent seven-day future-detail boundary and explicit encounter confirmation.
+
+## 12. Daily Plan progression references
+
+The Daily Plan may reuse the separately maintained Social Link progression reference arrays for deadline classifications, social-stat milestones and broad protagonist-level readiness bands. These are not Persona profile, fusion, skill or acquisition records. Keep them in data/social-progression.js and render through the dedicated app/social-plan.js module.
+
+- Deadline records distinguish hard continuation cutoffs, temporary story lockouts/returns, conservative completion targets and general availability windows.
+- Social-stat milestones calculate progress from the existing state.stats ranks. Required gates, recommended targets, optional goals and disputed requirements remain distinct. No daily stat yield or guaranteed rank-up date may be inferred.
+- Level bands are advisory ranges. Reveal only the current explicitly confirmed encounter and the next broad range. Use explicit encounter flags in the existing state.done object; never infer access from date, player level, dungeon/area or another encounter.
+- Keep character-specific names, rewards, future rank details and story associations behind identityIsConfirmed() and the independent seven-day future-detail boundary.
+- Do not add a new top-level save field, migration, default personal progress, or replacement save key. The existing inaba-log-v01, saved plans, journal and JSON backup/restore remain authoritative.
