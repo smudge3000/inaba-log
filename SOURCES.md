@@ -775,6 +775,10 @@ Report four evidence types separately: (1) source verification, (2) code/data-pa
 - [SlashGear — Persona 4 Golden Switch Review](https://www.slashgear.com/1179687/persona-4-golden-switch-review-as-good-as-ever/) (Rob Rich, 2023-01-26; accessed 2026-11-30): describes the Switch release as a port of the Golden/Vita version with no significant content differences and identifies the suspend-save option as the notable Switch addition. This supports broad content parity but is not a mechanical test of each forecast; it does not erase the GameFAQs guide's platform-label caveat.
 - [Persona 4 Golden Persona name reference — Pyro Jack](https://persona.mtwildwood.net/personas/pyro-jack/) (accessed 2026-11-30): the language table identifies Pyro Jack as the English name and ジャックランタン as Japanese; Jack-o'-Lantern is an alternate French/Italian name. Used only to reconcile the July 24 naming alias, not as a date source.
 
+### Platform caveat for the previously indexed July meeting candidates
+
+The existing July daytime/nighttime candidate arrays were originally mapped from the [Neoseeker July walkthrough](https://www.neoseeker.com/p4golden/July) and compared with [Zoel's GameFAQs Persona 4 Golden guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387), whose game listing is Vita. These are general Golden guide references, not direct North American Switch observations. The Switch port comparison above supports broad Golden content parity, but it is not a test of each NPC candidate, rank gate or route exception. The arrays therefore remain guide-listed candidates with conditional availability; their existence does not establish guaranteed Switch appearances or rank-ups. Do not upgrade them to Switch-specific in-game verified status without stronger, fact-specific evidence.
+
 ### Category findings
 
 The 14 indexed July forecast dates are July 1, 4, 5, 8, 9, 12, 14, 15, 16, 18, 24, 26, 29 and 30.
