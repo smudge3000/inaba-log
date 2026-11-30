@@ -783,12 +783,13 @@ The existing July daytime/nighttime candidate arrays were originally mapped from
 
 The 14 indexed July forecast dates are July 1, 4, 5, 8, 9, 12, 14, 15, 16, 18, 24, 26, 29 and 30.
 
-- **13 dates are source-cross-checked:** July 1, 4, 5, 8, 9, 12, 14, 15, 16, 24, 26, 29 and 30. The Golden calendar and SAMURAI GAMERS agree on the dates/effects; TenSquare3 provides a third comparison for all listed dates except July 1. Conditions include Unicorn on July 12, a Sun-Arcana material on July 29, and the other date-specific skill/stat changes.
+- **12 dates are source-cross-checked:** July 4, 5, 8, 9, 12, 14, 15, 16, 24, 26, 29 and 30. SAMURAI GAMERS and TenSquare3 agree on these dates/effects; the Golden calendar is supplementary corroboration. Conditions include Unicorn on July 12, a Sun-Arcana material on July 29, and the other date-specific skill/stat changes.
+- **July 1 remains indexed/unverified:** SAMURAI GAMERS lists a stats-increase forecast, and the Japanese guidebook-derived Golden calendar also lists it. TenSquare3 does not list July 1, and no second North American/English P4G source in this batch independently confirms it. Keep the entry indexed/unverified rather than promoting Japanese guidebook-derived information to North American confirmation.
 - **July 18 remains a source conflict:** the Golden calendar and TenSquare3 list Flauros and Power Charge; SAMURAI GAMERS lists the same Persona condition but calls the added skill “Charge.” The app retains the North American English wording “Power Charge” while keeping the terminology disagreement visible. No in-game observation is claimed.
 - **July 24 naming difference is reconciled:** the Golden calendar and TenSquare3 use “Pyro Jack”; SAMURAI GAMERS uses “Jack-o'-Lantern.” The English-name reference identifies Pyro Jack as the English name for ジャックランタン, so this is treated as a naming alias, not a different fusion condition.
 - July 1 is not listed in TenSquare3's forecast table, but both SAMURAI GAMERS and the Golden calendar list the stats-increase forecast. Absence from the third table is not contrary evidence.
 
-The app's July forecast details now name the material and effect where supported. The coverage audit records 13 source-cross-checked rows and one source-conflict row for this category. These are source classifications, not player-save confirmation. Other July categories remain under-researched or indexed/unverified until their own batches are completed.
+The app's July forecast details now name the material and effect where supported. The coverage audit records 12 source-cross-checked rows, one indexed/unverified row (July 1), and one source-conflict row (July 18) for this category. These are source classifications, not player-save confirmation. Other July categories remain under-researched or indexed/unverified until their own batches are completed.
 
 ### Scope and limitations
 
