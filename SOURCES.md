@@ -648,9 +648,9 @@ Primary answer source: https://gamefaqs.gamespot.com/xbox-series-x/370653-person
 Primary CP source for the eight new rank-up dialogue records:
 - GameFAQs, TenSquare3, *Social Links - Rank Up Events: Base Values and Responses*, Persona 4 Golden, version 2.8.7, updated 2025-12-18: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses
 
-Records added: Magician 4→5, Priestess 4→5, Hierophant 4→5, Justice 3→4, Strength 4→5 (Basketball/Kou only), Temperance 3→4, Sun 4→5 (Music/Ayane only), and Jester 3→4.
+Records added: Magician 4→5, Priestess 4→5, Hierophant 4→5, Justice 3→4, Strength 4→5 (Basketball branch only), Temperance 3→4, Sun 4→5 (Music branch only), and Jester 3→4.
 
-**Confidence:** single-source for exact CP values and prompt/answer wording. The primary table is P4G-specific and lists the base CP values, but no independent P4G reference was found that independently verifies every individual CP value in these eight records. Keep the explicit confidence label; do not imply cross-checking or in-game verification. The matching-Arcana Persona 1.51× modifier remains separate from base CP.
+**Confidence:** single-source for exact CP values and prompt/answer wording. RPG Site independently corroborates the Hierophant 4→5 Expression 4 gate and the relative best choices, but its compact score scale does not verify the exact GameFAQs base CP values. Keep the explicit single-source CP confidence label; do not imply exact-value cross-checking or in-game verification. The matching-Arcana Persona 1.51× modifier remains separate from base CP.
 
 The new records preserve source-listed zero-point alternatives and stat requirements. Rank-level requirements are stored separately from choice-level requirements. UI labels for best and tied-best answers are calculated against choices the player can currently select, so a higher stat-locked answer is not represented as currently selectable.
 
