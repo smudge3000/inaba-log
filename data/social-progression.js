@@ -32,7 +32,7 @@ const socialProgressionAnswers=[
  ]},
  {id:'jester-2-3',arcana:'Jester',character:'Adachi',rankFrom:2,rankTo:3,kind:'dialogue',source:'gamefaqs',pointUnit:'CP',prompts:[
   {text:'Oh, uh, sorry for using you like that. You were a big help.',choices:[{text:"Why don't you come over for real?",points:5},{text:"You shouldn't lie to her",points:0}]},
-  {text:"But Dojima-san's still at work, right? Does that mean it'll be just us?",choices:[{text:"I'm a good cook",points:10},{text:'Nanako will be happy',points:5}]},
+  {text:"But Dojima-san's still at work, right? Does that mean it'll be just us? Isn't that weird?",choices:[{text:"I'm a good cook",points:10},{text:'Nanako will be happy',points:5}]},
   {text:'When I was in high school, I never gave cooking a single thought.',choices:[{text:'What did you do instead?',points:0},{text:'What kind of student were you?',points:0},{text:'I was a big...kelp?',points:0}]},
   {text:'But that works out when you\'re a student.',choices:[{text:'Is having a job hard?',points:0},{text:"You don't enjoy yourself now?",points:0}]}
  ]},
