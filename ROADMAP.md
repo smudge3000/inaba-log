@@ -776,7 +776,7 @@ The authorized scope is the existing 192-date daybook, 2011-05-23 through 2011-1
 - Cross-checks June 1/11/28 books. The Golden-specific Forever Macho item page distinguishes original Persona 4 (June 1) from Persona 4 Golden (June 11).
 - Maps June job candidates from weekly schedules, weather and stat gates, including daily Shiroku Pub Dishwasher and daily worktable jobs. These are save-/event-dependent candidates, not guaranteed shifts.
 - Itemizes June 5 Shiroku Store stock, TV Shopping bundles, bookstore restocks and Croco Fur stock. June 6/10 Pub item-level changes remain unresolved. Agent Set timing (June 11 vs June 19), June 26 TV Shopping price/name, and June 27 fusion condition remain explicit source conflicts.
-- June special day-off invitations remain source-reviewed absent; the Golden calendar's “Special” matrix marker means Jester-only rank-dependent availability, not a special invitation.
+- June special day-off invitations remain source-reviewed absent; the Golden calendar's “Special” matrix marker means Jester-only availability: Adachi's day/night slot changes with his Social Link rank, and his hangouts are daytime. This is not a Special Invite/day-off invitation.
 - No personal progress, accepted jobs or quest state is added to app defaults. No save/schema/localStorage/JSON backup changes are made.
 
 ### Research scope and safeguards
