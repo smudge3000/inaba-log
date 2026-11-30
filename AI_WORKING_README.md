@@ -1292,7 +1292,7 @@ Scope: 192 existing dates, May 23–November 30, 2011.
 - Study opportunities: June-only source-scoped verified absence; do not generalize to other months or ordinary at-home studying.
 - Optional evening hangouts: seven dates matched to TenSquare3 Social Activities Breakdown; preserve as route candidates.
 - Phone invitation: Zoel places the call June 11; Golden calendar marks Phone 1 June 12. Keep the trigger, acceptance condition and June 12 outing separate; conflict unresolved.
-- Special day-off invitations: no June special invite listed in the reviewed sources. Golden calendar “Special” marker is Jester-only rank-dependent availability, not a day-off invite.
+- Special day-off invitations: no June special invite listed in the reviewed sources. Golden calendar “Special” marker is Jester-only: Adachi's day/night availability changes with his Social Link rank, and his hangouts are daytime. It is not a Special Invite/day-off invitation.
 - Missables: June 4 deadline, June 11 phone trigger, June 12 conditional outing, June 17 Courage-gated interaction. June 8 optional boss availability is not a deadline.
 - Books: June 1 English Made Easy/Easy Origami; June 11 Forever Macho/100 Ghost Stories/Catching Bugs; June 28 Short on Cash/Expert Fishing. Forever Macho June 1 is original Persona 4; P4G date is June 11.
 - Fusion forecasts: 13 of 14 conditions cross-checked; June 27 Jester vs Hunger Arcana conflict.
