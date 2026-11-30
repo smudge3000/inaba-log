@@ -4,7 +4,7 @@ This handoff supersedes older "current" snapshots below. Historical notes remain
 
 - **Published main:** `7a9299510224a3a032171a9ff5666937c2a7ce26`, release v0.8.5.
 - **Merged implementation:** PR [#35](https://github.com/smudge3000/p0gger0n1/pull/35), squash-merged successfully.
-- **GitHub Pages:** deployment run [46344155040](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155040) succeeded (build, report-build-status and deploy). Main-branch smoke run [46344155206](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155206) was still in progress when this handoff was written; check its final result before continuing.
+- **GitHub Pages:** deployment run [46344155040](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155040) succeeded (build, report-build-status and deploy). Main-branch smoke run [46344155206](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155206) succeeded on the exact merge commit.
 - **Hosting:** GitHub Pages only. Never use Netlify or another host.
 - **Published app/cache:** v0.8.5 / `inaba-web-v085-calendar-coverage-audit-1`.
 - **Next research branch:** `research/june-category-data-2026-11-30`, created from the v0.8.5 main commit.
@@ -1309,7 +1309,7 @@ Published release: v0.8.5
 Main merge commit: `7a9299510224a3a032171a9ff5666937c2a7ce26`  
 PR #35: merged — https://github.com/smudge3000/p0gger0n1/pull/35  
 Pages deployment: https://github.com/smudge3000/p0gger0n1/actions/runs/46344155040  
-Main smoke run at handoff: https://github.com/smudge3000/p0gger0n1/actions/runs/46344155206 (check final result).  
+Main smoke run: https://github.com/smudge3000/p0gger0n1/actions/runs/46344155206 (succeeded).  
 Next branch: `research/june-category-data-2026-11-30`.
 
 **Start by checking live GitHub state:** main SHA, June research branch SHA, all PRs, Actions checks and latest Pages deployment. Do not assume the recorded SHA or run state is still current.
