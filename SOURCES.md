@@ -1186,3 +1186,43 @@ Source: [Zoel — Persona 4 Golden Guide and Walkthrough, GameFAQs](https://game
 - Zoel records June 11 as the Yukiko phone-call trigger and June 12 as the conditional outing. The Golden calendar matrix marks Phone 1 on June 12. Preserve this timing conflict; do not shift or collapse the trigger and outing.
 - This comparison is a source-reconciliation checkpoint only. It does not complete the remaining June categories, prove every route-specific appearance, or constitute direct North American Switch observation. The existing June datebook remains Neoseeker-derived for its primary day/night list until a deliberate UI/data change adds a separate alternate-source presentation.
 
+
+
+## May 28–29 Strength phone call, Witch Detective outing and Golden Calendar special invite (2026-11-30)
+
+These are separate datebook records. Do not collapse the phone call, the accepted day-off activity, the Golden Calendar's Phone1 marker, or its Kanji-rescue special invite into one generic "Strength event."
+
+### May 28 — phone invitation and its trigger conditions
+
+- **Phone invitation:** Zoel's GameFAQs Vita walkthrough describes a conditional/random call from Daisuke inviting the player to spend May 29 with the Strength club. The call is the trigger; it is not the May 29 activity.
+- **Route-specific call evidence:** GameFAQs Vita/XBSX walkthrough material describes a call from Strength as Daisuke or Kou depending on the joined club. It says the Basketball/Kou call does not occur at Strength Rank 4 or higher; the Soccer/Daisuke route has no corresponding Rank 4 gate, but neither route calls if the link is maxed.
+- **Conflict:** Zoel's Vita guide says Daisuke's call does not occur above Strength Rank 4. Preserve this against the Vita/XBSX route-specific account rather than selecting one rule.
+- **Dungeon prerequisite:** The GameFAQs Vita/XBSX Books guide says the Steamy Bathhouse must be cleared before the May 29 outing. Keep this as an outing prerequisite, not a phone-call time or a Kanji-rescue condition.
+
+### May 29 — accepted day-off activity and missable book
+
+- If the May 28 Strength call was received and accepted, the May 29 Strength-club outing can occur. The guides vary in whether they label the invitation by Kou, Daisuke or the Strength club; the player's joined club determines the route.
+- The Witch Detective book is the missable reward. The Golden Calendar points table gives the response sequence "Sure" then "Thanks" for the book. Follow the actual in-game prompt if a guide's wording differs.
+- Do not leave the Witch Detective book's acquisition condition as simply "rescue Kanji first." hXcHector's Books guide says Kanji must be rescued before May 29; the GameFAQs Vita/XBSX book guides instead list the accepted Strength call, Steamy Bathhouse clear and route-specific rank gates without stating Kanji rescue as a book prerequisite. The Golden Calendar explicitly attaches Kanji rescue to its separate Chariot/Strength special invite. Preserve this as an unresolved book-gate conflict rather than treating the special-invite condition as proof of the book condition.
+
+### May 29 — separate Golden Calendar source markers
+
+- **Strength Phone1 date conflict:** The Golden Calendar legend defines Phone1 as a call from that Social Link, and its availability matrix marks Strength Phone1 on May 29. Zoel's Vita guide places Daisuke's call on May 28 evening. The sources do not establish whether this is the same trigger recorded on different dates or a separate route event. Preserve it as a source/date conflict, not as a second confirmed call; do not invent a target date.
+- **Special Chariot / Strength invite:** The Golden Calendar separately lists a special invite awarding +10 points each to Chariot and Strength, only if Kanji has been rescued. Keep this as its own conditional outing/event record, separate from the May 28 phone trigger and the Witch Detective day-off activity. The consulted sources do not establish whether it occupies the same time slot as the Strength-club outing; do not double-count it as a second guaranteed appointment or merge its Kanji gate into the book event.
+- The Neoseeker May walkthrough's indexed daily action list says the player spends time with Kou on May 29 and receives Witch Detective, while its daily candidate list does not show the same event as a regular Social Link candidate. This is another reason to keep the accepted day-off event separate from ordinary daytime availability.
+
+### Source limitations
+
+- [Zoel — GameFAQs Vita walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387): Daisuke phone call and rank-gate description; supplementary Vita evidence, not direct Switch observation.
+- [RagingTasmanian — GameFAQs guide (page listed under Switch; guide text identifies itself as VITA)](https://gamefaqs.gamespot.com/switch/371758-persona-4-golden/faqs/65652): route-specific Kou/Daisuke call and May 29 sequence.
+- [TenSquare3 — GameFAQs XBSX Books guide](https://gamefaqs.gamespot.com/xbox-series-x/371758-persona-4-golden/faqs/81937): Witch Detective date, Steamy Bathhouse prerequisite and club-route call restrictions; XBSX guide, not direct Switch evidence.
+- [Megami Tensei Wiki — Golden Calendar](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden): May 29 Strength Phone1 marker; separate Kanji-rescue Chariot/Strength Special Invite; "Sure" / "Thanks" Witch Detective reward. This calendar is Japanese guidebook-derived and warns that its date and availability matrix may differ.
+- [hXcHector — Persona 4 Golden Books guide](https://www.hxchector.com/persona-4-golden-walkthrough/books/): says Witch Detective requires Kanji rescued before May 29. This conflicts with the GameFAQs Vita/XBSX book guides, which identify the accepted Strength call, Steamy Bathhouse clear and route-specific call gates without stating Kanji rescue as a book requirement.
+- [Neoseeker — May walkthrough](https://www.neoseeker.com/p4golden/May): indexed daily action excerpt reports the May 29 Kou outing/book; direct monthly page retrieval returned 403.
+- [GameFAQs forum discussion — May 29 Ichijo's Invite](https://gamefaqs.gamespot.com/boards/641695-persona-4-golden/70697033): supplementary player discussion corroborating the May 29 invite and book response; not authoritative schedule evidence.
+
+The app now stores the May 28 phone call and its trigger conditions on May 28, the accepted Strength outing and missable book on May 29, the Golden Calendar Phone1 marker separately, and the Kanji-rescue Chariot/Strength special invite in optional outings. The relationship between the Golden Calendar's May 29 Strength Phone1 marker and Zoel's May 28 call remains explicitly unresolved; it is not treated as a second confirmed call. The Witch Detective Kanji-rescue requirement also remains conflicted between hXcHector and the GameFAQs Vita/XBSX book guides.
+
+### Platform-label correction — RagingTasmanian GameFAQs guide
+
+The GameFAQs page is filed under the Nintendo Switch platform, but the embedded guide itself is headed **“Guide and Walkthrough (VITA)”** and its version history describes the author's Vita playthrough. Treat it as Vita evidence, not direct Switch evidence. The XBSX books guide is also a separate platform. No direct North American Switch verification is claimed for the May 28–29 invitation details.
