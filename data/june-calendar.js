@@ -118,7 +118,7 @@ const juneNamedCandidateMap = {
     ["Nanako", "Dojima Residence · living room", "Night availability varies with Dojima's schedule and story/dungeon state."]
   ],
   Strength: [
-    ["Kou/Daisuke", "Yasogami High · Classroom Building 2F (school days) / Shopping District North (days off)", "Kou Ichijo is the Basketball route; Daisuke Nagase is the Soccer route. Only the character matching the player's joined club is available."]
+    ["Kou/Daisuke", "Yasogami High · Sports Field by the Emergency Exit on Tue/Thu/Sat when not raining; Classroom Building 2F for other school-day meetings / Shopping District North on days off", "Kou Ichijo is the Basketball route; Daisuke Nagase is the Soccer route. Only the character matching the player's joined club is available."]
   ],
   "Hanged Man": [
     ["Naoki", "Yasogami High · Classroom Building 1F (initial conversations) / Shopping District North near Konishi Liquor (later meetings)", "Requires the post-June-8 introduction and repeated conversations; the Social Link itself requires Understanding Rank 3."]
