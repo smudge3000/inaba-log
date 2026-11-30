@@ -45,7 +45,7 @@ const socialProgressionAnswers=[
   {text:'Those people are from some TV station. They wanted to cover the Amagi Inn...',choices:[{text:'Sounds good to me',points:0},{text:'You said no?',points:0}]},
   {text:"...I'd feel better about leaving.",choices:[{text:'Are you serious?',points:0},{text:"That's selfish",points:0}]}
  ]},
- {id:'hierophant-4-5',arcana:'Hierophant',character:'Dojima',rankFrom:4,rankTo:5,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',gate:{stat:'Expression',rank:4},prompts:[
+ {id:'hierophant-4-5',arcana:'Hierophant',character:'Dojima',rankFrom:4,rankTo:5,kind:'dialogue',source:'gamefaqs',sourceAlso:['rpgsite'],confidence:'single_source',pointUnit:'CP',gate:{stat:'Expression',rank:4},prompts:[
   {text:"Oh... Sorry, I wasn't talking about you.",choices:[{text:'Looking for something?',points:0},{text:'Can I help?',points:10},{text:'Working at home?',points:5}]},
   {text:"It's late. Go to sleep.",choices:[{text:'Are you okay?',points:10},{text:'What was that about?',points:5},{text:'But Nanako',points:10}]}
  ]},
