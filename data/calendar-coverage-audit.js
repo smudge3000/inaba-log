@@ -185,7 +185,7 @@ function calendarCoverageForDate(date) {
       detail = calendarCoverageHasContent(value) ? "" : "Not researched or not indexed for this date. Empty arrays are not verified absences.";
       if (key === "studyActivities" && month === "06" && !calendarCoverageHasContent(value)) {
         detail = "No separate Study marker appears in the June availability matrix, and no dated study/group-study opportunity is listed in the June walkthrough summaries reviewed. This is a source-scoped absence; ordinary at-home studying and other activities are separate.";
-        sourceLabels = ["Zoel/GameFAQs chronological walkthrough","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
+        sourceLabels = ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
       } else if (key === "dayOffInvites" && month === "06" && !calendarCoverageHasContent(value)) {
         detail = "No Special Social Link Invite/day-off invitation is listed in the June event schedule or reviewed invitation index. The Golden calendar matrix's 'Special' marker means Jester-only rank-dependent availability, not a special day-off invitation. The June 12 regular invitation is a separate category. This is a source-scoped absence, not a guarantee about every possible save route.";
         sourceLabels = ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar","TenSquare3 Social Activities Breakdown"];
@@ -195,7 +195,7 @@ function calendarCoverageForDate(date) {
         sourceLabels = ["Zoel/GameFAQs chronological walkthrough","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","Megami Tensei Wiki Golden calendar"];
       } else if (key === "missables" && calendarCoverageHasContent(value) && month === "06") {
         detail = Array.isArray(value) ? value.join(" ") : String(value);
-        sourceLabels = ["Zoel/GameFAQs chronological walkthrough","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
+        sourceLabels = date === "2011-06-11" || date === "2011-06-12" ? ["Zoel/GameFAQs chronological walkthrough","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","Megami Tensei Wiki Golden calendar"] : ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
       } else {
         sourceLabels = calendarCoverageHasContent(value) && month === "06" ? sources.map(calendarCoverageSourceDisplay) : [];
       }
@@ -206,6 +206,12 @@ function calendarCoverageForDate(date) {
     const row = rows.find(x => x.key === "phoneInvitations");
     row.detail = "Source conflict: the existing index places the call on June 11, while the Golden calendar matrix marks Phone 1 on June 12. Preserve both claims; call timing and invitation availability are not settled.";
     row.sources = ["Existing datebook","Zoel/GameFAQs chronological walkthrough","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","Megami Tensei Wiki Golden calendar"];
+  }
+  if (date === "2011-06-11") {
+    const row = rows.find(x => x.key === "invitationTriggers");
+    row.status = "source_conflict";
+    row.detail = "Source conflict: Zoel's chronological walkthrough places the phone trigger on June 11, while the Golden calendar matrix marks Phone 1 on June 12. Accepting the call is the condition for the June 12 outing; do not merge the trigger and outing dates.";
+    row.sources = ["Zoel/GameFAQs chronological walkthrough","Megami Tensei Wiki Golden calendar"];
   }
   if (date === "2011-06-12") {
     const row = rows.find(x => x.key === "phoneInvitations");
