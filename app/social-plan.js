@@ -40,10 +40,12 @@ function socialPlanDeadlineDescription(r){
  const date=r.date||r.lockoutAfter;
  if(r.kind==='hard-cutoff'){
   if(spoilerFar(date))return 'Hard continuation cutoff · date and reward details unlock within seven in-game days.';
+  if(state.date>r.date)return Number(state.links?.[r.arcana]||0)>=r.targetRank?'The cutoff date has passed, but your tracked link rank meets the Rank '+r.targetRank+' continuation requirement. The max-rank reward enables Magatsu-Izanagi fusion.':'The cutoff date has passed. If Rank '+r.targetRank+' was not reached by then, the remaining link progression is locked.';
   return 'Reach Rank '+r.targetRank+' by '+dateLabel(r.date)+' to keep the remaining link progression available. Max rank grants the key item used to fuse Magatsu-Izanagi.';
  }
  if(r.kind==='conservative-target'){
   if(spoilerFar(date))return 'Conservative completion target · date and route reward details unlock within seven in-game days.';
+  if(state.date>r.date&&Number(state.links?.[r.arcana]||0)<10)return 'The conservative target has passed, but sources disagree on the final cutoff. Do not treat this date alone as proof the link is unavailable; check your current story progression.';
   return 'Aim to reach max rank by '+dateLabel(r.date)+'. This is a conservative target, not a universally confirmed hard cutoff. The reward enables Kaguya fusion and unlocks the Golden bonus route.';
  }
  if(r.kind==='temporary-story-lockout'){
@@ -92,7 +94,7 @@ function socialPlanLevelGuide(){
  let html='<div class="row"><b>Current confirmed encounter · '+reached+'</b><span class="pill">'+esc(socialPlanLevelRange(current))+'</span></div><p class="small">Your saved level: '+level+'. These ranges are advisory, not mandatory gates.</p>'+status;
  if(next)html+='<div class="row"><b>Next broad progression window</b><span class="pill">'+esc(socialPlanLevelRange(next))+'</span></div>'+(next.alternateBossLevel?'<p class="small">One guide lists the encounter level around Lv '+next.alternateBossLevel+'.</p>':'')+check('spoilerEncounter'+(reached+1)+'Reached','I have reached the next major encounter');
  else html+='<p class="small">All indexed progression bands have an explicit encounter confirmation.</p>';
- html+='<p class="small">Only the current confirmed band and the next broad range are shown. No boss, dungeon, mechanic or later encounter name is inferred from your date or level.</p><p class="small">Source: '+socialPlanSourceLinks(['level'])+'</p>';
+ html+='<p class="small">Only the current confirmed band and the next broad range are shown. No boss, dungeon, mechanic or later encounter name is inferred from your date or level.</p><p class="small">Source: '+socialPlanSourceLinks(['level','levelOverview'])+'</p>';
  return html;
 }
 function socialPlanProgressionPanels(){
