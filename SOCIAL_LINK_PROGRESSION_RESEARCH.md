@@ -176,6 +176,8 @@ Source disagreement policy:
 
 ## 8. Source audit clarifications and Daily Plan integration
 
+The current tracked-save answer audit has a next-rank reference state for all 12 tracked Arcana: nine dialogue states, one story-driven state, one quest-driven state and one story-gated state. This is next-rank coverage for the supplied progress snapshot, not a complete all-ranks answer database. Continue adding later ranks only when every relevant prompt, answer, point value, gate and viable alternative can be source-verified; do not fill gaps with guesses.
+
 The deadline and milestone records have been cross-checked against current P4G-specific references:
 
 - Adachi's Jester link must reach Rank 6 by November 1 to keep the remaining progression available. Max rank provides the key item for Magatsu-Izanagi fusion. This is classified as a hard continuation cutoff, not a general availability recommendation.
