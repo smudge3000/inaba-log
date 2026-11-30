@@ -6,13 +6,14 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 
 This is the authoritative forward-looking priority order. Older roadmap entries below are historical records and must not override this status.
 
-1. **Skill-card acquisition research and indexing.** Reconcile the full P4G card catalogue, first-acquisition methods, Shuffle Time rank/dungeon evidence, Chagall Persona/level sources, Marie prices, Tanaka alternatives and source conflicts. **Source-audit stage started:** AppMedia's per-floor rank tables and Koro's compiled checklist are now recorded in SOURCES.md alongside the GameFAQs, Steam, Bright Rock and Megami Tensei Wiki claims. The full per-card dataset and UI are not yet indexed. Preserve encounter and seven-day spoiler gates.
-2. **Recipe-specific inherited-skill chains.** Add source-backed worked routes with exact intermediate recipes, skill donors, learn levels/card alternatives, receiving-Persona inheritance eligibility and source confidence. Do not represent selected walkthrough routes as a universal planner.
-3. **Nine provisional Ailment inheritance profiles.** Resolve or explicitly retain the category evidence for all nine.
-4. **Four disputed Support inheritance profiles.** Reconcile category-level disagreements without inferring from type labels alone.
-5. **One skill-name terminology disagreement.** Preserve the canonical P4G name and alternate label with provenance.
-6. **241-versus-240 recipe-count disagreement.** Recheck the formula and retain both source claims if unresolved.
-7. **Triangle Spread research.** Keep deferred until the preceding work is satisfactorily addressed; do not silently add it to the current fusion scope.
+1. **Social Link next-rank answer expansion.** The first-stage finder now has a next-rank state for each of the user's currently tracked links, including dialogue, story, quest-based and story-locked states. Continue verifying every relevant prompt, best answer, base CP, matching-Persona multiplier, stat requirement and viable alternative against P4G-specific sources. Preserve Basketball/Music branch separation; do not fabricate missing records.
+2. **Skill-card acquisition research and indexing.** Reconcile the full P4G card catalogue, first-acquisition methods, Shuffle Time rank/dungeon evidence, Chagall Persona/level sources, Marie prices, Tanaka alternatives and source conflicts. AppMedia's per-floor rank tables and Koro's compiled checklist are recorded in SOURCES.md alongside GameFAQs, Steam, Bright Rock and Megami Tensei Wiki claims. The full per-card dataset and UI are not yet indexed. Preserve encounter and seven-day spoiler gates.
+3. **Recipe-specific inherited-skill chains.** Add source-backed worked routes with exact intermediate recipes, skill donors, learn levels/card alternatives, receiving-Persona inheritance eligibility and source confidence. Do not represent selected walkthrough routes as a universal planner.
+4. **Nine provisional Ailment inheritance profiles.** Resolve or explicitly retain the category evidence for all nine.
+5. **Four disputed Support inheritance profiles.** Reconcile category-level disagreements without inferring from type labels alone.
+6. **One skill-name terminology disagreement.** Preserve the canonical P4G name and alternate label with provenance.
+7. **241-versus-240 recipe-count disagreement.** Recheck the formula and retain both source claims if unresolved.
+8. **Triangle Spread research.** Keep deferred until the preceding work is satisfactorily addressed; do not silently add it to the current fusion scope.
 
 Only after these Persona research priorities are satisfactorily addressed may fishing and bug-catching begin. Gardening, shopping/item research, search improvements, remaining Persona levels and optional activities follow. December–January calendar research still requires separate explicit authorization.
 
@@ -687,7 +688,7 @@ Next implementation phase: add a normalized source-backed dataset and integrate 
 - GameFAQs CP values are displayed as base CP, with the matching Arcana Persona 1.51× multiplier called out separately. Stat-gated top answers remain visible with available alternatives.
 - Story progression, quest-based progression, disputed data and unindexed data are labelled instead of fabricated.
 - The answer finder does not promise an immediate rank-up and does not expose details beyond the tracked next rank or the independent seven-day future-detail boundary.
-- Deadline, stat milestone and protagonist-level reference data are staged separately for the next Plan integration step.
+- Deadline, stat milestone and protagonist-level reference data are integrated into the collapsible v0.8.4 Daily Plan progression panels.
 
 ## 2026-11-30 — Daily Plan progression integration (candidate v0.8.4)
 
