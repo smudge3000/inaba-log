@@ -748,7 +748,9 @@ function personaIndexPage(){
 function personas(){let content;if(personaTab==='Index')content=personaIndexPage();else if(personaTab==='Build')content=skillCoach();else if(personaTab==='Fusion')content=fusionFinder();else if(personaTab==='Levels')content=personaLevelGuide();else content=card('Your roster',tbl(['Persona','Level','Recorded skills (comma-separated)','Favorite'],state.roster.map((x,i)=>[esc(x.name),input('roster.'+i+'.level',x.level,'number'),`<input aria-label="Skills for ${esc(x.name)}" data-field="roster.${i}.skillNotes" placeholder="Zio, Tarunda…" value="${esc(x.skillNotes||'')}">`,`<input type="checkbox" aria-label="Favorite ${esc(x.name)}" data-field="roster.${i}.favorite" ${x.favorite?'checked':''}>`]))+`<div class="bar"><input id="newpersona" placeholder="Add Persona name"><button data-act="addpersona">Add</button></div>`)+strategistCoverageCard();return heading('Velvet Room','Personas','Roster, skills, fusion and level recommendations.')+panelTabs(personaTabs,personaTab,'personaTab')+'<div class="grid dashboard-grid">'+content+'</div>'}
 function inv(){return heading('TV World','Inventory','Track essentials and material targets manually.')+`<div class="grid">${card('Quick inventory',tbl(['Item','Have','Aim'],[['Goho-M',3],['Revival Bead',3],['SP items',8],['HP items',10],['Thick Hide',5]].map(x=>[x[0],`<input type="number" min="0" max="999" style="width:75px" data-field="inventory.${x[0]}" value="${state.inventory[x[0]]??''}" placeholder="?">`,x[1]])))}${card('Item tier list',tbl(['Tier','Item','Use'],items.filter(x=>!hasUnconfirmedCharacterReference(x.join(' '))).map(x=>x.map(esc))))}</div>`}
 
+let spoilerIdentityCatalogCache=null;
 function spoilerIdentityCatalog(){
+ if(spoilerIdentityCatalogCache)return spoilerIdentityCatalogCache;
  const catalog=new Map(),arcanaNames=new Set(linkDirectory.map(x=>String(x[0]).toLowerCase())),add=(name,type='identity',label='Unconfirmed identity',arcana=null)=>{
   const n=String(name||'').trim();if(n.length<2||/^(sports club|cultural club|story link|sun club|strength club|sun club members)$/i.test(n))return;
   const key=n.toLowerCase(),arcanaGroup=n.replace(/\s+Arcana$/i,'').split(/,\s*|\s+and\s+|\s*\/\s*/i).map(x=>x.trim().toLowerCase()).filter(Boolean);if(arcanaNames.has(key)||(key.endsWith(' arcana')&&arcanaNames.has(key.slice(0,-7)))||(arcanaGroup.length>1&&arcanaGroup.every(x=>arcanaNames.has(x)))||/(?:invitation|outing|group study|study opportunity|special day off|phone invitation|optional movie)/i.test(n))return;
@@ -769,7 +771,8 @@ function spoilerIdentityCatalog(){
  (thirdShadows||[]).forEach(x=>add(x[0],'encounter','Unconfirmed encounter'));
  (bathhouseFloors||[]).forEach(x=>{String(x[1]||'').split(', ').forEach(n=>add(n,'encounter','Unconfirmed encounter'));String(x[2]||'').split(', ').forEach(n=>add(n,'encounter','Unconfirmed encounter'));});
  ['Kou','Daisuke','Ayane','Yumi','Contrarian King','Nice Guy','Tough Guy','Momentary Child','Amorous Snake','Yukiko’s Castle',"Yukiko's Castle",'Steamy Bathhouse','Marukyu Striptease','Void Quest','Secret Laboratory','Heaven','Magatsu Inaba','Hollow Forest','Yomotsu Hirasaka'].forEach(n=>add(n,'story','Unconfirmed story entry'));
- return [...catalog.values()].sort((a,b)=>b.name.length-a.name.length);
+ spoilerIdentityCatalogCache=[...catalog.values()].sort((a,b)=>b.name.length-a.name.length);
+ return spoilerIdentityCatalogCache;
 }
 function confirmedIdentityNames(){return Array.isArray(state.reveal?.confirmedIdentities)?state.reveal.confirmedIdentities:[]}
 function identityIsConfirmed(entry){
