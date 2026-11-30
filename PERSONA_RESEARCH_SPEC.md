@@ -19,6 +19,10 @@ Inaba Log's Persona area has two connected purposes:
 
 The catalogue ambition remains all 205 Golden Personas. The first complete Persona indexing milestone is every Persona with a compendium/fusion **base level from 1 through 40 inclusive**. This supersedes the earlier 22–30 starter slice. The daily-life guide begins on May 23. Do not add a retrospective May 1–22 daily walkthrough.
 
+### Persona Index search behavior
+
+The Persona Index should support responsive lookup across all 205 canonical Persona names without weakening encounter-confirmation safeguards. Provide browser-native name suggestions while typing, relevance-ranked partial/prefix matching, and conservative tolerance for small spelling errors. Search ranking may use public name, canonical name, Arcana and approved aliases for every record; skills, affinities, acquisition and other profile fields may participate only after that Persona's encounter is confirmed. Suggestions are name-only navigation and never count as encounter confirmation. A match or suggestion must not reveal profile details, story associations, acquisition locations or future content. Keep the current 90 full-profile / 115 summary-only distinction intact.
+
 ## 2. Player-specific progress and privacy
 
 Do not store the user's current date, player level, difficulty, party composition, rescue status, inventory, roster, or encountered identities in this committed research specification. Personal progress belongs in the user's local save and should be consulted only when the user explicitly provides or tracks it. Do not infer a player's current state from the default reference date, expected route, level recommendations, or public walkthroughs.

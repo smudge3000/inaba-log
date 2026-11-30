@@ -1,21 +1,31 @@
-# CURRENT HANDOFF — v0.8.8 merged to main; Pages publication pending verification (2026-11-30)
+# CURRENT HANDOFF — v0.8.8 published; v0.8.9 Persona search in development (2026-11-30)
 
 This handoff supersedes older current snapshots below. Historical notes remain for provenance; never follow their obsolete branch, version, merge or next-task instructions.
 
-## Current main-branch checkpoint (Pages publication pending)
+## Current repository and publication checkpoint
 
 - Repository: smudge3000/p0gger0n1; default branch main; GitHub Pages only. Never use Netlify.
-- Main application release: v0.8.8 merged; post-merge GitHub Pages publication is not yet independently verified.
+- Published application release: v0.8.8.
 - v0.8.8 application release commit: 2089e14c1b88161d512f5f5c7bd6a8fd841ec3b6.
-- PRs #38, #39, #40 and #41 merged. Last confirmed Pages deployment 46439098830 succeeded for v0.8.7. PR #41 smoke run 46453334693 passed 617/617; post-merge main-push smoke and v0.8.8 Pages deployment are not independently retrievable in this session.
-- Main service-worker cache: inaba-web-v088-july-classroom-cooking-answers-1. Last confirmed live cache remains v0.8.7 pending Pages verification.
+- PRs #38, #39, #40 and #41 merged. GitHub Pages deployment 46453752265 succeeded for v0.8.8; post-merge main smoke run 46453753212 passed. PR #41 smoke run 46453334693 passed 617/617.
+- Published service-worker cache: inaba-web-v088-july-classroom-cooking-answers-1.
 - July fusion forecast batch published: 12 of 14 dates source-cross-checked; July 1 indexed/unverified; July 18 source conflict (Power Charge vs Charge); July 24 Pyro Jack / Jack-o'-Lantern reconciled as an English/localized name alias.
 - July daily daytime/nighttime candidate arrays remain general-guide evidence, not Switch-specific in-game confirmation. Route/rank conditions remain conditional.
 - TenSquare3's GameFAQs P4G guide is linked from the Switch game page but its guide heading says XBSX. Treat it as a shared English Golden reference with an explicit platform caveat. The Switch review supports broad Golden content parity but is not a fact-specific in-game test.
 - Main v0.8.8 aggregate across 2,496 date/category rows: 2,003 not researched; 238 indexed/unverified; 79 verified no entry; 32 conditional; 57 source conflicts; 36 save-dependent; 51 cross-checked.
-- PR #41 is merged. July classroom/cooking research adds source provenance and coverage for 17 answer records across 12 dates, plus 19 source-scoped no-entry dates. After the v0.8.8 Pages deployment is confirmed, continue the other 11 July categories in small source-verifiable batches.
+- PR #41 is merged and published. July classroom/cooking research adds source provenance and coverage for 17 answer records across 12 dates, plus 19 source-scoped no-entry dates. The next research task remains the other 11 July categories after the focused Persona search UI task.
 - No save/schema/localStorage/JSON backup changes, no personal progress or accepted-job defaults, no encounter-confirmation or seven-day future-detail boundary changes. No visual QA has been performed; do not claim otherwise.
 - The user cannot independently inspect future dates beyond their current in-game progress. The assistant owns future-date source, code/data-path and automated-test QA; never ask the user to visually confirm inaccessible dates.
+
+## Current task — Persona Index autocomplete and fuzzy search (v0.8.9 development)
+
+- PR #42: https://github.com/smudge3000/p0gger0n1/pull/42 (open, targeting main); branch: `feat/persona-smart-search-2026-11-30` (based on main after v0.8.8 publication).
+- Proposed app version: v0.8.9; service-worker cache: `inaba-web-v089-persona-smart-search-1`.
+- The Persona Index search now provides a native datalist of the 205 canonical names, relevance-ranked exact/prefix/word-prefix/substring/subsequence matching and conservative edit-distance tolerance for small typos. Example: `iz` and `izanagii` should find Izanagi.
+- Searchable details remain spoiler-gated: unconfirmed Persona searches use names, Arcana and approved aliases only; skills, affinities, acquisition and locations are searchable only after encounter confirmation. The suggestion list is names-only and does not confirm encounters.
+- Tests added for the 205-name suggestion list, the `iz` prefix and typo-tolerant Izanagi match. Push smoke run 46456597758 passed 620/620 on `3e827fbfb56e27882048d4e7a4eb2241e936fff7`. The PR-triggered smoke run is being checked separately before merge.
+- No Persona data records, save keys/schema, localStorage, JSON backup/restore, player defaults, encounter-confirmation behavior or seven-day future-detail boundary are changed.
+- The user's requested future generalization is a reusable search pattern for other app indexes, but do not expand beyond the Persona Index in this batch.
 
 ## July classroom and cooking answer batch — merged to main
 
