@@ -641,3 +641,23 @@ The answer renderer was also corrected so a stat-locked response is called the h
 The existing story, quest, disputed-gate and story-locked records remain separate from dialogue optimization. Basketball/Kou and Music/Ayane remain separate club branches. No unsupported answers, new ranks, save fields, migrations, defaults, calendar data or spoiler exceptions were added. Regression tests now cover the complete Jester prompt, all source-listed alternatives and the locked-answer labels.
 
 Primary answer source: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses
+
+
+## 2026-11-29 — Expanded Social Link rank-up answer source audit
+
+Primary CP source for the eight new rank-up dialogue records:
+- GameFAQs, TenSquare3, *Social Links - Rank Up Events: Base Values and Responses*, Persona 4 Golden, version 2.8.7, updated 2025-12-18: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses
+
+Records added: Magician 4→5, Priestess 4→5, Hierophant 4→5, Justice 3→4, Strength 4→5 (Basketball/Kou only), Temperance 3→4, Sun 4→5 (Music/Ayane only), and Jester 3→4.
+
+**Confidence:** single-source for exact CP values and prompt/answer wording. The primary table is P4G-specific and lists the base CP values, but no independent P4G reference was found that independently verifies every individual CP value in these eight records. Keep the explicit confidence label; do not imply cross-checking or in-game verification. The matching-Arcana Persona 1.51× modifier remains separate from base CP.
+
+The new records preserve source-listed zero-point alternatives and stat requirements. Rank-level requirements are stored separately from choice-level requirements. UI labels for best and tied-best answers are calculated against choices the player can currently select, so a higher stat-locked answer is not represented as currently selectable.
+
+Scope exclusions:
+- Chariot 3→4 is deferred because its source section includes a relationship-sensitive scene choice requiring a separate classification review.
+- The Music branch's non-point “Talk to her” / “Leave her alone” scene branch is not indexed as dialogue CP. Only its subsequent CP-bearing answer prompt is included.
+- No romance/friendship outcomes, relationship flags, optional hangouts, day-off invitations, story decisions, automatic progression, quest progression or other non-point choices are mixed into the answer dataset.
+- Basketball/Kou and Music/Ayane remain branch-specific. Soccer and Drama answers are not substituted or inferred.
+
+The app displays the new records only when their rank is next according to the player's saved Social Link rank and the existing encounter/branch gates. Reference data remains separate from personal save state.
