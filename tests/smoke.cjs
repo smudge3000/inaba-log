@@ -593,6 +593,7 @@ for(const stat of ['Knowledge','Courage','Expression','Understanding','Diligence
 a.setPath('club','Basketball');a.setPath('culture','Music');a.setDate('2011-05-28');
 const progressionPage=()=>a.socialProgressionPage(),sportsRecord=a.socialProgressionAnswers.find(r=>r.branch==='basketball'),musicRecord=a.socialProgressionAnswers.find(r=>r.branch==='music');
 check('Social Link answer finder uses tracked next-rank values',progressionPage().includes('Rank 3 → 4')&&progressionPage().includes('Rank 2 → 3'));
+check('Every currently tracked Social Link has a next-rank reference state, including story, quest and locked records',Object.entries(progressionLinks).every(([arc,rank])=>a.socialProgressionAnswers.some(r=>r.arcana===arc&&Number(r.rankFrom)===rank&&Number(r.rankTo)===rank+1&&(arc!=='Strength'||r.branch==='basketball')&&(arc!=='Sun'||r.branch==='music'))));
 check('Basketball branch data is shown only for the selected sports club',!!sportsRecord&&progressionPage().includes('Basketball club')&&progressionPage().includes(sportsRecord.character));
 a.setPath('club','Soccer');check('Unselected sports branch answers stay hidden',!progressionPage().includes(sportsRecord.character));
 a.setPath('club','Basketball');
