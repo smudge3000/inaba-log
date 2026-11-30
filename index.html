@@ -628,7 +628,7 @@ function personaIndexPage(){
   return profile?{...item,...profile,fullProfile:true}:{...item,canonicalName:item.name,fullProfile:false};
  }):fullProfiles.map(p=>({...p,fullProfile:true}));
  const confirmed=p=>!!p.fullProfile&&identityIsConfirmed({name:p.name,type:'persona'});
- const confirmedProfiles=all.filter(confirmed);
+ const fullProfilesAvailable=all.filter(p=>!!p.fullProfile);
  const normalizeSearch=value=>String(value||'').toLowerCase().trim();
  const editDistance=(a,b)=>{
   if(Math.abs(a.length-b.length)>2)return 99;
@@ -662,7 +662,7 @@ function personaIndexPage(){
  const query=normalizeSearch(personaIndexQuery);
  const filtered=all.map(p=>{
   const base=[p.name,p.canonicalName,p.arcana,...(p.aliases||[])];
-  const details=confirmed(p)?[p.location,...(p.skillProgression||[]).map(x=>x.skill),...Object.entries(p.aff||{}).map(([k,v])=>k+' '+v)]:[];
+  const details=p.fullProfile?[(p.skillProgression||[]).map(x=>x.skill),...Object.entries(p.aff||{}).map(([k,v])=>k+' '+v)].flat():[];
   const score=query?Math.min(...[...base,...details].map(value=>fieldScore(value,query))):0;
   return {persona:p,score};
  }).filter(x=>x.score<99&&(personaIndexArcana==='All'||x.persona.arcana===personaIndexArcana)&&(personaIndexLevel==='All'||String(x.persona.level)===personaIndexLevel))
@@ -670,14 +670,15 @@ function personaIndexPage(){
   .map(x=>x.persona);
  const personaSuggestions=all.map(p=>p.canonicalName||p.name).filter(Boolean).sort((a,b)=>a.localeCompare(b));
  const requested=all.find(p=>p.id===personaIndexSelected);
- const selected=requested||confirmedProfiles[0]||null;
+ const selected=requested||fullProfilesAvailable[0]||null;
  const selectedConfirmed=!!(selected&&confirmed(selected));
+ const selectedHasProfile=!!(selected&&selected.fullProfile);
  const skillById=Object.fromEntries((personaSkillCatalog||[]).map(x=>[x.id,x]));
  const affNames=['Physical','Fire','Ice','Electric','Wind','Light','Dark'];
  const affLabel=v=>({weak:'Weak',resist:'Resist',null:'Null',repel:'Repel',drain:'Drain'}[v]||'Normal');
- let detail='<div class="notice">All indexed Persona names are searchable. Select a full profile and confirm that you have encountered it, or add it to your roster, to reveal detailed research. Name visibility does not confirm an encounter.</div>';
+ let detail='<div class="notice">All 205 Persona names are searchable. Generic combat and fusion reference details are visible for the 90 researched profiles; acquisition routes, story prerequisites and provenance remain encounter-gated. The other 115 records are summary-only.</div>';
  if(selected&&!selected.fullProfile)detail='<div class="notice"><b>'+esc(selected.name)+'</b> is present in the 205-entry fusion ingredient index as a summary-only record. Its full profile is outside the current level 1–40 research scope and has not been completed. Ingredient name visibility does not reveal acquisition or story details.</div>';
- if(selectedConfirmed){
+ if(selectedHasProfile){
   const affinities=selected.affinities||selected.aff||{};
   const skillCards=(selected.skillProgression||[]).map(x=>{
    const skill=skillById[x.skillId]||{};
@@ -695,46 +696,42 @@ function personaIndexPage(){
    const target=skill.target&&skill.target!=='-'?skill.target:'Not specified / passive as applicable';
    return '<div class="fusion-recipe"><div class="row"><b>'+esc(x.skill)+'</b><span>'+learned+'</span></div><p class="small">'+esc(category)+' · '+esc(target)+' · '+esc(skill.cost?.display||'Cost not indexed')+'</p><p class="small">Effect: '+esc(skill.effect?.summary||'Effect not indexed')+'</p><p class="small">Inheritance: '+esc(inheritanceText)+'</p></div>';
   }).join('');
-  const provenanceRows=Object.entries(selected.provenance||{}).map(([field,record])=>[esc(field),esc(record.status||record.verification||'not recorded'),esc(safeIdentityText((record.sourceIds||record.sources||[]).join(', '),'Source identifiers hidden until their referenced identities are confirmed.'))]);
+  const provenanceRows=selectedConfirmed?Object.entries(selected.provenance||{}).map(([field,record])=>[esc(field),esc(record.status||record.verification||'not recorded'),esc(safeIdentityText((record.sourceIds||record.sources||[]).join(', '),'Source identifiers hidden until their referenced identities are confirmed.'))]):[];
   const specialIngredients=(selected.specialIngredients||[]).map(id=>{
    const item=personaFusionIngredientIndex?.[id];
-   if(!item||!identityIsConfirmed({name:item.name,type:'persona'}))return 'Unconfirmed ingredient';
-   return esc(item.name);
+   if(!item)return 'Ingredient not indexed';
+   return '<span data-visible-identity-name="true">'+esc(item.name)+'</span>';
   });
   const fusionStatus=selected.specialFusionOnly?'Fixed special-fusion-only result':selected.normalFusionMode==='same_arcana_only'?'Normal fusion eligible · same-Arcana pairs only':'Normal two-Persona fusion eligible';
   const shuffle=selected.shuffleTimeDungeons?.length?safeIdentityText((selected.shuffleTimeStatus==='source_disagreement'?'Disputed candidate pools: ':'Source-listed pools: ')+selected.shuffleTimeDungeons.join('; '),'Additional pool details hidden until the relevant area is confirmed.'):(selected.shuffleTimeNote||'No Shuffle Time pool listed in the consulted dungeon tables.');
-  const conflictNotes=[...(selected.disagreements||[]),...(selected.sourceConflicts||[])].map(x=>'<p class="small">'+esc(x.field||'Source note')+': '+esc(x.field==='unlockConditions.date'?'Published guides disagree on the unlock date; check the Velvet Room in-game.':safeIdentityText(x.note||x.status||'Documented source disagreement'))+'</p>').join('');
+  const conflictNotes=selectedConfirmed?[...(selected.disagreements||[]),...(selected.sourceConflicts||[])].map(x=>'<p class="small">'+esc(x.field||'Source note')+': '+esc(x.field==='unlockConditions.date'?'Published guides disagree on the unlock date; check the Velvet Room in-game.':safeIdentityText(x.note||x.status||'Documented source disagreement'))+'</p>').join(''):'';
   const socialGate=selected.socialLinkRequirementNote||'No Persona-specific Social Link gate was identified in the consulted sources for this level band.';
   const storyGate=selected.storyPrerequisitesNote||'Story and route access conditions are not fully verified; do not infer them from date or level.';
   const unlockText=(selected.unlockConditions||[]).length?selected.unlockConditions.map(u=>u.spread+' · mandatory special-fusion option; menu and recipe availability are separate milestones, check in-game.').join('; '):(selected.unlockConditionsNote||'No additional individual unlock condition identified.');
   const inheritanceNotice=selected.inheritanceStatus==='source_disagreement'||selected.inheritanceStatus==='provisional_single_source'?'<div class="notice">'+esc(safeIdentityText(selected.inheritanceNote||'Inheritance source disagreement; see Sources for both interpretations.','Inheritance note hidden until its referenced identities are confirmed.'))+'</div>':'';
   const fusionButton='<button data-act="pickrecipe" data-target="'+esc(selected.id)+'">Open complete fusion recipes →</button>';
-  detail=card((selected.canonicalName||selected.name)+' · Lv '+selected.level,
+  detail=card('<span data-visible-identity-name="true">'+esc(selected.canonicalName||selected.name)+'</span> · Lv '+selected.level,
    '<p><b>'+esc(selected.arcana)+' Arcana</b> · '+esc(fusionStatus)+'</p>'+
-   '<p class="small">Fusion result level gate: protagonist level '+selected.protagonistLevelGate+'.</p><p class="small"><b>Social Link requirement:</b> '+esc(safeIdentityText(socialGate))+'</p><p class="small"><b>Story / route access:</b> '+esc(safeIdentityText(storyGate))+'</p><p class="small"><b>Additional unlock condition:</b> '+esc(safeIdentityText(unlockText))+'</p>'+
+   '<p class="small">Fusion result level gate: protagonist level '+selected.protagonistLevelGate+'.</p>'+
    '<h3>Base stats</h3>'+tbl(['Strength','Magic','Endurance','Agility','Luck'],[[...selected.stats]])+
    '<h3>Affinities</h3>'+tbl(affNames,[[...affNames.map(k=>'<span class="'+(affinities[k]==='weak'?'danger':affinities[k]&&affinities[k]!=='resist'?'weak':'')+'">'+affLabel(affinities[k])+'</span>')]])+
    '<h3>Natural skill progression and mechanics</h3><p class="small">Starting skills and every natural learn level are listed. Effects, targets, costs and inheritance status come from the linked P4G skill records.</p>'+
    (skillCards||'<p>No natural skill records are indexed.</p>')+
    '<h3>Inheritance</h3><p><b>Type:</b> '+esc(selected.inheritanceType||'Not recorded')+'</p><p><b>Eligible skill categories:</b> '+esc((selected.inheritanceEligibleCategories||[]).join(', ')||'Not verified')+'</p>'+inheritanceNotice+
-   '<h3>Acquisition and availability</h3><p><b>Access methods:</b> '+esc((selected.acquisitionMethods||[]).join(', '))+'</p><p><b>Source-listed / disputed Shuffle Time pools:</b> '+esc(safeIdentityText(shuffle))+'</p><p class="small">Missing pools are explicitly classified as not applicable or source-disputed where supported; no dungeon is inferred from an incomplete source.</p>'+
    '<h3>Fusion coverage</h3><p>'+esc(fusionStatus)+' · '+(selected.normalFusionRecipeCount||0)+' valid normal recipes recorded.</p>'+
    (specialIngredients.length?'<p><b>Fixed special ingredients:</b> '+specialIngredients.join(' + ')+'</p>':'')+
    (selected.normalFusionEligible||selected.specialFusionOnly?fusionButton:'')+
-   '<h3>Editorial guidance</h3><p><b>Role:</b> '+esc(selected.editorial?.role||selected.role||'Not classified')+'</p><p>'+esc(selected.editorial?.recommendation||selected.editorialNote||'No recommendation recorded.')+'</p><p class="small">Editorial interpretation only; not an official ranking or game mechanic.</p>'+
-   (conflictNotes?'<h3>Source disagreements</h3>'+conflictNotes:'')+
-   '<h3>Field-level provenance</h3>'+tbl(['Field group','Status','Source IDs'],provenanceRows)+
-   '<p class="small">Last checked: '+esc(selected.lastChecked||'Not recorded')+' · <a target="_blank" rel="noopener noreferrer" href="'+esc(selected.profileUrl||selected.skillUrl||'https://persona.mtwildwood.net/p4g/personas/')+'">Open P4G reference profile ↗</a></p>','full');
- }else if(selected?.fullProfile)detail='<div class="notice">This Persona’s name, base level and Arcana are visible for lookup. Its detailed profile remains locked until you confirm an encounter or add it to your roster. This does not reveal associated character or story details.</div>';
+   (selectedConfirmed?'<details class="daily-plan-accordion"><summary>Acquisition, route and source details</summary><p><b>Social Link requirement:</b> '+esc(safeIdentityText(socialGate))+'</p><p><b>Story / route access:</b> '+esc(safeIdentityText(storyGate))+'</p><p><b>Additional unlock condition:</b> '+esc(safeIdentityText(unlockText))+'</p><p><b>Access methods:</b> '+esc((selected.acquisitionMethods||[]).join(', '))+'</p><p><b>Source-listed / disputed Shuffle Time pools:</b> '+esc(safeIdentityText(shuffle))+'</p><p class="small">Missing pools are explicitly classified as not applicable or source-disputed where supported; no dungeon is inferred from an incomplete source.</p>'+(conflictNotes?'<h3>Source disagreements</h3>'+conflictNotes:'')+'<h3>Field-level provenance</h3>'+tbl(['Field group','Status','Source IDs'],provenanceRows)+'<p class="small">Last checked: '+esc(selected.lastChecked||'Not recorded')+' · <a target="_blank" rel="noopener noreferrer" href="'+esc(selected.profileUrl||selected.skillUrl||'https://persona.mtwildwood.net/p4g/personas/')+'">Open P4G reference profile ↗</a></p></details>':'<p class="small">Acquisition routes, story prerequisites, Shuffle Time locations and source provenance remain behind encounter confirmation.</p>'),'full');
+ }else if(selected?.fullProfile)detail='<div class="notice">This Persona has a name-only/summary entry; its complete profile is not indexed in the current research scope.</div>';
  const rows=filtered.map(p=>{
   const name='<button class="searchhit" data-act="personaIndexSelect" data-id="'+esc(p.id)+'"><b><span data-visible-identity-name="true">'+esc(p.canonicalName||p.name)+'</span></b></button>';
   if(!p.fullProfile)return [name,'Lv '+p.level,esc(p.arcana),'<span class="small">Ingredient summary only</span>','—'];
-  if(!confirmed(p))return [name,'Lv '+p.level,esc(p.arcana),'<span class="small">Profile details locked</span>','—'];
+  if(!p.fullProfile)return [name,'Lv '+p.level,esc(p.arcana),'<span class="small">Ingredient summary only</span>','—'];
   return [name,'Lv '+p.level,esc(p.arcana),esc(safeIdentityText(p.shuffleTimeDungeons?.length?(p.shuffleTimeStatus==='source_disagreement'?'Disputed candidate pools: ':'Source-listed pools: ')+p.shuffleTimeDungeons.join('; '):(p.shuffleTimeNote||'No pool listed'))),(p.skillProgression||[]).length+' natural skills'];
  });
  const rowContent=rows.length?tbl(['Persona','Base level','Arcana','Profile / acquisition status','Natural skills'],rows):'<div class="notice">No Persona names match these filters.</div>';
  return card('Persona reference index',
-  '<p>The fusion ingredient index contains '+all.length+' Persona names. '+fullProfiles.length+' have full research profiles in the current base-level 1–40 scope; the remaining '+(all.length-fullProfiles.length)+' are summary-only ingredient records, not complete profiles. All names, base levels and Arcana are searchable. Full profile stats, skills, affinities, acquisition and research details remain locked until you confirm an encounter or add the Persona to your roster.</p>'+
+  '<p>The fusion ingredient index contains '+all.length+' Persona names. '+fullProfiles.length+' have full research profiles in the current base-level 1–40 scope; the remaining '+(all.length-fullProfiles.length)+' are summary-only ingredient records, not complete profiles. All names, base levels and Arcana are searchable. Generic stats, affinities, natural skills, inheritance and fusion ingredients are visible for full profiles; acquisition routes, story prerequisites and provenance remain encounter-gated.</p>'+
   '<div class="bar"><input id="personaIndexQuery" type="search" list="personaIndexSuggestions" aria-label="Search the Persona index" aria-autocomplete="list" placeholder="Search Persona names, Arcana, skills or affinities…" value="'+esc(personaIndexQuery)+'"><datalist id="personaIndexSuggestions">'+personaSuggestions.map(name=>'<option value="'+esc(name)+'"></option>').join('')+'</datalist><select id="personaIndexArcana">'+opt(['All',...Array.from(new Set(all.map(p=>p.arcana))).sort()],personaIndexArcana)+'</select><select id="personaIndexLevel">'+opt(['All',...Array.from(new Set(all.map(p=>String(p.level)))).sort((a,b)=>Number(a)-Number(b))],personaIndexLevel)+'</select></div><p class="small">Type a few starting letters, part of a name, or a close spelling. Suggestions cover all 205 Persona names; matches are ranked by relevance.</p>'+
   '<p class="small">'+confirmedProfiles.length+' of '+fullProfiles.length+' full profiles unlocked in this browser. Persona names remain visible independently of encounter confirmation.</p>'+rowContent+detail,'full');
 }
