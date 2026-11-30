@@ -638,7 +638,7 @@ A focused source audit against the GameFAQs TenSquare3 “Social Links - Rank Up
 
 The answer renderer was also corrected so a stat-locked response is called the highest-point option only when its base CP exceeds the best currently selectable response. Equal-point locked choices are labelled as ties; lower or zero-point locked choices remain ordinary locked options. Base CP remains distinct from the 1.51× matching-Arcana Persona multiplier.
 
-The existing story, quest, disputed-gate and story-locked records remain separate from dialogue optimization. Basketball/Kou and Music/Ayane remain separate club branches. No unsupported answers, new ranks, save fields, migrations, defaults, calendar data or spoiler exceptions were added. Regression tests now cover the complete Jester prompt, all source-listed alternatives and the locked-answer labels.
+The existing story, quest, disputed-gate and story-locked records remain separate from dialogue optimization. Basketball branch and Music branch remain separate club branches. No unsupported answers, new ranks, save fields, migrations, defaults, calendar data or spoiler exceptions were added. Regression tests now cover the complete Jester prompt, all source-listed alternatives and the locked-answer labels.
 
 Primary answer source: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses
 
@@ -658,6 +658,6 @@ Scope exclusions:
 - Chariot 3→4 is deferred because its source section includes a relationship-sensitive scene choice requiring a separate classification review.
 - The Music branch's non-point “Talk to her” / “Leave her alone” scene branch is not indexed as dialogue CP. Only its subsequent CP-bearing answer prompt is included.
 - No romance/friendship outcomes, relationship flags, optional hangouts, day-off invitations, story decisions, automatic progression, quest progression or other non-point choices are mixed into the answer dataset.
-- Basketball/Kou and Music/Ayane remain branch-specific. Soccer and Drama answers are not substituted or inferred.
+- Basketball branch and Music branch remain branch-specific. Soccer and Drama answers are not substituted or inferred.
 
 The app displays the new records only when their rank is next according to the player's saved Social Link rank and the existing encounter/branch gates. Reference data remains separate from personal save state.
