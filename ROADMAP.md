@@ -2,11 +2,11 @@
 
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
 
-## Current priorities and next research sequence (2026-11-30; v0.8.8 merged to main; Pages pending verification)
+## Current priorities and next research sequence (2026-11-30; v0.8.8 published; v0.8.9 Persona search in development)
 
 This is the authoritative forward-looking priority order. Older roadmap entries below are historical records and must not override this status. Any older May 23 playthrough checkpoint below is superseded by the user's May 28, 2011 update.
 
-**Current priority:** continue the existing 192-date calendar completeness audit (May 23–November 30, 2011) in source-verifiable monthly/category batches. June is published in v0.8.6; July fusion forecasts are in v0.8.7; July classroom/cooking answers are merged to main in v0.8.8, with Pages publication pending verification. Do not expand beyond the existing date range. After the remaining calendar categories have been researched, resume the Persona and Social Link research sequence below.
+**Current short implementation task:** complete the Persona Index autocomplete and relevance-ranked fuzzy search in v0.8.9, currently on branch `feat/persona-smart-search-2026-11-30`. After this focused UI update is reviewed and published, resume the existing 192-date calendar completeness audit (May 23–November 30, 2011) in source-verifiable monthly/category batches. June is published in v0.8.6; July fusion forecasts in v0.8.7; July classroom/cooking answers in v0.8.8. Do not expand beyond the existing date range.
 
 1. **Social Link next-rank answer expansion.** The first-stage finder now has a next-rank state for each of the user's currently tracked links, including dialogue, story, quest-based and story-locked states. Continue verifying every relevant prompt, best answer, base CP, matching-Persona multiplier, stat requirement and viable alternative against P4G-specific sources. Preserve Basketball/Music branch separation; do not fabricate missing records.
 2. **Skill-card acquisition research and indexing.** Reconcile the full P4G card catalogue, first-acquisition methods, Shuffle Time rank/dungeon evidence, Chagall Persona/level sources, Marie prices, Tanaka alternatives and source conflicts. AppMedia's per-floor rank tables and Koro's compiled checklist are recorded in SOURCES.md alongside GameFAQs, Steam, Bright Rock and Megami Tensei Wiki claims. The full per-card dataset and UI are not yet indexed. Preserve encounter and seven-day spoiler gates.
@@ -21,7 +21,7 @@ Only after these Persona research priorities are satisfactorily addressed may fi
 
 ### Persona 1–40 acceptance gate
 
-**Current main app release: v0.8.8 is merged; Pages publication is pending verification.** The Persona foundation and June category batch were published earlier; PR #37 merged the June category batch to `main` at `bea9491bc75bbc5e17ff4ef98bab47d56883c9a3`. GitHub Pages deployment [46427371986](https://github.com/smudge3000/p0gger0n1/actions/runs/46427371986) succeeded; post-merge main smoke run [46427372608](https://github.com/smudge3000/p0gger0n1/actions/runs/46427372608) passed 592/592. Published app/cache: `v0.8.6` / `inaba-web-v086-june-category-research-1`. Real-browser desktop/mobile visual QA remains outstanding.
+**Current published main app release: v0.8.8.** The Persona foundation and June category batch were published earlier; PR #37 merged the June category batch to `main` at `bea9491bc75bbc5e17ff4ef98bab47d56883c9a3`. GitHub Pages deployment [46427371986](https://github.com/smudge3000/p0gger0n1/actions/runs/46427371986) succeeded; post-merge main smoke run [46427372608](https://github.com/smudge3000/p0gger0n1/actions/runs/46427372608) passed 592/592. Published app/cache: `v0.8.6` / `inaba-web-v086-june-category-research-1`. Real-browser desktop/mobile visual QA remains outstanding.
 
 The published release also separates name visibility from encounter confirmation: all 205 Persona names are searchable, with 90 full profiles and 115 summary-only ingredient records; ten user-known Social Link names appear as name-only directory entries. Associated schedules, profile details and story-specific information remain gated.
 
@@ -38,8 +38,8 @@ Public research documents use neutral D01–D10 labels. Exact unconfirmed story-
 
 - PR #41 squash-merged v0.8.8 to main at `2089e14c1b88161d512f5f5c7bd6a8fd841ec3b6`; this is the application release commit. PRs #38, #39, #40 and #41 are merged.
 - PR #28 was squash-merged as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. It contains the Daily-life Quick Reference and Persona 1–40 foundation.
-- Last confirmed GitHub Pages deployment 46439098830 succeeded for v0.8.7; the v0.8.8 post-merge Pages deployment and main-push smoke run are not independently retrievable in this session. PR #41 smoke run 46453334693 passed 617/617.
-- Main branch service-worker cache is `inaba-web-v088-july-classroom-cooking-answers-1`; the last confirmed live cache remains v0.8.7 until the post-merge Pages deployment is verified. GitHub Pages only; do not use Netlify, previews or Netlify workflows.
+- GitHub Pages deployment [46453752265](https://github.com/smudge3000/p0gger0n1/actions/runs/46453752265) succeeded for v0.8.8; post-merge main smoke run [46453753212](https://github.com/smudge3000/p0gger0n1/actions/runs/46453753212) passed. PR #41 smoke run 46453334693 passed 617/617.
+- Published service-worker cache is `inaba-web-v088-july-classroom-cooking-answers-1`. v0.8.9 development uses `inaba-web-v089-persona-smart-search-1` on branch `feat/persona-smart-search-2026-11-30`; it is not live yet. GitHub Pages only; do not use Netlify, previews or Netlify workflows.
 - v0.8.6 release app/cache: `v0.8.6` / `inaba-web-v086-june-category-research-1`. PR #37 merged as `bea9491bc75bbc5e17ff4ef98bab47d56883c9a3`; Pages deploy 46427371986 succeeded and main smoke 46427372608 passed 592/592. Real-browser/mobile visual QA is still outstanding.
 
 - The published v0.8.6 retains screen-level filtering so unconfirmed character descriptions, schedules, candidate rows, quest details, search results, combat stats and recommendations are hidden rather than only name-masked. It also makes all 205 Persona names searchable and shows ten player-known Social Link names as name-only directory entries; associated details remain encounter-gated.
