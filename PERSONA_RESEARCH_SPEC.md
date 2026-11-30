@@ -358,7 +358,7 @@ Do not infer player eligibility or current progress from these recommendations. 
 
 The Plan should prioritize the selected date, weather/time availability, urgent or expiring opportunities, recommended priority, and the user's saved afternoon/evening plan. Group supporting information (optional hangouts, invitations, answer details, books, quests, fusion forecast, source notes and coverage gaps) into clear collapsible sections or equivalent mobile-friendly navigation. Preserve the existing state.slots[date].Afternoon/Evening, state.journal, local-storage key inaba-log-v01, stable IDs, JSON backup/restore and spoiler safeguards. Do not duplicate datasets or imply missing index entries mean no activity exists.
 
-No Social Link priority dataset, level-pacing dataset or stat-target dataset has been added at this checkpoint. Research and implementation require P4G-specific sources and regression tests.
+Social Link priority, social-stat milestone and protagonist-level reference datasets are now implemented for the v0.8.4 candidate in data/social-progression.js and app/social-plan.js. They remain separate from Persona profile/fusion/acquisition data and are covered by mocked-DOM regression tests. Source disagreements and spoiler gates remain explicit.
 
 
 ## 2026-11-30 — Daily Plan navigation and scanability polish (candidate v0.8.2)
@@ -379,7 +379,7 @@ The new `SOCIAL_LINK_PROGRESSION_RESEARCH.md` is a companion research scope, not
 
 The first answer-finder stage is implemented in `data/social-progression.js` and `app/social-progression.js`. Reference records remain separate from personal progress. The finder defaults to the next rank derived from `state.links`, supports Arcana/rank/search filtering, and displays base CP, matching-Persona multiplier notes, stat gates, alternatives, and provenance. Basketball and Music branch data are selected from the existing `state.club` and `state.culture` fields; branch-specific identity visibility also requires the corresponding tracked Arcana rank. No save migration or new state fields are introduced.
 
-The current stage does not yet complete the deadline, stat-target or protagonist-level Plan panels. Those should use the reference arrays in `data/social-progression.js` and retain hard/advisory/disputed classifications. Preserve the independent seven-day future-detail boundary and explicit encounter confirmation.
+The deadline, stat-target and protagonist-level Plan panels were completed in candidate v0.8.4 using the reference arrays in `data/social-progression.js`. Preserve hard/advisory/disputed classifications, the independent seven-day future-detail boundary and explicit encounter confirmation when extending them.
 
 ## 12. Daily Plan progression references
 
