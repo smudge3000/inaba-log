@@ -173,3 +173,30 @@ Source disagreement policy:
 - Nanako/Dojima: distinguish temporary story unavailability and Golden January return from a permanent missable deadline.
 - Hanged Man: Understanding 3 appears in some guides but not others; mark disputed.
 - Level bands: source ranges differ, so show approximate advisory bands only.
+
+## 8. Source audit clarifications and Daily Plan integration
+
+The deadline and milestone records have been cross-checked against current P4G-specific references:
+
+- Adachi's Jester link must reach Rank 6 by November 1 to keep the remaining progression available. Max rank provides the key item for Magatsu-Izanagi fusion. This is classified as a hard continuation cutoff, not a general availability recommendation.
+- Marie's December 22 completion date remains a conservative target. Guides report dates spanning December 22–31 or completion before the relevant December dungeon is cleared. Max rank provides the Old Bamboo Comb for Kaguya fusion and unlocks the Golden bonus route. Do not describe December 22 as a universally confirmed hard cutoff.
+- Nanako becomes temporarily unavailable after November 3 and returns in Golden on January 23. Dojima becomes temporarily unavailable after November 2 and returns in Golden on January 24. These are story lockouts with later returns, not permanent October 31 missables.
+- February 5 is a broad final availability window for most optional links, not a guarantee that every link can be completed that day.
+- Party-member link ranks provide follow-up attacks, recovery and survival assists, and Persona evolution/ultimate Persona rewards. This is a general value explanation, not a reason to reveal unconfirmed character details.
+
+Stat records now distinguish required gates (Expression 3/4/5, Knowledge 3/5, Diligence 3, Courage 5), a recommended Courage 3 target, the disputed Understanding 3 gate, and optional Understanding 5/Tutor progression. The Fortune Knowledge 5 + Courage 5 target remains dated October 21 and is hidden until it enters the seven-day window. Expression 4 and 5 milestones appear only when the corresponding tracked family-link rank makes that next gate relevant. All progress is derived from the user's saved ranks; no activity-to-rank timing is predicted.
+
+Level ranges remain broad advice: 12–15, 23–28, 35–40, around 45, 50–55, 60+, 75+, and around 80 (one guide lists the final boss around 90). The UI shows only the current explicitly confirmed encounter range and the next progression band. It never names later bosses/dungeons or infers access from the calendar or player level.
+
+Additional sources:
+- Megami Tensei Wiki, Adachi gameplay / Jester cutoff and Magatsu-Izanagi reward: https://www.megatenwiki.com/wiki/Gameplay%3ATohru_Adachi
+- PlayStation Trophies, P4G key dates: https://www.playstationtrophies.org/game/persona-4-golden-ps4/guide/persona-4-golden-key-dates-list
+- Evergamer, Marie guide and source disagreement: https://persona4revival.evergamer.com/marie-social-link
+- ArcanaFuse, Nanako availability and Golden return: https://arcanafuse.com/p4-golden/social-links/nanako-dojima/
+- Evergamer, social-link stat gates: https://persona4revival.evergamer.com/persona-4-social-links
+- Megami Tensei Wiki, social stat ranks: https://megatenwiki.com/wiki/Social_Stats
+- Evergamer, social stats and job gates: https://persona4revival.evergamer.com/social-stats
+- LastWord on Gaming, suggested boss levels: https://lastwordongaming.com/2023/02/15/persona-4-golden-recommended-boss-level-guide/
+- GameFAQs, party Social Link abilities: https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/gameplay-mechanics
+
+The implementation is candidate v0.8.4 on PR #33. The three Daily Plan panels are collapsible, source records remain separate from player progress, and no save schema or default state was changed. The October 31 permanent-missable claim was removed from the older datebook reminder list. The app's seven-day future-detail boundary and explicit encounter-confirmation safeguards remain independent.
