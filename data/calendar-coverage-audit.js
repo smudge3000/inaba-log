@@ -104,9 +104,12 @@ function calendarCoverageForDate(date) {
       detail = "Exact shift dates, accepted-job prerequisites and completion state are not comprehensively indexed. Do not infer a shift from a job posting or a Social Link candidate.";
     } else {
       detail = calendarCoverageHasContent(value) ? "" : "Not researched or not indexed for this date. Empty arrays are not verified absences.";
-      if (key === "dayOffInvites" && month === "06") detail = "No special/day-off invitation entry appears in the June monthly schedule and walkthrough sources reviewed. The June 12 regular invitation is a separate category. This is a source-index absence, not a guarantee about every possible save route.";
-      if (key === "dayOffInvites" && month === "06") sourceLabels = ["Neoseeker June","SAMURAI GAMERS June","Megami Tensei Wiki Golden calendar"];
-      sourceLabels = calendarCoverageHasContent(value) && month === "06" ? ["Neoseeker","SAMURAI GAMERS","Megami Tensei Wiki"] : [];
+      if (key === "dayOffInvites" && month === "06") {
+        detail = "No special/day-off invitation entry appears in the June monthly schedule and walkthrough sources reviewed. The June 12 regular invitation is a separate category. This is a source-index absence, not a guarantee about every possible save route.";
+        sourceLabels = ["Neoseeker June","SAMURAI GAMERS June","Megami Tensei Wiki Golden calendar"];
+      } else {
+        sourceLabels = calendarCoverageHasContent(value) && month === "06" ? ["Neoseeker","SAMURAI GAMERS","Megami Tensei Wiki"] : [];
+      }
     }
     push(key,label,value,detail,sourceLabels);
   }
