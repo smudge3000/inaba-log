@@ -674,7 +674,7 @@ Validation for stage 3: GitHub Actions run 46340223785 passed **565/565** smoke 
 
 ## Current release and verification status — v0.8.5 (2026-11-30)
 
-PR #35 is merged to main at 7a9299510224a3a032171a9ff5666937c2a7ce26. GitHub Pages deployment run [46344155040](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155040) succeeded. Post-merge main smoke run [46344155206](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155206) passed **586/586**. The June category batch is being prepared on research/calendar-june-category-batch-2026-11-30 as candidate v0.8.6; it is not live until its PR is reviewed, merged and deployed. Real-browser visual QA remains outstanding.
+PR #35 introduced the v0.8.5 app at 7a9299510224a3a032171a9ff5666937c2a7ce26. Documentation-only PR #36 then merged at a2365fd7bc99ecfaaf97eb0906caaf3de2e2aa9b, which is current main. Latest GitHub Pages deployment run [46424071355](https://github.com/smudge3000/p0gger0n1/actions/runs/46424071355) and main smoke run [46424072034](https://github.com/smudge3000/p0gger0n1/actions/runs/46424072034) succeeded. The PR #35 implementation smoke run [46344155206](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155206) passed 586/586. The June category batch is being prepared on research/calendar-june-category-batch-2026-11-30 as candidate v0.8.6; it is not live until its PR is reviewed, merged and deployed. Real-browser visual QA remains outstanding.
 
 ### Historical v0.8.4 release record
 
