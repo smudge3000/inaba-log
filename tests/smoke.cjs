@@ -775,10 +775,10 @@ check('July 4 classroom answer becomes visible at the seven-day boundary without
 a.setDate('2011-05-26');a.setMode('Through today');a.setQuery('');a.setFuture(false);
 check('Future July academic answers stay excluded from the answer finder unless the explicit future-answer toggle is enabled',!a.answerPage().includes('Vanilla extract'));
 const savedBeforeFutureAnswerToggle=memory.get('inaba-log-v01');
-const answerCountBeforeFutureToggle=Number((a.answerPage().match(/(\\d+) matches/)||[])[1]||0);
+const answerCountBeforeFutureToggle=Number((a.answerPage().match(/(\d+) matches/)||[])[1]||0);
 a.setFuture(true);
 const futureAnswerPage=a.answerPage();
-const answerCountAfterFutureToggle=Number((futureAnswerPage.match(/(\\d+) matches/)||[])[1]||0);
+const answerCountAfterFutureToggle=Number((futureAnswerPage.match(/(\d+) matches/)||[])[1]||0);
 check('Explicit future-answer toggle reveals additional academic/cooking records without changing saved progress',answerCountAfterFutureToggle>answerCountBeforeFutureToggle&&futureAnswerPage.includes('Future questions and activities are visible.')&&memory.get('inaba-log-v01')===savedBeforeFutureAnswerToggle);
 a.setFuture(false);
 check('July 13 spelling variation is documented while the consistently supported answer remains canonical',a.calendarCoverageForDate('2011-07-13').categories.find(x=>x.key==='classroomCooking')?.detail.includes('Sphenopalatine ganglion neuralgia')&&b.answerRows('2011-07-13').some(x=>x[4]==='Sphenopalatine ganglioneuralgia'));
