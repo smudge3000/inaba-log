@@ -674,6 +674,17 @@ The candidate app label is v0.8.2 and the service-worker cache key is inaba-web-
 
 ## 2026-11-29 — Social Link and daily progression research
 
-Added `SOCIAL_LINK_PROGRESSION_RESEARCH.md` as the research source for the next implementation session. It covers rank-specific answer cards, Kou/basketball and Ayane/music branches, deadline classes, social-stat milestones and broad boss-level readiness bands. The current save snapshot is contextual only and must not be inserted into default seed data or overwrite local progress.
+Added `SOCIAL_LINK_PROGRESSION_RESEARCH.md` as the research source for the next implementation session. It covers rank-specific answer cards, Basketball branch/basketball and Music branch/music branches, deadline classes, social-stat milestones and broad boss-level readiness bands. The current save snapshot is contextual only and must not be inserted into default seed data or overwrite local progress.
 
 Next implementation phase: add a normalized source-backed dataset and integrate it into Social Links and Daily Plan. Preserve encounter identity gates, seven-day future-detail boundary, current save schema and all existing date browsing behavior. Add tests for rank answer branch selection, stat requirements, hard vs advisory deadlines, level-range labeling, and hidden future details. No UI or app-code changes are included in this research checkpoint.
+
+
+## 2026-11-29 — Social Link answer finder stage
+
+- Added a separate source-backed progression reference module; it does not write to `inaba-log-v01` or add save fields.
+- Added a Social Link answers page with search across character, Arcana, rank, prompt and answer; the default filter follows each tracked link's next rank.
+- Added Basketball and Music branch selection. The alternate sports/cultural branch data is not mixed into the selected branch.
+- GameFAQs CP values are displayed as base CP, with the matching Arcana Persona 1.51× multiplier called out separately. Stat-gated top answers remain visible with available alternatives.
+- Story progression, quest-based progression, disputed data and unindexed data are labelled instead of fabricated.
+- The answer finder does not promise an immediate rank-up and does not expose details beyond the tracked next rank or the independent seven-day future-detail boundary.
+- Deadline, stat milestone and protagonist-level reference data are staged separately for the next Plan integration step.

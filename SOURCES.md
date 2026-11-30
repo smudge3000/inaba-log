@@ -602,4 +602,13 @@ The candidate app label is v0.8.2 and the service-worker cache key is inaba-web-
 
 ## Social Link progression and stat pacing research (2026-11-29)
 
-See [SOCIAL_LINK_PROGRESSION_RESEARCH.md](SOCIAL_LINK_PROGRESSION_RESEARCH.md) for the research matrix, exact rank-answer choices and source notes. Key sources added: TenSquare3's GameFAQs rank-up response guide (updated 2025-12-18), RPG Site's Dojima guide, Evergamer's Kou/Ayane branch and deadline guides, Vi.ki's social-stat gate cross-check, and boss-level recommendation guides. The research file records disagreements for Marie's December cutoff, Nanako/Dojima November lockout nuance, Hanged Man's Understanding requirement, and boss-level ranges. Recommendations are not hard game gates unless explicitly classified as such.
+See [SOCIAL_LINK_PROGRESSION_RESEARCH.md](SOCIAL_LINK_PROGRESSION_RESEARCH.md) for the research matrix, exact rank-answer choices and source notes. Key sources added: TenSquare3's GameFAQs rank-up response guide (updated 2025-12-18), RPG Site's Dojima guide, Evergamer's Basketball branch/Music branch branch and deadline guides, Vi.ki's social-stat gate cross-check, and boss-level recommendation guides. The research file records disagreements for Marie's December cutoff, Nanako/Dojima November lockout nuance, Hanged Man's Understanding requirement, and boss-level ranges. Recommendations are not hard game gates unless explicitly classified as such.
+
+
+## Social Link progression answer integration (2026-11-29)
+
+- GameFAQs, TenSquare3, *Social Links — Rank Up Events: Base Values and Responses*, version 2.8.7 (updated 2025-12-18): source for base CP values and dialogue prompt wording. Its mechanics section states the matching-Arcana Persona multiplier is 1.51×; the UI therefore displays base CP and the multiplier separately.
+- RPG Site, *Persona 4 Golden: Dojima (Hierophant) Social Link Choices & Unlock Guide*: independent check for the Expression 3 gate and dialogue wording/point-choice cross-checks.
+- Megami Tensei Wiki, *Gameplay: Music-club Sun link*: secondary cross-check for the rank 3→4 stat-gated answer choices and stat gains.
+- The branch comparison source is retained as a research reference, but its canonical URL is omitted from the public handoff because its slug contains unconfirmed character names. Basketball and Music answer records are keyed separately and are shown only when the corresponding club is selected and the Arcana rank is tracked.
+- Source-specific point scales must not be silently combined. GameFAQs CP values are base values; compact point scales from other guides are recorded with their own provenance if added later.

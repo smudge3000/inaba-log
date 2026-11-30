@@ -122,7 +122,7 @@ function socialDirectoryPage(){
  });
  const directoryContent=[...knownOnlyRows.map(nameOnly),...confirmedCards];
  return heading('Daily life','Social Links','Known names are available for navigation. Schedules and character-specific details remain encounter-gated.')+
- dailyScheduleCard(state.date)+card('Social Link directory',directoryContent.join(''),'full')+
+ dailyScheduleCard(state.date)+card('Answer finder','<p>Look up the next rank-up dialogue, stat-gated alternatives and source notes for encounter-confirmed links.</p><button class="primary" data-go="Social Link answers">Open Social Link answer finder →</button>')+card('Social Link directory',directoryContent.join(''),'full')+
  card('Weekly schedule estimates','<p class="small">Weekly schedules are shown only for encounter-confirmed links. They are separate from date-specific guide candidates and are not guaranteed appearances or rank-ups.</p>')+
  '<p class="small">Knowing a character’s name does not confirm meeting them. Only a recorded Social Link rank or explicit encounter confirmation unlocks schedules, rank choices, locations and associated details. The seven-day future-detail boundary remains separate.</p>';
 }

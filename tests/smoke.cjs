@@ -18,6 +18,8 @@ const julyCalendar=fs.readFileSync('data/july-calendar.js','utf8');
 const augSepCalendar=fs.readFileSync('data/august-september-calendar.js','utf8');
 const octNovCalendar=fs.readFileSync('data/october-november-calendar.js','utf8');
 const lateCalendar=fs.readFileSync('data/late-calendar.js','utf8');
+const socialProgressionData=fs.readFileSync('data/social-progression.js','utf8');
+const socialProgressionApp=fs.readFileSync('app/social-progression.js','utf8');
 const script=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)][0][1];
 new Function(sw);
 const nodes=new Map(),handlers={};
@@ -27,8 +29,8 @@ const document={querySelector(k){if(!nodes.has(k))nodes.set(k,node());return nod
 const memory=new Map([['inaba-log-v01',JSON.stringify({date:'2011-05-26',level:25,roster:[{name:'Test Persona',level:15,favorite:true}],quest:{6:'Completed',18:'Accepted'},slots:{'2011-05-26':{Afternoon:{task:'Test',done:true}}}})]]);
 const localStorage={getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v)};
 const window={scrollTo(){}};
-const run=new Function('document','localStorage','window',data+'\n'+bathhouse+'\n'+personaIndex+'\n'+personaSkills+'\n'+personaFusion+'\n'+mayCalendar+'\n'+lateCalendar+'\n'+expansion+'\n'+juneCalendar+'\n'+julyCalendar+'\n' +augSepCalendar+'\n'+octNovCalendar+'\n'+strategist+'\n'+coverage+'\n'+script+`
-return {get state(){return state},go,render,shiftDay,shiftPlanPreview,get planPreviewDate(){return planPreviewDate},setPlanPreviewDate(d){planPreviewDate=d;render()},answerPage,calendar,today,todayAnswers,quickReferencePage,questSummary,questPage,answerRows,weatherFor,sections,schoolAnswers,quests,questStatus,dateLabel,dailyWeather,julyFacts,extraSchedule,books,spoilerFar,deadlineRows,coverageAudit,dateCoverageGaps,timelineNotes,timelineAnchors,timelineSlot,rankChoices,rankChoiceCard,linkDirectory,thirdShadows,bathhouseFloors,slotStatus,linkStatus,dungeonAvailable,strategistBrief,strategistCoverage,strategistFillPlan,strategistPrep,setPath,save,setDate(d){state.date=d;viewMonth='';calendarPreview='';render()},setQuery(v){answerQuery=v;render()},setMode(v){answerMode=v;render()},setFuture(v){answerFuture=v;render()},setTab(t){questTab=t;render()},setQuestQuery(v){questQuery=v;render()},setPersonaIndexReveal(v){personaIndexReveal=v;render()},mayCalendarData,juneCalendarData,julyCalendarData,augustCalendarData,septemberCalendarData,octoberCalendarData,novemberCalendarData,monthlyCalendarCard,mayCalendarCard,dailyScheduleCard,dailyPlanCandidateRows,dailyPlanEventRows,socialDirectoryPage,personaLevelGuide,skillCoach,searchPage,combat,readiness,attrs,inv,locationPage,battleObjectives,tierListsPage,spoilerSafeHtml,spoilerIdentityCatalog,identityIsConfirmed,hasUnconfirmedCharacterReference,safeIdentityText,identityCandidateVisible,questIdentityVisible,rescueIdentityConfirmed,confirmIdentityByName,removeIdentityConfirmation,personaIndexData,personaSkillCatalog,skillProfiles,setCoachSkill(v){coachSkill=v},setCoachTarget(v){coachTarget=v},personaFusionRecipes,personaFusionIngredientIndex,personaSpecialFusionRecipes,personaFusionResearchMeta,personaData,bathhouseFloorGuide}`);
+const run=new Function('document','localStorage','window',data+'\n'+bathhouse+'\n'+personaIndex+'\n'+personaSkills+'\n'+personaFusion+'\n'+mayCalendar+'\n'+lateCalendar+'\n'+socialProgressionData+'\n'+expansion+'\n'+juneCalendar+'\n'+julyCalendar+'\n' +augSepCalendar+'\n'+octNovCalendar+'\n'+strategist+'\n'+coverage+'\n'+socialProgressionApp+'\n'+script+`
+return {get state(){return state},go,render,shiftDay,shiftPlanPreview,get planPreviewDate(){return planPreviewDate},setPlanPreviewDate(d){planPreviewDate=d;render()},answerPage,calendar,today,todayAnswers,quickReferencePage,questSummary,questPage,answerRows,weatherFor,sections,schoolAnswers,quests,questStatus,dateLabel,dailyWeather,julyFacts,extraSchedule,books,spoilerFar,deadlineRows,coverageAudit,dateCoverageGaps,timelineNotes,timelineAnchors,timelineSlot,rankChoices,rankChoiceCard,linkDirectory,thirdShadows,bathhouseFloors,slotStatus,linkStatus,dungeonAvailable,strategistBrief,strategistCoverage,strategistFillPlan,strategistPrep,setPath,save,setDate(d){state.date=d;viewMonth='';calendarPreview='';render()},setQuery(v){answerQuery=v;render()},setMode(v){answerMode=v;render()},setFuture(v){answerFuture=v;render()},setTab(t){questTab=t;render()},setQuestQuery(v){questQuery=v;render()},setPersonaIndexReveal(v){personaIndexReveal=v;render()},mayCalendarData,juneCalendarData,julyCalendarData,augustCalendarData,septemberCalendarData,octoberCalendarData,novemberCalendarData,monthlyCalendarCard,mayCalendarCard,dailyScheduleCard,dailyPlanCandidateRows,dailyPlanEventRows,socialDirectoryPage,socialProgressionPage,socialProgressionAnswers,setSocialAnswerRank(v){socialAnswerRank=v;render()},setSocialAnswerArcana(v){socialAnswerArcana=v;socialAnswerRank='Next rank';render()},setSocialAnswerQuery(v){socialAnswerQuery=v;render()},personaLevelGuide,skillCoach,searchPage,combat,readiness,attrs,inv,locationPage,battleObjectives,tierListsPage,spoilerSafeHtml,spoilerIdentityCatalog,identityIsConfirmed,hasUnconfirmedCharacterReference,safeIdentityText,identityCandidateVisible,questIdentityVisible,rescueIdentityConfirmed,confirmIdentityByName,removeIdentityConfirmation,personaIndexData,personaSkillCatalog,skillProfiles,setCoachSkill(v){coachSkill=v},setCoachTarget(v){coachTarget=v},personaFusionRecipes,personaFusionIngredientIndex,personaSpecialFusionRecipes,personaFusionResearchMeta,personaData,bathhouseFloorGuide}`);
 const a=run(document,localStorage,window),output=()=>document.querySelector('#main').innerHTML;
 const confirmReferencedIdentities=(app,value)=>{const source=JSON.stringify(value).toLowerCase();app.spoilerIdentityCatalog().filter(entry=>source.includes(entry.name.toLowerCase())).forEach(entry=>app.confirmIdentityByName(entry.name));};
 const tab=(id,action='homeTab')=>handlers.click({target:{closest(sel){return sel==='button'?{dataset:{act:action,tab:id}}:null}}});
@@ -582,6 +584,29 @@ if(inheritanceMaskProfile&&unconfirmedSourceIdentity&&unconfirmedSourceIdentity.
  check('Inheritance research notes mask different unconfirmed identities',!hasIdentity(inheritanceSurface,unconfirmedSourceIdentity.name.toLowerCase())&&!inheritanceSurface.includes('Synthetic inheritance note'));
  inheritanceMaskProfile.inheritanceNote=originalInheritanceNote;
 }else check('Inheritance note masking fixture exists',false);
+
+
+const progressionLinks={Fool:3,Magician:3,Priestess:3,Hierophant:3,Chariot:2,Justice:2,Hermit:2,Strength:3,Temperance:2,Sun:3,Jester:2,Aeon:4};
+for(const [arc,rank] of Object.entries(progressionLinks))a.setPath('links.'+arc,rank);
+for(const stat of ['Knowledge','Courage','Expression','Understanding','Diligence'])a.setPath('stats.'+stat,2);
+a.setPath('club','Basketball');a.setPath('culture','Music');a.setDate('2011-05-28');
+const progressionPage=()=>a.spoilerSafeHtml(a.socialProgressionPage()),sportsRecord=a.socialProgressionAnswers.find(r=>r.branch==='basketball'),musicRecord=a.socialProgressionAnswers.find(r=>r.branch==='music');
+check('Social Link answer finder uses tracked next-rank values',progressionPage().includes('Rank 3 → 4')&&progressionPage().includes('Rank 2 → 3'));
+check('Basketball branch data is shown only for the selected sports club',!!sportsRecord&&progressionPage().includes('Basketball club')&&progressionPage().includes(sportsRecord.character));
+a.setPath('club','Soccer');check('Unselected sports branch answers stay hidden',!progressionPage().includes(sportsRecord.character));
+a.setPath('club','Basketball');
+check('Music branch data is shown only for the selected cultural club',!!musicRecord&&progressionPage().includes('Music club')&&progressionPage().includes(musicRecord.character));
+a.setPath('culture','Drama');check('Unselected cultural branch answers stay hidden',!progressionPage().includes(musicRecord.character));
+a.setPath('culture','Music');
+check('Stat-gated best answer and viable alternative appear together',progressionPage().includes('Requires Courage 3')&&progressionPage().includes("It's very feminine"));
+check('Matching Arcana Persona multiplier is separate from base CP',progressionPage().includes('1.51×')&&progressionPage().includes('base CP'));
+check('Answer finder does not guarantee rank-up from optimal answers',progressionPage().includes('do not guarantee an immediate rank-up'));
+a.setSocialAnswerArcana('Priestess');a.setSocialAnswerRank('Rank 4');check('Rank selector can target a specific indexed rank',progressionPage().includes('Rank 3 → 4')&&progressionPage().includes("Let's Eat!"));
+a.setSocialAnswerRank('Next rank');a.setSocialAnswerArcana('All');
+check('Story-gated future rank stays behind seven-day boundary',progressionPage().includes('Future rank details hidden until within seven in-game days.')&&!progressionPage().includes('No dialogue answer is indexed because the scene is a story decision'));
+check('Hermit uses quest progression instead of fabricated dialogue',progressionPage().includes('Quest-based progression')&&progressionPage().includes('reporting a completed request consumes a time slot'));
+check('Unindexed and disputed rank data are labelled instead of guessed',progressionPage().includes('Not indexed yet')&&progressionPage().includes('Source disagreement'));
+check('Social Link finder does not add save fields or replace existing plan/journal data',Object.keys(memory).every(k=>k==='inaba-log-v01')&&Array.isArray(a.state.journal)&&a.state.slots&&a.state.slots['2011-05-26']);
 
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));

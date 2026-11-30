@@ -3,7 +3,7 @@
 Research checkpoint: 2026-11-29  
 Game: Persona 4 Golden  
 Player-reported save: **May 28, 2011 · protagonist level 30**  
-Club choices: **Basketball (Kou Ichijo / Strength)** and **Music (Ayane Matsunaga / Sun)**  
+Club choices: **Basketball (Strength)** and **Music (Sun)**  
 Reported Social Link ranks:
 
 | Arcana | Rank | Arcana | Rank |
@@ -11,8 +11,8 @@ Reported Social Link ranks:
 | Fool | 3 | Magician | 3 |
 | Priestess | 3 | Hierophant | 3 |
 | Chariot | 2 | Justice | 2 |
-| Hermit | 2 | Strength (Kou) | 3 |
-| Temperance | 2 | Sun (Ayane) | 3 |
+| Hermit | 2 | Strength (Basketball branch) | 3 |
+| Temperance | 2 | Sun (Music branch) | 3 |
 | Jester | 2 | Aeon (Marie) | 4 |
 
 All five social stats are rank 2: Knowledge, Courage, Expression, Understanding, Diligence.
@@ -23,12 +23,12 @@ This is a user-provided progress snapshot, not a modification to app save data. 
 
 - **Level 30 on May 28:** This is already above the commonly recommended level 23–28 band for the current second-dungeon boss. If the boss is still ahead, the player is not under-levelled by the published level estimates. Do not recommend grinding just to hit another number. Equipment, party condition, skills, difficulty and preparation still matter.
 - **Next story-boss pacing:** The next broad target after the current dungeon is approximately level 35–40, not a day-by-day mandatory level. Reassess after the next rescue/story transition. Do not expose later dungeon names or boss details.
-- **Immediate stat work:** Expression 3 is the clearest near-term gate for Dojima rank 3→4 and later Nanako progress. Knowledge 3 unlocks Margaret (only if her identity has been encounter-confirmed in the user's save). Diligence 3 unlocks the hospital job. Courage 3 is useful before Chie's next rank-up and for Ayane's optional dialogue branch; it also supports later Moon-link access after Strength rank 4.
+- **Immediate stat work:** Expression 3 is the clearest near-term gate for Dojima rank 3→4 and later Nanako progress. Knowledge 3 unlocks Margaret (only if her identity has been encounter-confirmed in the user's save). Diligence 3 unlocks the hospital job. Courage 3 is useful before Chie's next rank-up and for Music branch's optional dialogue branch; it also supports later Moon-link access after Strength rank 4.
 - **Do not raise every stat evenly just because all are rank 2.** Target the next known gate and keep accumulating Knowledge/Courage for the much later Knowledge 5 + Courage 5 requirement by October 21. Understanding 3 for Hanged Man is source-disputed; do not present it as a universal hard requirement without in-game confirmation.
 
 ## 2. Next-rank answer notes for the player's current links
 
-Point values below are the guide's listed relationship points (CP) with a matching Arcana Persona carried. The answer finder should present these as best available dialogue choices, not promise a rank-up if hidden relationship points are insufficient. The guide also contains non-point choices and route decisions; do not turn those into point recommendations.
+GameFAQs CP values below are base relationship points before the matching-Arcana Persona multiplier. A matching Arcana Persona applies a separate 1.51× multiplier. Keep this distinct from compact point scales used by other guides. Present the values as best available dialogue choices, not a promise of rank-up: hidden relationship points and other activities still matter. Do not turn story decisions, optional hangouts or non-point choices into point recommendations.
 
 ### Priestess · Yukiko · current rank 3 → next rank 4
 - First scene: “Let's Eat!” is the best answer (+15 CP) but requires Courage 3. With Courage still 2, it is not currently selectable; “My stomach's kinda...” and “Did you taste it?” are each +5 CP.
@@ -38,14 +38,14 @@ Point values below are the guide's listed relationship points (CP) with a matchi
 
 ### Hierophant · Dojima · current rank 3 → next rank 4
 - Requires Expression 3 to initiate the rank-up.
-- Coffee question: all four answers (“Black,” “With cream,” “Cream and sugar,” “Surprise me”) award +3 CP.
-- When he offers to bring something after watching TV with Nanako: “You don't have to do that” (+3 CP); “Thank you” (+2 CP).
+- Coffee question: “Black” (+10 CP), “With cream” (+15 CP), “Cream and sugar” (+10 CP), and “Surprise me” (+15 CP).
+- When he offers to bring something after watching TV with Nanako: “You don't have to do that” (+10 CP); “Thank you” (+5 CP).
 - Priority: raise Expression from 2 to 3 before spending a Dojima night expecting this rank-up.
 
-### Strength · Kou Ichijo · current rank 3 → next rank 4
+### Strength · Basketball branch · current rank 3 → next rank 4
 - For the high-society gathering prompt, “It's hard to imagine” or “I can see that” each award +5 CP.
-- For Kou trying to sound cheerful, “That's good for you” or “Cheer up, man” each award +5 CP.
-- The basketball branch is the correct one for this save. Do not show Daisuke's soccer dialogue as a selectable answer.
+- For the second, cheerful-response prompt, “That's good for you” or “Cheer up, man” each award +5 CP.
+- This save uses the Basketball branch. Do not show soccer-branch answer data.
 
 ### Jester · Adachi · current rank 2 → next rank 3
 - First prompt: “Why don't you come over for real?” (+5 CP).
@@ -62,17 +62,16 @@ Point values below are the guide's listed relationship points (CP) with a matchi
 - “It's very feminine” gives +10 CP; “It's hilarious” gives +5 CP.
 - Courage 3 is therefore a useful target, but it should be balanced against other deadlines and the date's available opportunities.
 
-### Sun · Ayane Matsunaga · current rank 3 → next rank 4
-- “Can it wait until tomorrow?” gives +15 CP but requires Courage 3.
-- “Why don't you give up?” is also +15 CP but requires Courage 3.
-- “Can you practice at home?” gives 0 CP.
+### Sun · Music branch · current rank 3 → next rank 4
+- First prompt: “Can you practice at home?” and “Can it wait until tomorrow?” each give 0 CP. “Why don't you give up?” gives +15 CP and requires Courage 3.
 - Second prompt: “Want me to help out?” gives +10 CP and raises Understanding and Expression; “Outside?” gives 0 CP; “Alright, follow me!” gives +15 CP but requires Courage 3 and raises Expression.
 - Third prompt: “No, you're not” gives +10 CP but requires Understanding 3; “Yep” gives 0 CP; “Just hang in there” gives +5 CP and raises Diligence.
 - Since all stats are currently rank 2, several top-scoring branches are not available yet. The app should show the requirement inline and a viable alternative, not mark the scene as failed.
 
-### Temperance · Eri · current rank 2 → next rank 3
-- First prompt: “I am on the fence” gives +5 CP; “I hate kids” gives +10 CP; “Yeah, I like kids” gives 0 CP.
-- Second prompt gives no CP regardless of answer in the cited guide.
+### Temperance · current rank 2 → next rank 3
+- First prompt: “I guess he wants to see his father.” Both “Probably” and “I don't know” give +5 CP.
+- Second prompt: “*sigh* He's so inconsiderate...” Neither listed response awards CP.
+- The often-copied “I am on the fence” / “I hate kids” prompt belongs to the preceding rank event, not this next-rank scene.
 - This is a lower-priority answer optimization than the Adachi cutoff or Expression gate.
 
 ### Hermit · Fox · current rank 2 → next rank 3
@@ -105,7 +104,7 @@ All values are ranks (1–5), not hidden point totals.
 | Now, May 28 | Expression 3 | Dojima rank 3→4; supports Nanako progression | Near-term rank gate |
 | Now, May 28 | Knowledge 3 | Margaret unlock | Unlock requirement |
 | By late May / early June | Diligence 3 | Hospital job unlock | Job requirement |
-| Before Chie/Ayane scenes where possible | Courage 3 | Chie rank 2→3 best answer; Ayane rank 3→4 high-point options; later Moon link | Dialogue bonus / later gate |
+| Before Chie/Music branch scenes where possible | Courage 3 | Chie rank 2→3 best answer; Music branch rank 3→4 high-point options; later Moon link | Dialogue bonus / later gate |
 | June onward | Understanding 3 | Some sources list this for Hanged Man; RPG Site differs | Disputed gate; treat as prudent target, not certain hard requirement |
 | Before Dojima rank 4→5 | Expression 4 | Dojima rank gate | Rank requirement |
 | Before Nanako rank 5→6 | Expression 5 | Nanako late-rank gate | Rank requirement |
@@ -135,9 +134,9 @@ These ranges vary by difficulty, equipment, party composition, skills, Persona b
 
 ## 6. UI/data integration requirements for next session
 
-Create a source-backed, normalized progression dataset separate from player state. Suggested records:
+A first source-backed answer dataset is now integrated into the Social Link answer finder. Remaining progression panels should use normalized reference records separate from player state. Suggested records:
 - Social Link deadline records: arcana/name, priority, deadline type (hard cutoff / temporary story lockout / conservative target / general window), date(s), return date if applicable, consequence, confidence, sources, encounter identity key.
-- Rank answer records: arcana, branch identity where needed (Kou vs Daisuke; Ayane vs Yumi), from-rank, scene prompt identifier, best response(s), point values, stat requirements, alternate response, optional stat gain, source.
+- Rank answer records: arcana, branch identity where needed (Basketball branch vs soccer branch; Music branch vs drama branch), from-rank, scene prompt identifier, best response(s), point values, stat requirements, alternate response, optional stat gain, source.
 - Social-stat milestones: stat, target rank, target date/window, required/optional/disputed type, affected link/job, rationale and sources.
 - Level pacing records: progression window, suggested min/max, confidence, safe context key, source notes. Avoid calendar-day rows unless a reliable source actually supports them.
 
@@ -147,9 +146,9 @@ Maintain encounter-based identity confirmation and the independent seven-day fut
 
 ## 7. Sources and confidence notes
 
-1. GameFAQs, TenSquare3, “Social Links - Rank Up Events: Base Values and Responses,” version 2.8.7, updated 2025-12-18. Used for rank dialogue point values, including Yukiko, Kou, Chie, Eri, Ayane, Adachi and Marie: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links
+1. GameFAQs, TenSquare3, “Social Links - Rank Up Events: Base Values and Responses,” version 2.8.7, updated 2025-12-18. Used for rank dialogue point values across the current supported links: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links
 2. RPG Site, Dojima / Hierophant Social Link guide. Used for Expression 3 rank gate and Dojima rank 3→4 choices: https://www.rpgsite.net/feature/9839-persona-4-golden-dojima-hierophant-social-link-choices-unlock-guide
-3. Evergamer, Kou and Daisuke Social Link guide. Used as a cross-check for basketball branch identity and Kou rank answers: https://persona4revival.evergamer.com/kou-and-daisuke-social-link
+3. Evergamer, Strength Social Link branch comparison. Used as a cross-check for Basketball versus soccer branch identity and answer differences. The canonical page slug is omitted from this name-free public handoff because it contains unconfirmed character names.
 4. Evergamer, Social Links guide. Used for overview and general final-window / link unlock context; verify disputed deadline details against Golden-specific guides: https://persona4revival.evergamer.com/persona-4-social-links
 5. Vi.ki, Social Stats guide. Used for the social-stat gate summary and the Hanged Man source disagreement: https://persona4revival.vi.ki/social-stats
 6. Megami Tensei Wiki, Social Stats: https://megatenwiki.com/wiki/Social_Stats
