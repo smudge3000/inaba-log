@@ -413,7 +413,7 @@ Requirements for continued expansion:
 - Keep matching-Arcana Persona 1.51× as a separate modifier.
 - Use explicit confidence values. A GameFAQs-only CP record remains single-source even when the game-specific guide is detailed.
 - Derive best/tied-best labels from currently selectable options. Never call a higher stat-locked answer selectable.
-- Keep Basketball/Kou separate from soccer/Daisuke and Music/Ayane separate from Drama/Yumi.
+- Keep Basketball separate from soccer and Music separate from Drama.
 - Do not mix automatic progression, story decisions, romance/friendship outcomes, optional hangouts, day-off invitations, quests or non-point choices into this answer dataset.
 - Defer any event whose relationship or story classification is uncertain rather than forcing it into the dialogue category.
 - Keep later-rank records hidden until they are the player's next eligible rank and all existing identity/branch gates pass.
