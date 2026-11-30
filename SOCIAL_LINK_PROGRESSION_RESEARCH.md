@@ -1,0 +1,167 @@
+# Social Link and Daily Progression Research: May 28 Save Checkpoint
+
+Research checkpoint: 2026-11-29  
+Game: Persona 4 Golden  
+Player-reported save: **May 28, 2011 · protagonist level 30**  
+Club choices: **Basketball (Kou Ichijo / Strength)** and **Music (Ayane Matsunaga / Sun)**  
+Reported Social Link ranks:
+
+| Arcana | Rank | Arcana | Rank |
+|---|---:|---|---:|
+| Fool | 3 | Magician | 3 |
+| Priestess | 3 | Hierophant | 3 |
+| Chariot | 2 | Justice | 2 |
+| Hermit | 2 | Strength (Kou) | 3 |
+| Temperance | 2 | Sun (Ayane) | 3 |
+| Jester | 2 | Aeon (Marie) | 4 |
+
+All five social stats are rank 2: Knowledge, Courage, Expression, Understanding, Diligence.
+
+This is a user-provided progress snapshot, not a modification to app save data. It must not be copied into default app state or treated as a synced save. The player may update it later.
+
+## 1. Immediate save-specific advice
+
+- **Level 30 on May 28:** This is already above the commonly recommended level 23–28 band for the current second-dungeon boss. If the boss is still ahead, the player is not under-levelled by the published level estimates. Do not recommend grinding just to hit another number. Equipment, party condition, skills, difficulty and preparation still matter.
+- **Next story-boss pacing:** The next broad target after the current dungeon is approximately level 35–40, not a day-by-day mandatory level. Reassess after the next rescue/story transition. Do not expose later dungeon names or boss details.
+- **Immediate stat work:** Expression 3 is the clearest near-term gate for Dojima rank 3→4 and later Nanako progress. Knowledge 3 unlocks Margaret (only if her identity has been encounter-confirmed in the user's save). Diligence 3 unlocks the hospital job. Courage 3 is useful before Chie's next rank-up and for Ayane's optional dialogue branch; it also supports later Moon-link access after Strength rank 4.
+- **Do not raise every stat evenly just because all are rank 2.** Target the next known gate and keep accumulating Knowledge/Courage for the much later Knowledge 5 + Courage 5 requirement by October 21. Understanding 3 for Hanged Man is source-disputed; do not present it as a universal hard requirement without in-game confirmation.
+
+## 2. Next-rank answer notes for the player's current links
+
+Point values below are the guide's listed relationship points (CP) with a matching Arcana Persona carried. The answer finder should present these as best available dialogue choices, not promise a rank-up if hidden relationship points are insufficient. The guide also contains non-point choices and route decisions; do not turn those into point recommendations.
+
+### Priestess · Yukiko · current rank 3 → next rank 4
+- First scene: “Let's Eat!” is the best answer (+15 CP) but requires Courage 3. With Courage still 2, it is not currently selectable; “My stomach's kinda...” and “Did you taste it?” are each +5 CP.
+- Second prompt: “There's always next time” (+10 CP).
+- Third prompt: “I'm having fun” (+10 CP).
+- Stat action: Courage 3 is a useful near-term target, but do not delay a time-sensitive opportunity solely for a single dialogue bonus if the scene is available.
+
+### Hierophant · Dojima · current rank 3 → next rank 4
+- Requires Expression 3 to initiate the rank-up.
+- Coffee question: all four answers (“Black,” “With cream,” “Cream and sugar,” “Surprise me”) award +3 CP.
+- When he offers to bring something after watching TV with Nanako: “You don't have to do that” (+3 CP); “Thank you” (+2 CP).
+- Priority: raise Expression from 2 to 3 before spending a Dojima night expecting this rank-up.
+
+### Strength · Kou Ichijo · current rank 3 → next rank 4
+- For the high-society gathering prompt, “It's hard to imagine” or “I can see that” each award +5 CP.
+- For Kou trying to sound cheerful, “That's good for you” or “Cheer up, man” each award +5 CP.
+- The basketball branch is the correct one for this save. Do not show Daisuke's soccer dialogue as a selectable answer.
+
+### Jester · Adachi · current rank 2 → next rank 3
+- First prompt: “Why don't you come over for real?” (+5 CP).
+- Second prompt: “I'm a good cook” (+10 CP); “Nanako will be happy” (+5 CP).
+- Later story-dependent progression has a genuine cutoff: reach rank 6 by November 1 or the remaining link progression locks. Start treating this as time-critical, but do not imply the deadline is imminent in May.
+
+### Aeon · Marie · current rank 4 → next rank 5
+- Rank 5 is date-gated to after July 24 in the cited guide. The next rank-up is not immediately available on May 28.
+- At rank 5 the listed dialogue choices are story responses and award 0 CP in this guide; no “best points” answer is established for that scene.
+- Continue advancing the link when available and keep a conservative completion target of December 22 before the December dungeon is cleared. Sources disagree on the exact final window, so December 22 is a safety target, not a universal hard deadline.
+
+### Chariot · Chie · current rank 2 → next rank 3
+- “It's cute” gives +15 CP but requires Courage 3.
+- “It's very feminine” gives +10 CP; “It's hilarious” gives +5 CP.
+- Courage 3 is therefore a useful target, but it should be balanced against other deadlines and the date's available opportunities.
+
+### Sun · Ayane Matsunaga · current rank 3 → next rank 4
+- “Can it wait until tomorrow?” gives +15 CP but requires Courage 3.
+- “Why don't you give up?” is also +15 CP but requires Courage 3.
+- “Can you practice at home?” gives 0 CP.
+- Second prompt: “Want me to help out?” gives +10 CP and raises Understanding and Expression; “Outside?” gives 0 CP; “Alright, follow me!” gives +15 CP but requires Courage 3 and raises Expression.
+- Third prompt: “No, you're not” gives +10 CP but requires Understanding 3; “Yep” gives 0 CP; “Just hang in there” gives +5 CP and raises Diligence.
+- Since all stats are currently rank 2, several top-scoring branches are not available yet. The app should show the requirement inline and a viable alternative, not mark the scene as failed.
+
+### Temperance · Eri · current rank 2 → next rank 3
+- First prompt: “I am on the fence” gives +5 CP; “I hate kids” gives +10 CP; “Yeah, I like kids” gives 0 CP.
+- Second prompt gives no CP regardless of answer in the cited guide.
+- This is a lower-priority answer optimization than the Adachi cutoff or Expression gate.
+
+### Hermit · Fox · current rank 2 → next rank 3
+- This link advances through shrine requests/quests rather than a normal dialogue answer sequence. The UI should link the accepted quest workflow and explain that reporting a completed request costs a time slot. Do not invent a dialogue-answer card.
+
+### Other current links
+For Magician 3, Fool 3, Justice 2, and any later rank beyond the list above, the answer index should reveal the next rank-specific card only when it is supported by the canonical P4G answer dataset and the encounter is confirmed. The user did not provide rank-specific encounter flags, so no character identity or schedule should be inferred from rank alone.
+
+## 3. Social Link priorities and limits
+
+| Priority | Link | Deadline / restriction | Guidance |
+|---|---|---|---|
+| Time-critical | Jester / Adachi | Rank 6 by Nov 1 | Hard cutoff for continuing the remaining link. Plan steadily from now; the character's day/night slot changes by rank and calendar. |
+| High priority | Aeon / Marie | Conservative max target Dec 22 | Rank 5 cannot occur before after July 24. Finish before clearing the December dungeon; sources vary on exact final window. |
+| High priority | Justice / Nanako | Story lockout after Nov 3; returns Jan 23 in Golden | Prioritize before November because time is limited, but do not call Oct 31 an irreversible permanent cutoff. |
+| High priority | Hierophant / Dojima | Story lockout after Nov 2; returns Jan 24 in Golden | Prioritize before November; plan around Nanako because their availability alternates. |
+| High value | Party-member links | Generally available through Feb 5, with story/calendar interruptions | Useful combat abilities/evolution and ultimate Persona rewards; prioritize links you enjoy and can attend. |
+| Flexible | Most remaining optional links | General final window around Feb 5, but specific schedules and rank gates apply | Do not assume every link is available daily or can be maxed by simply waiting until February. |
+
+Important distinction: Nanako and Dojima are temporarily unavailable around the November story events and return in January in Golden. Some guides simplify this to an October 31 deadline; the conservative advice is to prioritize them before November, not to claim permanent lockout.
+
+Adachi's rank-6 cutoff is the clearest hard missable Social Link deadline in this list. Marie's December 22 date is a conservative completion target because sources disagree. The general February 5 date is not a guarantee that every individual link is freely available until then.
+
+## 4. Social-stat target ladder
+
+All values are ranks (1–5), not hidden point totals.
+
+| When / progression window | Target | Why | Classification |
+|---|---|---|---|
+| Now, May 28 | Expression 3 | Dojima rank 3→4; supports Nanako progression | Near-term rank gate |
+| Now, May 28 | Knowledge 3 | Margaret unlock | Unlock requirement |
+| By late May / early June | Diligence 3 | Hospital job unlock | Job requirement |
+| Before Chie/Ayane scenes where possible | Courage 3 | Chie rank 2→3 best answer; Ayane rank 3→4 high-point options; later Moon link | Dialogue bonus / later gate |
+| June onward | Understanding 3 | Some sources list this for Hanged Man; RPG Site differs | Disputed gate; treat as prudent target, not certain hard requirement |
+| Before Dojima rank 4→5 | Expression 4 | Dojima rank gate | Rank requirement |
+| Before Nanako rank 5→6 | Expression 5 | Nanako late-rank gate | Rank requirement |
+| By Oct 21 | Knowledge 5 + Courage 5 | Fortune / Naoto start | Unlock requirement |
+| Optional later goal | Understanding 5 | Tutor job / Tower link | Optional job/link route, not main-story requirement |
+
+Suggested order from the current all-rank-2 state: **Expression 3 and Knowledge 3 first**, then **Diligence 3**, while working Courage toward 3. Raise Understanding when useful or when the Hanged Man requirement is confirmed in-game. After those immediate gates, build Knowledge and Courage steadily toward rank 5 well before October 21. Expression 4 and 5 should be scheduled around the family links' next rank gates.
+
+Stat growth is point-based and activities have different yields. The app must not claim that a rank is guaranteed on a particular calendar day. Use “target by” windows with progress labels and explain whether a target is required, disputed, or optional.
+
+## 5. Protagonist level pacing
+
+The game does not have an official required protagonist level for every calendar day. Use broad dungeon/boss readiness bands, not invented daily level quotas.
+
+| Story progression | Suggested level band | Notes |
+|---|---:|---|
+| First major boss | 12–15 | Broad guide range |
+| Second major boss (current May checkpoint) | 23–28 | Sources commonly cite 23–25 optimal or 25–28 suggested. At reported Lv 30, player is above this range. |
+| Third major boss | 35–40 | Reassess after the next rescue/story transition; do not grind early without need. |
+| Fourth major boss | Around 45 | Advisory |
+| Fifth major boss | 50–55 | Advisory |
+| Sixth major boss | 60+ | Advisory |
+| Seventh major boss | 75+ | Advisory |
+| Final boss | Around 80 recommended; boss level about 90 in one guide | Late-game only; keep behind spoiler/encounter confirmation |
+
+These ranges vary by difficulty, equipment, party composition, skills, Persona builds and player comfort. They are recommendations, not gates. The Plan should show only the current encounter's safe range and the next relevant progression window after its reveal conditions are met. Never list later boss names, dungeon names, mechanics or level targets ahead of the seven-day and encounter-confirmation rules.
+
+## 6. UI/data integration requirements for next session
+
+Create a source-backed, normalized progression dataset separate from player state. Suggested records:
+- Social Link deadline records: arcana/name, priority, deadline type (hard cutoff / temporary story lockout / conservative target / general window), date(s), return date if applicable, consequence, confidence, sources, encounter identity key.
+- Rank answer records: arcana, branch identity where needed (Kou vs Daisuke; Ayane vs Yumi), from-rank, scene prompt identifier, best response(s), point values, stat requirements, alternate response, optional stat gain, source.
+- Social-stat milestones: stat, target rank, target date/window, required/optional/disputed type, affected link/job, rationale and sources.
+- Level pacing records: progression window, suggested min/max, confidence, safe context key, source notes. Avoid calendar-day rows unless a reliable source actually supports them.
+
+Keep the user's current save snapshot as conversation context only unless they explicitly ask to enter it into the app. Do not add personal save data to default seed data. Any future UI must let the user manually update their date, level, links and stats without overwriting existing saves.
+
+Maintain encounter-based identity confirmation and the independent seven-day future-detail boundary. The fact that the user knows a name, has a rank, has a date, or meets a level does not independently authorize unrelated character/story details. Do not reveal December–January calendar specifics beyond the already approved high-level Marie deadline and the January return nuance for the two family links. Do not start fishing or bug-catching research.
+
+## 7. Sources and confidence notes
+
+1. GameFAQs, TenSquare3, “Social Links - Rank Up Events: Base Values and Responses,” version 2.8.7, updated 2025-12-18. Used for rank dialogue point values, including Yukiko, Kou, Chie, Eri, Ayane, Adachi and Marie: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links
+2. RPG Site, Dojima / Hierophant Social Link guide. Used for Expression 3 rank gate and Dojima rank 3→4 choices: https://www.rpgsite.net/feature/9839-persona-4-golden-dojima-hierophant-social-link-choices-unlock-guide
+3. Evergamer, Kou and Daisuke Social Link guide. Used as a cross-check for basketball branch identity and Kou rank answers: https://persona4revival.evergamer.com/kou-and-daisuke-social-link
+4. Evergamer, Social Links guide. Used for overview and general final-window / link unlock context; verify disputed deadline details against Golden-specific guides: https://persona4revival.evergamer.com/persona-4-social-links
+5. Vi.ki, Social Stats guide. Used for the social-stat gate summary and the Hanged Man source disagreement: https://persona4revival.vi.ki/social-stats
+6. Megami Tensei Wiki, Social Stats: https://megatenwiki.com/wiki/Social_Stats
+7. Evergamer, Adachi Social Link guide: https://persona4revival.evergamer.com/adachi-social-link
+8. Evergamer, Marie Social Link guide: https://persona4revival.evergamer.com/marie-social-link
+9. ArcanaFuse, Nanako Social Link guide: https://arcanafuse.com/p4-golden/social-links/nanako-dojima/
+10. ArcanaFuse, Dojima Social Link guide: https://arcanafuse.com/p4-golden/social-links/ryotaro-dojima/
+11. Evergamer suggested-level guide: https://persona4revival.evergamer.com/persona-4-dungeon-levels
+12. LastWord on Gaming, P4G dungeon/boss level guide: https://lastwordongaming.com/2023/01/15/persona-4-golden-dungeon-guide/
+
+Source disagreement policy:
+- Marie deadline: keep Dec 22 as a conservative target, not a universally proven hard cutoff.
+- Nanako/Dojima: distinguish temporary story unavailability and Golden January return from a permanent missable deadline.
+- Hanged Man: Understanding 3 appears in some guides but not others; mark disputed.
+- Level bands: source ranges differ, so show approximate advisory bands only.
