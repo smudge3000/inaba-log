@@ -103,10 +103,10 @@ The app may expose Persona names from the 205-entry ingredient index for catalog
 
 ### Spoiler and publication status
 
-- In the v0.8.4 candidate, all 205 Persona names are searchable in the Persona Index, with detailed fields for 90 full profiles still behind explicit encounter/roster confirmation and 115 entries labelled summary-only. Ten player-known Social Link names appear as name-only directory entries. These exceptions do not unlock character-specific descriptions, schedules, candidate rows, search results, quest details or recommendations; a global name mask alone is not sufficient. Dates, levels, routes and walkthrough listings never count as encounter confirmation. The published v0.7.9 site does not yet include these candidate changes.
+- In published v0.8.4, all 205 Persona names are searchable in the Persona Index, with detailed fields for 90 full profiles still behind explicit encounter/roster confirmation and 115 entries labelled summary-only. Ten player-known Social Link names appear as name-only directory entries. These exceptions do not unlock character-specific descriptions, schedules, candidate rows, search results, quest details or recommendations; a global name mask alone is not sufficient. Dates, levels, routes and walkthrough listings never count as encounter confirmation. These changes are included in the published v0.8.4 release.
 - The seven-day future-detail boundary remains separate from encounter confirmation. Explicit future reveal does not bypass identity confirmation.
 - Raw repository files are public and are not encrypted. Spoiler protection is a rendered-UI safeguard, not secrecy of source files.
-- Published main remains v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143. PR #33 is open on `audit/persona-acquisition-spoiler-guard-2026-11-29`; PRs #31 and #32 remain open and unmerged research proposals. Candidate v0.8.4 / inaba-web-v084-social-answer-expansion-1 is not merged or live. The Social Link answer finder and Daily Plan progression panels are implemented on PR #33. Actions run 46339196533 passed 556/556 on exact tested branch checkpoint `9b7c601da82594c16a9ea8f1a1b3c2d2a58cf453`. PR #33 remains open/unmerged; no deployment is authorized. The suite is mocked-DOM; candidate real-browser/mobile visual QA remains outstanding.
+- Current publication: v0.8.4 is merged on `main` at `348022c3dc8867b267f5d965140085b74c614b8b`; PR #33 is closed/merged. GitHub Pages deployment run 46341206460 and post-merge main smoke run 46341207225 both succeeded. Final PR-head mocked-DOM run 46340453991 passed 565/565 on `9509cf4e7827d365c64745a188b393cabcc62725`. The live URL could not be retrieved during verification, so real-browser/mobile visual QA remains outstanding. PRs #31 and #32 remain separate research proposals; they are not part of this release. The exact CP values added in stages 2 and 3 remain single-source from GameFAQs TenSquare3.
 
 
 ## Daily life (v0.5.1)
@@ -671,3 +671,7 @@ Added three records: Magician 5→6, Justice 4→5 and Jester 4→5. Exact promp
 
  
 Validation for stage 3: GitHub Actions run 46340223785 passed **565/565** smoke checks with zero failures on application/test checkpoint `c1193ce49e7b5e4d9163078b88f4b7b51af46d46`. Exact CP values remain single-source; automated tests do not constitute in-game verification.
+
+## Current release and verification status — v0.8.4 (2026-11-29)
+
+The v0.8.4 candidate is now published. PR #33 merged to `main` at `348022c3dc8867b267f5d965140085b74c614b8b`; GitHub Pages deployment run 46341206460 completed successfully, and post-merge smoke run 46341207225 completed successfully. The final PR-head suite passed 565/565 on `9509cf4e7827d365c64745a188b393cabcc62725` using a mocked DOM. The actual live URL could not be loaded during the verification session, so visual desktop/mobile QA is not claimed. Historical pre-merge candidate statements in older dated entries are retained as historical snapshots.

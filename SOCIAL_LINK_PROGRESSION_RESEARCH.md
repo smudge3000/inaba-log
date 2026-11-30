@@ -203,7 +203,7 @@ Additional sources:
 - Evergamer, P4G boss level table cross-check: https://persona4revival.evergamer.com/persona-4-bosses
 - GameFAQs, party Social Link abilities: https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/gameplay-mechanics
 
-The implementation is candidate v0.8.4 on PR #33. The three Daily Plan panels are collapsible, source records remain separate from player progress, and no top-level save schema or default state was changed. GitHub Actions run 46338099597 passed 545/545 on exact PR #33 code checkpoint 4eb4bf8d5ee29da85e707c6b449034c17a2fca9c. The PR remains open/unmerged; no merge or deployment is authorized. The October 31 permanent-missable claim was removed from the older datebook reminder list. The app's seven-day future-detail boundary and explicit encounter-confirmation safeguards remain independent.
+Historical pre-merge implementation note: the implementation was then candidate v0.8.4 on PR #33. The three Daily Plan panels are collapsible, source records remain separate from player progress, and no top-level save schema or default state was changed. GitHub Actions run 46338099597 passed 545/545 on exact PR #33 code checkpoint 4eb4bf8d5ee29da85e707c6b449034c17a2fca9c. PR #33 has since been merged and deployed; see the current publication status at the end of this document. The October 31 permanent-missable claim was removed from the older datebook reminder list. The app's seven-day future-detail boundary and explicit encounter-confirmation safeguards remain independent.
 
 
 ## 2026-11-29 — Next-rank answer source verification follow-up
@@ -271,3 +271,7 @@ Primary source: GameFAQs TenSquare3, *Social Links - Rank Up Events: Base Values
 
  
 Validation: GitHub Actions run 46340223785 passed **565/565** smoke checks with zero failures on application/test checkpoint `c1193ce49e7b5e4d9163078b88f4b7b51af46d46`. The test suite uses a mocked DOM; this does not claim real-browser or mobile visual QA.
+
+## Publication status — v0.8.4 (2026-11-29)
+
+The 20-record Social Link answer finder and three Daily Plan progression references are published in v0.8.4. PR #33 merged to `main` at `348022c3dc8867b267f5d965140085b74c614b8b`; GitHub Pages deployment run 46341206460 and post-merge main smoke run 46341207225 succeeded. Final PR-head mocked-DOM run 46340453991 passed 565/565 on `9509cf4e7827d365c64745a188b393cabcc62725`. Exact CP values added in stages 2 and 3 remain single-source from GameFAQs TenSquare3; no independent exact-CP verification is claimed. Real-browser/mobile visual QA remains outstanding because the live URL could not be retrieved during the verification session. The older candidate/unmerged status note below is retained as a historical pre-merge snapshot.

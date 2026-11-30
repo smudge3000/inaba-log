@@ -1,23 +1,18 @@
 # AI Working README
 
-## Current verified handoff — 2026-11-30
+## Current verified handoff — v0.8.4 publication (2026-11-29)
 
-- Published main remains v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143. GitHub Pages is the only production host.
-- Development branch: audit/persona-acquisition-spoiler-guard-2026-11-29. Latest application/test checkpoint: c1193ce49e7b5e4d9163078b88f4b7b51af46d46. Subsequent commits in this session are documentation-only.
-- PR #33 is OPEN and UNMERGED, targeting main. Do not merge, close, reset, revert, force-push or deploy without explicit user authorization.
-- Candidate app version: v0.8.4. Service-worker cache: inaba-web-v084-social-answer-expansion-2. Candidate is NOT live.
-- Social Link answer finder is retained and extended as the foundation, with 20 total progression records including 11 later-rank dialogue additions across stages 2 and 3. It supports character, Arcana, rank, prompt and answer search; next-rank selection; club-specific Basketball and Music branches; base CP plus separate 1.51× matching-Arcana Persona note; stat-gated alternatives; and distinct story, quest, disputed and unindexed progression states. Current tracked links in the user's supplied save have next-rank reference coverage. Do not fabricate missing answers.
-- Daily Plan progression panels are implemented in app/social-plan.js and integrated beneath the existing date-first plan as three collapsed references: Social Link priorities/deadlines, social-stat milestones and protagonist level readiness.
-- Deadline classifications are distinct: Adachi/Jester Rank 6 by Nov 1 is a hard continuation cutoff; Marie/Aeon Dec 22 is a conservative target, not a universal hard cutoff; Nanako/Justice and Dojima/Hierophant have temporary story lockouts with Golden returns Jan 23 and Jan 24; Feb 5 is a broad final-availability window. The unsupported Oct 31 permanent-missable Justice reminder was removed.
-- Social-stat progress is calculated from saved state.stats ranks. Required gates, recommended targets, optional goals and the disputed Understanding 3 requirement remain distinct. Expression 4/5 are rank-gated; Knowledge 5 + Courage 5 by Oct 21 remains behind the seven-day future-detail boundary. No daily stat gains or guaranteed rank-up dates are inferred.
-- Level ranges are advisory: 12–15, 23–28, 35–40, around 45, 50–55, 60+, 75+, and around 80 (one guide lists the final boss around 90). The UI shows only the current explicitly confirmed encounter range and the next broad range, with no later boss/dungeon names. It never infers encounter access from date or level. Existing encounter flags are used for the first two; later generic confirmations are optional booleans under the existing state.done object, created only by explicit user action.
-- Preserve localStorage key inaba-log-v01, state.slots[date].Afternoon, state.slots[date].Evening, state.journal, stable IDs, existing JSON backup/restore, calendar browsing and preview behavior. No top-level save schema change, migration, personal-progress defaults or reset. Reference data is separate from personal progress.
-- User-supplied current-save context (May 28, Lv 30, Basketball and Music club selections, link ranks and stat ranks) is context only. Never add it to initial application state. The user's Lv 30 is already above the common Lv 23–28 second-boss recommendation; do not recommend unnecessary grinding.
-- Regression suite: **565/565 passed**, zero failures, in Actions run [46340223785](https://github.com/smudge3000/p0gger0n1/actions/runs/46340223785) on application/test checkpoint `c1193ce49e7b5e4d9163078b88f4b7b51af46d46`. Coverage includes all 11 later-rank dialogue additions across stages 2 and 3, answer coverage shape, branch isolation, stat gates, source confidence, tied-best rendering, deadline classifications, seven-day boundaries, encounter confirmations, save compatibility and JSON backup/restore. No existing test was weakened.
-- Six documentation/research files are synchronized: README.md, ROADMAP.md, SOURCES.md, PERSONA_RESEARCH_SPEC.md, AI_WORKING_README.md and SOCIAL_LINK_PROGRESSION_RESEARCH.md. The five research/overview docs received the source-verification follow-up after the tested code checkpoint; this AI handoff was refreshed last.
-- Older May 23, 2011 checkpoint references in historical sections below are superseded by the user's May 28, 2011 update; treat them as historical snapshots only.
-- Real browser/mobile visual QA has NOT been performed. The smoke suite uses a mocked DOM. Do not claim actual visual QA.
-- Do not begin December–January calendar expansion, fishing research or bug-catching research. Do not use Netlify. No merge or deployment is authorized.
+- **Published release:** v0.8.4 is merged to `main` at `348022c3dc8867b267f5d965140085b74c614b8b` (parent: `3739880e9645c2cbcaec81e757d013f4bbcf3143`). PR [#33](https://github.com/smudge3000/p0gger0n1/pull/33) is closed and merged.
+- **Hosting:** GitHub Pages only. The Pages workflow [46341206460](https://github.com/smudge3000/p0gger0n1/actions/runs/46341206460) completed successfully; build, report-build-status and deploy jobs all succeeded. GitHub Actions confirms deployment, but the live URL could not be retrieved in the 2026-11-29 session, so real-browser desktop/mobile visual QA is still outstanding.
+- **Post-merge smoke:** [Actions run 46341207225](https://github.com/smudge3000/p0gger0n1/actions/runs/46341207225) completed successfully on the exact `main` merge commit. The final PR-head mocked-DOM run [46340453991](https://github.com/smudge3000/p0gger0n1/actions/runs/46340453991) passed **565/565** on `9509cf4e7827d365c64745a188b393cabcc62725`.
+- **Current app/cache:** v0.8.4 / `inaba-web-v084-social-answer-expansion-2`.
+- **Social Link answer finder:** 20 progression records. It supports character, Arcana, rank, prompt and answer search; next-rank selection; separate Basketball and Music branches; source-listed base CP and a separate 1.51× matching-Arcana Persona note; stat-gated alternatives; and distinct story, quest, disputed and unindexed progression states. Exact CP values in the stage 2 and stage 3 additions remain single-source from GameFAQs TenSquare3. Do not claim independent exact-CP verification.
+- **Daily Plan:** three collapsed references are integrated beneath the date-first plan: Social Link priorities/deadlines, social-stat milestones and protagonist-level readiness. Hard cutoffs, conservative targets, temporary story lockouts and broad availability windows remain separately labelled.
+- **Save/spoiler safeguards:** preserve localStorage key `inaba-log-v01`, `state.slots[date].Afternoon`, `state.slots[date].Evening`, `state.journal`, stable IDs, existing JSON backup/restore, explicit encounter confirmation and the independent seven-day future-detail boundary. Reference data stays separate from personal progress. No save migration, reset, overwrite, or personal-progress defaults.
+- **Research scope:** continue source-verifiable Social Link progression in small stages. Keep romance/friendship outcomes, optional hangouts, day-off invitations, story decisions, quests and non-point interactions outside the answer dataset. Do not expand fishing, bug-catching or December–January calendar coverage without separate scope authorization.
+- **Current technical work:** documentation reconciliation is in progress on `docs/v084-publication-reconciliation-2026-11-29`; check its PR and latest `main` before further edits.
+- **Historical note:** older sections below may accurately describe pre-merge snapshots. They are historical records, not current release instructions. Use this current handoff and live GitHub state when they conflict.
+- **No Netlify:** do not use Netlify, Netlify previews, or another hosting provider.
 
 > **Mandatory session-start instructions for AI assistants and automated coding agents working on Inaba Log.**
 >
@@ -48,7 +43,7 @@
 6. Continue on the existing feature branch unless there is a compelling, documented reason to create another branch. Keep changes focused and reviewable.
 7. Run appropriate tests and syntax checks. Inspect the full diff for regressions, accidental data changes, spoiler leakage, and unrelated formatting churn.
 8. Open or update a pull request targeting `main`, with a useful summary and test results.
-9. Leave PRs open for the user's review. Never merge on the user's behalf without explicit approval. PR #21 was merged by the repository owner on 2026-11-29. This is a completed historical action, not standing permission; never merge a future PR without explicit user approval.
+9. The user has authorized the assistant to handle routine technical merging and GitHub Pages publication after focused changes are reviewed and required checks pass; do not ask the user to operate GitHub's merge controls. This is not blanket permission to change product scope, alter save data/schema, perform migrations/resets, or bypass spoiler/source safeguards. Ask before those decisions, and respect any explicit request to hold a release.
 10. After an authorized merge, verify the merge commit and GitHub Pages workflow/deployment status. Only claim the live site was visually inspected if it was actually opened and checked in a real browser/device.
 11. MANDATORY: after every GitHub update, provide a fresh, copy-ready continuation prompt for the next chat. This applies after every branch/PR update and every completed or merged update. Never wait for the user to ask. Include branch, PR, commit/merge state, version/cache changes, changed files, tests, deployment state, limitations, and next steps.
 
@@ -253,8 +248,8 @@ A mocked-DOM or simulated test is not a real browser/device test. A successful P
 - Use GitHub branches and pull requests targeting `main`.
 - Branch from the latest `main`, not a stale local snapshot or an old PR branch.
 - Keep PRs focused and document changed files, behavior, tests, limitations, and any data/source caveats.
-- The user's normal workflow is to review and merge completed PRs into `main`; do not merge on their behalf unless explicitly asked.
-- PR #21 was merged by the repository owner on 2026-11-29 as `49c92b13fd80a870c1b799816ec5ad5ff40e943a`. This completed historical merge does not authorize the assistant to merge any future PR.
+- The user prefers to review changes by browsing the site and giving practical feedback, not by operating GitHub controls. Handle routine technical merge and GitHub Pages publication after checks pass; ask before product-scope changes or save-data/schema operations.
+- PR #21 was merged by the repository owner on 2026-11-29 as `49c92b13fd80a870c1b799816ec5ad5ff40e943a`. That sentence records the earlier state; the current merge/publication workflow is defined in the handoff above.
 - Do not deploy through Netlify or create Netlify artifacts.
 - Update `ROADMAP.md`, `SOURCES.md`, and the service-worker cache version when the change requires it.
 - Keep version labels and cache keys consistent.
@@ -593,7 +588,7 @@ This project is a public static GitHub Pages site. The guard protects normal ren
 - Real iPhone, desktop browser, offline, and live visual checks remain outstanding until actually performed.
 - The next calendar pair is August + September, blocked until June/July are accepted as accurate. Later pairs are October + November, December + January, and February + March; each pair must be verified before moving to the next.
 - Continue the Persona research plan in PERSONA_RESEARCH_SPEC.md; do not begin Triangle Spread without explicit approval.
-- For future work, start from the latest main on a new feature branch. Do not merge any future PR without explicit user approval.
+- For future work, start from the latest main on a focused feature branch. The user does not need to approve routine technical merge/deployment steps; merge after review and passing checks, then verify the Pages workflow. Ask before scope changes or save-data/schema operations.
 
 ## 28. June/July QA follow-up and paired calendar expansion gate (2026-11-29)
 
@@ -931,7 +926,7 @@ The cumulative audit corrected these quest records in `data/daily-life.js`:
 - Documentation updated: README, SOURCES, ROADMAP and this AI working README.
 - PR #26 is the active branch/PR for the documentation workflow and October/November work. Branch: `docs/cumulative-calendar-audit-workflow`. It must remain unmerged unless the user explicitly authorizes merging.
 - Main baseline before this PR: `cfd4d727c781178560709153829c95b07f282eac`.
-- App is not live until PR merge and a successful GitHub Pages deployment are verified. Do not claim a live update without evidence.
+- A release is considered deployed only after its PR merge and successful GitHub Pages deployment are verified. Do not claim a live update without evidence. Real-browser visual QA is a separate check.
 - GitHub Pages only. Never invoke, open, configure or rely on Netlify. On PR #26 the repository's pre-existing Netlify GitHub App automatically posted a Deploy Preview notification. The assistant did not open, use or rely on that preview; treat it as an automatic repository integration, not the production site.
 
 ### Completed handoff actions
@@ -1078,8 +1073,7 @@ This section supersedes older release, priority, Persona-coverage and next-task 
 - Latest verified candidate checkpoint: `9dfe5985b1e9b1ed4974e0f848638b83278df4f6`.
 - Latest successful GitHub Actions run: [46324645565](https://github.com/smudge3000/p0gger0n1/actions/runs/46324645565), **476/476** with zero failures on candidate checkpoint `9dfe5985b1e9b1ed4974e0f848638b83278df4f6`.
 - Candidate app/cache version: v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`.
-- PR #33 remains open and unmerged. PRs #31 and #32 remain open and unmerged research proposals.
-- The candidate is not live. Do not merge or deploy without explicit user authorization.
+- Historical pre-merge snapshot: PR #33 was then open and unmerged, and v0.8.4 was not live. PR #33 has since been merged and deployed; see the current handoff at the top of this file. PRs #31 and #32 remain separate research proposals.
 - The smoke suite uses a mocked DOM. Candidate mobile/browser visual QA remains outstanding.
 - Existing save fields and compatibility are unchanged. GitHub Pages only.
 
@@ -1141,18 +1135,18 @@ The dashboard Plan tab is reorganized into a date-first daily companion using th
 
 The redesign distinguishes general guide candidates from the user's personal eligibility and from their own saved task/checklist state. Candidate rows pass through the existing encounter-identity visibility filter; the date itself never confirms an encounter. Character-specific event notes, invitations, locations, quest details and source notes remain filtered. The seven-day future-detail boundary remains unchanged. Missing data is labelled as not indexed rather than interpreted as no activity.
 
-The two existing afternoon/evening plan fields continue to use the same `state.slots[date]` structure. No local-storage key, save schema, stable ID, JSON backup format, roster, inventory or personal progress field is changed. The app label/cache candidate is v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`; main remains v0.7.9 and the candidate is not live. The UI uses existing daybook data; this change does not claim new calendar research or December–January coverage.
+The two existing afternoon/evening plan fields continue to use the same `state.slots[date]` structure. No local-storage key, save schema, stable ID, JSON backup format, roster, inventory or personal progress field is changed. The app label/cache candidate is v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`; main was then v0.7.9 and the candidate was not yet live; this is a historical pre-merge snapshot. The UI uses existing daybook data; this change does not claim new calendar research or December–January coverage.
 
 ### Current candidate checkpoint after Daily Plan redesign
 
-- App candidate label/cache: v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`; published main remains v0.7.9.
+- App candidate label/cache: v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`; published main was then v0.7.9; this is a historical pre-v0.8.4 snapshot.
 - Last verified PR #33 HEAD: `a5de2092558cdfb05dc0742bdc98b818a370e9e5`; Actions run 46326605588 passed **487/487** on that exact documentation-synchronized checkpoint. Latest application-code checkpoint 0365e563 passed 487/487 in run 46325351644; no app code has changed since.
 - The Plan combines daily overview, weather and time availability, candidate-aware afternoon/evening editors, a datebook, personal progress and journal, reminders and quick errands. Existing saved activity fields and completion checkboxes are retained.
 - Journal notes are date-stamped in the existing `state.journal` array and can be removed with the existing delete control. Do not add a new journal or plan save field.
 - Missing-data messages distinguish unindexed dates/categories, categories with no entries in the current daybook, and unverified information. Shop stock and job shifts remain incomplete; missing records never imply no activity.
 - Candidate rows and associated notes remain encounter-filtered. The seven-day future-detail boundary remains independent and unchanged.
 - Existing `state.slots[date].Afternoon/Evening`, `state.journal`, local-storage key `inaba-log-v01`, save schema, stable IDs and JSON backup compatibility remain unchanged. No save migration or new personal-progress field.
-- This is UI consolidation over existing May–November data, not a new calendar-research milestone. December–January remains unauthorized. Candidate is not merged or live; no deployment without explicit authorization.
+- This is UI consolidation over existing May–November data, not a new calendar-research milestone. December–January remains unauthorized. Historical pre-merge snapshot: candidate had not yet been merged or deployed.
 
 
 ## 35. Skill-card acquisition location research checkpoint (2026-11-29)
@@ -1195,7 +1189,7 @@ Build a row-by-row card catalogue with stable card IDs, canonical P4G skill name
 - The first source-note validation run, 46326240893, passed 486/487; the only failure was the existing public-documentation identity guard. The new source notes had exposed unconfirmed dungeon/location labels in SOURCES.md and README.md.
 - Fixed the leak by using neutral source identifiers D01–D10 across all five documentation files. Source links and rank claims remain intact. The public-name assertion was not weakened or deleted.
 - Final source-audit documentation checkpoint before the latest alias/count and recovery-note updates: branch commit d22ad6da2b2b37a1625a7924ce79cbe8be60cfdb; Actions run 46326448423 passed 487/487. Latest docs checkpoint a5de2092558cdfb05dc0742bdc98b818a370e9e5 also passed 487/487 in run 46326605588. All changes since application-code checkpoint 0365e563 are documentation-only.
-- PR #33 remains open and unmerged; candidate v0.8.1 is not live. Recheck the current PR head and latest Actions run before the next edit.
+- Historical pre-merge checkpoint: PR #33 was open at that time. It has since been merged and v0.8.4 deployed; check the current main head before further edits.
 
 
 ## 2026-11-29 — Social Link progression research checkpoint
@@ -1222,7 +1216,7 @@ Build a row-by-row card catalogue with stable card IDs, canonical P4G skill name
 
 ## 2026-11-29 — Social Link answer expansion, stage 2
 
-- Verified PR #33 is open/unmerged and the existing development branch is the active work branch. No main-branch change, merge, deployment or hosting change was made.
+- Historical pre-merge verification snapshot. PR #33 was subsequently merged and v0.8.4 was deployed through GitHub Pages; see the current verified handoff at the top of this file.
 - Added eight subsequent CP-bearing rank-up dialogue records in `data/social-progression.js`: Magician 4→5, Priestess 4→5, Hierophant 4→5, Justice 3→4, Strength 4→5 (Basketball branch), Temperance 3→4, Sun 4→5 (Music branch), and Jester 3→4.
 - The new records preserve the source-listed prompt wording, answer alternatives, base CP values, rank mappings and applicable stat requirements. Each is explicitly marked `single_source` because exact CP values are taken from GameFAQs TenSquare3 and have not been independently cross-checked answer-by-answer.
 - Updated `app/social-progression.js` to distinguish tied selectable-best answers and display explicit CP confidence. The 1.51× matching-Arcana Persona multiplier remains separate from base CP.
@@ -1231,7 +1225,7 @@ Build a row-by-row card catalogue with stable card IDs, canonical P4G skill name
 - Updated `SOCIAL_LINK_PROGRESSION_RESEARCH.md`, `SOURCES.md`, `ROADMAP.md`, `PERSONA_RESEARCH_SPEC.md`, and `README.md` in the same branch.
 - Candidate app/cache remain v0.8.4 / `inaba-web-v084-social-answer-expansion-1`; no save key/schema, personal progress, plan slots, journal, backup/restore, stable IDs, encounter confirmation or seven-day boundary were changed.
 - The full smoke suite passed 556/556 with zero failures in Actions run 46339196533 on exact tested checkpoint `9b7c601da82594c16a9ea8f1a1b3c2d2a58cf453`. The new data/app/test diff from the prior `f9a24...` checkpoint was reviewed. The suite uses a mocked DOM; no real browser/device visual QA is claimed.
-- Next priority: continue source-verifiable CP-bearing rank-up dialogue coverage. Keep romance/friendship outcomes, optional hangouts, day-off invitations, story decisions, automatic progression, quests and non-point choices in separate classifications. Do not start December–January calendar, fishing or bug-catching work. PR #33 remains open/unmerged; no deployment or merge is authorized.
+- Next priority: continue source-verifiable CP-bearing rank-up dialogue coverage. Keep romance/friendship outcomes, optional hangouts, day-off invitations, story decisions, automatic progression, quests and non-point choices in separate classifications. Do not start December–January calendar, fishing or bug-catching work. Historical pre-merge checkpoint: PR #33 was not yet merged or deployed.
 
 
 ## 2026-11-29 — Social Link rank-up dialogue expansion, stage 3
@@ -1244,4 +1238,8 @@ Build a row-by-row card catalogue with stable card IDs, canonical P4G skill name
 - Total answer/progression records: 20 (nine initial records, eight stage-2 additions, three stage-3 additions). Matching-Arcana 1.51× remains separate from base CP.
 - Candidate app version remains v0.8.4. Service-worker cache is now `inaba-web-v084-social-answer-expansion-2`. No save key/schema, saved progress, plan slots, journal, backup/restore or stable IDs changed.
 - Stage-3 regression assertions passed as part of the full **565/565** native Node smoke suite in Actions run [46340223785](https://github.com/smudge3000/p0gger0n1/actions/runs/46340223785) on exact branch head `c1193ce49e7b5e4d9163078b88f4b7b51af46d46`. The suite uses a mocked DOM, not real-browser visual QA.
-- PR #33 remains open and unmerged. No merge, deployment, main-branch change or hosting change was made.
+- Historical pre-merge snapshot only: this entry predates the v0.8.4 merge and Pages deployment. See the current verified handoff at the top of this file.
+
+## Publication reconciliation — 2026-11-29
+
+PR #33 was merged to main as `348022c3dc8867b267f5d965140085b74c614b8b`. The GitHub Pages workflow `46341206460` completed with successful build, report and deploy jobs. The post-merge main smoke workflow `46341207225` also completed successfully. The final PR-head suite passed 565/565 on `9509cf4e7827d365c64745a188b393cabcc62725`; this is a mocked-DOM suite. The live URL could not be loaded in the verification session, so desktop/mobile visual QA remains unperformed. This note supersedes all pre-merge publication statements above or below; older entries are retained as historical records.

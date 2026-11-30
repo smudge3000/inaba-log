@@ -227,7 +227,7 @@ Use at least two independent sources for high-impact mechanics or disputed data 
 
 ## 11. Current repository baseline
 
-The published main branch remains v0.7.9. The feature branch contains the focused acquisition/prerequisite audit, project-wide screen-level spoiler gates, Social Link answer finder and Daily Plan progression panels for candidate v0.8.4. It is not live until the user explicitly authorizes a merge and the GitHub Pages deployment is verified.
+Historical pre-merge snapshot: at the time this note was written, main was v0.7.9 and the v0.8.4 feature branch had not yet been merged. Superseded by the current v0.8.4 publication status at the end of this specification.
 
 - personaData still contains 9 curated Persona recommendations used by existing build guidance; do not overwrite the user's roster or these editorial picks.
 - data/persona-index.js contains all 90 Golden Personas with base levels 1–40 inclusive. Each profile includes five stats, seven affinities, starting/natural skills and learn levels, inheritance type/categories, acquisition methods, protagonist fusion-level gate, explicit Shuffle Time status, Social Link requirement status, story-prerequisite status, unlock-condition status, spoiler metadata, editorial guidance and field-level provenance.
@@ -250,7 +250,7 @@ PR #31 and PR #32 are both open research branches, not accepted data. The v0.8.1
 - Skill-card locations and recipe-specific inherited-skill chains remain unindexed. The skill definitions are natural-skill data only; the pair matrix does not promise a specific inherited-skill chain. These are deferred enhancements, not silently marked complete.
 - All 205 Persona names are searchable in the Persona Index. Detailed fields for the 90 full profiles remain behind explicit encounter/roster confirmation; the other 115 ingredient records are summary-only. Ten user-known Social Link names may appear as name-only directory rows, but their schedules and associated details remain encounter-gated. Character-specific descriptions, schedules, candidate rows, quest details, search results, combat stats and recommendations are filtered at the screen/data level as well as through the global name guard. Dates, levels, routes and walkthroughs never establish that a character has been met. The seven-day future-detail boundary remains separate.
 - Published main: v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143. PR #28 merged as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. Main smoke run 46297433734 passed 386/386; GitHub Pages deployment run 46297433487 succeeded.
-- Latest verified PR #33 GitHub Actions run 46324443661 on branch/PR HEAD `69dfbbc46f7298d164fe0ee4aa04594ace238fd1` passed 476/476. This is a mocked-DOM regression suite, not real-browser visual QA. PR #33 remains open and unmerged; the v0.8.1 candidate is not live.
+- Historical pre-merge checkpoint: PR #33 was open and the v0.8.1 candidate was not live. Earlier run 46324443661 passed 476/476 on its exact tested commit; this is a mocked-DOM suite, not real-browser visual QA.
 - The user's save key, roster, inventory, calendar progress and saved plans are not migrated or overwritten. Optional generic encounter-confirmation booleans are written only inside the existing state.done object after explicit user action; no top-level save schema or migration is added. Public repository files are not encrypted.
 
 Do not overwrite the working curated recommendations or personal roster. Keep reference profiles, fusion ingredients and personal progress separate. Do not claim the all-205 compendium is complete.
@@ -271,10 +271,10 @@ Do not overwrite the working curated recommendations or personal roster. Keep re
 
 ### Current candidate verification snapshot (2026-11-29)
 
-- Published main remains v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143.
-- Existing candidate branch: `audit/persona-acquisition-spoiler-guard-2026-11-29`; PR #33 remains open and unmerged. Candidate v0.8.4 / inaba-web-v084-social-answer-expansion-1 includes the Social Link answer finder and collapsible Daily Plan progression panels. Actions run 46339196533 passed 556/556 on exact tested branch checkpoint `9b7c601da82594c16a9ea8f1a1b3c2d2a58cf453`.
+- Historical checkpoint only: published main was v0.7.9 at `3739880e9645c2cbcaec81e757d013f4bbcf3143` before the v0.8.4 merge.
+- Historical pre-merge checkpoint: branch `audit/persona-acquisition-spoiler-guard-2026-11-29` carried candidate v0.8.4 / `inaba-web-v084-social-answer-expansion-1`; PR #33 was later merged and the published cache is `inaba-web-v084-social-answer-expansion-2`. Earlier run 46339196533 passed 556/556 on its exact tested checkpoint.
 - Earlier v0.8.1 application and documentation checkpoints passed 487/487 in runs 46325351644 and 46326605588. Those historical counts are superseded by the v0.8.4 regression suite; verify the latest Actions run on the current PR head before further edits.
-- Manual candidate mobile/browser visual QA remains outstanding. The v0.8.4 candidate is not merged or live; GitHub Pages deployment remains unauthorized.
+- Manual desktop/mobile browser visual QA remains outstanding. v0.8.4 is now merged and Pages deployment succeeded; the live URL could not be retrieved during verification.
 - The source audit for skill-card acquisition and worked inheritance routes is a research checkpoint only. No card or chain dataset has been added. Preserve the nine provisional Ailment profiles, four disputed Support profiles, skill-name disagreement, 241-versus-240 count disagreement and Triangle Spread as outstanding priorities.
 
 
@@ -379,7 +379,7 @@ The new `SOCIAL_LINK_PROGRESSION_RESEARCH.md` is a companion research scope, not
 
 The first answer-finder stage is implemented in `data/social-progression.js` and `app/social-progression.js`. Reference records remain separate from personal progress. The finder defaults to the next rank derived from `state.links`, supports Arcana/rank/search filtering, and displays base CP, matching-Persona multiplier notes, stat gates, alternatives, and provenance. Basketball and Music branch data are selected from the existing `state.club` and `state.culture` fields; branch-specific identity visibility also requires the corresponding tracked Arcana rank. No save migration or new state fields are introduced.
 
-The deadline, stat-target and protagonist-level Plan panels were completed in candidate v0.8.4 using the reference arrays in `data/social-progression.js`. Preserve hard/advisory/disputed classifications, the independent seven-day future-detail boundary and explicit encounter confirmation when extending them.
+The deadline, stat-target and protagonist-level Plan panels were completed and published in v0.8.4 using the reference arrays in `data/social-progression.js`. Preserve hard/advisory/disputed classifications, the independent seven-day future-detail boundary and explicit encounter confirmation when extending them.
 
 ## 12. Daily Plan progression references
 
@@ -419,3 +419,7 @@ Requirements for continued expansion:
 - Keep later-rank records hidden until they are the player's next eligible rank and all existing identity/branch gates pass.
 
 The second batch does not alter the local save schema, player progress, daily plan, journal, backup/restore behavior or publication state.
+
+## Current release status — v0.8.4 (2026-11-29)
+
+The focused acquisition/prerequisite audit, screen-level spoiler gates, Social Link answer finder and Daily Plan progression panels are published in v0.8.4. PR #33 merged to `main` at `348022c3dc8867b267f5d965140085b74c614b8b`. GitHub Pages deployment run 46341206460 and post-merge main smoke run 46341207225 completed successfully. Final PR-head mocked-DOM run 46340453991 passed 565/565 on `9509cf4e7827d365c64745a188b393cabcc62725`. Real-browser/mobile visual QA remains outstanding because the live URL could not be retrieved in the verification session. Earlier candidate/unmerged statements below are historical snapshots; do not treat them as current release status.
