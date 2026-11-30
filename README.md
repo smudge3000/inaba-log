@@ -177,3 +177,8 @@ The answer renderer was also corrected so a stat-locked response is called the h
 The existing story, quest, disputed-gate and story-locked records remain separate from dialogue optimization. Basketball/Kou and Music/Ayane remain separate club branches. No unsupported answers, new ranks, save fields, migrations, defaults, calendar data or spoiler exceptions were added. Regression tests now cover the complete Jester prompt, all source-listed alternatives and the locked-answer labels.
 
 Primary answer source: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses
+
+
+## Social Link answer coverage update (2026-11-29)
+
+The v0.8.4 candidate's source-backed answer finder now includes eight additional subsequent rank-up dialogue records beyond the initial tracked next-rank set. These are source-attributed as single-source GameFAQs CP records; base CP remains separate from the 1.51× matching-Arcana Persona multiplier. Basketball/Kou and Music/Ayane branches remain isolated. Later-rank records appear only when they become the next eligible rank under the player's saved progress and existing spoiler gates. Romance outcomes, optional hangouts, story decisions, quests and non-point choices remain outside this answer dataset. See `SOCIAL_LINK_PROGRESSION_RESEARCH.md` and `SOURCES.md` for the audit and confidence limits.
