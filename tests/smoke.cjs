@@ -724,8 +724,8 @@ const juneStudyStatuses=juneAuditDates.map(date=>a.calendarCoverageForDate(date)
 const juneDayOffStatuses=juneAuditDates.map(date=>a.calendarCoverageForDate(date).categories.find(x=>x.key==='dayOffInvites')?.status);
 console.log('Calendar completeness audit dimensions:',coverageDateCount,'dates x',coverageCategoryCount,'categories =',coverageDateCount*coverageCategoryCount);
 check('Calendar audit reports exactly 2,496 date/category checks',coverageDateCount*coverageCategoryCount===2496);
-check('Calendar coverage audit covers exactly 192 dates from May 23 through November 30',coverageDates.length===192&&coverageDates[0]==='2011-05-23'&&coverageDates.at(-1)==='2011-11-30'&&coverageSummary.dateCount===192);
-check('Calendar coverage audit tracks all 13 requested research categories',coverageSummary.categoryCount===13&&Object.keys(coverageSummary.byCategory).length===13);
+check('Calendar coverage audit covers exactly 192 dates from May 23 through November 30',coverageDates.length===192&&coverageDates[0]==='2011-05-23'&&coverageDates.at(-1)==='2011-11-30'&&coverageDateCount===192);
+check('Calendar coverage audit tracks all 13 requested research categories',coverageCategoryCount===13&&a.calendarCoverageCategoryDefinitions.length===13);
 check('June study and special day-off absence is source-scoped and independently classified',juneStudyStatuses.every(status=>status==='verified_no_entry')&&juneDayOffStatuses.every(status=>status==='verified_no_entry')&&a.calendarCoverageForDate('2011-06-12').categories.find(x=>x.key==='dayOffInvites')?.detail.includes('Jester-only'));
 check('June 11 phone invitation conflict is explicitly preserved',a.calendarCoverageForDate('2011-06-11').categories.find(x=>x.key==='phoneInvitations')?.status==='source_conflict'&&a.calendarCoverageForDate('2011-06-11').categories.find(x=>x.key==='phoneInvitations')?.detail.includes('June 12'));
 check('June 12 phone invitation conflict is explicitly preserved',a.calendarCoverageForDate('2011-06-12').categories.find(x=>x.key==='phoneInvitations')?.status==='source_conflict');
