@@ -412,7 +412,7 @@ function combat(){
  const rows=shadows.concat(dungeonAvailable('Marukyu')?thirdShadows.map(([n,l,h,w,f,notes])=>['Marukyu',n,l,h,w,'Floors '+f+' · '+notes]):[]).filter(x=>x[0]===filters.dungeon&&(!filters.q||x.join(' ').toLowerCase().includes(filters.q.toLowerCase()))&&(filters.weak==='all'||(filters.weak==='None'?!x[4]:x[4].split(',').includes(filters.weak))));
  const rowData=rows.map(x=>{
   const seen=!!state.seen[x[0]+' '+x[1]];
-  return ['<span data-visible-identity-name="true">'+esc(x[1])+'</span>',x[2]+' / '+x[3],'<span class="weak">'+esc(x[4]||'None')+'</span>',esc(safeIdentityText(x[5]||'—')),'<input aria-label="Seen '+esc(x[1])+'" type="checkbox" data-seen="'+esc(x[0]+' '+x[1])+'" '+(seen?'checked':'')+'>'];
+  return ['<span data-visible-identity-name="true">'+esc(x[1])+'</span>',x[2]+' / '+x[3],'<span class="weak">'+esc(x[4]||'None')+'</span>',esc(safeIdentityText(x[5]||'—')),'<input data-visible-identity-name="true" aria-label="Seen '+esc(x[1])+'" type="checkbox" data-seen="'+esc(x[0]+' '+x[1])+'" '+(seen?'checked':'')+'>'];
  });
  const tabs='<div class="bar tabs"><button data-dungeon="Bathhouse" class="'+(filters.dungeon==='Bathhouse'?'active':'')+'">Steamy Bathhouse</button><button data-dungeon="Castle" class="'+(filters.dungeon==='Castle'?'active':'')+'">Yukiko’s Castle</button>'+(dungeonAvailable('Marukyu')?'<button data-dungeon="Marukyu" class="'+(filters.dungeon==='Marukyu'?'active':'')+'">Marukyu Striptease</button>':'')+'<button data-go="Bosses" class="push">Boss guide →</button></div>';
  const laterGate=state.date>='2011-06-18'&&!state.done?.spoilerThirdDungeonReached?card('Later-area access',spoilerNotice('Reference entries remain hidden until you confirm that you have reached this area.')+check('spoilerThirdDungeonReached','I have reached this area')):'';
@@ -856,7 +856,7 @@ function maskIdentityText(value,entry,confirmedParents=[]){
 function spoilerSafeHtml(html){
  const allEntries=spoilerIdentityCatalog(),protectedEntries=allEntries.filter(entry=>!identityIsConfirmed(entry)),confirmedEntries=allEntries.filter(identityIsConfirmed);
  let safe=String(html),preserved=[];
- safe=safe.replace(/<(?:span|option)\b(?=[^>]*\bdata-visible-identity-name="true")[^>]*>[\s\S]*?<\/(?:span|option)>/gi,match=>{const token='__INABA_USER_TEXT_'+preserved.length+'__';preserved.push(match);return token});
+ safe=safe.replace(/<(?:span|option)\b(?=[^>]*\bdata-visible-identity-name="true")[^>]*>[\s\S]*?<\/(?:span|option)>|<input\b(?=[^>]*\bdata-visible-identity-name="true")[^>]*>/gi,match=>{const token='__INABA_USER_TEXT_'+preserved.length+'__';preserved.push(match);return token});
  safe=safe.replace(/<textarea\b[^>]*>[\s\S]*?<\/textarea>/gi,match=>{const token='__INABA_USER_TEXT_'+preserved.length+'__';preserved.push(match);return token});
  const mask=value=>protectedEntries.reduce((out,entry)=>maskIdentityText(out,entry,confirmedEntries),String(value));
  safe=safe.replace(/>([^<>]+)</g,(m,text)=>'>'+mask(text)+'<');
