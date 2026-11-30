@@ -1,4 +1,4 @@
-# CURRENT HANDOFF — v0.8.7 published; July research continues (2026-11-30)
+# CURRENT HANDOFF — v0.8.7 published; July classroom/cooking research under review (2026-11-30)
 
 This handoff supersedes older current snapshots below. Historical notes remain for provenance; never follow their obsolete branch, version, merge or next-task instructions.
 
@@ -6,16 +6,26 @@ This handoff supersedes older current snapshots below. Historical notes remain f
 
 - Repository: smudge3000/p0gger0n1; default branch main; GitHub Pages only. Never use Netlify.
 - Published release: v0.8.7.
-- Main release commit: 7ca3a098fcac0ed6564a7966c9ea9d2e7d890cff.
-- PR #39 merged. Pages deployment 46438539658 succeeded. Main smoke run 46438541144 passed 596/596.
+- Application release commit: 7ca3a098fcac0ed6564a7966c9ea9d2e7d890cff. Latest main commit: c3dc53d1a35a0c79f288d8c4181bb152cde32679.
+- PRs #38, #39 and #40 merged. Latest Pages deployment 46439098830 succeeded. Latest main smoke run 46439099904 passed 596/596.
 - Service-worker cache: inaba-web-v087-july-fusion-forecast-1.
 - July fusion forecast batch published: 12 of 14 dates source-cross-checked; July 1 indexed/unverified; July 18 source conflict (Power Charge vs Charge); July 24 Pyro Jack / Jack-o'-Lantern reconciled as an English/localized name alias.
 - July daily daytime/nighttime candidate arrays remain general-guide evidence, not Switch-specific in-game confirmation. Route/rank conditions remain conditional.
 - TenSquare3's GameFAQs P4G guide is linked from the Switch game page but its guide heading says XBSX. Treat it as a shared English Golden reference with an explicit platform caveat. The Switch review supports broad Golden content parity but is not a fact-specific in-game test.
-- Published aggregate across 2,496 date/category rows: 2,022 not researched; 250 indexed/unverified; 60 verified no entry; 32 conditional; 57 source conflicts; 36 save-dependent; 39 cross-checked.
-- Next task: continue July 2011 research in small source-verifiable category batches. The other 12 July categories remain unfinished. A good next batch is July classroom and cooking answers, after checking current data and sources.
+- Published v0.8.7 aggregate across 2,496 date/category rows: 2,022 not researched; 250 indexed/unverified; 60 verified no entry; 32 conditional; 57 source conflicts; 36 save-dependent; 39 cross-checked. The current July answer research branch proposes updated totals pending CI and merge.
+- Current research branch: `research/july-classroom-cooking-answers-2026-11-30`. It adds source provenance and coverage for 17 July classroom/exam/cooking answer records across 12 dates, plus 19 source-scoped no-entry dates. The batch is not published until review and CI pass. After it is merged, continue the other 11 July categories in small source-verifiable batches.
 - No save/schema/localStorage/JSON backup changes, no personal progress or accepted-job defaults, no encounter-confirmation or seven-day future-detail boundary changes. No visual QA has been performed; do not claim otherwise.
 - The user cannot independently inspect future dates beyond their current in-game progress. The assistant owns future-date source, code/data-path and automated-test QA; never ask the user to visually confirm inaccessible dates.
+
+## July classroom and cooking answer batch — branch under review
+
+- Existing `schoolAnswers` data contains 17 July records across 12 dates: six classroom dates, three cooking-preparation dates and eight exam questions across July 19–22.
+- July 6's cooking answer is normalized to the full successful choice “Deep fry them.” Cooking dates are preparation evenings for lunch the next day; July 14 has both a classroom and cooking entry.
+- The coverage audit cross-checks the 12 dates with records and source-reviews 19 dates as no classroom/exam/cooking-answer entry. July 23 is the fifth/final exam day but has no selectable test question; post-exam dialogue options remain outside this answer category.
+- July 13's “Sphenopalatine ganglion neuralgia” variant is documented; keep “Sphenopalatine ganglioneuralgia” as the canonical wording. July 20 remains “First option (top)” because no consulted source prints the kanji.
+- Platform caveat: GameFAQs school and Activities guides identify themselves as Vita; TenSquare3's boxed-lunch guide says XBSX. Other English Golden answer guides are not Switch-only. RPG Site and SlashGear Switch reviews support broad parity only, not direct testing of each answer on Switch. Never label this batch Switch-observed.
+- Source verification is complete for this batch. Code/data-path verification and automated tests are pending CI on the research branch. Visual QA has not been performed. Do not ask the user to inspect future dates.
+
 
 ## Mandatory research target and future-date QA requirements (2026-11-30)
 
