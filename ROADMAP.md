@@ -2,11 +2,11 @@
 
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
 
-## Current priorities and next research sequence (2026-11-30; current main 6ce905a)
+## Current priorities and next research sequence (2026-11-30; v0.8.15 published; current main 6ce905a)
 
 **Verified published checkpoint:** PR #54 merged at `84af622fafaed91259a95235901122d3eed5f2da`; its exact-head smoke passed [run 46518339431](https://github.com/smudge3000/p0gger0n1/actions/runs/46518339431), post-merge main smoke passed [run 46518547125](https://github.com/smudge3000/p0gger0n1/actions/runs/46518547125), and GitHub Pages deployment succeeded [run 46518544348](https://github.com/smudge3000/p0gger0n1/actions/runs/46518544348). PR #55, #56 and #57 are also merged. Current main is `6ce905ae7302c1351b3318ec3866122ef455eb38`; main smoke [46520733360](https://github.com/smudge3000/p0gger0n1/actions/runs/46520733360) and Pages deployment [46520731771](https://github.com/smudge3000/p0gger0n1/actions/runs/46520731771) both succeeded. GitHub Pages only; never Netlify. Live visual QA is not claimed because the live site could not be loaded in this session.
 
-**Current priority — finish the May 23–31 and June 1–30 completeness audit.** Audit all 39 dates across all 13 calendar categories. Do not expand the date range.
+**Current priority — May 23–31 and all of June completeness audit.** Finish the May 23–31 and June 1–30 review. Audit all 39 dates across all 13 calendar categories. Do not expand the date range.
 
 - PR #54 corrected the May 25 job posting: Pub Dishwasher, Hospital Janitor and Tutor are the new night jobs; Origami Crane Folder is pre-existing at-home work. Preserve the Pub Dishwasher stat-gate and pay conflicts.
 - PR #55 replaced generic June Arcana labels with named Neoseeker candidates and location guidance. Kou/Basketball vs Daisuke/Soccer and Ayane/Music vs Yumi/Drama remain mutually exclusive route alternatives; preserve the Sun club Practice Building floor disagreement.
@@ -17,6 +17,7 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - Continue checking all 13 categories for each date: study, evening hangouts, phone invitations, special day-off invitations, invitation triggers, optional outings, missables, classroom/cooking, books, fusion forecasts, walkthrough/source references, shop stock/TV Shopping, and job shifts.
 - Retain known conflicts: June 11/19 Agent Set, Tsukesage and Cleaning Uniform dates/requirements; June 26 TV Shopping price/item name; June 27 Jester vs Hunger fusion condition; June 6/10 Pub stock markers without item-level confirmation. Empty arrays and guide omissions are not verified absences.
 - Preserve the existing July research distinctions: July 2 Sun phone trigger / July 3 event; both Strength-club July 3 phone entries; separate Sun-table July 3 call; July 15 Strength invitation / July 17 activity; Football/Basketball rank disagreement; one July 17 group-study appointment.
+- Keep the July 3 Sun day-off event conditional on accepting the Sun invite; do not merge its phone trigger with the event date.
 
 **Audit and QA safeguards**
 
