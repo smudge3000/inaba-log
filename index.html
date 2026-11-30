@@ -849,7 +849,7 @@ function maskIdentityText(value,entry,confirmedParents=[]){
 function spoilerSafeHtml(html){
  const allEntries=spoilerIdentityCatalog(),protectedEntries=allEntries.filter(entry=>!identityIsConfirmed(entry)),confirmedEntries=allEntries.filter(identityIsConfirmed);
  let safe=String(html),preserved=[];
- safe=safe.replace(/<span\b(?=[^>]*\bdata-visible-identity-name="true")[^>]*>[\s\S]*?<\/span>/gi,match=>{const token='__INABA_USER_TEXT_'+preserved.length+'__';preserved.push(match);return token});
+ safe=safe.replace(/<(?:span|option)\b(?=[^>]*\bdata-visible-identity-name="true")[^>]*>[\s\S]*?<\/(?:span|option)>/gi,match=>{const token='__INABA_USER_TEXT_'+preserved.length+'__';preserved.push(match);return token});
  safe=safe.replace(/<textarea\b[^>]*>[\s\S]*?<\/textarea>/gi,match=>{const token='__INABA_USER_TEXT_'+preserved.length+'__';preserved.push(match);return token});
  const mask=value=>protectedEntries.reduce((out,entry)=>maskIdentityText(out,entry,confirmedEntries),String(value));
  safe=safe.replace(/>([^<>]+)</g,(m,text)=>'>'+mask(text)+'<');
