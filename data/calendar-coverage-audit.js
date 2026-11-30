@@ -183,6 +183,7 @@ function calendarCoverageJobShiftRecord(date, record, month) {
   const daySlot = record?.freeTime?.day || "Unverified";
   const nightSlot = record?.freeTime?.night || "Unverified";
   const dayBlockedNote = daySlot === "Available" ? "" : " The afternoon slot is " + daySlot + ", so this is not a workable shift today.";
+  const daycareMorningRainNote = ["2011-05-23","2011-05-27","2011-05-28"].includes(date) && /(rain|thunder)/i.test(String(weather[0] || "")) ? " Morning Rain is followed by a Cloudy/Clear afternoon; the reviewed job source says no-rain but does not clarify whether earlier rain blocks the later shift, so keep this conditional and check the in-game prompt." : "";
   const nightBlockedNote = nightSlot === "Available" ? "" : " The evening slot is " + nightSlot + ", so this is not a workable shift today.";
   const newNightJobsPosted = month === "06" || date >= "2011-05-25";
   const candidates = [
@@ -191,7 +192,7 @@ function calendarCoverageJobShiftRecord(date, record, month) {
   candidates.push(["Translator","Work table at Dojima Residence","Potential daily at-home shift; requires Knowledge Rank 2; raises Expression."]);
   candidates.push(["Origami Crane Folder","Work table at Dojima Residence","Potential daily at-home work-table activity; requires Diligence Rank 2; raises Understanding; volunteer work with no salary. This is not one of the new May 25 night jobs."]);
   if (["Monday","Friday","Saturday"].includes(weekday) && !rainyAfternoon) {
-    candidates.push(["Daycare Assistant","Bus stop → Day Care (afternoon)","Potential Monday/Friday/Saturday afternoon shift in good weather." + dayBlockedNote + " Requires an accepted job; Eri's Temperance link starts on the second shift."]);
+    candidates.push(["Daycare Assistant","Bus stop → Day Care (afternoon)","Potential Monday/Friday/Saturday afternoon shift in good weather." + dayBlockedNote + daycareMorningRainNote + " Requires an accepted job; Eri's Temperance link starts on the second shift."]);
   }
   if (newNightJobsPosted) {
     candidates.push(["Pub Dishwasher","Shiroku Pub, Central Shopping District (night)","Potential shift on any night from May 25." + nightBlockedNote + " Source conflict on the Understanding gate: Megami Tensei Wiki and GameFAQs Activities list Rank 2; Neoseeker's indexed excerpt says Reliable / Rank 3; RPG Site does not state a gate. Pay also differs by guide. Confirm eligibility and pay in-game."]);
@@ -250,6 +251,10 @@ function calendarCoverageForDate(date) {
   const push = (key,label,value,detail,sourceLabels=[]) => {
     let status = calendarCoverageHasContent(value) ? calendarCoverageStatusForEntry(value,date,key) : "not_researched";
     if (key === "phoneInvitations" && (date === "2011-06-11" || date === "2011-06-12")) status = "source_conflict";
+    if (key === "invitationTriggers" && date === "2011-05-28") status = "source_conflict";
+    if (key === "optionalOutings" && date === "2011-05-29") status = "source_conflict";
+    if (key === "phoneInvitations" && date === "2011-05-29") status = "indexed_unverified";
+    if ((key === "dayOffInvites" || key === "missables") && date === "2011-05-29") status = "save_dependent";
     if (key === "dayOffInvites" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "studyActivities" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "jobShifts" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
@@ -285,7 +290,28 @@ function calendarCoverageForDate(date) {
     let value = record ? record[field] : null;
     let detail = "";
     let sourceLabels = [];
-    if (key === "phoneInvitations" && month === "07" && julyPhoneInvitationsAudit[date]) {
+    if (key === "phoneInvitations" && date === "2011-05-28") {
+      detail = "Zoel's Vita guide reports a random Daisuke call; GameFAQs Vita/XBSX sources describe a Strength call from Kou or Daisuke by club route. This is the May 28 phone trigger only; the accepted May 29 activity is a separate record.";
+      sourceLabels = ["Zoel/GameFAQs Persona 4 Golden walkthrough (Vita guide; supplementary only)","GameFAQs RagingTasmanian guide (listed under Switch; guide text identifies itself as VITA)","TenSquare3 Social Activities Breakdown (XBSX guide; route example)"];
+    } else if (key === "invitationTriggers" && date === "2011-05-28") {
+      detail = "Source conflict: Zoel's Vita guide says Daisuke's call does not occur above Strength Rank 4; Vita/XBSX guides distinguish Kou/Basketball (Rank 4+) from Daisuke/Soccer (no Rank 4 gate, but no call if maxed). Vita/XBSX also requires the Steamy Bathhouse cleared before the May 29 outing.";
+      sourceLabels = ["Zoel/GameFAQs Persona 4 Golden walkthrough (Vita guide; supplementary only)","GameFAQs RagingTasmanian guide (listed under Switch; guide text identifies itself as VITA)","TenSquare3 Social Activities Breakdown (XBSX guide; route example)"];
+    } else if (key === "phoneInvitations" && date === "2011-05-29") {
+      detail = "The Golden Calendar marks Strength Phone1 on May 29, but does not identify caller, call content or target date. Preserve this marker separately from the May 28 Strength call and the May 29 day-off event.";
+      sourceLabels = ["Megami Tensei Wiki Golden calendar (Japanese guidebook-derived; Phone1 marker)"];
+    } else if (key === "invitationTriggers" && date === "2011-05-29") {
+      detail = "The Golden Calendar's Strength Phone1 marker has no documented target date or call content in the table. Do not assign it to the May 29 Witch Detective outing or to the Kanji-rescue special invite without further evidence.";
+      sourceLabels = ["Megami Tensei Wiki Golden calendar (Japanese guidebook-derived; Phone1 marker)"];
+    } else if (key === "dayOffInvites" && date === "2011-05-29") {
+      detail = "The May 29 Strength-club outing depends on the May 28 phone call being received and accepted and the Steamy Bathhouse being cleared. The Witch Detective book is a missable reward for the correct dialogue choices. Route-specific call rank gates conflict between Zoel's Vita guide and Vita/XBSX sources.";
+      sourceLabels = ["Zoel/GameFAQs Persona 4 Golden walkthrough (Vita guide; supplementary only)","GameFAQs RagingTasmanian guide (listed under Switch; guide text identifies itself as VITA)","TenSquare3 Social Activities Breakdown (XBSX guide; route example)","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived; book choice table)"];
+    } else if (key === "optionalOutings" && date === "2011-05-29") {
+      detail = "The Golden Calendar separately lists a special Chariot/Strength invite worth +10 points to each link, only if Kanji has been rescued. Its relationship/time-slot overlap with the phone-triggered Witch Detective outing is not established; do not merge or double-count them.";
+      sourceLabels = ["Megami Tensei Wiki Golden calendar (Japanese guidebook-derived; Special Invite marker)"];
+    } else if (key === "missables" && date === "2011-05-29") {
+      detail = "Witch Detective is a missable book reward from the conditional May 29 Strength-club outing. The May 28 call and Steamy Bathhouse clear are prerequisites; the correct choice sequence is 'Sure' then 'Thanks'. The Kanji-rescue condition is documented for the separate Golden Calendar Chariot/Strength invite, not established for the book event.";
+      sourceLabels = ["Megami Tensei Wiki Golden calendar (Japanese guidebook-derived; book choice table)","GameFAQs RagingTasmanian guide (listed under Switch; guide text identifies itself as VITA)","Zoel/GameFAQs Persona 4 Golden walkthrough (Vita guide; supplementary only)"];
+    } else if (key === "phoneInvitations" && month === "07" && julyPhoneInvitationsAudit[date]) {
       detail = julyPhoneInvitationsAudit[date].detail;
       sourceLabels = julyPhoneInvitationsAudit[date].sources.map(calendarCoverageSourceDisplay);
     } else if (key === "invitationTriggers" && month === "07" && julyInvitationTriggersAudit[date]) {
