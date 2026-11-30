@@ -763,7 +763,7 @@ The authorized scope is the existing 192-date daybook, 2011-05-23 through 2011-1
 - The Daily Plan's former flat missing-information list is replaced by category-level audit states and source notes.
 - Empty arrays and absent fields are classified as **Not researched / not indexed**, never as verified absence.
 - Status vocabulary: Not researched / not indexed; Indexed but unverified; Verified no entry; Conditional entry; Source conflict / alternate candidate; Save-dependent information; Cross-checked in multiple sources.
-- `verified_no_entry` must remain unused until a category's relevant sources are actually checked and explicitly support absence. A zero count is not a defect.
+- Use `verified_no_entry` only after the relevant source scope is checked and explicitly supports absence. Currently this applies only to June special day-off invitations (30 date/category rows); the June 12 regular invitation is a separate category.
 - Current candidate: v0.8.5, service-worker cache `inaba-web-v085-calendar-coverage-audit-1`. This is not published until the PR is merged and GitHub Pages deployment is verified.
 
 ### Research scope
