@@ -727,7 +727,7 @@ The audit's source_cross_checked state means multiple consulted sources support 
 - **Megami Tensei Wiki — Forever Macho:** https://megatenwiki.com/wiki/Forever_Macho. Its Obtaining table explicitly separates original Persona 4 (June 1) from Persona 4 Golden (June 11). This resolves the apparent Forever Macho date conflict rather than leaving it as an unresolved Golden discrepancy.
 - **GameFAQs — Activities:** https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/activities. Used for Shiroku Store stock, weekly job days, TV Shopping bundles, books and the older costume/item schedule. Its Forever Macho June 1 line is superseded for P4G by the Golden-specific item page and TenSquare3 Books.
 - **GameFAQs — Item List:** https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/item-list. Used for item and costume date cross-checks.
-- **TenSquare3 — Costumes:** https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/costumes. Used for Croco Fur prices and Agent Set date; its Agent Set June 19 date differs from the older GameFAQs Activities/Costume records that list June 11.
+- **TenSquare3 — Costumes:** https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/costumes. Used for Croco Fur prices and Agent Set date; its Agent Set June 19 date differs from the older GameFAQs Activities table that lists June 11.
 - **Megami Tensei Wiki — Part-Time Jobs:** https://megatenwiki.com/wiki/Part-Time_Jobs. This confirms the P4G weekly timetable, job gates and daily Shiroku Pub Dishwasher. Datebook shifts remain candidates, not guaranteed work sessions.
 
 ### June batch decisions
