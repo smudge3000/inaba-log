@@ -75,7 +75,10 @@ function calendarCoverageForDate(date) {
     if (key === "shopStock" && month === "06" && ["2011-06-05","2011-06-12","2011-06-19","2011-06-26"].includes(date)) status = "source_cross_checked";
     if (key === "walkthroughReferences" && sources.length) status = sourceConflict ? "source_conflict" : "indexed_unverified";
     if (key === "fusionForecast" && month === "06" && calendarCoverageHasContent(value)) status = "indexed_unverified";
-    if (key === "fusionForecast" && month === "06" && [2,3,4,7,9,10,12,13,14,21,24,27,28,30].some(day => date === "2011-06-"+String(day).padStart(2,"0"))) status = "source_cross_checked";
+    if (key === "fusionForecast" && month === "06" && [2,3,4,7,9,10,12,13,14,21,24,27,28,30].some(day => date === "2011-06-"+String(day).padStart(2,"0"))) {
+      status = "source_cross_checked";
+      sourceLabels = ["SAMURAI GAMERS June","Megami Tensei Wiki Golden calendar"];
+    }
     rows.push({key,label,status,detail:detail || (status === "not_researched" ? "Not researched or not indexed for this date. No absence is implied." : "An entry exists in the current index; independent category-level verification is still required."),sources:sourceLabels});
   };
   for (const [key,label,field] of calendarCoverageCategoryDefinitions) {
@@ -91,6 +94,7 @@ function calendarCoverageForDate(date) {
     } else if (key === "books") {
       value = datedBooks;
       detail = datedBooks.length ? "A dated book entry exists; verify first availability, stock, price and acquisition route." : "";
+      sourceLabels = datedBooks.length && month === "06" ? ["Neoseeker June","Megami Tensei Wiki Golden calendar"] : [];
     } else if (key === "walkthroughReferences") {
       value = sources.length || record?.availabilitySource;
       detail = value ? (record?.availabilityNotes || dateNote.note || "A monthly/datebook source reference is attached; daily candidate lists remain route-specific.") : "";
@@ -98,7 +102,7 @@ function calendarCoverageForDate(date) {
     } else if (key === "shopStock") {
       value = month === "06" ? juneShopStockAudit[date] : null;
       detail = juneShopStockAudit[date] || "";
-      sourceLabels = detail ? ["SAMURAI GAMERS","Megami Tensei Wiki"] : [];
+      sourceLabels = !detail ? [] : ["2011-06-05","2011-06-12","2011-06-19","2011-06-26"].includes(date) ? ["Neoseeker June","SAMURAI GAMERS June","Megami Tensei Wiki Golden calendar"] : ["Megami Tensei Wiki Golden calendar"];
     } else if (key === "jobShifts") {
       value = null;
       detail = "Exact shift dates, accepted-job prerequisites and completion state are not comprehensively indexed. Do not infer a shift from a job posting or a Social Link candidate.";
@@ -116,7 +120,7 @@ function calendarCoverageForDate(date) {
   if (date === "2011-06-11") {
     const row = rows.find(x => x.key === "phoneInvitations");
     row.detail = "Source conflict: the existing index places the call on June 11, while the Golden calendar matrix marks Phone 1 on June 12. Preserve both claims; call timing and invitation availability are not settled.";
-    row.sources = ["Existing datebook","Megami Tensei Wiki"];
+    row.sources = ["Existing datebook","Neoseeker June","Megami Tensei Wiki Golden calendar"];
   }
   if (date === "2011-06-12") {
     const row = rows.find(x => x.key === "phoneInvitations");
