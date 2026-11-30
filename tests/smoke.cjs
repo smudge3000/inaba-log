@@ -73,6 +73,7 @@ check('May 29 invitation and book details remain hidden beyond the seven-day bou
 const may28CalendarCard=a.mayCalendarCard('2011-05-28');const may29CalendarCard=a.mayCalendarCard('2011-05-29');
 check('May calendar card renders phone invitations and trigger conditions as separate sections',may28CalendarCard.includes('Phone invitations')&&may28CalendarCard.includes('Invitation triggers')&&may28CalendarCard.includes('Daisuke/Kou')&&may28CalendarCard.includes('Kou/Basketball'));
 check('May calendar card renders day-off outing, Golden Calendar special invite and missable separately',may29CalendarCard.includes('Day-off invitations and activities')&&may29CalendarCard.includes('Optional outings')&&may29CalendarCard.includes('Missables')&&may29CalendarCard.includes('Witch Detective')&&may29CalendarCard.includes('Kanji has been rescued'));
+check('May calendar overview includes the separate May 28 phone and May 29 day-off records',a.calendar().includes('Strength-club phone invitation')&&a.calendar().includes('Strength-club day-off outing'));
 
 check('May 30 fixed-date opportunity remains separately documented',a.mayCalendarData['2011-05-30'].interactions.some(x=>x[0].includes('fixed-date opportunity'))&&!a.mayCalendarData['2011-05-30'].dayLinks.some(x=>a.mayCalendarData['2011-05-30'].nightLinks.some(y=>y[0]===x[0])));
 check('May 31 optional evening hangout is separately indexed',a.mayCalendarData['2011-05-31'].eveningHangouts?.length>0);
