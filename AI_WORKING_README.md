@@ -1,3 +1,28 @@
+# CURRENT HANDOFF — Calendar completeness audit (2026-11-30)
+
+This handoff supersedes older "current" snapshots below. Historical notes remain for provenance; do not follow their obsolete branch, version, or next-task instructions.
+
+- **Published main:** `6ea834fae10f3e8216ca13c922d8a0619a48f8ba`, release v0.8.4.
+- **Research branch:** `research/calendar-date-completeness-2026-11-29`. It was initially at the same commit as main; the calendar audit implementation is now being developed here.
+- **Hosting:** GitHub Pages only. Never use Netlify or another host.
+- **Candidate app version/cache:** v0.8.5 / `inaba-web-v085-calendar-coverage-audit-1`.
+- **Current scope:** audit every existing daybook date from 2011-05-23 through 2011-11-30 (192 dates); do not expand the calendar beyond this range.
+- **First implementation stage:** `data/calendar-coverage-audit.js` creates a date-by-date, 13-category audit; the Daily Plan now renders category-specific states and source notes. Empty arrays are not interpreted as verified absence.
+- **Audit states:** `not_researched`, `indexed_unverified`, `verified_no_entry`, `conditional_entry`, `source_conflict`, and `save_dependent`. Do not use `verified_no_entry` unless the relevant source scope was explicitly checked and supports absence. Zero verified absences is an acceptable and honest result.
+- **Categories:** study opportunities; optional evening hangouts; phone invitations; special day-off invitations; invitation conditions; other optional outings; missable reminders; classroom/cooking answers; books; fusion forecasts; date-specific walkthrough/source references; shop stock; job shifts.
+- **June source set:** Neoseeker monthly walkthrough (route-oriented daily candidates), SAMURAI GAMERS June walkthrough (dated events, answers, forecasts, offers and unlock notes), and Megami Tensei Wiki Golden calendar (weather, events, availability matrix, Points and Stats, Fusion Forecast). Keep source scopes distinct; no candidate is guaranteed.
+- **June conflict to preserve:** the existing datebook places a phone call on June 11, while the Golden calendar matrix marks Phone 1 on June 12. The June 12 outing is conditional on accepting the call. Both dates remain marked as a source conflict; do not silently shift the call.
+- **Known limits:** the Neoseeker June page returned HTTP 403 to direct page retrieval; its indexed search result is available, but do not claim a direct page audit. The Golden calendar explicitly warns it is guidebook-derived and can contain date discrepancies, and availability depends on accepted jobs/current dungeon completion. Exact job shifts remain unresearched. The June source review is in progress, not complete.
+- **Current save/progress:** do not add any personal progress to defaults. Accepted quest deadlines must continue to depend on the user's saved Accepted/Collected quest state.
+- **Compatibility and spoilers:** preserve localStorage key `inaba-log-v01`, `state.slots[date].Afternoon/Evening`, `state.journal`, stable IDs, JSON backup/restore, explicit encounter confirmation, the independent seven-day future-detail boundary, and reference-data/save separation. No schema changes or migrations without asking.
+- **Workflow:** inspect current branch/main/PR/Actions before every continuation; work in small source-verifiable batches; test and review full diffs; update this file, README, ROADMAP and SOURCES; open a PR to main; routine technical merge/publication is authorized only after review and passing checks; verify GitHub Pages deployment. Never claim visual QA unless performed.
+- **User communication:** plain-language concise updates explaining what changed, why, what to check, and whether it is live. After every GitHub update, provide a fresh copy-ready continuation prompt.
+
+## Mandatory session-start protocol
+Read this file in full, then read ROADMAP.md and SOURCES.md in full, inspect the live GitHub state, and inspect relevant data modules, app code, service worker and tests before editing. Treat older handoff prompts below as historical unless they match this current section.
+
+---
+
 # AI Working README
 
 ## Current verified handoff — v0.8.4 publication (2026-11-29)
