@@ -166,3 +166,14 @@ The research handoff [SOCIAL_LINK_PROGRESSION_RESEARCH.md](SOCIAL_LINK_PROGRESSI
 The open development candidate adds three collapsed references beneath the existing date-first Daily Plan: Social Link priorities/deadlines, social-stat milestones, and protagonist level readiness. The references derive from the player's saved ranks, stats, level and explicit encounter confirmations; they do not seed or overwrite personal progress. Deadline classifications distinguish hard continuation cutoffs, temporary story lockouts with Golden returns, conservative targets and broad final-availability windows. Date-specific future details remain behind the independent seven-day boundary. Level guidance shows only the current explicitly confirmed encounter band and the next broad range, without inferring encounters from date or level.
 
 The existing Social Link answer finder remains the foundation. Basketball and Music route-specific answer data stays isolated, and the existing save format (inaba-log-v01), afternoon/evening plan slots, journal and JSON backup/restore are preserved. Candidate v0.8.4 is not live; PR #33 remains open and unmerged. GitHub Pages remains the only hosting target.
+
+
+## 2026-11-29 — Next-rank answer source verification follow-up
+
+A focused source audit against the GameFAQs TenSquare3 “Social Links - Rank Up Events: Base Values and Responses” section identified two omissions in the existing Jester Rank 2→3 answer record: the prompt ending “Isn't that weird?” had been truncated, and the third zero-point alternative “I was a big...kelp?” was absent. Both have been restored from the source. This is a correction to an existing next-rank record, not an expansion into later ranks.
+
+The answer renderer was also corrected so a stat-locked response is called the highest-point option only when its base CP exceeds the best currently selectable response. Equal-point locked choices are labelled as ties; lower or zero-point locked choices remain ordinary locked options. Base CP remains distinct from the 1.51× matching-Arcana Persona multiplier.
+
+The existing story, quest, disputed-gate and story-locked records remain separate from dialogue optimization. Basketball/Kou and Music/Ayane remain separate club branches. No unsupported answers, new ranks, save fields, migrations, defaults, calendar data or spoiler exceptions were added. Regression tests now cover the complete Jester prompt, all source-listed alternatives and the locked-answer labels.
+
+Primary answer source: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses
