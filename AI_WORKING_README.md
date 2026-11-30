@@ -7,24 +7,52 @@ This handoff supersedes older current snapshots below. Historical notes remain f
 - Repository: smudge3000/p0gger0n1; default branch main; GitHub Pages only. Never use Netlify.
 - Published application release: v0.8.9.
 - v0.8.9 application release commit: 7d83724d13adaf3fdec00e5a7587f46d7995eb21.
-- PRs #38, #39, #40, #41 and #42 merged. GitHub Pages deployment 46457247234 succeeded for v0.8.9; post-merge main smoke run 46457248895 passed 620/620. Previous v0.8.8 deployment 46453752265 succeeded; PR #41 smoke run 46453334693 passed 617/617.
-- Published service-worker cache: inaba-web-v089-persona-smart-search-1.
+- PRs #38, #39, #40, #41 and #42 merged. Latest main GitHub Pages deployment 46457926650 succeeded; latest main smoke run 46457926681 passed 620/620. v0.8.9 remains the published release until the v0.8.10 candidate is reviewed, merged and deployed.
+- Published service-worker cache: `inaba-web-v089-persona-smart-search-1`. Candidate v0.8.10 cache: `inaba-web-v0810-july-study-spoiler-policy-1`.
 - July fusion forecast batch published: 12 of 14 dates source-cross-checked; July 1 indexed/unverified; July 18 source conflict (Power Charge vs Charge); July 24 Pyro Jack / Jack-o'-Lantern reconciled as an English/localized name alias.
 - July daily daytime/nighttime candidate arrays remain general-guide evidence, not Switch-specific in-game confirmation. Route/rank conditions remain conditional.
 - TenSquare3's GameFAQs P4G guide is linked from the Switch game page but its guide heading says XBSX. Treat it as a shared English Golden reference with an explicit platform caveat. The Switch review supports broad Golden content parity but is not a fact-specific in-game test.
-- Main v0.8.8 aggregate across 2,496 date/category rows: 2,003 not researched; 238 indexed/unverified; 79 verified no entry; 32 conditional; 57 source conflicts; 36 save-dependent; 51 cross-checked.
+- Published v0.8.8 aggregate across 2,496 date/category rows: 2,003 not researched; 238 indexed/unverified; 79 verified no entry; 32 conditional; 57 source conflicts; 36 save-dependent; 51 cross-checked. The v0.8.10 candidate's proposed aggregate is 2,003 not researched; 233 indexed/unverified; 79 verified no entry; 31 conditional; 57 source conflicts; 36 save-dependent; 57 cross-checked.
 - PR #41 is merged and published. July classroom/cooking research adds source provenance and coverage for 17 answer records across 12 dates, plus 19 source-scoped no-entry dates. The next task is to resume the other 11 July calendar categories in small source-verifiable batches.
-- No save/schema/localStorage/JSON backup changes, no personal progress or accepted-job defaults, no encounter-confirmation or seven-day future-detail boundary changes. No visual QA has been performed; do not claim otherwise.
+- No save/schema/localStorage/JSON backup changes, no personal progress or accepted-job defaults. The v0.8.10 candidate revises display-only encounter gating for generic reference information; acquisition, route, provenance and story-specific details remain encounter-gated. The seven-day future-detail boundary is preserved. No visual QA has been performed; do not claim otherwise.
 - The user cannot independently inspect future dates beyond their current in-game progress. The assistant owns future-date source, code/data-path and automated-test QA; never ask the user to visually confirm inaccessible dates.
+
+
+## Current working branch — v0.8.10 candidate (not published)
+
+- Branch: `research/july-study-visibility-2026-11-30`; base: latest `main` commit `1e72f65207e8ae3fce383ae4192aad4ef1d2bc18`.
+- Scope: July 11–17 study-opportunity source audit and datebook records; revised display rules for generic Persona/enemy reference details and Daily Plan interactions; smoke-test updates; service-worker cache bump; README, ROADMAP, SOURCES, AI_WORKING_README and PERSONA_RESEARCH_SPEC updates.
+- July study states: July 11–15 and July 17 source-cross-checked; July 16 indexed/unverified. No other July date is marked verified-no-entry for this category. July 17 still depends on accepting the July 15 phone invitation; keep it conditional in the invitation/missable records.
+- Platform caveat: no source in this batch is a direct North American Switch observation. Neoseeker/Ludo are general English Golden guides; TenSquare3 identifies its guide as XBSX; the Steam walkthrough is a PC/community guide. Do not claim Switch in-game verification.
+- Proposed coverage aggregate: 2,003 not researched; 233 indexed/unverified; 79 verified no entry; 31 conditional; 57 source conflicts; 36 save-dependent; 57 cross-checked (2,496 total).
+- Display policy: generic Persona stats/affinities/natural skills/inheritance/fusion ingredients and generic enemy names/levels/HP/weaknesses do not require encounter confirmation. Daily Plan people/interactions/conditions/missables are visible for the tracked date and the next seven days. Acquisition, route, provenance, major story details, later-area progression and boss/story content remain protected. Seen remains a progress marker, not a display gate.
+- No save keys/schema, localStorage, JSON backup/restore, personal progress defaults or accepted-job defaults change. Preserve all existing safeguards.
+- Future-date QA completed so far: inspected July data records, the coverage-audit override and source labels, `index.html` datebook builders including `dailyPlanDatebookContent()`, the Persona and enemy reference renderers, `sw.js`, and smoke-test assertions. Automated CI has not yet run on this branch. Visual QA has not been performed.
+- Next: finish documentation reconciliation, inspect every changed code path and regression assertion, run the full GitHub Actions smoke workflow, fix failures, then open a PR. Do not publish until review, merge and a successful GitHub Pages deployment. Do not modify PRs #31 or #32.
+
+## Current user-facing communication requirements
+
+- Start every update with a plain-English TL;DR.
+- Explain what changed, why, source support, remaining uncertainty, what the user should check on the live site, and whether it is published.
+- Do not ask the user to inspect inaccessible future dates. The assistant owns future-date source, data-path and automated QA.
+- End every GitHub update chat with a fresh copy-ready continuation prompt.
+
+## Current spoiler display policy (supersedes older broad encounter-gating instructions below)
+
+- Persona Index: names remain searchable across all 205 records. For the 90 full profiles, show generic base stats, affinities, natural skills, inheritance information and fusion ingredients without encounter confirmation. Keep the 115 summary-only records summary-only. Acquisition methods, story/route prerequisites, Shuffle Time locations, source disagreements and field-level provenance remain encounter-gated.
+- Fusion finder: show generic ingredient names, levels and Arcana without encounter confirmation. Owned/favorite status remains based only on the user's local roster.
+- Enemy reference: show generic enemy names, levels, HP and weaknesses in currently available indexed dungeons without a Seen flag. Seen is a personal progress tracker. Later-area progression gates and boss/story-specific information remain protected.
+- Daily Plan: show names and details of people/things the player can interact with on the tracked in-game day and within the next seven in-game days, including conditional and missable reminders. No encounter confirmation is required for this datebook information. Beyond seven days, retain the existing future-detail boundary.
+- Do not confuse generic gameplay information with major story revelations. Keep story/route details protected. This policy changes display behavior only; it does not change research confidence or confirm that a conditional activity will occur.
 
 ## Completed task — Persona Index autocomplete and fuzzy search (v0.8.9 published)
 
 - PR #42: https://github.com/smudge3000/p0gger0n1/pull/42 (squash-merged to main at `7d83724d13adaf3fdec00e5a7587f46d7995eb21`).
 - Proposed app version: v0.8.9; service-worker cache: `inaba-web-v089-persona-smart-search-1`.
 - The Persona Index search now provides a native datalist of the 205 canonical names, relevance-ranked exact/prefix/word-prefix/substring/subsequence matching and conservative edit-distance tolerance for small typos. Example: `iz` and `izanagii` should find Izanagi.
-- Searchable details remain spoiler-gated: unconfirmed Persona searches use names, Arcana and approved aliases only; skills, affinities, acquisition and locations are searchable only after encounter confirmation. The suggestion list is names-only and does not confirm encounters.
+- In the v0.8.10 candidate, generic Persona stats, affinities, natural skills, inheritance and fusion ingredients are visible for all 90 full profiles without encounter confirmation. Acquisition routes, story prerequisites, Shuffle Time locations, source conflicts and provenance remain encounter-gated. The other 115 ingredient records remain summary-only. Name suggestions do not confirm encounters.
 - Tests added for the 205-name suggestion list, the `iz` prefix and typo-tolerant Izanagi match. PR smoke passed 620/620 and post-merge main smoke run 46457248895 passed 620/620. GitHub Pages deployment 46457247234 succeeded.
-- No Persona data records, save keys/schema, localStorage, JSON backup/restore, player defaults, encounter-confirmation behavior or seven-day future-detail boundary are changed.
+- No Persona data records, save keys/schema, localStorage, JSON backup/restore or player defaults are changed by the v0.8.9 search release. The separate v0.8.10 candidate intentionally adjusts generic-reference display gates while retaining story/route safeguards and the seven-day future-detail boundary.
 - The user's requested future generalization is a reusable search pattern for other app indexes. This release intentionally covers only the Persona Index; broader rollout remains a future task.
 
 ## July classroom and cooking answer batch — merged to main
