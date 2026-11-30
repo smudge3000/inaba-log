@@ -1,34 +1,33 @@
-# CURRENT HANDOFF — v0.8.11 published; PR #46 v0.8.12 candidate (2026-11-30)
+# CURRENT HANDOFF — v0.8.12 published; next category: July phone invitations (2026-11-30)
 
 This handoff supersedes older current snapshots below. Historical notes remain for provenance; never follow their obsolete branch, version, merge or next-task instructions.
 
 ## Current repository and publication checkpoint
 
 - Repository: smudge3000/p0gger0n1; default branch main; GitHub Pages only. Never use Netlify.
-- Published application release: v0.8.11.
-- v0.8.11 merge commit: `728ecd36091e861f1f380ba43a61c126024a9cc5` (PR #45, squash merge).
-- GitHub Pages deployment [46496828954](https://github.com/smudge3000/p0gger0n1/actions/runs/46496828954) succeeded; post-merge main smoke run [46496830481](https://github.com/smudge3000/p0gger0n1/actions/runs/46496830481) passed 638/638.
-- Published service-worker cache: `inaba-web-v0811-july-evening-hangouts-1`.
+- Published application release: v0.8.12.
+- v0.8.12 merge commit: `729011b87399a6b012c9eedf18ea9e2fe0681eb4` (PR #46, squash merge).
+- GitHub Pages deployment [46498908282](https://github.com/smudge3000/p0gger0n1/actions/runs/46498908282) succeeded; post-merge main smoke run [46498910657](https://github.com/smudge3000/p0gger0n1/actions/runs/46498910657) passed 646/646.
+- Published service-worker cache: `inaba-web-v0812-july-day-off-invites-1`.
 - PRs #31 and #32 remain open and untouched.
 - Latest user progress update: playthrough is in July 2011, but the exact in-game day was not specified. Do not infer which July dates have been reached or ask the user to inspect inaccessible future dates.
-- Published 2,496-row calendar aggregate: 2,003 not researched; 232 indexed/unverified; 79 verified no entry; 24 conditional; 58 source conflicts; 36 save-dependent; 64 source-cross-checked.
-- v0.8.11 publishes the eight-date July evening-hangout route audit. The other 23 July dates remain not researched for that category. The route list is not exhaustive.
-- The active calendar priority is to continue July category research in small, source-verifiable batches. Keep phone triggers, accepted day-off events, study opportunities, ordinary Social Link candidates, optional outings and evening hangouts in separate categories.
+- Published 2,496-row calendar aggregate: 2,003 not researched; 231 indexed/unverified; 79 verified no entry; 24 conditional; 59 source conflicts; 36 save-dependent; 64 source-cross-checked.
+- v0.8.11 publishes the eight-date July evening-hangout route audit. v0.8.12 publishes the July 3 and July 17 special day-off invitation audit: July 3 remains a source conflict because TenSquare3 labels July 2 as Sunday; July 17 remains conditional on accepting the July 15 invitation and has unresolved club-specific rank conditions. The other 29 July dates remain not researched for special day-off invitations.
+- The active calendar priority is to continue July category research in small, source-verifiable batches. The next category is **phone invitations**, auditing the existing July 2 and July 15 trigger records separately from the July 3 and July 17 accepted activities. Preserve the ambiguous Golden calendar July 3 Phone1 marker and all route/rank conditions; do not treat phone triggers as event dates.
 - No save/schema/localStorage/JSON backup changes, no personal progress or accepted-job defaults. The seven-day future-detail boundary remains in force. No visual QA has been performed; do not claim otherwise.
 - The user cannot independently inspect future dates beyond their current in-game progress. The assistant owns future-date source, code/data-path and automated-test QA; never ask the user to visually confirm inaccessible future dates.
 
-## Current working branch — v0.8.12 candidate (not published)
+## Next research task — July phone invitations (not yet started)
 
-- Branch: `research/july-day-off-invites-2026-11-30`; base: published `main` commit `728ecd36091e861f1f380ba43a61c126024a9cc5` (v0.8.11).
-- Scope: audit the two existing July special day-off invitation records on July 3 and July 17; add per-date coverage records/source labels; preserve July 3's TenSquare3 date/weekday discrepancy and July 17's acceptance/club-rank conditions; add regression tests; bump app/cache to v0.8.12; update README, ROADMAP, SOURCES and this handoff.
-- July 3: Neoseeker and the Golden calendar place the Ayane/Yumi and Daisuke event on Sunday, July 3. TenSquare3's XBSX Day Off Invites table labels Ayane and Daisuke as “07/02 Sunday,” although July 2, 2011 was Saturday. Keep July 3 as the event date supported by Neoseeker and the Golden calendar, but retain the source conflict. The July 2 phone trigger remains a separate record.
-- July 17: Neoseeker and TenSquare3 list the Kou/Daisuke, Chie and Yukiko group event; the Golden calendar marks Strength, Priestess and Chariot invite bonuses. It is the same event already indexed under studyActivities, not a second appointment. Accepting the July 15 invitation is required. Published rank conditions differ by club route; do not add a universal gate.
-- Platform limits: TenSquare3 identifies its GameFAQs guide as XBSX; the Golden calendar is Japanese guidebook-derived and warns of discrepancies; Neoseeker is a general Golden walkthrough. No direct North American Switch observation is claimed.
-- The other 29 July dates remain not researched for special day-off invitations. No absence is inferred.
-- Candidate aggregate: 2,003 not researched; 231 indexed/unverified; 79 verified no entry; 24 conditional; 59 source conflicts; 36 save-dependent; 64 source-cross-checked (2,496 total).
-- No save keys/schema, localStorage, JSON backup/restore, personal progress defaults or accepted-job defaults change. Preserve the current spoiler boundary and all existing source disagreements.
-- QA status: source review and code/data-path review are complete for the nine changed files. The application/data/test checkpoint `f0d0bb69b66253eab2110148d9eccf48f756a935` passed 643/643 in Actions run [46498060428](https://github.com/smudge3000/p0gger0n1/actions/runs/46498060428). A documentation-only synchronization follows that checkpoint and must pass its own exact-current-head Actions run before merge. PR #46 is open; v0.8.12 is not published. Visual QA has not been performed.
-- Next: verify the exact current PR head and its Actions result, review any failures without relaxing coverage, then recheck the full diff and follow the established merge and GitHub Pages verification safeguards only after checks pass. After merge, independently verify main SHA, Pages deployment, published version/cache and main smoke test. Do not ask the user to inspect inaccessible July dates.
+- Read README.md, ROADMAP.md and SOURCES.md in full, then inspect the current July phoneInvitations, invitationTriggers and dayOffInvites records and their coverage states.
+- July 2: the existing Sun-Arcana phone invitation is received on July 2 and unlocks the July 3 day-off interaction. Keep the phone trigger on July 2 and the accepted event on July 3. The Golden calendar's July 3 Phone1 marker appears under a different Arcana column than the day-by-day walkthrough evidence; preserve the conflict rather than moving the trigger.
+- July 15: the existing Strength-Arcana room-entry/phone invitation is received on July 15 and unlocks the conditional July 17 group study/day-off event. Keep the phone trigger on July 15 and the accepted event on July 17. Published guides disagree about the Strength-rank threshold across club variants; do not invent a universal gate.
+- The June 11 → June 12 Priestess call is outside this July batch. Do not expand the date range or fill empty July dates without source evidence.
+- Keep phoneInvitations, invitationTriggers, dayOffInvites and studyActivities distinct even where they refer to the same sequence.
+- Platform limits remain: Neoseeker is a Golden walkthrough with indexed excerpt support and direct page retrieval 403; TenSquare3 identifies its guide as XBSX; the Golden calendar is Japanese guidebook-derived and warns of discrepancies; Vita/PS4/PC evidence may supplement only where relevant Golden equivalence is established. No direct North American Switch observation is claimed.
+- No research branch or PR exists yet for this phone-invitation batch. Create a focused branch from current main only after reviewing the complete source register and current category data. Do not bump the app version or change code/data until the source batch is ready.
+- Preserve all save/schema/localStorage/JSON backup safeguards, accepted-quest deadline personalization, no personal progress defaults, encounter confirmation and the seven-day future-detail boundary.
+- Continue to report source verification, code/data-path verification, automated tests and visual QA separately. After any GitHub update, provide a fresh copy-ready continuation prompt.
 
 ## Current user-facing communication requirements
 

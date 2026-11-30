@@ -44,7 +44,7 @@ No source in this batch is a direct North American Nintendo Switch observation. 
 
 The July 11–17 study entries are guide-supported candidates, not guaranteed daily availability. July 17 is a conditional entry because it requires accepting the July 15 phone invitation; its event and reward are nevertheless corroborated by multiple sources. July 16 remains a source conflict: Neoseeker includes Rise, while the XBSX and Vita references do not list a matching July 16 Rise study. Neither platform-limited source establishes North American Switch availability. Do not mark the other July dates verified-no-entry without category-complete source review.
 
-**Published v0.8.11 calendar coverage aggregate (192 dates × 13 categories = 2,496 records):** 2,003 not researched; 232 indexed/unverified; 79 verified no entry; 24 conditional; 58 source conflicts; 36 save-dependent; 64 source-cross-checked. These are distinct audit states, not interchangeable quality scores.
+**Published v0.8.12 calendar coverage aggregate (192 dates × 13 categories = 2,496 records):** 2,003 not researched; 231 indexed/unverified; 79 verified no entry; 24 conditional; 59 source conflicts; 36 save-dependent; 64 source-cross-checked. These are distinct audit states, not interchangeable quality scores.
 
 ## July 2011 optional evening hangouts (v0.8.11 published)
 
@@ -76,8 +76,8 @@ This batch audits the eight existing evening-hangout route examples already inde
 - [Steam Community — HayateButler, Complete Social Link Schedule](https://steamcommunity.com/sharedfiles/filedetails/?id=2156615735) (accessed 2026-11-30; Steam/PC community guide): additional per-Social-Link evening-hangout date schedules and general rules (classmates-only, no rank-up, unavailable after spending time with the classmate during the day). Steam currently marks the page removed from the community and says its content is visible only to the owner. It is supplementary and may not be independently accessible to readers; do not rely on it as the sole evidence.
 - [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) (accessed 2026-11-30; Japanese complete-guidebook-derived calendar): its July availability matrix marks the relevant Arcana as Night on the eight route dates, and its legend maps evening availability to the Shopping District for Evening Hangouts. The page explicitly warns that date data may contain discrepancies; use it as supplementary evidence, not direct North American Switch confirmation.
 
-**v0.8.11 candidate calendar coverage aggregate (192 dates × 13 categories = 2,496 records):** 2,003 not researched; 232 indexed/unverified; 79 verified no entry; 24 conditional; 58 source conflicts; 36 save-dependent; 64 source-cross-checked. The eight new cross-checks change only the confidence classification for those eight existing July evening-hangout rows. No arrays are filled for the other dates and no source-conflict category is overwritten.
-## July 2011 special day-off invitations (v0.8.12 candidate)
+**Published v0.8.11 calendar coverage aggregate (192 dates × 13 categories = 2,496 records):** 2,003 not researched; 232 indexed/unverified; 79 verified no entry; 24 conditional; 58 source conflicts; 36 save-dependent; 64 source-cross-checked. The eight new cross-checks change only the confidence classification for those eight existing July evening-hangout rows. No arrays are filled for the other dates and no source-conflict category is overwritten.
+## July 2011 special day-off invitations (v0.8.12 published)
 
 This batch audits the two existing July `dayOffInvites` records only. It does not create new events, fill empty dates, or combine phone triggers, study opportunities, ordinary Social Link meetings, evening hangouts or other optional outings.
 
@@ -94,7 +94,7 @@ This batch audits the two existing July `dayOffInvites` records only. It does no
 - **Rank conditions:** the published guides disagree about the Strength-rank window across the two club variants. Preserve route-specific uncertainty; do not add a universal rank threshold or infer that the event is guaranteed.
 - **Platform limits:** TenSquare3's GameFAQs guide identifies itself as XBSX; the Golden calendar is Japanese complete-guidebook-derived and warns of possible date discrepancies; Neoseeker is a general Persona 4 Golden walkthrough. These are supplementary Golden references, not direct North American Nintendo Switch observations.
 - **Coverage:** July 3 is source_conflict and July 17 remains conditional. The other 29 July dates remain not_researched for special day-off invitations. No absence is inferred.
-- **Candidate aggregate (192 dates × 13 categories = 2,496 rows):** 2,003 not researched; 231 indexed/unverified; 79 verified no entry; 24 conditional; 59 source conflicts; 36 save-dependent; 64 source-cross-checked. Only the July 3 dayOffInvites row changes from indexed/unverified to source_conflict.
+- **Published aggregate (192 dates × 13 categories = 2,496 rows):** 2,003 not researched; 231 indexed/unverified; 79 verified no entry; 24 conditional; 59 source conflicts; 36 save-dependent; 64 source-cross-checked. Only the July 3 dayOffInvites row changes from indexed/unverified to source_conflict. PR #46 was squash-merged at `729011b87399a6b012c9eedf18ea9e2fe0681eb4`; GitHub Pages deployment 46498908282 succeeded and post-merge main smoke 46498910657 passed 646/646.
 
 ### July day-off invitation source register
 
