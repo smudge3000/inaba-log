@@ -22,8 +22,8 @@ Only after these Persona research priorities are satisfactorily addressed may fi
 
 ### v0.8.10 candidate — July study opportunities and reference visibility
 
-- July 11–15 and July 17 study records are source-cross-checked with platform caveats; July 16 retains its source-conflict classification because guides disagree about one named candidate, while the Vita-only reference is explicitly excluded from Switch-equivalence claims. No absence is inferred for the other July dates.
-- Proposed aggregate for 2,496 date/category rows: 2,003 not researched; 232 indexed/unverified; 79 verified no entry; 31 conditional; 58 source conflicts; 36 save-dependent; 57 cross-checked. These classifications remain distinct.
+- July 11–15 study records are source-cross-checked; July 16 remains a source conflict because Neoseeker lists Rise while the XBSX and Vita tables do not show a July 16 Rise entry; July 17 is a conditional entry with multi-source support because it requires accepting the July 15 invitation. No absence is inferred for the other July dates.
+- Proposed aggregate for 2,496 date/category rows: 2,003 not researched; 232 indexed/unverified; 79 verified no entry; 32 conditional; 58 source conflicts; 36 save-dependent; 56 cross-checked. These classifications remain distinct.
 - Generic Persona combat/fusion reference data and generic enemy combat data are visible without encounter confirmation. Bathhouse enemy names appear only for floors explicitly marked reached. Persona acquisition/story/provenance fields, later-area progression gates and boss/story-specific details remain protected.
 - Daily Plan names, interaction candidates, conditions and activity details are visible for the tracked in-game day and the next seven in-game days. Time-sensitive missable reminders remain visible beyond seven days; other future daily details remain hidden.
 - No save schema, save keys, localStorage, backup/restore or personal defaults change. Source verification, data-path QA and automated tests are pending CI; visual QA has not been performed. Do not call this release published until GitHub Pages deployment succeeds.
