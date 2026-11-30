@@ -16,7 +16,7 @@ const calendarCoverageSourceLabels = {
   zoelWalkthrough: "Zoel/GameFAQs chronological walkthrough",
   socialActivities: "TenSquare3 Social Activities Breakdown",
   tenSquareBooks: "TenSquare3 Books guide",
-  gamefaqsCostumes: "GameFAQs Costume Guide",
+  tenSquareCostumes: "TenSquare3 Costumes guide",
   keyDates: "Key-date reference",
   gamefaqs: "Zoel/GameFAQs chronological walkthrough",
   gamefaqsItems: "GameFAQs Item List",
@@ -57,16 +57,16 @@ const juneShopStockSources = {
   "2011-06-05": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
   "2011-06-06": ["Megami Tensei Wiki Golden calendar"],
   "2011-06-10": ["Megami Tensei Wiki Golden calendar"],
-  "2011-06-11": ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide","GameFAQs Activities guide","GameFAQs Costume Guide","Megami Tensei Wiki Forever Macho item page","Megami Tensei Wiki Golden calendar"],
+  "2011-06-11": ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide","GameFAQs Activities guide","TenSquare3 Costumes guide","Megami Tensei Wiki Forever Macho item page","Megami Tensei Wiki Golden calendar"],
   "2011-06-12": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
-   "2011-06-19": ["GameFAQs Activities guide","GameFAQs Costume Guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
+   "2011-06-19": ["GameFAQs Activities guide","TenSquare3 Costumes guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
   "2011-06-26": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
   "2011-06-28": ["GameFAQs Activities guide","TenSquare3 Books guide","Megami Tensei Wiki Golden calendar"]
 };
 const juneBookDateAudit = {
   "2011-06-01": {
     detail: "English Made Easy (¥3,200) and Easy Origami (¥3,000) are both listed as June 1 bookstore stock by GameFAQs Activities and TenSquare3 Books. The older GameFAQs Activities table also lists Forever Macho on June 1, but the Golden-specific Megami Tensei Wiki item page distinguishes original Persona 4 (June 1) from Persona 4 Golden (June 11); do not add Forever Macho to June 1 Golden stock.",
-    sources: ["GameFAQs Activities guide","Megami Tensei Wiki Forever Macho item page","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide"]
+    sources: ["GameFAQs Activities guide","TenSquare3 Books guide","Megami Tensei Wiki Forever Macho item page"]
   },
   "2011-06-11": {
     detail: "The three listed Golden bookstore books are Forever Macho (¥1,200), 100 Ghost Stories (¥3,400) and Catching Bugs (¥1,800). The Golden-specific Megami Tensei Wiki item page confirms Forever Macho starts June 11 in P4G; its June 1 date applies to original Persona 4. Neoseeker and TenSquare3 Books also list June 11. The Golden date is cross-checked, not in-game observed.",
