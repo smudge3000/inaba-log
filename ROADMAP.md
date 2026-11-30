@@ -717,3 +717,19 @@ The answer renderer was also corrected so a stat-locked response is called the h
 The existing story, quest, disputed-gate and story-locked records remain separate from dialogue optimization. Basketball/Kou and Music/Ayane remain separate club branches. No unsupported answers, new ranks, save fields, migrations, defaults, calendar data or spoiler exceptions were added. Regression tests now cover the complete Jester prompt, all source-listed alternatives and the locked-answer labels.
 
 Primary answer source: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses
+
+
+## 2026-11-29 — Social Link rank-up dialogue expansion (PR #33)
+
+- [x] Verify the current development branch and open/unmerged PR #33 before editing.
+- [x] Expand the source-backed answer dataset by eight subsequent rank-up dialogue records: Magician 4→5, Priestess 4→5, Hierophant 4→5, Justice 3→4, Strength 4→5 (Basketball/Kou), Temperance 3→4, Sun 4→5 (Music/Ayane), and Jester 3→4.
+- [x] Preserve all listed CP-bearing prompts, alternatives, base CP values, and choice-specific stat requirements.
+- [x] Record source provenance and explicit single-source confidence; do not imply independent CP verification.
+- [x] Keep the 1.51× matching-Arcana Persona modifier separate from base CP.
+- [x] Distinguish tied selectable-best answers from a singular best answer and from higher stat-locked answers.
+- [x] Keep the Basketball and Music branches isolated.
+- [x] Exclude non-point scene choices and defer the relationship-sensitive Chariot 3→4 event for separate classification.
+- [ ] Run the complete smoke suite and inspect the complete PR diff after documentation synchronization.
+- [ ] Keep PR #33 open/unmerged; no deployment or merge.
+
+Next priority: continue filling remaining source-verifiable CP-bearing rank-up dialogue records. Do not expand into romance/friendship outcomes, optional hangouts, day-off invitations, story decisions, automatic progression, quests or non-point choices until those categories have their own schemas and source audits. Do not start December–January calendar, fishing or bug-catching research.
