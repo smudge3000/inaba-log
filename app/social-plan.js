@@ -31,7 +31,10 @@ function socialPlanStatGuide(){
   }).join('');
   return '<section class="social-plan-stat"><div class="row"><b>'+esc(stat)+'</b><span class="pill">Rank '+rank+' / 5</span></div>'+ (items||'<p class="small">No additional milestone is currently visible. Later or encounter-specific targets remain behind the date and encounter safeguards.</p>')+'</section>';
  }).join('');
- return '<div class="social-plan-stats">'+cards+'</div><p class="small">Progress uses your saved stat ranks. These are target ranks, not guaranteed daily gains; activities award different amounts and rank-ups depend on accumulated points.</p>';
+ return '<div class="social-plan-stats">'+cards+'</div><p class="small">Progress uses your saved stat ranks. These are target ranks, not guaranteed daily gains; activities award different amounts and rank-ups depend on accumulated points.</p><p class="small">Sources: '+socialPlanSourceLinks(['stats','jobs'])+'</p>';
+}
+function socialPlanSourceLinks(ids){
+ return (ids||[]).map(id=>socialPlanSources[id]).filter(Boolean).map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.label)+'</a>').join(' · ');
 }
 function socialPlanDeadlineDescription(r){
  const date=r.date||r.lockoutAfter;
@@ -65,7 +68,8 @@ function socialPlanDeadlineGuide(){
   const kind=({'hard-cutoff':'Hard continuation cutoff','temporary-story-lockout':'Temporary story lockout','conservative-target':'Conservative recommended target','general-availability-window':'General final availability window'})[r.kind]||'Reference';
   const hidden=!!r.arcana&&!confirmed;
   const body=hidden?'Character-specific deadline and reward details remain hidden until encounter confirmation.':socialPlanDeadlineDescription(r);
-  return '<article class="daily-plan-entry"><div class="row"><b>'+esc(hidden?'Social Link priority':title)+'</b><span class="pill">'+esc(kind)+'</span></div><p>'+esc(body)+'</p><p class="small">Confidence: '+esc(r.confidence||'not rated')+' · Source-backed guidance; check your in-game schedule and prerequisites.</p></article>';
+  const allDates=[r.date,r.lockoutAfter,r.returns].filter(Boolean),datesSafe=!allDates.some(d=>spoilerFar(d)),sources=(!hidden&&datesSafe)?socialPlanSourceLinks(r.sourceIds):'';
+  return '<article class="daily-plan-entry"><div class="row"><b>'+esc(hidden?'Social Link priority':title)+'</b><span class="pill">'+esc(kind)+'</span></div><p>'+esc(body)+'</p><p class="small">Confidence: '+esc(r.confidence||'not rated')+' · Source-backed guidance; check your in-game schedule and prerequisites.</p>'+(sources?'<p class="small">Sources: '+sources+'</p>':'')+'</article>';
  }).join('');
  return '<div>'+rows+'</div><p class="small">Party-member links can unlock follow-up attacks, recovery and survival assists, Persona evolution and ultimate Persona fusion rewards. Their practical value is separate from whether a particular date is available.</p>';
 }
@@ -86,9 +90,9 @@ function socialPlanLevelGuide(){
  else if(level<current.min)status='<p class="small">Below the broad suggested range. Consider equipment, skills and party condition before deciding whether more experience would help.</p>';
  else status='<p class="weak">Within the broad suggested range. Preparation still matters more than matching a number exactly.</p>';
  let html='<div class="row"><b>Current confirmed encounter · '+reached+'</b><span class="pill">'+esc(socialPlanLevelRange(current))+'</span></div><p class="small">Your saved level: '+level+'. These ranges are advisory, not mandatory gates.</p>'+status;
- if(next)html+='<div class="row"><b>Next broad progression window</b><span class="pill">'+esc(socialPlanLevelRange(next))+'</span></div>'+check('spoilerEncounter'+(reached+1)+'Reached','I have reached the next major encounter');
+ if(next)html+='<div class="row"><b>Next broad progression window</b><span class="pill">'+esc(socialPlanLevelRange(next))+'</span></div>'+(next.alternateBossLevel?'<p class="small">One guide lists the encounter level around Lv '+next.alternateBossLevel+'.</p>':'')+check('spoilerEncounter'+(reached+1)+'Reached','I have reached the next major encounter');
  else html+='<p class="small">All indexed progression bands have an explicit encounter confirmation.</p>';
- html+='<p class="small">Only the current confirmed band and the next broad range are shown. No boss, dungeon, mechanic or later encounter name is inferred from your date or level.</p>';
+ html+='<p class="small">Only the current confirmed band and the next broad range are shown. No boss, dungeon, mechanic or later encounter name is inferred from your date or level.</p><p class="small">Source: '+socialPlanSourceLinks(['level'])+'</p>';
  return html;
 }
 function socialPlanProgressionPanels(){
