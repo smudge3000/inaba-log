@@ -107,7 +107,7 @@ function deadlineRows(all=false){
   .filter(x=>!(state.rescued&&x[0]==='2011-06-04'))
   .map(x=>{
    const far=spoilerFar(x[0]),hidden=far;
-   return [far?'Beyond next 7 days':dailyPlanReferenceText(x[1],x[0]),hidden?'Future opportunity hidden':dailyPlanReferenceText(x[2],x[0]),hidden?'Details hidden until within seven days.':dailyPlanReferenceText(x[3],x[0]),far?'Later':days(state.date,x[0])+'d'];
+   return [far?'Beyond next 7 days':esc(dateLabel(x[0])),far?'Future reminder':dailyPlanReferenceText(x[1],x[0]),hidden?'Future opportunity hidden':dailyPlanReferenceText(x[2],x[0]),hidden?'Details hidden until within seven days.':dailyPlanReferenceText(x[3],x[0]),far?'Later':days(state.date,x[0])+'d'];
   });
 }
 
@@ -676,7 +676,7 @@ function personaIndexPage(){
  const affNames=['Physical','Fire','Ice','Electric','Wind','Light','Dark'];
  const affLabel=v=>({weak:'Weak',resist:'Resist',null:'Null',repel:'Repel',drain:'Drain'}[v]||'Normal');
  let detail='<div class="notice">All 205 Persona names are searchable. Generic combat and fusion reference details are visible for the 90 researched profiles; acquisition routes, story prerequisites and provenance remain encounter-gated. The other 115 records are summary-only.</div>';
- if(selected&&!selected.fullProfile)detail='<div class="notice"><b>'+esc(selected.name)+'</b> is present in the 205-entry fusion ingredient index as a summary-only record. Its full profile is outside the current level 1–40 research scope and has not been completed. Ingredient name visibility does not reveal acquisition or story details.</div>';
+ if(selected&&!selected.fullProfile)detail='<div class="notice"><b><span data-visible-identity-name="true">'+esc(selected.name)+'</span></b> is present in the 205-entry fusion ingredient index as a summary-only record. Its full profile is outside the current level 1–40 research scope and has not been completed. Ingredient name visibility does not reveal acquisition or story details.</div>';
  if(selectedHasProfile){
   const affinities=selected.affinities||selected.aff||{};
   const skillCards=(selected.skillProgression||[]).map(x=>{
@@ -725,8 +725,7 @@ function personaIndexPage(){
  const rows=filtered.map(p=>{
   const name='<button class="searchhit" data-act="personaIndexSelect" data-id="'+esc(p.id)+'"><b><span data-visible-identity-name="true">'+esc(p.canonicalName||p.name)+'</span></b></button>';
   if(!p.fullProfile)return [name,'Lv '+p.level,esc(p.arcana),'<span class="small">Ingredient summary only</span>','—'];
-  if(!p.fullProfile)return [name,'Lv '+p.level,esc(p.arcana),'<span class="small">Ingredient summary only</span>','—'];
-  return [name,'Lv '+p.level,esc(p.arcana),esc(safeIdentityText(p.shuffleTimeDungeons?.length?(p.shuffleTimeStatus==='source_disagreement'?'Disputed candidate pools: ':'Source-listed pools: ')+p.shuffleTimeDungeons.join('; '):(p.shuffleTimeNote||'No pool listed'))),(p.skillProgression||[]).length+' natural skills'];
+  return [name,'Lv '+p.level,esc(p.arcana),'<span class="small">Full generic profile</span>',(p.skillProgression||[]).length+' natural skills'];
  });
  const rowContent=rows.length?tbl(['Persona','Base level','Arcana','Profile / acquisition status','Natural skills'],rows):'<div class="notice">No Persona names match these filters.</div>';
  return card('Persona reference index',
