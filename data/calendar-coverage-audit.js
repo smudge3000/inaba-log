@@ -183,6 +183,7 @@ function calendarCoverageJobShiftRecord(date, record, month) {
   const daySlot = record?.freeTime?.day || "Unverified";
   const nightSlot = record?.freeTime?.night || "Unverified";
   const dayBlockedNote = daySlot === "Available" ? "" : " The afternoon slot is " + daySlot + ", so this is not a workable shift today.";
+  const daycareMorningRainNote = ["2011-05-23","2011-05-27","2011-05-28"].includes(date) && /(rain|thunder)/i.test(String(weather[0] || "")) ? " Morning Rain is followed by a Cloudy/Clear afternoon; the reviewed job source says no-rain but does not clarify whether earlier rain blocks the later shift, so keep this conditional and check the in-game prompt." : "";
   const nightBlockedNote = nightSlot === "Available" ? "" : " The evening slot is " + nightSlot + ", so this is not a workable shift today.";
   const newNightJobsPosted = month === "06" || date >= "2011-05-25";
   const candidates = [
@@ -191,7 +192,7 @@ function calendarCoverageJobShiftRecord(date, record, month) {
   candidates.push(["Translator","Work table at Dojima Residence","Potential daily at-home shift; requires Knowledge Rank 2; raises Expression."]);
   candidates.push(["Origami Crane Folder","Work table at Dojima Residence","Potential daily at-home work-table activity; requires Diligence Rank 2; raises Understanding; volunteer work with no salary. This is not one of the new May 25 night jobs."]);
   if (["Monday","Friday","Saturday"].includes(weekday) && !rainyAfternoon) {
-    candidates.push(["Daycare Assistant","Bus stop → Day Care (afternoon)","Potential Monday/Friday/Saturday afternoon shift in good weather." + dayBlockedNote + " Requires an accepted job; Eri's Temperance link starts on the second shift."]);
+    candidates.push(["Daycare Assistant","Bus stop → Day Care (afternoon)","Potential Monday/Friday/Saturday afternoon shift in good weather." + dayBlockedNote + daycareMorningRainNote + " Requires an accepted job; Eri's Temperance link starts on the second shift."]);
   }
   if (newNightJobsPosted) {
     candidates.push(["Pub Dishwasher","Shiroku Pub, Central Shopping District (night)","Potential shift on any night from May 25." + nightBlockedNote + " Source conflict on the Understanding gate: Megami Tensei Wiki and GameFAQs Activities list Rank 2; Neoseeker's indexed excerpt says Reliable / Rank 3; RPG Site does not state a gate. Pay also differs by guide. Confirm eligibility and pay in-game."]);
