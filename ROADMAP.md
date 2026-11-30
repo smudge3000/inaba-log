@@ -1,3 +1,7 @@
+# Inaba Log — development roadmap
+
+Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
+
 ## Current priorities and next research sequence (2026-11-30; v0.8.15 published)
 
 This is the authoritative forward-looking priority order. Older roadmap entries below are historical records and must not override this status. The user's latest stated playthrough context is July 2011, exact in-game day unspecified; do not infer progress or ask the user to inspect future dates.
