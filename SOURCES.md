@@ -2,6 +2,58 @@
 
 Inaba Log is an unofficial fan-made Persona 4 Golden companion. Data entries are factual game mechanics, short answer labels, and independently summarized activity descriptions; no guide prose or artwork is imported. External sites may reveal future story events.
 
+## May 23–31 candidate and night-job cross-check — 2026-11-30
+
+This is a first source-reconciliation checkpoint, not a declaration that the May calendar is complete. The May 23–31 walkthrough candidate lists must remain separate because Neoseeker and Zoel often disagree. Neoseeker's direct monthly page currently returns HTTP 403; the details below use indexed search excerpts. Zoel's GameFAQs guide is explicitly a PlayStation Vita guide (version 0.83, updated 2013-01-14), so it is supplementary evidence, not direct North American Switch confirmation. The Megami Tensei Wiki Golden calendar is based on a Japanese P4G guidebook and itself warns that dates and availability may differ.
+
+### Daily candidate comparison (do not merge into one guaranteed roster)
+
+| Date | Neoseeker indexed excerpt | Zoel / GameFAQs Vita guide | Reconciliation note |
+|---|---|---|---|
+| May 23 | Day: Yosuke, Chie, Yukiko, Ayane/Yumi, Eri. Night: Nanako, Kou/Daisuke. | Day: Yosuke, Chie, Yukiko, Sun club, Eri, Margaret, Fox. Night: Nanako. | The current datebook's Daisuke night candidate comes from the alternate list; Margaret/Fox are also source-listed only by Zoel here. Keep both lists visible as separate source claims. Quest 18 is newly available in both walkthrough references. |
+| May 24 | Day: Chie, Yukiko, Kou/Daisuke, Ayane/Yumi. Night: Dojima. | Day: Chie, Yukiko, Strength club, Sun club, Margaret, Fox. Night: Dojima. | The Golden calendar availability matrix separately marks a Sun-Arcana night opportunity; do not treat that as a named guaranteed club-member appearance. |
+| May 25 | Day: Yukiko, Adachi, Marie. Night: Adachi, Chie, Sayoko, Nanako. | Day: Yukiko, Strength club, Ai, Sun club, Margaret, Fox. Night: Nanako, Adachi, Sayoko; Tower job can be applied for. | Material day/night candidate disagreement. Zoel lists Hospital Janitor and Tutor but omits Pub Dishwasher. Neoseeker lists all three night jobs. Preserve source-specific candidates and the Pub Dishwasher source disagreement already documented above. |
+| May 26 | Day: Yosuke, Chie, Yukiko, Ai, Kou/Daisuke, Ayane/Yumi. Night: Dojima, Shu, Sayoko. | Day: Yosuke, Chie, Yukiko, Strength club, Sun club, Ai, Margaret, Fox. Night: Dojima, Sayoko, Shu. | Both lists support the main job-linked night opportunities, but their daytime candidate pools differ. Neoseeker says to speak to Dojima if the player has accepted a night-only job to gain permission to leave home at night while he is present. |
+| May 27 | Day: Ai, Eri, Adachi. Night: Nanako, Ayane/Yumi, Adachi, Yukiko, Yosuke, Sayoko. | Day: Ai, Eri, Margaret, Fox. Night: Nanako, Sayoko. | The datebook currently includes some alternate-source candidates (including Adachi and Shu) but not the full Neoseeker night list. Do not silently fill or erase candidates; retain the guide attribution. |
+| May 28 | Day: Yosuke, Chie, Marie, Kou/Daisuke, Eri. Night: Dojima, Shu. | Day: Yosuke, Chie, Yukiko, Eri, Margaret, Fox. Night: Dojima, Shu. | Daytime pools disagree. Zoel separately records a random Daisuke phone call asking about the next day's event; it may not occur above Strength rank 4. |
+| May 29 | Day: Yosuke, Marie. Night: Dojima, Yukiko, Chie. | Day: Yosuke, Strength club (following May 28 phone call), Margaret, Fox. Night: Dojima. | Keep the Strength phone trigger on May 28 distinct from the May 29 accepted day-off event. The Witch Detective book depends on the event/dialogue; the special Chariot/Strength invite in the Golden calendar is a separate conditional event requiring Kanji rescued. |
+| May 30 | Day: Yosuke, Chie, Yukiko, Eri, Adachi. Night: Nanako, Adachi, Kou/Daisuke. | Day: Yosuke, Chie, Yukiko, Sun club, Eri, Margaret, Fox. Night: Nanako. | The Jester time window and evening candidate pool differ. The fridge leftovers are a separate evening-consuming home activity, not a Social Link candidate. |
+| May 31 | Day: Chie, Yukiko, Kou/Daisuke, Ayane/Yumi. Night: Dojima, Shu, Ai, Yosuke. | Day: Chie, Yukiko, Strength club, Sun club, Margaret, Fox. Night: Dojima, Shu. | Neoseeker adds Ai and Yosuke at night; Zoel does not. Preserve the existing Ai optional-hangout record as its own event type, not a regular link. |
+
+Locations and availability in the walkthrough lists are not always identical; where a source does not give a location for a candidate, do not infer one from the Arcana or another date. The candidate lists are guide schedules, not a proof of universal availability. Rank, route, matching club, dungeon-clear and save conditions still apply.
+
+### May 25–31 job posting, shift and permission distinctions
+
+- The three newly posted night jobs are Pub Dishwasher, Hospital Janitor and Tutor. Origami Crane Folder is an older at-home work-table job, not a newly posted night job.
+- Pub Dishwasher: available from May 25 at Shiroku Pub at night; RPG Site lists any night and ¥2,000–¥4,000; Megami Tensei Wiki lists daily evenings. Its Understanding gate remains disputed: Megami Tensei Wiki says Rank 2; Neoseeker says Reliable / Rank 3; RPG Site does not state a gate. Other guide tables disagree on base pay, so do not publish one definitive salary without more evidence.
+- Hospital Janitor: available from May 25, Diligence Rank 3 / Strong; Wednesday, Thursday and Friday nights; bus to hospital; raises Courage and leads to Sayoko's Devil link. The Golden calendar's May 26 availability footnote says the Devil link does not start until the second hospital shift. Keep the first shift, second shift/link start and later rank progression separate.
+- Tutor: available from May 25, Understanding Rank 5 / Saintly; Tuesday, Thursday and Saturday nights; bus to the workplace; leads to Shu's Tower link and raises Expression/Knowledge.
+- The shift weekdays above are schedules, not a statement that the player has applied, accepted the job, has the required stat, has permission to leave home or has completed any shift. The player may choose which eligible shifts to work.
+- Neoseeker's May 26 note says a player who has accepted a night-only job should speak to Dojima to gain permission to leave at night even when Dojima is home. Keep this as a separate permission interaction, not a job application or Social Link shift.
+- Job posting, application, acceptance, individual work shifts, permission to leave home at night, and job-linked Social Link activation are six distinct states.
+
+### Sources and access limits
+
+- [Neoseeker — May walkthrough](https://www.neoseeker.com/p4golden/May): indexed excerpts used for May 23–31 candidate lists and job/permission notes; direct page retrieval returned 403.
+- [Zoel — GameFAQs Persona 4 Golden guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387): explicitly Vita guide; May 23–31 daily lists, Daisuke phone call/event and book condition, and job application notes.
+- [Megami Tensei Wiki — Persona 4 Golden calendar](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden): Japanese guidebook-derived calendar; warns of date/availability discrepancies; schedule, May 26 Devil-link footnote, special invite, lunch, fusion and other fixed-date markers.
+- [Megami Tensei Wiki — Part-Time Jobs](https://megatenwiki.com/wiki/Part-Time_Jobs): Golden-only Dishwasher, job requirements and shift weekdays.
+- [RPG Site — Persona 4 Golden part-time jobs](https://www.rpgsite.net/feature/9822-persona-4-golden-part-time-jobs-every-job-requirements-rewards): job dates, workdays, salary ranges and stat requirements.
+
+## June 1 named-candidate comparison — 2026-11-30
+
+June 1 is a concrete example of why the current generic Arcana pools cannot be treated as a complete schedule:
+
+- Neoseeker indexed June excerpt: daytime Yukiko (Priestess), Ai (Moon), Kou/Daisuke (Strength), Marie (Aeon); nighttime Sayoko (Devil), Chie (Chariot).
+- Zoel's Vita walkthrough: daytime Yukiko (Priestess), Strength club, Eri (Temperance), Margaret (Empress), Fox (Hermit); nighttime Sayoko (Devil), with Chie as a separate nighttime Shopping District hangout.
+- The current data/june-calendar.js June 1 candidate pool is the Neoseeker Arcana set, not named people or locations. Keep the Zoel set as an independent alternate-source list; do not combine both into one guaranteed roster.
+- Zoel separately notes the new bookstore titles Easy Origami and English Made Easy, the Shrine bug-catching activity, Dojima's optional grocery-shopping interaction and Chie's Shopping District night hangout. Neoseeker separately mentions the Junes Apron interaction and Dojima shopping conditional on the Steamy Bathhouse being cleared. Audit these in their own categories rather than treating them as Social Link availability.
+
+Sources: [Neoseeker June walkthrough](https://www.neoseeker.com/p4golden/June) (indexed excerpt; direct retrieval returned 403); [Zoel GameFAQs Vita guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387), June 1 section; [Megami Tensei Wiki Golden calendar](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden), which lists fixed events and Arcana availability but warns that guidebook dates/availability may differ.
+
+This checkpoint does not mark any May/June candidate list exhaustive, does not classify unresearched audit rows as absent, and does not claim North American Switch observation. Continue the 39-date / 13-category audit source-by-source.
+
+
 ## May 25 night-job posting cross-check (2026-11-30)
 
 The May 25 daybook entry previously omitted the new Pub Dishwasher job and incorrectly described the already-existing Origami Crane Folder as one of the newly posted night jobs. The corrected entry now lists all three night jobs and preserves the Pub Dishwasher requirement disagreement.
