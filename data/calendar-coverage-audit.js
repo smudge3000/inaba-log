@@ -1,11 +1,27 @@
 // INABA LOG — per-date calendar completeness audit.
 // Reference-only metadata. Never write this data into the player's save.
 // An empty/missing source field is NOT evidence that an activity is unavailable.
-const calendarCoverageSourceCatalog = {
-  neoseeker: { label: "Neoseeker monthly walkthrough", url: "https://www.neoseeker.com/p4golden/June" },
-  samurai: { label: "SAMURAI GAMERS monthly walkthrough", url: "https://samurai-gamers.com/persona-4-golden/p4g-june-walkthrough/" },
-  golden: { label: "Megami Tensei Wiki Golden calendar", url: "https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden" }
+const calendarCoverageSourceLabels = {
+  goldenCalendar: "Megami Tensei Wiki Golden calendar",
+  samuraiMay: "SAMURAI GAMERS May walkthrough",
+  samuraiJuly: "SAMURAI GAMERS July walkthrough",
+  neoseekerJuly: "Neoseeker July walkthrough",
+  neoseekerAugust: "Neoseeker August walkthrough",
+  neoseekerSeptember: "Neoseeker September walkthrough",
+  neoseekerOctober: "Neoseeker October walkthrough",
+  neoseekerNovember: "Neoseeker November walkthrough",
+  zoel: "Zoel/GameFAQs chronological walkthrough",
+  zoelWalkthrough: "Zoel/GameFAQs chronological walkthrough",
+  socialActivities: "Social Activities reference",
+  keyDates: "Key-date reference",
+  gamefaqs: "GameFAQs walkthrough",
+  questGuide: "Quest guide",
+  gamefaqsActivities: "GameFAQs activities reference",
+  itemsReference: "Items reference"
 };
+function calendarCoverageSourceDisplay(sourceId) {
+  return calendarCoverageSourceLabels[sourceId] || sourceId;
+}
 const calendarCoverageCategoryDefinitions = [
   ["studyActivities","Study opportunities","studyActivities"],
   ["eveningHangouts","Optional evening hangouts","eveningHangouts"],
@@ -98,7 +114,7 @@ function calendarCoverageForDate(date) {
     } else if (key === "walkthroughReferences") {
       value = sources.length || record?.availabilitySource;
       detail = value ? (record?.availabilityNotes || dateNote.note || "A monthly/datebook source reference is attached; daily candidate lists remain route-specific.") : "";
-      sourceLabels = month === "06" ? ["Neoseeker","SAMURAI GAMERS","Megami Tensei Wiki"] : sources;
+      sourceLabels = month === "06" ? ["Neoseeker June","SAMURAI GAMERS June","Megami Tensei Wiki Golden calendar"] : sources.map(calendarCoverageSourceDisplay);
     } else if (key === "shopStock") {
       value = month === "06" ? juneShopStockAudit[date] : null;
       detail = juneShopStockAudit[date] || "";
