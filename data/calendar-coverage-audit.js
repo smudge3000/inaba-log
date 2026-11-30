@@ -250,6 +250,9 @@ function calendarCoverageForDate(date) {
   const push = (key,label,value,detail,sourceLabels=[]) => {
     let status = calendarCoverageHasContent(value) ? calendarCoverageStatusForEntry(value,date,key) : "not_researched";
     if (key === "phoneInvitations" && (date === "2011-06-11" || date === "2011-06-12")) status = "source_conflict";
+    if (key === "invitationTriggers" && date === "2011-05-28") status = "source_conflict";
+    if (key === "optionalOutings" && date === "2011-05-29") status = "source_conflict";
+    if (key === "phoneInvitations" && date === "2011-05-29") status = "indexed_unverified";
     if (key === "dayOffInvites" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "studyActivities" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "jobShifts" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
@@ -285,7 +288,28 @@ function calendarCoverageForDate(date) {
     let value = record ? record[field] : null;
     let detail = "";
     let sourceLabels = [];
-    if (key === "phoneInvitations" && month === "07" && julyPhoneInvitationsAudit[date]) {
+    if (key === "phoneInvitations" && date === "2011-05-28") {
+      detail = "Zoel's Vita guide reports a random Daisuke call; GameFAQs Switch/XBSX sources describe a Strength call from Kou or Daisuke by club route. This is the May 28 phone trigger only; the accepted May 29 activity is a separate record.";
+      sourceLabels = ["Zoel/GameFAQs Persona 4 Golden walkthrough (Vita guide; supplementary only)","GameFAQs RagingTasmanian Nintendo Switch walkthrough","TenSquare3 Social Activities Breakdown (XBSX guide; route example)"];
+    } else if (key === "invitationTriggers" && date === "2011-05-28") {
+      detail = "Source conflict: Zoel's Vita guide says Daisuke's call does not occur above Strength Rank 4; Switch/XBSX guides distinguish Kou/Basketball (Rank 4+) from Daisuke/Soccer (no Rank 4 gate, but no call if maxed). Switch/XBSX also requires the Steamy Bathhouse cleared before the May 29 outing.";
+      sourceLabels = ["Zoel/GameFAQs Persona 4 Golden walkthrough (Vita guide; supplementary only)","GameFAQs RagingTasmanian Nintendo Switch walkthrough","TenSquare3 Social Activities Breakdown (XBSX guide; route example)"];
+    } else if (key === "phoneInvitations" && date === "2011-05-29") {
+      detail = "The Golden Calendar marks Strength Phone1 on May 29, but does not identify caller, call content or target date. Preserve this marker separately from the May 28 Strength call and the May 29 day-off event.";
+      sourceLabels = ["Megami Tensei Wiki Golden calendar (Japanese guidebook-derived; Phone1 marker)"];
+    } else if (key === "invitationTriggers" && date === "2011-05-29") {
+      detail = "The Golden Calendar's Strength Phone1 marker has no documented target date or call content in the table. Do not assign it to the May 29 Witch Detective outing or to the Kanji-rescue special invite without further evidence.";
+      sourceLabels = ["Megami Tensei Wiki Golden calendar (Japanese guidebook-derived; Phone1 marker)"];
+    } else if (key === "dayOffInvites" && date === "2011-05-29") {
+      detail = "The May 29 Strength-club outing depends on the May 28 phone call being received and accepted and the Steamy Bathhouse being cleared. The Witch Detective book is a missable reward for the correct dialogue choices. Route-specific call rank gates conflict between Zoel's Vita guide and Switch/XBSX sources.";
+      sourceLabels = ["Zoel/GameFAQs Persona 4 Golden walkthrough (Vita guide; supplementary only)","GameFAQs RagingTasmanian Nintendo Switch walkthrough","TenSquare3 Social Activities Breakdown (XBSX guide; route example)","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived; book choice table)"];
+    } else if (key === "optionalOutings" && date === "2011-05-29") {
+      detail = "The Golden Calendar separately lists a special Chariot/Strength invite worth +10 points to each link, only if Kanji has been rescued. Its relationship/time-slot overlap with the phone-triggered Witch Detective outing is not established; do not merge or double-count them.";
+      sourceLabels = ["Megami Tensei Wiki Golden calendar (Japanese guidebook-derived; Special Invite marker)"];
+    } else if (key === "missables" && date === "2011-05-29") {
+      detail = "Witch Detective is a missable book reward from the conditional May 29 Strength-club outing. The May 28 call and Steamy Bathhouse clear are prerequisites; the correct choice sequence is 'Sure' then 'Thanks'. The Kanji-rescue condition is documented for the separate Golden Calendar special invite, not established for the book event.";
+      sourceLabels = ["Megami Tensei Wiki Golden calendar (Japanese guidebook-derived; book choice table)","GameFAQs RagingTasmanian Nintendo Switch walkthrough","Zoel/GameFAQs Persona 4 Golden walkthrough (Vita guide; supplementary only)"];
+    } else if (key === "phoneInvitations" && month === "07" && julyPhoneInvitationsAudit[date]) {
       detail = julyPhoneInvitationsAudit[date].detail;
       sourceLabels = julyPhoneInvitationsAudit[date].sources.map(calendarCoverageSourceDisplay);
     } else if (key === "invitationTriggers" && month === "07" && julyInvitationTriggersAudit[date]) {
