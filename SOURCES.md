@@ -2,9 +2,9 @@
 
 Inaba Log is an unofficial fan-made Persona 4 Golden companion. Data entries are factual game mechanics, short answer labels, and independently summarized activity descriptions; no guide prose or artwork is imported. External sites may reveal future story events.
 
-## Persona Index search behavior and reference visibility (v0.8.10 candidate)
+## Persona Index search behavior and reference visibility (v0.8.10 published)
 
-The published v0.8.9 Persona Index provides browser-native autocomplete suggestions for all 205 canonical Persona names and relevance-ranked exact/prefix/word-prefix/substring/subsequence matching plus conservative typo tolerance. Example: `iz` and `izanagii` find Izanagi. The v0.8.10 candidate keeps this name-only suggestion behavior and makes generic reference data available without encounter confirmation for the 90 full profiles: base stats, affinities, natural skills, inheritance rules and fusion ingredients. The 115 remaining ingredient records are still summary-only. Acquisition routes, story prerequisites, Shuffle Time locations, source disagreements and field-level provenance remain encounter-gated. Search suggestions and generic reference fields do not count as encounter confirmation.
+The published v0.8.9 Persona Index provides browser-native autocomplete suggestions for all 205 canonical Persona names and relevance-ranked exact/prefix/word-prefix/substring/subsequence matching plus conservative typo tolerance. Example: `iz` and `izanagii` find Izanagi. Published v0.8.10 keeps this name-only suggestion behavior and makes generic reference data available without encounter confirmation for the 90 full profiles: base stats, affinities, natural skills, inheritance rules and fusion ingredients. The 115 remaining ingredient records are still summary-only. Acquisition routes, story prerequisites, Shuffle Time locations, source disagreements and field-level provenance remain encounter-gated. Search suggestions and generic reference fields do not count as encounter confirmation.
 
 ## Display and spoiler boundary
 
@@ -15,9 +15,9 @@ Inaba Log distinguishes generic gameplay reference information from story/route 
 - **Daily Plan:** names, interaction candidates, conditions and activity details are visible for the tracked in-game day and up to seven days ahead without identity confirmation. All future daily details, including missable specifics, remain protected beyond seven days; only generic future-reminder labels may appear.
 - **Story protection:** major unencountered story revelations and story/route-specific information remain protected.
 
-These are display rules, not source-confidence changes. Keep four questions separate: spoiler safety, source-verification confidence, personal encounter confirmation, and date-specific availability/prerequisites. Safe-to-display information may still be indexed/unverified, conditional, source-conflicted or save-dependent; do not hide it solely because verification is incomplete. A guide-listed candidate is not guaranteed availability, and source-reviewed information is not in-game confirmation. The v0.8.10 candidate changes no save keys/schema, localStorage compatibility, JSON backup/restore, personal progress defaults or accepted-job defaults. The public source files and client-side data are not encrypted.
+These are display rules, not source-confidence changes. Keep four questions separate: spoiler safety, source-verification confidence, personal encounter confirmation, and date-specific availability/prerequisites. Safe-to-display information may still be indexed/unverified, conditional, source-conflicted or save-dependent; do not hide it solely because verification is incomplete. A guide-listed candidate is not guaranteed availability, and source-reviewed information is not in-game confirmation. The v0.8.10 release changes no save keys/schema, localStorage compatibility, JSON backup/restore, personal progress defaults or accepted-job defaults. The public source files and client-side data are not encrypted.
 
-## July 2011 study opportunities (v0.8.10 candidate)
+## July 2011 study opportunities (v0.8.10 published)
 
 This batch updates the `studyActivities` category for July 11–17 only. The other 24 July dates remain not researched for this category; no absence is inferred. The audit keeps source-cross-checked, indexed/unverified, conditional, save-dependent and verified-no-entry states distinct.
 
@@ -44,8 +44,39 @@ No source in this batch is a direct North American Nintendo Switch observation. 
 
 The July 11–17 study entries are guide-supported candidates, not guaranteed daily availability. July 17 is a conditional entry because it requires accepting the July 15 phone invitation; its event and reward are nevertheless corroborated by multiple sources. July 16 remains a source conflict: Neoseeker includes Rise, while the XBSX and Vita references do not list a matching July 16 Rise study. Neither platform-limited source establishes North American Switch availability. Do not mark the other July dates verified-no-entry without category-complete source review.
 
-**Proposed v0.8.10 calendar coverage aggregate (192 dates × 13 categories = 2,496 records):** 2,003 not researched; 232 indexed/unverified; 79 verified no entry; 32 conditional; 58 source conflicts; 36 save-dependent; 56 cross-checked. These are distinct audit states, not interchangeable quality scores.
+**Published v0.8.10 calendar coverage aggregate (192 dates × 13 categories = 2,496 records):** 2,003 not researched; 232 indexed/unverified; 79 verified no entry; 32 conditional; 58 source conflicts; 36 save-dependent; 56 cross-checked. These are distinct audit states, not interchangeable quality scores.
 
+## July 2011 optional evening hangouts (v0.8.11 candidate)
+
+This batch audits the eight existing evening-hangout route examples already indexed for July 3, 4, 5, 13, 15, 17, 24 and 25. The TenSquare3 Social Activities Breakdown and the Steam Community per-Social-Link schedule agree on the date/Arcana pairs. These are source-cross-checked route candidates, not guaranteed availability or a complete list of every possible classmate.
+
+| Date | TenSquare3 route example | Steam schedule cross-check | Notes |
+|---|---|---|---|
+| July 3 | Yukiko (Priestess) | Priestess schedule includes July 3 | One route-selected candidate; other classmate options may exist |
+| July 4 | Daisuke (Strength) | Strength schedule includes July 4 | Strength person depends on club: Daisuke for Soccer Club, Kou for Basketball Club |
+| July 5 | Ai (Moon) | Moon schedule includes July 5 | One route-selected candidate |
+| July 13 | Chie (Chariot) | Chariot schedule includes July 13 | One route-selected candidate |
+| July 15 | Ayane (Sun) | Sun schedule includes July 15 | Sun person depends on club: Ayane for Music Club, Yumi for Drama Club |
+| July 17 | Yukiko (Priestess) | Priestess schedule includes July 17 | One route-selected candidate |
+| July 24 | Chie (Chariot) | Chariot schedule includes July 24 | One route-selected candidate |
+| July 25 | Rise (Lovers) | Lovers schedule includes July 25 | One route-selected candidate |
+
+### Conditions, location and limits
+
+- The Steam guide describes evening hangouts as classmates-only, non-rank-up interactions; they are unavailable if the player spent time with that classmate during the day. The guide says the evening cutscene can still award additional Social Link points.
+- Social Link rank, club choice and prior-hangout state can affect which person/event is available. The route list is one selected playthrough path; the Steam schedule lists additional candidate dates. This batch does not combine all those schedules into a fabricated exhaustive list.
+- The Megami Tensei Wiki Golden calendar describes evening hangouts as taking place in the Shopping District. That page is based on a Japanese complete guidebook and explicitly warns that date discrepancies may exist; it is used only for general location context. Exact north/south map sub-areas are not confirmed in this batch.
+- The Daisuke/Kou and Ayane/Yumi identities are alternatives determined by club choice. The data displays both alternatives instead of assuming the user's route.
+- The eight July dates are classified source_cross_checked because two guide families support the date/Arcana pairs. Availability remains conditional and is not confirmed for an individual save. The remaining 23 July dates stay not_researched; no absence is inferred.
+- Platform limitation: the GameFAQs Social Activities Breakdown URL is under the Xbox Series X listing and the guide identifies itself as XBSX; the Steam source is a PC/community guide; the calendar location reference is Japanese guidebook-derived. No direct North American Nintendo Switch observation is available for these events. Switch-port reviews support broad content parity only, not fact-specific calendar equivalence.
+
+### July evening-hangout source register
+
+- [GameFAQs — TenSquare3, Social Activities Breakdown](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-activities-breakdown) (accessed 2026-11-30; XBSX guide heading): primary route-list source for the eight date/person pairs above. The guide author's list is one route example, not a universal schedule or exhaustive availability list.
+- [Steam Community — HayateButler, Complete Social Link Schedule](https://steamcommunity.com/sharedfiles/filedetails/?id=2156615735) (accessed 2026-11-30; Steam/PC community guide): independent per-Social-Link evening-hangout date schedules and general rules (classmates-only, no rank-up, unavailable after spending time with the classmate during the day). The schedule includes additional candidate dates beyond the eight route examples; do not infer those are all simultaneously available.
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) (accessed 2026-11-30; Japanese complete-guidebook-derived calendar): general Shopping District location context for evening hangouts. The page explicitly warns that its date data may contain discrepancies; it is not used as direct date/availability confirmation.
+
+**v0.8.11 candidate calendar coverage aggregate (192 dates × 13 categories = 2,496 records):** 2,003 not researched; 232 indexed/unverified; 79 verified no entry; 24 conditional; 58 source conflicts; 36 save-dependent; 64 source-cross-checked. The eight new cross-checks change only the confidence classification for those eight existing July evening-hangout rows. No arrays are filled for the other dates and no source-conflict category is overwritten.
 ## Persona 4 Golden research — base levels 1–40 (2026-11-29)
 
 ### Source register and roles
