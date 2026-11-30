@@ -19,7 +19,7 @@ Only after these Persona research priorities are satisfactorily addressed may fi
 
 ### Persona 1–40 acceptance gate
 
-**Status: Core data foundation published in v0.7.9. Candidate v0.8.4 is under review in PR #33. The Social Link answer finder and collapsible deadline/stat/level progression panels are implemented on the existing branch. A 535/535 Actions pass is recorded on code/test checkpoint 5acd08e3; subsequent regression additions and documentation synchronization require the newest PR-head run to finish before merge consideration. PR #33 is open and unmerged; v0.8.4 is not live. The suite is mocked-DOM and candidate browser/mobile visual QA remains outstanding. Recheck the live head and latest run before editing.
+**Status: Core data foundation published in v0.7.9. Candidate v0.8.4 is under review in PR #33. The Social Link answer finder and collapsible deadline/stat/level progression panels are implemented on the existing branch. GitHub Actions run 46337265156 passed **542/542** on exact documentation-synchronized PR #33 checkpoint f79b256bb4f5a7968ccc371937e4e4e1bc8041d1; zero failures. PR #33 is open and unmerged; v0.8.4 is not live. The suite is mocked-DOM and candidate browser/mobile visual QA remains outstanding. Recheck the live head and latest run before editing.
 
 The candidate also separates name visibility from encounter confirmation: all 205 Persona names are searchable, with 90 full profiles and 115 summary-only ingredient records; ten user-known Social Link names appear as name-only directory entries. Associated schedules, profile details and story-specific information remain gated.
 
@@ -38,7 +38,7 @@ Public research documents use neutral D01–D10 labels. Exact unconfirmed story-
 - PR #28 was squash-merged as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. It contains the Daily-life Quick Reference and Persona 1–40 foundation.
 - GitHub Pages deployment run 46297433487 completed successfully. Latest main smoke run 46297433734 passed 386/386.
 - Published service-worker cache is inaba-web-v079-persona-1-40-complete-1. GitHub Pages only; do not use Netlify, previews or Netlify workflows.
-- Current feature branch: audit/persona-acquisition-spoiler-guard-2026-11-29; open PR #33 targets main. Candidate app/cache version: v0.8.4 / inaba-web-v084-daily-progression-1. PRs #31 and #32 remain open and unmerged research proposals; their differing classifications are reconciled in PR #33 while source disagreements remain explicit. The latest branch-head and Actions checkpoint must be verified before further work. The candidate is not live and no merge/deployment is authorized.
+- Current feature branch: audit/persona-acquisition-spoiler-guard-2026-11-29; open PR #33 targets main. Latest verified PR #33 HEAD: f79b256bb4f5a7968ccc371937e4e4e1bc8041d1; Actions run 46337265156 passed 542/542 on that exact checkpoint. Candidate app/cache version: v0.8.4 / inaba-web-v084-daily-progression-1. PRs #31 and #32 remain open and unmerged research proposals; their differing classifications are reconciled in PR #33 while source disagreements remain explicit. The latest branch-head and Actions checkpoint must be verified before further work. The candidate is not live and no merge/deployment is authorized.
 
 - The candidate adds screen-level filtering so unconfirmed character descriptions, schedules, candidate rows, quest details, search results, combat stats and recommendations are hidden rather than only name-masked. It also makes all 205 Persona names searchable and shows ten player-known Social Link names as name-only directory entries; associated details remain encounter-gated. The live v0.7.9 still has the older identity-name guard; do not claim the stronger filtering is live yet.
 - No save key, local save schema, stable IDs, JSON backup format or personal progress is changed. Reference data remains separate from personal save data.
@@ -701,7 +701,7 @@ Next implementation phase: add a normalized source-backed dataset and integrate 
 - [x] Gate level bands behind explicit encounter flags and show only the current confirmed band plus the next broad progression window. Never infer encounter access from date, level or area.
 - [x] Preserve the existing inaba-log-v01 save key, state.slots[date].Afternoon/Evening, state.journal, stable IDs and JSON backup/restore.
 - [x] Keep the player's reported save snapshot out of default state and reference data.
-- [ ] Verify the final Actions run on the synchronized documentation checkpoint and inspect the complete PR diff.
+- [x] Verify the final Actions run on the synchronized documentation checkpoint and inspect the complete PR diff.
 - [ ] Real-browser/device visual QA remains unclaimed; the automated suite uses a mocked DOM.
 - [ ] PR #33 remains open/unmerged; no deployment or merge is authorized.
 

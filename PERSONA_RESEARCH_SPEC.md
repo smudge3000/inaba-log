@@ -272,7 +272,7 @@ Do not overwrite the working curated recommendations or personal roster. Keep re
 ### Current candidate verification snapshot (2026-11-29)
 
 - Published main remains v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143.
-- Existing candidate branch: `audit/persona-acquisition-spoiler-guard-2026-11-29`; PR #33 remains open and unmerged. Candidate v0.8.4 / inaba-web-v084-daily-progression-1 includes the Social Link answer finder and collapsible Daily Plan progression panels. Verify the latest PR-head Actions run before merge consideration.
+- Existing candidate branch: `audit/persona-acquisition-spoiler-guard-2026-11-29`; PR #33 remains open and unmerged. Candidate v0.8.4 / inaba-web-v084-daily-progression-1 includes the Social Link answer finder and collapsible Daily Plan progression panels. Actions run 46337265156 passed 542/542 on exact documentation-synchronized PR #33 head f79b256bb4f5a7968ccc371937e4e4e1bc8041d1.
 - Earlier v0.8.1 application and documentation checkpoints passed 487/487 in runs 46325351644 and 46326605588. Those historical counts are superseded by the v0.8.4 regression suite; verify the latest Actions run on the current PR head before further edits.
 - Manual candidate mobile/browser visual QA remains outstanding. The v0.8.4 candidate is not merged or live; GitHub Pages deployment remains unauthorized.
 - The source audit for skill-card acquisition and worked inheritance routes is a research checkpoint only. No card or chain dataset has been added. Preserve the nine provisional Ailment profiles, four disputed Support profiles, skill-name disagreement, 241-versus-240 count disagreement and Triangle Spread as outstanding priorities.
