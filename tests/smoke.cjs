@@ -161,9 +161,9 @@ const allIngredientNames=Object.values(b.personaFusionIngredientIndex).map(p=>p.
 check('Persona index exposes all 205 ingredient names for lookup',allIngredientNames.length===205&&allIngredientNames.every(name=>output().includes(name)));
 b.setPersonaIndexQuery('iz');
 check('Persona autocomplete suggests Izanagi from the short prefix “iz”',output().includes('id="personaIndexSuggestions"')&&output().includes('<option value="Izanagi"></option>')&&output().includes('Izanagi'));
-check('Persona prefix search ranks the matching name in the results',output().includes('Izanagi')&&output().includes('personaIndexQuery'));
+check('Persona prefix search ranks the matching name in the results',output().includes('data-id="izanagi"'));
 b.setPersonaIndexQuery('izanagii');
-check('Persona search tolerates a small spelling typo without exposing locked profile details',output().includes('Izanagi')&&!output().includes('Base stats'));
+check('Persona search tolerates a small spelling typo without exposing locked profile details',output().includes('data-id="izanagi"')&&!output().includes('Base stats'));
 b.setPersonaIndexQuery('');
 
 b.setPersonaIndexReveal(true);
