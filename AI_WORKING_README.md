@@ -1,3 +1,45 @@
+# CURRENT HANDOFF — PR #54 merged; May–June source audit in progress (2026-11-30)
+
+This section supersedes the older current handoff below. Historical checkpoints are retained for provenance only; never follow obsolete branch, version, merge or next-task instructions.
+
+## Verified repository / publication checkpoint
+
+- Repository: https://github.com/smudge3000/p0gger0n1; default branch main; GitHub Pages ONLY. Never use Netlify.
+- PR #54: https://github.com/smudge3000/p0gger0n1/pull/54 — merged.
+- Final PR head: ae4a1aa corrected in final commit b164a658c5417d2b4659f88b00f29deabe6d3037; merge commit and current main: 84af622fafaed91259a95235901122d3eed5f2da.
+- Earlier PR smoke run #1103 on head ae4a1aa2927700b199b697b92d291744770ea9ee failed 655/656 because its Pub Dishwasher assertion expected different wording from the entry. The final PR added commit b164a658 to correct the assertion wording; do not describe run #1103 as passing.
+- Post-merge main smoke run https://github.com/smudge3000/p0gger0n1/actions/runs/46518547125 passed 656/656 on merge commit 84af622fafaed91259a95235901122d3eed5f2da.
+- GitHub Pages build/deploy run https://github.com/smudge3000/p0gger0n1/actions/runs/46518544348 succeeded for that same merge commit. Live URL browser fetch was unavailable; deployment is verified, but live visual inspection and runtime service-worker verification are not claimed.
+- PR #54 changed data/may-calendar.js, tests/smoke.cjs, SOURCES.md, and AI_WORKING_README.md. It adds Pub Dishwasher, distinguishes the three new night jobs from pre-existing Origami Crane Folder, and preserves the Understanding requirement disagreement. It does not finish the May 23–31 job-shift audit or the 39-date/13-category audit.
+- Current calendar audit aggregate remains 2,496 rows: 2,003 not researched; 228 indexed/unverified; 79 verified no entry; 24 conditional; 62 source conflicts; 36 save-dependent; 64 source-cross-checked.
+
+## Current research progress — first source comparison checkpoint
+
+- May 23–31 candidate lists have now been compared between Neoseeker indexed excerpts and Zoel's explicitly Vita guide. They disagree on several dates; source-specific lists must remain distinct. Direct Neoseeker May and June pages return 403, so their content is based on indexed excerpts, not direct page inspection.
+- May 25 three new night jobs: Pub Dishwasher, Hospital Janitor, Tutor. Origami Crane Folder is pre-existing work-table work. Pub Dishwasher stat gate remains disputed (Megami Tensei Wiki Understanding Rank 2; Neoseeker Reliable/Rank 3; RPG Site no gate stated). Do not publish one definitive salary yet.
+- Hospital Janitor schedule: Wed/Thu/Fri nights, Diligence 3 / Strong, Courage, Sayoko Devil link; P4G Golden calendar footnote says Devil link begins on the second hospital shift. Tutor: Tue/Thu/Sat nights, Understanding 5 / Saintly, Shu Tower link. Pub Dishwasher: daily / any night per job sources. Shift schedule, application/acceptance, permission to leave home, completed shift and link activation remain separate states.
+- Neoseeker says a player with a night-only job should speak to Dojima on May 26 to gain permission to leave at night while he is home.
+- June 1 comparison: Neoseeker lists daytime Yukiko, Ai, Kou/Daisuke and Marie; night Sayoko and Chie. Zoel lists daytime Yukiko, Strength club, Eri, Margaret and Fox; night Sayoko, with Chie separately as a Shopping District hangout. Current June data is generic Neoseeker Arcana pools, not named characters/locations. Keep the source lists independent.
+- Detailed source-by-source findings and URLs are recorded in the new May 23–31 / June 1 section of SOURCES.md. This is a research checkpoint only, not a completeness claim.
+
+## Immediate next tasks
+
+1. Finish May 23–31 audit across all 13 categories, with priority on missing/alternate day and night candidates, exact locations, job shift availability vs application/acceptance, Dojima permission, Devil second-shift activation, phone triggers and missable Witch Detective book. Do not manufacture an exhaustive merged candidate list.
+2. Continue June 1–30 named-person/location reconstruction and all 13 categories. Preserve the June 11/12 Priestess phone-trigger disagreement; June 11/19 Agent Set, Tsukesage and Cleaning Uniform date/prerequisite disagreements; June 26 TV Shopping price/name conflict; June 27 Jester/Hunger fusion disagreement; June 6/10 Pub stock markers without item-level confirmation.
+3. Update source provenance and coverage classifications only where evidence supports it. Do not mark empty arrays as verified absence without a source-complete review.
+4. Preserve July work: July 2 Sun invitation trigger / July 3 activity; both Strength-club July 3 phone entries; separate Sun-table July 3 call; July 15 Strength invitation / July 17 event; club-branch rank disagreements; one July 17 group-study appointment.
+5. When research is ready for a data change, use a focused feature branch/PR, update README.md, ROADMAP.md, SOURCES.md and this handoff, inspect all relevant data/rendering/audit paths, and add regression tests. Exact PR-head smoke must pass before merge. After merge verify main smoke and GitHub Pages deployment independently.
+
+## Permanent safeguards
+
+- Target North American/USA Nintendo Switch Persona 4 Golden. Zoel is Vita, Neoseeker monthly pages are currently available through indexed excerpts only, TenSquare3 is XBSX, and the Golden calendar is Japanese guidebook-derived; preserve those limitations. Do not silently equate platforms.
+- Spoiler-free planning with maximum seven-day-ahead detail. Never ask the user to inspect inaccessible future dates; own all future-date source, data, prerequisite, rendering and regression QA.
+- No save/schema migration without asking. Preserve localStorage, JSON backup/restore, personal progress defaults, encounter confirmation and accepted-quest deadline personalization. Do not add personal job acceptance/progress to defaults.
+- Never fabricate evidence, locations, NPC appearances, absences or guaranteed availability. Preserve source conflicts and distinct event types.
+- GitHub Pages only; never Netlify. Verify exact tested PR head before merge and independently verify post-merge main smoke and Pages deployment.
+- Start every substantial update with a plain-English TL;DR and finish with a fresh complete copy-ready continuation prompt.
+
+---
 # CURRENT HANDOFF — v0.8.15 published; May–June completeness audit next (2026-11-30)
 
 This handoff supersedes older current snapshots below. Historical notes remain for provenance; never follow their obsolete branch, version, merge or next-task instructions.
