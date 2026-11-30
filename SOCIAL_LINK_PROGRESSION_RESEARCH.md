@@ -204,3 +204,14 @@ Additional sources:
 - GameFAQs, party Social Link abilities: https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/gameplay-mechanics
 
 The implementation is candidate v0.8.4 on PR #33. The three Daily Plan panels are collapsible, source records remain separate from player progress, and no top-level save schema or default state was changed. GitHub Actions run 46337464018 passed 542/542 on exact PR #33 code checkpoint 87c5ef9b92c847884a9520da58efea2e8d5938c2. The PR remains open/unmerged; no merge or deployment is authorized. The October 31 permanent-missable claim was removed from the older datebook reminder list. The app's seven-day future-detail boundary and explicit encounter-confirmation safeguards remain independent.
+
+
+## 2026-11-29 — Next-rank answer source verification follow-up
+
+A focused source audit against the GameFAQs TenSquare3 “Social Links - Rank Up Events: Base Values and Responses” section identified two omissions in the existing Jester Rank 2→3 answer record: the prompt ending “Isn't that weird?” had been truncated, and the third zero-point alternative “I was a big...kelp?” was absent. Both have been restored from the source. This is a correction to an existing next-rank record, not an expansion into later ranks.
+
+The answer renderer was also corrected so a stat-locked response is called the highest-point option only when its base CP exceeds the best currently selectable response. Equal-point locked choices are labelled as ties; lower or zero-point locked choices remain ordinary locked options. Base CP remains distinct from the 1.51× matching-Arcana Persona multiplier.
+
+The existing story, quest, disputed-gate and story-locked records remain separate from dialogue optimization. Basketball/Kou and Music/Ayane remain separate club branches. No unsupported answers, new ranks, save fields, migrations, defaults, calendar data or spoiler exceptions were added. Regression tests now cover the complete Jester prompt, all source-listed alternatives and the locked-answer labels.
+
+Primary answer source: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses
