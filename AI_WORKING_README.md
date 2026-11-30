@@ -9,6 +9,7 @@ This handoff supersedes older current snapshots below. Historical notes remain f
 - v0.8.10 application merge commit: `85a8038df10c0ccc4287e3715401a46be18aca82` (PR #44).
 - PRs #38, #39, #40, #41, #42 and #44 are merged. GitHub Pages deployment 46483752994 succeeded; post-merge main smoke run 46483753262 passed 631/631. v0.8.10 is published.
 - Published service-worker cache: `inaba-web-v0810-july-study-spoiler-policy-1`. The current v0.8.11 candidate cache is `inaba-web-v0811-july-evening-hangouts-1`.
+- Latest user progress update: playthrough is in July 2011, but the exact in-game day was not specified. Do not infer which July dates have been reached or ask the user to inspect inaccessible future dates.
 - July fusion forecast batch published: 12 of 14 dates source-cross-checked; July 1 indexed/unverified; July 18 source conflict (Power Charge vs Charge); July 24 Pyro Jack / Jack-o'-Lantern reconciled as an English/localized name alias.
 - July daily daytime/nighttime candidate arrays remain general-guide evidence, not Switch-specific in-game confirmation. Route/rank conditions remain conditional.
 - TenSquare3's GameFAQs P4G guide is linked from the Switch game page but its guide heading says XBSX. Treat it as a shared English Golden reference with an explicit platform caveat. The Switch review supports broad Golden content parity but is not a fact-specific in-game test.
@@ -27,7 +28,7 @@ This handoff supersedes older current snapshots below. Historical notes remain f
 - Candidate coverage aggregate: 2,003 not researched; 232 indexed/unverified; 79 verified no entry; 24 conditional; 58 source conflicts; 36 save-dependent; 64 source-cross-checked (2,496 total). All 13 categories and 192 dates remain in scope; no empty arrays are filled to eliminate warnings.
 - Spoiler policy: names and details are visible only on the tracked in-game day and within the next seven in-game days. July future identities remain protected when more than seven days ahead. Generic source confidence and route availability remain separate.
 - No save keys/schema, localStorage, JSON backup/restore, personal progress defaults or accepted-job defaults change. Preserve all existing source disagreements and safeguards.
-- QA status: source review is complete for the eight existing date/Arcana pairs; code/data-path review is complete; PR #45 smoke run 46485639398 passed 638/638 on head `f46e0ceceec835ea36d457fe6c1e11d944328c13`. PR #45 remains open; v0.8.11 is not merged or deployed. The assistant owns future-date QA: inspect July data, per-date audit records, datebook builders including `dailyPlanDatebookContent()`, coverage summaries, exact date mapping, prerequisites, route/save dependencies and spoiler behavior. Visual QA has not been performed. Do not ask the user to inspect inaccessible July dates.
+- QA status: source review is complete for the eight existing date/Arcana pairs; code/data-path review is complete; PR #45 smoke run 46485877987 passed 638/638 on the documented checkpoint `a383e15444cf2cf403de1579d77918b75b89884b`. PR #45 remains open; v0.8.11 is not merged or deployed. The assistant owns future-date QA: inspect July data, per-date audit records, datebook builders including `dailyPlanDatebookContent()`, coverage summaries, exact date mapping, prerequisites, route/save dependencies and spoiler behavior. Visual QA has not been performed. Do not ask the user to inspect inaccessible July dates.
 
 ## Current user-facing communication requirements
 
@@ -206,15 +207,15 @@ The published v0.7.9 site still has the older identity-name guard until this can
 
 ## 4. Current authorized work and playthrough context
 
-### User's latest confirmed playthrough checkpoint and working preferences (2026-11-29)
+### User's latest confirmed playthrough checkpoint and working preferences (2026-11-30)
 
-- **Current in-game date: May 28, 2011.** This is the user's latest explicitly confirmed playthrough date. Treat it as a checkpoint, not proof that any particular character, event, dungeon, rank, or prerequisite has been encountered or completed.
+- **Latest progress update: July 2011; exact in-game day not specified.** Treat this as a month-level checkpoint only, not proof that any particular July date, character, event, dungeon, rank, or prerequisite has been reached or completed.
 - Do not infer progress beyond what the user explicitly confirms. The calendar date alone never confirms an identity or story event.
 - The user has personally confirmed that the live site works and that their testing so far has been on mobile. Do not keep asking them to prove that the site works or request screenshots as a prerequisite to continuing research.
 - Desktop-browser and offline checks have not been reported as completed. These are useful technical QA items, but they are not blockers for source research or game-accuracy work and must not be presented as tasks the user needs to perform.
 - The user's priority is **game accuracy**, especially accurate date-specific availability, prerequisites, invitations, weather, and conditional activities. Visual polish and asking the user to inspect implementation details are secondary.
 - The user is not a programmer and does not want to be asked to run commands, inspect code, edit files, understand Git, or perform routine technical QA. The assistant should handle repository inspection, research, implementation, automated testing, documentation, branch/PR preparation, and deployment-status checks autonomously.
-- Ask the user only for information that genuinely requires their playthrough observation or a decision that belongs to them. Keep questions brief, spoiler-safe, and nontechnical. Do not ask them to verify June/July events while their latest confirmed date is still May 23; those dates have not yet been reached in the current playthrough.
+- Ask the user only for information that genuinely requires their playthrough observation or a decision that belongs to them. Keep questions brief, spoiler-safe, and nontechnical. The latest progress update places them in July 2011 but gives no exact day; do not ask them to verify dates they have not reached. The assistant owns QA for inaccessible future dates.
 - Continue to distinguish source-supported findings, automated test coverage, user-reported site behavior, and actual in-game observations. Never relabel one as another.
 - June/July acceptance was granted on 2026-11-29 with documented source limitations. Do not ask the user to inspect calendars or verify future dates when doing so could spoil their playthrough. In-game observations may be incorporated only when the user naturally reaches the relevant date and can report them without being exposed to future details.
 
@@ -338,7 +339,7 @@ A mocked-DOM or simulated test is not a real browser/device test. A successful P
 - The user is not expected to know coding, Git, repository structure, or test tooling. Handle technical work autonomously and explain outcomes in plain language; do not delegate routine code/repository checks to the user.
 - The user's priority is game accuracy. Do not make visual QA, desktop testing, or offline testing a prerequisite for continuing source research unless the specific task actually depends on it.
 - The user reports that the live site works and has personally tested it on mobile. Do not ask for screenshots or repeat requests for the user to confirm basic site functionality. Desktop and offline testing remain unreported, not user-assigned tasks.
-- The latest confirmed in-game date is May 28, 2011. Ask for gameplay observations only when the user has reached a relevant date or event and an in-game check is genuinely necessary.
+- The latest progress update places the playthrough in July 2011, but the exact day is unspecified. Ask for gameplay observations only when the user has reached a relevant date or event and an in-game check is genuinely necessary.
 
 - Be friendly, direct, and manageable in scope.
 - Do not address the user by name.
@@ -1308,7 +1309,7 @@ Build a row-by-row card catalogue with stable card IDs, canonical P4G skill name
 ## 2026-11-29 — Social Link progression research checkpoint
 
 - Added `SOCIAL_LINK_PROGRESSION_RESEARCH.md` as a source-backed research handoff for the next Daily Plan integration session.
-- Working save context supplied in chat: May 28, 2011, protagonist Lv 30; Basketball/Basketball branch and Music/Music branch branches; current ranks Fool 3, Magician 3, Priestess 3, Hierophant 3, Chariot 2, Justice 2, Hermit 2, Strength 3, Temperance 2, Sun 3, Jester 2, Aeon 4; all five stats rank 2. This is not app seed data and must not be silently written into a user's local save.
+- Historical save snapshot supplied in chat (May 28, 2011; superseded by the later July 2011 progress update): protagonist Lv 30; Basketball and Music club branches; then-reported Social Link ranks and attributes. This is not current progress or app seed data and must not be silently written into a user's local save.
 - Research includes next-rank answer choices for the current links, hard vs conservative deadlines, Nanako/Dojima temporary story lockout and Golden January return, stat gate ladder, and approximate boss-level bands.
 - Important immediate targets from the supplied save: Expression 3 (Dojima progression), Knowledge 3 (Margaret unlock if encountered), Diligence 3 (hospital job), Courage 3 (best Chariot and Music-branch answer options, plus later Moon access). Hanged Man Understanding 3 is disputed across sources.
 - At Lv 30, the user is above the common Lv 23–28 recommendation for the current second-dungeon boss. Do not recommend unnecessary grinding. The next broad boss band is approximately Lv 35–40, subject to encounter and spoiler gates.
