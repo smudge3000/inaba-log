@@ -1136,3 +1136,53 @@ The daily candidate rows now use names such as Yukiko, Ai, Kou/Daisuke, Marie, S
 Night listings for party members and school friends are described as optional evening hangouts where appropriate, not automatically as Social Link rank-up events. Job-linked entries identify the Bus Stop and the relevant Daycare, Hospital Janitor or Tutor job; appearing in a guide list does not prove the player's job was accepted or the shift is personally available. Adachi's day/night locations remain distinct and rank-dependent. Dojima/Nanako share the family evening and availability depends on who is home. Hisano requires Devil Rank 4 and a Sunday/holiday. Ai requires Strength Rank 4 and Courage Rank 3. Naoki requires the post-June-8 introduction and repeated conversations; the link itself requires Understanding Rank 3.
 
 The June candidate lists remain source-attributed and conditional. Neoseeker's direct page is blocked, and the location sources are general English Golden guides/community references, not direct North American/USA Switch observations. This batch does not complete June's other 12 audit categories, nor does it verify every rank-specific location or save-dependent appearance.
+
+
+## June 1–30 — Zoel/Vita daily candidate comparison (2026-11-30)
+
+This is a separate transcription of Zoel's date-by-date **Available Social Link** lists, not a replacement for the Neoseeker June candidate lists already used by the June datebook. Zoel's guide identifies itself as a PlayStation Vita guide (version 0.83, updated 2013-01-14) and says much of its content was copied from the PS2 guide with Vita revisions. Treat it as a supplementary source, not direct North American/USA Switch confirmation. A name appearing in one guide and not the other is a source-list difference, not proof that the person is unavailable.
+
+Source: [Zoel — Persona 4 Golden Guide and Walkthrough, GameFAQs](https://gamefaqs.gamespot.com/ps4/370927-persona-4-golden/faqs/64387), June 1–30 daily walkthrough section (guide body identifies Vita). The datebook's Neoseeker lists remain separately attributable to [Neoseeker — June walkthrough](https://www.neoseeker.com/p4golden/June) (indexed search excerpts; direct page retrieval returned 403).
+
+| Date | Zoel daytime Social Link list | Zoel nighttime Social Link list | Separate hangouts / fixed-slot notes |
+|---|---|---|---|
+| June 1 | Yukiko (school lobby); Strength club; Eri (day-care bus stop); Margaret (Velvet Room); Fox (shrine) | Sayoko (hospital job route) | Chie at Shopping District at night is a separate hangout. |
+| June 2 | Sun club; Margaret; Fox | Sayoko; Nanako (home); Shu (tutor job route) | Fridge interaction. |
+| June 3 | Margaret; Fox | Sayoko; Dojima (home) | Quest 20 and cat/quest activity. |
+| June 4 | Margaret; Fox | None listed; evening restricted by story | Final day to rescue Kanji; Midnight Channel. |
+| June 5 | Yosuke (Junes); Chie (Shopping District South); Margaret; Fox; Hisano (riverbank; Devil Rank 4 prerequisite) | Nanako (home) | Chie and Yukiko at Shopping District at night are separate hangouts. |
+| June 6 | Day occupied by story event | Dojima (home) | Sports Club at Shopping District at night is a separate hangout. |
+| June 7 | Sun club; Margaret; Fox | Nanako (home); Shu (tutor job route) | Yosuke at Shopping District at night is a separate hangout. |
+| June 8 | Daytime restricted by story | Dojima (home); Sayoko (hospital job route) | Naoki introduction and bike/quest events are separate story interactions. |
+| June 9 | Yosuke (school 2F); Chie (school roof); Yukiko (school lobby); Kanji (Practice Building 1F); Strength club; Sun club; Ai (school lobby); Naoki (school lobby); Margaret; Fox | Dojima (home); Sayoko; Shu | Bike access, Okina City unlock and job-linked prerequisites are separate conditions. |
+| June 10 | Adachi (Junes / Shopping District South; rank-dependent) | Nanako (home); Shu | Yosuke, Yukiko and Sun club at Shopping District at night are separate hangouts. |
+| June 11 | Yosuke (school 2F); Chie (school roof); Kanji (Practice Building 1F); Strength club; Eri (bus stop); Margaret; Fox | Dojima (home) | Yukiko's phone invitation for June 12 is a separate trigger. |
+| June 12 | Yosuke (Junes); Yukiko (if June 11 call accepted); Kanji (Shopping District North); Hisano (riverbank); Margaret; Fox | Dojima (home) | Conditional Yukiko outing and Potato Salad cooking are separate events. |
+| June 13 | Yosuke (school 2F); Chie (school roof); Yukiko (school lobby); Sun club; Naoki (school lobby); Eri (bus stop); Margaret; Fox | None listed | Kanji and Sports Club at Shopping District at night are separate hangouts. |
+| June 14 | Sun club; Margaret; Fox | None listed; night restricted | Quest 32 and Nanako story event. |
+| June 15 | Margaret; Fox | Nanako (home); Sayoko (hospital job route) | Operation Babe Hunt 2.0 is a separate Okina City event. |
+| June 16 | None listed; daytime occupied by fixed event | Dojima (home); Sayoko; Shu | Junes shopping event. |
+| June 17 | None listed; school campout occupies the day | None listed; school campout occupies the night | Outdoor school event; Courage Rank 4 condition for the “Let's eat” choice. |
+| June 18 | None listed; school campout continues | None listed; evening restricted | Campout/bikini event. |
+| June 19 | Yosuke (Junes); Kanji (Shopping District North); Hisano (riverbank); Margaret; Fox | None listed; night restricted | Croco Fur / TV Shopping dates are separate shop-stock categories. |
+| June 20 | Yosuke (school 2F); Chie (school roof); Yukiko (school lobby); Strength club; Sun club; Naoki (school lobby); Eri (bus stop); Margaret; Fox | Dojima (home) | Classroom answer and fridge leftovers are separate interactions. |
+| June 21 | Sun club; Margaret; Fox | None listed; home-only Midnight Channel evening | Leftovers interaction is tied to the fixed evening sequence. |
+| June 22 | None listed; story event | None listed; story event | Rise story event and Midnight Channel. |
+| June 23 | None listed; story event | None listed; story event | Rise story event and Midnight Channel. |
+| June 24 | None listed; story event | None listed; story event | Star link unlock and Rise-dungeon information sequence. |
+| June 25 | Margaret; Fox | Nanako (home) | Rise dungeon becomes accessible if prerequisites are met. |
+| June 26 | Yosuke (Junes); Kanji (Shopping District North); Hisano (riverbank); Margaret; Fox | Nanako (home) | Chie, Yukiko and Naoki at Shopping District at night are separate hangouts. |
+| June 27 | Yosuke (school 2F); Chie (school roof); Yukiko (school lobby); Sun club; Naoki (school lobby); Eri (bus stop); Margaret; Fox | Dojima (home) | Classroom answer and fridge interaction are separate. |
+| June 28 | Chie (school roof); Yukiko (school lobby); Strength club; Sun club; Naoki (school lobby); Margaret; Fox | Nanako (home); Shu (tutor job route) | Bookstore restock is a separate category. |
+| June 29 | Yukiko (school lobby); Kanji (Practice Building); Strength club; Ai (school lobby); Naoki (school lobby); Margaret; Fox | Dojima (home); Sayoko (hospital job route) | Hamburger cooking is a separate event. |
+| June 30 | Yosuke (school 2F); Chie (school roof); Yukiko (school lobby); Kanji (Practice Building); Strength club; Sun club; Ai (school lobby); Naoki (school lobby); Margaret; Fox | Dojima (home); Sayoko (hospital job route); Shu (tutor job route) | Classroom answer and Quest 33 are separate. |
+
+### Reconciliation rules and immediate findings
+
+- Keep the Zoel list above independent from the Neoseeker day/night lists. Do not union the two sources into one supposedly complete roster, and do not interpret a candidate missing from one guide as a verified absence.
+- Keep Zoel's separate night-hangout notes out of the Social Link night list. Examples include Chie on June 1; Chie/Yukiko on June 5; Sports Club on June 6; Yosuke on June 7; Yosuke/Yukiko/Sun club on June 10; and Kanji/Sports Club on June 13.
+- Zoel's own June 1–30 list confirms several source differences already visible in the Neoseeker-derived datebook. Examples include June 1 Strength/Eri/Margaret/Fox vs Neoseeker's Yukiko/Ai/Strength/Marie; June 5 Hisano and the daytime roster vs Neoseeker's larger set; June 6 Dojima night; June 8 Dojima/Sayoko night; June 10 Adachi daytime; June 11 Yukiko phone trigger; and the campout / story-occupied slots June 17–24.
+- Some Zoel dates include candidates that are unlocked only by story progress or a job: Kanji from June 9, Naoki after the June 8 introduction and repeated conversations (Understanding Rank 3 to start the link), Sayoko after Hospital Janitor shifts, Shu through Tutor, Eri through Daycare Assistant, and Hisano after Devil Rank 4. These remain prerequisites, not guaranteed availability.
+- Zoel records June 11 as the Yukiko phone-call trigger and June 12 as the conditional outing. The Golden calendar matrix marks Phone 1 on June 12. Preserve this timing conflict; do not shift or collapse the trigger and outing.
+- This comparison is a source-reconciliation checkpoint only. It does not complete the remaining June categories, prove every route-specific appearance, or constitute direct North American Switch observation. The existing June datebook remains Neoseeker-derived for its primary day/night list until a deliberate UI/data change adds a separate alternate-source presentation.
+
