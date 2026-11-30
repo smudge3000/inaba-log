@@ -170,16 +170,45 @@ const julyFusionForecastAudit = {
   "2011-07-30": {status:"source_cross_checked",detail:"No special material is required; a random skill changes. Cross-listed in the Golden calendar, SAMURAI GAMERS and TenSquare3.",sources:["samuraiJuly","goldenCalendar","tenSquareFusionSwitch"]}
 };
 
+function calendarCoverageMayJobShiftRecord(date, record) {
+  return calendarCoverageJobShiftRecord(date, record, "05");
+}
 function calendarCoverageJuneJobShiftRecord(date, record) {
+  return calendarCoverageJobShiftRecord(date, record, "06");
+}
+function calendarCoverageJobShiftRecord(date, record, month) {
   const weekday = record?.weekday || "";
   const weather = Array.isArray(record?.weather) ? record.weather : [];
   const rainyAfternoon = /(rain|thunder)/i.test(String(weather[1] || ""));
-  const candidates = ["Potential job shift: Shiroku Pub Dishwasher (daily evenings; requires Understanding Rank 2; Friday/Saturday/Sunday include a pay bonus)."];
-  if (["Monday","Friday","Saturday"].includes(weekday) && !rainyAfternoon) candidates.push("Potential job shift: Daycare Assistant (Monday/Friday/Saturday afternoons in good weather).");
-  if (["Wednesday","Thursday","Friday"].includes(weekday)) candidates.push("Potential job shift: Hospital Janitor (Wednesday/Thursday/Friday evenings; requires Diligence Rank 3 / Strong).");
-  if (["Tuesday","Thursday","Saturday"].includes(weekday)) candidates.push("Potential job shift: Tutoring (Tuesday/Thursday/Saturday evenings; requires Understanding Rank 5 / Saintly).");
-  const detail = "Weekly timetable candidates: " + candidates.join(" ") + " Daily worktable options are Envelope Folder (daily), Translator (daily; Knowledge Rank 2) and Crane Folder (daily; Diligence Rank 2). Actual availability depends on accepting each job, meeting its stat gate, and having a free time slot; fixed story events can block a listed shift. These are reference candidates, not confirmed shifts in the user's save.";
-  return {value:candidates,detail,sources:["Megami Tensei Wiki Part-Time Jobs","GameFAQs Activities guide"]};
+  const newNightJobsPosted = month === "06" || date >= "2011-05-25";
+  const candidates = [
+    ["Envelope Constructor","Work table at Dojima Residence","Potential daily at-home shift; no stat gate; raises Diligence and pays by Diligence rank."]
+  ];
+  candidates.push(["Translator","Work table at Dojima Residence","Potential daily at-home shift; requires Knowledge Rank 2; raises Expression."]);
+  candidates.push(["Origami Crane Folder","Work table at Dojima Residence","Potential daily at-home work-table activity; requires Diligence Rank 2; raises Understanding; volunteer work with no salary. This is not one of the new May 25 night jobs."]);
+  if (["Monday","Friday","Saturday"].includes(weekday) && !rainyAfternoon) {
+    candidates.push(["Daycare Assistant","Bus stop → Day Care (afternoon)","Potential Monday/Friday/Saturday afternoon shift in good weather. Requires an accepted job; Eri's Temperance link starts on the second shift."]);
+  }
+  if (newNightJobsPosted) {
+    candidates.push(["Pub Dishwasher","Shiroku Pub, Central Shopping District (night)","Potential shift on any night from May 25. Source conflict on the Understanding gate: Megami Tensei Wiki and GameFAQs Activities list Rank 2; Neoseeker's indexed excerpt says Reliable / Rank 3; RPG Site does not state a gate. Pay also differs by guide. Confirm eligibility and pay in-game."]);
+    if (["Wednesday","Thursday","Friday"].includes(weekday)) {
+      candidates.push(["Hospital Janitor","Bus stop → Hospital (night)","Potential Wednesday/Thursday/Friday night shift from May 25; requires Diligence Rank 3 / Strong. Raises Courage. Sayoko's Devil link starts on the second hospital shift, not the first. Hospital work is listed as available in rainy weather."]);
+    }
+    if (["Tuesday","Thursday","Saturday"].includes(weekday)) {
+      candidates.push(["Tutor","Bus stop → Tutor's workplace (night)","Potential Tuesday/Thursday/Saturday night shift from May 25; requires Understanding Rank 5 / Saintly. Raises Expression and Knowledge and leads to Shu's Tower link."]);
+    }
+  }
+  const detail = "Potential shift candidates for " + weekday + ": " + candidates.map(x => x[0] + " — " + x[2]).join(" ") + " These are schedule candidates only. Applying for a job, accepting it, meeting its stat gate, receiving permission to leave home at night, completing an actual shift and activating a job-linked Social Link are separate states. Fixed story events or unavailable time slots can block a listed shift; no job acceptance or completed shift is assumed.";
+  return {
+    value:candidates,
+    detail,
+    sources:[
+      "Megami Tensei Wiki Part-Time Jobs",
+      "GameFAQs Activities guide",
+      "RPG Site Persona 4 Golden part-time jobs guide",
+      month === "05" ? "Neoseeker May walkthrough (indexed excerpts; direct page retrieval blocked)" : "Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)"
+    ]
+  };
 }
 function calendarCoverageDatebookRecord(date) {
   if (typeof mayCalendarData !== "undefined" && mayCalendarData[date]) return mayCalendarData[date];
@@ -246,7 +275,7 @@ function calendarCoverageForDate(date) {
       status = "source_conflict";
       sourceLabels = ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
     }
-    rows.push({key,label,status,detail:detail || (status === "not_researched" ? "Not researched or not indexed for this date. No absence is implied." : "An entry exists in the current index; independent category-level verification is still required."),sources:sourceLabels});
+    rows.push({key,label,status,detail:detail || (status === "not_researched" ? "Not researched or not indexed for this date. No absence is implied." : "An entry exists in the current index; independent category-level verification is still required."),sources:sourceLabels,value});
   };
   for (const [key,label,field] of calendarCoverageCategoryDefinitions) {
     let value = record ? record[field] : null;
@@ -302,7 +331,7 @@ function calendarCoverageForDate(date) {
       detail = juneShopStockAudit[date] || "";
       sourceLabels = juneShopStockSources[date] || [];
     } else if (key === "jobShifts") {
-      const shiftRecord = month === "06" ? calendarCoverageJuneJobShiftRecord(date, record) : null;
+      const shiftRecord = month === "05" ? calendarCoverageMayJobShiftRecord(date, record) : month === "06" ? calendarCoverageJuneJobShiftRecord(date, record) : null;
       value = shiftRecord ? shiftRecord.value : null;
       detail = shiftRecord ? shiftRecord.detail : "Exact shift dates, accepted-job prerequisites and completion state are not yet indexed for this month. Do not infer a shift from a job posting or a Social Link candidate.";
       sourceLabels = shiftRecord ? shiftRecord.sources : [];
