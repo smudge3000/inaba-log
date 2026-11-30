@@ -838,7 +838,7 @@ The audit source-cross-checks the 12 dates with records and records source-scope
 ### Terminology and unresolved details
 
 - July 13: retain “Sphenopalatine ganglioneuralgia.” GameRiv uses “Sphenopalatine ganglion neuralgia”; the majority of independently consulted answer references agree on the former. Do not create an alternate answer option without in-game evidence.
-- July 20: sources say “first answer/top option” for Kobo's kanji mistake but do not print the kanji itself. Keep the data as “First option (top)”; do not infer or invent the character.
+- July 20: SAMURAI GAMERS transcribes the top answer choice as 応, while RPG Site and GameFAQs identify it only as the first/top option. Keep the data as “First option (top)” until the glyph is independently confirmed for the North American Switch release; do not silently promote a single-guide transcription to Switch-confirmed wording.
 - Cooking answer records list the successful method only. Favorite Social Link recipients differ among guides and are not part of this answer category; do not add favorite-recipient claims to the answer data from this batch.
 
 ### Switch applicability and confidence
