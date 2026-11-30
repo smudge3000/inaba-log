@@ -141,9 +141,9 @@ The game does not have an official required protagonist level for every calendar
 
 These ranges vary by difficulty, equipment, party composition, skills, Persona builds and player comfort. They are recommendations, not gates. The Plan should show only the current encounter's safe range and the next relevant progression window after its reveal conditions are met. Never list later boss names, dungeon names, mechanics or level targets ahead of the seven-day and encounter-confirmation rules.
 
-## 6. UI/data integration requirements for next session
+## 6. Original UI/data integration handoff (implemented in v0.8.4)
 
-A first source-backed answer dataset is now integrated into the Social Link answer finder. Remaining progression panels should use normalized reference records separate from player state. Suggested records:
+The first source-backed answer dataset and the three progression panels are now integrated in the v0.8.4 candidate. Future additions should continue using normalized reference records separate from player state. The implemented record groups are:
 - Social Link deadline records: arcana/name, priority, deadline type (hard cutoff / temporary story lockout / conservative target / general window), date(s), return date if applicable, consequence, confidence, sources, encounter identity key.
 - Rank answer records: arcana, branch identity where needed (Basketball branch vs soccer branch; Music branch vs drama branch), from-rank, scene prompt identifier, best response(s), point values, stat requirements, alternate response, optional stat gain, source.
 - Social-stat milestones: stat, target rank, target date/window, required/optional/disputed type, affected link/job, rationale and sources.
