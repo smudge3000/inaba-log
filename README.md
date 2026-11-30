@@ -9,7 +9,7 @@ Inaba Log combines a date-based daybook, daily planning, quests, classroom and e
 ## Current release and next update
 
 - **Published:** v0.8.8. PR #41 is merged; GitHub Pages deployment [46453752265](https://github.com/smudge3000/p0gger0n1/actions/runs/46453752265) succeeded and post-merge smoke run [46453753212](https://github.com/smudge3000/p0gger0n1/actions/runs/46453753212) passed.
-- **In development:** Persona Index autocomplete and relevance-ranked fuzzy search on branch `feat/persona-smart-search-2026-11-30`, prepared as v0.8.9 with service-worker cache `inaba-web-v089-persona-smart-search-1`. It adds name suggestions across the 205-entry index, partial-prefix matching and small typo tolerance while keeping unconfirmed profile details hidden. This feature is not published yet.
+- **In development:** Persona Index autocomplete and relevance-ranked fuzzy search in [PR #42](https://github.com/smudge3000/p0gger0n1/pull/42), branch `feat/persona-smart-search-2026-11-30`, prepared as v0.8.9 with service-worker cache `inaba-web-v089-persona-smart-search-1`. It adds name suggestions across the 205-entry index, partial-prefix matching and small typo tolerance while keeping unconfirmed profile details hidden. Push smoke run 46456597758 passed 620/620; publication is pending PR review/merge.
 
 ## Using the guide
 
