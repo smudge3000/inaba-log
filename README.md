@@ -248,3 +248,8 @@ Platform limits remain explicit: several answer sources are general P4G or Vita 
 PR #54 is merged to main as 84af622fafaed91259a95235901122d3eed5f2da. The post-merge smoke suite passed 656/656 (https://github.com/smudge3000/p0gger0n1/actions/runs/46518547125); GitHub Pages build/deployment succeeded (https://github.com/smudge3000/p0gger0n1/actions/runs/46518544348). The final PR-head wording correction is included in the merge; the earlier-head run #1103 failed 655/656 and remains recorded as a failed earlier checkpoint. The live URL could not be fetched during verification, so no live visual QA is claimed.
 
 The May 25 entry now includes Pub Dishwasher and distinguishes it from the pre-existing Origami Crane Folder job. The Pub Dishwasher Understanding gate remains disputed across sources. May 23–31 daily candidate lists also disagree between Neoseeker indexed excerpts and Zoel's Vita guide. June 1 has a concrete named-candidate disagreement, and the June calendar still uses generic Arcana candidate pools. See SOURCES.md for the source-by-source checkpoint. The May–June 39-date / 13-category completeness audit remains in progress; this is not a claim of completeness.
+
+
+## Latest job-shift audit checkpoint — 2026-11-30
+
+The May–June job-shift audit now records date-specific potential shifts separately from job application, acceptance, stat gates, night permission and completed work. The Pub Dishwasher Understanding gate is explicitly a source conflict (Rank 2 vs Reliable/Rank 3 vs no gate stated), not a settled requirement. Origami Crane Folder remains an at-home work-table job. See SOURCES.md; these are reference candidates, not saved player job state.
