@@ -7,24 +7,53 @@ This handoff supersedes older current snapshots below. Historical notes remain f
 - Repository: smudge3000/p0gger0n1; default branch main; GitHub Pages only. Never use Netlify.
 - Published application release: v0.8.9.
 - v0.8.9 application release commit: 7d83724d13adaf3fdec00e5a7587f46d7995eb21.
-- PRs #38, #39, #40, #41 and #42 merged. GitHub Pages deployment 46457247234 succeeded for v0.8.9; post-merge main smoke run 46457248895 passed 620/620. Previous v0.8.8 deployment 46453752265 succeeded; PR #41 smoke run 46453334693 passed 617/617.
-- Published service-worker cache: inaba-web-v089-persona-smart-search-1.
+- PRs #38, #39, #40, #41 and #42 merged. Latest main GitHub Pages deployment 46457926650 succeeded; latest main smoke run 46457926681 passed 620/620. v0.8.9 remains the published release until the v0.8.10 candidate is reviewed, merged and deployed.
+- Published service-worker cache: `inaba-web-v089-persona-smart-search-1`. Candidate v0.8.10 cache: `inaba-web-v0810-july-study-spoiler-policy-1`.
 - July fusion forecast batch published: 12 of 14 dates source-cross-checked; July 1 indexed/unverified; July 18 source conflict (Power Charge vs Charge); July 24 Pyro Jack / Jack-o'-Lantern reconciled as an English/localized name alias.
 - July daily daytime/nighttime candidate arrays remain general-guide evidence, not Switch-specific in-game confirmation. Route/rank conditions remain conditional.
 - TenSquare3's GameFAQs P4G guide is linked from the Switch game page but its guide heading says XBSX. Treat it as a shared English Golden reference with an explicit platform caveat. The Switch review supports broad Golden content parity but is not a fact-specific in-game test.
-- Main v0.8.8 aggregate across 2,496 date/category rows: 2,003 not researched; 238 indexed/unverified; 79 verified no entry; 32 conditional; 57 source conflicts; 36 save-dependent; 51 cross-checked.
-- PR #41 is merged and published. July classroom/cooking research adds source provenance and coverage for 17 answer records across 12 dates, plus 19 source-scoped no-entry dates. The next task is to resume the other 11 July calendar categories in small source-verifiable batches.
-- No save/schema/localStorage/JSON backup changes, no personal progress or accepted-job defaults, no encounter-confirmation or seven-day future-detail boundary changes. No visual QA has been performed; do not claim otherwise.
+- Published v0.8.8 aggregate across 2,496 date/category rows: 2,003 not researched; 238 indexed/unverified; 79 verified no entry; 32 conditional; 57 source conflicts; 36 save-dependent; 51 cross-checked. The v0.8.10 candidate's revised aggregate is 2,003 not researched; 232 indexed/unverified; 79 verified no entry; 32 conditional; 58 source conflicts; 36 save-dependent; 56 cross-checked.
+- PR #41 is merged and published. July classroom/cooking research adds source provenance and coverage for 17 answer records across 12 dates, plus 19 source-scoped no-entry dates. The current v0.8.10 candidate adds the July 11–17 study category; ten July categories remain after this batch. The next category is optional evening hangouts, audited separately from regular Social Link availability, phone invitations and special day-off invitations.
+- No save/schema/localStorage/JSON backup changes, no personal progress or accepted-job defaults. The v0.8.10 candidate revises display-only encounter gating for generic reference information; acquisition, route, provenance and story-specific details remain encounter-gated. The seven-day future-detail boundary is preserved. No visual QA has been performed; do not claim otherwise.
 - The user cannot independently inspect future dates beyond their current in-game progress. The assistant owns future-date source, code/data-path and automated-test QA; never ask the user to visually confirm inaccessible dates.
+
+
+## Current working branch — v0.8.10 candidate (not published)
+
+- Branch: `research/july-study-visibility-2026-11-30`; base: latest `main` commit `1e72f65207e8ae3fce383ae4192aad4ef1d2bc18`.
+- Scope: July 11–17 study-opportunity source audit and datebook records; revised display rules for generic Persona/enemy reference details and Daily Plan interactions; reached-floor Bathhouse enemy names; smoke-test updates; service-worker cache bump; README, ROADMAP, SOURCES, AI_WORKING_README and PERSONA_RESEARCH_SPEC updates.
+- July study states: July 11–15 are source-cross-checked; July 16 remains source-conflict because the Neoseeker candidate list differs from TenSquare3's XBSX per-Social-Link tables and Zoel's Vita walkthrough; July 17 is a conditional entry with multi-source support because it requires accepting the July 15 phone invitation. No other July date is marked verified-no-entry for this category. Neither XBSX nor Vita sources establish North American Switch availability.
+- Platform caveat: no source in this batch is a direct North American Switch observation. Neoseeker/Ludo are general English Golden guides; TenSquare3 identifies its guide as XBSX; the Steam walkthrough is a PC/community guide. Do not claim Switch in-game verification.
+- Revised coverage aggregate: 2,003 not researched; 232 indexed/unverified; 79 verified no entry; 32 conditional; 58 source conflicts; 36 save-dependent; 56 cross-checked (2,496 total).
+- Display policy: generic Persona stats/affinities/natural skills/inheritance/fusion ingredients and generic enemy names/levels/HP/weaknesses do not require encounter confirmation. Daily Plan people/interactions/conditions/activity details are visible for the tracked date and the next seven days. All future daily details, including missable specifics, remain protected beyond seven days; only generic future-reminder labels may appear. Acquisition, route, provenance, major story details, later-area progression and boss/story content remain protected. Seen remains a progress marker, not a display gate.
+- No save keys/schema, localStorage, JSON backup/restore, personal progress defaults or accepted-job defaults change. Preserve all existing safeguards.
+- Future-date QA completed so far: inspected July data records, the coverage-audit override and source labels, `index.html` datebook builders including `dailyPlanDatebookContent()`, the Persona and enemy reference renderers, `data/bathhouse.js`, `sw.js`, and smoke-test assertions. A prior PR smoke run failed 612/626 on an earlier head. Subsequent runs corrected a duplicate const declaration and non-exported timeline-helper calls. Run 46477946296 then failed 10 assertions (619/629) because tests queried the datebook fragment instead of the full Plan, used a generic schedule list instead of the selected date's actual candidates, expected old Persona copy, and checked raw source IDs rather than displayed source labels. Those assertions were corrected; activity details now mask unrelated identities while retaining current-day candidate names. Run 46479188279 then executed 629 checks and failed three: two tests wrongly expected details more than seven days ahead, and the combat test searched for a global masked-identity placeholder rather than verifying the generic enemy row and absence of Seen progress. Those assertions now match the spoiler boundary and row-level Seen state. Run 46479589895 stopped at a test TypeError because the test accessed an unexported filters object; that access was removed. Run 46479846546's diagnostics showed both Plan tests passed the slot name `Daytime`, while the renderer expects `Afternoon` for dayLinks (and treats other slot names as nighttime). Both tests now use `Afternoon`; date state is set directly for focused renderer checks to avoid unnecessary full-page renders. Run 46480957716 then passed all 629/629 smoke checks on the tested head. After the location visibility refinement, run 46481257110 failed one assertion because the test treated the location label “Dojima residence” as an unconfirmed Social Link reveal. The location is relevant to today's Nanako activity and should remain visible; the test now checks candidate headings and activity notes separately. The corrected assertion is covered by the subsequent passing code/test runs below. Run 46481639477 then stopped on an invalid regular-expression literal in the new hangout assertion; it has been replaced with simple string extraction. A later review caught that the candidate had made missable specifics visible beyond seven days; that exception was removed, and tests now cover both current-day missable visibility and future hiding. Code/test head `7bcb3c1d041071dc35b32f5bef85812d5d19edc5` passed 631/631 in run 46482519651. The subsequent documentation-only ROADMAP checkpoint `0ef80797f14becc092d3ec1bb2942e7f4580ad88` passed 631/631 in run 46482572154; the latest handoff/docs checkpoint `9c952eec6e590041a28f1ab9b546a73bf7babc99` passed 631/631 in run 46483108855. The static spoiler identity catalogue is cached for performance. Visual QA has not been performed.
+- PR #44 is open against main. The corrected code/test checkpoint `7bcb3c1d041071dc35b32f5bef85812d5d19edc5` and subsequent documentation checkpoint `0ef80797f14becc092d3ec1bb2942e7f4580ad88` both passed 631/631. This handoff refresh is documentation-only; retrieve the exact live head and verify its latest PR run before merge. Inspect the complete diff and use the authorized routine merge only after required checks pass. Verify the resulting GitHub Pages deployment before calling v0.8.10 published. Do not modify PRs #31 or #32.
+
+## Current user-facing communication requirements
+
+- Start every update with a plain-English TL;DR.
+- Explain what changed, why, source support, remaining uncertainty, what the user should check on the live site, and whether it is published.
+- Do not ask the user to inspect inaccessible future dates. The assistant owns future-date source, data-path and automated QA.
+- End every GitHub update chat with a fresh copy-ready continuation prompt.
+
+## Current spoiler display policy (supersedes older broad encounter-gating instructions below)
+
+- Persona Index: names remain searchable across all 205 records. For the 90 full profiles, show generic base stats, affinities, natural skills, inheritance information and fusion ingredients without encounter confirmation. Keep the 115 summary-only records summary-only. Acquisition methods, story/route prerequisites, Shuffle Time locations, source disagreements and field-level provenance remain encounter-gated.
+- Fusion finder: show generic ingredient names, levels and Arcana without encounter confirmation. Owned/favorite status remains based only on the user's local roster.
+- Enemy reference: show generic enemy names, levels, HP and weaknesses in currently available indexed dungeons without a Seen flag. Seen is a personal progress tracker. Later-area progression gates and boss/story-specific information remain protected.
+- Daily Plan: show names and details of people/things the player can interact with on the tracked in-game day and within the next seven in-game days. No encounter confirmation is required for this datebook information. All future daily details, including missable specifics, remain protected beyond seven days; only generic future-reminder labels may appear.
+- Keep spoiler safety, source-verification confidence, personal encounter confirmation, and date-specific availability/prerequisites as four independent dimensions. Safe-to-display information may still be indexed/unverified, conditional, source-conflicted or save-dependent; do not hide it solely because verification is incomplete.
+- Do not confuse generic gameplay information with major story revelations. Keep story/route details protected. This policy changes display behavior only; it does not change research confidence or confirm that a conditional activity will occur.
 
 ## Completed task — Persona Index autocomplete and fuzzy search (v0.8.9 published)
 
 - PR #42: https://github.com/smudge3000/p0gger0n1/pull/42 (squash-merged to main at `7d83724d13adaf3fdec00e5a7587f46d7995eb21`).
 - Proposed app version: v0.8.9; service-worker cache: `inaba-web-v089-persona-smart-search-1`.
 - The Persona Index search now provides a native datalist of the 205 canonical names, relevance-ranked exact/prefix/word-prefix/substring/subsequence matching and conservative edit-distance tolerance for small typos. Example: `iz` and `izanagii` should find Izanagi.
-- Searchable details remain spoiler-gated: unconfirmed Persona searches use names, Arcana and approved aliases only; skills, affinities, acquisition and locations are searchable only after encounter confirmation. The suggestion list is names-only and does not confirm encounters.
+- In the v0.8.10 candidate, generic Persona stats, affinities, natural skills, inheritance and fusion ingredients are visible for all 90 full profiles without encounter confirmation. Acquisition routes, story prerequisites, Shuffle Time locations, source conflicts and provenance remain encounter-gated. The other 115 ingredient records remain summary-only. Name suggestions do not confirm encounters.
 - Tests added for the 205-name suggestion list, the `iz` prefix and typo-tolerant Izanagi match. PR smoke passed 620/620 and post-merge main smoke run 46457248895 passed 620/620. GitHub Pages deployment 46457247234 succeeded.
-- No Persona data records, save keys/schema, localStorage, JSON backup/restore, player defaults, encounter-confirmation behavior or seven-day future-detail boundary are changed.
+- No Persona data records, save keys/schema, localStorage, JSON backup/restore or player defaults are changed by the v0.8.9 search release. The separate v0.8.10 candidate intentionally adjusts generic-reference display gates while retaining story/route safeguards and the seven-day future-detail boundary.
 - The user's requested future generalization is a reusable search pattern for other app indexes. This release intentionally covers only the Persona Index; broader rollout remains a future task.
 
 ## July classroom and cooking answer batch — merged to main
@@ -34,7 +63,7 @@ This handoff supersedes older current snapshots below. Historical notes remain f
 - The coverage audit cross-checks the 12 dates with records and source-reviews 19 dates as no classroom/exam/cooking-answer entry. July 23 is the fifth/final exam day but has no selectable test question; post-exam dialogue options remain outside this answer category.
 - July 13's “Sphenopalatine ganglion neuralgia” variant is documented; keep “Sphenopalatine ganglioneuralgia” as the canonical wording. July 20 remains “First option (top)”: SAMURAI GAMERS prints 応, while RPG Site and GameFAQs identify the answer by position; the glyph is not Switch-confirmed.
 - Platform caveat: GameFAQs school and Activities guides identify themselves as Vita; TenSquare3's boxed-lunch guide says XBSX. Other English Golden answer guides are not Switch-only. RPG Site and SlashGear Switch reviews support broad parity only, not direct testing of each answer on Switch. Never label this batch Switch-observed.
-- Source verification and code/data-path verification are complete: inspected `schoolAnswers`, `answerRows()`, the datebook builders including `dailyPlanDatebookContent()`, coverage audit logic, `sw.js` and the smoke tests. The 12 answer dates and 19 source-scoped no-entry dates are independently mapped; the seven-day future-detail boundary and explicit future-answer toggle are tested. PR #41 smoke run 46453334693 passed 617/617. The v0.8.8 code is merged to main, but its Pages deployment and main-push smoke run are not independently verifiable in this session. Visual QA has not been performed. Do not ask the user to inspect future dates.
+- Source verification and code/data-path verification are complete: inspected `schoolAnswers`, `answerRows()`, the datebook builders including `dailyPlanDatebookContent()`, coverage audit logic, `sw.js` and the smoke tests. The 12 answer dates and 19 source-scoped no-entry dates are independently mapped; the seven-day future-detail boundary and explicit future-answer toggle are tested. PR #41 smoke run 46453334693 passed 617/617. v0.8.8 is included in the verified v0.8.9 GitHub Pages deployment 46457926650; post-merge main smoke run 46457926681 passed 620/620. Visual QA has not been performed. Do not ask the user to inspect future dates.
 
 
 ## Mandatory research target and future-date QA requirements (2026-11-30)
@@ -1148,19 +1177,54 @@ This section supersedes older release, priority, Persona-coverage and next-task 
 - Public source files are not encrypted.
 - Automated smoke tests use a mocked DOM. Do not claim real desktop/mobile/offline visual QA unless performed.
 
-### Current next sequence
+### Current next sequence (supersedes the older Persona-first queue)
 
-1. Reconcile and index the P4G skill-card catalogue: first-acquisition routes, Shuffle Time rank/dungeon evidence, Chagall Persona/level, Marie prices, Tanaka alternatives and source conflicts.
-2. Add curated recipe-specific inherited-skill chains, checking every intermediate recipe, skill donor, level/card source and receiving inheritance category. Do not represent a guide route as a universal planner.
-3. Resolve or explicitly retain the nine provisional Ailment inheritance profiles.
-4. Resolve or explicitly retain the four disputed Support inheritance profiles.
-5. Reconcile the skill-name terminology disagreement.
-6. Reconcile the 241-versus-240 recipe-count disagreement.
-7. Research Triangle Spread only after the preceding work is satisfactorily addressed.
-8. Only then begin fishing and bug-catching, followed by gardening and other roadmap items.
+1. Finish review and automated QA for open PR #44, the v0.8.10 candidate. Run 46478911604 stopped on a duplicate test variable before executing; it was renamed. Run 46479188279 failed three assertions about far-future card visibility and the combat Seen check; those assertions were corrected. Retrieve the current PR head and require a fresh successful smoke run before any merge.
+2. Keep v0.8.9 as the published release until PR #44 is fully verified. Do not merge or publish while checks are failing, queued or missing.
+3. After the study batch is validated, the next July calendar category is **optional evening hangouts**, in small date-scoped, source-verifiable batches. Do not conflate them with regular Social Link availability, phone invitations, day-off invitations or other optional outings.
+4. Continue remaining July categories according to ROADMAP.md and SOURCES.md. Preserve all separate coverage states and source disagreements; do not fill missing arrays merely to remove warnings.
+5. Resume the Persona research backlog only after the current July calendar work is appropriately checkpointed.
 
-Do not begin December–January calendar research without separate authorization. The latest confirmed in-game date remains May 23, 2011.
+The July study batch covers July 11–17: July 11–15 are source-cross-checked; July 16 remains a source conflict with platform-limited candidate-list differences; July 17 is conditional on accepting the July 15 invitation, although the event/reward has multi-source support. July 12 TenSquare3 cross-checks all three after-school candidates. No source in this batch is a direct North American Nintendo Switch observation. The other 24 July dates remain not researched for study opportunities.
 
+### Required next-chat continuation prompt
+
+Continue Inaba Log from the live GitHub repository.
+
+Repository: https://github.com/smudge3000/p0gger0n1
+Live site: https://smudge3000.github.io/p0gger0n1/
+Default branch: main
+Hosting: GitHub Pages ONLY. Never use Netlify.
+
+Published release: v0.8.9.
+Last verified main commit: 1e72f65207e8ae3fce383ae4192aad4ef1d2bc18.
+Published application release commit: 7d83724d13adaf3fdec00e5a7587f46d7995eb21.
+Latest verified Pages deployment: 46457926650 (successful).
+Latest verified main smoke: 46457926681 (620/620 passed).
+Published cache: inaba-web-v089-persona-smart-search-1.
+
+PR #44 is open on branch research/july-study-visibility-2026-11-30. Re-fetch its current head, changed files, open PR list, branch list and Actions before editing. PRs #31 and #32 are unrelated and must remain untouched.
+
+Latest smoke run 46478911604 stopped before executing because tests/smoke.cjs redeclared firstBathhouseEnemy. The new assertion now uses combatBathhouseEnemy. Earlier runs also exposed stale assertions for the Daily Plan, timeline toggle helpers, current-date candidate records, Persona notice wording and displayed source labels; those have been corrected. A fresh PR-triggered run is required on the latest head. Do not assume any earlier smoke result validates the current head. Visual QA has not been performed.
+
+The current PR #44 candidate:
+- Adds July 11–17 study candidate data and source audit.
+- Refines generic Persona/enemy reference visibility and current/near-future Daily Plan information.
+- Keeps 90 full Persona profiles and 115 summary-only records.
+- Keeps acquisition/story/provenance details encounter-gated.
+- Keeps the seven-in-game-day future-detail boundary and all save-data safeguards.
+- Does not expand intelligent search beyond the Persona Index.
+- Keeps July 17 conditional on accepting the July 15 phone invitation.
+- Keeps July 16 as a source conflict, not a confirmed candidate list.
+- Is not merged or published.
+
+Source/platform policy: research exclusively for Persona 4 Golden, North American/USA Nintendo Switch. Prioritize Switch-specific evidence. North American PS Vita references may supplement only when equivalence is established. XBSX, Vita, PC/Steam and general Golden guides must retain explicit platform caveats. No source in the July study batch directly observes the North American Switch version.
+
+Next action: inspect the latest PR #44 Actions run and fix only verified failures. Do not merge or publish until the current head passes the required smoke suite and the resulting GitHub Pages deployment is independently verified. Once the study batch is accepted, use ROADMAP.md and SOURCES.md to start optional evening hangout research in small batches.
+
+Preserve the refined spoiler policy, source provenance, all coverage classifications, accepted-quest deadline personalization, no personal save progress or accepted jobs in defaults, existing save keys/schema, localStorage compatibility, JSON backup/restore and encounter confirmation. Ask before migrations, save/schema changes or material product-scope decisions.
+
+Every update starts with a plain-English TL;DR. Explain what changed, why, sources, uncertainty, what should be checked on the live site and publication status. Never claim visual QA unless performed. End every GitHub update chat with a fresh copy-ready continuation prompt.
 ### Required next-chat continuation prompt
 
 Continue Inaba Log from the live GitHub repository. Last verified PR #33 HEAD was `a5de2092558cdfb05dc0742bdc98b818a370e9e5`; Actions run 46326605588 passed 487/487 on that exact documentation-synchronized checkpoint. The latest application-code checkpoint remains 0365e563af83cd5a10b2e78eb7100b35c053b14a and passed 487/487 in run 46325351644. Recheck the actual current branch head and latest Actions run before editing.

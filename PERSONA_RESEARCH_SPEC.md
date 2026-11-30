@@ -6,9 +6,11 @@
 **First complete Persona indexing milestone:** Base levels 1–40 inclusive  
 **Database ambition:** All 205 Persona 4 Golden Personas  
 **Fusion scope:** Normal two-Persona fusion and fixed special fusion  
-**Spoiler policy:** Future content hidden by default
+**Spoiler policy:** Generic Persona combat/fusion reference fields visible; acquisition, route, provenance and major story details remain encounter-gated
 
 This document defines the agreed scope and data requirements. Section 11 records the current implementation and verification status; the all-205 Persona compendium remains a longer-term target.
+
+**Current display-policy override (2026-11-30):** This supersedes older broad instructions below that required all Persona details to remain hidden until encounter confirmation. Generic Persona combat and fusion data is reference information and should be visible for every full profile. Keep acquisition, story/route prerequisites, Shuffle Time locations and provenance protected. Do not change the 90 full-profile / 115 summary-only data boundary, save schema or personal-progress safeguards.
 
 ## 1. Product goals
 
@@ -21,7 +23,7 @@ The catalogue ambition remains all 205 Golden Personas. The first complete Perso
 
 ### Persona Index search behavior
 
-The published v0.8.9 Persona Index supports responsive lookup across all 205 canonical Persona names without weakening encounter-confirmation safeguards. Provide browser-native name suggestions while typing, relevance-ranked partial/prefix matching, and conservative tolerance for small spelling errors. Search ranking may use public name, canonical name, Arcana and approved aliases for every record; skills, affinities, acquisition and other profile fields may participate only after that Persona's encounter is confirmed. Suggestions are name-only navigation and never count as encounter confirmation. A match or suggestion must not reveal profile details, story associations, acquisition locations or future content. Keep the current 90 full-profile / 115 summary-only distinction intact.
+The published v0.8.9 Persona Index supports responsive lookup across all 205 canonical Persona names with browser-native suggestions, relevance-ranked partial/prefix matching and conservative tolerance for small spelling errors. The v0.8.10 candidate retains this search behavior and exposes generic reference fields for the 90 full profiles without encounter confirmation: base stats, affinities, natural skills, inheritance rules and fusion ingredients. Acquisition methods, story/route prerequisites, Shuffle Time locations, source disagreements and provenance remain encounter-gated. The other 115 ingredient records remain summary-only. Suggestions do not count as encounter confirmation. Keep story-specific and future narrative content protected.
 
 ## 2. Player-specific progress and privacy
 

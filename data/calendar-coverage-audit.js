@@ -8,6 +8,7 @@ const calendarCoverageSourceLabels = {
   neoseekerJune: "Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)",
   samuraiJuly: "SAMURAI GAMERS July walkthrough",
   neoseekerJuly: "Neoseeker July walkthrough",
+  zoelJulyVita: "Zoel/GameFAQs Persona 4 Golden walkthrough (Vita guide; supplementary only)",
   neoseekerAugust: "Neoseeker August walkthrough",
   neoseekerSeptember: "Neoseeker September walkthrough",
   neoseekerOctober: "Neoseeker October walkthrough",
@@ -34,7 +35,10 @@ const calendarCoverageSourceLabels = {
   gamefaqsVitaAnswers: "GameFAQs Persona 4 Golden School Questions guide (Vita)",
   gamefaqsActivitiesVita: "GameFAQs Persona 4 Golden Activities guide (Vita)",
   tenSquare3LunchXbsx: "TenSquare3 GameFAQs boxed-lunch guide (XBSX heading)",
-  megatenCooking: "Megami Tensei Wiki Persona 4 Golden Cooking list"
+  megatenCooking: "Megami Tensei Wiki Persona 4 Golden Cooking list",
+  ludoJuly: "Ludo.guide Persona 4 Golden July walkthrough (community-verified; July 1–16)",
+  tenSquareOptionalEventsXbsx: "TenSquare3 Optional Events guide (XBSX heading; shared P4G reference only)",
+  steamJulyGuide: "Steam Community Persona 4 Golden achievement walkthrough (community guide)"
 };
 function calendarCoverageSourceDisplay(sourceId) {
   return calendarCoverageSourceLabels[sourceId] || sourceId;
@@ -88,6 +92,16 @@ const juneBookDateAudit = {
 // July school/cooking answer audit. Cooking dates are the evening preparation dates,
 // not the following school-day lunch dates. Source status is reference research, not Switch
 // in-game observation. Broad port-parity reviews do not test each answer individually.
+const julyStudyActivitiesAudit = {
+  "2011-07-11": {status:"source_cross_checked",detail:"Neoseeker and the community-verified Ludo July walkthrough both record studying with the group during the fixed daytime story event. It does not create an extra free-time appointment. These are independent English Golden walkthrough references, not direct North American Switch observations.",sources:["neoseekerJuly","ludoJuly"]},
+  "2011-07-12": {status:"source_cross_checked",detail:"Neoseeker lists after-school study with Yosuke, Chie or Yukiko. TenSquare3's XBSX per-Social-Link tables independently index July 12 Study entries under Yosuke, Chie and Yukiko. Ludo records a separate at-home evening study; do not conflate the two. Multiple Golden guide references support a study opportunity, but this is not direct Switch in-game verification.",sources:["neoseekerJuly","tenSquareOptionalEventsXbsx","ludoJuly"]},
+  "2011-07-13": {status:"source_cross_checked",detail:"Neoseeker and the community-verified Ludo July walkthrough independently list study with Kanji. Ludo also describes a separate at-home evening study. These are English Golden guide references, not direct North American Switch observations.",sources:["neoseekerJuly","ludoJuly"]},
+  "2011-07-14": {status:"source_cross_checked",detail:"Neoseeker lists study with Yukiko, and TenSquare3's optional-events table independently indexes a July 14 Yukiko Study event. TenSquare3 identifies its guide as XBSX, so this is a cross-check across Golden guide references, not direct Switch in-game verification.",sources:["neoseekerJuly","tenSquareOptionalEventsXbsx"]},
+  "2011-07-15": {status:"source_cross_checked",detail:"Neoseeker and the community-verified Ludo July walkthrough list study with Rise and specify that it increases Knowledge without relationship points. These are guide cross-checks, not direct North American Switch observations. Both also distinguish the separate room-entry invitation for the July 17 study event.",sources:["neoseekerJuly","ludoJuly"]},
+  "2011-07-16": {status:"source_conflict",detail:"Neoseeker lists Yosuke, Chie, Rise and Kanji as candidates. TenSquare3’s XBSX per-Social-Link tables list July 16 Study entries under Yosuke (Magician), Kanji (Emperor) and Chie (Chariot), but not Rise; the Vita-only Zoel/GameFAQs walkthrough also lists Yosuke, Chie and Kanji without Rise. Preserve this candidate-list disagreement: both corroborating references are platform-limited and neither establishes North American Switch availability or proves Rise is unavailable there.",sources:["neoseekerJuly","zoelJulyVita","tenSquareOptionalEventsXbsx"]},
+  "2011-07-17": {status:"conditional_entry",detail:"Neoseeker and the Steam community achievement walkthrough record the conditional group study and the “I'm allergic to math” choice for the Poly-land book. SAMURAI GAMERS independently lists the July 17 holiday event, Kou's invitation and the Poly-land reward. Availability is conditional on accepting the July 15 phone invitation; it is not a separate free-time appointment. Source support is cross-checked, but the date-specific audit state remains conditional. These are general Golden references, not Switch-specific in-game observations.",sources:["neoseekerJuly","samuraiJuly","steamJulyGuide"]}
+};
+
 const julyClassroomCookingAudit = {
   "2011-07-04": {status:"source_cross_checked",detail:"Classroom answer: Pascal (choice 1). RPG Site, Push Square, PC Gamer, SAMURAI GAMERS and the GameFAQs Golden school guide agree. The GameFAQs guide body identifies itself as VITA; Switch port reviews support broad content parity only, not direct testing of this question on Switch.",sources:["rpgSiteAnswers","pushSquareAnswers","pcGamerAnswers","gamefaqsVitaAnswers","samuraiJuly"]},
   "2011-07-06": {status:"source_cross_checked",detail:"Cooking preparation date: Daigaku-imo; choose Deep fry them (choice 2). This prepares lunch for July 7. SAMURAI GAMERS, the GameFAQs Activities guide (Vita), TenSquare3 (XBSX heading) and the Golden Cooking list agree. No Switch-specific in-game observation is claimed.",sources:["samuraiJuly","gamefaqsActivitiesVita","tenSquare3LunchXbsx","megatenCooking"]},
@@ -174,6 +188,7 @@ function calendarCoverageForDate(date) {
     if (key === "dayOffInvites" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "studyActivities" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "jobShifts" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
+    if (key === "studyActivities" && month === "07" && julyStudyActivitiesAudit[date]) status = julyStudyActivitiesAudit[date].status;
     if (key === "classroomCooking" && answers.length) status = "indexed_unverified";
     if (key === "classroomCooking" && month === "06" && ["2011-06-08","2011-06-12","2011-06-13","2011-06-15","2011-06-20","2011-06-27","2011-06-29","2011-06-30"].includes(date)) status = "source_cross_checked";
     if (key === "classroomCooking" && month === "07" && answers.length && julyClassroomCookingAudit[date]?.status === "source_cross_checked") status = "source_cross_checked";
@@ -201,7 +216,10 @@ function calendarCoverageForDate(date) {
     let value = record ? record[field] : null;
     let detail = "";
     let sourceLabels = [];
-    if (key === "classroomCooking") {
+    if (key === "studyActivities" && month === "07" && julyStudyActivitiesAudit[date]) {
+      detail = julyStudyActivitiesAudit[date].detail;
+      sourceLabels = julyStudyActivitiesAudit[date].sources.map(calendarCoverageSourceDisplay);
+    } else if (key === "classroomCooking") {
       value = answers;
       detail = answers.length ? "A date-specific classroom or cooking answer is indexed; verify wording, time period and source agreement." : "";
       if (date === "2011-06-12") detail = "The cooking method is listed by both June guides; the English wording varies slightly (mash/smash while hot). Treat the in-game lunch prompt as final.";
