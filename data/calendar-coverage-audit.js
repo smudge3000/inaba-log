@@ -78,7 +78,7 @@ const juneBookDateAudit = {
 };
 
 const julyFusionForecastAudit = {
-  "2011-07-01": {status:"source_cross_checked",detail:"July 1 stats-increase forecast is listed by both SAMURAI GAMERS and the Golden calendar. TenSquare3's dated forecast table does not list July 1; that omission is not treated as contrary evidence.",sources:["samuraiJuly","goldenCalendar"]},
+  "2011-07-01": {status:"indexed_unverified",detail:"SAMURAI GAMERS lists a July 1 stats-increase forecast. The Golden calendar also lists it but is derived from a Japanese guidebook and is supplementary only; TenSquare3 does not list July 1. No second North American/English P4G source in this batch independently confirms this date, so retain indexed/unverified pending stronger Switch/NA evidence.",sources:["samuraiJuly","goldenCalendar"]},
   "2011-07-04": {status:"source_cross_checked",detail:"Random skill-change forecast is cross-listed in the Golden calendar, SAMURAI GAMERS and TenSquare3's P4G fusion-forecast table.",sources:["samuraiJuly","goldenCalendar","tenSquareFusionSwitch"]},
   "2011-07-05": {status:"source_cross_checked",detail:"Fusing an Emperor-Arcana Persona adds a Support skill. Cross-listed in the Golden calendar, SAMURAI GAMERS and TenSquare3.",sources:["samuraiJuly","goldenCalendar","tenSquareFusionSwitch"]},
   "2011-07-08": {status:"source_cross_checked",detail:"No special material is required; the forecast increases stats. Cross-listed in the Golden calendar, SAMURAI GAMERS and TenSquare3.",sources:["samuraiJuly","goldenCalendar","tenSquareFusionSwitch"]},
