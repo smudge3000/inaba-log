@@ -672,9 +672,9 @@ Added three records: Magician 5→6, Justice 4→5 and Jester 4→5. Exact promp
  
 Validation for stage 3: GitHub Actions run 46340223785 passed **565/565** smoke checks with zero failures on application/test checkpoint `c1193ce49e7b5e4d9163078b88f4b7b51af46d46`. Exact CP values remain single-source; automated tests do not constitute in-game verification.
 
-## Current release and verification status — v0.8.5 (2026-11-30)
+## Current release and verification status — v0.8.6 (2026-11-30)
 
-PR #35 introduced the v0.8.5 app at 7a9299510224a3a032171a9ff5666937c2a7ce26. Documentation-only PR #36 then merged at a2365fd7bc99ecfaaf97eb0906caaf3de2e2aa9b, which is current main. Latest GitHub Pages deployment run [46424071355](https://github.com/smudge3000/p0gger0n1/actions/runs/46424071355) and main smoke run [46424072034](https://github.com/smudge3000/p0gger0n1/actions/runs/46424072034) succeeded. The PR #35 implementation smoke run [46344155206](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155206) passed 586/586. The June category batch is on research/calendar-june-category-batch-2026-11-30 as candidate v0.8.6. PR #37 is open; smoke run [46426838990](https://github.com/smudge3000/p0gger0n1/actions/runs/46426838990) passed 592/592. It is not live until review, merge and deployment. Real-browser visual QA remains outstanding.
+PR #37 merged the v0.8.6 June category batch to `main` at `bea9491bc75bbc5e17ff4ef98bab47d56883c9a3`. GitHub Pages deployment [46427371986](https://github.com/smudge3000/p0gger0n1/actions/runs/46427371986) succeeded and post-merge main smoke run [46427372608](https://github.com/smudge3000/p0gger0n1/actions/runs/46427372608) passed 592/592. Published app/cache: `v0.8.6` / `inaba-web-v086-june-category-research-1`. Real-browser visual QA remains outstanding. July 2011 is the next monthly research batch.
 
 ### Historical v0.8.4 release record
 
@@ -720,11 +720,11 @@ The first audit pass distinguishes corroborated entries from entries that are me
 The audit's source_cross_checked state means multiple consulted sources support the dated entry. It does not mean the event was observed in the user's save or that every route prerequisite has been verified. The June day-off invitation category is verified_no_entry for all 30 dates based on the June event schedule, monthly walkthroughs and TenSquare3 Social Activities Breakdown. The Golden calendar's “Special” matrix marker is Jester-only availability: Adachi's day/night slot changes with his Social Link rank, and his hangouts are daytime. This is not a Special Invite/day-off invitation. The June 12 regular invite remains separate. This is absence from the consulted source set, not a universal claim about every save or route.
 
 
-## June category research batch — candidate v0.8.6 (2026-11-30)
+## June category research batch — published in v0.8.6 (2026-11-30)
 
 ### Aggregate audit totals at this candidate
 
-Across 192 dates × 13 categories (2,496 rows): 2,022 not researched/not indexed; 263 indexed but unverified; 60 verified no entry; 32 conditional; 56 source conflicts; 36 save-dependent; 27 cross-checked in multiple sources. These are audit classifications, not a claim that the underlying game content is complete.
+Across 192 dates × 13 categories (2,496 rows): 2,022 not researched/not indexed; 263 indexed but unverified; 60 verified no entry; 32 conditional; 56 source conflicts; 36 save-dependent; 27 cross-checked in multiple sources. These are audit classifications, not a claim that the underlying game content is complete. June is published; July 2011 is next.
 
 ### Additional sources consulted
 

@@ -2,11 +2,11 @@
 
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
 
-## Current priorities and next research sequence (2026-11-30; v0.8.5 published)
+## Current priorities and next research sequence (2026-11-30; v0.8.6 published)
 
 This is the authoritative forward-looking priority order. Older roadmap entries below are historical records and must not override this status. Any older May 23 playthrough checkpoint below is superseded by the user's May 28, 2011 update.
 
-**Current priority:** complete the existing 192-date calendar completeness audit (May 23–November 30, 2011) in source-verifiable monthly/category batches. The June category batch is in progress on `research/calendar-june-category-batch-2026-11-30`; do not expand beyond the existing date range. After this work, resume the Persona and Social Link research sequence below.
+**Current priority:** continue the existing 192-date calendar completeness audit (May 23–November 30, 2011) in source-verifiable monthly/category batches. The June category batch is published in v0.8.6; July 2011 is next. Do not expand beyond the existing date range. After all dates have been researched, resume the Persona and Social Link research sequence below.
 
 1. **Social Link next-rank answer expansion.** The first-stage finder now has a next-rank state for each of the user's currently tracked links, including dialogue, story, quest-based and story-locked states. Continue verifying every relevant prompt, best answer, base CP, matching-Persona multiplier, stat requirement and viable alternative against P4G-specific sources. Preserve Basketball/Music branch separation; do not fabricate missing records.
 2. **Skill-card acquisition research and indexing.** Reconcile the full P4G card catalogue, first-acquisition methods, Shuffle Time rank/dungeon evidence, Chagall Persona/level sources, Marie prices, Tanaka alternatives and source conflicts. AppMedia's per-floor rank tables and Koro's compiled checklist are recorded in SOURCES.md alongside GameFAQs, Steam, Bright Rock and Megami Tensei Wiki claims. The full per-card dataset and UI are not yet indexed. Preserve encounter and seven-day spoiler gates.
@@ -21,7 +21,7 @@ Only after these Persona research priorities are satisfactorily addressed may fi
 
 ### Persona 1–40 acceptance gate
 
-**Current status: the v0.8.5 app is published. PR #35 introduced it at `7a9299510224a3a032171a9ff5666937c2a7ce26`; documentation-only PR #36 is merged and current `main` is `a2365fd7bc99ecfaaf97eb0906caaf3de2e2aa9b`. Latest Pages deployment [46424071355](https://github.com/smudge3000/p0gger0n1/actions/runs/46424071355) and post-PR #36 main smoke run [46424072034](https://github.com/smudge3000/p0gger0n1/actions/runs/46424072034) both succeeded. PR #35's implementation smoke run [46344155206](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155206) passed 586/586. Live desktop/mobile visual QA remains outstanding. Candidate v0.8.6 is on `research/calendar-june-category-batch-2026-11-30`, based on current main; it is not live until PR review, merge and a successful GitHub Pages deployment.
+**Current status: v0.8.6 is published.** PR #37 merged the June category batch to `main` at `bea9491bc75bbc5e17ff4ef98bab47d56883c9a3`. GitHub Pages deployment [46427371986](https://github.com/smudge3000/p0gger0n1/actions/runs/46427371986) succeeded; post-merge main smoke run [46427372608](https://github.com/smudge3000/p0gger0n1/actions/runs/46427372608) passed 592/592. Published app/cache: `v0.8.6` / `inaba-web-v086-june-category-research-1`. Real-browser desktop/mobile visual QA remains outstanding.
 
 The candidate also separates name visibility from encounter confirmation: all 205 Persona names are searchable, with 90 full profiles and 115 summary-only ingredient records; ten user-known Social Link names appear as name-only directory entries. Associated schedules, profile details and story-specific information remain gated.
 
@@ -36,11 +36,11 @@ Public research documents use neutral D01–D10 labels. Exact unconfirmed story-
 
 ### Current project state
 
-- Published main is v0.8.5 at commit `7a9299510224a3a032171a9ff5666937c2a7ce26`; PR #35 is merged.
+- Published main is v0.8.6; PR #37 merged at `bea9491bc75bbc5e17ff4ef98bab47d56883c9a3`.
 - PR #28 was squash-merged as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. It contains the Daily-life Quick Reference and Persona 1–40 foundation.
 - GitHub Pages deployment run 46297433487 completed successfully. Latest main smoke run 46297433734 passed 386/386.
-- Published service-worker cache is inaba-web-v079-persona-1-40-complete-1. GitHub Pages only; do not use Netlify, previews or Netlify workflows.
-- v0.8.5 release app/cache: `v0.8.5` / `inaba-web-v085-calendar-coverage-audit-1`. PR #35 merged as `7a9299510224a3a032171a9ff5666937c2a7ce26`; Pages deploy run 46344155040 succeeded. Post-merge main smoke run 46344155206 passed 586/586. PRs #31 and #32 remain separate research proposals; their differing classifications are reconciled in the published release while source disagreements remain explicit. Real-browser/mobile visual QA is still outstanding.
+- Published service-worker cache is `inaba-web-v086-june-category-research-1`. GitHub Pages only; do not use Netlify, previews or Netlify workflows.
+- v0.8.6 release app/cache: `v0.8.6` / `inaba-web-v086-june-category-research-1`. PR #37 merged as `bea9491bc75bbc5e17ff4ef98bab47d56883c9a3`; Pages deploy 46427371986 succeeded and main smoke 46427372608 passed 592/592. Real-browser/mobile visual QA is still outstanding.
 
 - The published v0.8.5 includes screen-level filtering so unconfirmed character descriptions, schedules, candidate rows, quest details, search results, combat stats and recommendations are hidden rather than only name-masked. It also makes all 205 Persona names searchable and shows ten player-known Social Link names as name-only directory entries; associated details remain encounter-gated.
 - No top-level save schema, save key, stable IDs or JSON backup format changed. Optional generic encounter-confirmation booleans are stored in the existing state.done object only after explicit user action. Reference data remains separate from personal save data.
@@ -750,12 +750,12 @@ Next priority: continue filling remaining source-verifiable CP-bearing rank-up d
 
 The answer finder contains 20 total rank/progression records. The app/cache at that checkpoint was candidate v0.8.4 / `inaba-web-v084-social-answer-expansion-2`; it has since been published, as recorded in the current publication status above.
 
-## Current publication status — v0.8.5 (2026-11-30)
+## Current publication status — v0.8.6 (2026-11-30)
 
-PR #35 is merged to `main` at `7a9299510224a3a032171a9ff5666937c2a7ce26`. GitHub Pages deployment `46344155040` and post-merge main smoke run `46344155206` both succeeded; the main smoke suite passed 586/586. The Social Link answer finder and three Daily Plan progression references remain published, alongside the per-date calendar coverage audit. Real-browser desktop/mobile QA is still outstanding. Older candidate/open/unmerged statements in dated entries are historical snapshots only.
+PR #37 is merged to `main` at `bea9491bc75bbc5e17ff4ef98bab47d56883c9a3`, publishing v0.8.6. GitHub Pages deployment `46427371986` succeeded and post-merge main smoke run `46427372608` passed 592/592. The June category batch is live alongside the existing Daily Plan and calendar coverage audit. Real-browser desktop/mobile QA is still outstanding. Older candidate/open/unmerged statements in dated entries are historical snapshots only.
 
 
-## 2026-11-30 — Calendar completeness audit (v0.8.5 published; June batch candidate v0.8.6)
+## 2026-11-30 — Calendar completeness audit (v0.8.6 published; July batch next)
 
 The authorized scope is the existing 192-date daybook, 2011-05-23 through 2011-11-30. No dates outside this range are added. The audit tracks 13 categories per date, for 2,496 date/category checks.
 
@@ -768,9 +768,9 @@ The authorized scope is the existing 192-date daybook, 2011-05-23 through 2011-1
 - `verified_no_entry` is used only after the relevant source scope is checked and explicitly supports absence. The published first pass covers June special day-off invitations (30 date/category rows); the June 12 regular invitation is separate.
 - PR #35 merged to main at `7a9299510224a3a032171a9ff5666937c2a7ce26`. Main smoke run 46344155206 passed 586/586; GitHub Pages deployment 46344155040 succeeded.
 
-### June category batch — candidate v0.8.6
+### June category batch — published v0.8.6
 
-- Branch: `research/calendar-june-category-batch-2026-11-30`, based on published v0.8.5 main.
+- PR #37 merged to main at `bea9491bc75bbc5e17ff4ef98bab47d56883c9a3`; Pages deployment 46427371986 succeeded and main smoke 46427372608 passed 592/592.
 - Adds source-scoped June study absence and provenance for seven optional evening hangouts; preserves the June 11/12 phone-trigger conflict and conditional June 12 outing.
 - Records June 4, 11, 12 and 17 missable reminders; June 8 optional-boss availability is not classified as a deadline.
 - Cross-checks June 1/11/28 books. The Golden-specific Forever Macho item page distinguishes original Persona 4 (June 1) from Persona 4 Golden (June 11).
@@ -778,6 +778,10 @@ The authorized scope is the existing 192-date daybook, 2011-05-23 through 2011-1
 - Itemizes June 5 Shiroku Store stock, TV Shopping bundles, bookstore restocks and Croco Fur stock. June 6/10 Pub item-level changes remain unresolved. Croco Fur item dates (Agent Set, Tsukesage and Cleaning Uniform: June 11 vs June 19), June 26 TV Shopping price/name, and June 27 fusion condition remain explicit source conflicts.
 - June special day-off invitations remain source-reviewed absent; the Golden calendar's “Special” matrix marker means Jester-only availability: Adachi's day/night slot changes with his Social Link rank, and his hangouts are daytime. This is not a Special Invite/day-off invitation.
 - No personal progress, accepted jobs or quest state is added to app defaults. No save/schema/localStorage/JSON backup changes are made.
+
+### Aggregate audit status
+
+Across 192 dates × 13 categories (2,496 rows): 2,022 not researched/not indexed; 263 indexed but unverified; 60 verified no entry; 32 conditional; 56 source conflicts; 36 save-dependent; 27 cross-checked. July 2011 is the next research batch.
 
 ### Research scope and safeguards
 
