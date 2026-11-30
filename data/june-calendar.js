@@ -118,7 +118,7 @@ const juneNamedCandidateMap = {
     ["Nanako", "Dojima Residence · living room", "Night availability varies with Dojima's schedule and story/dungeon state."]
   ],
   Strength: [
-    ["Kou (Basketball) / Daisuke (Soccer)", "Yasogami High · Classroom Building 2F (school days) / Shopping District North (days off)", "Only the character matching the player's joined club is available. Keep Basketball and Soccer as separate routes."]
+    ["Kou/Daisuke", "Yasogami High · Classroom Building 2F (school days) / Shopping District North (days off)", "Only the character matching the player's joined club is available. Keep Basketball and Soccer as separate routes."]
   ],
   "Hanged Man": [
     ["Naoki", "Yasogami High · Classroom Building 1F (initial conversations) / Shopping District North near Konishi Liquor (later meetings)", "Requires the post-June-8 introduction and repeated conversations; the Social Link itself requires Understanding Rank 3."]
@@ -136,7 +136,7 @@ const juneNamedCandidateMap = {
     ["Shu", "South Shopping District · Bus Stop (Tutor job)", "Requires accepting the Tutor job; Tuesday, Thursday and Saturday night shifts. The Tower link is job-gated."]
   ],
   Sun: [
-    ["Ayane (Music) / Yumi (Drama)", "Yasogami High · Practice Building (floor differs across location references)", "Only the character matching the joined club is available. hXcHector lists Practice Building 1F; the Steam schedule lists 2F. Preserve the floor disagreement."]
+    ["Ayane/Yumi", "Yasogami High · Practice Building (floor differs across location references)", "Only the character matching the joined club is available. hXcHector lists Practice Building 1F; the Steam schedule lists 2F. Preserve the floor disagreement."]
   ],
   Moon: [
     ["Ai", "Yasogami High · Classroom Building 1F near the shoe lockers", "Requires Strength Social Link Rank 4 and Courage Rank 3 to begin; daytime cut-class invitations are conditional. Evening candidate listings are hangouts, not automatically rank-up events."]
