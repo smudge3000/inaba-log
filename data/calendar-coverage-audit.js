@@ -105,7 +105,7 @@ const julyClassroomCookingAudit = {
 const julyClassroomCookingVerifiedNoEntryDates = [
   "2011-07-01","2011-07-02","2011-07-03","2011-07-05","2011-07-08","2011-07-09","2011-07-10","2011-07-11","2011-07-17","2011-07-18","2011-07-23","2011-07-24","2011-07-25","2011-07-26","2011-07-27","2011-07-28","2011-07-29","2011-07-30","2011-07-31"
 ];
-const julyClassroomCookingNoEntrySources = ["rpgSiteAnswers","gamefaqsActivitiesVita","samuraiJuly"];
+const julyClassroomCookingNoEntrySources = ["rpgSiteAnswers","pushSquareAnswers","gamefaqsVitaAnswers","gamefaqsActivitiesVita","samuraiJuly"];
 
 const julyFusionForecastAudit = {
   "2011-07-01": {status:"indexed_unverified",detail:"SAMURAI GAMERS lists a July 1 stats-increase forecast. The Golden calendar also lists it but is derived from a Japanese guidebook and is supplementary only; TenSquare3 does not list July 1. No second North American/English P4G source in this batch independently confirms this date, so retain indexed/unverified pending stronger Switch/NA evidence.",sources:["samuraiJuly","goldenCalendar"]},
@@ -212,7 +212,7 @@ function calendarCoverageForDate(date) {
       } else if (month === "07" && julyClassroomCookingVerifiedNoEntryDates.includes(date)) {
         detail = date === "2011-07-23"
           ? "July 23 is the fifth/final exam day, but the consulted Golden exam references list no selectable test question for this date. Post-exam dialogue options are a separate story/dialogue category, not classroom or cooking answer records. This is a source-scoped absence for this answer category only."
-          : "No classroom question, exam question or boxed-lunch preparation is listed for this date in the complete RPG Site school-answer index, the GameFAQs Activities cooking index or the SAMURAI GAMERS July day-by-day summary. This is a source-scoped absence for this answer category only; it does not mean no other activity occurs.";
+          : "No classroom question, exam question or boxed-lunch preparation is listed for this date in the complete RPG Site and Push Square school/exam answer indexes, the GameFAQs School Questions and Activities guides, or the SAMURAI GAMERS July day-by-day summary. This is a source-scoped absence for this answer category only; it does not mean no other activity occurs.";
         sourceLabels = julyClassroomCookingNoEntrySources.map(calendarCoverageSourceDisplay);
       } else {
         sourceLabels = month === "06" ? ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"] : [];
