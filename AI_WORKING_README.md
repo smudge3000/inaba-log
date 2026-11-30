@@ -1,4 +1,4 @@
-# CURRENT HANDOFF — v0.8.10 published; continue July evening-hangout research (2026-11-30)
+# CURRENT HANDOFF — v0.8.10 published; PR #45 v0.8.11 candidate verified (2026-11-30)
 
 This handoff supersedes older current snapshots below. Historical notes remain for provenance; never follow their obsolete branch, version, merge or next-task instructions.
 
@@ -28,7 +28,7 @@ This handoff supersedes older current snapshots below. Historical notes remain f
 - Candidate coverage aggregate: 2,003 not researched; 232 indexed/unverified; 79 verified no entry; 24 conditional; 58 source conflicts; 36 save-dependent; 64 source-cross-checked (2,496 total). All 13 categories and 192 dates remain in scope; no empty arrays are filled to eliminate warnings.
 - Spoiler policy: names and details are visible only on the tracked in-game day and within the next seven in-game days. July future identities remain protected when more than seven days ahead. Generic source confidence and route availability remain separate.
 - No save keys/schema, localStorage, JSON backup/restore, personal progress defaults or accepted-job defaults change. Preserve all existing source disagreements and safeguards.
-- QA status: source review is complete for the eight existing date/Arcana pairs; code/data-path review is complete; the source/condition-note checkpoint and documentation-only checkpoint `1acd10cb4ea039c453284016f9fb91c753b8f45a` both passed 638/638, with latest PR smoke run 46487290317 successful. PR #45 remains open; v0.8.11 is not merged or deployed. The assistant owns future-date QA: inspect July data, per-date audit records, datebook builders including `dailyPlanDatebookContent()`, coverage summaries, exact date mapping, prerequisites, route/save dependencies and spoiler behavior. Visual QA has not been performed. Do not ask the user to inspect inaccessible July dates.
+- QA status: source review is complete for the eight existing date/Arcana pairs; code/data-path review is complete; latest PR #45 head `0781b88bb572636c14319d5854587d7222e5910c` passed 638/638 in Actions run [46487544060](https://github.com/smudge3000/p0gger0n1/actions/runs/46487544060). PR #45 remains open and mergeable; v0.8.11 is not merged or deployed. Published main remains v0.8.10 at `85a8038df10c0ccc4287e3715401a46be18aca82`; Pages deployment 46483752994 succeeded and main smoke run 46483753262 passed 631/631. Next: review PR #45's complete diff and latest Actions result, then merge only after that review; independently verify the resulting Pages deployment and post-merge main smoke run. The assistant owns future-date QA: inspect July data, per-date audit records, datebook builders including `dailyPlanDatebookContent()`, coverage summaries, exact date mapping, prerequisites, route/save dependencies and spoiler behavior. Visual QA has not been performed. Do not ask the user to inspect inaccessible July dates.
 
 ## Current user-facing communication requirements
 
