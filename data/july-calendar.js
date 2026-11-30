@@ -90,10 +90,10 @@ for(const [day,[dayArcana,nightArcana,note]] of Object.entries(julyDailyMeetings
  record.availabilitySource="Neoseeker July daily walkthrough";
  record.availabilityNotes=note;
 }
-julyCalendarData["2011-07-11"].studyActivities=[["Group study","Fixed daytime study event","A daily walkthrough records a group study during the story-occupied daytime slot; this does not create an extra free-time Social Link meeting."]];
-julyCalendarData["2011-07-12"].studyActivities=[["Magician, Chariot and Priestess Arcana","Study opportunity","Optional study with one of the listed groups; not a standard Social Link appointment."]];
-julyCalendarData["2011-07-13"].studyActivities=[["Emperor Arcana","Study opportunity","Optional study activity; check the in-game prompt."]];
-julyCalendarData["2011-07-14"].studyActivities=[["Priestess Arcana","Study opportunity","Optional study activity; check the in-game prompt."]];
-julyCalendarData["2011-07-15"].studyActivities=[["Lovers Arcana","Study opportunity","Knowledge-only study; the walkthrough notes no relationship-point gain."]];
-julyCalendarData["2011-07-16"].studyActivities=[["Magician, Chariot, Lovers and Emperor Arcana","Study opportunity","Optional group study; not a standard Social Link appointment."]];
-julyCalendarData["2011-07-17"].studyActivities=[["Strength, Chariot and Priestess Arcana","Special group study","Conditional on accepting the July 15 phone invitation; this is the same event indexed as a day-off invitation, not a separate time slot. A missable book opportunity is tied to the event."]];
+julyCalendarData["2011-07-11"].studyActivities=[["Group study","Fixed daytime story event","A community-verified July walkthrough records studying with the group during the story-occupied daytime slot; this does not create an extra free-time Social Link meeting. The entry remains single-source and indexed/unverified."]];
+julyCalendarData["2011-07-12"].studyActivities=[["Yosuke, Chie or Yukiko","After-school study","Choose one of the listed study opportunities. This is separate from the optional at-home evening study session. The Neoseeker candidate list supplies the names; TenSquare3 independently indexes a July 12 Study event but does not name the participants."]];
+julyCalendarData["2011-07-13"].studyActivities=[["Kanji","After-school study","Study with Kanji; independently listed by the Neoseeker July walkthrough and the Ludo July walkthrough."]];
+julyCalendarData["2011-07-14"].studyActivities=[["Yukiko","After-school study","Study with Yukiko; listed by the Neoseeker July walkthrough and the GameFAQs Golden walkthrough (the GameFAQs page is listed under Switch but its guide body identifies Vita)."]];
+julyCalendarData["2011-07-15"].studyActivities=[["Rise","After-school study","Knowledge-only study; the walkthrough explicitly notes that it does not award relationship points."]];
+julyCalendarData["2011-07-16"].studyActivities=[["Yosuke, Chie, Rise or Kanji","After-school study","Neoseeker lists all four candidates. Zoel/GameFAQs and a separate community guide list Yosuke, Chie and Kanji but omit Rise; retain Rise as a source-disputed additional candidate, not a guaranteed appearance."]];
+julyCalendarData["2011-07-17"].studyActivities=[["Kou/Daisuke, Chie and Yukiko","Special group study","Conditional on accepting the July 15 phone invitation. The group study includes Kou/Daisuke, Chie and Yukiko; choosing “I’m allergic to math” awards the missable Poly-land book. This is the same event indexed as a day-off invitation, not a separate time slot."]];
