@@ -84,6 +84,8 @@ function calendarCoverageForDate(date) {
     if (key === "classroomCooking") {
       value = answers;
       detail = answers.length ? "A date-specific classroom or cooking answer is indexed; verify wording, time period and source agreement." : "";
+      if (date === "2011-06-12") detail = "The cooking method is listed by both June guides; the English wording varies slightly (mash/smash while hot). Treat the in-game lunch prompt as final.";
+      if (date === "2011-06-29") detail = "The cooking method is listed by both June guides; wording varies slightly around cutting the opening and checking for juice. Treat the in-game lunch prompt as final.";
       sourceLabels = month === "06" ? ["SAMURAI GAMERS","Megami Tensei Wiki"] : [];
     } else if (key === "books") {
       value = datedBooks;
@@ -133,10 +135,10 @@ function calendarCoverageAllDates() {
   return dates;
 }
 function calendarCoverageAuditSummary() {
-  const dates=calendarCoverageAllDates(),summary={dateCount:dates.length,categoryCount:calendarCoverageCategoryDefinitions.length,byCategory:{},byStatus:{}};
+  const dates=calendarCoverageAllDates(),audits=dates.map(calendarCoverageForDate),summary={dateCount:dates.length,categoryCount:calendarCoverageCategoryDefinitions.length,byCategory:{},byStatus:{}};
   for(const [key,label] of calendarCoverageCategoryDefinitions) {
     const counts={not_researched:0,indexed_unverified:0,verified_no_entry:0,conditional_entry:0,source_conflict:0,save_dependent:0,source_cross_checked:0};
-    dates.forEach(date=>{const row=calendarCoverageForDate(date).categories.find(x=>x.key===key);if(row)counts[row.status]=(counts[row.status]||0)+1;});
+    audits.forEach(audit=>{const row=audit.categories.find(x=>x.key===key);if(row)counts[row.status]=(counts[row.status]||0)+1;});
     summary.byCategory[key]={label,...counts};
     Object.entries(counts).forEach(([status,count])=>summary.byStatus[status]=(summary.byStatus[status]||0)+count);
   }
