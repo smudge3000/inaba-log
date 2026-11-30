@@ -272,9 +272,9 @@ const allMeetingRows=daybookPairs.flatMap(([,record])=>(record.dayLinks||[]).con
 check('all 61 June/July dates have Arcana-only, source-attributed daily meeting lists',daybookPairs.length===61&&daybookPairs.every(([,record])=>Array.isArray(record.dayLinks)&&Array.isArray(record.nightLinks))&&allMeetingRows.every(([label,slot,note])=>arcanaLabels.has(label)&&['Daytime','Nighttime'].includes(slot)&&note==='Neoseeker daily walkthrough candidate; conditional, not guaranteed.'));
 check('June/July daily meeting lists contain no duplicate Arcana candidates',daybookPairs.every(([,record])=>['dayLinks','nightLinks'].every(key=>{const labels=(record[key]||[]).map(row=>row[0]);return labels.length===new Set(labels).size})));
 const juneHangoutDates=Object.entries(a.juneCalendarData).filter(([,record])=>record.eveningHangouts?.length).map(([date])=>date);
-const julyEveningAuditDates=Object.entries(a.julyCalendarData).filter(([,record])=>record.eveningHangouts?.length).map(([date])=>date);
+const julyHangoutDates=Object.entries(a.julyCalendarData).filter(([,record])=>record.eveningHangouts?.length).map(([date])=>date);
 check('June optional evening hangout dates match the published route index',juneHangoutDates.join('|')==='2011-06-01|2011-06-05|2011-06-06|2011-06-07|2011-06-10|2011-06-12|2011-06-15');
-check('July optional evening hangout dates match the published route index',julyEveningAuditDates.join('|')==='2011-07-03|2011-07-04|2011-07-05|2011-07-13|2011-07-15|2011-07-17|2011-07-24|2011-07-25');
+check('July optional evening hangout dates match the published route index',julyHangoutDates.join('|')==='2011-07-03|2011-07-04|2011-07-05|2011-07-13|2011-07-15|2011-07-17|2011-07-24|2011-07-25');
 const julySavedConfirmed=[...(a.state.reveal?.confirmedIdentities||[])],julySavedRanks={...a.state.links};
 a.setPath('reveal.confirmedIdentities',[]);for(const [arc] of a.linkDirectory)a.setPath('links.'+arc,0);
 a.setPath('links.Strength',1);a.setDate('2011-07-17');const july17HiddenCard=a.monthlyCalendarCard('2011-07-17');
