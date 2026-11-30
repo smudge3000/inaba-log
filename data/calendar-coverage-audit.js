@@ -26,7 +26,16 @@ const calendarCoverageSourceLabels = {
   itemsReference: "Items reference",
   tenSquareFusionSwitch: "TenSquare3 Daily Fusion Forecast (GameFAQs Switch listing; guide heading says XBSX)",
   personaEnglishName: "Persona 4 Golden English Persona-name reference",
-  switchPortParity: "SlashGear Persona 4 Golden Switch port comparison (broad parity only)"
+  switchPortParity: "SlashGear Persona 4 Golden Switch port comparison (broad parity only)",
+  switchPortParityRpgSite: "RPG Site Persona 4 Golden Switch port impressions (broad parity only)",
+  rpgSiteAnswers: "RPG Site Persona 4 Golden school and exam answers",
+  pushSquareAnswers: "Push Square Persona 4 Golden school and exam answers",
+  pcGamerAnswers: "PC Gamer Persona 4 Golden classroom answers",
+  gameRivAnswers: "GameRiv Persona 4 Golden classroom answers",
+  gamefaqsVitaAnswers: "GameFAQs Persona 4 Golden School Questions guide (Vita)",
+  gamefaqsActivitiesVita: "GameFAQs Persona 4 Golden Activities guide (Vita)",
+  tenSquare3LunchXbsx: "TenSquare3 GameFAQs boxed-lunch guide (XBSX heading)",
+  megatenCooking: "Megami Tensei Wiki Persona 4 Golden Cooking list"
 };
 function calendarCoverageSourceDisplay(sourceId) {
   return calendarCoverageSourceLabels[sourceId] || sourceId;
@@ -76,6 +85,28 @@ const juneBookDateAudit = {
     sources: ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide","Megami Tensei Wiki Forever Macho item page","Megami Tensei Wiki Golden calendar","GameFAQs Activities guide"]
   }
 };
+
+// July school/cooking answer audit. Cooking dates are the evening preparation dates,
+// not the following school-day lunch dates. Source status is reference research, not Switch
+// in-game observation. Broad port-parity reviews do not test each answer individually.
+const julyClassroomCookingAudit = {
+  "2011-07-04": {status:"source_cross_checked",detail:"Classroom answer: Pascal (choice 1). RPG Site, Push Square, PC Gamer, SAMURAI GAMERS and the GameFAQs Golden school guide agree. The GameFAQs guide body identifies itself as VITA; Switch port reviews support broad content parity only, not direct testing of this question on Switch.",sources:["rpgSiteAnswers","pushSquareAnswers","pcGamerAnswers","gamefaqsVitaAnswers","samuraiJuly","switchPortParityRpgSite"]},
+  "2011-07-06": {status:"source_cross_checked",detail:"Cooking preparation date: Daigaku-imo; choose Deep fry them (choice 2). This prepares lunch for July 7. SAMURAI GAMERS, the GameFAQs Activities guide (Vita), TenSquare3 (XBSX heading) and the Golden Cooking list agree. No Switch-specific in-game observation is claimed.",sources:["samuraiJuly","gamefaqsActivitiesVita","tenSquare3LunchXbsx","megatenCooking","switchPortParityRpgSite"]},
+  "2011-07-07": {status:"source_cross_checked",detail:"Classroom answer: The U.S. Declaration of Independence (choice 3). RPG Site, Push Square, PC Gamer, SAMURAI GAMERS and the GameFAQs Golden school guide agree. The GameFAQs guide body identifies itself as VITA; Switch port reviews support broad content parity only, not direct testing of this question on Switch.",sources:["rpgSiteAnswers","pushSquareAnswers","pcGamerAnswers","gamefaqsVitaAnswers","samuraiJuly","switchPortParityRpgSite"]},
+  "2011-07-12": {status:"source_cross_checked",detail:"Cooking preparation date: Pudding; choose Vanilla extract (choice 3). This prepares lunch for July 13. SAMURAI GAMERS, the GameFAQs Activities guide (Vita), TenSquare3 (XBSX heading) and the Golden Cooking list agree. No Switch-specific in-game observation is claimed.",sources:["samuraiJuly","gamefaqsActivitiesVita","tenSquare3LunchXbsx","megatenCooking","switchPortParityRpgSite"]},
+  "2011-07-13": {status:"source_cross_checked",detail:"Classroom answer: Sphenopalatine ganglioneuralgia (choice 3). RPG Site, Push Square, PC Gamer, SAMURAI GAMERS and the GameFAQs Golden school guide agree on this wording. GameRiv uses the variant 'Sphenopalatine ganglion neuralgia'; retain the more consistently listed in-game answer wording. The GameFAQs guide body identifies itself as VITA; Switch port reviews are broad parity evidence only.",sources:["rpgSiteAnswers","pushSquareAnswers","pcGamerAnswers","gameRivAnswers","gamefaqsVitaAnswers","samuraiJuly","switchPortParityRpgSite"]},
+  "2011-07-14": {status:"source_cross_checked",detail:"Two records are indexed on this date. Classroom: Kuukai (choice 1). Cooking preparation: Fried Chicken; choose Potato starch (choice 3), preparing lunch for July 15. RPG Site, Push Square, PC Gamer, SAMURAI GAMERS, GameFAQs Activities and the Golden Cooking list support the respective answers. The GameFAQs school/Activities guides identify themselves as VITA; TenSquare3's boxed-lunch guide says XBSX. Switch port reviews support broad content parity only.",sources:["rpgSiteAnswers","pushSquareAnswers","pcGamerAnswers","gamefaqsVitaAnswers","samuraiJuly","gamefaqsActivitiesVita","tenSquare3LunchXbsx","megatenCooking","switchPortParityRpgSite"]},
+  "2011-07-15": {status:"source_cross_checked",detail:"Classroom answer: The equator (choice 1). RPG Site, Push Square, PC Gamer, SAMURAI GAMERS and the GameFAQs Golden school guide agree. The GameFAQs guide body identifies itself as VITA; Switch port reviews support broad content parity only, not direct testing of this question on Switch.",sources:["rpgSiteAnswers","pushSquareAnswers","pcGamerAnswers","gamefaqsVitaAnswers","samuraiJuly","switchPortParityRpgSite"]},
+  "2011-07-16": {status:"source_cross_checked",detail:"Classroom answer: He has no mustache (choice 1). RPG Site, Push Square, PC Gamer, SAMURAI GAMERS and the GameFAQs Golden school guide agree. The GameFAQs guide body identifies itself as VITA; Switch port reviews support broad content parity only, not direct testing of this question on Switch.",sources:["rpgSiteAnswers","pushSquareAnswers","pcGamerAnswers","gamefaqsVitaAnswers","samuraiJuly","switchPortParityRpgSite"]},
+  "2011-07-19": {status:"source_cross_checked",detail:"Final exam answers: Cheerfulness in a group (question 1, choice 3) and Balance Beam (question 2, choice 1). RPG Site, Push Square, SAMURAI GAMERS and the GameFAQs Golden school guide agree. The GameFAQs guide body identifies itself as VITA; Switch port reviews support broad content parity only.",sources:["rpgSiteAnswers","pushSquareAnswers","gamefaqsVitaAnswers","samuraiJuly","switchPortParityRpgSite"]},
+  "2011-07-20": {status:"source_cross_checked",detail:"Final exam answers: first/top option for Kobo's kanji mistake (question 1) and Meiji (question 2, choice 2). Independent Golden answer guides agree on the top option; none of the consulted sources prints the kanji itself, so the app correctly retains only 'First option (top)' and does not invent a kanji. The GameFAQs guide body identifies itself as VITA; Switch port reviews support broad content parity only.",sources:["rpgSiteAnswers","pushSquareAnswers","gamefaqsVitaAnswers","samuraiJuly","switchPortParityRpgSite"]},
+  "2011-07-21": {status:"source_cross_checked",detail:"Final exam answers: King of Hearts (question 1, choice 3) and Pascal (question 2, choice 1). RPG Site, Push Square, SAMURAI GAMERS and the GameFAQs Golden school guide agree. The GameFAQs guide body identifies itself as VITA; Switch port reviews support broad content parity only.",sources:["rpgSiteAnswers","pushSquareAnswers","gamefaqsVitaAnswers","samuraiJuly","switchPortParityRpgSite"]},
+  "2011-07-22": {status:"source_cross_checked",detail:"Final exam answers: Pis Pis River (question 1, choice 3) and The U.S. Declaration of Independence (question 2, choice 3). RPG Site, Push Square, SAMURAI GAMERS and the GameFAQs Golden school guide agree. The GameFAQs guide body identifies itself as VITA; Switch port reviews support broad content parity only.",sources:["rpgSiteAnswers","pushSquareAnswers","gamefaqsVitaAnswers","samuraiJuly","switchPortParityRpgSite"]}
+};
+const julyClassroomCookingVerifiedNoEntryDates = [
+  "2011-07-01","2011-07-02","2011-07-03","2011-07-05","2011-07-08","2011-07-09","2011-07-10","2011-07-11","2011-07-17","2011-07-18","2011-07-23","2011-07-24","2011-07-25","2011-07-26","2011-07-27","2011-07-28","2011-07-29","2011-07-30","2011-07-31"
+];
+const julyClassroomCookingNoEntrySources = ["rpgSiteAnswers","gamefaqsActivitiesVita","samuraiJuly","switchPortParityRpgSite"];
 
 const julyFusionForecastAudit = {
   "2011-07-01": {status:"indexed_unverified",detail:"SAMURAI GAMERS lists a July 1 stats-increase forecast. The Golden calendar also lists it but is derived from a Japanese guidebook and is supplementary only; TenSquare3 does not list July 1. No second North American/English P4G source in this batch independently confirms this date, so retain indexed/unverified pending stronger Switch/NA evidence.",sources:["samuraiJuly","goldenCalendar"]},
@@ -146,6 +177,8 @@ function calendarCoverageForDate(date) {
     if (key === "jobShifts" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "classroomCooking" && answers.length) status = "indexed_unverified";
     if (key === "classroomCooking" && month === "06" && ["2011-06-08","2011-06-12","2011-06-13","2011-06-15","2011-06-20","2011-06-27","2011-06-29","2011-06-30"].includes(date)) status = "source_cross_checked";
+    if (key === "classroomCooking" && month === "07" && answers.length && julyClassroomCookingAudit[date]?.status === "source_cross_checked") status = "source_cross_checked";
+    if (key === "classroomCooking" && month === "07" && !answers.length && julyClassroomCookingVerifiedNoEntryDates.includes(date)) status = "verified_no_entry";
     if (key === "books" && datedBooks.length) status = "indexed_unverified";
     if (key === "books" && month === "06" && ["2011-06-01","2011-06-11"].includes(date)) status = "source_cross_checked";
     if (key === "books" && month === "06" && date === "2011-06-28") status = "source_cross_checked";
@@ -174,7 +207,17 @@ function calendarCoverageForDate(date) {
       detail = answers.length ? "A date-specific classroom or cooking answer is indexed; verify wording, time period and source agreement." : "";
       if (date === "2011-06-12") detail = "The cooking method is listed by both June guides; the English wording varies slightly (mash/smash while hot). Treat the in-game lunch prompt as final.";
       if (date === "2011-06-29") detail = "The cooking method is listed by both June guides; wording varies slightly around cutting the opening and checking for juice. Treat the in-game lunch prompt as final.";
-      sourceLabels = month === "06" ? ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"] : [];
+      if (month === "07" && julyClassroomCookingAudit[date]) {
+        detail = julyClassroomCookingAudit[date].detail;
+        sourceLabels = julyClassroomCookingAudit[date].sources.map(calendarCoverageSourceDisplay);
+      } else if (month === "07" && julyClassroomCookingVerifiedNoEntryDates.includes(date)) {
+        detail = date === "2011-07-23"
+          ? "July 23 is the fifth/final exam day, but the consulted Golden exam references list no selectable test question for this date. Post-exam dialogue options are a separate story/dialogue category, not classroom or cooking answer records. This is a source-scoped absence for this answer category only."
+          : "No classroom question, exam question or boxed-lunch preparation is listed for this date in the complete RPG Site school-answer index, the GameFAQs Activities cooking index or the SAMURAI GAMERS July day-by-day summary. This is a source-scoped absence for this answer category only; it does not mean no other activity occurs.";
+        sourceLabels = julyClassroomCookingNoEntrySources.map(calendarCoverageSourceDisplay);
+      } else {
+        sourceLabels = month === "06" ? ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"] : [];
+      }
     } else if (key === "books") {
       if (month === "06" && juneBookDateAudit[date]) {
         value = juneBookDateAudit[date].detail;
