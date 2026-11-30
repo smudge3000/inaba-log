@@ -16,11 +16,7 @@
 
 > **Mandatory session-start instructions for AI assistants and automated coding agents working on Inaba Log.**
 >
-> Read this file in full at the beginning of every repository editing session, before proposing or making changes. Then inspect the current repository state and the specific files relevant to the task. This document is a durable checklist, not a substitute for inspecting the code.> **Mandatory session-start instructions for AI assistants and automated coding agents working on Inaba Log.**
->
-> Read this file in full at the beginning of every repository editing session, before proposing or making changes. Then inspect the current repository state and the specific files relevant to the task. This document is a durable checklist, not a substitute for inspecting the code.
-
-## 1. Project identity and source of truth
+> Read this file in full at the beginning of every repository editing session, before proposing or making changes. Then inspect the current repository state and the specific files relevant to the task. This document is a durable checklist, not a substitute for inspecting the code.## 1. Project identity and source of truth
 
 - Project: **Inaba Log**, an unofficial, spoiler-conscious Persona 4 Golden companion.
 - Repository: https://github.com/smudge3000/p0gger0n1
@@ -250,7 +246,7 @@ A mocked-DOM or simulated test is not a real browser/device test. A successful P
 - Use GitHub branches and pull requests targeting `main`.
 - Branch from the latest `main`, not a stale local snapshot or an old PR branch.
 - Keep PRs focused and document changed files, behavior, tests, limitations, and any data/source caveats.
-- The user's normal workflow is to review and merge completed PRs into `main`; do not merge on their behalf unless explicitly asked.
+- The user prefers to review changes by browsing the site and giving practical feedback, not by operating GitHub controls. Handle routine technical merge and GitHub Pages publication after checks pass; ask before product-scope changes or save-data/schema operations.
 - PR #21 was merged by the repository owner on 2026-11-29 as `49c92b13fd80a870c1b799816ec5ad5ff40e943a`. This completed historical merge does not authorize the assistant to merge any future PR.
 - Do not deploy through Netlify or create Netlify artifacts.
 - Update `ROADMAP.md`, `SOURCES.md`, and the service-worker cache version when the change requires it.
@@ -928,7 +924,7 @@ The cumulative audit corrected these quest records in `data/daily-life.js`:
 - Documentation updated: README, SOURCES, ROADMAP and this AI working README.
 - PR #26 is the active branch/PR for the documentation workflow and October/November work. Branch: `docs/cumulative-calendar-audit-workflow`. It must remain unmerged unless the user explicitly authorizes merging.
 - Main baseline before this PR: `cfd4d727c781178560709153829c95b07f282eac`.
-- App is not live until PR merge and a successful GitHub Pages deployment are verified. Do not claim a live update without evidence.
+- A release is considered deployed only after its PR merge and successful GitHub Pages deployment are verified. Do not claim a live update without evidence. Real-browser visual QA is a separate check.
 - GitHub Pages only. Never invoke, open, configure or rely on Netlify. On PR #26 the repository's pre-existing Netlify GitHub App automatically posted a Deploy Preview notification. The assistant did not open, use or rely on that preview; treat it as an automatic repository integration, not the production site.
 
 ### Completed handoff actions
