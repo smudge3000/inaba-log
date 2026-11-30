@@ -401,3 +401,21 @@ The answer renderer was also corrected so a stat-locked response is called the h
 The existing story, quest, disputed-gate and story-locked records remain separate from dialogue optimization. Basketball/Kou and Music/Ayane remain separate club branches. No unsupported answers, new ranks, save fields, migrations, defaults, calendar data or spoiler exceptions were added. Regression tests now cover the complete Jester prompt, all source-listed alternatives and the locked-answer labels.
 
 Primary answer source: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses
+
+
+## 2026-11-29 — Social Link answer dataset expansion
+
+The answer finder now has a second source-audited batch of eight subsequent rank-up dialogue records. Coverage and record IDs are documented in `SOCIAL_LINK_PROGRESSION_RESEARCH.md`; provenance and confidence are documented in `SOURCES.md`.
+
+Requirements for continued expansion:
+- Index only the CP-bearing dialogue prompts and every source-listed answer alternative for the corresponding rank event.
+- Preserve exact rank mapping, prompt wording, base CP, individual choice requirements, rank-level gates and source provenance.
+- Keep matching-Arcana Persona 1.51× as a separate modifier.
+- Use explicit confidence values. A GameFAQs-only CP record remains single-source even when the game-specific guide is detailed.
+- Derive best/tied-best labels from currently selectable options. Never call a higher stat-locked answer selectable.
+- Keep Basketball/Kou separate from soccer/Daisuke and Music/Ayane separate from Drama/Yumi.
+- Do not mix automatic progression, story decisions, romance/friendship outcomes, optional hangouts, day-off invitations, quests or non-point choices into this answer dataset.
+- Defer any event whose relationship or story classification is uncertain rather than forcing it into the dialogue category.
+- Keep later-rank records hidden until they are the player's next eligible rank and all existing identity/branch gates pass.
+
+The second batch does not alter the local save schema, player progress, daily plan, journal, backup/restore behavior or publication state.
