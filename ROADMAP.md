@@ -722,7 +722,7 @@ Primary answer source: https://gamefaqs.gamespot.com/xbox-series-x/370653-person
 ## 2026-11-29 — Social Link rank-up dialogue expansion (PR #33)
 
 - [x] Verify the current development branch and open/unmerged PR #33 before editing.
-- [x] Expand the source-backed answer dataset by eight subsequent rank-up dialogue records: Magician 4→5, Priestess 4→5, Hierophant 4→5, Justice 3→4, Strength 4→5 (Basketball/Kou), Temperance 3→4, Sun 4→5 (Music/Ayane), and Jester 3→4.
+- [x] Expand the source-backed answer dataset by eight subsequent rank-up dialogue records: Magician 4→5, Priestess 4→5, Hierophant 4→5, Justice 3→4, Strength 4→5 (Basketball branch), Temperance 3→4, Sun 4→5 (Music branch), and Jester 3→4.
 - [x] Preserve all listed CP-bearing prompts, alternatives, base CP values, and choice-specific stat requirements.
 - [x] Record source provenance and explicit single-source confidence; do not imply independent CP verification.
 - [x] Keep the 1.51× matching-Arcana Persona modifier separate from base CP.
