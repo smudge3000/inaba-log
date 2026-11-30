@@ -326,3 +326,36 @@ This UI-only Daily Plan redesign does not change Persona datasets, inheritance c
 
 
 The Daily Plan changes are presentation and usability work only. They do not change Persona datasets, skill definitions, acquisition classifications, inheritance matrices, fusion recipes or the research sequence. They do not represent new May–November source research or complete day-by-day coverage. December–January calendar research remains separately gated by explicit authorization.
+
+
+## 2026-11-30 — Social Link and daily progression recommendation layer (approved scope)
+
+The user requested an actionable progression companion alongside the Daily Plan. This is a new research layer, not a claim that the recommendations already exist in the app.
+
+### Social Link priority and time-limit records
+
+For each confirmed/visible Social Link, research and distinguish:
+- Actual max-rank or final-availability deadline, if one exists.
+- Fixed-date, invitation, school-calendar or story-route lockouts.
+- Rank-up prerequisites, including social-stat gates and any rank-specific schedule changes.
+- Typical weekly availability versus date-specific candidates and one-time opportunities.
+- Priority classification (time-critical, high-value, flexible) with a plain-language reason.
+- Whether the priority is a hard mechanic, a source-supported optimization recommendation, or editorial advice.
+
+Do not label a link must-max without a verified consequence or a clearly explained optional completion goal. Do not conflate a Social Link's character/story deadline with the availability of a Persona fusion bonus. Do not reveal identities or details before encounter confirmation; the ten name-only directory exceptions do not unlock schedules or deadline information.
+
+### Recommended protagonist level and social-stat pacing
+
+For each date or meaningful progression window, store:
+- Recommended protagonist level as a range, with a stated confidence/source basis.
+- Relevant dungeon/boss readiness context behind the recommendation, shown only when safe under encounter and future-detail gates.
+- Five social-stat targets (Knowledge, Courage, Expression, Understanding, Diligence), separated into minimum requirement, preferred buffer and optional surplus.
+- Date/month applicability, source IDs, verification status and notes explaining whether a target is a game requirement or an editorial optimization.
+
+Do not infer player eligibility or current progress from these recommendations. Keep level pacing and social-stat pacing separate from mandatory game gates. Use date-specific records only where sources support them; otherwise use clearly labelled monthly/progression-window estimates. No new player-specific progress field or save migration is authorized.
+
+### Daily Plan presentation requirements
+
+The Plan should prioritize the selected date, weather/time availability, urgent or expiring opportunities, recommended priority, and the user's saved afternoon/evening plan. Group supporting information (optional hangouts, invitations, answer details, books, quests, fusion forecast, source notes and coverage gaps) into clear collapsible sections or equivalent mobile-friendly navigation. Preserve the existing state.slots[date].Afternoon/Evening, state.journal, local-storage key inaba-log-v01, stable IDs, JSON backup/restore and spoiler safeguards. Do not duplicate datasets or imply missing index entries mean no activity exists.
+
+No Social Link priority dataset, level-pacing dataset or stat-target dataset has been added at this checkpoint. Research and implementation require P4G-specific sources and regression tests.

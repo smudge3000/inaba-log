@@ -576,3 +576,16 @@ The two existing afternoon/evening plan fields continue to use the same `state.s
 The redesigned Plan view reuses existing May–November sources and datasets; it does not add calendar research or a second copy of event, answer, book or quest records. It combines date overview/weather/time-slot status, separate candidate lists with location/timing and guide conditions, datebook events and optional activities, and personal progress. Personal activity/completion state uses the existing `state.slots[date].Afternoon/Evening` fields; date-stamped journal notes and deletion use the existing `state.journal` array. Upcoming reminders and quick errands are presented as personal planning aids.
 
 The UI labels distinct evidence states: date/category not indexed; no entries listed in the current daybook; source information unverified; and incomplete shop-stock/job-shift coverage. These states describe the index, not the absence of an in-game opportunity. Candidate lists remain source-attributed and advisory, subject to personal eligibility, encounter confirmation and the independent seven-day future-detail boundary. May–November data is reused; December–January remains unauthorized.
+
+
+## 2026-11-30 — Daily Plan and progression-guide research scope
+
+The user requested a more intuitive, date-first Daily Plan and a separate practical progression layer. The research/implementation scope is:
+
+- Social Link priority guide: identify links worth maximizing early, explain actual fixed-date or deadline-based lockouts, distinguish hard time limits from strong recommendations, and keep ordinary weekly availability separate from one-time invitations and rank-up readiness. Do not imply that every link can rank up whenever it appears.
+- Social Link answers: recheck existing rank-choice records and answer text against Persona 4 Golden-specific sources; keep next-rank choices collapsed until requested and retain rank/route/stat prerequisites. Do not expose details for unconfirmed identities.
+- Protagonist-level pacing: create recommended level ranges/checkpoints for each indexed date or meaningful progression window. Clearly label these as advisory targets based on dungeon/boss readiness and source-backed encounter levels, not mandatory level gates. Do not expose future dungeon/story names before encounter confirmation; use the existing neutral/gated presentation.
+- Social-stat pacing: define preferred Knowledge, Courage, Expression, Understanding and Diligence targets by date/month, with exact thresholds tied to known unlocks or rank requirements where verified. Distinguish minimum required, useful buffer and optional target. Never present a generic monthly target as a hard requirement.
+- Every recommendation needs source IDs, evidence/confidence, scope and a note on whether the target is a fixed game mechanic, source-supported route recommendation or editorial buffer. Do not infer the user's current progress from the reference date.
+
+No new Social Link priority, level-pacing or stat-target data has been researched or implemented by this checkpoint. The last recorded player checkpoint is May 23, 2011; request the current date and protagonist level before personalizing recommendations. Preserve the existing spoiler rules, seven-day future-detail boundary, and local save schema.

@@ -651,3 +651,13 @@ The two existing afternoon/evening plan fields continue to use the same `state.s
 
 
 Daily Plan progress-state details: personal activities are derived from the existing afternoon/evening saved plan slots and their completion checkboxes. Date-stamped notes reuse `state.journal`, with existing deletion controls. Upcoming reminders and quick errands are shown separately from guide candidates. Missing data distinguishes unindexed dates/categories, categories with no entries in the current daybook, and unverified source details. Shop-stock and job-shift coverage is partial. No absence from the index should be read as proof of no opportunity.
+
+
+## 2026-11-30 — Reconciled checkpoint and next authorized work
+
+- Chat 1 and Chat 2 were reconciled against Git history. The latest pre-refresh development checkpoint was 74d124b03197ec37e3ca6935fc4be876cd7a78e7, a direct child of Chat 1's a5de2092558cdfb05dc0742bdc98b818a370e9e5. The final Chat 2 commit changes only the five synchronized documentation files; the Daily Plan application implementation is retained without duplication.
+- GitHub Actions run 46326809312 passed 487/487 on exact pre-refresh HEAD 74d124b03197ec37e3ca6935fc4be876cd7a78e7. This documentation refresh itself requires a new Actions run before it is treated as verified.
+- PR #33 remains open/unmerged; PRs #31 and #32 remain open/unmerged. Candidate v0.8.1 / inaba-web-v081-daily-plan-refresh-1 is not live. Main remains v0.7.9. No merge or deployment is authorized.
+- Next authorized feature work: polish the Daily Plan for date-first navigation, clear daily priorities, better grouping/collapsible supporting detail and easier mobile scanning; preserve saved afternoon/evening plans, journal, backup compatibility and all spoiler gates; source-audit Social Link answers/availability, highlighting important max-rank priorities and genuine time limits; build clearly labelled recommended protagonist-level pacing and preferred social-stat targets by date/month. Recommendations are not mandatory game mechanics and must state source/confidence.
+- The last recorded playthrough checkpoint is May 23, 2011. Ask for the user's current in-game date and protagonist level before personalizing a route or claiming save eligibility. Do not infer encountered characters from date, level or walkthrough expectations.
+- Keep the older Persona research sequence intact after this requested progression work: skill-card acquisition, recipe-specific inheritance chains, nine provisional Ailment profiles, four disputed Support profiles, skill-name terminology, 241-versus-240 recipe count, then Triangle Spread. Fishing/bug-catching and December–January calendar research remain unauthorized.

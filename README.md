@@ -139,3 +139,10 @@ The two existing afternoon/evening plan fields continue to use the same `state.s
 
 
 Daily Plan implementation detail: the personal progress area reuses the existing saved afternoon/evening plan records and date-stamped `state.journal` entries, including completion status and journal deletion. It also shows upcoming reminders and quick errands. Missing-data messaging distinguishes information not indexed for a date/category, no entries listed in the current daybook, and unverified information; shopping stock and job shifts remain incomplete. Missing data is not proof that nothing is available. No save migration or new progress field was introduced.
+
+
+## Current development checkpoint — 2026-11-30
+
+The reconciled development branch is audit/persona-acquisition-spoiler-guard-2026-11-29. The latest pre-refresh checkpoint was 74d124b03197ec37e3ca6935fc4be876cd7a78e7; GitHub Actions run 46326809312 passed 487/487 on that exact commit. PR #33 remains open and unmerged; PRs #31 and #32 also remain open. The v0.8.1 candidate is not live; published main remains v0.7.9. This checkpoint refresh is documentation-only and does not change app code, version, cache key, save data, or deployment.
+
+The next authorized work is to improve the date-first Daily Plan's navigation, scanability, activity grouping and progression context while preserving existing saved plan fields and spoiler rules. The user has also requested a source-backed Social Link priority/time-limit guide, recommended protagonist-level pacing, and preferred social-stat targets by date/month. These recommendations must distinguish hard deadlines from editorial priorities and must not assume the player's current save. The last recorded playthrough checkpoint is May 23, 2011; obtain the user's current in-game date and level before personalizing.
