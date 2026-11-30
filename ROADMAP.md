@@ -788,7 +788,7 @@ The Golden calendar warns that its data is based on a Japanese guidebook and may
 
 ## Current publication status — v0.8.5 (2026-11-30)
 
-PR #35 was squash-merged to `main` at `7a9299510224a3a032171a9ff5666937c2a7ce26`. GitHub Pages deployment run [46344155040](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155040) completed successfully. Main smoke run [46344155206](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155206) was in progress at the time this note was written; verify its final result. The app/cache is v0.8.5 / `inaba-web-v085-calendar-coverage-audit-1`.
+PR #35 was squash-merged to `main` at `7a9299510224a3a032171a9ff5666937c2a7ce26`. GitHub Pages deployment run [46344155040](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155040) completed successfully. Main smoke run [46344155206](https://github.com/smudge3000/p0gger0n1/actions/runs/46344155206) succeeded on the exact merge commit. The app/cache is v0.8.5 / `inaba-web-v085-calendar-coverage-audit-1`.
 
 The published audit covers 192 dates and 13 categories. June special day-off invitations have source-reviewed no-entry status across the month; June 11/12 phone timing remains a source conflict. Fourteen June fusion forecast dates, eight classroom/cooking answer dates, June 11/28 book restocks and June 5/12/19/26 TV-shopping dates have cross-source classifications. Study opportunities and exact job shifts remain not researched.
 
