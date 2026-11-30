@@ -193,7 +193,7 @@ The v0.8.4 release is merged and deployed through GitHub Pages. Merge commit: `3
 
 ## Calendar coverage audit (v0.8.5 candidate)
 
-The Daily Plan now includes a per-date **Calendar coverage audit** for the existing May 23–November 30, 2011 daybook. It tracks 13 information categories and distinguishes information that has not been researched from entries that are indexed but still need verification, conditional opportunities, source disagreements, save-dependent conditions and entries cross-checked across multiple guides.
+The Daily Plan now includes a per-date **Calendar coverage audit** for the existing May 23–November 30, 2011 daybook. It tracks 13 information categories and distinguishes information that has not been researched from entries that are indexed but still need verification, conditional opportunities, source disagreements, save-dependent conditions, entries cross-checked across multiple guides, and source-reviewed absences where the consulted schedule explicitly lists no entry.
 
 An empty or missing field does not mean nothing happens that day. In particular, a guide's silence is not proof of no availability. Accepted quest deadlines remain personalized to the player's saved quest statuses. This is a research and reference-data improvement; it does not change the player's save format or add personal progress to defaults.
 
