@@ -76,7 +76,7 @@ const juneBookDateAudit = {
 function calendarCoverageJuneJobShiftRecord(date, record) {
   const weekday = record?.weekday || "";
   const weather = Array.isArray(record?.weather) ? record.weather : [];
-  const rainyAfternoon = /rain/i.test(String(weather[1] || ""));
+  const rainyAfternoon = /(rain|thunder)/i.test(String(weather[1] || ""));
   const candidates = ["Potential job shift: Shiroku Pub Dishwasher (daily evenings; requires Understanding Rank 2; Friday/Saturday/Sunday include a pay bonus)."];
   if (["Monday","Friday","Saturday"].includes(weekday) && !rainyAfternoon) candidates.push("Potential job shift: Daycare Assistant (Monday/Friday/Saturday afternoons in good weather).");
   if (["Wednesday","Thursday","Friday"].includes(weekday)) candidates.push("Potential job shift: Hospital Janitor (Wednesday/Thursday/Friday evenings; requires Diligence Rank 3 / Strong).");
