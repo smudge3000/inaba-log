@@ -2,6 +2,15 @@
 
 This handoff supersedes older current snapshots below. Historical notes remain for provenance; never follow their obsolete branch, version, merge or next-task instructions.
 
+## Mandatory research target and future-date QA requirements (2026-11-30)
+
+**Game/version target:** Research Persona 4 Golden, North American/USA release, Nintendo Switch, as the user's playing version. Prefer evidence specific to that release. North American PS Vita material is supplementary only after relevant equivalence with Switch is established. Do not silently treat Vita and Switch as interchangeable. Check possible differences in calendar/event timing, Social Link availability and invitations, answers, shop stock/prices, fusion forecasts, outings and mechanics. If equivalence cannot be established, label the evidence and uncertainty. Do not substitute original Persona 4 or assume Japanese-release details apply to the North American Switch release.
+
+**Future-date QA ownership:** The user cannot inspect future dates on the live site until their in-game progress reaches them. The assistant owns verification of inaccessible future dates and must never ask the user to visually confirm dates they cannot access. For every future-date change, inspect the source records, exact date association, prerequisites, route/save dependencies, datebook builders, `dailyPlanDatebookContent()`, relevant rendering/data paths, coverage audit and automated tests. Check for omissions, duplicates, date shifts, premature display and spoiler leakage. Report source verification, code/data-path verification, automated tests and visual QA as separate evidence types. Never claim visual QA unless a real browser/device inspection was actually performed. If a route or save-dependent outcome cannot be independently reproduced, preserve its conditional/save-dependent classification rather than claiming certainty.
+
+Carry these rules into all future handoff prompts and the four project documents. Keep the user's own in-game checks limited to dates already reached; do not delegate future-date QA to them.
+
+
 - **Published app:** v0.8.6. PR #37 squash-merged to `main` at `bea9491bc75bbc5e17ff4ef98bab47d56883c9a3`.
 - **GitHub Pages:** deployment [46427371986](https://github.com/smudge3000/p0gger0n1/actions/runs/46427371986) succeeded. Post-merge main smoke [46427372608](https://github.com/smudge3000/p0gger0n1/actions/runs/46427372608) passed 592/592.
 - **Published app/cache:** v0.8.6 / `inaba-web-v086-june-category-research-1`. Hosting remains GitHub Pages only. Never use Netlify.
@@ -1292,3 +1301,9 @@ Preserve all spoiler safeguards, the seven-day future-detail boundary, encounter
 Work in small batches. Update README.md, ROADMAP.md, SOURCES.md and this handoff. Review full diffs and run checks. Routine technical merges and GitHub Pages publication after review and passing checks are authorized. Never claim visual QA unless actually performed.
 
 Give concise plain-language updates explaining what changed, why, what to check on the site and whether it is live.
+
+## Permanent research and future-date QA policy (2026-11-30)
+
+The authoritative target is **Persona 4 Golden, North American/USA Nintendo Switch release**. Prefer Switch-specific evidence. Use North American PS Vita sources only when the relevant game data is established to be equivalent; otherwise record the platform and uncertainty. Do not silently substitute original Persona 4, Japanese-release information, or Vita-only claims.
+
+The user cannot independently inspect future dates on the live site until their own playthrough reaches them. **The assistant is responsible for future-date QA.** Never ask the user to inspect inaccessible future dates. For each future-date change, verify source provenance, exact date mapping, prerequisites, route/save conditions, datebook builders, `dailyPlanDatebookContent()`, rendering/data flow, coverage classifications, automated tests, spoiler safety, and duplicate/missing/misdated entries. Keep source verification, code-level verification, automated test results and visual QA distinct. Do not claim visual QA without an actual browser/device inspection. When an outcome cannot be reproduced across routes or saves, retain conditional/save-dependent status. Include these rules in README.md, ROADMAP.md, SOURCES.md and every continuation prompt.
