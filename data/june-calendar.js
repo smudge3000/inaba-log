@@ -162,8 +162,7 @@ function juneNamedMeetingRows(arcanas, date, slot) {
     if (["Justice", "Hierophant"].includes(arcana)) place = "Dojima Residence · living room";
     if (["Devil", "Tower", "Temperance"].includes(arcana)) place = "South Shopping District · Bus Stop / relevant job site";
     if (arcana === "Sun") place = schoolDay ? "Yasogami High · Practice Building (1F/2F source disagreement)" : "Club-route availability is school-day dependent; no off-day location assumed";
-    if (arcana === "Moon" && slot === "Nighttime") place = "Central Shopping District · optional evening hangout (exact point not specified by the daily guide)";
-    if (arcana === "Magician" && slot === "Nighttime") place = "Central Shopping District · optional evening hangout (exact point not specified by the daily guide)";
+    if (["Moon", "Magician", "Strength", "Sun", "Emperor"].includes(arcana) && slot === "Nighttime") place = "Central Shopping District · optional evening hangout (exact point not specified by the daily guide)";
     if (arcana === "Chariot" && slot === "Nighttime") place = "Shopping District South · optional evening hangout";
     if (arcana === "Priestess" && slot === "Nighttime") place = "Shopping District South · optional evening hangout";
     const kind = ["Magician", "Priestess", "Chariot", "Moon", "Strength", "Sun", "Emperor"].includes(arcana) && slot === "Nighttime"
