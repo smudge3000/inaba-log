@@ -612,3 +612,5 @@ See [SOCIAL_LINK_PROGRESSION_RESEARCH.md](SOCIAL_LINK_PROGRESSION_RESEARCH.md) f
 - Megami Tensei Wiki, *Gameplay: Music-club Sun link*: secondary cross-check for the rank 3→4 stat-gated answer choices and stat gains.
 - The branch comparison source is retained as a research reference, but its canonical URL is omitted from the public handoff because its slug contains unconfirmed character names. Basketball and Music answer records are keyed separately and are shown only when the corresponding club is selected and the Arcana rank is tracked.
 - Source-specific point scales must not be silently combined. GameFAQs CP values are base values; compact point scales from other guides are recorded with their own provenance if added later.
+
+- ArcanaFuse, *Nanako Dojima Social Link Guide*: rank-by-rank answer cross-check, the November 3 temporary lockout and January 23 return, Expression gates and max-rank reward. https://arcanafuse.com/p4-golden/social-links/nanako-dojima/

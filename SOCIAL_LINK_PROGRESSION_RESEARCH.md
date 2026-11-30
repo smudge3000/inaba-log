@@ -30,6 +30,10 @@ This is a user-provided progress snapshot, not a modification to app save data. 
 
 GameFAQs CP values below are base relationship points before the matching-Arcana Persona multiplier. A matching Arcana Persona applies a separate 1.51× multiplier. Keep this distinct from compact point scales used by other guides. Present the values as best available dialogue choices, not a promise of rank-up: hidden relationship points and other activities still matter. Do not turn story decisions, optional hangouts or non-point choices into point recommendations.
 
+### Magician · current rank 3 → next rank 4
+- “Phew, I'm beat... I am not the complaints department...” → “You're incredible” (+10 CP); the other two listed responses award +5 CP each.
+- “I have to do what I can...” → “That's the spirit!” (+5 CP); the other two listed responses award 0 CP.
+
 ### Priestess · Yukiko · current rank 3 → next rank 4
 - First scene: “Let's Eat!” is the best answer (+15 CP) but requires Courage 3. With Courage still 2, it is not currently selectable; “My stomach's kinda...” and “Did you taste it?” are each +5 CP.
 - Second prompt: “There's always next time” (+10 CP).
@@ -73,6 +77,11 @@ GameFAQs CP values below are base relationship points before the matching-Arcana
 - Second prompt: “*sigh* He's so inconsiderate...” Neither listed response awards CP.
 - The often-copied “I am on the fence” / “I hate kids” prompt belongs to the preceding rank event, not this next-rank scene.
 - This is a lower-priority answer optimization than the Adachi cutoff or Expression gate.
+
+### Justice · Nanako · current rank 2 → next rank 3
+- “Dad'll be disappointed.” → “I'll go buy some” or “Let's go buy some together” (+15 CP); “He'll live” awards 0 CP.
+- “Nanako looks sad...” → “It's not Nanako's fault” (+15 CP; Courage 3); “I am sorry” and “Hear her out” award 0 CP. “Hear her out” is listed with an Expression 3 option requirement.
+- **Gate disagreement:** GameFAQs lists Expression 3 alongside this rank event; ArcanaFuse places the Expression 3 start gate at Rank 4. Show the answers and option-specific requirements, but label the scene-level gate disputed rather than treating it as certain.
 
 ### Hermit · Fox · current rank 2 → next rank 3
 - This link advances through shrine requests/quests rather than a normal dialogue answer sequence. The UI should link the accepted quest workflow and explain that reporting a completed request costs a time slot. Do not invent a dialogue-answer card.

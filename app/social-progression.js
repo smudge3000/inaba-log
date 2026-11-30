@@ -21,13 +21,13 @@ function socialProgressionRecordHtml(r){
   if(spoilerFar(r.unlockAfter))return '<details class="fusion-recipe"><summary>'+esc(displayName)+' · '+esc(r.arcana)+' · '+rank+'</summary><p class="small">Future rank details hidden until within seven in-game days.</p></details>';
   if(state.date<r.unlockAfter)return '<details class="fusion-recipe"><summary>'+esc(displayName)+' · '+esc(r.arcana)+' · '+rank+'</summary><p>Story-gated. This rank becomes available after '+esc(dateLabel(r.unlockAfter))+'. No dialogue answer is indexed because the scene is a story decision, not point optimization.</p></details>';
  }
- const label=r.kind==='dialogue'?'Dialogue answers':r.kind==='story'?'Story progression':r.kind==='quest'?'Quest-based progression':r.status==='disputed'?'Source disagreement':'Not indexed yet';
+ const label=r.status==='disputed'?'Source disagreement':r.kind==='dialogue'?'Dialogue answers':r.kind==='story'?'Story progression':r.kind==='quest'?'Quest-based progression':'Not indexed yet';
  const sourceIds=[r.source,...(r.sourceAlso||[])].filter(Boolean),sourceLinks=sourceIds.map(id=>'<a href="'+esc(socialProgressionSources[id].url)+'" target="_blank" rel="noopener noreferrer">'+esc(socialProgressionSources[id].label)+'</a>').join(' ');
  let body='';
  if(r.kind==='dialogue'){
-  const gate=r.gate?'<p class="small"><b>Rank gate:</b> Requires '+esc(r.gate.stat)+' '+esc(r.gate.rank)+'.</p>':'';
+  const dispute=r.gateDisputed?'<p class="small"><b>Disputed gate:</b> '+esc(r.gateDisputed)+'</p>':'',gate=r.gate?'<p class="small"><b>Rank gate:</b> Requires '+esc(r.gate.stat)+' '+esc(r.gate.rank)+'.</p>':'';
   const personaNote=r.pointUnit==='CP'?'<p class="small"><b>Matching Persona:</b> Carry a Persona matching '+esc(r.arcana)+' for the 1.51× relationship-point multiplier. Values shown are base CP before that multiplier.</p>':'';
-  body=gate+personaNote+r.prompts.map(socialProgressionPromptHtml).join('')+'<p class="small">Optimal answers do not guarantee an immediate rank-up. Hidden relationship points, other activities and rank thresholds still matter.</p>';
+  body=dispute+gate+personaNote+r.prompts.map(socialProgressionPromptHtml).join('')+'<p class="small">Optimal answers do not guarantee an immediate rank-up. Hidden relationship points, other activities and rank thresholds still matter.</p>';
  }else body='<p>'+esc(r.note||'No verified dialogue-answer data is indexed for this rank yet.')+'</p>';
  return '<details class="fusion-recipe"><summary><span><b>'+esc(displayName)+'</b> · '+esc(r.arcana)+'</span><span>'+esc(rank)+' · '+esc(label)+'</span></summary><div class="social-answer-body">'+body+(sourceLinks?'<p class="small">Sources: '+sourceLinks+'</p>':'')+'</div></details>';
 }

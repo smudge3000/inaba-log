@@ -1210,7 +1210,7 @@ Build a row-by-row card catalogue with stable card IDs, canonical P4G skill name
 ## 2026-11-29 — Social Link answer finder implementation
 
 - Added a source-backed next-rank answer finder to the existing Social Links workflow. Search covers character, Arcana, rank, prompt and answer; the default view is each tracked link's next rank.
-- Added verified current-rank records for the supported links, plus explicit story/quest/unindexed/disputed states where dialogue answers are not appropriate or not yet reconciled.
+- Added verified current-rank records for the supported links, including the Magician rank 3→4 answers and Justice rank 2→3 answers with the Expression gate explicitly marked disputed. Story/quest/unindexed states remain distinct where dialogue answers are not appropriate or not yet reconciled.
 - Basketball and Music answer records are selected through existing `state.club` and `state.culture` fields. Their character names remain hidden unless the matching branch and a positive Strength/Sun rank are both explicitly tracked. Do not mix the alternate club branches.
 - GameFAQs CP values are base values; show the 1.51× matching Arcana Persona bonus separately. The answer UI shows stat-gated best choices alongside viable alternatives and never guarantees an immediate rank-up.
 - New reference data lives in `data/social-progression.js`; UI logic lives in `app/social-progression.js`. `inaba-log-v01`, `state.slots`, `state.journal`, stable IDs and JSON backup/restore remain unchanged.
