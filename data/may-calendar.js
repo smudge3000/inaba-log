@@ -6,7 +6,10 @@ const mayCalendarSources = {
   samuraiMay: "samurai-gamers-may",
   socialActivities: "tensquare3-social-activities",
   keyDates: "playstationtrophies-key-dates",
-  boxedLunches: "tensquare3-boxed-lunches"
+  boxedLunches: "tensquare3-boxed-lunches",
+  neoseekerMay: "neoseeker-may-daily-walkthrough",
+  megatenJobs: "megatenwiki-part-time-jobs",
+  rpgSiteJobs: "rpgsite-part-time-jobs"
 };
 const mayCalendarVerification = {
   weather: "cross-checked",
@@ -17,7 +20,7 @@ const mayCalendarVerification = {
   dateNotes: {
     "2011-05-23": { labels: ["Both guides list it", "Check in-game"], note: "The main daytime and nighttime candidates broadly align; individual availability still depends on the save." },
     "2011-05-24": { labels: ["Guide disagreement", "Check in-game"], note: "The Golden calendar lists an additional nighttime Sun-Arcana opportunity that Zoel omits. Retain it as an alternate-source candidate, not a guaranteed appearance." },
-    "2011-05-25": { labels: ["Conditional", "Check in-game"], note: "New night-job routes are posted. Applying for a job is separate from completing the required shifts and satisfying link prerequisites." },
+    "2011-05-25": { labels: ["Guide disagreement", "Conditional", "Check in-game"], note: "Neoseeker lists three new night jobs (Pub Dishwasher, Hospital Janitor and Tutor), while Zoel lists Hospital Janitor and Tutor only. The current job note had omitted Pub Dishwasher and incorrectly grouped the already-existing Origami Crane Folder with new night jobs. Pub Dishwasher is at Shiroku Pub; its Understanding gate differs across references (Rank 2 in Megami Tensei Wiki, Reliable/Rank 3 in Neoseeker, and no gate stated by RPG Site). Hospital Janitor requires Diligence Rank 3 and Tutor requires Understanding Rank 5 in the cross-checked job table. Treat job applications, actual shifts, and job-linked Social Link progress as separate steps; check the in-game job prompt." },
     "2011-05-26": { labels: ["Conditional", "Check in-game"], note: "The classroom answer is fixed; night access and job-linked availability depend on the accepted job, completed shifts, and evening permission." },
     "2011-05-27": { labels: ["Guide disagreement", "Check in-game"], note: "Daytime and nighttime candidate lists differ. The fixed-date link's rank can also change its available time window." },
     "2011-05-28": { labels: ["Guide disagreement", "Check in-game"], note: "Some sources list an additional daytime Aeon-Arcana opportunity. Treat it as an alternate candidate, not a universal schedule." },
@@ -75,7 +78,7 @@ const mayCalendarData = {
     ],
     nightLinks:[["Nanako","Dojima residence","Justice link."],["Adachi","South Shopping District","Jester is listed as a nighttime opportunity on this date; exact timing remains rank-dependent."],["Sayoko","Hospital","Devil route begins through the Hospital Janitor job; accept the job first."]],
     interactions:[
-      ["New night jobs posted","After school · Shopping District bulletin board","Available","Apply for Hospital Janitor (Devil) and Tutor (Tower). The Origami Crane Folder is also listed among the new jobs."],
+      ["New night jobs posted","After school · Shopping District bulletin board / Shiroku Pub at night","Available","Three new night jobs are listed: Pub Dishwasher at Shiroku Pub (Understanding requirement disputed: Rank 2 in Megami Tensei Wiki, Reliable/Rank 3 in Neoseeker, and no gate stated by RPG Site), Hospital Janitor via the bus stop (Diligence Rank 3 / Strong; Devil link), and Tutor via the bus stop (Understanding Rank 5 / Saintly; Tower link). Zoel's Vita walkthrough lists the Hospital Janitor and Tutor but omits Pub Dishwasher. Origami Crane Folder is a pre-existing work-table job, not one of the new night jobs. Applying/accepting a job is separate from completing shifts and meeting Social Link prerequisites."],
       ["Ai day-off invitation","After school / phone","Conditional","A day-off invitation from Ai is listed for this date; it depends on the relevant introduction and whether the invitation is received."],
       ["Fusion forecast · Aeon","Velvet Room","Conditional","Fuse an Aeon Persona for the Agilao forecast effect."]
     ],
