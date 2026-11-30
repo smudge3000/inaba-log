@@ -25,7 +25,8 @@ const calendarCoverageSourceLabels = {
   gamefaqsActivities: "GameFAQs Activities guide",
   itemsReference: "Items reference",
   tenSquareFusionSwitch: "TenSquare3 Daily Fusion Forecast (GameFAQs Switch listing; guide heading says XBSX)",
-  personaEnglishName: "Persona 4 Golden English Persona-name reference"
+  personaEnglishName: "Persona 4 Golden English Persona-name reference",
+  switchPortParity: "SlashGear Persona 4 Golden Switch port comparison (broad parity only)"
 };
 function calendarCoverageSourceDisplay(sourceId) {
   return calendarCoverageSourceLabels[sourceId] || sourceId;
