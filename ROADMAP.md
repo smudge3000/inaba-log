@@ -793,7 +793,7 @@ All calendar and game-mechanics research must target **Persona 4 Golden, North A
 
 **Future-date QA belongs to the assistant.** The user cannot independently inspect dates beyond their current in-game progress. Never ask them to confirm inaccessible future dates. For each future-date change, inspect source provenance and date mapping, prerequisites, route/save dependencies, datebook builders, `dailyPlanDatebookContent()`, rendering/data flow, coverage audit, automated tests, spoiler leakage, and missing/duplicate/misdated entries. Report source verification, code/data-path verification, automated tests and visual QA separately. Never claim visual QA unless actually performed in a real browser/device. Keep conditional and save-dependent outcomes classified honestly. Carry this policy into every future handoff prompt and project document.
 
-## 2026-11-30 — July fusion forecast category batch (candidate v0.8.7)
+## 2026-11-30 — July fusion forecast category batch (published v0.8.7)
 
 - Scope: July 2011 fusion forecast category only (14 dated records). No bulk July completion or empty-array absence claims. The previously indexed July day/night candidate arrays remain general-guide evidence, not Switch-specific in-game confirmation; keep them conditional.
 - 12 dates are source-cross-checked: July 4, 5, 8, 9, 12, 14, 15, 16, 24, 26, 29 and 30.
@@ -801,7 +801,7 @@ All calendar and game-mechanics research must target **Persona 4 Golden, North A
 - July 18 remains a source conflict: Golden calendar and TenSquare3 say Power Charge; SAMURAI GAMERS says Charge. The app keeps the North American English term while exposing the disagreement.
 - July 24's Pyro Jack / Jack-o'-Lantern wording is reconciled as a localized name alias using an English-name reference.
 - TenSquare3's P4G guide is listed from the GameFAQs Switch game page, but the guide itself labels its platform XBSX. The source is therefore documented as a shared English P4G reference with a platform caveat. SlashGear's Switch review supports broad Golden content parity and notes the suspend-save feature as the notable port addition; this is not an in-game test of each forecast.
-- Candidate app/cache: v0.8.7 / inaba-web-v087-july-fusion-forecast-1. Merge and Pages publication are pending. The other 12 July categories remain separate research work.
+- PR #39 merged to main at 7ca3a098fcac0ed6564a7966c9ea9d2e7d890cff. GitHub Pages deployment 46438539658 succeeded and main smoke 46438541144 passed 596/596. Published app/cache: v0.8.7 / inaba-web-v087-july-fusion-forecast-1. The other 12 July categories remain separate research work.
 - No save/schema/localStorage/JSON backup, personal progress, accepted-job defaults, encounter confirmation or seven-day future-detail boundary changes. No visual QA or in-game confirmation is claimed.
 
-Candidate audit totals across 2,496 rows: 2,022 not researched; 250 indexed/unverified; 60 verified no entry; 32 conditional; 57 source conflicts; 36 save-dependent; 39 cross-checked. The prior v0.8.6 aggregate remains in its historical release section; these revised totals describe this July forecast candidate only.
+Published v0.8.7 audit totals across 2,496 rows: 2,022 not researched; 250 indexed/unverified; 60 verified no entry; 32 conditional; 57 source conflicts; 36 save-dependent; 39 cross-checked. The prior v0.8.6 aggregate remains in its historical release section; these revised totals reflect the published July forecast batch.
