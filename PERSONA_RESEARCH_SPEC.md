@@ -273,7 +273,7 @@ Do not overwrite the working curated recommendations or personal roster. Keep re
 
 - Published main remains v0.7.9 at 3739880e9645c2cbcaec81e757d013f4bbcf3143.
 - Existing candidate branch: `audit/persona-acquisition-spoiler-guard-2026-11-29`; PR #33 remains open and unmerged. The latest verified application-code checkpoint is `0365e563af83cd5a10b2e78eb7100b35c053b14a`.
-- GitHub Actions run 46325351644 passed **487/487** with zero failures on that application-code checkpoint. A subsequent documentation-only sync run 46325480774 also passed **487/487**. The app code has not changed since the tested checkpoint; recheck the live PR head and latest Actions run before further edits.
+- GitHub Actions run 46325351644 passed **487/487** with zero failures on the application-code checkpoint. The latest documentation-synchronized PR #33 checkpoint a5de2092558cdfb05dc0742bdc98b818a370e9e5 passed 487/487 in run 46326605588. The app code has not changed since the tested checkpoint; recheck the live PR head and latest Actions run before further edits.
 - Manual candidate mobile/browser visual QA remains outstanding. The v0.8.1 candidate is not merged or live; GitHub Pages deployment remains unauthorized.
 - The source audit for skill-card acquisition and worked inheritance routes is a research checkpoint only. No card or chain dataset has been added. Preserve the nine provisional Ailment profiles, four disputed Support profiles, skill-name disagreement, 241-versus-240 count disagreement and Triangle Spread as outstanding priorities.
 
