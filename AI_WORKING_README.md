@@ -24,7 +24,7 @@
 
 ## Immediate next tasks
 
-1. Finish PR #58 documentation sync, exact-head smoke, final diff review and merge only if the tested head matches. After merge independently verify main smoke and GitHub Pages deployment.
+1. Finish PR #61 documentation sync, exact-head smoke, final diff review and merge only if the tested head matches. After merge independently verify main smoke and GitHub Pages deployment.
 2. Continue the 39-date audit category-by-category. Add separate Zoel June candidate data only as an alternate source list; do not replace or union the Neoseeker list. Determine whether the app should render a distinct alternate-source list in a later focused UI/data PR.
 3. Reconcile May 23–31 candidate names/locations and route conditions against the separate Neoseeker and Zoel lists. Preserve all source-specific differences and missing-source caveats.
 4. Audit remaining June categories date-by-date, especially optional outings, invitation triggers, phone invitations, classroom/cooking, books, fusion, shop stock, source references and candidate availability. Preserve June 11/12 phone timing; June 11/19 Agent Set, Tsukesage and Cleaning Uniform differences; June 26 TV Shopping price/name; June 27 Jester/Hunger fusion condition; June 6/10 Pub stock markers without item-level confirmation.
