@@ -751,3 +751,36 @@ The answer finder contains 20 total rank/progression records. The app/cache at t
 ## Current publication status — v0.8.4 (2026-11-29)
 
 PR #33 is merged to `main` at `348022c3dc8867b267f5d965140085b74c614b8b`. GitHub Pages deployment `46341206460` and post-merge main smoke run `46341207225` both succeeded. The Social Link answer finder contains 20 progression records; the three Daily Plan progression references are published. The final PR-head mocked-DOM suite passed 565/565. Real-browser desktop/mobile QA is still outstanding. Older candidate/open/unmerged statements in dated entries are historical snapshots only.
+
+
+## 2026-11-30 — Calendar completeness audit (active research)
+
+The authorized scope is the existing 192-date daybook, 2011-05-23 through 2011-11-30. No dates outside this range are added.
+
+### First implementation stage
+
+- Added `data/calendar-coverage-audit.js`, a reference-only per-date audit across 13 requested categories.
+- The Daily Plan's former flat missing-information list is replaced by category-level audit states and source notes.
+- Empty arrays and absent fields are classified as **Not researched / not indexed**, never as verified absence.
+- Status vocabulary: Not researched / not indexed; Indexed but unverified; Verified no entry; Conditional entry; Source conflict / alternate candidate; Save-dependent information.
+- `verified_no_entry` must remain unused until a category's relevant sources are actually checked and explicitly support absence. A zero count is not a defect.
+- Current candidate: v0.8.5, service-worker cache `inaba-web-v085-calendar-coverage-audit-1`. This is not published until the PR is merged and GitHub Pages deployment is verified.
+
+### Research scope
+
+The audit covers study opportunities, optional evening hangouts, phone invitations, special day-off invitations, invitation conditions, other optional outings, missable reminders, classroom/cooking answers, books, fusion forecasts, date-specific walkthrough/source references, shop stock, and job shifts.
+
+### June first research batch
+
+Use Neoseeker, SAMURAI GAMERS and the Megami Tensei Wiki Golden calendar as distinct source families. The June 11/12 phone marker disagreement remains explicitly unresolved: the current datebook puts the call on June 11; the Golden calendar matrix marks Phone 1 on June 12. Do not rewrite either claim until further evidence resolves the difference. The June 12 outing remains conditional on the prior accepted call.
+
+The Golden calendar warns that its data is based on a Japanese guidebook and may contain date errors; job acceptance and dungeon-clear state also affect availability. Neoseeker's June page currently blocks direct retrieval (HTTP 403), so its indexed excerpts are supporting evidence only. Exact job shifts are not yet researched. June research is in progress, not complete.
+
+### Acceptance and safeguards
+
+- Do not add personal save progress to defaults.
+- Accepted quest deadlines remain personalized to saved Accepted/Collected quest statuses.
+- No localStorage/save schema changes, migration, stable-ID changes or JSON backup/restore changes.
+- Preserve encounter confirmation and the seven-day future-detail boundary.
+- Keep route candidates separate; do not imply a walkthrough candidate is guaranteed.
+- Do not begin December–January or any other calendar expansion without separate authorization.
