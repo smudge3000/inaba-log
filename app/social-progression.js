@@ -8,12 +8,13 @@ function socialProgressionIdentityVisible(r){
 }
 function socialProgressionRankAvailable(r){return Number(r.rankTo)<=Number(state.links?.[r.arcana]||0)+1}
 function socialProgressionPromptHtml(prompt){
- const choices=prompt.choices||[],available=choices.filter(c=>!c.requires||Number(state.stats?.[c.requires.stat]||0)>=c.requires.rank),maxAvailable=available.length?Math.max(...available.map(c=>Number(c.points)||0)):null;
+ const choices=prompt.choices||[],available=choices.filter(c=>!c.requires||Number(state.stats?.[c.requires.stat]||0)>=c.requires.rank),maxAvailable=available.length?Math.max(...available.map(c=>Number(c.points)||0)):null,bestCount=maxAvailable===null?0:available.filter(c=>(Number(c.points)||0)===maxAvailable&&maxAvailable>0).length;
  return '<div class="answer-entry"><b>'+esc(prompt.text)+'</b>'+choices.map(c=>{
   const locked=!!c.requires&&Number(state.stats?.[c.requires.stat]||0)<c.requires.rank,points=Number(c.points)||0,best=!locked&&maxAvailable!==null&&points===maxAvailable&&maxAvailable>0;
   const lockedLabel=locked&&maxAvailable!==null&&points>maxAvailable?'Highest-point option · locked':locked&&maxAvailable!==null&&points===maxAvailable&&points>0?'Ties best available · locked':'Locked option';
+  const bestLabel=best?(bestCount>1?'Tied best available':'Best available'):'';
   const requirement=c.requires?' · Requires '+esc(c.requires.stat)+' '+esc(c.requires.rank):'',gain=c.statGains?.length?' · Stat gain: '+esc(c.statGains.join(', ')):'';
-  return '<div class="row"><span>'+esc(c.text)+(requirement?'<span class="small">'+requirement+'</span>':'')+(gain?'<span class="small">'+gain+'</span>':'')+'</span><b>'+(locked?lockedLabel:best?'Best available':'Alternative')+' · +'+esc(c.points)+' CP</b></div>';
+  return '<div class="row"><span>'+esc(c.text)+(requirement?'<span class="small">'+requirement+'</span>':'')+(gain?'<span class="small">'+gain+'</span>':'')+'</span><b>'+(locked?lockedLabel:best?bestLabel:'Alternative')+' · +'+esc(c.points)+' CP</b></div>';
  }).join('')+(prompt.sceneStatGain?'<p class="small">Scene stat gain: '+esc(prompt.sceneStatGain)+'</p>':'')+'</div>';
 }
 function socialProgressionRecordHtml(r){
@@ -28,7 +29,9 @@ function socialProgressionRecordHtml(r){
  if(r.kind==='dialogue'){
   const dispute=r.gateDisputed?'<p class="small"><b>Disputed gate:</b> '+esc(r.gateDisputed)+'</p>':'',gate=r.gate?'<p class="small"><b>Rank gate:</b> Requires '+esc(r.gate.stat)+' '+esc(r.gate.rank)+'.</p>':'';
   const personaNote=r.pointUnit==='CP'?'<p class="small"><b>Matching Persona:</b> Carry a Persona matching '+esc(r.arcana)+' for the 1.51× relationship-point multiplier. Values shown are base CP before that multiplier.</p>':'';
-  body=dispute+gate+personaNote+r.prompts.map(socialProgressionPromptHtml).join('')+'<p class="small">Optimal answers do not guarantee an immediate rank-up. Hidden relationship points, other activities and rank thresholds still matter.</p>';
+  const confidenceNote=r.confidence?'<p class="small"><b>CP confidence:</b> '+(r.confidence==='single_source'?'Single source; GameFAQs TenSquare3. Independent CP cross-check not yet recorded.':'Cross-checked')+'</p>':'';
+  const classificationNote=r.classificationNote?'<p class="small">'+esc(r.classificationNote)+'</p>':'';
+  body=dispute+gate+personaNote+confidenceNote+classificationNote+r.prompts.map(socialProgressionPromptHtml).join('')+'<p class="small">Optimal answers do not guarantee an immediate rank-up. Hidden relationship points, other activities and rank thresholds still matter.</p>';
  }else body='<p>'+esc(r.note||'No verified dialogue-answer data is indexed for this rank yet.')+'</p>';
  return '<details class="fusion-recipe"><summary><span><b>'+esc(displayName)+'</b> · '+esc(r.arcana)+'</span><span>'+esc(rank)+' · '+esc(label)+'</span></summary><div class="social-answer-body">'+body+(sourceLinks?'<p class="small">Sources: '+sourceLinks+'</p>':'')+'</div></details>';
 }
