@@ -1223,7 +1223,7 @@ Build a row-by-row card catalogue with stable card IDs, canonical P4G skill name
 ## 2026-11-29 — Social Link answer expansion, stage 2
 
 - Verified PR #33 is open/unmerged and the existing development branch is the active work branch. No main-branch change, merge, deployment or hosting change was made.
-- Added eight subsequent CP-bearing rank-up dialogue records in `data/social-progression.js`: Magician 4→5, Priestess 4→5, Hierophant 4→5, Justice 3→4, Strength 4→5 (Basketball/Kou), Temperance 3→4, Sun 4→5 (Music/Ayane), and Jester 3→4.
+- Added eight subsequent CP-bearing rank-up dialogue records in `data/social-progression.js`: Magician 4→5, Priestess 4→5, Hierophant 4→5, Justice 3→4, Strength 4→5 (Basketball branch), Temperance 3→4, Sun 4→5 (Music branch), and Jester 3→4.
 - The new records preserve the source-listed prompt wording, answer alternatives, base CP values, rank mappings and applicable stat requirements. Each is explicitly marked `single_source` because exact CP values are taken from GameFAQs TenSquare3 and have not been independently cross-checked answer-by-answer.
 - Updated `app/social-progression.js` to distinguish tied selectable-best answers and display explicit CP confidence. The 1.51× matching-Arcana Persona multiplier remains separate from base CP.
 - The Music rank 4→5 record omits the scene-level Talk/Leave branch because it is non-point progression; its subsequent CP-bearing dialogue is indexed. Chariot 3→4 is deferred because its source section contains a relationship-sensitive scene choice needing separate classification.
