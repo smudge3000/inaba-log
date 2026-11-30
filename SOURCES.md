@@ -678,7 +678,7 @@ PR #37 merged the v0.8.6 June category batch to `main` at `bea9491bc75bbc5e17ff4
 
 ### Historical v0.8.4 release record
 
-PR #33 merged to `main` at `348022c3dc8867b267f5d965140085b74c614b8b`; GitHub Pages deployment run 46341206460 completed successfully, and post-merge smoke run 46341207225 completed successfully. The final PR-head suite passed 565/565 on `9509cf4e7827d365c64745a188b393cabcc62725` using a mocked DOM. The actual live URL could not be loaded during that verification session, so visual desktop/mobile QA was not claimed. This is a historical release record; v0.8.5 is the current published release.
+PR #33 merged to `main` at `348022c3dc8867b267f5d965140085b74c614b8b`; GitHub Pages deployment run 46341206460 completed successfully, and post-merge smoke run 46341207225 completed successfully. The final PR-head suite passed 565/565 on `9509cf4e7827d365c64745a188b393cabcc62725` using a mocked DOM. The actual live URL could not be loaded during that verification session, so visual desktop/mobile QA was not claimed. This is a historical release record; v0.8.6 is the current published release.
 
 
 ## Calendar completeness research — June 2011 (2026-11-30)
@@ -722,7 +722,7 @@ The audit's source_cross_checked state means multiple consulted sources support 
 
 ## June category research batch — published in v0.8.6 (2026-11-30)
 
-### Aggregate audit totals at this candidate
+### Aggregate audit totals at this release
 
 Across 192 dates × 13 categories (2,496 rows): 2,022 not researched/not indexed; 263 indexed but unverified; 60 verified no entry; 32 conditional; 56 source conflicts; 36 save-dependent; 27 cross-checked in multiple sources. These are audit classifications, not a claim that the underlying game content is complete. June is published; July 2011 is next.
 

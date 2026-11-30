@@ -23,7 +23,7 @@ Only after these Persona research priorities are satisfactorily addressed may fi
 
 **Current status: v0.8.6 is published.** PR #37 merged the June category batch to `main` at `bea9491bc75bbc5e17ff4ef98bab47d56883c9a3`. GitHub Pages deployment [46427371986](https://github.com/smudge3000/p0gger0n1/actions/runs/46427371986) succeeded; post-merge main smoke run [46427372608](https://github.com/smudge3000/p0gger0n1/actions/runs/46427372608) passed 592/592. Published app/cache: `v0.8.6` / `inaba-web-v086-june-category-research-1`. Real-browser desktop/mobile visual QA remains outstanding.
 
-The candidate also separates name visibility from encounter confirmation: all 205 Persona names are searchable, with 90 full profiles and 115 summary-only ingredient records; ten user-known Social Link names appear as name-only directory entries. Associated schedules, profile details and story-specific information remain gated.
+The published release also separates name visibility from encounter confirmation: all 205 Persona names are searchable, with 90 full profiles and 115 summary-only ingredient records; ten user-known Social Link names appear as name-only directory entries. Associated schedules, profile details and story-specific information remain gated.
 
 The published foundation includes 90 full profiles, 598 natural skill progression rows, 183 natural skill definitions, five stats and seven affinities, inheritance metadata, acquisition methods and field-level provenance. The normal two-Persona matrix contains 6,160 recipes across 88 normal-fusion-eligible results, plus two fixed special recipes and a 205-entry ingredient index. Triangle Spread remains deferred.
 
@@ -38,11 +38,11 @@ Public research documents use neutral D01–D10 labels. Exact unconfirmed story-
 
 - Published main is v0.8.6; PR #37 merged at `bea9491bc75bbc5e17ff4ef98bab47d56883c9a3`.
 - PR #28 was squash-merged as c7ecb57c6ae07b2bb795a66068d30d25c6ada0ad. It contains the Daily-life Quick Reference and Persona 1–40 foundation.
-- GitHub Pages deployment run 46297433487 completed successfully. Latest main smoke run 46297433734 passed 386/386.
+- GitHub Pages deployment 46427371986 succeeded and post-merge main smoke run 46427372608 passed 592/592 for the v0.8.6 release.
 - Published service-worker cache is `inaba-web-v086-june-category-research-1`. GitHub Pages only; do not use Netlify, previews or Netlify workflows.
 - v0.8.6 release app/cache: `v0.8.6` / `inaba-web-v086-june-category-research-1`. PR #37 merged as `bea9491bc75bbc5e17ff4ef98bab47d56883c9a3`; Pages deploy 46427371986 succeeded and main smoke 46427372608 passed 592/592. Real-browser/mobile visual QA is still outstanding.
 
-- The published v0.8.5 includes screen-level filtering so unconfirmed character descriptions, schedules, candidate rows, quest details, search results, combat stats and recommendations are hidden rather than only name-masked. It also makes all 205 Persona names searchable and shows ten player-known Social Link names as name-only directory entries; associated details remain encounter-gated.
+- The published v0.8.6 retains screen-level filtering so unconfirmed character descriptions, schedules, candidate rows, quest details, search results, combat stats and recommendations are hidden rather than only name-masked. It also makes all 205 Persona names searchable and shows ten player-known Social Link names as name-only directory entries; associated details remain encounter-gated.
 - No top-level save schema, save key, stable IDs or JSON backup format changed. Optional generic encounter-confirmation booleans are stored in the existing state.done object only after explicit user action. Reference data remains separate from personal save data.
 - The user's latest supplied playthrough checkpoint is May 28, 2011 at Lv 30, with Basketball and Music club selections. This is context only, not app seed data. Never infer encounter access, rank-ups or story progress from date or level, and do not recommend unnecessary grinding above the broad Lv 23–28 second-boss range.
 - No real-browser visual inspection has been performed by the assistant. The smoke suite is a mocked-DOM automated regression suite. Do not claim independent mobile, desktop or offline visual QA.
