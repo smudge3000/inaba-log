@@ -40,6 +40,54 @@ Locations and availability in the walkthrough lists are not always identical; wh
 - [Megami Tensei Wiki — Part-Time Jobs](https://megatenwiki.com/wiki/Part-Time_Jobs): Golden-only Dishwasher, job requirements and shift weekdays.
 - [RPG Site — Persona 4 Golden part-time jobs](https://www.rpgsite.net/feature/9822-persona-4-golden-part-time-jobs-every-job-requirements-rewards): job dates, workdays, salary ranges and stat requirements.
 
+
+### May 23–31 date-specific job shift matrix (2026-11-30)
+
+The datebook now separates potential work shifts from job postings/applications and the May 26 night-exit permission interaction. These are save-dependent opportunities, not claims that the player accepted a job or completed a shift.
+
+| Date | Potential shifts | Separate job/access steps |
+|---|---|---|
+| Mon May 23 | Daycare Assistant (afternoon, weather-conditional); daily home worktable jobs | Daycare is Mon/Fri/Sat in good weather. Morning forecast is Rain, afternoon Cloudy; earlier rain may or may not block the later shift. |
+| Tue May 24 | Daily home worktable jobs only | No Daycare, Hospital, Tutor or Pub shift on the published schedule. |
+| Wed May 25 | Pub Dishwasher; Hospital Janitor; daily home worktable jobs | Three new night jobs are posted. Pub and Hospital shifts are weekday-eligible; Tutor can be applied for but Wednesday is not a Tutor shift day. Pub gate disagreement remains unresolved. |
+| Thu May 26 | Pub Dishwasher; Hospital Janitor; Tutor; daily home worktable jobs | If a night-only job was accepted, speak to Dojima for night-exit permission. Hospital second shift may activate Sayoko only if the first shift was completed May 25. |
+| Fri May 27 | Daycare Assistant (afternoon, weather-conditional); Hospital Janitor; Pub Dishwasher; daily home worktable jobs | Morning Rain / afternoon Cloudy; earlier rain may or may not block the Daycare shift. |
+| Sat May 28 | Daycare Assistant (afternoon, weather-conditional); Tutor; Pub Dishwasher; daily home worktable jobs | Morning Rain / afternoon Clear; earlier rain may or may not block Daycare. Tutor requires Understanding 5. |
+| Sun May 29 | Pub Dishwasher; daily home worktable jobs | No Daycare, Hospital or Tutor shift on the published weekday schedule. |
+| Mon May 30 | Daycare Assistant; Pub Dishwasher; daily home worktable jobs | Afternoon is Cloudy; no rain marker in the day's forecast. |
+| Tue May 31 | Tutor; Pub Dishwasher; daily home worktable jobs | Tutor requires Understanding 5. |
+
+Daily at-home options are Envelope Constructor (daily), Translator (daily; Knowledge Rank 2) and Origami Crane Folder (daily; Diligence Rank 2, unpaid). Crane Folder predates the May 25 night-job posting and must not be described as one of the new jobs.
+
+#### State transitions that must not be collapsed
+
+1. **Posting:** the three night jobs become available on May 25.
+2. **Application / acceptance:** the player must take the relevant job; viewing the board or seeing a job listed is not proof of acceptance. Pub Dishwasher is taken at Shiroku Pub at night; Hospital Janitor and Tutor use the Bus Stop / destination route after applying.
+3. **Eligible shift:** the job's weekday and weather rules must allow work, and the player must have a free time slot.
+4. **Completed shift:** only a completed work visit counts toward the linked Social Link's unlock sequence.
+5. **Night-exit permission:** on May 26, if a night-only job was accepted, speak to Dojima. This is a separate permission interaction, not an application or shift.
+6. **Social Link activation:** Eri's Temperance link requires two Daycare shifts; the Golden calendar footnote says Sayoko's Devil link begins after the second Hospital Janitor shift; Neoseeker's Shu guide says the Tower link begins after the first tutoring day. Preserve these as distinct link-start rules.
+
+#### Conflicts and unresolved weather details
+
+- Pub Dishwasher's Understanding gate: Rank 2 in Megami Tensei Wiki, Reliable / Rank 3 in Neoseeker's indexed May excerpt, no requirement stated by RPG Site. Pay figures also differ. Do not choose one definitive gate or salary.
+- The Hospital Janitor shift schedule is Wed/Thu/Fri nights and requires Diligence 3 / Strong. The Tutor shift schedule is Tue/Thu/Sat nights and requires Understanding 5 / Saintly.
+- The Daycare schedule is Mon/Fri/Sat in good weather. May 23, 27 and 28 have morning Rain followed by Cloudy/Clear afternoon forecasts. The reviewed sources do not establish whether earlier rain blocks the later shift; leave the opportunity conditional and tell the player to check the in-game prompt.
+- Some Social Link schedule references say Sayoko/Shu link meetings cannot start on rainy days. That does not by itself prove that the underlying job shift is unavailable in rain; keep job-shift availability and link progression separate.
+- All shift records are save-dependent: job acceptance, stat gates, completed shifts, remaining free time, story restrictions and Dojima permission are not known from a generic calendar.
+
+Sources:
+- [RPG Site — Part-Time Jobs](https://www.rpgsite.net/feature/9822-persona-4-golden-part-time-jobs-every-job-requirements-rewards) (workdays, dates, pay and requirements).
+- [Megami Tensei Wiki — Part-Time Jobs](https://megatenwiki.com/wiki/Part-Time_Jobs) (Golden-only Dishwasher, shift days and stat gates).
+- [Neoseeker — May walkthrough](https://www.neoseeker.com/p4golden/May) (indexed excerpts only; direct page retrieval returned 403; May 25 job list and May 26 Dojima permission note).
+- [Zoel — GameFAQs Vita walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387) (supplementary Vita job notes and dated schedule; not direct Switch evidence).
+- [GameFAQs — RagingTasmanian Nintendo Switch walkthrough](https://gamefaqs.gamespot.com/switch/371758-persona-4-golden/faqs/65652) (May 26 Dojima permission and chronological job route).
+- [Megami Tensei Wiki — Golden Calendar](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) (May 26 Devil-link second-hospital-shift footnote; Japanese guidebook-derived, with its own date caveats).
+- [Steam Community — Persona 4 Golden Social Links](https://steamcommunity.com/sharedfiles/filedetails/?id=2129678278) (Eri two-shift start and Sayoko/Shu rainy-day Social Link caveats).
+- [Neoseeker — Shu/Tower Social Link](https://www.neoseeker.com/p4golden/Shu_-_Tower) (indexed excerpt says the Tower link begins after the first tutoring day).
+
+This is the first date-by-date job-shift batch, not completion of all 13 May/June categories.
+
 ## June 1 named-candidate comparison — 2026-11-30
 
 June 1 is a concrete example of why the current generic Arcana pools cannot be treated as a complete schedule:
