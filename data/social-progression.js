@@ -48,32 +48,43 @@ const socialProgressionAnswers=[
  {id:'hermit-2-3',arcana:'Hermit',character:'Fox',rankFrom:2,rankTo:3,kind:'quest',status:'quest',note:'Quest-based progression through shrine requests. Use the accepted-quest tracker; reporting a completed request consumes a time slot. No dialogue-answer list is applicable.'},
  {id:'aeon-4-5',arcana:'Aeon',character:'Marie',rankFrom:4,rankTo:5,kind:'locked',status:'story-gated',unlockAfter:'2011-07-24',note:'This rank is gated behind later story progress. Its scene choices are story responses, not point-optimization answers; prompt details are intentionally not indexed here.'}
 ];
+const socialPlanSources={
+ adachi:{label:'Megami Tensei Wiki · Adachi Social Link',url:'https://www.megatenwiki.com/wiki/Gameplay%3ATohru_Adachi'},
+ keyDates:{label:'PlayStation Trophies · Golden key dates',url:'https://www.playstationtrophies.org/game/persona-4-golden-ps4/guide/persona-4-golden-key-dates-list'},
+ marie:{label:'Evergamer · Marie Social Link guide',url:'https://persona4revival.evergamer.com/marie-social-link'},
+ nanako:{label:'ArcanaFuse · Nanako Social Link guide',url:'https://arcanafuse.com/p4-golden/social-links/nanako-dojima/'},
+ dojima:{label:'Evergamer · Social Link stat requirements',url:'https://persona4revival.evergamer.com/persona-4-social-links'},
+ stats:{label:'Megami Tensei Wiki · Social Stats',url:'https://megatenwiki.com/wiki/Social_Stats'},
+ jobs:{label:'Evergamer · Social Stats and jobs',url:'https://persona4revival.evergamer.com/social-stats'},
+ level:{label:'LastWord on Gaming · Recommended boss levels',url:'https://lastwordongaming.com/2023/02/15/persona-4-golden-recommended-boss-level-guide/'},
+ party:{label:'GameFAQs · Social Link abilities',url:'https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/gameplay-mechanics'}
+};
 const socialProgressionDeadlineData=[
- {id:'jester-hard',arcana:'Jester',date:'2011-11-01',kind:'hard-cutoff',targetRank:6,confidence:'high'},
- {id:'aeon-conservative',arcana:'Aeon',date:'2011-12-22',kind:'conservative-target',confidence:'medium'},
- {id:'justice-lockout',arcana:'Justice',from:'2011-11-03',returns:'2012-01-23',kind:'temporary-story-lockout',confidence:'high'},
- {id:'hierophant-lockout',arcana:'Hierophant',from:'2011-11-02',returns:'2012-01-24',kind:'temporary-story-lockout',confidence:'high'},
- {id:'general-final-window',date:'2012-02-05',kind:'general-availability-window',confidence:'medium'}
+ {id:'jester-hard',arcana:'Jester',date:'2011-11-01',kind:'hard-cutoff',targetRank:6,confidence:'high',sourceIds:['adachi','keyDates'],reward:'Magatsu-Izanagi fusion key item'},
+ {id:'aeon-conservative',arcana:'Aeon',date:'2011-12-22',kind:'conservative-target',confidence:'medium',sourceIds:['marie','keyDates'],reward:'Old Bamboo Comb · Kaguya fusion · Golden bonus route'},
+ {id:'justice-lockout',arcana:'Justice',lockoutAfter:'2011-11-03',returns:'2012-01-23',kind:'temporary-story-lockout',confidence:'high',sourceIds:['nanako','keyDates']},
+ {id:'hierophant-lockout',arcana:'Hierophant',lockoutAfter:'2011-11-02',returns:'2012-01-24',kind:'temporary-story-lockout',confidence:'high',sourceIds:['dojima','keyDates']},
+ {id:'general-final-window',date:'2012-02-05',kind:'general-availability-window',confidence:'medium',sourceIds:['keyDates']}
 ];
 const socialStatMilestones=[
- {stat:'Expression',rank:3,kind:'required-gate',window:'Before the next family-link rank gate',affects:['Hierophant rank 4','Justice rank 4'],note:'Near-term priority from a rank-2 starting point.'},
- {stat:'Knowledge',rank:3,kind:'required-gate',window:'Before the Velvet Room request unlock',affects:['Empress unlock']},
- {stat:'Diligence',rank:3,kind:'required-gate',window:'Before accepting the hospital job',affects:['Devil / hospital job']},
- {stat:'Courage',rank:3,kind:'recommended-target',window:'Before the relevant dialogue choices and Moon-link route',affects:['Chariot dialogue','Sun dialogue','Moon unlock']},
- {stat:'Understanding',rank:3,kind:'disputed-requirement',window:'Before the Hanged Man introduction',affects:['Hanged Man unlock'],note:'Some guides list this gate; others do not. Do not present it as certain.'},
- {stat:'Expression',rank:4,kind:'required-gate',window:'Before the next Dojima rank gate',affects:['Hierophant rank 5']},
- {stat:'Expression',rank:5,kind:'required-gate',window:'Before the later Nanako rank gate',affects:['Justice rank 6']},
- {stat:'Knowledge',rank:5,kind:'required-gate',window:'By October 21',affects:['Fortune unlock']},
- {stat:'Courage',rank:5,kind:'required-gate',window:'By October 21',affects:['Fortune unlock']},
- {stat:'Understanding',rank:5,kind:'optional-goal',window:'Before taking the Tutor job',affects:['Tower / Tutor job']}
+ {stat:'Expression',rank:3,kind:'required-gate',window:'Before the next family-link rank gate',identityArcanas:['Hierophant','Justice'],affects:[{arcana:'Hierophant',label:'Dojima rank 4 gate'},{arcana:'Justice',label:'Nanako rank 4 gate'}],genericLabel:'Family-link rank gate · names hidden until encounter confirmation',note:'Expression 3 is the next clear target for the currently tracked family-link ranks.'},
+ {stat:'Knowledge',rank:3,kind:'required-gate',window:'Before starting the Velvet Room request',identityArcana:'Empress',affects:[{arcana:'Empress',label:'Margaret unlock'}],genericLabel:'Velvet Room Social Link unlock · identity details hidden',note:'This requirement applies once the associated encounter is confirmed.'},
+ {stat:'Diligence',rank:3,kind:'required-gate',window:'Before accepting the hospital job',affects:['Hospital job'],note:'The hospital job requires Diligence 3.'},
+ {stat:'Courage',rank:3,kind:'recommended-target',window:'Before the relevant dialogue choices and later link access',identityArcanas:['Chariot','Sun','Moon'],affects:[{arcana:'Chariot',label:'Chariot dialogue bonus'},{arcana:'Sun',label:'Sun dialogue bonus'},{arcana:'Moon',label:'Moon link access'}],genericLabel:'Dialogue bonus and later access target · details hidden until confirmation'},
+ {stat:'Understanding',rank:3,kind:'disputed-requirement',window:'Before the relevant link introduction',identityArcana:'Hanged Man',affects:[{arcana:'Hanged Man',label:'Hanged Man introduction'}],genericLabel:'Disputed Social Link access requirement · identity details hidden',note:'Some guides list this gate and others do not. Do not treat it as universally mandatory.'},
+ {stat:'Expression',rank:4,kind:'required-gate',window:'Before the next Dojima rank gate',identityArcana:'Hierophant',minLinkRank:4,affects:[{arcana:'Hierophant',label:'Dojima rank 5 gate'}]},
+ {stat:'Expression',rank:5,kind:'required-gate',window:'Before the later Nanako rank gate',identityArcana:'Justice',minLinkRank:5,affects:[{arcana:'Justice',label:'Nanako rank 6 gate'}]},
+ {stat:'Knowledge',rank:5,kind:'required-gate',targetDate:'2011-10-21',identityArcana:'Fortune',affects:[{arcana:'Fortune',label:'Fortune link unlock'}],genericLabel:'Later Social Link unlock · identity details hidden',note:'Reach this target by October 21; the exact date stays behind the seven-day boundary.'},
+ {stat:'Courage',rank:5,kind:'required-gate',targetDate:'2011-10-21',identityArcana:'Fortune',affects:[{arcana:'Fortune',label:'Fortune link unlock'}],genericLabel:'Later Social Link unlock · identity details hidden',note:'Reach this target by October 21; the exact date stays behind the seven-day boundary.'},
+ {stat:'Understanding',rank:5,kind:'optional-goal',window:'Before taking the optional Tutor job',identityArcana:'Tower',affects:[{arcana:'Tower',label:'Tower link via Tutor job'}],genericLabel:'Optional Tutor job goal · link details hidden',note:'Optional route, not a main-story requirement.'}
 ];
 const protagonistLevelBands=[
- {stage:1,min:12,max:15,kind:'recommended-range'},
- {stage:2,min:23,max:28,kind:'recommended-range'},
- {stage:3,min:35,max:40,kind:'recommended-range'},
- {stage:4,min:43,max:47,kind:'approximate-target'},
- {stage:5,min:50,max:55,kind:'recommended-range'},
- {stage:6,min:60,max:null,kind:'minimum-range'},
- {stage:7,min:75,max:null,kind:'minimum-range'},
- {stage:8,min:80,max:80,kind:'recommended-target',alternateBossLevel:90}
+ {stage:1,min:12,max:15,kind:'recommended-range',source:'level'},
+ {stage:2,min:23,max:28,kind:'recommended-range',source:'level'},
+ {stage:3,min:35,max:40,kind:'recommended-range',source:'level'},
+ {stage:4,min:45,max:45,kind:'approximate-target',source:'level'},
+ {stage:5,min:50,max:55,kind:'recommended-range',source:'level'},
+ {stage:6,min:60,max:null,kind:'minimum-range',source:'level'},
+ {stage:7,min:75,max:null,kind:'minimum-range',source:'level'},
+ {stage:8,min:80,max:80,kind:'recommended-target',alternateBossLevel:90,source:'level'}
 ];
