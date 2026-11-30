@@ -16,7 +16,9 @@
 
 > **Mandatory session-start instructions for AI assistants and automated coding agents working on Inaba Log.**
 >
-> Read this file in full at the beginning of every repository editing session, before proposing or making changes. Then inspect the current repository state and the specific files relevant to the task. This document is a durable checklist, not a substitute for inspecting the code.## 1. Project identity and source of truth
+> Read this file in full at the beginning of every repository editing session, before proposing or making changes. Then inspect the current repository state and the specific files relevant to the task. This document is a durable checklist, not a substitute for inspecting the code.
+
+## 1. Project identity and source of truth
 
 - Project: **Inaba Log**, an unofficial, spoiler-conscious Persona 4 Golden companion.
 - Repository: https://github.com/smudge3000/p0gger0n1
@@ -247,7 +249,7 @@ A mocked-DOM or simulated test is not a real browser/device test. A successful P
 - Branch from the latest `main`, not a stale local snapshot or an old PR branch.
 - Keep PRs focused and document changed files, behavior, tests, limitations, and any data/source caveats.
 - The user prefers to review changes by browsing the site and giving practical feedback, not by operating GitHub controls. Handle routine technical merge and GitHub Pages publication after checks pass; ask before product-scope changes or save-data/schema operations.
-- PR #21 was merged by the repository owner on 2026-11-29 as `49c92b13fd80a870c1b799816ec5ad5ff40e943a`. This completed historical merge does not authorize the assistant to merge any future PR.
+- PR #21 was merged by the repository owner on 2026-11-29 as `49c92b13fd80a870c1b799816ec5ad5ff40e943a`. That sentence records the earlier state; the current merge/publication workflow is defined in the handoff above.
 - Do not deploy through Netlify or create Netlify artifacts.
 - Update `ROADMAP.md`, `SOURCES.md`, and the service-worker cache version when the change requires it.
 - Keep version labels and cache keys consistent.
@@ -1071,8 +1073,7 @@ This section supersedes older release, priority, Persona-coverage and next-task 
 - Latest verified candidate checkpoint: `9dfe5985b1e9b1ed4974e0f848638b83278df4f6`.
 - Latest successful GitHub Actions run: [46324645565](https://github.com/smudge3000/p0gger0n1/actions/runs/46324645565), **476/476** with zero failures on candidate checkpoint `9dfe5985b1e9b1ed4974e0f848638b83278df4f6`.
 - Candidate app/cache version: v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`.
-- PR #33 remains open and unmerged. PRs #31 and #32 remain open and unmerged research proposals.
-- The candidate is not live. Do not merge or deploy without explicit user authorization.
+- Historical pre-merge snapshot: PR #33 was then open and unmerged, and v0.8.4 was not live. PR #33 has since been merged and deployed; see the current handoff at the top of this file. PRs #31 and #32 remain separate research proposals.
 - The smoke suite uses a mocked DOM. Candidate mobile/browser visual QA remains outstanding.
 - Existing save fields and compatibility are unchanged. GitHub Pages only.
 
@@ -1134,18 +1135,18 @@ The dashboard Plan tab is reorganized into a date-first daily companion using th
 
 The redesign distinguishes general guide candidates from the user's personal eligibility and from their own saved task/checklist state. Candidate rows pass through the existing encounter-identity visibility filter; the date itself never confirms an encounter. Character-specific event notes, invitations, locations, quest details and source notes remain filtered. The seven-day future-detail boundary remains unchanged. Missing data is labelled as not indexed rather than interpreted as no activity.
 
-The two existing afternoon/evening plan fields continue to use the same `state.slots[date]` structure. No local-storage key, save schema, stable ID, JSON backup format, roster, inventory or personal progress field is changed. The app label/cache candidate is v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`; main remains v0.7.9 and the candidate is not live. The UI uses existing daybook data; this change does not claim new calendar research or December–January coverage.
+The two existing afternoon/evening plan fields continue to use the same `state.slots[date]` structure. No local-storage key, save schema, stable ID, JSON backup format, roster, inventory or personal progress field is changed. The app label/cache candidate is v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`; main was then v0.7.9 and the candidate was not yet live; this is a historical pre-merge snapshot. The UI uses existing daybook data; this change does not claim new calendar research or December–January coverage.
 
 ### Current candidate checkpoint after Daily Plan redesign
 
-- App candidate label/cache: v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`; published main remains v0.7.9.
+- App candidate label/cache: v0.8.1 / `inaba-web-v081-daily-plan-refresh-1`; published main was then v0.7.9; this is a historical pre-v0.8.4 snapshot.
 - Last verified PR #33 HEAD: `a5de2092558cdfb05dc0742bdc98b818a370e9e5`; Actions run 46326605588 passed **487/487** on that exact documentation-synchronized checkpoint. Latest application-code checkpoint 0365e563 passed 487/487 in run 46325351644; no app code has changed since.
 - The Plan combines daily overview, weather and time availability, candidate-aware afternoon/evening editors, a datebook, personal progress and journal, reminders and quick errands. Existing saved activity fields and completion checkboxes are retained.
 - Journal notes are date-stamped in the existing `state.journal` array and can be removed with the existing delete control. Do not add a new journal or plan save field.
 - Missing-data messages distinguish unindexed dates/categories, categories with no entries in the current daybook, and unverified information. Shop stock and job shifts remain incomplete; missing records never imply no activity.
 - Candidate rows and associated notes remain encounter-filtered. The seven-day future-detail boundary remains independent and unchanged.
 - Existing `state.slots[date].Afternoon/Evening`, `state.journal`, local-storage key `inaba-log-v01`, save schema, stable IDs and JSON backup compatibility remain unchanged. No save migration or new personal-progress field.
-- This is UI consolidation over existing May–November data, not a new calendar-research milestone. December–January remains unauthorized. Candidate is not merged or live; no deployment without explicit authorization.
+- This is UI consolidation over existing May–November data, not a new calendar-research milestone. December–January remains unauthorized. Historical pre-merge snapshot: candidate had not yet been merged or deployed.
 
 
 ## 35. Skill-card acquisition location research checkpoint (2026-11-29)
@@ -1188,7 +1189,7 @@ Build a row-by-row card catalogue with stable card IDs, canonical P4G skill name
 - The first source-note validation run, 46326240893, passed 486/487; the only failure was the existing public-documentation identity guard. The new source notes had exposed unconfirmed dungeon/location labels in SOURCES.md and README.md.
 - Fixed the leak by using neutral source identifiers D01–D10 across all five documentation files. Source links and rank claims remain intact. The public-name assertion was not weakened or deleted.
 - Final source-audit documentation checkpoint before the latest alias/count and recovery-note updates: branch commit d22ad6da2b2b37a1625a7924ce79cbe8be60cfdb; Actions run 46326448423 passed 487/487. Latest docs checkpoint a5de2092558cdfb05dc0742bdc98b818a370e9e5 also passed 487/487 in run 46326605588. All changes since application-code checkpoint 0365e563 are documentation-only.
-- PR #33 remains open and unmerged; candidate v0.8.1 is not live. Recheck the current PR head and latest Actions run before the next edit.
+- Historical pre-merge checkpoint: PR #33 was open at that time. It has since been merged and v0.8.4 deployed; check the current main head before further edits.
 
 
 ## 2026-11-29 — Social Link progression research checkpoint
@@ -1224,7 +1225,7 @@ Build a row-by-row card catalogue with stable card IDs, canonical P4G skill name
 - Updated `SOCIAL_LINK_PROGRESSION_RESEARCH.md`, `SOURCES.md`, `ROADMAP.md`, `PERSONA_RESEARCH_SPEC.md`, and `README.md` in the same branch.
 - Candidate app/cache remain v0.8.4 / `inaba-web-v084-social-answer-expansion-1`; no save key/schema, personal progress, plan slots, journal, backup/restore, stable IDs, encounter confirmation or seven-day boundary were changed.
 - The full smoke suite passed 556/556 with zero failures in Actions run 46339196533 on exact tested checkpoint `9b7c601da82594c16a9ea8f1a1b3c2d2a58cf453`. The new data/app/test diff from the prior `f9a24...` checkpoint was reviewed. The suite uses a mocked DOM; no real browser/device visual QA is claimed.
-- Next priority: continue source-verifiable CP-bearing rank-up dialogue coverage. Keep romance/friendship outcomes, optional hangouts, day-off invitations, story decisions, automatic progression, quests and non-point choices in separate classifications. Do not start December–January calendar, fishing or bug-catching work. PR #33 remains open/unmerged; no deployment or merge is authorized.
+- Next priority: continue source-verifiable CP-bearing rank-up dialogue coverage. Keep romance/friendship outcomes, optional hangouts, day-off invitations, story decisions, automatic progression, quests and non-point choices in separate classifications. Do not start December–January calendar, fishing or bug-catching work. Historical pre-merge checkpoint: PR #33 was not yet merged or deployed.
 
 
 ## 2026-11-29 — Social Link rank-up dialogue expansion, stage 3
