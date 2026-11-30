@@ -8,6 +8,7 @@ const calendarCoverageSourceLabels = {
   neoseekerJune: "Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)",
   samuraiJuly: "SAMURAI GAMERS July walkthrough",
   neoseekerJuly: "Neoseeker July walkthrough",
+  zoelJulyVita: "Zoel/GameFAQs Persona 4 Golden walkthrough (Vita guide; supplementary only)",
   neoseekerAugust: "Neoseeker August walkthrough",
   neoseekerSeptember: "Neoseeker September walkthrough",
   neoseekerOctober: "Neoseeker October walkthrough",
@@ -97,7 +98,7 @@ const julyStudyActivitiesAudit = {
   "2011-07-13": {status:"source_cross_checked",detail:"Neoseeker and the community-verified Ludo July walkthrough independently list study with Kanji. Ludo also describes a separate at-home evening study. These are English Golden guide references, not direct North American Switch observations.",sources:["neoseekerJuly","ludoJuly"]},
   "2011-07-14": {status:"source_cross_checked",detail:"Neoseeker lists study with Yukiko, and TenSquare3's optional-events table independently indexes a July 14 Yukiko Study event. TenSquare3 identifies its guide as XBSX, so this is a cross-check across Golden guide references, not direct Switch in-game verification.",sources:["neoseekerJuly","tenSquareOptionalEventsXbsx"]},
   "2011-07-15": {status:"source_cross_checked",detail:"Neoseeker and the community-verified Ludo July walkthrough list study with Rise and specify that it increases Knowledge without relationship points. These are guide cross-checks, not direct North American Switch observations. Both also distinguish the separate room-entry invitation for the July 17 study event.",sources:["neoseekerJuly","ludoJuly"]},
-  "2011-07-16": {status:"indexed_unverified",detail:"Neoseeker lists Yosuke, Chie, Rise or Kanji as candidates. TenSquare3 independently indexes a July 16 Study event but does not identify the candidates and its guide heading says XBSX. Keep all four as guide-listed candidates, not guaranteed availability; exact candidate availability is not verified for the North American Switch release.",sources:["neoseekerJuly","tenSquareOptionalEventsXbsx"]},
+  "2011-07-16": {status:"source_conflict",detail:"Neoseeker lists Yosuke, Chie, Rise or Kanji as candidates. The Zoel/GameFAQs Vita guide and a separate community walkthrough list Yosuke, Chie and Kanji but omit Rise. Preserve the candidate-list disagreement; the Vita guide is supplementary only because Switch-equivalent calendar mechanics are not established, and its omission does not prove Rise is unavailable. TenSquare3 independently indexes a July 16 Study event but does not name participants and its guide heading says XBSX. Exact North American Switch availability remains unverified.",sources:["neoseekerJuly","zoelJulyVita","steamJulyGuide","tenSquareOptionalEventsXbsx"]},
   "2011-07-17": {status:"source_cross_checked",detail:"Neoseeker and a separate community achievement walkthrough record the conditional group study with Kou/Daisuke, Chie and Yukiko, including the “I'm allergic to math” choice for the Poly-land book. SAMURAI GAMERS independently records the invitation and book reward. The event requires accepting the July 15 invitation and is not a separate free-time appointment. These are general Golden references, not Switch-specific in-game observations.",sources:["neoseekerJuly","samuraiJuly","steamJulyGuide"]}
 };
 
