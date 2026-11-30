@@ -2,6 +2,8 @@
 
 ## Verified repository and publication checkpoint
 
+Current app release label: v0.8.15 published. The May 23–31 and all of June audit remains in progress.
+
 - Repository: https://github.com/smudge3000/p0gger0n1; default branch `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
 - PR #54 merged at `84af622fafaed91259a95235901122d3eed5f2da`. Exact PR-head smoke [#1104](https://github.com/smudge3000/p0gger0n1/actions/runs/46518339431) passed; post-merge main smoke [#1105](https://github.com/smudge3000/p0gger0n1/actions/runs/46518547125) passed 656/656; Pages deployment [#104](https://github.com/smudge3000/p0gger0n1/actions/runs/46518544348) succeeded.
@@ -13,14 +15,14 @@
 
 ## Current May–June audit state
 
-- Scope remains exactly 39 dates (May 23–31 and June 1–30) × 13 categories. No date-range expansion.
+- Scope remains exactly 39 dates (May 23–31 and all of June, June 1–30) × 13 categories. No date-range expansion.
 - PR #54 corrected the May 25 night-job list: Pub Dishwasher, Hospital Janitor and Tutor are the new night jobs; Origami Crane Folder is pre-existing at-home work. Pub Dishwasher Understanding gate and salary disagreements remain visible.
 - PR #55 replaced generic Arcana labels with named June Neoseeker candidates and location guidance. Kou/Basketball vs Daisuke/Soccer and Ayane/Music vs Yumi/Drama remain route alternatives. Sun club Practice Building 1F/2F disagreement remains unresolved.
 - PR #57 added date-specific potential shifts for May 23–31 and June 1–30. Distinguish a candidate shift from application, acceptance, stat gate, Dojima permission, completed shift and job-linked Social Link activation. Candidate shifts do not change personal save state.
 - PR #61 transcribed Zoel's June 1–30 Vita candidate lists separately from Neoseeker in SOURCES.md. It also records the Eri June 1/9 candidate vs Monday/Friday/Saturday job-schedule discrepancy. Do not union source lists or infer a confirmed Eri shift.
 - PR #58 and #59 were closed unmerged duplicate attempts of the May–June job-shift work already merged by PR #57. Do not reopen or merge them.
 - PR #60 remains an open draft on branch `audit/may28-29-invitation-events-2026-11-30`, head `068cdb220a173a80cdb7ee2336491ff8a639937a`. Its latest smoke [#1165](https://github.com/smudge3000/p0gger0n1/actions/runs/46525596021) failed. Root cause: its stale `index.html` and service-worker cache overwrite newer main code/cache; it also regresses later calendar module integration. Do not merge this branch as-is. Port only the May 28–29 data, coverage, UI and tests to current main, then close PR #60 after the replacement PR is verified.
-- **Current replacement branch:** `audit/may28-29-invitation-events-current-main-2026-11-30`. Latest known commit at handoff: `838f0876e14c018a894aadbb2a82ad9205fc1299` (verify current branch head before testing). It ports May 28/29 source-specific phone invitations, invitation triggers, accepted day-off outing, Golden Calendar Phone1 marker, separate Kanji-rescue special invite and Witch Detective missable; updates the 13-category coverage classifications; renders separate categories in May Calendar and Daily Plan; clarifies the Daycare morning-rain/afternoon weather ambiguity; refreshes the service-worker cache; and adds regression tests. No save/schema/localStorage/backup changes.
+- **Current replacement branch:** `audit/may28-29-invitation-events-current-main-2026-11-30`. Verify the live branch head before testing; the branch is not merged. It ports May 28/29 source-specific phone invitations, invitation triggers, accepted day-off outing, Golden Calendar Phone1 marker, separate Kanji-rescue special invite and Witch Detective missable; updates the 13-category coverage classifications; renders separate categories in May Calendar and Daily Plan; clarifies the Daycare morning-rain/afternoon weather ambiguity; refreshes the service-worker cache; and adds regression tests. No save/schema/localStorage/backup changes.
 - May 28 route/rank/dungeon conflict remains: Zoel's Vita guide says Daisuke's call is not offered above Strength Rank 4; Vita/XBSX guides distinguish Kou/Basketball (Rank 4+) from Daisuke/Soccer (no Rank 4 gate but no call if maxed). Steamy Bathhouse clear is an outing prerequisite in Vita/XBSX sources.
 - May 29 must keep separate: accepted Strength-club day-off outing and Witch Detective book; Golden Calendar Strength Phone1 marker (caller/target unknown); and separate +10 Chariot/Strength invite requiring Kanji rescued. Whether the two outings share a time slot is unresolved; never double-count a second guaranteed appointment.
 - June 11/12 Priestess phone trigger timing remains conflicted (Zoel chronology vs Golden calendar matrix). Keep call trigger, acceptance and outing distinct.
