@@ -620,6 +620,10 @@ check('Social Link finder does not add save fields or replace existing plan/jour
 
 const expandedIds=['magician-4-5','priestess-4-5','hierophant-4-5','justice-3-4','strength-4-5-basketball','temperance-3-4','sun-4-5-music','jester-3-4'];
 const expandedRecords=expandedIds.map(id=>a.socialProgressionAnswers.find(r=>r.id===id));
+check('Expanded records preserve every audited prompt and source-listed choice count',expandedRecords.map(r=>r.prompts.length).join(',')==='2,3,2,4,2,4,1,2'&&expandedRecords.map(r=>r.prompts.reduce((n,p)=>n+p.choices.length,0)).join(',')==='6,6,6,11,6,10,3,4');
+check('Expanded records retain the audited highest base-CP value for every prompt',expandedRecords.map(r=>r.prompts.map(p=>Math.max(...p.choices.map(c=>c.points))).join(',')).join('|')==='15,15|5,0,0|10,10|10,15,5,5|5,5|0,15,5,0|15|5,15');
+check('Hierophant rank 4→5 has an independent P4G gate/choice cross-check without overstating exact CP confidence',expandedRecords.find(r=>r.id==='hierophant-4-5')?.sourceAlso?.includes('rpgsite')&&expandedRecords.find(r=>r.id==='hierophant-4-5')?.confidence==='single_source');
+
 check('Next-stage answer expansion adds eight exact rank mappings without replacing existing records',expandedRecords.every(Boolean)&&expandedRecords.map(r=>r.rankFrom+'-'+r.rankTo).join('|')==='4-5|4-5|4-5|3-4|4-5|3-4|4-5|3-4');
 check('Every newly expanded CP record has explicit single-source GameFAQs provenance and confidence',expandedRecords.every(r=>r.source==='gamefaqs'&&r.confidence==='single_source'&&socialProgressionData.includes("gamefaqs:{label:'GameFAQs")));
 check('New Basketball and Music answers remain explicitly tied to their selected branches',expandedRecords.find(r=>r.arcana==='Strength')?.branch==='basketball'&&expandedRecords.find(r=>r.arcana==='Sun')?.branch==='music'&&expandedRecords.find(r=>r.arcana==='Strength')?.character==='Kou'&&expandedRecords.find(r=>r.arcana==='Sun')?.character==='Ayane');
