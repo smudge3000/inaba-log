@@ -11,19 +11,19 @@ for(let day=1;day<=31;day++){const d="2011-07-"+String(day).padStart(2,"0"),r=ju
 
 const julyFusionForecasts={
 1:"No special material required: stats increase.",
-4:"Skill change forecast.",
-5:"Fuse a Persona from the Emperor Arcana: a support skill is added.",
+4:"No special material required: a random skill changes.",
+5:"Fuse an Emperor-Arcana Persona: a Support skill is added.",
 8:"No special material required: stats increase.",
 9:"No special material required: stats increase.",
-12:"Use the listed Persona as a material: a Fire skill is added and stats increase.",
-14:"Skill change forecast.",
-15:"Skill change forecast.",
+12:"Use Unicorn as a fusion material: stats increase and a Fire skill is added.",
+14:"No special material required: a random skill changes.",
+15:"No special material required: a random skill changes.",
 16:"No special material required: stats increase.",
-18:"Fuse the listed Persona: Power Charge is added.",
-24:"Use the listed Persona as a material: an Ice skill is added.",
+18:"Fuse Flauros: Power Charge is added. SAMURAI GAMERS instead labels the added skill 'Charge'; retain this wording disagreement in the coverage audit.",
+24:"Use Pyro Jack as a fusion material: an Ice skill is added. SAMURAI GAMERS uses the alternate name Jack-o'-Lantern for the same Persona.",
 26:"No special material required: stats increase.",
-29:"Use a Persona from the Sun Arcana as a material: Growth 2 is added.",
-30:"Skill change forecast."
+29:"Use a Sun-Arcana Persona as a fusion material: Growth 2 is added.",
+30:"No special material required: a random skill changes."
 };
 for(const [day,forecast] of Object.entries(julyFusionForecasts))julyCalendarData["2011-07-"+String(day).padStart(2,"0")].fusionForecast=forecast;
 const julyMissables={"9":["Current dungeon deadline"],"12":["Optional dungeon encounter becomes available"],"15":["Enter the bedroom to trigger the conditional invitation for the 17th"],"17":["Accept the July 15 invitation and attend the July 17 group study for a missable book opportunity"],"19":["First-semester exam period begins"],"23":["Final exam day and fixed evening restriction"],"29":["Evening free time is conditional on the dungeon-clear date"],"30":["Evening free time is conditional on the dungeon-clear date"],"31":["Evening free time is conditional on the dungeon-clear date"]};
