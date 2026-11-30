@@ -1176,19 +1176,54 @@ This section supersedes older release, priority, Persona-coverage and next-task 
 - Public source files are not encrypted.
 - Automated smoke tests use a mocked DOM. Do not claim real desktop/mobile/offline visual QA unless performed.
 
-### Current next sequence
+### Current next sequence (supersedes the older Persona-first queue)
 
-1. Reconcile and index the P4G skill-card catalogue: first-acquisition routes, Shuffle Time rank/dungeon evidence, Chagall Persona/level, Marie prices, Tanaka alternatives and source conflicts.
-2. Add curated recipe-specific inherited-skill chains, checking every intermediate recipe, skill donor, level/card source and receiving inheritance category. Do not represent a guide route as a universal planner.
-3. Resolve or explicitly retain the nine provisional Ailment inheritance profiles.
-4. Resolve or explicitly retain the four disputed Support inheritance profiles.
-5. Reconcile the skill-name terminology disagreement.
-6. Reconcile the 241-versus-240 recipe-count disagreement.
-7. Research Triangle Spread only after the preceding work is satisfactorily addressed.
-8. Only then begin fishing and bug-catching, followed by gardening and other roadmap items.
+1. Finish review and automated QA for open PR #44, the v0.8.10 candidate. The latest recorded run 46478911604 stopped on a duplicate test variable before executing; that variable has been renamed. Retrieve the current PR head and require a fresh successful smoke run before any merge.
+2. Keep v0.8.9 as the published release until PR #44 is fully verified. Do not merge or publish while checks are failing, queued or missing.
+3. After the study batch is validated, the next July calendar category is **optional evening hangouts**, in small date-scoped, source-verifiable batches. Do not conflate them with regular Social Link availability, phone invitations, day-off invitations or other optional outings.
+4. Continue remaining July categories according to ROADMAP.md and SOURCES.md. Preserve all separate coverage states and source disagreements; do not fill missing arrays merely to remove warnings.
+5. Resume the Persona research backlog only after the current July calendar work is appropriately checkpointed.
 
-Do not begin December–January calendar research without separate authorization. The latest confirmed in-game date remains May 23, 2011.
+The July study batch covers July 11–17: July 11–15 are source-cross-checked; July 16 remains a source conflict with platform-limited candidate-list differences; July 17 is conditional on accepting the July 15 invitation, although the event/reward has multi-source support. July 12 TenSquare3 cross-checks all three after-school candidates. No source in this batch is a direct North American Nintendo Switch observation. The other 24 July dates remain not researched for study opportunities.
 
+### Required next-chat continuation prompt
+
+Continue Inaba Log from the live GitHub repository.
+
+Repository: https://github.com/smudge3000/p0gger0n1
+Live site: https://smudge3000.github.io/p0gger0n1/
+Default branch: main
+Hosting: GitHub Pages ONLY. Never use Netlify.
+
+Published release: v0.8.9.
+Last verified main commit: 1e72f65207e8ae3fce383ae4192aad4ef1d2bc18.
+Published application release commit: 7d83724d13adaf3fdec00e5a7587f46d7995eb21.
+Latest verified Pages deployment: 46457926650 (successful).
+Latest verified main smoke: 46457926681 (620/620 passed).
+Published cache: inaba-web-v089-persona-smart-search-1.
+
+PR #44 is open on branch research/july-study-visibility-2026-11-30. Re-fetch its current head, changed files, open PR list, branch list and Actions before editing. PRs #31 and #32 are unrelated and must remain untouched.
+
+Latest smoke run 46478911604 stopped before executing because tests/smoke.cjs redeclared firstBathhouseEnemy. The new assertion now uses combatBathhouseEnemy. Earlier runs also exposed stale assertions for the Daily Plan, timeline toggle helpers, current-date candidate records, Persona notice wording and displayed source labels; those have been corrected. A fresh PR-triggered run is required on the latest head. Do not assume any earlier smoke result validates the current head. Visual QA has not been performed.
+
+The current PR #44 candidate:
+- Adds July 11–17 study candidate data and source audit.
+- Refines generic Persona/enemy reference visibility and current/near-future Daily Plan information.
+- Keeps 90 full Persona profiles and 115 summary-only records.
+- Keeps acquisition/story/provenance details encounter-gated.
+- Keeps the seven-in-game-day future-detail boundary and all save-data safeguards.
+- Does not expand intelligent search beyond the Persona Index.
+- Keeps July 17 conditional on accepting the July 15 phone invitation.
+- Keeps July 16 as a source conflict, not a confirmed candidate list.
+- Is not merged or published.
+
+Source/platform policy: research exclusively for Persona 4 Golden, North American/USA Nintendo Switch. Prioritize Switch-specific evidence. North American PS Vita references may supplement only when equivalence is established. XBSX, Vita, PC/Steam and general Golden guides must retain explicit platform caveats. No source in the July study batch directly observes the North American Switch version.
+
+Next action: inspect the latest PR #44 Actions run and fix only verified failures. Do not merge or publish until the current head passes the required smoke suite and the resulting GitHub Pages deployment is independently verified. Once the study batch is accepted, use ROADMAP.md and SOURCES.md to start optional evening hangout research in small batches.
+
+Preserve the refined spoiler policy, source provenance, all coverage classifications, accepted-quest deadline personalization, no personal save progress or accepted jobs in defaults, existing save keys/schema, localStorage compatibility, JSON backup/restore and encounter confirmation. Ask before migrations, save/schema changes or material product-scope decisions.
+
+Every update starts with a plain-English TL;DR. Explain what changed, why, sources, uncertainty, what should be checked on the live site and publication status. Never claim visual QA unless performed. End every GitHub update chat with a fresh copy-ready continuation prompt.
 ### Required next-chat continuation prompt
 
 Continue Inaba Log from the live GitHub repository. Last verified PR #33 HEAD was `a5de2092558cdfb05dc0742bdc98b818a370e9e5`; Actions run 46326605588 passed 487/487 on that exact documentation-synchronized checkpoint. The latest application-code checkpoint remains 0365e563af83cd5a10b2e78eb7100b35c053b14a and passed 487/487 in run 46325351644. Recheck the actual current branch head and latest Actions run before editing.
