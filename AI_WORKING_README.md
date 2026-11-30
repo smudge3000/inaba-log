@@ -2,6 +2,15 @@
 
 This handoff supersedes older current snapshots below. Historical notes remain for provenance; never follow their obsolete branch, version, merge or next-task instructions.
 
+## Current candidate — July fusion forecast batch (2026-11-30)
+
+- Published main remains v0.8.6 until the candidate PR is merged and Pages deployment is verified. Documentation policy PR #38 has been merged to main at f36025cfc72edb793332bbac36de94c676e35bae; its Pages deployment succeeded. Main smoke workflow is still being checked.
+- July research branch: research/july-fusion-forecast-audit-2026-11-30. Candidate app/cache: v0.8.7 / inaba-web-v087-july-fusion-forecast-1.
+- First batch scope is July fusion forecasts only: 13 of 14 indexed dates are source-cross-checked; July 18 retains Power Charge vs Charge source terminology conflict. July 24 Pyro Jack / Jack-o'-Lantern is reconciled as an English/localized name alias. See SOURCES.md for platform caveats and exact source roles.
+- The TenSquare3 GameFAQs guide is linked from the Switch game page but its own guide heading says XBSX. Treat it as a shared P4G English cross-reference with an explicit platform caveat, supported by broad Switch/Vita Golden content-parity reporting, not as unambiguous Switch-only evidence.
+- Candidate aggregate: 2,022 not researched; 249 indexed/unverified; 60 verified no entry; 32 conditional; 57 source conflicts; 36 save-dependent; 40 cross-checked. These are candidate totals, not published main totals.
+- No other July category is being marked complete by this batch. No save, schema, localStorage, JSON backup, personal progress, accepted job, or spoiler-boundary change. No in-game or visual QA is claimed.
+
 ## Mandatory research target and future-date QA requirements (2026-11-30)
 
 **Game/version target:** Research Persona 4 Golden, North American/USA release, Nintendo Switch, as the user's playing version. Prefer evidence specific to that release. North American PS Vita material is supplementary only after relevant equivalence with Switch is established. Do not silently treat Vita and Switch as interchangeable. Check possible differences in calendar/event timing, Social Link availability and invitations, answers, shop stock/prices, fusion forecasts, outings and mechanics. If equivalence cannot be established, label the evidence and uncertainty. Do not substitute original Persona 4 or assume Japanese-release details apply to the North American Switch release.
