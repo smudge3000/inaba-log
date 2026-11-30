@@ -42,7 +42,7 @@ This batch updates the `studyActivities` category for July 11–17 only. The oth
 
 No source in this batch is a direct North American Nintendo Switch observation. Neoseeker and Ludo are used as general English Golden references; TenSquare3 explicitly identifies its guide as XBSX; the Steam walkthrough is a PC/community source. Platform limitations remain explicit. The Vita guide is retained only to document the July 16 platform-limited disagreement; it is not treated as Switch-equivalent evidence or used to confirm candidate availability. The Switch port review supports broad Golden content parity only, not fact-specific calendar equivalence.
 
-The July 11–17 study entries are not guaranteed daily availability. July 17 is conditional on accepting the July 15 phone invitation; preserve that dependency in the day-off invitation and missable-book records. July 16 remains indexed/unverified. Do not mark the other July dates verified-no-entry without category-complete source review.
+The July 11–17 study entries are not guaranteed daily availability. July 17 is conditional on accepting the July 15 phone invitation; preserve that dependency in the day-off invitation and missable-book records. July 16 remains a source conflict: guides disagree about Rise, and the Vita-only guide is not treated as Switch-equivalent evidence. Do not mark the other July dates verified-no-entry without category-complete source review.
 
 **Proposed v0.8.10 calendar coverage aggregate (192 dates × 13 categories = 2,496 records):** 2,003 not researched; 233 indexed/unverified; 79 verified no entry; 31 conditional; 57 source conflicts; 36 save-dependent; 57 cross-checked. These are distinct audit states, not interchangeable quality scores.
 
