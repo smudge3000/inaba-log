@@ -114,7 +114,7 @@ Current detailed coverage: May 23–September 30, 2011. Next pair: October + Nov
 - Every future two-month pair must trigger a full cumulative audit from May 23 through the newest month.
 - The user also wants every repository update explained in plain language: what changed, why it matters, what they will notice, and what remains uncertain.
 - December + January remains a future calendar pair pending separate explicit authorization; it is not the next project task.
-- PR #26 has since been merged and published to GitHub Pages; see the publication record below. The current follow-up is PR #28, which proposes the Daily-life Quick Reference as v0.7.8. It is not merged or live.
+- Historical pre-merge snapshot: PR #26 had been merged and PR #28 was then proposing the Daily-life Quick Reference as v0.7.8. PR #28's later status is recorded in the historical release notes below.
 
 
 ## Historical repository update — PR #26 (2026-11-29)
@@ -154,7 +154,7 @@ The Plan view now has its own previous/next date browsing controls and a calenda
 
 Activity candidates, study opportunities, invitations and secondary datebook material are grouped into collapsible sections. Date-specific suggested checks are surfaced above the schedule, while source/confidence and missing-information details remain available below. The datebook is reorganized into a selected-date view with events, optional opportunities, answers/books/quests, deadlines, fusion forecast, missables and source/coverage details. Candidate counts are computed only from visible entries so hidden encounter details do not leak through counts.
 
-Historical candidate app label at that checkpoint was v0.8.2 and the service-worker cache key is inaba-web-v082-daily-plan-navigation-1. Existing save compatibility is unchanged: inaba-log-v01, state.slots[date].Afternoon/Evening, state.journal, stable IDs and JSON backup/restore remain intact. No new player-progress fields or migration were introduced. The first post-change run 46329403539 identified two stale test expectations (489 passed, two failed); those assertions were updated without relaxing coverage. GitHub Actions run 46329524703 then passed **491/491** on exact commit f79f67c79f1619c883e305720160fc11922aba4d. The suite is mocked-DOM, not real-device visual QA. This does not add new calendar data or authorize December–January research. No merge or deployment is authorized.
+Historical candidate app label at that checkpoint was v0.8.2 and the service-worker cache key is inaba-web-v082-daily-plan-navigation-1. Existing save compatibility is unchanged: inaba-log-v01, state.slots[date].Afternoon/Evening, state.journal, stable IDs and JSON backup/restore remain intact. No new player-progress fields or migration were introduced. The first post-change run 46329403539 identified two stale test expectations (489 passed, two failed); those assertions were updated without relaxing coverage. GitHub Actions run 46329524703 then passed **491/491** on exact commit f79f67c79f1619c883e305720160fc11922aba4d. The suite is mocked-DOM, not real-device visual QA. This does not add new calendar data or authorize December–January research. Historical pre-merge note: no merge or deployment had yet been authorized at that checkpoint.
 
 
 ## Social Link and progression research (candidate handoff)
