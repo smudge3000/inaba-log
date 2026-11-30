@@ -795,7 +795,7 @@ All calendar and game-mechanics research must target **Persona 4 Golden, North A
 
 ## 2026-11-30 — July fusion forecast category batch (candidate v0.8.7)
 
-- Scope: July 2011 fusion forecast category only (14 dated records). No bulk July completion or empty-array absence claims.
+- Scope: July 2011 fusion forecast category only (14 dated records). No bulk July completion or empty-array absence claims. The previously indexed July day/night candidate arrays remain general-guide evidence, not Switch-specific in-game confirmation; keep them conditional.
 - 13 dates are source-cross-checked: July 1, 4, 5, 8, 9, 12, 14, 15, 16, 24, 26, 29 and 30.
 - July 18 remains a source conflict: Golden calendar and TenSquare3 say Power Charge; SAMURAI GAMERS says Charge. The app keeps the North American English term while exposing the disagreement.
 - July 24's Pyro Jack / Jack-o'-Lantern wording is reconciled as a localized name alias using an English-name reference.
