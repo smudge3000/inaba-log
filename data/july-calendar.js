@@ -91,7 +91,7 @@ for(const [day,[dayArcana,nightArcana,note]] of Object.entries(julyDailyMeetings
  record.availabilityNotes=note;
 }
 julyCalendarData["2011-07-11"].studyActivities=[["Group study","Fixed daytime story event","Neoseeker and the community-verified Ludo July walkthrough both record studying with the group during the story-occupied daytime slot; this does not create an extra free-time Social Link meeting."]];
-julyCalendarData["2011-07-12"].studyActivities=[["Yosuke, Chie or Yukiko","After-school study","Choose one of the listed study opportunities. TenSquare3 independently indexes July 12 study events for Yosuke and Yukiko but not Chie; its guide heading says XBSX. Ludo records a separate at-home evening study session, not the same event."]];
+julyCalendarData["2011-07-12"].studyActivities=[["Yosuke, Chie or Yukiko","After-school study","Choose one of the listed study opportunities. TenSquare3's XBSX per-Social-Link tables independently index July 12 Study entries under Yosuke, Chie and Yukiko. Ludo records a separate at-home evening study session, not the same event."]];
 julyCalendarData["2011-07-13"].studyActivities=[["Kanji","After-school study","Study with Kanji; independently listed by the Neoseeker July walkthrough and the Ludo July walkthrough."]];
 julyCalendarData["2011-07-14"].studyActivities=[["Yukiko","After-school study","Neoseeker lists study with Yukiko; TenSquare3 independently indexes a July 14 Yukiko Study event. TenSquare3 identifies its guide as XBSX, so this is not direct Switch in-game verification."]];
 julyCalendarData["2011-07-15"].studyActivities=[["Rise","After-school study","Knowledge-only study; the walkthrough explicitly notes that it does not award relationship points."]];
