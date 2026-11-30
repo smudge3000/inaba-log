@@ -833,7 +833,33 @@ The current `schoolAnswers` data contains **17 records across 12 dates**:
 
 Cooking dates are the evening when the player prepares the lunch, not the following date when it is eaten: July 6 prepares lunch for July 7, July 12 for July 13, and July 14 for July 15. July 14 legitimately has both a classroom question and a cooking-preparation record. Do not collapse the two entries or shift the cooking record to the lunch-consumption date.
 
-The audit source-cross-checks the 12 dates with records and records source-scoped verified no-entry status on the other 19 July dates: July 1–3, 5, 8–11, 17–18 and 23–31. These are absences only for the classroom/exam/cooking-answer category, not claims that nothing else happens on those dates. The complete RPG Site school/exam answer index, complete GameFAQs Activities cooking index and SAMURAI GAMERS' day-by-day July summary were reviewed together. July 23 is the fifth/final exam day, but no selectable test-question row is listed; post-exam dialogue options in walkthroughs are story/dialogue content and are intentionally not added to `schoolAnswers`.
+The audit source-cross-checks the 12 dates with records and records source-scoped verified no-entry status on the other 19 July dates: July 1–3, 5, 8–11, 17–18 and 23–31. These are absences only for the classroom/exam/cooking-answer category, not claims that nothing else happens on those dates. The complete RPG Site and Push Square school/exam answer indexes, the GameFAQs School Questions and Activities guides, and SAMURAI GAMERS' day-by-day July summary were reviewed together. July 23 is the fifth/final exam day, but no selectable test-question row is listed; post-exam dialogue options in walkthroughs are story/dialogue content and are intentionally not added to `schoolAnswers`.
+
+### Exact question / prompt verification
+
+The source guides preserve the full classroom and exam questions; the app intentionally keeps short topic labels rather than transcribing every prompt. The verified July prompts are:
+
+| Date | Question / cooking prompt | Verified answer |
+| --- | --- | --- |
+| July 4 | Who said, “Man is but a reed, the most feeble thing in nature; but he is a thinking reed”? | Pascal |
+| July 6 | Daigaku-imo: choose the preparation method for a great-success lunch | Deep fry them |
+| July 7 | What is the beginning of “Gakumon no Susume” a reference to? | The U.S. Declaration of Independence |
+| July 12 | Pudding: choose the preparation method for a great-success lunch | Vanilla extract |
+| July 13 | What is the medical term for brainfreeze? | Sphenopalatine ganglioneuralgia |
+| July 14 | Which famous Heian-ero monk famously used a wrong version of the kanji? | Kuukai |
+| July 14 | Fried Chicken: choose the preparation method for a great-success lunch | Potato starch |
+| July 15 | Which line can a typhoon never cross? | The equator |
+| July 16 | What makes the king of hearts look different from the other kings in a standard deck of cards? | He has no mustache |
+| July 19, Q1 | What is morale? | Cheerfulness in a group |
+| July 19, Q2 | What sport is “heikin-dai”? | Balance Beam |
+| July 20, Q1 | “Even Kobo made mistakes in writing.” Which kanji did he make a mistake on? | First option (top); SAMURAI GAMERS transcribes 応 |
+| July 20, Q2 | In which period did Japan first implement bonus pay? | Meiji |
+| July 21, Q1 | Which king in a deck of cards is missing a mustache? | King of Hearts |
+| July 21, Q2 | Who said, “Man is but a reed, the most feeble thing in nature; but he is a thinking reed”? | Pascal |
+| July 22, Q1 | Which one of these is the name of a real river? | Pis Pis River |
+| July 22, Q2 | What is the beginning of “Gakumon no Susume” a reference to? | The U.S. Declaration of Independence |
+
+The three cooking entries are fridge prompts to prepare the following day's lunch, not classroom questions. The app's existing topic labels remain concise summaries, not full question transcriptions.
 
 ### Terminology and unresolved details
 
