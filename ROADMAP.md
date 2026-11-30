@@ -730,7 +730,7 @@ Primary answer source: https://gamefaqs.gamespot.com/xbox-series-x/370653-person
 - [x] Keep the Basketball and Music branches isolated.
 - [x] Exclude non-point scene choices and defer the relationship-sensitive Chariot 3→4 event for separate classification.
 - [x] Run the complete smoke suite: Actions run 46339196533 passed 556/556, zero failures, on exact tested checkpoint `9b7c601da82594c16a9ea8f1a1b3c2d2a58cf453`.
-- [x] Inspect the complete update diff and verify PR #33 remains open/unmerged; no deployment or merge.
+- [x] Historical pre-merge verification: PR #33 was still open at this checkpoint; it was subsequently merged and deployed as v0.8.4.
 
 Next priority: continue filling remaining source-verifiable CP-bearing rank-up dialogue records. Do not expand into romance/friendship outcomes, optional hangouts, day-off invitations, story decisions, automatic progression, quests or non-point choices until those categories have their own schemas and source audits. Do not start December–January calendar, fishing or bug-catching research.
 
