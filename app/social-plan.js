@@ -45,7 +45,7 @@ function socialPlanDeadlineDescription(r){
  }
  if(r.kind==='conservative-target'){
   if(spoilerFar(date))return 'Conservative completion target · date and route reward details unlock within seven in-game days.';
-  if(state.date>r.date&&Number(state.links?.[r.arcana]||0)>=10)return 'Your tracked link is already maxed, so the conservative target was met. The Old Bamboo Comb enables Kaguya fusion and the Golden bonus route.';
+  if(state.date>r.date&&Number(state.links?.[r.arcana]||0)>=10)return 'Your tracked link is already maxed, so no further completion action is needed. The conservative target was December 22; sources differ on the final cutoff. The Old Bamboo Comb enables Kaguya fusion and the Golden bonus route.';
   if(state.date>r.date)return 'The conservative target has passed, but sources disagree on the final cutoff. Do not treat this date alone as proof the link is unavailable; check your current story progression.';
   return 'Aim to reach max rank by '+dateLabel(r.date)+'. This is a conservative target, not a universally confirmed hard cutoff. The reward enables Kaguya fusion and unlocks the Golden bonus route.';
  }
