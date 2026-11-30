@@ -202,4 +202,4 @@ The v0.8.5 candidate is being developed on the calendar research branch. It is n
 
 ## v0.8.5 publication verification (2026-11-30)
 
-The calendar coverage audit is published. PR #35 was squash-merged at `7a9299510224a3a032171a9ff5666937c2a7ce26`. GitHub Pages deployment run `46344155040` succeeded. Main smoke run `46344155206` was still in progress when this note was written; its final result should be checked in GitHub Actions. The release includes the 192-date, 13-category audit, per-date Daily Plan states, aggregate Coverage counts and June source provenance. GitHub Pages remains the only host.
+The calendar coverage audit is published. PR #35 was squash-merged at `7a9299510224a3a032171a9ff5666937c2a7ce26`. GitHub Pages deployment run `46344155040` succeeded. Main smoke run `46344155206` succeeded on the exact merge commit. The release includes the 192-date, 13-category audit, per-date Daily Plan states, aggregate Coverage counts and June source provenance. GitHub Pages remains the only host.
