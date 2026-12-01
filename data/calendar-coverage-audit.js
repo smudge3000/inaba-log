@@ -453,6 +453,9 @@ function calendarCoverageMayJobShiftRecord(date, record) {
 function calendarCoverageJuneJobShiftRecord(date, record) {
   return calendarCoverageJobShiftRecord(date, record, "06");
 }
+function calendarCoverageJulyJobShiftRecord(date, record) {
+  return calendarCoverageJobShiftRecord(date, record, "07");
+}
 function calendarCoverageJobShiftRecord(date, record, month) {
   const weekday = record?.weekday || "";
   const weather = Array.isArray(record?.weather) ? record.weather : [];
@@ -460,27 +463,28 @@ function calendarCoverageJobShiftRecord(date, record, month) {
   const daySlot = record?.freeTime?.day || "Unverified";
   const nightSlot = record?.freeTime?.night || "Unverified";
   const dayBlockedNote = daySlot === "Available" ? "" : " The afternoon slot is " + daySlot + ", so this is not a workable shift today.";
+  const homeWorkBlockedNote = daySlot === "Unavailable" && nightSlot === "Unavailable" ? " Both day and night are story-blocked; no at-home work-table shift is workable today." : "";
   const daycareMorningRainNote = ["2011-05-23","2011-05-27","2011-05-28"].includes(date) && /(rain|thunder)/i.test(String(weather[0] || "")) ? " Morning Rain is followed by a Cloudy/Clear afternoon; the reviewed job source says no-rain but does not clarify whether earlier rain blocks the later shift, so keep this conditional and check the in-game prompt." : "";
   const nightBlockedNote = nightSlot === "Available" ? "" : " The evening slot is " + nightSlot + ", so this is not a workable shift today.";
-  const newNightJobsPosted = month === "06" || date >= "2011-05-25";
+  const newNightJobsPosted = month === "06" || month === "07" || date >= "2011-05-25";
   const candidates = [
     ["Envelope Constructor","Work table at Dojima Residence","Potential daily at-home shift; no stat gate; raises Diligence and pays by Diligence rank."]
   ];
-  candidates.push(["Translator","Work table at Dojima Residence","Potential daily at-home shift; requires Knowledge Rank 2; raises Expression."]);
-  candidates.push(["Origami Crane Folder","Work table at Dojima Residence","Potential daily at-home work-table activity; requires Diligence Rank 2; raises Understanding; volunteer work with no salary. This is not one of the new May 25 night jobs."]);
+  candidates.push(["Translator","Work table at Dojima Residence","Potential daily at-home shift; requires Knowledge Rank 2 in the stronger-ranked sources (some guides state Knowledge without a rank); raises Expression." + homeWorkBlockedNote]);
+  candidates.push(["Origami Crane Folder","Work table at Dojima Residence","Potential daily at-home work-table activity; requires Diligence Rank 2; raises Understanding; volunteer work with no salary. This is not one of the new May 25 night jobs." + homeWorkBlockedNote]);
   if (["Monday","Friday","Saturday"].includes(weekday) && !rainyAfternoon) {
-    candidates.push(["Daycare Assistant","Bus stop → Day Care (afternoon)","Potential Monday/Friday/Saturday afternoon shift in good weather." + dayBlockedNote + daycareMorningRainNote + " Requires an accepted job; Eri's Temperance link starts on the second shift."]);
+    candidates.push(["Daycare Assistant","Bus stop → Day Care (afternoon)","Potential Monday/Friday/Saturday afternoon shift in good weather." + dayBlockedNote + daycareMorningRainNote + " Rainy afternoons block the shift. Sources differ on whether Understanding is needed to apply; no exact rank gate is consistently established. Requires an accepted job; Eri's Temperance link starts on the second shift."]);
   }
   if (newNightJobsPosted) {
-    candidates.push(["Pub Dishwasher","Shiroku Pub, Central Shopping District (night)","Potential shift on any night from May 25." + nightBlockedNote + " Source conflict on the Pub Dishwasher start date/gate: Golden-specific sources place it from May 25; Megami Tensei Wiki lists Understanding Rank 2, while Neoseeker's indexed excerpt says Reliable / Rank 3 and RPG Site does not specify a gate. Quest Compendium's current part-time-jobs page is incomplete and does not list Pub Dishwasher. The Vita GameFAQs Activities guide instead lists Dishwashing from April 23, every day, with no stat requirement. Keep these claims separate and check the in-game job board. Pay also differs by guide. Confirm eligibility and pay in-game."]);
+    candidates.push(["Pub Dishwasher","Shiroku Pub, Central Shopping District (night)","Potential shift on any night from May 25 in Golden." + nightBlockedNote + " SOURCE CONFLICT on requirements/date/pay: Megami Tensei Wiki lists Understanding Rank 2; hXcHector lists Understanding without a rank; Neoseeker's indexed excerpt says Reliable / Rank 3; RPG Site, Quest Compendium and Final Weapon do not state a stat gate. The Vita GameFAQs Activities guide lists Dishwashing from April 23 with no gate, which is not the Golden-specific May 25 unlock date. Golden-specific guides generally use May 25. Pay ranges also differ by guide. Confirm the job-board requirement and pay in-game."]);
     if (["Wednesday","Thursday","Friday"].includes(weekday)) {
-      candidates.push(["Hospital Janitor","Bus stop → Hospital (night)","Potential Wednesday/Thursday/Friday night shift from May 25." + nightBlockedNote + " Requires Diligence Rank 3 / Strong. Raises Courage. Sayoko's Devil link starts on the second hospital shift, not the first. Hospital work is listed as available in rainy weather."]);
+      candidates.push(["Hospital Janitor","Bus stop → Hospital (night)","Potential Wednesday/Thursday/Friday night shift from May 25." + nightBlockedNote + " Requires Diligence Rank 3 / Strong. Raises Courage. Sayoko's Devil link starts on the second hospital shift, not the first. Some Social Link guides say Sayoko's link cannot be started on rainy days; that is not established as a restriction on the hospital shift itself."]);
     }
     if (["Tuesday","Thursday","Saturday"].includes(weekday)) {
       candidates.push(["Tutor","Bus stop → Tutor's workplace (night)","Potential Tuesday/Thursday/Saturday night shift from May 25." + nightBlockedNote + " Requires Understanding Rank 5 / Saintly. Raises Expression and Knowledge and leads to Shu's Tower link."]);
     }
   }
-  const detail = "Potential shift candidates for " + weekday + ": " + candidates.map(x => x[0] + " — " + x[2]).join(" ") + " These are schedule candidates only. Applying for a job, accepting it, meeting its stat gate, receiving permission to leave home at night, completing an actual shift and activating a job-linked Social Link are separate states. Fixed story events or unavailable time slots can block a listed shift; no job acceptance or completed shift is assumed.";
+  const detail = "Potential shift candidates for " + weekday + ": " + candidates.map(x => x[0] + " — " + x[2]).join(" ") + " These are schedule candidates only. Applying for a job, accepting it, meeting its stat gate, receiving permission to leave home at night, completing an actual shift and activating a job-linked Social Link are separate states. Fixed story events or unavailable time slots can block a listed shift; no job acceptance or completed shift is assumed. The July category remains source_conflict because Pub Dishwasher eligibility and pay are not reconciled across Golden guides; this does not mean every other job schedule is disputed."; no job acceptance or completed shift is assumed.";
   return {
     value:candidates,
     detail,
@@ -489,7 +493,9 @@ function calendarCoverageJobShiftRecord(date, record, month) {
       "GameFAQs Activities guide (Vita; Dishwashing date/gate discrepancy)",
       "RPG Site Persona 4 Golden part-time jobs guide",
       "Quest Compendium part-time jobs guide",
-      month === "05" ? "Neoseeker May walkthrough (indexed excerpts; direct page retrieval blocked)" : "Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)"
+      "hXcHector Part-Time Jobs guide",
+      "Final Weapon Persona 4 Golden Part-Time Jobs guide",
+      month === "05" ? "Neoseeker May walkthrough (indexed excerpts; direct page retrieval blocked)" : month === "06" ? "Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)" : "Neoseeker July walkthrough (daily story/time restrictions; indexed excerpts)"
     ]
   };
 }
@@ -585,6 +591,7 @@ function calendarCoverageForDate(date) {
     if (key === "invitationTriggers" && month === "05" && mayInvitationTriggerAudit[date]) status = mayInvitationTriggerAudit[date].status;
     if (key === "dayOffInvites" && month === "05" && mayDayOffInviteAudit[date]) status = mayDayOffInviteAudit[date].status;
     if (key === "jobShifts" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
+    if (key === "jobShifts" && month === "07") status = "source_conflict";
     if (key === "studyActivities" && month === "07" && julyStudyActivitiesAudit[date]) status = julyStudyActivitiesAudit[date].status;
     if (key === "eveningHangouts" && month === "07" && julyEveningHangoutsAudit[date]) status = julyEveningHangoutsAudit[date].status;
     if (key === "phoneInvitations" && month === "07" && julyPhoneInvitationsAudit[date]) status = julyPhoneInvitationsAudit[date].status;
@@ -719,7 +726,7 @@ function calendarCoverageForDate(date) {
       detail = month === "05" ? mayShopStockAudit[date]?.detail || "" : month === "06" ? juneShopStockAudit[date] || "" : month === "07" ? julyShopStockAudit[date]?.detail || "" : "";
       sourceLabels = month === "05" ? mayShopStockAudit[date]?.sources || [] : month === "06" ? juneShopStockSources[date] || [] : month === "07" ? (julyShopStockAudit[date]?.sources || []).map(calendarCoverageSourceDisplay) : [];
     } else if (key === "jobShifts") {
-      const shiftRecord = month === "05" ? calendarCoverageMayJobShiftRecord(date, record) : month === "06" ? calendarCoverageJuneJobShiftRecord(date, record) : null;
+      const shiftRecord = month === "05" ? calendarCoverageMayJobShiftRecord(date, record) : month === "06" ? calendarCoverageJuneJobShiftRecord(date, record) : month === "07" ? calendarCoverageJulyJobShiftRecord(date, record) : null;
       value = shiftRecord ? shiftRecord.value : null;
       detail = shiftRecord ? shiftRecord.detail : "Exact shift dates, accepted-job prerequisites and completion state are not yet indexed for this month. Do not infer a shift from a job posting or a Social Link candidate.";
       sourceLabels = shiftRecord ? shiftRecord.sources : [];
