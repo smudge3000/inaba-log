@@ -38,9 +38,9 @@ PR #78 is merged as `6090931af73ff00160d238bddaa912c2e8e99173`. Post-merge main 
 
 ### PR #79 — July books and shop stock published (v0.8.19)
 
-Candidate branch: `audit/july-books-shopstock-2026-12-01`.
+Merged source branch: `audit/july-books-shopstock-2026-12-01`.
 
-- App candidate: v0.8.19; cache `inaba-web-v0819-july-books-shopstock-1`.
+- Published app: v0.8.19; live cache `inaba-web-v0819-july-books-shopstock-1`.
 - Books: all 31 July dates classified — 28 verified no new dated book event, July 3 Guide to Pests conditional on Quest 34 / Quest 20, July 15 Man of History and Home Gardening stock cross-checked, July 17 Poly-land conditional and missable.
 - Shop stock / TV Shopping: all 31 July dates classified — 18 indexed/unverified, six source-cross-checked dates, seven conditional Tanaka continuation dates. Five Tanaka offer starts and one-set-only purchase windows are recorded; July 11's Sunday TV restriction, July 18 continuation, July 19/26 story restrictions, vending-machine refills and July 24 Eggplant Seedling stock are retained.
 - Updated daily event notes, Poly-land's source-conflicted route-gate wording, source registry and regression tests.
@@ -66,14 +66,14 @@ All counts below are research classifications, not gameplay completion.
 
 - **June 1–30:** 390/390 rows classified; **0 not researched**, **30 indexed/unverified**, **265 verified no entry**, **49 source conflicts**, **34 source cross-checked**, **9 conditional**, **3 save-dependent**.
 - **May 23–31 + June 1–30:** 507/507 rows classified; **0 not researched**, **32 indexed/unverified**, **337 verified no entry**, **75 source conflicts**, **42 source cross-checked**, **13 conditional**, **8 save-dependent**.
-- **Wider 192-date / 2,496-row matrix:** PR #79 candidate branch has **1,625 not researched**, **233 indexed/unverified**, **384 verified no entry**, **120 source conflicts**, **86 source cross-checked**, **37 conditional**, **11 save-dependent**. Main remains at the v0.8.18 counts until the candidate is published.
+- **Wider 192-date / 2,496-row matrix:** Main now has **1,625 not researched**, **233 indexed/unverified**, **384 verified no entry**, **120 source conflicts**, **86 source cross-checked**, **37 conditional**, **11 save-dependent**.
 - Remaining June unresolved states are intentional: all **30 job-shift rows remain source conflicts** because the Pub Dishwasher date/gate claims disagree; **27 walkthrough references remain indexed/unverified** and three are source conflicts. The Vita GameFAQs Activities guide lists Dishwashing from April 23 with no stat requirement, while Golden-specific sources place Pub Dishwasher from May 25 and disagree on the gate. Keep these claims separate; do not silently relabel them as verified.
-- **July 1–31:** PR #79 candidate branch has 403 rows: **233 not researched**, **56 indexed/unverified**, **47 verified no entry**, **7 source conflicts**, **44 source cross-checked**, **15 conditional** and **1 save-dependent**. Books: 28 no-entry / 2 conditional / 1 cross-checked. Shop stock: 18 indexed / 7 conditional / 6 cross-checked.
+- **July 1–31:** Main July matrix has 403 rows: **233 not researched**, **56 indexed/unverified**, **47 verified no entry**, **7 source conflicts**, **44 source cross-checked**, **15 conditional** and **1 save-dependent**. Books: 28 no-entry / 2 conditional / 1 cross-checked. Shop stock: 18 indexed / 7 conditional / 6 cross-checked.
 
 ## Immediate next priorities
 
 1. Continue the July 1–31 completeness audit on current main; do not restart the research or create unrelated feature work.
-2. Reuse the existing July study, evening-hangout, day-off invitation, phone invitation, invitation-trigger, classroom/cooking and fusion research. The candidate already classifies all 31 book and shop-stock rows.
+2. Reuse the existing July study, evening-hangout, day-off invitation, phone invitation, invitation-trigger, classroom/cooking and fusion research. The published v0.8.19 audit classifies all 31 book and shop-stock rows.
 3. Prioritize remaining NPC daytime/nighttime availability, part-time job shifts, optional outings, missables and date-specific walkthrough/source references. Audit all 13 categories across all 31 dates.
 4. Preserve existing July conflicts: July 2–3 Sun invitation trigger versus Golden-calendar Phone1 alignment; July 3 day-off invitation date/weekday discrepancy; July 15 club-dependent Strength rank requirements; July 16 study candidate-list disagreement; conditional July 17 group study and invitation. Keep Switch/Vita/XBSX/PC/PS4 source limitations visible.
 5. Show source-supported names and actionable details for the tracked current day and within the seven-day window; do not expose future identities beyond that boundary. Preserve both club-route alternatives unless the player's choice is known. Do not hide genuinely missable information.
