@@ -85,6 +85,46 @@ const juneEveningHangoutAudit = Object.fromEntries(Array.from({length:30},(_,i)=
       :"Neither the per-link Optional Events index nor the Social Activities Breakdown lists a separate optional evening hangout for this date. This is a source-scoped absence only; regular daytime/nighttime Social Link candidates remain separate.";
   return [date,{status,detail,sources:juneEveningHangoutSources}];
 }));
+const junePhoneInvitationSources=["Zoel Persona 4 Golden Guide and Walkthrough","Megami Tensei Wiki Golden calendar","TenSquare3 Social Activities Breakdown"];
+const junePhoneInvitationAudit=Object.fromEntries(Array.from({length:30},(_,i)=>{
+  const date="2011-06-"+String(i+1).padStart(2,"0");
+  const status=(date==="2011-06-11"||date==="2011-06-12")?"source_conflict":"verified_no_entry";
+  const detail=date==="2011-06-11"
+    ?"Zoel's chronological walkthrough places Yukiko's phone invitation at home on June 11; the Golden calendar matrix instead marks Phone 1 on June 12. Keep the trigger date disputed and do not move the outing onto the call date."
+    :date==="2011-06-12"
+      ?"The Golden calendar matrix marks Phone 1 on June 12, while Zoel places the call on June 11. This is the conflicting trigger date; the conditional outing itself is a separate June 12 event."
+      :"No special phone-invitation trigger is listed for this date in the reviewed June walkthrough and Social Activities sources. Ordinary phone calls and regular Social Link events are not included in this category.";
+  return [date,{status,detail,sources:junePhoneInvitationSources}];
+}));
+const juneInvitationTriggerAudit=Object.fromEntries(Array.from({length:30},(_,i)=>{
+  const date="2011-06-"+String(i+1).padStart(2,"0");
+  const status=date==="2011-06-11"?"source_conflict":date==="2011-06-12"?"save_dependent":"verified_no_entry";
+  const detail=date==="2011-06-11"
+    ?"The invitation trigger is source-disputed: Zoel records the phone call on June 11, while the Golden calendar marks Phone 1 on June 12. Preserve both dates; do not assume a guaranteed call."
+    :date==="2011-06-12"
+      ?"The outing prerequisite is an accepted June phone invitation. This datebook trigger is save-dependent: the player must have received and accepted the call on the disputed prior date."
+      :"No special phone-invitation trigger is listed for this date in the reviewed June sources; do not infer one from ordinary calls or social-link scenes.";
+  return [date,{status,detail,sources:junePhoneInvitationSources}];
+}));
+const juneOptionalOutingAudit=Object.fromEntries(Array.from({length:30},(_,i)=>{
+  const date="2011-06-"+String(i+1).padStart(2,"0");
+  const status=date==="2011-06-12"?"save_dependent":"verified_no_entry";
+  const detail=date==="2011-06-12"
+    ?"Yukiko's optional outing is available only if the prior phone invitation was received and accepted. The June 11 versus June 12 call date remains disputed; this outing is separate from regular daytime/evening Social Link candidates and is not a special day-off invite."
+    :"No separate optional outing is listed for this date in the reviewed June walkthrough and Social Activities sources. Regular meetings and ordinary hangouts remain separate.";
+  return [date,{status,detail,sources:["Zoel Persona 4 Golden Guide and Walkthrough","Megami Tensei Wiki Golden calendar","TenSquare3 Social Activities Breakdown"]}];
+}));
+const juneMissableSources=["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar","Zoel Persona 4 Golden Guide and Walkthrough","GameFAQs Activities guide"];
+const juneMissableAudit=Object.fromEntries(Array.from({length:30},(_,i)=>{
+  const date="2011-06-"+String(i+1).padStart(2,"0");
+  const special={
+    "2011-06-04":{status:"conditional_entry",detail:"Final day to rescue Kanji from Steamy Bathhouse. If Kanji is not rescued by the June 4 deadline, the story reaches a game-over condition. This reminder is conditional on current save progress; if Kanji has already been rescued, no further deadline action is needed."},
+    "2011-06-11":{status:"indexed_unverified",detail:"Zoel places the Yukiko phone invitation on June 11, while the Golden calendar matrix marks Phone 1 on June 12. Keep the call timing as a source conflict; the potential June 12 outing depends on accepting the invitation."},
+    "2011-06-12":{status:"save_dependent",detail:"Conditional Yukiko outing: only available if the disputed prior phone invitation was received and accepted. Do not treat it as a guaranteed event or a special day-off invite."},
+    "2011-06-17":{status:"conditional_entry",detail:"The school campout includes a one-time Courage-gated interaction: Courage Rank 4 is required for the “Let's eat” choice. The campout itself is fixed; the dialogue option is conditional."}
+  };
+  return [date,special[date]||{status:"verified_no_entry",detail:"No separate deadline, missable reward or one-time interaction is listed for this date in the reviewed June walkthrough and missables references. June 8's optional boss availability remains an event note, not a missable deadline."}];
+}));
 const juneFusionForecastVerifiedNoEntryDates = ["2011-06-01","2011-06-05","2011-06-06","2011-06-08","2011-06-11","2011-06-15","2011-06-16","2011-06-17","2011-06-18","2011-06-19","2011-06-20","2011-06-22","2011-06-23","2011-06-25","2011-06-26","2011-06-29"];
 const juneClassroomCookingVerifiedNoEntryDates = ["2011-06-01","2011-06-02","2011-06-03","2011-06-04","2011-06-05","2011-06-06","2011-06-07","2011-06-09","2011-06-10","2011-06-11","2011-06-14","2011-06-16","2011-06-17","2011-06-18","2011-06-19","2011-06-21","2011-06-22","2011-06-23","2011-06-24","2011-06-25","2011-06-26","2011-06-28"];
 const juneShopStockAudit = {
