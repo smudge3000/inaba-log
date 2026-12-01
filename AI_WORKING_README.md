@@ -1,4 +1,4 @@
-# CURRENT HANDOFF — v0.8.18 June audit candidate; May and June classified; July next (2026-11-30)
+# CURRENT HANDOFF — v0.8.18 June audit candidate; May and June classified; July next (2026-12-01)
 
 ## Repository and publication
 
@@ -6,12 +6,12 @@
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
 - Current main commit after PR #76: `378c4ea554d9e1a89c371d9f5391eb13d1853690`.
-- Main app version: v0.8.17; current candidate branch `audit/june-daily-calendar-completeness-2026-11-30` contains v0.8.18.
-- **Last confirmed live version:** v0.8.16, Pages deployment #121, cache `inaba-web-v0816-may-daily-calendar-completeness-1`.
-- PR #75 merged app v0.8.17 at `06d823f082db6472b256abf77c586e12abecacc8`; exact-head smoke [#1276](https://github.com/smudge3000/p0gger0n1/actions/runs/46566214590) passed 715/715.
-- PR #76 merged documentation checkpoint at `378c4ea554d9e1a89c371d9f5391eb13d1853690`; documentation-only exact-head smoke [#1279](https://github.com/smudge3000/p0gger0n1/actions/runs/46566923331) passed 715/715.
-- No post-merge main smoke or Pages deployment after PR #75/#76 has been independently verified. Do not claim v0.8.17 is live. No manual browser visual QA has been performed.
-- Candidate v0.8.18 cache: `inaba-web-v0818-june-daily-calendar-completeness-1`. It is not on main and is not published yet. PR #77 is open for review; the latest exact-head smoke is still pending.
+- Main app version: v0.8.17; **v0.8.17 is confirmed live**.
+- Main smoke #1280 [run 46567236689](https://github.com/smudge3000/p0gger0n1/actions/runs/46567236689) passed **715/715**. GitHub Pages deployment #123 [run 46567234969](https://github.com/smudge3000/p0gger0n1/actions/runs/46567234969) succeeded for the same main commit.
+- Live service-worker cache: `inaba-web-v0817-may-evening-hangouts-shop-stock-1`.
+- PR #77 candidate branch: `audit/june-daily-calendar-completeness-2026-11-30`; candidate app v0.8.18; current head `04e3981aa0b40233a7873811a1ab4e04cf304514`; cache `inaba-web-v0818-june-daily-calendar-completeness-1`.
+- PR #77 exact-head smoke #1297 [run 46570214802](https://github.com/smudge3000/p0gger0n1/actions/runs/46570214802) passed **726/726** on that head. PR #77 remains open, not merged or live. Any new commit requires a new exact-head smoke run.
+- No manual browser visual QA has been performed or claimed.
 
 ## User progress and spoiler boundary
 
@@ -30,7 +30,7 @@
 - PR #74's documentation publication checkpoint is merged at `40dd05a0fb8f8f98f03cb7a954ee124b8a27e9c3`.
 - PR #75 added the May per-link optional evening-hangout candidates and completed May dated shop-stock classifications.
 - PR #76 updated README.md, ROADMAP.md and this handoff to distinguish main from last-confirmed-live state.
-- Both are merged. Public Pages deployment after v0.8.17 is still unverified.
+- Both are merged. Post-merge main smoke #1280 passed 715/715 and Pages deployment #123 succeeded for commit 378c4ea5; v0.8.17 is live.
 
 ### Current v0.8.18 candidate — June daily calendar completeness
 
@@ -53,14 +53,14 @@ All counts below are research classifications, not gameplay completion.
 - **June 1–30:** 390/390 rows classified; **0 not researched**, **30 indexed/unverified**, **265 verified no entry**, **49 source conflicts**, **34 source cross-checked**, **9 conditional**, **3 save-dependent**.
 - **May 23–31 + June 1–30:** 507/507 rows classified; **0 not researched**, **32 indexed/unverified**, **337 verified no entry**, **75 source conflicts**, **42 source cross-checked**, **13 conditional**, **8 save-dependent**.
 - **Wider 192-date / 2,496-row matrix:** **1,684 not researched**, **218 indexed/unverified**, **356 verified no entry**, **120 source conflicts**, **79 source cross-checked**, **28 conditional**, **11 save-dependent**.
-- Remaining June unresolved states are intentional: all **30 job-shift rows remain source conflicts** pending further schedule/gate reconciliation; **27 walkthrough references remain indexed/unverified** and three are source conflicts. Do not silently relabel them as verified.
+- Remaining June unresolved states are intentional: all **30 job-shift rows remain source conflicts** because the Pub Dishwasher date/gate claims disagree; **27 walkthrough references remain indexed/unverified** and three are source conflicts. The Vita GameFAQs Activities guide lists Dishwashing from April 23 with no stat requirement, while Golden-specific sources place Pub Dishwasher from May 25 and disagree on the gate. Keep these claims separate; do not silently relabel them as verified.
 - **July 1–31:** 403 rows currently contain 307 not researched, 38 indexed/unverified, 19 verified no entry, 7 source conflicts, 25 source cross-checked, 6 conditional and 1 save-dependent.
 
 ## Immediate next priorities
 
 1. Finish reviewing the complete v0.8.18 candidate diff and run the full smoke suite on the exact latest PR head. Do not weaken assertions.
 2. Create/review/merge the June PR only after exact-head smoke passes. Verify the resulting main SHA and post-merge smoke; separately verify GitHub Pages deployment. Do not claim visual QA without using a browser.
-3. Finish the remaining June job-shift schedule/gate reconciliation without conflating job availability, application, acceptance, stat eligibility, Dojima permission, actual completed shifts or Social Link activation.
+3. Preserve the documented June job-shift source conflicts; do not infer job availability, application, acceptance, stat eligibility, Dojima permission, completed shifts or Social Link activation from one another.
 4. Then finish July 1–31 across all 13 categories, reusing the existing research rather than restarting it. No unrelated app features until July is complete.
 5. End every substantial update with a fresh, complete, copy-ready continuation prompt for the next chat.
 
