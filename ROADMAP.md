@@ -4,7 +4,7 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 
 ## Authoritative current checkpoint — PR #64 merged (2026-12-01)
 
-- **Current main:** `0bcfbcdbf69734f2bfcc754d24ccf35cc2724020` (PR #64 merge commit).
+- **Latest app/data checkpoint:** `0bcfbcdbf69734f2bfcc754d24ccf35cc2724020` (PR #64 merge commit).
 - **Merged work:** PRs #54, #55, #56, #57, #61, #62, #63 and #64. PR #60 is closed as superseded and must not be reopened or merged.
 - **Verification:** PR #64 exact-head smoke [46542411710](https://github.com/smudge3000/p0gger0n1/actions/runs/46542411710) passed 684/684; post-merge main smoke [46542636883](https://github.com/smudge3000/p0gger0n1/actions/runs/46542636883) passed 684/684; GitHub Pages deployment [46542635586](https://github.com/smudge3000/p0gger0n1/actions/runs/46542635586) succeeded. The service-worker cache is being refreshed to `inaba-web-v0815-may23-31-club-route-audit-1`. Deployment is verified; independent browser visual QA is not claimed.
 - **May 23–27:** location disagreements and club-route alternatives are explicit; the first hospital shift is not presented as confirmed Devil-link activation; Friday May 27 no longer lists the Tutor-linked candidate.
