@@ -469,7 +469,7 @@ function calendarCoverageJobShiftRecord(date, record, month) {
     candidates.push(["Daycare Assistant","Bus stop → Day Care (afternoon)","Potential Monday/Friday/Saturday afternoon shift in good weather." + dayBlockedNote + daycareMorningRainNote + " Requires an accepted job; Eri's Temperance link starts on the second shift."]);
   }
   if (newNightJobsPosted) {
-    candidates.push(["Pub Dishwasher","Shiroku Pub, Central Shopping District (night)","Potential shift on any night from May 25." + nightBlockedNote + " Source conflict on the Understanding gate: Megami Tensei Wiki and GameFAQs Activities list Rank 2; Neoseeker's indexed excerpt says Reliable / Rank 3; RPG Site does not state a gate. Pay also differs by guide. Confirm eligibility and pay in-game."]);
+    candidates.push(["Pub Dishwasher","Shiroku Pub, Central Shopping District (night)","Potential shift on any night from May 25." + nightBlockedNote + " Source conflict on the Pub Dishwasher start date/gate: Golden-specific sources place it from May 25; Megami Tensei Wiki lists Understanding Rank 2, while Neoseeker's indexed excerpt says Reliable / Rank 3 and RPG Site/Quest Compendium do not state a gate. The Vita GameFAQs Activities guide instead lists Dishwashing from April 23, every day, with no stat requirement. Keep these claims separate and check the in-game job board. Pay also differs by guide. Confirm eligibility and pay in-game."]);
     if (["Wednesday","Thursday","Friday"].includes(weekday)) {
       candidates.push(["Hospital Janitor","Bus stop → Hospital (night)","Potential Wednesday/Thursday/Friday night shift from May 25." + nightBlockedNote + " Requires Diligence Rank 3 / Strong. Raises Courage. Sayoko's Devil link starts on the second hospital shift, not the first. Hospital work is listed as available in rainy weather."]);
     }
@@ -483,8 +483,9 @@ function calendarCoverageJobShiftRecord(date, record, month) {
     detail,
     sources:[
       "Megami Tensei Wiki Part-Time Jobs",
-      "GameFAQs Activities guide",
+      "GameFAQs Activities guide (Vita; Dishwashing date/gate discrepancy)",
       "RPG Site Persona 4 Golden part-time jobs guide",
+      "Quest Compendium part-time jobs guide",
       month === "05" ? "Neoseeker May walkthrough (indexed excerpts; direct page retrieval blocked)" : "Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)"
     ]
   };
