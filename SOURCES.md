@@ -18,6 +18,28 @@ The earlier June shift audit stated the Pub Dishwasher Understanding Rank 2 requ
 
 Sources: [Megami Tensei Wiki Part-Time Jobs](https://megatenwiki.com/wiki/Part-Time_Jobs); [GameFAQs Activities guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/activities); [RPG Site part-time jobs guide](https://www.rpgsite.net/feature/9822-persona-4-golden-part-time-jobs-every-job-requirements-rewards); [Neoseeker May walkthrough](https://www.neoseeker.com/p4golden/May) and [June walkthrough](https://www.neoseeker.com/p4golden/June) (indexed excerpts; direct monthly-page retrieval returned 403).
 
+## May 23–31 books audit — 2026-11-30
+
+The books category distinguishes dated acquisitions and conditional outing rewards from ordinary at-home reading.
+
+- **May 23 — The Gentle Way:** Quest 18, Book Exchange, becomes available from May 23 onward. Speak to the Avid Reader outside Yomenaido and exchange a Peach Seed for The Gentle Way. May 23 is the availability start, not an expiry; the quest can be completed later. The reward is conditional on completing Quest 18.
+- **May 24–28 and May 30–31:** no separate date-specific book acquisition is identified. This does not mean The Gentle Way expires or becomes unavailable; Quest 18 remains available. Ordinary reading at home is not a dated acquisition event.
+- **May 28 distinction:** the Strength phone trigger is separate from the May 29 accepted outing and is not a book reward.
+- **May 29 — Witch Detective:** a conditional reward during the Strength-club outing. The relevant invitation must be received and accepted, the Steamy Bathhouse must be completed, and the book must be accepted during the event. This is save-dependent, not a guaranteed event.
+- **May 29 source conflicts:** Kou/Basketball rank wording differs between guides; Daisuke/Soccer has different rank restrictions. hXcHector adds a Kanji-rescue requirement for the book, while the other consulted book guides do not. The Golden Calendar's Kanji-rescue condition applies to its separate Chariot/Strength Special Invite, not automatically to the Witch Detective book reward.
+- **Bookstore stock:** May 20 stock includes English Made Easy and Easy Origami; no new May 23–31 bookstore restock was identified. The next Golden-specific restock is June 11. The older GameFAQs Activities table's June 1 Forever Macho date applies to original Persona 4; Golden-specific sources place Forever Macho on June 11 in Persona 4 Golden.
+- **Platform/access limits:** Zoel and the GameFAQs walkthrough material are Vita sources; the GameFAQs Activities guide body identifies Vita despite its listing context; TenSquare3 Books is XBSX; the Golden Calendar is Japanese guidebook-derived. Neoseeker monthly pages may be indexed excerpts where direct retrieval returns 403. These are cross-source guide findings, not direct North American Switch in-game observations.
+
+Sources:
+- [RPG Site — Persona 4 Golden Quests](https://www.rpgsite.net/feature/9820-persona-4-golden-quests-list-and-quest-rewards)
+- [GameFAQs — Persona 4 Golden Activities guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/activities) (Vita)
+- [TenSquare3 — Persona 4 Golden Books guide](https://gamefaqs.gamespot.com/boards/641695-persona-4-golden/78523482) (XBSX guide)
+- [hXcHector — Persona 4 Golden Books guide](https://www.hxchector.com/persona-4-golden-walkthrough/books/)
+- [Steam Community — All Equipment + Books guide](https://steamcommunity.com/sharedfiles/filedetails/?id=2129678278)
+- [PlayStationTrophies — Persona 4 Golden trophy guide](https://www.playstationtrophies.org/game/persona-4-golden/guide/)
+- [Megami Tensei Wiki — Golden Calendar](https://megatenwiki.com/wiki/Persona_4_Golden/Calendar)
+- [Megami Tensei Wiki — Forever Macho](https://megatenwiki.com/wiki/Forever_Macho)
+
 ## May 23–27 candidate and location correction — 2026-12-01
 
 This correction resolves three concrete presentation issues in the May datebook without treating the candidate lists as exhaustive or merging the guides.
