@@ -46,6 +46,7 @@ const mayCalendarData = {
     nightLinks:[["Nanako","Dojima residence","Justice link; check rank and family schedule."],["Kou/Daisuke","Strength route · nighttime candidate","Neoseeker lists a nighttime Strength candidate on May 23; compare with club-route progression and check availability in-game."]],
     eveningHangouts:[["Daisuke","Shopping district","Optional evening hangout; listed separately from regular Social Link availability."]],
     interactions:[
+      ["Potential day-care shift","Afternoon · Day Care","Conditional","Monday is an eligible Day Care Assistant workday. If the job has been accepted, the afternoon is not rainy (the morning is rainy, then weather clears), so a shift may be available. Job acceptance and a completed shift are separate from Eri’s Social Link."],
       ["Quest 18 · Book Exchange","After school","Available","Speak to the reader near the bookstore in South Shopping District. The request asks for a Peach Seed; obtain it from a dungeon chest."],
       ["Fridge · Ham","Evening at home","Available","Check the fridge. This is a small home interaction, not a cooking event."]
     ],
@@ -111,6 +112,7 @@ const mayCalendarData = {
     nightLinks:[["Nanako","Dojima residence","Justice link."],["Sayoko","Hospital","Requires Hospital Janitor job and sufficient shifts."],["Adachi","South Shopping District","Jester is a rank-dependent night opportunity in the Golden calendar matrix; confirm your current rank’s window in-game."],["Ayane/Yumi","Sun route","Neoseeker lists the joined-club Sun candidate at night; TenSquare3 separately lists an Ayane evening hangout. Keep the two source records distinct."],["Yukiko","Location not specified in Neoseeker excerpt · Priestess route","Neoseeker lists a nighttime Priestess candidate; verify current rank and availability."],["Yosuke","Location not specified in Neoseeker excerpt · Magician route","Neoseeker lists a nighttime Magician candidate; verify in-game availability."]],
     eveningHangouts:[["Ayane","Shopping District","Optional evening hangout; listed separately from regular Social Link availability."]],
     interactions:[
+      ["Potential day-care shift","Afternoon · Day Care","Conditional","Friday is an eligible Day Care Assistant workday. If the job has been accepted, the cloudy afternoon is non-rainy, so a shift may be available. Job acceptance and a completed shift are separate from Eri’s Social Link."],
     ],
     priorities:["Check Adachi if you are pursuing Jester; the date is specifically listed, but his rank controls the time window."]
   },
@@ -127,6 +129,7 @@ const mayCalendarData = {
     phoneInvitations:[["Strength-club phone invitation (Daisuke/Kou route)","Evening at home · May 28","Conditional; may invite the player to May 29","Zoel's Vita guide specifically names Daisuke; the GameFAQs Vita/XBSX guide describes a Strength call from Daisuke or Kou depending on the club route. Accepting the call is the trigger, not the May 29 outing or the Golden Calendar special invite."]],
     invitationTriggers:[["Strength-club call eligibility","May 28 evening","Source conflict · route/rank/dungeon dependent","Zoel's Vita guide says Daisuke's call is random and does not occur above Strength Rank 4. GameFAQs Vita/XBSX sources distinguish Kou/Basketball (no call at Rank 4 or higher) from Daisuke/Soccer (no route-specific Rank 4 gate, but no call if maxed). The Vita/XBSX guide also requires the Steamy Bathhouse cleared before the May 29 outing. Preserve the differing route/rank rules; do not collapse them into one gate."]],
     interactions:[
+      ["Potential day-care shift","Afternoon · Day Care","Conditional","Saturday is an eligible Day Care Assistant workday. The morning is rainy but the afternoon is clear; if the job has been accepted, the afternoon shift is weather-eligible. Job acceptance and a completed shift are separate from Eri’s Social Link."],
       ["Potential night job shifts","Evening","Conditional","Pub Dishwasher can be worked any night if accepted. Tutor is available Tuesday/Thursday/Saturday if accepted and Understanding is Rank 5. Hospital Janitor is Wednesday/Thursday/Friday, so it is not a Saturday shift. Job acceptance and actual work are separate; no shift is assumed."],
       ["Fusion forecast · King Frost","Velvet Room","Conditional","Fuse King Frost to receive Growth 1."]
     ],
@@ -164,6 +167,7 @@ const mayCalendarData = {
     ],
     nightLinks:[["Nanako","Dojima residence","Justice link."],["Adachi","South Shopping District","Neoseeker also lists a nighttime Jester candidate. Day/night availability changes by rank; do not assume both slots are simultaneously available."],["Kou/Daisuke","Strength route · nighttime candidate","Neoseeker lists a nighttime Strength candidate; compare with club-route progression and check in-game availability."]],
     interactions:[
+      ["Potential day-care shift","Afternoon · Day Care","Conditional","Monday is an eligible Day Care Assistant workday. The afternoon is cloudy rather than rainy; if the job has been accepted, a shift may be available. This is separate from the expired-milk evening choice."],
       ["Potential night job shift","Evening","Conditional","Pub Dishwasher is available any night if accepted. Hospital Janitor runs Wednesday/Thursday/Friday and Tutor runs Tuesday/Thursday/Saturday, so neither is a Monday shift. The expired-milk fridge action also consumes the evening; choose between it and working or a Social Link."],
       ["Adachi fixed-date opportunity","Time varies by Jester rank","Conditional","Neoseeker lists Adachi in both daytime and nighttime candidate lists, while the Golden Calendar says Jester availability changes with rank. This is a source-specific candidate conflict, not proof that both slots are open; check in-game."],
       ["School lesson","Morning class","Available","Knowledge increases; no special answer choice is indexed for this lesson."],
