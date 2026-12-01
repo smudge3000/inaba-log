@@ -15,7 +15,7 @@
 ## Current May–June audit status
 
 - Exact scope: May 23–31 and June 1–30 = 39 dates × 13 categories = 507 date/category rows. The wider 192-date / 2,496-row calendar remains intact.
-- Current status matrix: **248 not researched**, **41 indexed/unverified**, **59 source conflicts**, **113 verified no entry**, **27 source cross-checked**, **11 conditional**, **8 save-dependent**. Do not claim the audit is complete.
+- Current status matrix: **249 not researched**, **40 indexed/unverified**, **59 source conflicts**, **113 verified no entry**, **27 source cross-checked**, **11 conditional**, **8 save-dependent**. Do not claim the audit is complete.
 - May 23–31 study opportunities: all nine dates are verified no-entry for dated after-school/group study. Routine at-home desk study remains a separate normal action.
 - May phone invitations and triggers: May 23–27 and May 30–31 are verified no-entry. Keep May 28 as a conditional Zoel phone-call chronology and May 29 as the unresolved Golden Calendar Phone1 vs Zoel timing conflict. Do not invent a second confirmed phone call.
 - May special day-off invitations: May 23–28 and May 30–31 are verified no-entry; May 29 remains save-dependent.
