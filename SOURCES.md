@@ -25,7 +25,7 @@ This correction resolves three concrete presentation issues in the May datebook 
 - **May 23 Yosuke location:** Zoel's Vita daybook explicitly lists Junes for May 23. General English P4G location references describe Classroom Building 2F on school days and Junes on days off. May 23 is a Monday, so retain the Junes versus Classroom Building 2F disagreement in the displayed location and check in-game. Do not silently replace one source with the other.
 - **Strength route:** use the joined-club alternative, Kou (Basketball) or Daisuke (Soccer), rather than the generic Strength-club label. The general location guide lists the Sports Field by the Emergency Exit on Tuesday/Thursday/Saturday when dry, and Classroom Building 2F for other school-day meetings. This is location guidance, not a guarantee of a meeting.
 - **Sun route:** use Ayane (Music Club) or Yumi (Drama Club), rather than the generic Sun-club label. The location sources disagree between Practice Building 1F and 2F; preserve both.
-- **May 25 Sayoko:** the Hospital Janitor job is posted/available, but the first shift does not start the Devil Social Link. The link begins only after the second completed hospital shift. Keep job posting, job acceptance, each shift and link activation separate.
+- **May 25 Sayoko:** the Hospital Janitor job is posted/available, but the first shift is not treated as confirmed Devil Social Link activation. Steam’s P4G Social Links guide and Zoel’s Vita Social Link section say to work the job twice; Neoseeker’s dedicated Sayoko page says the link starts on the first day. Preserve this source disagreement and keep job posting, job acceptance, each shift and link activation separate.
 - **May 27 Shu:** remove Shu from the Friday night Social Link candidates. The date-specific Zoel and Neoseeker lists do not list him that day, and the Tutor job/Tower link is scheduled Tuesday, Thursday and Saturday nights. Do not infer a Tutor shift or Shu meeting from the job's general availability.
 
 Sources:
@@ -35,6 +35,8 @@ Sources:
 - [Megami Tensei Wiki — Shu Nakajima availability](https://www.megatenwiki.com/wiki/Gameplay:Shu_Nakajima) (Tower/Tutor availability Tuesday, Thursday and Saturday nights).
 - [RPG Site — Part-time jobs](https://www.rpgsite.net/feature/9822-persona-4-golden-part-time-jobs-every-job-requirements-rewards) (Tutor schedule and bus-stop route).
 - [Neoseeker — May walkthrough](https://www.neoseeker.com/p4golden/May) (indexed excerpts; direct monthly page retrieval may return 403).
+- [Neoseeker — Sayoko / Devil Social Link](https://www.neoseeker.com/p4golden/Sayoko_-_Devil) (indexed excerpt says the link starts on the first day of the job; conflicts with guides that require two shifts).
+- [Steam Community — Persona 4 Golden Social Links](https://steamcommunity.com/sharedfiles/filedetails/?id=2129678278) (says the Hospital Janitor job must be worked twice to start the Devil link).
 
 ## May 23–31 candidate and night-job cross-check — 2026-11-30
 
