@@ -131,6 +131,13 @@ const juneShopStockSources = {
   "2011-06-26": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
   "2011-06-28": ["GameFAQs Activities guide","TenSquare3 Books guide","Megami Tensei Wiki Golden calendar"]
 };
+const juneTanakaProgramSource="Megami Tensei Wiki Tanaka's Amazing Commodities page";
+const juneShopStockNoEntrySources=["Megami Tensei Wiki Golden calendar","GameFAQs Activities guide","SAMURAI GAMERS June walkthrough",juneTanakaProgramSource];
+for(const date of juneShopStockVerifiedNoEntryDates)juneShopStockSources[date]=juneShopStockNoEntrySources;
+for(const date of juneShopStockConditionalDates)juneShopStockSources[date]=["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar",juneTanakaProgramSource];
+for(const date of ["2011-06-05","2011-06-06","2011-06-12","2011-06-19","2011-06-20","2011-06-21","2011-06-26","2011-06-27","2011-06-28"]) {
+  juneShopStockSources[date]=[...new Set([...(juneShopStockSources[date]||[]),juneTanakaProgramSource])];
+}
 // May books audit. Quest 18 is available from May 23 onward, not a May 23 expiry;
 // Witch Detective is a separate conditional May 29 outing reward.
 const mayBookDateAudit = {
