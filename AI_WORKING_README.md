@@ -5,9 +5,10 @@
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
-- PRs #54–#69 are merged except #60, which is closed as superseded. Never reopen or merge its stale branch.
-- PR #69 merge commit: `8550988d91fc05b93d19b965f7bed76fe1b17e85`.
-- PR #69 exact-head smoke [46550169755](https://github.com/smudge3000/p0gger0n1/actions/runs/46550169755) passed **692/692**. Post-merge main smoke and GitHub Pages deployment have not yet been independently verified. Independent browser visual QA is not claimed.
+- PRs #54–#70 are merged except #60, which is closed as superseded. Never reopen or merge its stale branch.
+- Current main merge: PR #70 at `1dcddfbaaeb8cfb6fd4a012f9172368b8f9a2946`.
+- PR #69 exact-head smoke [46550169755](https://github.com/smudge3000/p0gger0n1/actions/runs/46550169755) passed **692/692**. PR #70 exact-head smoke [46551011288](https://github.com/smudge3000/p0gger0n1/actions/runs/46551011288) passed **695/695**.
+- Post-merge main smoke and GitHub Pages deployment for the latest main have not yet been independently verified. Independent browser visual QA is not claimed.
 - Published app version remains v0.8.15. Current service-worker cache remains `inaba-web-v0815-may23-31-invitation-audit-1`.
 - PR #69 fixes double-escaped spoiler-protection spans in May and monthly calendar summaries. It does not change game data, saves, backup format, spoiler boundary or cache version.
 
