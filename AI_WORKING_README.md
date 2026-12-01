@@ -5,7 +5,7 @@
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
-- PRs #54–#70 are reported merged except #60, which is closed as superseded. Never reopen or merge its stale branch. PR #71 is titled “Refresh project handoff after PR70 merge”; its issue is closed and its documentation commit is present on the supplied main SHA. The available integration has not exposed the PR's merged_at / merge_commit_sha metadata, so do not claim its merge method or merge commit.
+- PRs #54–#71 are merged except #60, which is closed as superseded. Never reopen or merge its stale branch. PR #71 (“Refresh project handoff after PR70 merge”) merged to `main` at `addeabc88a65dbb582c3ef859abba1db8d122ff2` on December 1, 2026 at 01:12 UTC.
 - Latest supplied main documentation commit: `addeabc88a65dbb582c3ef859abba1db8d122ff2` (PR #71 handoff update). PR #70's application/data checkpoint remains `1dcddfbaaeb8cfb6fd4a012f9172368b8f9a2946`.
 - PR #69 exact-head smoke [46550169755](https://github.com/smudge3000/p0gger0n1/actions/runs/46550169755) passed **692/692**. PR #70 exact-head smoke [46551011288](https://github.com/smudge3000/p0gger0n1/actions/runs/46551011288) passed **695/695**.
 - Post-merge main smoke and GitHub Pages deployment for the latest main have not yet been independently verified. Independent browser visual QA is not claimed.
