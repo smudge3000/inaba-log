@@ -152,7 +152,7 @@ const mayCalendarData = {
     eveningHangouts:[["Yukiko","Shopping District (exact sub-area not specified)","Optional evening hangout listed in both TenSquare3’s Social Activities Breakdown and per-link Optional Events index; a follow-up event requires the previous Yukiko hangout."],["Chie","Shopping District (exact sub-area not specified)","Optional evening hangout listed in TenSquare3’s per-link Optional Events index; a follow-up event requires the previous Chie hangout. The separate Social Activities index lists Yukiko only."]],
     interactions:[
       ["Potential night job shift","Evening","Conditional","Pub Dishwasher is available any night if accepted. Tutor runs Tuesday/Thursday/Saturday and Hospital Janitor Wednesday/Thursday/Friday, so neither is a Sunday shift. No job acceptance or completed shift is assumed."],
-      ["TV Shopping","At home / Sunday","Available","Choose one of two sets: Adios Shoes ×1 + Slimming Food ×2 for ¥5,980, or Medical Kit ×1 + Medicine ×4 for ¥2,980. The offer is time-limited; only one set can be ordered. SAMURAI GAMERS and the Golden-specific Tanaka page agree on these options."]
+      ["TV Shopping","At home / Sunday–Tuesday","Available","Tanaka’s May 29 program remains available through Tuesday, May 31. Choose one set only: Adios Shoes ×1 + Slimming Food ×2 for ¥5,980, or Medical Kit ×1 + Medicine ×4 for ¥2,980. SAMURAI GAMERS and the Golden-specific Tanaka page agree on the offers; the Tanaka page specifies the Sunday–Tuesday order window."]
     ],
     priorities:["If Kanji is still not rescued, the Golden Calendar Chariot/Strength special invite is unavailable; hXcHector also claims the Witch Detective book requires Kanji rescued, which conflicts with other book guides.","If the May 28 Daisuke/Kou call was accepted and the Steamy Bathhouse is cleared, prioritize the conditional outing if you want the missable Witch Detective book."]
   },
@@ -171,6 +171,7 @@ const mayCalendarData = {
     interactions:[
       ["Potential day-care shift","Afternoon · Day Care","Conditional","Monday is an eligible Day Care Assistant workday. The afternoon is cloudy rather than rainy; if the job has been accepted, a shift may be available. This is separate from the expired-milk evening choice."],
       ["Potential night job shift","Evening","Conditional","Pub Dishwasher is available any night if accepted. Hospital Janitor runs Wednesday/Thursday/Friday and Tutor runs Tuesday/Thursday/Saturday, so neither is a Monday shift. The expired-milk fridge action also consumes the evening; choose between it and working or a Social Link."],
+      ["TV Shopping · May 29 offer window","At home · TV","Conditional","Tanaka’s May 29 program remains available through Tuesday, May 31. If you have not already ordered, choose one set before the program ends: Adios Shoes ×1 + Slimming Food ×2 for ¥5,980, or Medical Kit ×1 + Medicine ×4 for ¥2,980. This is the same May 29 offer window, not a new Monday restock or a second order."],
       ["Adachi fixed-date opportunity","Time varies by Jester rank","Conditional","Neoseeker lists Adachi in both daytime and nighttime candidate lists, while the Golden Calendar says Jester availability changes with rank. This is a source-specific candidate conflict, not proof that both slots are open; check in-game."],
       ["School lesson","Morning class","Available","Knowledge increases; no special answer choice is indexed for this lesson."],
       ["Fridge · expired milk","Evening at home","Available","Eating it raises Courage and consumes the evening, so it replaces other night activities."]
@@ -191,7 +192,8 @@ const mayCalendarData = {
     interactions:[
       ["Potential night job shifts","Evening","Conditional","Pub Dishwasher is available any night if accepted. Tutor is available Tuesday/Thursday/Saturday if accepted and Understanding is Rank 5. Hospital Janitor is Wednesday/Thursday/Friday, so it is not a Tuesday shift. Job acceptance and actual work are separate; no shift is assumed."],
       ["Boxed lunch · Yakiniku Bento","Evening at home","Conditional","Only if Kanji has been rescued and the cooking event is available. Correct choice: use soy sauce. Chie and Nagase are listed as liking this lunch."],
-      ["Fusion forecast · Shiisaa","Velvet Room","Conditional","Use Shiisaa as a fusion ingredient for the forecast stat / bonus-EXP effect."]
+      ["Fusion forecast · Shiisaa","Velvet Room","Conditional","Use Shiisaa as a fusion ingredient for the forecast stat / bonus-EXP effect."],
+      ["TV Shopping · May 29 offer window","At home · TV","Conditional","Tanaka’s May 29 program remains available through Tuesday, May 31. If you have not already ordered, choose one set before the program ends: Adios Shoes ×1 + Slimming Food ×2 for ¥5,980, or Medical Kit ×1 + Medicine ×4 for ¥2,980. This is the final day of the same May 29 offer window, not a new Tuesday restock or a second order."]
     ],
     priorities:["If Kanji is not rescued, the Yakiniku cooking event is unavailable in the current save state."]
   }
