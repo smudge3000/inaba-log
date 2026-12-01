@@ -481,8 +481,7 @@ function calendarCoverageForDate(date) {
     if (key === "classroomCooking" && month === "07" && !answers.length && julyClassroomCookingVerifiedNoEntryDates.includes(date)) status = "verified_no_entry";
     if (key === "books" && datedBooks.length) status = "indexed_unverified";
     if (key === "books" && month === "05" && mayBookDateAudit[date]) status = mayBookDateAudit[date].status;
-    if (key === "books" && month === "06" && ["2011-06-01","2011-06-11"].includes(date)) status = "source_cross_checked";
-    if (key === "books" && month === "06" && date === "2011-06-28") status = "source_cross_checked";
+    if (key === "books" && month === "06" && juneBookDateAudit[date]?.status) status = juneBookDateAudit[date].status;
     if (key === "shopStock" && month === "06" && juneShopStockAudit[date]) status = "indexed_unverified";
     if (key === "shopStock" && month === "06" && ["2011-06-11","2011-06-19"].includes(date)) status = "source_conflict";
     if (key === "shopStock" && month === "06" && ["2011-06-05","2011-06-12","2011-06-28"].includes(date)) status = "source_cross_checked";
