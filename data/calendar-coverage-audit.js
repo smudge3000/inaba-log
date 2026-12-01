@@ -9,7 +9,7 @@ const calendarCoverageSourceLabels = {
   neoseekerMaxGuide: "Neoseeker Persona 4 Golden Max Social Link Guide (indexed excerpt; direct page retrieval blocked)",
   neoseekerJune: "Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)",
   samuraiJuly: "SAMURAI GAMERS July walkthrough",
-  neoseekerJuly: "Neoseeker July walkthrough (indexed excerpts; direct page retrieval blocked)",
+  neoseekerJuly: "Neoseeker July walkthrough",
   tenSquareJulyXbsx: "GameFAQs TenSquare3 July walkthrough (XBSX heading; shared Golden reference only)",
   tenSquareTanakaXbsx: "GameFAQs TenSquare3 Tanaka’s Amazing Commodities guide (XBSX heading; shared Golden reference only)",
   twinfiniteBooks: "Twinfinite Persona 4 Golden all-books guide",
