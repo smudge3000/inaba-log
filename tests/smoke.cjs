@@ -292,6 +292,15 @@ check('June and July overview data integrated',html.includes("monthlyCalendarOve
 check('June 25 detailed weather is cross-checked with the legacy storm labels',a.juneCalendarData['2011-06-25'].verification.weather.includes('cross-checked')&&!a.juneCalendarData['2011-06-25'].verification.weather.includes('discrepancy'));
 check('July 12 evening weather disagreement remains documented',a.julyCalendarData['2011-07-12'].interactions[0][3].includes('differs by source'));
 check('June fusion forecasts indexed',Object.keys(a.juneCalendarData).filter(d=>a.juneCalendarData[d].fusionForecast).length===14);
+const juneBookRows=Array.from({length:30},(_,i)=>a.calendarCoverageForDate('2011-06-'+String(i+1).padStart(2,'0')).categories.find(x=>x.key==='books'));
+const juneBookCounts=juneBookRows.reduce((counts,row)=>(counts[row.status]=(counts[row.status]||0)+1,counts),{});
+check('June book audit covers all dates and the Quest20 book reward',juneBookRows.length===30&&juneBookCounts.verified_no_entry===26&&juneBookCounts.source_cross_checked===3&&juneBookCounts.conditional_entry===1&&!juneBookCounts.not_researched&&a.juneCalendarData['2011-06-03'].interactions.some(x=>x[0].includes('Quest 20')&&x[3].includes("The Punk's Way"))&&a.calendarCoverageForDate('2011-06-03').categories.find(x=>x.key==='books')?.status==='conditional_entry');
+const juneFusionRows=Array.from({length:30},(_,i)=>a.calendarCoverageForDate('2011-06-'+String(i+1).padStart(2,'0')).categories.find(x=>x.key==='fusionForecast'));
+const juneFusionCounts=juneFusionRows.reduce((counts,row)=>(counts[row.status]=(counts[row.status]||0)+1,counts),{});
+check('June fusion forecast audit closes unlisted dates without erasing June27 conflict',juneFusionCounts.verified_no_entry===16&&juneFusionCounts.source_cross_checked===13&&juneFusionCounts.source_conflict===1&&!juneFusionCounts.not_researched);
+const juneClassroomRows=Array.from({length:30},(_,i)=>a.calendarCoverageForDate('2011-06-'+String(i+1).padStart(2,'0')).categories.find(x=>x.key==='classroomCooking'));
+const juneClassroomCounts=juneClassroomRows.reduce((counts,row)=>(counts[row.status]=(counts[row.status]||0)+1,counts),{});
+check('June classroom and cooking audit closes unlisted dates',juneClassroomCounts.verified_no_entry===22&&juneClassroomCounts.source_cross_checked===8&&!juneClassroomCounts.not_researched);
 check('July fusion forecasts indexed',Object.keys(a.julyCalendarData).filter(d=>a.julyCalendarData[d].fusionForecast).length===14);
 check('Deadline and conditional missables indexed',a.juneCalendarData['2011-06-04'].missables?.length===1&&a.julyCalendarData['2011-07-29'].missables?.length===1);
 a.setDate('2011-06-12');check('Fusion forecast renders in daybook',a.monthlyCalendarCard('2011-06-12').includes('Fusion forecast')&&a.monthlyCalendarCard('2011-06-12').includes('Null Ice'));
