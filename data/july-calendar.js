@@ -19,7 +19,7 @@ const julyEventNotes={
 13:"Quest update and classroom answer. July 16 study candidate lists disagree by source; Neoseeker's candidates are not guarantees, so keep the alternatives visible.",
 14:"Cooking opportunity, classroom answer and fusion forecast.",
 15:"Yomenaido Bookstore restock: Man of History (¥1,200) and Home Gardening (¥3,600). A room-entry phone invitation may trigger the conditional July 17 Strength group-study/day-off event; route-specific rank conditions differ between sources. Check the bedroom in the evening.",
-16:"Quest update and classroom answer.",
+16:"Quest update and classroom answer. July 16 study candidate lists disagree by source; Neoseeker's candidates are not guarantees, so keep the alternatives visible.",
 17:"Conditional Strength group-study/day-off event if the July 15 invitation was accepted; choosing the allergy response awards the missable Poly-land book. Tanaka TV Shopping: Purple Suit ×1 + Giant Candy ×2 (¥20,800), or Diamond Shield ×2 + Heavy Soup ×6 (¥8,800). Choose one set only; the same offer continues through July 19, subject to story access.",
 18:"Public holiday and fridge interaction; normal free time is available. The July 17 Tanaka offer remains available as the same one-set purchase; this is a continuation, not a second bundle.",
 19:"First-semester exams begin. No ordinary daytime or nighttime free time. The July 17 Tanaka offer's scheduled Tuesday continuation falls on this story-restricted day; TV access is not guaranteed.",
