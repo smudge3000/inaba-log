@@ -628,7 +628,13 @@ function calendarCoverageForDate(date) {
       } else if (key === "eveningHangouts" && month === "06" && juneEveningHangoutAudit[date]) {
         detail = juneEveningHangoutAudit[date].detail;
         sourceLabels = juneEveningHangoutAudit[date].sources;
-      } else if (["phoneInvitations","invitationTriggers","optionalOutings"].includes(key) && month === "06" && (calendarCoverageHasContent(value) || date === "2011-06-12")) {
+      } else if (key === "classroomCooking" && month === "06" && juneClassroomCookingVerifiedNoEntryDates.includes(date)) {
+        detail = "No classroom-answer, exam-answer or boxed-lunch preparation entry is listed for this date in the reviewed June school/cooking indexes. This is a source-scoped absence for this category; it does not mean no other daily activity occurs.";
+        sourceLabels = ["RPG Site school/exam answers","GameFAQs School Questions and Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
+      } else if (key === "fusionForecast" && month === "06" && juneFusionForecastVerifiedNoEntryDates.includes(date)) {
+        detail = "No daily fusion-forecast entry is listed for this date in the reviewed June forecast schedule. The 13 cross-checked forecast dates and the June 27 Jester-versus-Hunger conflict remain separately recorded. This is a source-scoped no-entry classification.";
+        sourceLabels = ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
+      }  else if (["phoneInvitations","invitationTriggers","optionalOutings"].includes(key) && month === "06" && (calendarCoverageHasContent(value) || date === "2011-06-12")) {
         sourceLabels = ["Zoel/GameFAQs chronological walkthrough","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","Megami Tensei Wiki Golden calendar"];
       } else if (key === "missables" && calendarCoverageHasContent(value) && month === "06") {
         detail = Array.isArray(value) ? value.join(" ") : String(value);
