@@ -106,6 +106,10 @@ juneCalendarData["2011-06-11"].phoneInvitations=[["Priestess Arcana","Phone invi
 juneCalendarData["2011-06-11"].invitationTriggers=[["Priestess Arcana","Phone invitation trigger and condition","The call is indexed on June 11 by the chronological walkthrough, while the Golden calendar matrix marks Phone 1 on June 12. Accept the call to unlock the June 12 outing; exact trigger timing remains disputed."]];
 juneCalendarData["2011-06-12"].invitationTriggers=[["Conditional outing prerequisite","Accepted phone invitation","The June 12 outing is available only if the prior phone invitation was accepted. The datebook keeps the call date separate from the outing date."]];
 juneCalendarData["2011-06-12"].optionalOutings=[["Priestess Arcana","Conditional invitation hangout","Available only if the June 11 phone invitation was accepted; the Golden calendar matrix instead marks Phone 1 on June 12. This is separate from the regular meeting list."]];
+juneCalendarData["2011-06-01"].interactions[0][3]="Optional evening shopping opportunity; availability depends on clearing the current dungeon. Yomenaido bookstore stock includes English Made Easy and Easy Origami.";
+juneCalendarData["2011-06-03"].interactions.push(["Quest 20: Please Feed the Cat","Samegawa Flood Plain → Avid Reader","Conditional","Quest 20 becomes available after Quest 18 is completed. Feed a fish to the cat and return to Avid Reader to receive The Punk's Way. The Switch walkthrough flags rain as a restriction; save Inaba Trout for Quest 32 if you still need it. This reward can be earned from the quest unlock onward, not only on June 11."]);
+juneCalendarData["2011-06-11"].interactions[0][3]="New quests and bookstore restock: Forever Macho, 100 Ghost Stories and Catching Bugs. Quest 20 can also be completed if its prerequisites are met, awarding The Punk's Way; this is not a June 11-only deadline.";
+juneCalendarData["2011-06-28"].interactions[0][3]="Yomenaido bookstore restock: Short on Cash and Expert Fishing. The June 26 Tanaka program's Tuesday continuation is a separate TV Shopping opportunity.";
 
 
 const juneDailyMeetings={
