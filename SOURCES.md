@@ -1225,31 +1225,31 @@ Source: [Zoel — Persona 4 Golden Guide and Walkthrough, GameFAQs](https://game
 | June 3 | Margaret; Fox | Sayoko; Dojima (home) | Quest 20 and cat/quest activity. |
 | June 4 | Margaret; Fox | None listed; evening restricted by story | Final day to rescue Kanji; Midnight Channel. |
 | June 5 | Yosuke (Junes); Chie (Shopping District South); Margaret; Fox; Hisano (riverbank; Devil Rank 4 prerequisite) | Nanako (home) | Chie and Yukiko at Shopping District at night are separate hangouts. |
-| June 6 | Day occupied by story event | Dojima (home) | Sports Club at Shopping District at night is a separate hangout. |
-| June 7 | Sun club; Margaret; Fox | Nanako (home); Shu (tutor job route) | Yosuke at Shopping District at night is a separate hangout. |
+| June 6 | Day occupied by story event | Dojima (home) | Daisuke (Soccer Club) and Kou (Basketball Club) are Strength-route optional evening-hangout alternatives; Kou has a rank gate. |
+| June 7 | Sun club; Margaret; Fox | Nanako (home); Shu (tutor job route) | Yosuke and Ai (Moon) are separate optional evening-hangout candidates; only Ai appears in the Social Activities index. |
 | June 8 | Daytime restricted by story | Dojima (home); Sayoko (hospital job route) | Naoki introduction and bike/quest events are separate story interactions. |
 | June 9 | Yosuke (school 2F); Chie (school roof); Yukiko (school lobby); Kanji (Practice Building 1F); Strength club; Sun club; Ai (school lobby); Naoki (school lobby); Margaret; Fox | Dojima (home); Sayoko; Shu | Bike access, Okina City unlock and job-linked prerequisites are separate conditions. |
-| June 10 | Adachi (Junes / Shopping District South; rank-dependent) | Nanako (home); Shu | Yosuke, Yukiko and Sun club at Shopping District at night are separate hangouts. |
+| June 10 | Adachi (Junes / Shopping District South; rank-dependent) | Nanako (home); Shu | Yosuke, Yukiko and the Sun club routes (Ayane/Music or Yumi/Drama) are separate optional evening-hangout candidates; Yosuke/Yukiko follow-ups require the previous hangout. |
 | June 11 | Yosuke (school 2F); Chie (school roof); Kanji (Practice Building 1F); Strength club; Eri (bus stop); Margaret; Fox | Dojima (home) | Yukiko's phone invitation for June 12 is a separate trigger. |
-| June 12 | Yosuke (Junes); Yukiko (if June 11 call accepted); Kanji (Shopping District North); Hisano (riverbank); Margaret; Fox | Dojima (home) | Conditional Yukiko outing and Potato Salad cooking are separate events. |
-| June 13 | Yosuke (school 2F); Chie (school roof); Yukiko (school lobby); Sun club; Naoki (school lobby); Eri (bus stop); Margaret; Fox | None listed | Kanji and Sports Club at Shopping District at night are separate hangouts. |
+| June 12 | Yosuke (Junes); Yukiko (if June 11 call accepted); Kanji (Shopping District North); Hisano (riverbank); Margaret; Fox | Dojima (home) | Yukiko and Chie optional evening hangouts are separate from the conditional phone-invitation outing and Potato Salad cooking; Chie's per-link entry is absent from the Social Activities index. |
+| June 13 | Yosuke (school 2F); Chie (school roof); Yukiko (school lobby); Sun club; Naoki (school lobby); Eri (bus stop); Margaret; Fox | None listed | Kanji and the Daisuke/Kou Strength-route alternatives are per-link optional evening-hangout candidates; the Social Activities index has no June 13 entry. |
 | June 14 | Sun club; Margaret; Fox | None listed; night restricted | Quest 32 and Nanako story event. |
-| June 15 | Margaret; Fox | Nanako (home); Sayoko (hospital job route) | Operation Babe Hunt 2.0 is a separate Okina City event. |
-| June 16 | None listed; daytime occupied by fixed event | Dojima (home); Sayoko; Shu | Junes shopping event. |
+| June 15 | Margaret; Fox | Nanako (home); Sayoko (hospital job route) | Chie's optional evening hangout is a separate follow-up requiring the previous hangout. Operation Babe Hunt 2.0 is a separate Okina City event. |
+| June 16 | None listed; daytime occupied by fixed event | Dojima (home); Sayoko; Shu | Kanji's per-link optional evening hangout is a follow-up requiring the previous hangout; the Social Activities index has no June 16 entry. |
 | June 17 | None listed; school campout occupies the day | None listed; school campout occupies the night | Outdoor school event; Courage Rank 4 condition for the “Let's eat” choice. |
 | June 18 | None listed; school campout continues | None listed; evening restricted | Campout/bikini event. |
 | June 19 | Yosuke (Junes); Kanji (Shopping District North); Hisano (riverbank); Margaret; Fox | None listed; night restricted | Croco Fur / TV Shopping dates are separate shop-stock categories. |
-| June 20 | Yosuke (school 2F); Chie (school roof); Yukiko (school lobby); Strength club; Sun club; Naoki (school lobby); Eri (bus stop); Margaret; Fox | Dojima (home) | Classroom answer and fridge leftovers are separate interactions. |
+| June 20 | Yosuke (school 2F); Chie (school roof); Yukiko (school lobby); Strength club; Sun club; Naoki (school lobby); Eri (bus stop); Margaret; Fox | Dojima (home) | Kanji's per-link optional evening hangout is separate from the regular meeting list. Classroom answer and fridge leftovers are separate interactions. |
 | June 21 | Sun club; Margaret; Fox | None listed; home-only Midnight Channel evening | Leftovers interaction is tied to the fixed evening sequence. |
 | June 22 | None listed; story event | None listed; story event | Rise story event and Midnight Channel. |
 | June 23 | None listed; story event | None listed; story event | Rise story event and Midnight Channel. |
-| June 24 | None listed; story event | None listed; story event | Star link unlock and Rise-dungeon information sequence. |
+| June 24 | None listed; story event | None listed; story event | Sun-route optional evening hangout (Ayane/Music or Yumi/Drama) is listed in the per-link index only. Star link unlock and Rise-dungeon information sequence remain separate. |
 | June 25 | Margaret; Fox | Nanako (home) | Rise dungeon becomes accessible if prerequisites are met. |
-| June 26 | Yosuke (Junes); Kanji (Shopping District North); Hisano (riverbank); Margaret; Fox | Nanako (home) | Chie, Yukiko and Naoki at Shopping District at night are separate hangouts. |
-| June 27 | Yosuke (school 2F); Chie (school roof); Yukiko (school lobby); Sun club; Naoki (school lobby); Eri (bus stop); Margaret; Fox | Dojima (home) | Classroom answer and fridge interaction are separate. |
-| June 28 | Chie (school roof); Yukiko (school lobby); Strength club; Sun club; Naoki (school lobby); Margaret; Fox | Nanako (home); Shu (tutor job route) | Bookstore restock is a separate category. |
-| June 29 | Yukiko (school lobby); Kanji (Practice Building); Strength club; Ai (school lobby); Naoki (school lobby); Margaret; Fox | Dojima (home); Sayoko (hospital job route) | Hamburger cooking is a separate event. |
-| June 30 | Yosuke (school 2F); Chie (school roof); Yukiko (school lobby); Kanji (Practice Building); Strength club; Sun club; Ai (school lobby); Naoki (school lobby); Margaret; Fox | Dojima (home); Sayoko (hospital job route); Shu (tutor job route) | Classroom answer and Quest 33 are separate. |
+| June 26 | Yosuke (Junes); Kanji (Shopping District North); Hisano (riverbank); Margaret; Fox | Nanako (home) | Chie, Yukiko and Naoki are per-link optional evening-hangout candidates; the Social Activities index has no June 26 entry. |
+| June 27 | Yosuke (school 2F); Chie (school roof); Yukiko (school lobby); Sun club; Naoki (school lobby); Eri (bus stop); Margaret; Fox | Dojima (home) | Kanji and Daisuke/Kou Strength-route optional hangouts are per-link candidates; the Strength follow-up has route/rank/dungeon conditions. Classroom answer and fridge interaction are separate. |
+| June 28 | Chie (school roof); Yukiko (school lobby); Strength club; Sun club; Naoki (school lobby); Margaret; Fox | Nanako (home); Shu (tutor job route) | Yosuke and Ai (Moon) are per-link optional evening-hangout candidates; Ai's entry has a rank gate. Bookstore restock is a separate category. |
+| June 29 | Yukiko (school lobby); Kanji (Practice Building); Strength club; Ai (school lobby); Naoki (school lobby); Margaret; Fox | Dojima (home); Sayoko (hospital job route) | Chie's per-link optional evening hangout is separate from the daytime candidates; the index includes a separate Chariot entry in addition to the follow-up sequence. Hamburger cooking is a separate event. |
+| June 30 | Yosuke (school 2F); Chie (school roof); Yukiko (school lobby); Kanji (Practice Building); Strength club; Sun club; Ai (school lobby); Naoki (school lobby); Margaret; Fox | Dojima (home); Sayoko (hospital job route); Shu (tutor job route) | Kanji's per-link optional evening hangout is separate from regular evening meeting candidates. Classroom answer and Quest 33 are separate. |
 
 ### Reconciliation rules and immediate findings
 
