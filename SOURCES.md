@@ -1335,3 +1335,39 @@ This pass covers only **Other optional outings** and **Missable reminders** in t
 - [Megami Tensei Wiki (Fandom) — Refrigerator](https://megamitensei.fandom.com/wiki/Refrigerator): lists the Golden expired-milk window as May 30–June 1, conflicting with the GameFAQs Activities date of May 30.
 
 These are guide-based classifications and source conflicts, not direct North American Nintendo Switch observations.
+
+
+## May 23–31 daily calendar completeness follow-up (2026-11-30)
+
+This follow-up expands the May audit beyond bookstore acquisitions. It cross-checks classroom answers, boxed lunches, fusion forecasts, TV Shopping, evening hangouts, job shifts and source-specific daytime/nighttime candidate lists. Candidate lists are not guarantees of availability; the player’s Social Link rank, joined club, accepted job, stat requirements, current dungeon state and event choices can change the actual schedule.
+
+### Primary date-by-date references
+
+- [SAMURAI GAMERS — Persona 4 Golden May Walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-may-walkthrough/) (accessed 2026-11-30): May 23–31 daily events, May 24 Sweet & Sour Pork, May 24–28 fusion forecasts, May 26 classroom answer, May 29 holiday event and TV Shopping offers, May 31 Yakiniku Bento and Shiisaa forecast.
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) (accessed 2026-11-30; Japanese guidebook-derived): daily weather/free-time/availability, May 29 special Chariot/Strength invite and Phone 1 marker, May 24/26/29/31 answer/cooking markers and fusion forecasts. The page explicitly warns that guidebook dates and availability can differ and may depend on jobs and dungeon completion. Treat as a cross-check, not a definitive Switch observation.
+- [Megami Tensei Wiki — Tanaka’s Amazing Commodities](https://www.megatenwiki.com/wiki/Tanaka%27s_Amazing_Commodities) (accessed 2026-11-30): Golden-specific May 29 offers: Adios Shoes ×1 + Slimming Food ×2 (¥5,980), or Medical Kit ×1 + Medicine ×4 (¥2,980). Only one set can be purchased.
+- [TenSquare3 — Social Activities Breakdown](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-activities-breakdown) (XBSX guide, accessed 2026-11-30): Chie May 25, Yukiko May 29 and Ai May 31 evening hangouts; May 28 Hierophant Rank 3, May 30 Magician Rank 3 and May 31 Priestess Rank 4 schedule milestones. This is an XBSX guide, not direct North American Switch testing.
+- [Neoseeker — Persona 4 Golden May walkthrough](https://www.neoseeker.com/p4golden/May) (accessed 2026-11-30; indexed excerpts because direct page retrieval returns 403): alternate daytime/nighttime candidate lists for May 23–31, routine May 30 Knowledge gain, and job/availability notes. Preserve these as guide-specific candidates when they differ from the other datebook; do not merge rank-dependent day/night slots into guaranteed simultaneous availability.
+- [Megami Tensei Wiki — Part-Time Jobs](https://megatenwiki.com/wiki/Part-Time_Jobs), [RPG Site — Part-Time Jobs](https://www.rpgsite.net/feature/9822-persona-4-golden-part-time-jobs-every-job-requirements-rewards), and [Quest Compendium — Part-Time Jobs](https://questcompendium.com/guides/persona-4-golden/part-time-jobs/) (accessed 2026-11-30): job opening dates, work schedules, stat gates and job-linked Social Links. Day Care Assistant runs Monday/Friday/Saturday afternoons when the weather is not rainy; May 23, 27, 28 and 30 have weather-eligible afternoons (May 28 clears after a rainy morning). Pub Dishwasher is a potential nightly shift from May 25; Hospital Janitor runs Wednesday–Friday nights; Tutor runs Tuesday/Thursday/Saturday nights. Dishwasher stat gates and pay differ by source; retain the conflict and check the in-game job board.
+- [GameFAQs — Social Activities Breakdown](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-activities-breakdown) and [GameFAQs — Boxed Lunches](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/boxed-lunches) (XBSX guide, accessed 2026-11-30): optional hangout and lunch references; platform caveat applies.
+
+### May answer and forecast classifications
+
+- May 24 Sweet & Sour Pork: potato starch; conditional on Kanji having been rescued and the cooking event being available.
+- May 26 classroom answer: “Attendance logs”; Expression and Yosuke relationship boost.
+- May 31 Yakiniku Bento: use soy sauce; conditional on Kanji having been rescued and the cooking event being available.
+- May 24 Andras fusion: SAMURAI GAMERS says a Wind skill; the Golden Calendar specifies Resist Wind. Preserve the effect wording conflict.
+- May 25 Aeon fusion: Agilao.
+- May 28 King Frost fusion: Growth 1.
+- May 31 Shiisaa fusion: stat increases and bonus EXP.
+- May 23, 26, 27, 29 and 30 have no separate fusion forecast in the two reviewed Golden-specific forecast indexes. May 23, 25, 27–30 have no selectable classroom/cooking answer in the reviewed daily references; May 30 still has a routine Knowledge increase, which is not an answer choice.
+
+### Calendar candidate and timing cautions
+
+- Neoseeker’s date-specific candidate lists are retained as alternate source evidence for May 23–31. Notable omissions from the prior visible datebook included Chie and Sayoko at night on May 25; Adachi by day on May 27; Ayane/Yumi, Yukiko and Yosuke at night on May 27; Marie and Kou/Daisuke by day on May 28; Marie by day and Yukiko/Chie at night on May 29; Adachi by day and Adachi/Kou-Daisuke at night on May 30; and Ai/Yosuke at night on May 31. These are candidates from a walkthrough, not guaranteed appearances.
+- TenSquare3 separately lists Chie’s May 25 evening hangout, Yukiko’s May 29 evening hangout and Ai’s May 31 evening hangout. Keep these separate from ordinary daytime Social Link availability and from other guide-specific night candidate lists.
+- Adachi’s daytime/nighttime slot is rank-dependent. Do not present both Neoseeker candidate slots as guaranteed simultaneously.
+- The May 28–31 datebook now calls out potential night-job shifts only as conditional: job acceptance, stat gate, weekday schedule, permission to leave home and actual work are separate states. No job acceptance or completed shift is inferred.
+- Social Link rank milestones are calendar candidates, not promises: Hierophant Rank 3 (May 28), Magician Rank 3 (May 30) and Priestess Rank 4 (May 31) depend on the player’s existing progress and matching Arcana.
+
+All additions remain research references, not direct in-game confirmation on the North American Nintendo Switch release. Preserve the seven-day future-detail boundary and do not ask the player to inspect inaccessible future dates.

@@ -141,6 +141,35 @@ const mayBookDateAudit = {
   }
 };
 
+const mayClassroomCookingAudit = {
+  "2011-05-23": { status: "verified_no_entry", detail: "No selectable classroom answer or boxed-lunch preparation is listed for May 23 in the reviewed May daily walkthrough and Golden Calendar. Quest 18 and the fridge ham are separate interactions.", sources: ["SAMURAI GAMERS May walkthrough","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived)"] },
+  "2011-05-24": { status: "source_cross_checked", detail: "Sweet & Sour Pork boxed lunch is conditional on Kanji having been rescued and the cooking event being available. Correct preparation: potato starch. Chie and Nagase like this lunch.", sources: ["SAMURAI GAMERS May walkthrough","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived)","TenSquare3 Boxed Lunches guide (XBSX)"] },
+  "2011-05-25": { status: "verified_no_entry", detail: "No selectable classroom answer or boxed-lunch preparation is listed for May 25 in the reviewed May daily walkthrough and Golden Calendar. The new night-job postings are a separate category.", sources: ["SAMURAI GAMERS May walkthrough","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived)"] },
+  "2011-05-26": { status: "source_cross_checked", detail: "Morning classroom answer: Attendance logs. It raises Expression and gives a relationship boost with Yosuke. This is a selectable answer, not merely a routine Knowledge lesson.", sources: ["SAMURAI GAMERS May walkthrough","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived)"] },
+  "2011-05-27": { status: "verified_no_entry", detail: "No selectable classroom answer or boxed-lunch preparation is listed for May 27 in the reviewed May daily walkthrough and Golden Calendar.", sources: ["SAMURAI GAMERS May walkthrough","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived)"] },
+  "2011-05-28": { status: "verified_no_entry", detail: "No selectable classroom answer or boxed-lunch preparation is listed for May 28 in the reviewed May daily walkthrough and Golden Calendar. The King Frost fusion forecast is a separate category.", sources: ["SAMURAI GAMERS May walkthrough","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived)"] },
+  "2011-05-29": { status: "verified_no_entry", detail: "No selectable classroom answer or boxed-lunch preparation is listed for May 29 in the reviewed May daily walkthrough and Golden Calendar. The Strength outing and TV Shopping are separate categories.", sources: ["SAMURAI GAMERS May walkthrough","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived)"] },
+  "2011-05-30": { status: "verified_no_entry", detail: "Neoseeker lists a routine Knowledge increase from listening in class, but no selectable classroom answer or boxed-lunch preparation. Keep the stat increase visible in the datebook without misclassifying it as an answer.", sources: ["Neoseeker May walkthrough (indexed excerpt; direct page retrieval blocked)","SAMURAI GAMERS May walkthrough","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived)"] },
+  "2011-05-31": { status: "source_cross_checked", detail: "Yakiniku Bento preparation is conditional on Kanji having been rescued and the cooking event being available. Correct preparation: use soy sauce. Chie and Nagase like this lunch.", sources: ["SAMURAI GAMERS May walkthrough","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived)","TenSquare3 Boxed Lunches guide (XBSX)"] }
+};
+const mayFusionForecastAudit = {
+  "2011-05-23": { status: "verified_no_entry", detail: "No May 23 fusion forecast is listed in the reviewed May forecast indexes. Quest 18 is a separate event.", sources: ["SAMURAI GAMERS May walkthrough","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived)"] },
+  "2011-05-24": { status: "source_conflict", detail: "Andras must be used as a fusion material. SAMURAI GAMERS describes the effect as learning a Wind skill, while the Golden Calendar specifies Resist Wind. Preserve the difference in effect wording; verify the in-game forecast before relying on the exact skill.", sources: ["SAMURAI GAMERS May walkthrough","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived)"] },
+  "2011-05-25": { status: "source_cross_checked", detail: "Fuse a Persona of the Aeon Arcana to receive Agilao as the forecast skill effect.", sources: ["SAMURAI GAMERS May walkthrough","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived)"] },
+  "2011-05-26": { status: "verified_no_entry", detail: "No May 26 fusion forecast is listed in the reviewed May forecast indexes. The Attendance logs classroom answer is a separate category.", sources: ["SAMURAI GAMERS May walkthrough","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived)"] },
+  "2011-05-27": { status: "verified_no_entry", detail: "No May 27 fusion forecast is listed in the reviewed May forecast indexes.", sources: ["SAMURAI GAMERS May walkthrough","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived)"] },
+  "2011-05-28": { status: "source_cross_checked", detail: "Fuse King Frost to receive Growth 1. Both reviewed Golden-specific forecast indexes agree.", sources: ["SAMURAI GAMERS May walkthrough","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived)"] },
+  "2011-05-29": { status: "verified_no_entry", detail: "No May 29 fusion forecast is listed in the reviewed May forecast indexes. The day-off outing and TV Shopping are separate categories.", sources: ["SAMURAI GAMERS May walkthrough","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived)"] },
+  "2011-05-30": { status: "verified_no_entry", detail: "No May 30 fusion forecast is listed in the reviewed May forecast indexes.", sources: ["SAMURAI GAMERS May walkthrough","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived)"] },
+  "2011-05-31": { status: "source_cross_checked", detail: "Use Shiisaa as a fusion material for random stat increases and bonus EXP. Both reviewed Golden-specific forecast indexes list this effect.", sources: ["SAMURAI GAMERS May walkthrough","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived)"] }
+};
+const mayShopStockAudit = {
+  "2011-05-29": { status: "source_cross_checked", detail: "Tanaka’s Amazing Commodities airs. Choose one set only: Adios Shoes ×1 + Slimming Food ×2 for ¥5,980, or Medical Kit ×1 + Medicine ×4 for ¥2,980. SAMURAI GAMERS and the Golden-specific Tanaka item list agree on the two offers.", sources: ["SAMURAI GAMERS May walkthrough","Megami Tensei Wiki Tanaka’s Amazing Commodities page"] }
+};
+const mayEveningHangoutAudit = {
+  "2011-05-25": { detail: "TenSquare3’s Social Activities Breakdown lists Chie as an optional May 25 evening hangout. Keep this separate from regular daytime Chariot availability and from Neoseeker’s nighttime Chie candidate.", sources: ["TenSquare3 Social Activities Breakdown (XBSX guide)"] }
+};
+
 const juneBookDateAudit = {
   "2011-06-01": {
     detail: "English Made Easy (¥3,200) and Easy Origami (¥3,000) are both listed as June 1 bookstore stock by GameFAQs Activities and TenSquare3 Books. The older GameFAQs Activities table also lists Forever Macho on June 1, but the Golden-specific Megami Tensei Wiki item page distinguishes original Persona 4 (June 1) from Persona 4 Golden (June 11); do not add Forever Macho to June 1 Golden stock.",
@@ -385,6 +414,9 @@ function calendarCoverageForDate(date) {
     if (key === "dayOffInvites" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "studyActivities" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "studyActivities" && month === "05" && mayStudyActivitiesAudit[date]) status = mayStudyActivitiesAudit[date].status;
+    if (key === "classroomCooking" && month === "05" && mayClassroomCookingAudit[date]) status = mayClassroomCookingAudit[date].status;
+    if (key === "fusionForecast" && month === "05" && mayFusionForecastAudit[date]) status = mayFusionForecastAudit[date].status;
+    if (key === "shopStock" && month === "05" && mayShopStockAudit[date]) status = mayShopStockAudit[date].status;
     if (key === "phoneInvitations" && month === "05" && mayPhoneInvitationAudit[date]) status = mayPhoneInvitationAudit[date].status;
     if (key === "invitationTriggers" && month === "05" && mayInvitationTriggerAudit[date]) status = mayInvitationTriggerAudit[date].status;
     if (key === "dayOffInvites" && month === "05" && mayDayOffInviteAudit[date]) status = mayDayOffInviteAudit[date].status;
@@ -394,7 +426,7 @@ function calendarCoverageForDate(date) {
     if (key === "phoneInvitations" && month === "07" && julyPhoneInvitationsAudit[date]) status = julyPhoneInvitationsAudit[date].status;
     if (key === "invitationTriggers" && month === "07" && julyInvitationTriggersAudit[date]) status = julyInvitationTriggersAudit[date].status;
     if (key === "dayOffInvites" && month === "07" && julyDayOffInvitesAudit[date]) status = julyDayOffInvitesAudit[date].status;
-    if (key === "classroomCooking" && answers.length) status = "indexed_unverified";
+    if (key === "classroomCooking" && answers.length && !(month === "05" && mayClassroomCookingAudit[date])) status = "indexed_unverified";
     if (key === "classroomCooking" && month === "06" && ["2011-06-08","2011-06-12","2011-06-13","2011-06-15","2011-06-20","2011-06-27","2011-06-29","2011-06-30"].includes(date)) status = "source_cross_checked";
     if (key === "classroomCooking" && month === "07" && answers.length && julyClassroomCookingAudit[date]?.status === "source_cross_checked") status = "source_cross_checked";
     if (key === "classroomCooking" && month === "07" && !answers.length && julyClassroomCookingVerifiedNoEntryDates.includes(date)) status = "verified_no_entry";
@@ -452,6 +484,9 @@ function calendarCoverageForDate(date) {
     } else if (key === "dayOffInvites" && month === "07" && julyDayOffInvitesAudit[date]) {
       detail = julyDayOffInvitesAudit[date].detail;
       sourceLabels = julyDayOffInvitesAudit[date].sources.map(calendarCoverageSourceDisplay);
+    } else if (key === "eveningHangouts" && month === "05" && mayEveningHangoutAudit[date]) {
+      detail = mayEveningHangoutAudit[date].detail;
+      sourceLabels = mayEveningHangoutAudit[date].sources;
     } else if (key === "eveningHangouts" && month === "07" && julyEveningHangoutsAudit[date]) {
       detail = julyEveningHangoutsAudit[date].detail;
       sourceLabels = julyEveningHangoutsAudit[date].sources.map(calendarCoverageSourceDisplay);
@@ -470,6 +505,10 @@ function calendarCoverageForDate(date) {
     } else if (key === "studyActivities" && month === "07" && julyStudyActivitiesAudit[date]) {
       detail = julyStudyActivitiesAudit[date].detail;
       sourceLabels = julyStudyActivitiesAudit[date].sources.map(calendarCoverageSourceDisplay);
+    } else if (key === "classroomCooking" && month === "05" && mayClassroomCookingAudit[date]) {
+      value = mayClassroomCookingAudit[date].detail;
+      detail = mayClassroomCookingAudit[date].detail;
+      sourceLabels = mayClassroomCookingAudit[date].sources;
     } else if (key === "classroomCooking") {
       value = answers;
       detail = answers.length ? "A date-specific classroom or cooking answer is indexed; verify wording, time period and source agreement." : "";
@@ -505,20 +544,27 @@ function calendarCoverageForDate(date) {
       detail = value ? (record?.availabilityNotes || dateNote.note || "A monthly/datebook source reference is attached; daily candidate lists remain route-specific.") : "";
       sourceLabels = sources.map(calendarCoverageSourceDisplay);
     } else if (key === "shopStock") {
-      value = month === "06" ? juneShopStockAudit[date] : null;
-      detail = juneShopStockAudit[date] || "";
-      sourceLabels = juneShopStockSources[date] || [];
+      value = month === "05" ? mayShopStockAudit[date] || null : month === "06" ? juneShopStockAudit[date] : null;
+      detail = month === "05" ? mayShopStockAudit[date]?.detail || "" : juneShopStockAudit[date] || "";
+      sourceLabels = month === "05" ? mayShopStockAudit[date]?.sources || [] : juneShopStockSources[date] || [];
     } else if (key === "jobShifts") {
       const shiftRecord = month === "05" ? calendarCoverageMayJobShiftRecord(date, record) : month === "06" ? calendarCoverageJuneJobShiftRecord(date, record) : null;
       value = shiftRecord ? shiftRecord.value : null;
       detail = shiftRecord ? shiftRecord.detail : "Exact shift dates, accepted-job prerequisites and completion state are not yet indexed for this month. Do not infer a shift from a job posting or a Social Link candidate.";
       sourceLabels = shiftRecord ? shiftRecord.sources : [];
+    } else if (key === "fusionForecast" && month === "05" && mayFusionForecastAudit[date]) {
+      value = mayFusionForecastAudit[date].detail;
+      detail = mayFusionForecastAudit[date].detail;
+      sourceLabels = mayFusionForecastAudit[date].sources;
     } else if (key === "fusionForecast" && date === "2011-06-27") {
       detail = "Source conflict: the Golden calendar lists a Jester-Arcana fusion condition, while SAMURAI GAMERS lists a Hunger-Arcana fusion condition. The current datebook retains the Golden-calendar wording as a candidate; verify the in-game forecast before relying on it.";
       sourceLabels = ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
     } else {
       detail = calendarCoverageHasContent(value) ? "" : "Not researched or not indexed for this date. Empty arrays are not verified absences.";
-      if (key === "studyActivities" && month === "06" && !calendarCoverageHasContent(value)) {
+      if (key === "eveningHangouts" && month === "05" && mayEveningHangoutAudit[date]) {
+        detail = mayEveningHangoutAudit[date].detail;
+        sourceLabels = mayEveningHangoutAudit[date].sources;
+      } else if (key === "studyActivities" && month === "06" && !calendarCoverageHasContent(value)) {
         detail = "No separate Study marker appears in the June availability matrix, and no dated study/group-study opportunity is listed in the June walkthrough summaries reviewed. This is a source-scoped absence; ordinary at-home studying and other activities are separate.";
         sourceLabels = ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
       } else if (key === "dayOffInvites" && month === "06" && !calendarCoverageHasContent(value)) {
