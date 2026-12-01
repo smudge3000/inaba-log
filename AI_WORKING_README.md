@@ -18,7 +18,7 @@
 - User reports the in-game date is **May 28, 2011**.
 - Keep the seven-day-ahead spoiler boundary. Show current-day names/details and actionable information through June 4.
 - May 29 Witch Detective/book event is already known to the user; do not repeat completed May book research.
-- May 29: the Strength outing / Witch Detective event remains save-dependent; the user already knows the book event.
+- May 29: Strength outing / Witch Detective remains save-dependent; the user already knows the book event.
 - **June 4 is the current-dungeon rescue deadline** and now appears in the datebook. It is conditional on the save: if Kanji has already been rescued, the deadline no longer applies.
 - June 3 Quest 20 can award **The Punk's Way** after Quest 18; it is not a June 11-only book event. Preserve the Switch guide's rain caveat as a source disagreement and do not use Inaba Trout if it is being saved for Quest 32.
 
