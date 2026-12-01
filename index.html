@@ -759,7 +759,7 @@ function spoilerIdentityCatalog(){
  const catalog=new Map(),arcanaNames=new Set(linkDirectory.map(x=>String(x[0]).toLowerCase())),add=(name,type='identity',label='Unconfirmed identity',arcana=null)=>{
   const n=String(name||'').trim();if(n.length<2||/^(sports club|cultural club|story link|sun club|strength club|sun club members)$/i.test(n))return;
   const key=n.toLowerCase(),arcanaGroup=n.replace(/\s+Arcana$/i,'').split(/,\s*|\s+and\s+|\s*\/\s*/i).map(x=>x.trim().toLowerCase()).filter(Boolean);if(arcanaNames.has(key)||(key.endsWith(' arcana')&&arcanaNames.has(key.slice(0,-7)))||(arcanaGroup.length>1&&arcanaGroup.every(x=>arcanaNames.has(x)))||/(?:invitation|outing|group study|study opportunity|special day off|phone invitation|optional movie)/i.test(n))return;
-  if(!catalog.has(key))catalog.set(key,{name:n,type,label,arcana});
+  if(!catalog.has(key)||(type==='social'&&catalog.get(key).type!=='social'))catalog.set(key,{name:n,type,label,arcana});
  };
  linkDirectory.forEach(([arc,name])=>add(name,'social','Unconfirmed Social Link',arc));
  [mayCalendarData,juneCalendarData,julyCalendarData,augustCalendarData,septemberCalendarData,octoberCalendarData,novemberCalendarData].forEach(month=>Object.values(month||{}).forEach(day=>{
@@ -775,7 +775,8 @@ function spoilerIdentityCatalog(){
  (shadows||[]).forEach(x=>add(x[1],'encounter','Unconfirmed encounter'));
  (thirdShadows||[]).forEach(x=>add(x[0],'encounter','Unconfirmed encounter'));
  (bathhouseFloors||[]).forEach(x=>{String(x[1]||'').split(', ').forEach(n=>add(n,'encounter','Unconfirmed encounter'));String(x[2]||'').split(', ').forEach(n=>add(n,'encounter','Unconfirmed encounter'));});
- ['Kou','Daisuke','Ayane','Yumi','Contrarian King','Nice Guy','Tough Guy','Momentary Child','Amorous Snake','Yukiko’s Castle',"Yukiko's Castle",'Steamy Bathhouse','Marukyu Striptease','Void Quest','Secret Laboratory','Heaven','Magatsu Inaba','Hollow Forest','Yomotsu Hirasaka'].forEach(n=>add(n,'story','Unconfirmed story entry'));
+ [['Kou','Strength'],['Daisuke','Strength'],['Ayane','Sun'],['Yumi','Sun']].forEach(([name,arc])=>add(name,'social','Unconfirmed Social Link',arc));
+ ['Contrarian King','Nice Guy','Tough Guy','Momentary Child','Amorous Snake','Yukiko’s Castle',"Yukiko's Castle",'Steamy Bathhouse','Marukyu Striptease','Void Quest','Secret Laboratory','Heaven','Magatsu Inaba','Hollow Forest','Yomotsu Hirasaka'].forEach(n=>add(n,'story','Unconfirmed story entry'));
  spoilerIdentityCatalogCache=[...catalog.values()].sort((a,b)=>b.name.length-a.name.length);
  return spoilerIdentityCatalogCache;
 }

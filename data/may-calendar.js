@@ -18,11 +18,11 @@ const mayCalendarVerification = {
   sources: ["goldenCalendar","samuraiMay","zoelWalkthrough","socialActivities","keyDates"],
   guidePolicy: "Neoseeker is the default route-oriented day-by-day guide; Zoel is a second opinion for chronological details and alternate availability. Neither is universally authoritative. Keep their candidate lists distinct; in-game observation takes precedence.",
   dateNotes: {
-    "2011-05-23": { labels: ["Both guides list it", "Check in-game"], note: "The main daytime and nighttime candidates broadly align; individual availability still depends on the save." },
+    "2011-05-23": { labels: ["Both guides list it", "Check in-game"], note: "Candidate names broadly align, but Yosuke’s May 23 location conflicts: Zoel lists Junes while general weekday location references say Classroom Building 2F. Keep both claims visible; individual availability still depends on the save." },
     "2011-05-24": { labels: ["Guide disagreement", "Check in-game"], note: "The Golden calendar lists an additional nighttime Sun-Arcana opportunity that Zoel omits. Retain it as an alternate-source candidate, not a guaranteed appearance." },
     "2011-05-25": { labels: ["Guide disagreement", "Conditional", "Check in-game"], note: "Neoseeker lists three new night jobs (Pub Dishwasher, Hospital Janitor and Tutor), while Zoel lists Hospital Janitor and Tutor only. The current job note had omitted Pub Dishwasher and incorrectly grouped the already-existing Origami Crane Folder with new night jobs. Pub Dishwasher is at Shiroku Pub; its Understanding gate differs across references (Rank 2 in Megami Tensei Wiki, Reliable/Rank 3 in Neoseeker, and no gate stated by RPG Site). Hospital Janitor requires Diligence Rank 3 and Tutor requires Understanding Rank 5 in the cross-checked job table. Treat job applications, actual shifts, and job-linked Social Link progress as separate steps; check the in-game job prompt." },
     "2011-05-26": { labels: ["Conditional", "Check in-game"], note: "The classroom answer is fixed; night access and job-linked availability depend on the accepted job, completed shifts, and evening permission." },
-    "2011-05-27": { labels: ["Guide disagreement", "Check in-game"], note: "Daytime and nighttime candidate lists differ. The fixed-date link's rank can also change its available time window." },
+    "2011-05-27": { labels: ["Guide disagreement", "Check in-game"], note: "Daytime and nighttime candidate lists differ. Do not list Shu on Friday May 27: both date-specific walkthrough lists omit him and the Tutor job/Tower link runs Tuesday, Thursday and Saturday nights. The fixed-date link's rank can also change its available time window." },
     "2011-05-28": { labels: ["Guide disagreement", "Check in-game"], note: "Some sources list an additional daytime Aeon-Arcana opportunity. Treat it as an alternate candidate, not a universal schedule." },
     "2011-05-29": { labels: ["Conditional", "Guide disagreement", "Check in-game"], note: "The Strength-Arcana day-off invitation depends on the prior phone call and route/rank conditions. Guides word the dialogue choice differently; follow the actual in-game prompt. Some sources also list an additional daytime Aeon-Arcana opportunity." },
     "2011-05-30": { labels: ["Guide disagreement", "Check in-game"], note: "The Jester-Arcana opportunity differs across guides and is rank-dependent. Do not assume a specific time slot." },
@@ -35,10 +35,10 @@ const mayCalendarData = {
     weekday:"Monday", weather:["Rain","Cloudy","Cloudy"], freeTime:{day:"Available",night:"Available"}, fox:"Normal",
     verification: mayCalendarVerification,
     dayLinks:[
-      ["Yosuke","Junes","Usual Sunday/Monday availability; check rank and current story state."],
+      ["Yosuke","Junes (Zoel Vita) / Classroom Building 2F (weekday location references)","May 23 location conflict: Zoel’s Vita daybook lists Junes, while general P4G weekday location guides place Yosuke in Classroom Building 2F. Keep both source claims visible and check in-game; neither is direct North American Switch observation."],
       ["Chie","School roof","Schedule candidate; school availability can vary."],
       ["Yukiko","School lobby","Schedule candidate; clear the current dungeon if required."],
-      ["Sun club","Drama or Music club","Requires club membership; school-day availability."],
+      ["Ayane/Yumi","Practice Building 1F (hXcHector) / 2F (Steam schedule)","Sun route: Ayane is the Music Club route; Yumi is the Drama Club route. Only the character matching the joined club is available. Preserve the Practice Building floor disagreement rather than choosing one."],
       ["Eri","Bus stop","Day-care route; requires the job and suitable schedule."],
       ["Margaret","Velvet Room","Requires Empress link already unlocked."],
       ["Fox","Tatsuhime Shrine","Can accept/report requests; rain is favourable for Fox availability."]
@@ -56,8 +56,8 @@ const mayCalendarData = {
     verification: mayCalendarVerification,
     dayLinks:[
       ["Chie","School roof","Schedule candidate."],["Yukiko","School lobby","Schedule candidate."],
-      ["Strength club","Sports club","Requires club membership; Daisuke/Kou route."],
-      ["Sun club","Drama or Music club","Requires club membership."],["Margaret","Velvet Room","Requires Empress link unlocked."],
+      ["Kou/Daisuke","Sports Field (Emergency Exit; Tuesday/Thursday/Saturday when dry)","Strength route: Kou is the Basketball Club character; Daisuke is the Soccer Club character. Only the joined-club character is available. The general location guide also lists Classroom Building 2F for other school-day meetings."],
+      ["Ayane/Yumi","Practice Building 1F (hXcHector) / 2F (Steam schedule)","Sun route: Ayane is the Music Club route; Yumi is the Drama Club route. Only the character matching the joined club is available. Preserve the Practice Building floor disagreement rather than choosing one."],["Margaret","Velvet Room","Requires Empress link unlocked."],
       ["Fox","Tatsuhime Shrine","Fox requests may be handled, but the Fox mood is Bad today."]
     ],
     nightLinks:[["Dojima","Dojima residence","Hierophant link; check current rank and family availability."],["Sun club members","Shopping district","The Golden calendar matrix lists a night opportunity, while Zoel’s date walkthrough omits it; retain as a review candidate, not a confirmed appearance."]],
@@ -71,14 +71,14 @@ const mayCalendarData = {
     weekday:"Wednesday", weather:["Clear","Clear","Clear"], freeTime:{day:"Available",night:"Available"}, fox:"Normal",
     verification: mayCalendarVerification,
     dayLinks:[
-      ["Yukiko","School lobby","Schedule candidate."],["Strength club","Sports club","Requires club membership."],
+      ["Yukiko","School lobby","Schedule candidate."],["Kou/Daisuke","Classroom Building 2F","Strength route: Kou is the Basketball Club character; Daisuke is the Soccer Club character. Only the joined-club character is available. The field location is listed for Tuesday/Thursday/Saturday when dry."],
       ["Ai","School lobby","Moon link; requires the school-lobby introduction / prerequisites."],
-      ["Sun club","Drama or Music club","Requires club membership."],["Margaret","Velvet Room","Requires Empress link unlocked."],
+      ["Ayane/Yumi","Practice Building 1F (hXcHector) / 2F (Steam schedule)","Sun route: Ayane is the Music Club route; Yumi is the Drama Club route. Only the character matching the joined club is available. Preserve the Practice Building floor disagreement rather than choosing one."],["Margaret","Velvet Room","Requires Empress link unlocked."],
       ["Fox","Tatsuhime Shrine","Fox request activity."]
     ],
-    nightLinks:[["Nanako","Dojima residence","Justice link."],["Adachi","South Shopping District","Jester is listed as a nighttime opportunity on this date; exact timing remains rank-dependent."],["Sayoko","Hospital","Devil route begins through the Hospital Janitor job; accept the job first."]],
+    nightLinks:[["Nanako","Dojima residence","Justice link."],["Adachi","South Shopping District","Jester is listed as a nighttime opportunity on this date; exact timing remains rank-dependent."],],
     interactions:[
-      ["New night jobs posted","After school · Shopping District bulletin board / Shiroku Pub at night","Available","Three new night jobs are listed: Pub Dishwasher at Shiroku Pub (Understanding requirement disputed: Rank 2 in Megami Tensei Wiki, Reliable/Rank 3 in Neoseeker, and no gate stated by RPG Site), Hospital Janitor via the bus stop (Diligence Rank 3 / Strong; Devil link), and Tutor via the bus stop (Understanding Rank 5 / Saintly; Tower link). Zoel's Vita walkthrough lists the Hospital Janitor and Tutor but omits Pub Dishwasher. Origami Crane Folder is a pre-existing work-table job, not one of the new night jobs. Applying/accepting a job is separate from completing shifts and meeting Social Link prerequisites."],
+      ["New night jobs posted","After school · Shopping District bulletin board / Shiroku Pub at night","Available","Three new night jobs are listed: Pub Dishwasher at Shiroku Pub (Understanding requirement disputed: Rank 2 in Megami Tensei Wiki, Reliable/Rank 3 in Neoseeker, and no gate stated by RPG Site), Hospital Janitor via the bus stop (Diligence Rank 3 / Strong; Devil link), and Tutor via the bus stop (Understanding Rank 5 / Saintly; Tower link). Zoel's Vita walkthrough lists the Hospital Janitor and Tutor but omits Pub Dishwasher. Origami Crane Folder is a pre-existing work-table job, not one of the new night jobs. Applying/accepting a job is separate from completing shifts and meeting Social Link prerequisites. Steam’s P4G Social Links guide and Zoel’s Vita Social Link section say the Hospital Janitor job must be worked twice before Sayoko’s Devil link begins. Neoseeker’s dedicated Sayoko page instead says the link starts on the first day. Preserve this source disagreement; do not mark the first shift as confirmed link activation without in-game confirmation."],
       ["Ai day-off invitation","After school / phone","Conditional","A day-off invitation from Ai is listed for this date; it depends on the relevant introduction and whether the invitation is received."],
       ["Fusion forecast · Aeon","Velvet Room","Conditional","Fuse an Aeon Persona for the Agilao forecast effect."]
     ],
@@ -90,7 +90,7 @@ const mayCalendarData = {
     dayLinks:[
       ["Yosuke","School 2F","Schedule candidate; school location."],["Chie","School roof","Schedule candidate."],
       ["Yukiko","School lobby","Schedule candidate."],["Ai","School lobby","Moon link; depends on introduction and rank."],
-      ["Strength club","Sports club","Requires club membership."],["Sun club","Drama or Music club","Requires club membership."],
+      ["Kou/Daisuke","Sports Field (Emergency Exit; Tuesday/Thursday/Saturday when dry)","Strength route: Kou is the Basketball Club character; Daisuke is the Soccer Club character. Only the joined-club character is available. The general location guide also lists Classroom Building 2F for other school-day meetings."],["Ayane/Yumi","Practice Building 1F (hXcHector) / 2F (Steam schedule)","Sun route: Ayane is the Music Club route; Yumi is the Drama Club route. Only the character matching the joined club is available. Preserve the Practice Building floor disagreement rather than choosing one."],
       ["Margaret","Velvet Room","Requires Empress link unlocked."],["Fox","Tatsuhime Shrine","Fox request activity; Good mood reduces SP recovery cost."]
     ],
     nightLinks:[["Dojima","Dojima residence","Hierophant link."],["Sayoko","Hospital","Devil link is listed after the second hospital shift; job prerequisite applies."],["Shu","Tutor route","Tower link through the Tutor job; accept/work the job first."]],
@@ -107,7 +107,7 @@ const mayCalendarData = {
       ["Ai","School lobby","Moon link; school schedule."],["Eri","Bus stop","Temperance link; day-care job required."],
       ["Margaret","Velvet Room","Requires Empress link unlocked."],["Fox","Tatsuhime Shrine","Fox request activity."],
     ],
-    nightLinks:[["Nanako","Dojima residence","Justice link."],["Sayoko","Hospital","Requires Hospital Janitor job and sufficient shifts."],["Adachi","South Shopping District","Jester is a rank-dependent night opportunity in the Golden calendar matrix; confirm your current rank’s window in-game."],["Shu","Tutor route","Requires Tutor job; schedule table lists a night opportunity."]],
+    nightLinks:[["Nanako","Dojima residence","Justice link."],["Sayoko","Hospital","Requires Hospital Janitor job and sufficient shifts."],["Adachi","South Shopping District","Jester is a rank-dependent night opportunity in the Golden calendar matrix; confirm your current rank’s window in-game."],],
     eveningHangouts:[["Ayane","Shopping District","Optional evening hangout; listed separately from regular Social Link availability."]],
     interactions:[
     ],
@@ -172,7 +172,7 @@ const mayCalendarData = {
     verification: mayCalendarVerification,
     dayLinks:[
       ["Chie","School roof","Schedule candidate."],["Yukiko","School lobby","Schedule candidate."],
-      ["Strength club","Sports club","Requires club membership."],["Sun club","Drama or Music club","Requires club membership."],
+      ["Kou/Daisuke","Sports Field (Emergency Exit; Tuesday/Thursday/Saturday when dry)","Strength route: Kou is the Basketball Club character; Daisuke is the Soccer Club character. Only the joined-club character is available. The general location guide also lists Classroom Building 2F for other school-day meetings."],["Ayane/Yumi","Practice Building 1F (hXcHector) / 2F (Steam schedule)","Sun route: Ayane is the Music Club route; Yumi is the Drama Club route. Only the character matching the joined club is available. Preserve the Practice Building floor disagreement rather than choosing one."],
       ["Margaret","Velvet Room","Requires Empress link unlocked."],["Fox","Tatsuhime Shrine","Fox request activity."]
     ],
     nightLinks:[["Dojima","Dojima residence","Hierophant link."],["Shu","Tutor route","Requires Tutor job."]],
