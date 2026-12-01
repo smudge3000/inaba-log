@@ -9,7 +9,7 @@
 - Main app version: v0.8.18; **v0.8.18 is confirmed live**.
 - Post-merge main smoke #1309 [run 46688662639](https://github.com/smudge3000/p0gger0n1/actions/runs/46688662639) passed **736/736**. GitHub Pages deployment #125 [run 46688659099](https://github.com/smudge3000/p0gger0n1/actions/runs/46688659099) succeeded for the same main commit.
 - Live service-worker cache: `inaba-web-v0818-june-daily-calendar-completeness-1`.
-- PR #77 completed June classification; PR #78 was squash-merged as `6090931af73ff00160d238bddaa912c2e8e99173` to refresh the four documentation files and current handoff.
+- PR #77 was squash-merged as `de2af9b207b077989042b00a8275ac7513dc3816`; PR #78 was squash-merged as `6090931af73ff00160d238bddaa912c2e8e99173` to refresh the four documentation files and current handoff.
 - **PR #79 candidate:** branch `audit/july-books-shopstock-2026-12-01`; app v0.8.19 candidate, cache `inaba-web-v0819-july-books-shopstock-1`. It adds July books/shop-stock coverage, daily details, source/platform notes and regression tests. It is not live until exact-head checks pass, it merges, and GitHub Pages deploys.
 - No manual browser visual QA has been performed or claimed.
 
