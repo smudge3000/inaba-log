@@ -147,7 +147,7 @@ function julyNamedMeetingRows(arcanas,date,slot){
       if(["Justice","Hierophant"].includes(arcana))location="Dojima Residence · living room";
       else if(arcana==="Jester")location="Moel Gas Station (rank-dependent nighttime Adachi event)";
       else if(["Devil","Tower","Temperance"].includes(arcana))location="South Shopping District · Bus Stop / relevant job site";
-      else if(julyNightHangoutArcanas.has(arcana))location="Central Shopping District · optional evening hangout (not automatically a Social Link rank-up)";
+      else if(julyNightHangoutArcanas.has(arcana)){location="Central Shopping District · optional evening hangout (not automatically a Social Link rank-up)";note+=" This is an optional evening hangout, not automatically a Social Link rank-up.";}
       else location="Nighttime candidate · exact meeting location not independently confirmed";
     }else if(arcana==="Jester")location="Junes Department Store entrance (date- and rank-dependent)";
     if(arcana==="Justice"||arcana==="Hierophant")note+=" Dojima and Nanako compete for the same family evening; actual availability depends on story/dungeon state.";
