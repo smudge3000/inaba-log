@@ -1,4 +1,4 @@
-# CURRENT HANDOFF — v0.8.17 candidate PR #75; May classification complete; June then July next (2026-11-30)
+# CURRENT HANDOFF — v0.8.17 merged; Pages verification pending; May classification complete; June then July next (2026-11-30)
 
 ## Repository and published checkpoint
 
@@ -30,7 +30,7 @@
 ## May 23–31 completeness audit — every category now classified
 
 - Exact scope: 9 dates × 13 categories = **117 rows**.
-- Current candidate-branch status: **72 verified no entry**, **26 source conflicts**, **8 source cross-checked**, **5 save-dependent**, **2 indexed/unverified**, **4 conditional**, **0 not researched**.
+- Current main-branch status (deployment not yet confirmed): **72 verified no entry**, **26 source conflicts**, **8 source cross-checked**, **5 save-dependent**, **2 indexed/unverified**, **4 conditional**, **0 not researched**.
 - These are research classifications, not gameplay completion. Keep unresolved source conflicts visible; do not turn indexed candidates into guarantees.
 - May 23–31 + June 1–30 = **39 dates × 13 categories = 507 rows**. Main-branch status: **220 not researched**, **33 indexed/unverified**, **66 source conflicts**, **132 verified no entry**, **35 source cross-checked**, **13 conditional**, **8 save-dependent**.
 - Wider 192-date / 2,496-row app summary: **1,904 not researched**, **219 indexed/unverified**, **111 source conflicts**, **151 verified no entry**, **72 source cross-checked**, **28 conditional**, **11 save-dependent**.
@@ -104,7 +104,7 @@
 
 1. PR #75 is merged at `06d823f0`; its exact-head smoke passed 715/715. Do not repeat or revert the May work.
 2. The last confirmed Pages deployment remains #121 on v0.8.16. Verify the post-merge main smoke and new GitHub Pages deployment before calling v0.8.17 live; do not claim visual QA without a browser.
-3. Finish the PR #75 publication checkpoint documentation in README.md, ROADMAP.md and this handoff; keep the last-confirmed-live version separate from the main-branch version.
+3. PR #76 is the documentation-only checkpoint for PR #75's merge; update README.md, ROADMAP.md and this handoff, and keep the last-confirmed-live version separate from the main-branch version.
 4. Continue June 1–30 against existing v0.8.6 data. Finish remaining category research and source conflicts without restarting the month.
 5. Finish July 1–31 after June. Do not move to unrelated features before June and July are complete.
 6. Always end every substantial project update with a fresh, complete, copy-ready continuation prompt for the next chat.
