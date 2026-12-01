@@ -44,7 +44,7 @@ Candidate branch: `audit/july-books-shopstock-2026-12-01`.
 - Books: all 31 July dates classified — 28 verified no new dated book event, July 3 Guide to Pests conditional on Quest 34 / Quest 20, July 15 Man of History and Home Gardening stock cross-checked, July 17 Poly-land conditional and missable.
 - Shop stock / TV Shopping: all 31 July dates classified — 18 indexed/unverified, six source-cross-checked dates, seven conditional Tanaka continuation dates. Five Tanaka offer starts and one-set-only purchase windows are recorded; July 11's Sunday TV restriction, July 18 continuation, July 19/26 story restrictions, vending-machine refills and July 24 Eggplant Seedling stock are retained.
 - Updated daily event notes, Poly-land's source-conflicted route-gate wording, source registry and regression tests.
-- Main remains v0.8.18 until PR #79 is opened, passes exact-head checks, merges and deploys.
+- Main remains v0.8.18 until PR #79 passes exact-head checks, merges and deploys.
 
 ### PR #77 — v0.8.18 June audit published
 
