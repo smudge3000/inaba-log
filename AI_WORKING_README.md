@@ -63,7 +63,7 @@ All counts below are research classifications, not gameplay completion.
 4. Preserve existing July conflicts: July 2–3 Sun invitation trigger versus Golden-calendar Phone1 alignment; July 3 day-off invitation date/weekday discrepancy; July 15 club-dependent Strength rank requirements; July 16 study candidate-list disagreement; conditional July 17 group study and invitation. Keep Switch/Vita/XBSX/PC/PS4 source limitations visible.
 5. Show source-supported names and actionable details for the tracked current day and within the seven-day window; do not expose future identities beyond that boundary. Preserve both club-route alternatives unless the player's choice is known. Do not hide genuinely missable information.
 6. Do not turn empty arrays into verified absences. Keep conditional opportunities separate from guaranteed events and retain all unresolved source conflicts.
-7. Update the source registry, tests and all relevant documentation; review the complete PR diff; run the full smoke suite on the exact latest PR head; merge only after it passes; verify post-merge main smoke and GitHub Pages deployment. No unrelated features until July is complete.
+7. Update the source registry, tests and all relevant documentation; review the complete PR diff; run the full smoke suite on the exact latest PR head; merge only after it passes; verify post-merge main smoke and GitHub Pages deployment. No unrelated app features until July is complete.
 8. End every substantial update with a fresh, complete, copy-ready continuation prompt for the next chat.
 
 ## Permanent safeguards
