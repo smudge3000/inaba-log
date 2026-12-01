@@ -58,6 +58,7 @@
 - Shop stock:
   - May 29 TV Shopping offers are source-cross-checked against SAMURAI GAMERS and the Golden-specific Tanaka item list.
 - Job shifts:
+  - Day Care Assistant: Monday/Friday/Saturday afternoons in good weather; May 23, 27, 28 and 30 have weather-eligible afternoons (May 28 clears after a rainy morning). Acceptance and a completed shift are separate from Eri's Social Link.
   - Pub Dishwasher: any night from May 25; requirement/pay differs across sources.
   - Hospital Janitor: Wednesday–Friday nights, Diligence Rank 3.
   - Tutor: Tuesday/Thursday/Saturday nights, Understanding Rank 5.
