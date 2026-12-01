@@ -484,7 +484,7 @@ function calendarCoverageJobShiftRecord(date, record, month) {
       candidates.push(["Tutor","Bus stop → Tutor's workplace (night)","Potential Tuesday/Thursday/Saturday night shift from May 25." + nightBlockedNote + " Requires Understanding Rank 5 / Saintly. Raises Expression and Knowledge and leads to Shu's Tower link."]);
     }
   }
-  const detail = "Potential shift candidates for " + weekday + ": " + candidates.map(x => x[0] + " — " + x[2]).join(" ") + " These are schedule candidates only. Applying for a job, accepting it, meeting its stat gate, receiving permission to leave home at night, completing an actual shift and activating a job-linked Social Link are separate states. Fixed story events or unavailable time slots can block a listed shift; no job acceptance or completed shift is assumed. The July category remains source_conflict because Pub Dishwasher eligibility and pay are not reconciled across Golden guides; this does not mean every other job schedule is disputed."; no job acceptance or completed shift is assumed.";
+  const detail = "Potential shift candidates for " + weekday + ": " + candidates.map(x => x[0] + " — " + x[2]).join(" ") + " These are schedule candidates only. Applying for a job, accepting it, meeting its stat gate, receiving permission to leave home at night, completing an actual shift and activating a job-linked Social Link are separate states. Fixed story events or unavailable time slots can block a listed shift; no job acceptance or completed shift is assumed. The July category remains source_conflict because Pub Dishwasher eligibility and pay are not reconciled across Golden guides; this does not mean every other job schedule is disputed.";
   return {
     value:candidates,
     detail,
