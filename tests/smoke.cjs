@@ -296,9 +296,12 @@ check('July fusion forecasts indexed',Object.keys(a.julyCalendarData).filter(d=>
 check('Deadline and conditional missables indexed',a.juneCalendarData['2011-06-04'].missables?.length===1&&a.julyCalendarData['2011-07-29'].missables?.length===1);
 a.setDate('2011-06-12');check('Fusion forecast renders in daybook',a.monthlyCalendarCard('2011-06-12').includes('Fusion forecast')&&a.monthlyCalendarCard('2011-06-12').includes('Null Ice'));
 
-check('June optional evening hangouts indexed',Object.values(a.juneCalendarData).reduce((n,x)=>n+(x.eveningHangouts?.length||0),0)===7);
+check('June optional evening hangouts include the full per-link candidate set',Object.values(a.juneCalendarData).reduce((n,x)=>n+(x.eveningHangouts?.length||0),0)===28);
 check('July optional evening hangouts indexed',Object.values(a.julyCalendarData).reduce((n,x)=>n+(x.eveningHangouts?.length||0),0)===8);
-check('June 11 phone invitation is separate from June 12 hangout',a.juneCalendarData['2011-06-11'].phoneInvitations?.length===1&&a.juneCalendarData['2011-06-12'].optionalOutings?.length===1&&a.juneCalendarData['2011-06-12'].eveningHangouts?.length===1);
+check('June 11 phone invitation is separate from June 12 optional evening hangouts',a.juneCalendarData['2011-06-11'].phoneInvitations?.length===1&&a.juneCalendarData['2011-06-12'].optionalOutings?.length===1&&a.juneCalendarData['2011-06-12'].eveningHangouts?.some(x=>x[0]==='Yukiko')&&a.juneCalendarData['2011-06-12'].eveningHangouts?.some(x=>x[0]==='Chie'));
+const juneHangoutCoverageRows=Array.from({length:30},(_,i)=>a.calendarCoverageForDate('2011-06-'+String(i+1).padStart(2,'0')).categories.find(x=>x.key==='eveningHangouts'));
+const juneHangoutCoverageCounts=juneHangoutCoverageRows.reduce((counts,row)=>(counts[row.status]=(counts[row.status]||0)+1,counts),{});
+check('June optional hangout audit reconciles all 30 dates',juneHangoutCoverageRows.length===30&&juneHangoutCoverageCounts.verified_no_entry===14&&juneHangoutCoverageCounts.source_cross_checked===7&&juneHangoutCoverageCounts.source_conflict===9&&!juneHangoutCoverageCounts.not_researched);
 check('July phone triggers and day-off activities indexed separately',a.julyCalendarData['2011-07-02'].phoneInvitations?.length===1&&!a.julyCalendarData['2011-07-03'].phoneInvitations?.length&&a.julyCalendarData['2011-07-03'].dayOffInvites?.length===1&&a.julyCalendarData['2011-07-15'].phoneInvitations?.length===1&&a.julyCalendarData['2011-07-17'].dayOffInvites?.length===1);
 check('July invitation trigger and date discrepancy are documented',a.julyCalendarData['2011-07-02'].invitationTriggers?.length===1&&a.julyCalendarData['2011-07-15'].invitationTriggers?.length===1);
 check('July optional movie outing indexed',a.julyCalendarData['2011-07-16'].optionalOutings?.length===1);
@@ -313,7 +316,7 @@ check('all 61 June/July dates have source-attributed meeting lists: June named/l
 check('June/July daily meeting lists contain no duplicate candidates within either time slot',daybookPairs.every(([,record])=>['dayLinks','nightLinks'].every(key=>{const labels=(record[key]||[]).map(row=>row[0]);return labels.length===new Set(labels).size})));
 const juneHangoutDates=Object.entries(a.juneCalendarData).filter(([,record])=>record.eveningHangouts?.length).map(([date])=>date);
 const julyHangoutDates=Object.entries(a.julyCalendarData).filter(([,record])=>record.eveningHangouts?.length).map(([date])=>date);
-check('June optional evening hangout dates match the published route index',juneHangoutDates.join('|')==='2011-06-01|2011-06-05|2011-06-06|2011-06-07|2011-06-10|2011-06-12|2011-06-15');
+check('June optional evening hangout dates match the reconciled per-link index',juneHangoutDates.join('|')==='2011-06-01|2011-06-05|2011-06-06|2011-06-07|2011-06-10|2011-06-12|2011-06-13|2011-06-15|2011-06-16|2011-06-20|2011-06-24|2011-06-26|2011-06-27|2011-06-28|2011-06-29|2011-06-30');
 check('July optional evening hangout dates match the published route index',julyHangoutDates.join('|')==='2011-07-03|2011-07-04|2011-07-05|2011-07-13|2011-07-15|2011-07-17|2011-07-24|2011-07-25');
 const julySavedConfirmed=[...(a.state.reveal?.confirmedIdentities||[])],julySavedRanks={...a.state.links};
 a.setPath('reveal.confirmedIdentities',[]);for(const [arc] of a.linkDirectory)a.setPath('links.'+arc,0);
