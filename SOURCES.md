@@ -30,15 +30,17 @@ The books category distinguishes dated acquisitions and conditional outing rewar
 - **Bookstore stock:** May 20 stock includes English Made Easy and Easy Origami; no new May 23–31 bookstore restock was identified. The next Golden-specific restock is June 11. The older GameFAQs Activities table's June 1 Forever Macho date applies to original Persona 4; Golden-specific sources place Forever Macho on June 11 in Persona 4 Golden.
 - **Platform/access limits:** Zoel and the GameFAQs walkthrough material are Vita sources; the GameFAQs Activities guide body identifies Vita despite its listing context; TenSquare3 Books is XBSX; the Golden Calendar is Japanese guidebook-derived. Neoseeker monthly pages may be indexed excerpts where direct retrieval returns 403. These are cross-source guide findings, not direct North American Switch in-game observations.
 
-Sources:
-- [RPG Site — Persona 4 Golden Quests](https://www.rpgsite.net/feature/9820-persona-4-golden-quests-list-and-quest-rewards)
-- [GameFAQs — Persona 4 Golden Activities guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/activities) (Vita)
-- [TenSquare3 — Persona 4 Golden Books guide](https://gamefaqs.gamespot.com/boards/641695-persona-4-golden/78523482) (XBSX guide)
-- [hXcHector — Persona 4 Golden Books guide](https://www.hxchector.com/persona-4-golden-walkthrough/books/)
-- [Steam Community — All Equipment + Books guide](https://steamcommunity.com/sharedfiles/filedetails/?id=2129678278)
-- [PlayStationTrophies — Persona 4 Golden trophy guide](https://www.playstationtrophies.org/game/persona-4-golden/guide/)
-- [Megami Tensei Wiki — Golden Calendar](https://megatenwiki.com/wiki/Persona_4_Golden/Calendar)
-- [Megami Tensei Wiki — Forever Macho](https://megatenwiki.com/wiki/Forever_Macho)
+Sources consulted:
+- RPG Site Persona 4 Golden Quests guide.
+- GameFAQs Persona 4 Golden Activities guide (Vita).
+- TenSquare3 Persona 4 Golden Books guide (XBSX).
+- hXcHector Persona 4 Golden Books guide.
+- Steam Community All Equipment + Books guide.
+- PlayStationTrophies Persona 4 Golden trophy guide (PS4).
+- Megami Tensei Wiki Golden Calendar and Forever Macho item page.
+- Neoseeker May/June walkthrough indexed excerpts where available; direct monthly-page access may return 403.
+
+
 
 ## May 23–27 candidate and location correction — 2026-12-01
 
