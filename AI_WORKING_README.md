@@ -1,16 +1,16 @@
-# CURRENT HANDOFF — v0.8.18 live; PR #79 candidate classifies July books and shop stock (2026-12-01)
+# CURRENT HANDOFF — v0.8.19 live; PR #79 published July books and shop stock (2026-12-01)
 
 ## Repository and publication
 
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
-- Current main commit after PR #78: `6090931af73ff00160d238bddaa912c2e8e99173`.
-- Main app version: v0.8.18; **v0.8.18 is confirmed live**.
-- Post-merge main smoke #1309 [run 46688662639](https://github.com/smudge3000/p0gger0n1/actions/runs/46688662639) passed **736/736**. GitHub Pages deployment #125 [run 46688659099](https://github.com/smudge3000/p0gger0n1/actions/runs/46688659099) succeeded for the same main commit.
-- Live service-worker cache: `inaba-web-v0818-june-daily-calendar-completeness-1`.
-- PR #77 completed June classification and was squash-merged as `de2af9b207b077989042b00a8275ac7513dc3816`; PR #78 was squash-merged as `6090931af73ff00160d238bddaa912c2e8e99173` to refresh the four documentation files and current handoff.
-- **PR #79 candidate:** branch `audit/july-books-shopstock-2026-12-01`; app v0.8.19 candidate, cache `inaba-web-v0819-july-books-shopstock-1`. It adds July books/shop-stock coverage, daily details, source/platform notes and regression tests. It is not live until exact-head checks pass, it merges, and GitHub Pages deploys.
+- Current main commit after PR #79: `66ce43f5e0bb2127767a586e52ce5fe935075ce8`.
+- Main app version: v0.8.19; **v0.8.19 is confirmed live**.
+- Post-merge main smoke #1326 [run 46693151944](https://github.com/smudge3000/p0gger0n1/actions/runs/46693151944) passed **748/748**. GitHub Pages deployment #126 [run 46693148731](https://github.com/smudge3000/p0gger0n1/actions/runs/46693148731) succeeded for the same main commit.
+- Live service-worker cache: `inaba-web-v0819-july-books-shopstock-1`.
+- PR #77 completed June classification; PR #78 refreshed the four documentation files; PR #79 was squash-merged as `66ce43f5e0bb2127767a586e52ce5fe935075ce8` to publish the July book/shop-stock audit.
+- PR #79 exact head `0a0e06803c988563e6eb331645f91ed73e85b0ac`; exact-head smoke #1325 [run 46692904439](https://github.com/smudge3000/p0gger0n1/actions/runs/46692904439) passed **748/748**.
 - No manual browser visual QA has been performed or claimed.
 
 ## User progress and spoiler boundary
@@ -36,7 +36,7 @@
 
 PR #78 is merged as `6090931af73ff00160d238bddaa912c2e8e99173`. Post-merge main smoke #1309 passed 736/736 and GitHub Pages deployment #125 succeeded. The four documentation files now agree that May and June classifications are complete and July is the remaining calendar priority.
 
-### PR #79 candidate — July books and shop stock (not yet published)
+### PR #79 — July books and shop stock published (v0.8.19)
 
 Candidate branch: `audit/july-books-shopstock-2026-12-01`.
 
@@ -44,7 +44,7 @@ Candidate branch: `audit/july-books-shopstock-2026-12-01`.
 - Books: all 31 July dates classified — 28 verified no new dated book event, July 3 Guide to Pests conditional on Quest 34 / Quest 20, July 15 Man of History and Home Gardening stock cross-checked, July 17 Poly-land conditional and missable.
 - Shop stock / TV Shopping: all 31 July dates classified — 18 indexed/unverified, six source-cross-checked dates, seven conditional Tanaka continuation dates. Five Tanaka offer starts and one-set-only purchase windows are recorded; July 11's Sunday TV restriction, July 18 continuation, July 19/26 story restrictions, vending-machine refills and July 24 Eggplant Seedling stock are retained.
 - Updated daily event notes, Poly-land's source-conflicted route-gate wording, source registry and regression tests.
-- Main remains v0.8.18 until PR #79 passes exact-head checks, merges and deploys.
+- PR #79 is merged and published; main is v0.8.19.
 
 ### PR #77 — v0.8.18 June audit published
 
@@ -72,7 +72,7 @@ All counts below are research classifications, not gameplay completion.
 
 ## Immediate next priorities
 
-1. Continue the July 1–31 completeness audit on the existing candidate branch; do not restart the research or create unrelated feature work.
+1. Continue the July 1–31 completeness audit on current main; do not restart the research or create unrelated feature work.
 2. Reuse the existing July study, evening-hangout, day-off invitation, phone invitation, invitation-trigger, classroom/cooking and fusion research. The candidate already classifies all 31 book and shop-stock rows.
 3. Prioritize remaining NPC daytime/nighttime availability, part-time job shifts, optional outings, missables and date-specific walkthrough/source references. Audit all 13 categories across all 31 dates.
 4. Preserve existing July conflicts: July 2–3 Sun invitation trigger versus Golden-calendar Phone1 alignment; July 3 day-off invitation date/weekday discrepancy; July 15 club-dependent Strength rank requirements; July 16 study candidate-list disagreement; conditional July 17 group study and invitation. Keep Switch/Vita/XBSX/PC/PS4 source limitations visible.
