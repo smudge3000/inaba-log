@@ -125,6 +125,18 @@ const juneTanakaContinuationWindows={
  "2011-06-28":["June 26","June 28","Final scheduled day for the June 26 offer. If no set has been ordered, the same one-set choice remains on the home TV; no new bundle is offered."]
 };
 for(const [date,[start,end,detail]] of Object.entries(juneTanakaContinuationWindows))juneCalendarData[date].interactions.push(["TV Shopping · "+start+" offer window","At home · TV (evening)","Conditional",detail+" Tanaka's Amazing Commodities airs Sunday, Monday and Tuesday in Golden."]);
+juneCalendarData["2011-06-04"].interactions[0][3]="Final day to rescue Kanji from Steamy Bathhouse. If Kanji is not rescued by the June 4 deadline, the story reaches a game-over condition. Evening is home-only; complete the current dungeon before the deadline.";
+juneCalendarData["2011-06-04"].priorities=["Final day to rescue Kanji from Steamy Bathhouse by June 4; if already rescued, this deadline no longer applies. The evening is home-only."];
+juneCalendarData["2011-06-04"].missables=["Kanji rescue deadline: clear Steamy Bathhouse by June 4 or reach a game-over condition."];
+juneCalendarData["2011-06-11"].phoneInvitations=[["Yukiko","Phone invitation for the June 12 outing","Zoel's chronological walkthrough places the call at home on June 11; the Golden calendar matrix marks Phone 1 on June 12. Accept if the call appears; the exact trigger date remains disputed."]];
+juneCalendarData["2011-06-11"].invitationTriggers=[["Yukiko","Phone invitation trigger and condition","The call is indexed on June 11 by Zoel, while the Golden calendar matrix marks Phone 1 on June 12. Accept the call to unlock the conditional June 12 outing; preserve the timing conflict."]];
+juneCalendarData["2011-06-11"].missables=["Check for Yukiko's conditional phone invitation at home; Zoel places it June 11 while the Golden calendar marks Phone 1 on June 12. Accepting it is required for the June 12 outing."];
+juneCalendarData["2011-06-12"].invitationTriggers=[["Yukiko outing prerequisite","Accepted phone invitation","The June 12 outing is available only if Yukiko's prior phone invitation was received and accepted. The call date remains disputed between June 11 and June 12."]];
+juneCalendarData["2011-06-12"].optionalOutings=[["Yukiko","Conditional invitation outing","Available only if the prior phone invitation was received and accepted. Zoel places the call June 11; the Golden calendar matrix instead marks Phone 1 on June 12. This is separate from regular meetings and special day-off invitations."]];
+juneCalendarData["2011-06-12"].missables=["Conditional Yukiko outing: only available if the disputed phone invitation was received and accepted; this is not a special day-off invite."];
+juneCalendarData["2011-06-17"].interactions[0][3]="School campout restricts ordinary free time. A one-time “Let's eat” interaction requires Courage Rank 4; the campout is fixed, but this dialogue option is conditional.";
+juneCalendarData["2011-06-17"].priorities=["School campout restricts ordinary free time. Courage Rank 4 is required for the one-time “Let's eat” interaction."];
+juneCalendarData["2011-06-17"].missables=["School campout one-time interaction: Courage Rank 4 is required for the “Let's eat” choice; this is a conditional dialogue option, not a separate Social Link event."];
 
 
 
