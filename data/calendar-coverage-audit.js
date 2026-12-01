@@ -5,6 +5,8 @@ const calendarCoverageSourceLabels = {
   goldenCalendar: "Megami Tensei Wiki Golden calendar",
   samuraiMay: "SAMURAI GAMERS May walkthrough",
   samuraiJune: "SAMURAI GAMERS June walkthrough",
+  neoseekerMay: "Neoseeker May walkthrough (indexed excerpts; direct page retrieval blocked)",
+  neoseekerMaxGuide: "Neoseeker Persona 4 Golden Max Social Link Guide (indexed excerpt; direct page retrieval blocked)",
   neoseekerJune: "Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)",
   samuraiJuly: "SAMURAI GAMERS July walkthrough",
   neoseekerJuly: "Neoseeker July walkthrough",
@@ -14,7 +16,7 @@ const calendarCoverageSourceLabels = {
   neoseekerOctober: "Neoseeker October walkthrough",
   neoseekerNovember: "Neoseeker November walkthrough",
   zoel: "Zoel/GameFAQs chronological walkthrough",
-  zoelWalkthrough: "Zoel/GameFAQs chronological walkthrough",
+  zoelWalkthrough: "Zoel/GameFAQs Persona 4 Golden chronological walkthrough (Vita guide; supplementary only)",
   socialActivities: "TenSquare3 Social Activities Breakdown (XBSX guide; one route example)",
   tenSquareDayOffInvites: "TenSquare3 Social Activities Breakdown (XBSX guide; day-off invitation index)",
   goldenCalendarDayOffInvites: "Megami Tensei Wiki Golden calendar (Japanese guidebook-derived; Special Invite markers)",
@@ -99,6 +101,18 @@ const juneBookDateAudit = {
 // July school/cooking answer audit. Cooking dates are the evening preparation dates,
 // not the following school-day lunch dates. Source status is reference research, not Switch
 // in-game observation. Broad port-parity reviews do not test each answer individually.
+const mayStudyActivitiesAudit = {
+  "2011-05-23": {status:"verified_no_entry",detail:"The Megami Tensei Wiki Golden Calendar May availability matrix marks Study on May 2 but has no Study marker on May 23–31. Neoseeker’s Persona 4 Golden Max Social Link Guide v1.45 and Zoel’s Vita day-by-day walkthrough also list no dated after-school or group-study opportunity on this date. This is a source-scoped verified absence for the date-specific Study category only; routine at-home desk study remains a normal activity and is not counted here. These are guide references, not direct North American Switch observations.",sources:["goldenCalendar","neoseekerMaxGuide","zoelWalkthrough"]},
+  "2011-05-24": {status:"verified_no_entry",detail:"The Megami Tensei Wiki Golden Calendar May availability matrix marks Study on May 2 but has no Study marker on May 23–31. Neoseeker’s Persona 4 Golden Max Social Link Guide v1.45 and Zoel’s Vita day-by-day walkthrough also list no dated after-school or group-study opportunity on this date. This is a source-scoped verified absence for the date-specific Study category only; routine at-home desk study remains a normal activity and is not counted here. These are guide references, not direct North American Switch observations.",sources:["goldenCalendar","neoseekerMaxGuide","zoelWalkthrough"]},
+  "2011-05-25": {status:"verified_no_entry",detail:"The Megami Tensei Wiki Golden Calendar May availability matrix marks Study on May 2 but has no Study marker on May 23–31. Neoseeker’s Persona 4 Golden Max Social Link Guide v1.45 and Zoel’s Vita day-by-day walkthrough also list no dated after-school or group-study opportunity on this date. This is a source-scoped verified absence for the date-specific Study category only; routine at-home desk study remains a normal activity and is not counted here. These are guide references, not direct North American Switch observations.",sources:["goldenCalendar","neoseekerMaxGuide","zoelWalkthrough"]},
+  "2011-05-26": {status:"verified_no_entry",detail:"The Megami Tensei Wiki Golden Calendar May availability matrix marks Study on May 2 but has no Study marker on May 23–31. Neoseeker’s Persona 4 Golden Max Social Link Guide v1.45 and Zoel’s Vita day-by-day walkthrough also list no dated after-school or group-study opportunity on this date. This is a source-scoped verified absence for the date-specific Study category only; routine at-home desk study remains a normal activity and is not counted here. These are guide references, not direct North American Switch observations.",sources:["goldenCalendar","neoseekerMaxGuide","zoelWalkthrough"]},
+  "2011-05-27": {status:"verified_no_entry",detail:"The Megami Tensei Wiki Golden Calendar May availability matrix marks Study on May 2 but has no Study marker on May 23–31. Neoseeker’s Persona 4 Golden Max Social Link Guide v1.45 and Zoel’s Vita day-by-day walkthrough also list no dated after-school or group-study opportunity on this date. This is a source-scoped verified absence for the date-specific Study category only; routine at-home desk study remains a normal activity and is not counted here. These are guide references, not direct North American Switch observations.",sources:["goldenCalendar","neoseekerMaxGuide","zoelWalkthrough"]},
+  "2011-05-28": {status:"verified_no_entry",detail:"The Megami Tensei Wiki Golden Calendar May availability matrix marks Study on May 2 but has no Study marker on May 23–31. Neoseeker’s Persona 4 Golden Max Social Link Guide v1.45 and Zoel’s Vita day-by-day walkthrough also list no dated after-school or group-study opportunity on this date. This is a source-scoped verified absence for the date-specific Study category only; routine at-home desk study remains a normal activity and is not counted here. These are guide references, not direct North American Switch observations.",sources:["goldenCalendar","neoseekerMaxGuide","zoelWalkthrough"]},
+  "2011-05-29": {status:"verified_no_entry",detail:"The Megami Tensei Wiki Golden Calendar May availability matrix marks Study on May 2 but has no Study marker on May 23–31. Neoseeker’s Persona 4 Golden Max Social Link Guide v1.45 and Zoel’s Vita day-by-day walkthrough also list no dated after-school or group-study opportunity on this date. This is a source-scoped verified absence for the date-specific Study category only; routine at-home desk study remains a normal activity and is not counted here. These are guide references, not direct North American Switch observations.",sources:["goldenCalendar","neoseekerMaxGuide","zoelWalkthrough"]},
+  "2011-05-30": {status:"verified_no_entry",detail:"The Megami Tensei Wiki Golden Calendar May availability matrix marks Study on May 2 but has no Study marker on May 23–31. Neoseeker’s Persona 4 Golden Max Social Link Guide v1.45 and Zoel’s Vita day-by-day walkthrough also list no dated after-school or group-study opportunity on this date. This is a source-scoped verified absence for the date-specific Study category only; routine at-home desk study remains a normal activity and is not counted here. These are guide references, not direct North American Switch observations.",sources:["goldenCalendar","neoseekerMaxGuide","zoelWalkthrough"]},
+  "2011-05-31": {status:"verified_no_entry",detail:"The Megami Tensei Wiki Golden Calendar May availability matrix marks Study on May 2 but has no Study marker on May 23–31. Neoseeker’s Persona 4 Golden Max Social Link Guide v1.45 and Zoel’s Vita day-by-day walkthrough also list no dated after-school or group-study opportunity on this date. This is a source-scoped verified absence for the date-specific Study category only; routine at-home desk study remains a normal activity and is not counted here. These are guide references, not direct North American Switch observations.",sources:["goldenCalendar","neoseekerMaxGuide","zoelWalkthrough"]}
+};
+
 const julyStudyActivitiesAudit = {
   "2011-07-11": {status:"source_cross_checked",detail:"Neoseeker and the community-verified Ludo July walkthrough both record studying with the group during the fixed daytime story event. It does not create an extra free-time appointment. These are independent English Golden walkthrough references, not direct North American Switch observations.",sources:["neoseekerJuly","ludoJuly"]},
   "2011-07-12": {status:"source_cross_checked",detail:"Neoseeker lists after-school study with Yosuke, Chie or Yukiko. TenSquare3's XBSX per-Social-Link tables independently index July 12 Study entries under Yosuke, Chie and Yukiko. Ludo records a separate at-home evening study; do not conflate the two. Multiple Golden guide references support a study opportunity, but this is not direct Switch in-game verification.",sources:["neoseekerJuly","tenSquareOptionalEventsXbsx","ludoJuly"]},
@@ -258,6 +272,7 @@ function calendarCoverageForDate(date) {
     if ((key === "dayOffInvites" || key === "missables") && date === "2011-05-29") status = "save_dependent";
     if (key === "dayOffInvites" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "studyActivities" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
+    if (key === "studyActivities" && month === "05" && mayStudyActivitiesAudit[date]) status = mayStudyActivitiesAudit[date].status;
     if (key === "jobShifts" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "studyActivities" && month === "07" && julyStudyActivitiesAudit[date]) status = julyStudyActivitiesAudit[date].status;
     if (key === "eveningHangouts" && month === "07" && julyEveningHangoutsAudit[date]) status = julyEveningHangoutsAudit[date].status;
@@ -324,6 +339,9 @@ function calendarCoverageForDate(date) {
     } else if (key === "eveningHangouts" && month === "07" && julyEveningHangoutsAudit[date]) {
       detail = julyEveningHangoutsAudit[date].detail;
       sourceLabels = julyEveningHangoutsAudit[date].sources.map(calendarCoverageSourceDisplay);
+    } else if (key === "studyActivities" && month === "05" && mayStudyActivitiesAudit[date]) {
+      detail = mayStudyActivitiesAudit[date].detail;
+      sourceLabels = mayStudyActivitiesAudit[date].sources.map(calendarCoverageSourceDisplay);
     } else if (key === "studyActivities" && month === "07" && julyStudyActivitiesAudit[date]) {
       detail = julyStudyActivitiesAudit[date].detail;
       sourceLabels = julyStudyActivitiesAudit[date].sources.map(calendarCoverageSourceDisplay);
