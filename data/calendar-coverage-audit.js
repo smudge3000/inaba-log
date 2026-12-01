@@ -468,7 +468,7 @@ function calendarCoverageJobShiftRecord(date, record, month) {
   const nightBlockedNote = nightSlot === "Available" ? "" : " The evening slot is " + nightSlot + ", so this is not a workable shift today.";
   const newNightJobsPosted = month === "06" || month === "07" || date >= "2011-05-25";
   const candidates = [
-    ["Envelope Constructor","Work table at Dojima Residence","Potential daily at-home shift; no stat gate; raises Diligence and pays by Diligence rank."]
+    ["Envelope Constructor","Work table at Dojima Residence","Potential daily at-home shift; no stat gate; raises Diligence and pays by Diligence rank." + homeWorkBlockedNote]
   ];
   candidates.push(["Translator","Work table at Dojima Residence","Potential daily at-home shift; requires Knowledge Rank 2 in the stronger-ranked sources (some guides state Knowledge without a rank); raises Expression." + homeWorkBlockedNote]);
   candidates.push(["Origami Crane Folder","Work table at Dojima Residence","Potential daily at-home work-table activity; requires Diligence Rank 2; raises Understanding; volunteer work with no salary. This is not one of the new May 25 night jobs." + homeWorkBlockedNote]);
