@@ -274,7 +274,7 @@ The July 1–31 daily planner now displays named NPC candidates, locations and r
 
 Club-route alternatives, date-specific availability disagreements, shared home-evening constraints, job-gated NPCs, and optional evening hangouts remain explicitly qualified. See SOURCES.md for provenance and caveats. Published app/cache: v0.8.20 / inaba-web-v0820-july-npc-names-1.
 
-## July 2011 part-time job shifts — published v0.8.21
+## July 2011 part-time job shifts — PR #82 candidate for v0.8.21 (not yet published)
 
 The job-shift category now has potential candidates across all 31 July dates. It distinguishes daily at-home work, weather-dependent Daycare Assistant afternoons, Pub Dishwasher nights, Hospital Janitor nights and Tutor nights. Weekday schedules, story-blocked time slots, weather and stat prerequisites are documented in SOURCES.md.
 
