@@ -85,6 +85,8 @@ const juneEveningHangoutAudit = Object.fromEntries(Array.from({length:30},(_,i)=
       :"Neither the per-link Optional Events index nor the Social Activities Breakdown lists a separate optional evening hangout for this date. This is a source-scoped absence only; regular daytime/nighttime Social Link candidates remain separate.";
   return [date,{status,detail,sources:juneEveningHangoutSources}];
 }));
+const juneFusionForecastVerifiedNoEntryDates = ["2011-06-01","2011-06-05","2011-06-06","2011-06-08","2011-06-11","2011-06-15","2011-06-16","2011-06-17","2011-06-18","2011-06-19","2011-06-20","2011-06-22","2011-06-23","2011-06-25","2011-06-26","2011-06-29"];
+const juneClassroomCookingVerifiedNoEntryDates = ["2011-06-01","2011-06-02","2011-06-03","2011-06-04","2011-06-05","2011-06-06","2011-06-07","2011-06-09","2011-06-10","2011-06-11","2011-06-14","2011-06-16","2011-06-17","2011-06-18","2011-06-19","2011-06-21","2011-06-22","2011-06-23","2011-06-24","2011-06-25","2011-06-26","2011-06-28"];
 const juneShopStockAudit = {
   "2011-06-05": "TV Shopping: choose one bundle — Jingi Fundoshi + 2 Slimming Food (¥11,800), or Inaba Trout + Amber Seema (¥2,980). Shiroku Store adds Ointment (¥1,600), Medical Kit (¥3,400), San-zun Tama (¥850), Dry Ice (¥850), Yashichi (¥850) and Tesla Coil (¥850). Published stock only; no purchase is recorded.",
   "2011-06-06": "The Golden calendar marks a Shiroku Pub product update, but the sources consulted do not itemize a June 6 stock change; retain the date as indexed, with exact stock unresolved.",
