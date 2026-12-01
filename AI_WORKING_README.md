@@ -1,16 +1,15 @@
-# CURRENT HANDOFF — v0.8.18 June audit candidate; May and June classified; July next (2026-12-01)
+# CURRENT HANDOFF — v0.8.18 published; May and June complete; July next (2026-12-01)
 
 ## Repository and publication
 
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
-- Current main commit after PR #76: `378c4ea554d9e1a89c371d9f5391eb13d1853690`.
-- Main app version: v0.8.17; **v0.8.17 is confirmed live**.
-- Main smoke #1280 [run 46567236689](https://github.com/smudge3000/p0gger0n1/actions/runs/46567236689) passed **715/715**. GitHub Pages deployment #123 [run 46567234969](https://github.com/smudge3000/p0gger0n1/actions/runs/46567234969) succeeded for the same main commit.
-- Live service-worker cache: `inaba-web-v0817-may-evening-hangouts-shop-stock-1`.
-- PR #77 candidate branch: `audit/june-daily-calendar-completeness-2026-11-30`; candidate app v0.8.18; cache `inaba-web-v0818-june-daily-calendar-completeness-1`.
-- PR #77 remains open, not merged or live. Check its latest GitHub Actions run and confirm it tests the current exact PR head; rerun after every commit. Do not rely on an earlier head's passing result.
+- Current main commit after PR #77: `de2af9b207b077989042b00a8275ac7513dc3816`.
+- Main app version: v0.8.18; **v0.8.18 is confirmed live**.
+- Post-merge main smoke #1305 [run 46686518323](https://github.com/smudge3000/p0gger0n1/actions/runs/46686518323) passed **736/736**. GitHub Pages deployment #124 [run 46686514000](https://github.com/smudge3000/p0gger0n1/actions/runs/46686514000) succeeded for the same main commit.
+- Live service-worker cache: `inaba-web-v0818-june-daily-calendar-completeness-1`.
+- PR #77 was squash-merged as `de2af9b207b077989042b00a8275ac7513dc3816`. Exact PR head `d73933351ed827547a6a9088f26bde0746479ede`; exact-head smoke #1304 [run 46686214443](https://github.com/smudge3000/p0gger0n1/actions/runs/46686214443) passed **736/736**.
 - No manual browser visual QA has been performed or claimed.
 
 ## User progress and spoiler boundary
@@ -32,19 +31,19 @@
 - PR #76 updated README.md, ROADMAP.md and this handoff to distinguish main from last-confirmed-live state.
 - Both are merged. Post-merge main smoke #1280 passed 715/715 and Pages deployment #123 succeeded for commit 378c4ea5; v0.8.17 is live.
 
-### Current v0.8.18 candidate — June daily calendar completeness
+### PR #77 — v0.8.18 June audit published
 
-This branch reconciles the existing published v0.8.6 June batch; do not restart June.
+PR #77 is merged into main; the June audit is live in v0.8.18. Do not restart June.
 
-Implemented in the candidate branch:
-
-- Expanded June optional evening hangouts from the per-link Optional Events index: **29 candidates across 16 dates**. Seven dates overlap the Social Activities Breakdown, nine additional dates are source conflicts, and 14 dates are source-scoped no-entry. Preserve names, route alternatives, rank gates, follow-up requirements and the XBSX/Vita/ Switch caveats. Do not invent locations.
-- Completed the June book-date audit: 26 no-entry dates, June 1/11/28 stock cross-checked, June 3 Quest 20/The Punk's Way conditional reward.
-- Completed June fusion forecast classification: 16 no-entry dates, 13 cross-checked forecasts, and the June 27 Jester-versus-Hunger conflict retained.
+Published work:
+- Expanded June optional evening hangouts to **29 per-link candidate records across 16 dates**. Seven dates overlap the Social Activities Breakdown, nine per-link-only dates remain source conflicts, and 14 dates are source-scoped no-entry. Preserve route alternatives, rank gates, follow-up requirements, both distinct June 29 Chie entries and no-invented-locations.
+- Completed June book-date audit: 26 no-entry dates, June 1/11/28 stock cross-checked, June 3 Quest 20 / *The Punk's Way* conditional reward.
+- Completed June fusion forecast classification: 16 no-entry dates, 13 cross-checked forecasts, and June 27 Jester-versus-Hunger conflict retained.
 - Completed June classroom/cooking classification: 22 no-entry dates and eight cross-checked dates.
-- Completed June shop-stock classification: 16 no-entry dates, six conditional Tanaka Monday/Tuesday continuation dates, two indexed Shiroku Pub markers, three clothing-stock conflicts and three cross-checked dates. June 5/12/19/26 offers remain one-set-only Sunday–Tuesday windows, not new bundles or repeat orders. June 14/21 story-restricted evenings are not guaranteed TV access.
-- Completed June phone invitation, trigger, outing and missable classifications. Preserve the June 11/12 phone-call timing conflict; June 12 Yukiko outing is save-dependent on receiving and accepting the call. June 4 Kanji deadline, June 17 campout choice pair remains distinct: “Eat it” requires Courage Rank 4 / Daring; “Don't do this” requires Expression Rank 3 / Persuasive. The Switch-listed GameFAQs guide body identifies Vita; Zoel uses “Let's eat” as an alternate wording. June 8 optional boss note remains distinct.
-- Updated SOURCES.md with source-specific details and daily candidate rows; updated smoke tests; bumped app to v0.8.18 and refreshed the service-worker cache. No save/schema migration.
+- Completed June shop-stock classification: 16 no-entry dates, six conditional Tanaka Monday/Tuesday continuation dates, two indexed Shiroku Pub markers, three clothing-stock conflicts and three cross-checked dates. Tanaka Sunday–Tuesday offers remain one-set-only continuation windows; June 14/21 story-restricted evenings are not guaranteed TV access.
+- Completed June phone invitation, trigger, outing and missable classifications. Preserve June 11/12 phone-call timing conflict; June 12 Yukiko outing remains save-dependent on receiving and accepting the call. June 4 Kanji deadline remains distinct. June 17 campout choices: “Eat it” requires Courage Rank 4 / Daring; “Don't do this” requires Expression Rank 3 / Persuasive. Zoel's PS4-listed/Vita-body guide uses “Let's eat” as alternate wording.
+- Corrected Pub Dishwasher source attribution: Golden-specific sources place it from May 25; Megami Tensei Wiki lists Understanding Rank 2, Neoseeker says Reliable / Rank 3, RPG Site does not specify a gate, the Vita GameFAQs Activities guide lists April 23 / every day / no stat requirement, and Quest Compendium's incomplete page does not list Pub Dishwasher. All 30 June job-shift rows remain source conflicts.
+- Updated all four documentation files and regression tests; no save/schema migration. Main app/cache is v0.8.18.
 
 ## Audit status
 
@@ -58,11 +57,14 @@ All counts below are research classifications, not gameplay completion.
 
 ## Immediate next priorities
 
-1. Finish reviewing the complete v0.8.18 candidate diff and run the full smoke suite on the exact latest PR head. Do not weaken assertions.
-2. Create/review/merge the June PR only after exact-head smoke passes. Verify the resulting main SHA and post-merge smoke; separately verify GitHub Pages deployment. Do not claim visual QA without using a browser.
-3. Preserve the documented June job-shift source conflicts; do not infer job availability, application, acceptance, stat eligibility, Dojima permission, completed shifts or Social Link activation from one another.
-4. Then finish July 1–31 across all 13 categories, reusing the existing research rather than restarting it. No unrelated app features until July is complete.
-5. End every substantial update with a fresh, complete, copy-ready continuation prompt for the next chat.
+1. Begin the July 1–31 completeness audit on current `main`. Independently inspect README.md, ROADMAP.md, SOURCES.md and AI_WORKING_README.md before continuing.
+2. Reuse, do not restart, the existing July research: study activities, evening hangouts, day-off invitations, phone invitations, invitation triggers, classroom/cooking and fusion forecasts.
+3. Audit all 13 categories for all 31 dates. Prioritize the genuinely unresearched books, shop stock / TV Shopping, part-time job shifts, optional outings, missables and date-specific walkthrough/source references. Reconcile NPC daytime/nighttime availability against the existing Neoseeker, Zoel and Golden-calendar research.
+4. Preserve existing July conflicts: July 2–3 Sun invitation trigger versus Golden-calendar Phone1 alignment; July 3 day-off invitation date/weekday discrepancy; July 15 club-dependent Strength rank requirements; July 16 study candidate-list disagreement; conditional July 17 group study and invitation. Keep Switch/Vita/XBSX/PC/PS4 source limitations visible.
+5. Show source-supported names and actionable details for the tracked current day and within the seven-day window; do not expose future identities beyond that boundary. Preserve both club-route alternatives unless the player's choice is known. Do not hide genuinely missable information.
+6. Do not turn empty arrays into verified absences. Keep conditional opportunities separate from guaranteed events and retain all unresolved source conflicts.
+7. Update the source registry, tests and all relevant documentation; review the complete PR diff; run the full smoke suite on the exact latest PR head; merge only after it passes; verify post-merge main smoke and GitHub Pages deployment. No unrelated features until July is complete.
+8. End every substantial update with a fresh, complete, copy-ready continuation prompt for the next chat.
 
 ## Permanent safeguards
 
