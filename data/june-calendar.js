@@ -110,6 +110,22 @@ juneCalendarData["2011-06-01"].interactions[0][3]="Optional evening shopping opp
 juneCalendarData["2011-06-03"].interactions.push(["Quest 20: Please Feed the Cat","Samegawa Flood Plain → Avid Reader","Conditional","Quest 20 becomes available after Quest 18 is completed. Feed a fish to the cat and return to Avid Reader to receive The Punk's Way. The Switch walkthrough flags rain as a restriction; save Inaba Trout for Quest 32 if you still need it. This reward can be earned from the quest unlock onward, not only on June 11."]);
 juneCalendarData["2011-06-11"].interactions[0][3]="New quests and bookstore restock: Forever Macho, 100 Ghost Stories and Catching Bugs. Quest 20 can also be completed if its prerequisites are met, awarding The Punk's Way; this is not a June 11-only deadline.";
 juneCalendarData["2011-06-28"].interactions[0][3]="Yomenaido bookstore restock: Short on Cash and Expert Fishing. The June 26 Tanaka program's Tuesday continuation is a separate TV Shopping opportunity.";
+juneCalendarData["2011-06-05"].interactions[0][3]="Sunday TV Shopping: Jingi Fundoshi + 2 Slimming Food (¥11,800) OR Inaba Trout + Amber Seema (¥2,980); choose one set only. The Golden program airs through Tuesday, June 7. If using the fish bundle for Quest 20, Amber Seema can be used while saving Inaba Trout for Quest 32.";
+juneCalendarData["2011-06-12"].interactions[0][3]="Sunday TV Shopping: Fire Suppressor + 2 Herbal Pill (¥4,980) OR Balm of Life + 4 Curse Paper (¥2,980); choose one set only. The same offer remains on the program through Tuesday, June 14.";
+juneCalendarData["2011-06-19"].interactions[0][3]="Sunday TV Shopping: Power Belt + 2 Herbal Pill (¥4,980) OR Huge Fish + 4 Ice Cube (¥9,800); choose one set only. The same offer remains through Tuesday, June 21, but the June 19 evening is restricted; June 20 is the clearer continuation opportunity.";
+juneCalendarData["2011-06-26"].interactions[0][3]="Sunday TV Shopping: Myth-like Sword + 2 Herbal Pill (¥9,800) OR 2 Purifying/Purified Salt + 2 Segaki Rice. Sources disagree on the second set's item name and price (¥3,900 vs ¥3,980); check the in-game offer. Choose one set only; the same program remains through Tuesday, June 28.";
+const juneTanakaContinuationWindows={
+ "2011-06-06":["June 5","June 7","The same June 5 bundles remain on the home TV if no set has been ordered; only one set can be purchased. This is the Monday continuation, not a new bundle. Evening is available."],
+ "2011-06-07":["June 5","June 7","Final scheduled day for the June 5 offer. If no set has been ordered, choose one of the same two June 5 bundles from the home TV; only one set can be purchased."],
+ "2011-06-13":["June 12","June 14","The same June 12 bundles remain on the home TV if no set has been ordered; only one set can be purchased. This is the Monday continuation, not a new bundle."],
+ "2011-06-14":["June 12","June 14","Final scheduled day for the June 12 offer. The evening is restricted by the story schedule, so TV access is not guaranteed; if possible, order on June 12 or 13."],
+ "2011-06-20":["June 19","June 21","The same June 19 bundles remain on the home TV if no set has been ordered; only one set can be purchased. This is the Monday continuation, not a new bundle."],
+ "2011-06-21":["June 19","June 21","Final scheduled day for the June 19 offer. The investigation evening is story-occupied/home-only; do not assume the TV program can be selected. If possible, order on June 19 or 20."],
+ "2011-06-27":["June 26","June 28","The same June 26 bundles remain on the home TV if no set has been ordered; only one set can be purchased. This is the Monday continuation, not a new bundle."],
+ "2011-06-28":["June 26","June 28","Final scheduled day for the June 26 offer. If no set has been ordered, the same one-set choice remains on the home TV; no new bundle is offered."]
+};
+for(const [date,[start,end,detail]] of Object.entries(juneTanakaContinuationWindows))juneCalendarData[date].interactions.push(["TV Shopping · "+start+" offer window","At home · TV (evening)","Conditional",detail+" Tanaka's Amazing Commodities airs Sunday, Monday and Tuesday in Golden."]);
+
 
 
 const juneDailyMeetings={
