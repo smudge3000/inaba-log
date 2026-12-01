@@ -287,8 +287,8 @@ Object.assign(juneBookDateAudit,{
   },
   "2011-06-03": {
     status:"conditional_entry",
-    detail:"Quest 20, Please Feed the Cat, becomes available after Quest 18 is completed. Completing it by feeding a fish to the Samegawa Flood Plain cat and returning to Avid Reader awards The Punk's Way. The Switch walkthrough flags rain as a restriction; if Inaba Trout is being saved for Quest 32, use another fish. This is a conditional book reward available from the quest unlock onward, not a fixed June 11 deadline.",
-    sources:["GameFAQs Switch Quest guide","RPG Site Persona 4 Golden quest list","Megami Tensei Wiki Quest 20 page"]
+    detail:"Quest 20, Please Feed the Cat, becomes available after Quest 18 is completed. Completing it by feeding a fish to the Samegawa Flood Plain cat and returning to Avid Reader awards The Punk's Way. The Switch walkthrough and hXcHector flag rain as a restriction, while RPG Site and Megami Tensei Wiki do not state it; preserve this source caveat. If Inaba Trout is being saved for Quest 32, use another fish. This is a conditional book reward available from the quest unlock onward, not a fixed June 11 deadline.",
+    sources:["GameFAQs Switch Quest guide","RPG Site Persona 4 Golden quest list","Megami Tensei Wiki Quest 20 page","hXcHector Quest guide"]
   },
   "2011-06-11": {
     status:"source_cross_checked",
