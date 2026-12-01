@@ -32,8 +32,8 @@
 - Exact scope: 9 dates × 13 categories = **117 rows**.
 - Current candidate-branch status: **72 verified no entry**, **26 source conflicts**, **8 source cross-checked**, **5 save-dependent**, **2 indexed/unverified**, **4 conditional**, **0 not researched**.
 - These are research classifications, not gameplay completion. Keep unresolved source conflicts visible; do not turn indexed candidates into guarantees.
-- May 23–31 + June 1–30 = **39 dates × 13 categories = 507 rows**. Candidate-branch status: **221 not researched**, **32 indexed/unverified**, **66 source conflicts**, **132 verified no entry**, **35 source cross-checked**, **13 conditional**, **8 save-dependent**.
-- Wider 192-date / 2,496-row status on this branch: **1,966 not researched**, **169 indexed/unverified**, **111 source conflicts**, **151 verified no entry**, **60 source cross-checked**, **28 conditional**, **11 save-dependent**.
+- May 23–31 + June 1–30 = **39 dates × 13 categories = 507 rows**. Candidate-branch status: **220 not researched**, **33 indexed/unverified**, **66 source conflicts**, **132 verified no entry**, **35 source cross-checked**, **13 conditional**, **8 save-dependent**.
+- Wider 192-date / 2,496-row status on this branch: **1,904 not researched**, **219 indexed/unverified**, **111 source conflicts**, **151 verified no entry**, **72 source cross-checked**, **28 conditional**, **11 save-dependent**.
 
 ### May optional evening hangouts
 
@@ -62,7 +62,7 @@
 
 - The existing published v0.8.6 batch remains in place.
 - Exact scope: 30 dates × 13 categories = **390 rows**.
-- Current classifications: **221 not researched**, **30 indexed/unverified**, **60 verified no entry**, **9 conditional**, **40 source conflicts**, **27 source cross-checked**, **3 save-dependent**.
+- Current classifications: **220 not researched**, **31 indexed/unverified**, **60 verified no entry**, **9 conditional**, **40 source conflicts**, **27 source cross-checked**, **3 save-dependent**.
 - Category snapshot:
   - Study opportunities: 30 verified no-entry.
   - Optional evening hangouts: 7 conditional, 23 not researched.
