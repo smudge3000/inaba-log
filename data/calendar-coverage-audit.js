@@ -125,6 +125,7 @@ const juneMissableAudit=Object.fromEntries(Array.from({length:30},(_,i)=>{
   };
   return [date,special[date]||{status:"verified_no_entry",detail:"No separate deadline, missable reward or one-time interaction is listed for this date in the reviewed June walkthrough and missables references."}];
 }));
+juneMissableAudit["2011-06-08"]={status:"verified_no_entry",detail:"No separate missable deadline or one-time interaction is listed for this date. The optional boss availability is a separate event note, not a missable deadline.",sources:["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"]};
 const juneFusionForecastVerifiedNoEntryDates = ["2011-06-01","2011-06-05","2011-06-06","2011-06-08","2011-06-11","2011-06-15","2011-06-16","2011-06-17","2011-06-18","2011-06-19","2011-06-20","2011-06-22","2011-06-23","2011-06-25","2011-06-26","2011-06-29"];
 const juneClassroomCookingVerifiedNoEntryDates = ["2011-06-01","2011-06-02","2011-06-03","2011-06-04","2011-06-05","2011-06-06","2011-06-07","2011-06-09","2011-06-10","2011-06-11","2011-06-14","2011-06-16","2011-06-17","2011-06-18","2011-06-19","2011-06-21","2011-06-22","2011-06-23","2011-06-24","2011-06-25","2011-06-26","2011-06-28"];
 const juneShopStockAudit = {
