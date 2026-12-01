@@ -1,25 +1,28 @@
-# CURRENT HANDOFF — PR #72 merged; May daily calendar completeness update in progress (2026-11-30)
+# CURRENT HANDOFF — v0.8.16 published; continue May daily calendar completeness (2026-12-01)
 
-## Repository and verified checkpoint
+## Repository and verified publication checkpoint
 
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
-- PR #72 (May books audit) is merged to `main` at `f168ebbf90732043f42128c00090f6ddf977be24`.
-- PR #72 exact tested head: `e17ba9bf9ae7c807ce4a5a7a006c63205761ba46`. Smoke run [46554589921](https://github.com/smudge3000/p0gger0n1/actions/runs/46554589921) passed **702/702**.
-- Post-merge main smoke and GitHub Pages deployment have not yet been independently verified. Do not claim the site is live until Pages deployment is confirmed. No real-browser visual QA has been performed.
-- Latest feature branch: `audit/may-daily-calendar-completeness-2026-11-30`. It prepares v0.8.16 and is not published until PR review, merge and Pages verification. Candidate service-worker cache: `inaba-web-v0816-may-daily-calendar-completeness-1`. Main remains v0.8.15 until the update is merged and deployed.
-- PRs #54–#72 are merged except #60, which is closed as superseded. Never reopen its stale branch.
+- **v0.8.16 app release commit:** `f80ecfbee70674617721ac11240d64713b6cdcd5`.
+- **Current app version:** v0.8.16.
+- PR #73 (Expand May daily calendar completeness audit beyond books) is merged.
+- PR #73 exact tested head: `b2a6ce45cbc42cb38a40204c506378c0b99c57c5`. PR-head smoke run [#1245](https://github.com/smudge3000/p0gger0n1/actions/runs/46557286792) passed **710/710**.
+- Post-merge main smoke run [#1247](https://github.com/smudge3000/p0gger0n1/actions/runs/46557515678) passed **710/710** on main commit `f80ecfbee70674617721ac11240d64713b6cdcd5`.
+- GitHub Pages deployment [#120](https://github.com/smudge3000/p0gger0n1/actions/runs/46557513724) completed successfully and reported the live environment URL. Deployment success is verified; manual browser visual QA has not been performed.
+- Current service-worker cache: `inaba-web-v0816-may-daily-calendar-completeness-1`.
+- PRs #54–#73 are merged except #60, which is closed as superseded. Never reopen its stale branch.
 - User reports current in-game date **May 28, 2011**. Prioritize May 28 and May 29 actionable information; never ask the user to inspect inaccessible future dates.
 
 ## Current May audit scope and counts
 
 - Exact scope: May 23–31 and June 1–30 = 39 dates × 13 categories = 507 date/category rows.
-- Current branch status: **232 not researched**, **38 indexed/unverified**, **60 source conflicts**, **124 verified no entry**, **34 source cross-checked**, **11 conditional**, **8 save-dependent**.
-- Wider 192-date / 2,496-row calendar status on this branch: **1,916 not researched**, **224 indexed/unverified**, **105 source conflicts**, **143 verified no entry**, **71 source cross-checked**, **26 conditional**, **11 save-dependent**.
+- Current status: **232 not researched**, **38 indexed/unverified**, **60 source conflicts**, **124 verified no entry**, **34 source cross-checked**, **11 conditional**, **8 save-dependent**.
+- Wider 192-date / 2,496-row calendar status: **1,916 not researched**, **224 indexed/unverified**, **105 source conflicts**, **143 verified no entry**, **71 source cross-checked**, **26 conditional**, **11 save-dependent**.
 - These are research states, not gameplay completion. Preserve every row and assertion. Do not weaken tests or claim the May–June audit is complete.
 
-## May daily calendar work added on the branch
+## May daily calendar work published in v0.8.16
 
 ### Daily NPC and hangout candidates
 
@@ -31,14 +34,14 @@
   - May 29: Marie daytime; Yukiko and Chie nighttime candidates.
   - May 30: Adachi daytime and nighttime candidates; Kou/Daisuke nighttime candidate. Adachi's day/night slot remains rank-dependent; do not imply both are simultaneously available.
   - May 31: Ai and Yosuke nighttime candidates.
-- Added TenSquare3's Chie May 25 evening hangout. Preserve separate records for May 27 Ayane, May 29 Yukiko and May 31 Ai evening hangouts; do not collapse them into regular Social Link candidate lists.
+- Added TenSquare3's Chie May 25 evening hangout. Keep May 27 Ayane, May 29 Yukiko and May 31 Ai evening hangouts separate from regular daytime Social Link schedules and Neoseeker's nighttime candidate lists.
 - Candidate lists are not guarantees. Do not invent locations when the indexed source excerpt does not specify them.
 
 ### Time-sensitive and daily decisions
 
-- May 28: King Frost fusion forecast → Growth 1; Dojima Rank 3 is a candidate milestone; Pub Dishwasher and Tutor are potential night shifts if accepted and eligible. Hospital Janitor is not a Saturday shift.
-- May 29: Strength outing / Witch Detective remains save-dependent; exact TV Shopping choices are now listed: Adios Shoes ×1 + Slimming Food ×2 (¥5,980), or Medical Kit ×1 + Medicine ×4 (¥2,980). Only one set. Pub Dishwasher is the only one of the three May night jobs that runs Sunday.
-- May 30: Adachi day/night candidate conflict is explicit; Yosuke Rank 3 is a conditional milestone candidate; expired milk consumes the evening. Pub Dishwasher is the only one of the three May night jobs that runs Monday.
+- May 28: King Frost fusion forecast → Growth 1; Dojima Rank 3 is a candidate milestone; Day Care Assistant afternoon is weather-eligible if accepted (morning rain clears); Pub Dishwasher and Tutor are potential night shifts if accepted and eligible. Hospital Janitor is not a Saturday shift.
+- May 29: Strength outing / Witch Detective remains save-dependent; exact TV Shopping choices: Adios Shoes ×1 + Slimming Food ×2 (¥5,980), or Medical Kit ×1 + Medicine ×4 (¥2,980). Only one set. Pub Dishwasher is the only one of the three night jobs that runs Sunday.
+- May 30: Adachi day/night candidate conflict is explicit; Yosuke Rank 3 is a conditional milestone candidate; expired milk consumes the evening. Day Care Assistant afternoon may be available if accepted; Pub Dishwasher is the only one of the three night jobs that runs Monday.
 - May 31: Yakiniku Bento → use soy sauce; Shiisaa fusion forecast → stat increase/bonus EXP; Yukiko Rank 4 candidate; Ai/Yosuke nighttime candidates. Pub Dishwasher and Tutor are potential night shifts; Hospital Janitor is not a Tuesday shift.
 - May 26 night-access note: accept at least one night job from the board first, then speak to Dojima to unlock leaving home when he is present. Accepting a job is not the same as working a shift.
 
@@ -58,7 +61,7 @@
 - Shop stock:
   - May 29 TV Shopping offers are source-cross-checked against SAMURAI GAMERS and the Golden-specific Tanaka item list.
 - Job shifts:
-  - Day Care Assistant: Monday/Friday/Saturday afternoons in good weather; May 23, 27, 28 and 30 have weather-eligible afternoons (May 28 clears after a rainy morning). Acceptance and a completed shift are separate from Eri's Social Link.
+  - Day Care Assistant: Monday/Friday/Saturday afternoons in good weather; May 23, 27, 28 and 30 have weather-eligible afternoons (May 28 clears after a rainy morning).
   - Pub Dishwasher: any night from May 25; requirement/pay differs across sources.
   - Hospital Janitor: Wednesday–Friday nights, Diligence Rank 3.
   - Tutor: Tuesday/Thursday/Saturday nights, Understanding Rank 5.
@@ -67,12 +70,12 @@
 
 ## Immediate next actions
 
-1. Inspect the exact latest branch head and all changed files.
-2. Run the complete smoke suite on the exact latest head. Fix failures without weakening assertions.
-3. Create/review the PR. Merge only after exact-head smoke passes and the full diff is reviewed.
-4. Verify the new main commit, post-merge main smoke and GitHub Pages deployment separately.
-5. Do not claim the live site updated or browser visual QA succeeded until independently verified.
-6. Continue the remaining May daily completeness audit, especially schedule conflicts and job shifts. Then reconcile June 1–30 against the existing published v0.8.6 batch; do not restart June.
+1. Continue the remaining May daily completeness audit across all 13 categories, prioritizing actionable May 28–31 information and unresolved NPC timing/source conflicts.
+2. Audit remaining shop stock, TV Shopping dates, job-shift conflicts, missables, phone invitations and optional outings. Do not redo the May books, study, invitation, phone-trigger or optional-outing research already completed.
+3. Keep May 29's Witch Detective book event save-dependent and preserve the May 20 bookstore stock / June 11 Golden-specific restock distinction.
+4. Then reconcile June 1–30 against the existing published v0.8.6 batch; do not restart June.
+5. Keep the seven-day-ahead spoiler boundary, preserve source conflicts and platform caveats, and do not ask the user to inspect inaccessible future dates.
+6. For every substantial project update, finish with a fresh, complete copy-ready continuation prompt for the next chat.
 
 ## Permanent safeguards
 
