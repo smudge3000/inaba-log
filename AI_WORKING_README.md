@@ -5,7 +5,7 @@
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
-- Current main and PR #64 merge commit: `0bcfbcdbf69734f2bfcc754d24ccf35cc2724020`.
+- Latest app/data checkpoint (PR #64 merge commit): `0bcfbcdbf69734f2bfcc754d24ccf35cc2724020`.
 - Merged: PRs #54, #55, #56, #57, #61, #62, #63 and #64. PR #60 is closed as superseded. Never reopen or merge its stale branch.
 - PR #64 exact-head smoke [46542411710](https://github.com/smudge3000/p0gger0n1/actions/runs/46542411710) passed **684/684**. Post-merge main smoke [46542636883](https://github.com/smudge3000/p0gger0n1/actions/runs/46542636883) passed **684/684**. GitHub Pages deployment [46542635586](https://github.com/smudge3000/p0gger0n1/actions/runs/46542635586) succeeded. The service-worker cache refresh is `inaba-web-v0815-may23-31-club-route-audit-1`.
 - Deployment is verified. Independent browser visual QA/runtime inspection is unavailable and must not be claimed.
