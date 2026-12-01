@@ -200,16 +200,33 @@ const mayEveningHangoutAudit = {
   "2011-05-31": {status:"source_conflict",detail:"TenSquare3’s Social Activities Breakdown lists Ai, while its per-link Optional Events index additionally lists a Yosuke evening hangout and a follow-up conditional on the previous Yosuke hangout. Preserve both source-specific candidates instead of treating the shorter list as exhaustive. This is separate from Neoseeker’s nighttime Ai and Yosuke candidates; the guides are XBSX-labeled and do not constitute direct North American Switch observation.",sources:["socialActivities","tenSquareOptionalEventsXbsx","goldenCalendarEveningHangouts"]}
 };
 
-const juneBookDateAudit = {
+const juneBookNoEntrySources = ["TenSquare3 Books guide","RPG Site Persona 4 Golden Books guide","Megami Tensei Wiki Golden calendar"];
+const juneBookDateAudit = Object.fromEntries(Array.from({length:30},(_,i)=>{
+  const date="2011-06-"+String(i+1).padStart(2,"0");
+  return [date,{status:"verified_no_entry",detail:"No dated bookstore stock addition or date-locked book acquisition is listed for this date in the reviewed Golden-specific bookstore schedule. The separate June 3 Quest 20 book reward remains a conditional quest entry; ordinary book reading is not a dated stock event.",sources:juneBookNoEntrySources}];
+}));
+Object.assign(juneBookDateAudit,{
   "2011-06-01": {
-    detail: "English Made Easy (¥3,200) and Easy Origami (¥3,000) are both listed as June 1 bookstore stock by GameFAQs Activities and TenSquare3 Books. The older GameFAQs Activities table also lists Forever Macho on June 1, but the Golden-specific Megami Tensei Wiki item page distinguishes original Persona 4 (June 1) from Persona 4 Golden (June 11); do not add Forever Macho to June 1 Golden stock.",
-    sources: ["GameFAQs Activities guide","TenSquare3 Books guide","Megami Tensei Wiki Forever Macho item page"]
+    status:"source_cross_checked",
+    detail:"English Made Easy (¥3,200) and Easy Origami (¥3,000) are listed as June 1 bookstore stock by GameFAQs Activities, TenSquare3 Books and the Persona 4 Golden book list. The older GameFAQs Activities table also lists Forever Macho on June 1, but the Golden-specific Megami Tensei Wiki item page distinguishes original Persona 4 (June 1) from Persona 4 Golden (June 11); do not add Forever Macho to June 1 Golden stock.",
+    sources:["GameFAQs Activities guide","TenSquare3 Books guide","RPG Site Persona 4 Golden Books guide","Megami Tensei Wiki Forever Macho item page"]
+  },
+  "2011-06-03": {
+    status:"conditional_entry",
+    detail:"Quest 20, Please Feed the Cat, becomes available after Quest 18 is completed. Completing it by feeding a fish to the Samegawa Flood Plain cat and returning to Avid Reader awards The Punk's Way. The Switch walkthrough flags rain as a restriction; if Inaba Trout is being saved for Quest 32, use another fish. This is a conditional book reward available from the quest unlock onward, not a fixed June 11 deadline.",
+    sources:["GameFAQs Switch Quest guide","RPG Site Persona 4 Golden quest list","Megami Tensei Wiki Quest 20 page"]
   },
   "2011-06-11": {
-    detail: "The three listed Golden bookstore books are Forever Macho (¥1,200), 100 Ghost Stories (¥3,400) and Catching Bugs (¥1,800). The Golden-specific Megami Tensei Wiki item page confirms Forever Macho starts June 11 in P4G; its June 1 date applies to original Persona 4. Neoseeker and TenSquare3 Books also list June 11. The Golden date is cross-checked, not in-game observed.",
-    sources: ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide","Megami Tensei Wiki Forever Macho item page","Megami Tensei Wiki Golden calendar","GameFAQs Activities guide"]
+    status:"source_cross_checked",
+    detail:"The three listed Golden bookstore books are Forever Macho (¥1,200), 100 Ghost Stories (¥3,400) and Catching Bugs (¥1,800). The Golden-specific Megami Tensei Wiki item page confirms Forever Macho starts June 11 in P4G; its June 1 date applies to original Persona 4. Neoseeker and TenSquare3 Books also list June 11. Quest 20's Punk's Way reward is a separate conditional quest acquisition and can be earned from June 3 onward; June 11 is a walkthrough route choice, not its only date.",
+    sources:["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide","RPG Site Persona 4 Golden Books guide","Megami Tensei Wiki Forever Macho item page","Megami Tensei Wiki Golden calendar","GameFAQs Activities guide"]
+  },
+  "2011-06-28": {
+    status:"source_cross_checked",
+    detail:"Short on Cash and Expert Fishing are the listed June 28 Yomenaido bookstore additions. This is a dated stock change; the Tanaka June 26 TV Shopping program's Tuesday continuation is a separate shop-stock opportunity.",
+    sources:["TenSquare3 Books guide","RPG Site Persona 4 Golden Books guide","GameFAQs Activities guide","Megami Tensei Wiki Golden calendar"]
   }
-};
+});
 
 // July school/cooking answer audit. Cooking dates are the evening preparation dates,
 // not the following school-day lunch dates. Source status is reference research, not Switch
