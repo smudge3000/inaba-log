@@ -39,6 +39,21 @@ Sources:
 - [Neoseeker — Sayoko / Devil Social Link](https://www.neoseeker.com/p4golden/Sayoko_-_Devil) (indexed excerpt says the link starts on the first day of the job; conflicts with guides that require two shifts).
 - [Steam Community — Persona 4 Golden Social Links](https://steamcommunity.com/sharedfiles/filedetails/?id=2129678278) (says the Hospital Janitor job must be worked twice to start the Devil link).
 
+## May 23–31 study opportunities audit — 2026-12-01
+
+**Scope:** this category tracks dated after-school/group-study opportunities, not the ordinary at-home desk-study action.
+
+- The Megami Tensei Wiki Golden Calendar availability matrix marks Study on May 2 (Magician and Justice) but has no Study marker on May 23–31. The same page's May daily schedule lists the date-specific events for May 23–31 without a study/group-study event.
+- Neoseeker's May daily walkthrough entries for May 23–31 do not list a dated study or group-study opportunity. The monthly page is currently available only through indexed excerpts because direct retrieval returns 403.
+- Zoel's Vita day-by-day walkthrough entries for May 23–31 likewise list the day's scheduled activities without a dated study/group-study opportunity. This is a Vita guide and remains supplementary to the target North American Switch version.
+
+**Classification:** all nine May 23–31 Study opportunities rows are now `verified_no_entry`. This is limited to date-specific after-school/group study. It does **not** mean the player cannot study at home in the evening, and it is not direct North American Switch in-game confirmation.
+
+Sources:
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) (Japanese guidebook-derived availability matrix; its page warns that guidebook date discrepancies can occur).
+- [Neoseeker — May walkthrough](https://www.neoseeker.com/p4golden/May) (indexed daily excerpts; direct monthly page retrieval may return 403).
+- [Zoel — Persona 4 Golden chronological walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387) (Vita guide; supplementary date-by-date comparison).
+
 ## May 23–31 candidate and night-job cross-check — 2026-11-30
 
 This is a first source-reconciliation checkpoint, not a declaration that the May calendar is complete. The May 23–31 walkthrough candidate lists must remain separate because Neoseeker and Zoel often disagree. Neoseeker's direct monthly page currently returns HTTP 403; the details below use indexed search excerpts. Zoel's GameFAQs guide is explicitly a PlayStation Vita guide (version 0.83, updated 2013-01-14), so it is supplementary evidence, not direct North American Switch confirmation. The Megami Tensei Wiki Golden calendar is based on a Japanese P4G guidebook and itself warns that dates and availability may differ.
