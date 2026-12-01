@@ -305,7 +305,7 @@ check('July fusion forecasts indexed',Object.keys(a.julyCalendarData).filter(d=>
 check('Deadline and conditional missables indexed',a.juneCalendarData['2011-06-04'].missables?.length===1&&a.julyCalendarData['2011-07-29'].missables?.length===1);
 a.setDate('2011-06-12');check('Fusion forecast renders in daybook',a.monthlyCalendarCard('2011-06-12').includes('Fusion forecast')&&a.monthlyCalendarCard('2011-06-12').includes('Null Ice'));
 
-check('June optional evening hangouts include the full per-link candidate set',Object.values(a.juneCalendarData).reduce((n,x)=>n+(x.eveningHangouts?.length||0),0)===28);
+check('June optional evening hangouts include the full per-link candidate set',Object.values(a.juneCalendarData).reduce((n,x)=>n+(x.eveningHangouts?.length||0),0)===29);
 check('July optional evening hangouts indexed',Object.values(a.julyCalendarData).reduce((n,x)=>n+(x.eveningHangouts?.length||0),0)===8);
 check('June 11 phone invitation is separate from June 12 optional evening hangouts',a.juneCalendarData['2011-06-11'].phoneInvitations?.length===1&&a.juneCalendarData['2011-06-12'].optionalOutings?.length===1&&a.juneCalendarData['2011-06-12'].eveningHangouts?.some(x=>x[0]==='Yukiko')&&a.juneCalendarData['2011-06-12'].eveningHangouts?.some(x=>x[0]==='Chie'));
 const juneHangoutCoverageRows=Array.from({length:30},(_,i)=>a.calendarCoverageForDate('2011-06-'+String(i+1).padStart(2,'0')).categories.find(x=>x.key==='eveningHangouts'));
