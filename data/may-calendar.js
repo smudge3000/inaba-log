@@ -165,7 +165,7 @@ const mayCalendarData = {
       ["School lesson","Morning class","Available","Knowledge increases; no special answer choice is indexed for this lesson."],
       ["Fridge · expired milk","Evening at home","Available","Eating it raises Courage and consumes the evening, so it replaces other night activities."]
     ],
-    missables:["Time-limited fridge opportunity · expired milk — GameFAQs Activities (Vita) lists May 30 only; Megami Tensei Wiki Refrigerator lists May 30–June 1. Eating it raises Courage but uses the evening. Preserve the disputed availability window; this is not the Witch Detective book missable."],
+    missables:["Time-limited fridge opportunity · expired milk — GameFAQs Activities (Vita) lists May 30 only; Megami Tensei Wiki (Fandom) Refrigerator page lists May 30–June 1. Eating it raises Courage but uses the evening. Preserve the disputed availability window; this is not the Witch Detective book missable."],
     priorities:["Choose between the expired milk's Courage increase and an evening Social Link / job; eating it uses the evening."]
   },
   "2011-05-31": {
