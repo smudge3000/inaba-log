@@ -4,7 +4,7 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 
 ## Authoritative current checkpoint — v0.8.16 published (2026-12-01)
 
-- **Current main:** PR #73 (May daily calendar completeness) is merged at `f80ecfbee70674617721ac11240d64713b6cdcd5`. App version v0.8.16 is published on GitHub Pages.
+- **v0.8.16 release commit:** PR #73 (May daily calendar completeness) is merged at `f80ecfbee70674617721ac11240d64713b6cdcd5`. App version v0.8.16 is published on GitHub Pages.
 - **PR-head smoke:** exact PR #73 head `b2a6ce45cbc42cb38a40204c506378c0b99c57c5` passed **710/710** in [run #1245](https://github.com/smudge3000/p0gger0n1/actions/runs/46557286792).
 - **Post-merge main smoke:** main commit `f80ecfbee70674617721ac11240d64713b6cdcd5` passed **710/710** in [run #1247](https://github.com/smudge3000/p0gger0n1/actions/runs/46557515678).
 - **GitHub Pages:** [deployment #120](https://github.com/smudge3000/p0gger0n1/actions/runs/46557513724) completed successfully and reported https://smudge3000.github.io/p0gger0n1/. This verifies deployment, not manual browser visual QA.
