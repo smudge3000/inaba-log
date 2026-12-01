@@ -61,6 +61,8 @@ Sources:
 - The Golden Calendar's May daily schedule lists the Kanji-rescue Chariot/Strength Special Social Link Invite on May 29 only. Neoseeker and Zoel list no such special day-off invitation on May 23–28 or May 30–31; those eight dates are now `verified_no_entry` for **Special day-off invitations**. May 29 remains save-dependent.
 - Keep the May 29 accepted Strength-club outing, Witch Detective book reward, and separate Kanji-rescue Chariot/Strength special invite in their distinct categories. The optional outing is not the phone trigger or the special invite.
 
+These are guide-based classifications, not direct North American Switch in-game confirmation.
+
 Sources:
 - [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) (Japanese guidebook-derived availability matrix and daily event markers).
 - [Neoseeker — Persona 4 Golden Max Social Link Guide v1.45](https://www.neoseeker.com/p4golden/faqs/256555-persona-4-golden-max-social.html) (indexed date-by-date excerpts; direct page retrieval may return 403).
