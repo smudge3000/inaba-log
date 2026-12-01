@@ -17,6 +17,8 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - **July 1–31:** 403 rows: 307 not researched, 38 indexed/unverified, 19 verified no entry, 6 conditional, 7 source conflicts, 25 source cross-checked, 1 save-dependent. Finish July after June and before unrelated feature work.
 - **Permanent safeguards:** North American/USA Nintendo Switch target; preserve Vita/XBSX/Japanese-guidebook caveats; never fabricate NPC availability, locations, prerequisites or absences; no save/schema migration without asking; preserve localStorage, JSON backup/restore, personal defaults and encounter confirmation; never auto-store job acceptance, invitations or completed shifts; seven-day spoiler boundary; GitHub Pages only.
 
+All sections below this point are retained as historical release and implementation notes. Older “current”, “active priority” and “next” labels have been renamed where necessary; the authoritative order is May classification complete, then June reconciliation, then July completion before unrelated work.
+
 ## Historical roadmap snapshot — v0.8.15 / main 6ce905a (2026-11-30; superseded by the authoritative checkpoint above)
 
 **Verified published checkpoint:** PR #54 merged at `84af622fafaed91259a95235901122d3eed5f2da`; its exact-head smoke passed [run 46518339431](https://github.com/smudge3000/p0gger0n1/actions/runs/46518339431), post-merge main smoke passed [run 46518547125](https://github.com/smudge3000/p0gger0n1/actions/runs/46518547125), and GitHub Pages deployment succeeded [run 46518544348](https://github.com/smudge3000/p0gger0n1/actions/runs/46518544348). PR #55, #56 and #57 are also merged. Current main is `6ce905ae7302c1351b3318ec3866122ef455eb38`; main smoke [46520733360](https://github.com/smudge3000/p0gger0n1/actions/runs/46520733360) and Pages deployment [46520731771](https://github.com/smudge3000/p0gger0n1/actions/runs/46520731771) both succeeded. GitHub Pages only; never Netlify. Live visual QA is not claimed because the live site could not be loaded in this session.
@@ -43,7 +45,7 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - No save/schema migration without asking. Preserve localStorage, JSON backup/restore, personal progress defaults, encounter confirmation and accepted-quest deadline personalization. Job shifts remain reference candidates, not personal save state.
 - Use focused GitHub feature branches and PRs. Verify the exact PR head passes before merge; after merge independently verify main smoke and GitHub Pages deployment. GitHub Pages only; never Netlify.
 
-## Current priorities and next research sequence (2026-11-30; v0.8.15 published; current main a6dfe32)
+## Historical roadmap snapshot — v0.8.15 next-research note (2026-11-30; superseded by the authoritative checkpoint)
 
 **Verified published checkpoint:** PR #54 merged at `84af622fafaed91259a95235901122d3eed5f2da`; its exact-head smoke passed [run 46518339431](https://github.com/smudge3000/p0gger0n1/actions/runs/46518339431), post-merge main smoke passed [run 46518547125](https://github.com/smudge3000/p0gger0n1/actions/runs/46518547125), and Pages deployment succeeded [run 46518544348](https://github.com/smudge3000/p0gger0n1/actions/runs/46518544348). PR #55, #56, #57 and #61 are also merged. PR #61's exact smoke [46536158174](https://github.com/smudge3000/p0gger0n1/actions/runs/46536158174), post-merge main smoke [46536319226](https://github.com/smudge3000/p0gger0n1/actions/runs/46536319226), and Pages deployment [46536318802](https://github.com/smudge3000/p0gger0n1/actions/runs/46536318802) all succeeded on merge commit `a6dfe322999386276538b2facad06e36d9b58627`. Cache: `inaba-web-v0815-may28-29-invitation-audit-1`. GitHub Pages only; never Netlify. Live visual QA is not claimed because the live site could not be loaded in this session.
 
@@ -291,7 +293,7 @@ Public research documents use neutral D01–D10 labels. Exact unconfirmed story-
 - [x] Preserve manual tracking, spoiler filters and local save key; 149 simulated regression checks passed
 - [ ] Real phone and desktop layout verification; future compact calendar and combat improvements
 
-## Next — Complete daily calendar
+## Historical next milestone — Complete daily calendar (v0.6.1)
 - [ ] Every date: free/restricted time, invitations, activities, availability, weather where known, fridge, shopping, fusion forecast and deadlines
 - [ ] Cross-link relevant answers, quest radar, books and special opportunities
 - [ ] Distinguish unknown from unavailable and conditional events
@@ -474,7 +476,7 @@ Implementation note: this follow-up adds source-route examples, not guaranteed a
 - [x] Audit the primary UI routes, documentation, examples and test fixtures for identity leakage; the raw public repository source remains inspectable and is not encrypted by the UI guard.
 - [ ] Perform real iPhone, desktop browser, offline, and live GitHub Pages visual checks.
 
-## Next research priority — final June/July QA before August/September
+## Historical next-research snapshot — final June/July QA before August/September
 
 - [x] Re-read all 30 June and 31 July daytime/nighttime candidate arrays against the corresponding Neoseeker daily walkthrough sections; no Arcana-label transcription correction was identified in this pass.
 - [x] Cross-check the seven June and eight July optional evening-hangout dates against TenSquare3's published route index.
@@ -869,7 +871,7 @@ Next priority: continue filling remaining source-verifiable CP-bearing rank-up d
 
 The answer finder contains 20 total rank/progression records. The app/cache at that checkpoint was candidate v0.8.4 / `inaba-web-v084-social-answer-expansion-2`; it has since been published, as recorded in the current publication status above.
 
-## Current publication status — v0.8.6 (2026-11-30)
+## Historical publication snapshot — v0.8.6 (2026-11-30; superseded by v0.8.16)
 
 PR #37 is merged to `main` at `bea9491bc75bbc5e17ff4ef98bab47d56883c9a3`, publishing v0.8.6. GitHub Pages deployment `46427371986` succeeded and post-merge main smoke run `46427372608` passed 592/592. The June category batch is live alongside the existing Daily Plan and calendar coverage audit. Real-browser desktop/mobile QA is still outstanding. Older candidate/open/unmerged statements in dated entries are historical snapshots only.
 
@@ -935,13 +937,13 @@ The category audit source-cross-checks all 12 dates with records and marks the o
 Primary answer references are RPG Site, Push Square, PC Gamer, SAMURAI GAMERS, GameFAQs school/Activities guides and Megami Tensei Wiki's Golden cooking index. Vita and XBSX source labels are not treated as Switch-specific evidence. Switch-port reviews support broad content parity only, not direct per-answer testing. PR #41 is squash-merged to main at `2089e14c1b88161d512f5f5c7bd6a8fd841ec3b6`; v0.8.8 and cache `inaba-web-v088-july-classroom-cooking-answers-1` are on main. PR smoke run 46453334693 passed 617/617. New totals: 2,003 not researched, 238 indexed/unverified, 79 verified no entry, 32 conditional, 57 source conflicts, 36 save-dependent and 51 cross-checked. v0.8.8 is included in the verified v0.8.9 GitHub Pages deployment 46457926650; post-merge main smoke run 46457926681 passed 620/620. Code/data-path verification is complete; visual QA has not been performed. The source audit changes no save state, schema, localStorage key, backup format or spoiler boundary.
 
 
-## Active priority — May–June 2011 source completeness audit (2026-11-30)
+## Historical priority snapshot — May–June 2011 source completeness audit (2026-11-30; superseded by PR #75 and the June-then-July sequence)
 
 PR #54 is merged and independently verified on main: smoke 656/656 (https://github.com/smudge3000/p0gger0n1/actions/runs/46518547125); GitHub Pages deployment successful (https://github.com/smudge3000/p0gger0n1/actions/runs/46518544348). The May 25 Pub Dishwasher correction is published, but May 23–31 job shifts and named candidates are not fully audited.
 
 Next: finish all 13 categories across May 23–31, then continue June 1–30. Preserve Neoseeker and Zoel as separate candidate lists; Neoseeker pages currently require indexed excerpts (direct fetch 403), and Zoel is explicitly a Vita guide. PR #55 now indexes named June candidates and location guidance; the remaining 12 June categories still need date-by-date review. Keep source disagreements, conditional/save-dependent availability, phone triggers, invitations, hangouts and outings distinct. Do not mark an empty category as verified absent without source-complete evidence. See SOURCES.md and the current handoff in AI_WORKING_README.md.
 
 
-## Active priority — May–June job shifts and remaining category audit (2026-11-30)
+## Historical priority snapshot — May–June job shifts and remaining category audit (2026-11-30; superseded by PR #75 and the June-then-July sequence)
 
 PR #57 adds date-specific potential shifts for May 23–31 and June 1–30 and surfaces the Pub Dishwasher gate disagreement. After it is verified and merged, finish May 23–31 across all 13 categories and continue the remaining June categories. June named candidate/location labels were added in PR #55; they are source-listed candidates, not guaranteed appearances or direct Switch observations.
