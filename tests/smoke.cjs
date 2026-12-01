@@ -888,6 +888,11 @@ a.setDate('2011-05-26');
 
 const calendarCoveragePage=a.coveragePage();
 check('Coverage roadmap shows the aggregate 192-date, 13-category calendar audit',calendarCoveragePage.includes('Calendar completeness · 192 dates')&&calendarCoveragePage.includes('Study opportunities')&&calendarCoveragePage.includes('Part-time job shifts')&&calendarCoveragePage.includes('Verified no entry'));
+const mayJuneAuditDates=Array.from({length:9},(_,i)=>'2011-05-'+String(23+i).padStart(2,'0')).concat(Array.from({length:30},(_,i)=>'2011-06-'+String(i+1).padStart(2,'0')));
+const mayJuneAuditMatrix=mayJuneAuditDates.map(date=>({date,categories:a.calendarCoverageForDate(date).categories.map(x=>[x.key,x.status])}));
+const mayJuneAuditStatusCounts=mayJuneAuditMatrix.flatMap(x=>x.categories).reduce((out,x)=>{out[x[1]]=(out[x[1]]||0)+1;return out;},{});
+check('May–June audit matrix enumerates exactly 39 dates and 507 category rows',mayJuneAuditMatrix.length===39&&mayJuneAuditMatrix.every(x=>x.categories.length===13)&&Object.values(mayJuneAuditStatusCounts).reduce((n,x)=>n+x,0)===507);
+console.log('MAY_JUNE_507_AUDIT_MATRIX '+JSON.stringify({dates:mayJuneAuditMatrix.length,rows:Object.values(mayJuneAuditStatusCounts).reduce((n,x)=>n+x,0),statusCounts:mayJuneAuditStatusCounts,byDate:mayJuneAuditMatrix}));
 check('v0.8.15 app labels and service-worker cache are synchronized',html.includes('App version 0.8.15')&&html.includes('v0.8.15')&&sw.includes('inaba-web-v0815-may23-31-club-route-audit-1')&&!sw.includes('inaba-web-v089-persona-smart-search-1'));
 // Keep the repository handoff and next-chat continuation assertions synchronized with the current published checkpoint.
 check('README records the current v0.8.15 PR #64 publication checkpoint and exact main Actions runs',readme.includes('**Published:** v0.8.15')&&readme.includes('0bcfbcdbf69734f2bfcc754d24ccf35cc2724020')&&readme.includes('46542636883')&&readme.includes('46542635586')&&readme.includes('684/684')&&readme.includes('inaba-web-v0815-may23-31-club-route-audit-1'));
