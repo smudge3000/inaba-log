@@ -30,15 +30,15 @@
 ## May 23–31 completeness audit — every category now classified
 
 - Exact scope: 9 dates × 13 categories = **117 rows**.
-- Current candidate-branch status: **72 verified no entry**, **25 source conflicts**, **8 source cross-checked**, **5 save-dependent**, **3 indexed/unverified**, **4 conditional**, **0 not researched**.
+- Current candidate-branch status: **72 verified no entry**, **26 source conflicts**, **8 source cross-checked**, **5 save-dependent**, **2 indexed/unverified**, **4 conditional**, **0 not researched**.
 - These are research classifications, not gameplay completion. Keep unresolved source conflicts visible; do not turn indexed candidates into guarantees.
-- May 23–31 + June 1–30 = **39 dates × 13 categories = 507 rows**. Candidate-branch status: **221 not researched**, **33 indexed/unverified**, **65 source conflicts**, **132 verified no entry**, **35 source cross-checked**, **13 conditional**, **8 save-dependent**.
-- Wider 192-date / 2,496-row status on this branch: **1,966 not researched**, **170 indexed/unverified**, **110 source conflicts**, **151 verified no entry**, **60 source cross-checked**, **28 conditional**, **11 save-dependent**.
+- May 23–31 + June 1–30 = **39 dates × 13 categories = 507 rows**. Candidate-branch status: **221 not researched**, **32 indexed/unverified**, **66 source conflicts**, **132 verified no entry**, **35 source cross-checked**, **13 conditional**, **8 save-dependent**.
+- Wider 192-date / 2,496-row status on this branch: **1,966 not researched**, **169 indexed/unverified**, **111 source conflicts**, **151 verified no entry**, **60 source cross-checked**, **28 conditional**, **11 save-dependent**.
 
 ### May optional evening hangouts
 
 - May 23: Kou (Basketball) / Daisuke (Football/Soccer). Only the joined-club character applies. TenSquare3's per-link index gives a Basketball rank condition; the Football entry does not list the same gate. The separate Social Activities Breakdown lists Daisuke only.
-- May 24: Yosuke; the per-link index also lists a follow-up requiring the previous hangout.
+- May 24: Yosuke and Ai (Moon). The per-link index lists both, while the separate Social Activities Breakdown has no May 24 entry; Yosuke also has a follow-up requiring the previous hangout.
 - May 25: Chie; listed by both TenSquare3 indexes.
 - May 26: no separate optional evening hangout in the two reviewed indexes. This is not a claim that no regular nighttime Social Link or job is available.
 - May 27: Yosuke, Yukiko and Ayane (Music Club) / Yumi (Drama Club). Yosuke and Yukiko have follow-up events requiring the previous hangout; Yumi has a route/rank condition. The shorter Social Activities index lists Ayane only.
