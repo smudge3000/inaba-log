@@ -576,6 +576,8 @@ spoilerAuditApp.state.reveal={...(spoilerAuditApp.state.reveal||{}),confirmedIde
 spoilerAuditApp.state.links=Object.fromEntries(Object.keys(spoilerAuditApp.state.links||{}).map(k=>[k,0]));
 spoilerAuditApp.state.roster=[];
 spoilerAuditApp.state.seen={};
+const clubRouteIdentityRows=['Kou','Daisuke','Ayane','Yumi'].map(name=>spoilerAuditApp.spoilerIdentityCatalog().find(entry=>entry.name===name));
+check('Strength and Sun club-route names are classified as Social Link identities, not future-story spoilers',clubRouteIdentityRows.every(entry=>entry?.type==='social'&&entry.arcana===(['Kou','Daisuke'].includes(entry.name)?'Strength':'Sun')));
 spoilerAuditApp.state.rescued=false;
 spoilerAuditApp.state.done={...(spoilerAuditApp.state.done||{}),spoilerEncounter1Reached:false,spoilerEncounter2Reached:false,spoilerOptionalEncounterReached:false,spoilerThirdDungeonReached:false,bathhouseFloorReached:0};
 spoilerAuditApp.render();
