@@ -115,12 +115,54 @@ const julyDailyMeetings={
 "30":[["Chariot","Lovers","Emperor","Temperance","Aeon"],["Justice","Tower","Hanged Man"],"The daily walkthrough lists separate daytime and nighttime candidates."],
 "31":[["Emperor","Lovers","Death","Aeon"],["Justice","Priestess","Chariot"],"Evening activity and new-model interactions are separate from the listed meetings."]
 };
+
+const julyNamedCandidateMap = {
+  Magician:["Yosuke","Classroom Building 2F (school days) / Junes or Shopping District North (days off)","Yosuke's daytime location changes with the school/day-off schedule."],
+  Priestess:["Yukiko","Classroom Building 1F (school days) / Shopping District South (days off)","Rain and story state can affect outdoor availability."],
+  Emperor:["Kanji","Practice Building 1F (school days) / Shopping District North near Tatsumi Textiles (days off)","Kanji's link requires the earlier school introduction; rain and story state can affect availability."],
+  Hierophant:["Dojima","Dojima Residence · living room","Dojima's home availability is story-dependent and competes with Nanako for the same family evening."],
+  Chariot:["Chie","Yasogami High · school rooftop (school days) / Shopping District South (days off)","Rain and story state can affect outdoor availability."],
+  Justice:["Nanako","Dojima Residence · living room","Nanako's home availability is story/dungeon-dependent and competes with Dojima for the same family evening."],
+  Strength:["Kou/Daisuke","Sports Field / Classroom Building 2F (school days) / Shopping District North (days off)","Kou Ichijo is the Basketball route; Daisuke Nagase is the Soccer route. Only the character matching the joined club is available; weather and route requirements apply."],
+  "Hanged Man":["Naoki","Yasogami High · Classroom Building 1F (initial conversations) / Shopping District North near Konishi Liquor (later meetings)","Requires the post-June-8 introduction; the Social Link itself requires Understanding Rank 3."],
+  Death:["Hisano","Samegawa Flood Plain · Riverbank","Sunday/holiday daytime route; requires Devil Social Link Rank 4 before the Death link can begin."],
+  Temperance:["Eri","South Shopping District · Bus Stop (Daycare job)","Requires accepting the Daycare job. The daily candidate list does not prove the job was accepted or that a shift was completed."],
+  Devil:["Sayoko","South Shopping District · Bus Stop (Hospital Janitor job)","Requires accepting the Hospital Janitor job and progressing the initial work events; a candidate is not proof of job acceptance or Social Link activation."],
+  Tower:["Shu","South Shopping District · Bus Stop (Tutor job)","Requires accepting the Tutor job; a candidate is not proof of job acceptance or Social Link activation."],
+  Sun:["Ayane/Yumi","Yasogami High · Practice Building (Music/Drama club)","Ayane Matsunaga is the Music route; Yumi Ozawa is the Drama route. Only the character matching the joined club is available; the floor differs across location references."],
+  Moon:["Ai","Yasogami High · Classroom Building 1F near the shoe lockers","Requires Strength Social Link Rank 4 and Courage Rank 3 to begin; cut-class invitations are conditional."],
+  Jester:["Adachi","Junes entrance (daytime) / Moel Gas Station (nighttime)","Adachi is available only on specific dates; daytime/nighttime rank events depend on current rank and story state. Do not treat every generic candidate listing as a guaranteed Social Link opportunity."],
+  Aeon:["Marie","Shopping District South · outside the Velvet Room","Requires the Aeon link to be unlocked; Velvet Room/poem interactions and outdoor meeting candidates are distinct."],
+  Lovers:["Rise","Yasogami High · Classroom Building 1F (weekdays) / Shopping District South (Sundays and holidays)","Automatically unlocks July 23. Regular weekly availability references list Friday, Saturday and Sunday, with rainy-day restrictions; the July 25 Neoseeker candidate is retained as a source conflict, not a guaranteed meeting."]
+};
+const julyNightHangoutArcanas = new Set(["Magician","Priestess","Chariot","Emperor","Strength","Sun","Moon"]);
+function julyNamedMeetingRows(arcanas,date,slot){
+  return arcanas.flatMap(arcana=>{
+    const entry=julyNamedCandidateMap[arcana];
+    if(!entry)return [[arcana+" Arcana",slot,"Neoseeker July candidate; exact identity/location not independently confirmed."]];
+    const [name,dayLocation,condition]=entry;
+    let location=dayLocation;
+    let note=condition+" Neoseeker's date-specific list is a candidate list, not a guarantee.";
+    if(slot==="Nighttime"){
+      if(["Justice","Hierophant"].includes(arcana))location="Dojima Residence · living room";
+      else if(arcana==="Jester")location="Moel Gas Station (rank-dependent nighttime Adachi event)";
+      else if(["Devil","Tower","Temperance"].includes(arcana))location="South Shopping District · Bus Stop / relevant job site";
+      else if(julyNightHangoutArcanas.has(arcana))location="Central Shopping District · optional evening hangout (not automatically a Social Link rank-up)";
+      else location="Nighttime candidate · exact meeting location not independently confirmed";
+    }else if(arcana==="Jester")location="Junes Department Store entrance (date- and rank-dependent)";
+    if(arcana==="Justice"||arcana==="Hierophant")note+=" Dojima and Nanako compete for the same family evening; actual availability depends on story/dungeon state.";
+    if(["Devil","Tower","Temperance"].includes(arcana))note+=" Keep the job opportunity, accepted job, completed shift and Social Link activation as separate states.";
+    if(arcana==="Lovers"&&date==="2011-07-25")note+=" SOURCE CONFLICT: Neoseeker lists Rise on Monday July 25, while independent weekly-availability references list Friday/Saturday/Sunday only. Preserve as a candidate, not a guaranteed meeting.";
+    if(arcana==="Jester")note+=" Cross-check Adachi's separate date-specific July list (July 2, 4, 5, 12, 14, 24 and 25); rank determines whether a daytime or nighttime event is relevant.";
+    return [[name,location,note]];
+  });
+}
 for(const [day,[dayArcana,nightArcana,note]] of Object.entries(julyDailyMeetings)){
  const record=julyCalendarData["2011-07-"+day];
- record.dayLinks=dayArcana.map(arc=>[arc+" Arcana","Daytime","Neoseeker daily walkthrough candidate; conditional, not guaranteed."]);
- record.nightLinks=nightArcana.map(arc=>[arc+" Arcana","Nighttime","Neoseeker daily walkthrough candidate; conditional, not guaranteed."]);
- record.availabilitySource="Neoseeker July daily walkthrough";
- record.availabilityNotes=note;
+ record.dayLinks=julyNamedMeetingRows(dayArcana,"2011-07-"+day,"Daytime");
+ record.nightLinks=julyNamedMeetingRows(nightArcana,"2011-07-"+day,"Nighttime");
+ record.availabilitySource="Neoseeker July daily walkthrough; LUDO.guide cross-check (July 1–16); independent Social Link location and prerequisite references";
+ record.availabilityNotes=note+" LUDO.guide independently cross-checks the July 1–16 daily lists; July 17–31 remains indexed from Neoseeker. These are source-listed candidates, not guaranteed appearances or rank-ups. Rank, club route, weather, job acceptance, dungeon and fixed-story restrictions still apply.";
 }
 julyCalendarData["2011-07-11"].studyActivities=[["Group study","Fixed daytime story event","Neoseeker and the community-verified Ludo July walkthrough both record studying with the group during the story-occupied daytime slot; this does not create an extra free-time Social Link meeting."]];
 julyCalendarData["2011-07-12"].studyActivities=[["Yosuke, Chie or Yukiko","After-school study","Choose one of the listed study opportunities. TenSquare3's XBSX per-Social-Link tables independently index July 12 Study entries under Yosuke, Chie and Yukiko. Ludo records a separate at-home evening study session, not the same event."]];

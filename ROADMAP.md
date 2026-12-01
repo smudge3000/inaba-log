@@ -950,3 +950,10 @@ Next: finish all 13 categories across May 23–31, then continue June 1–30. Pr
 ## Historical priority snapshot — May–June job shifts and remaining category audit (2026-11-30; superseded by PR #75 and the June-then-July sequence)
 
 PR #57 adds date-specific potential shifts for May 23–31 and June 1–30 and surfaces the Pub Dishwasher gate disagreement. After it is verified and merged, finish May 23–31 across all 13 categories and continue the remaining June categories. June named candidate/location labels were added in PR #55; they are source-listed candidates, not guaranteed appearances or direct Switch observations.
+
+
+## July NPC daytime/nighttime availability — published v0.8.20
+
+The July 1–31 daily candidate lists now display named people and locations/conditions. Neoseeker supplies the full month; LUDO.guide cross-checks July 1–16. July 17–31 remains Neoseeker-indexed. The lists are conditional candidates, not guarantees or direct Switch observations.
+
+Preserved: club-route alternatives, Adachi's separate date-specific list, Rise's July 25 source conflict, Dojima/Nanako shared-evening constraints, job-gated NPC distinctions, and optional evening hangouts versus actual Social Link rank-ups. Next July priority: complete the part-time job shift audit across all 31 dates, then optional outings/missables and remaining walkthrough references.
