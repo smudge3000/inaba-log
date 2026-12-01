@@ -26,7 +26,7 @@
 
 ### PR #75 and #76
 
-- PR #73 (Expand May daily calendar completeness audit beyond books) is merged at `f80ecfbee70674617721ac11240d64713b6cdcd5`. Its exact tested head was `b2a6ce45cbc42cb38a40204c506378c0b99c57c5`; PR-head smoke #1245 passed 710/710.
+- PR #73 (Expand May daily calendar completeness audit beyond books) is merged at `f80ecfbee70674617721ac11240d64713b6cdcd5`. Its exact tested head was `b2a6ce45cbc42cb38a40204c506378c0b99c57c5`; PR-head smoke [#1245](https://github.com/smudge3000/p0gger0n1/actions/runs/46557286792) passed 710/710. Post-merge main smoke [#1247](https://github.com/smudge3000/p0gger0n1/actions/runs/46557515678) passed 710/710; Pages deployment #120 [run 46557513724](https://github.com/smudge3000/p0gger0n1/actions/runs/46557513724) succeeded.
 - PR #74's documentation publication checkpoint is merged at `40dd05a0fb8f8f98f03cb7a954ee124b8a27e9c3`.
 - PR #75 added the May per-link optional evening-hangout candidates and completed May dated shop-stock classifications.
 - PR #76 updated README.md, ROADMAP.md and this handoff to distinguish main from last-confirmed-live state.
