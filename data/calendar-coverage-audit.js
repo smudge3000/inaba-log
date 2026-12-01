@@ -10,6 +10,9 @@ const calendarCoverageSourceLabels = {
   neoseekerJune: "Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)",
   samuraiJuly: "SAMURAI GAMERS July walkthrough",
   neoseekerJuly: "Neoseeker July walkthrough",
+  tenSquareJulyXbsx: "GameFAQs TenSquare3 July walkthrough (XBSX heading; shared Golden reference only)",
+  tenSquareTanakaXbsx: "GameFAQs TenSquare3 Tanaka’s Amazing Commodities guide (XBSX heading; shared Golden reference only)",
+  twinfiniteBooks: "Twinfinite Persona 4 Golden all-books guide",
   zoelJulyVita: "Zoel/GameFAQs Persona 4 Golden walkthrough (Vita guide; supplementary only)",
   neoseekerAugust: "Neoseeker August walkthrough",
   neoseekerSeptember: "Neoseeker September walkthrough",
@@ -22,7 +25,7 @@ const calendarCoverageSourceLabels = {
   goldenCalendarDayOffInvites: "Megami Tensei Wiki Golden calendar (Japanese guidebook-derived; Special Invite markers)",
   steamSocialLinkSchedule: "HayateButler Steam Community Complete Social Link Schedule (removed Steam community page; supplementary only)",
   goldenCalendarEveningHangouts: "Megami Tensei Wiki Golden calendar (Japanese guidebook-derived; date-specific evening availability and Shopping District context)",
-  tenSquareBooks: "TenSquare3 Books guide",
+  tenSquareBooks: "TenSquare3 Books guide (XBSX heading; shared Golden reference only)",
   tanakaCommodities: "Megami Tensei Wiki Tanaka’s Amazing Commodities page (Persona 4 Golden dated offers)",
   tenSquareCostumes: "TenSquare3 Costumes guide",
   keyDates: "Key-date reference",
@@ -490,6 +493,40 @@ function calendarCoverageJobShiftRecord(date, record, month) {
     ]
   };
 }
+
+const julyBookNoEntrySources = ["tenSquareBooks","neoseekerJuly","rpgSiteQuestGuide","hXcHectorBooks","playstationTrophiesPs4","twinfiniteBooks"];
+const julyBookDateAudit = Object.fromEntries(Array.from({length:31},(_,i)=>{
+  const date="2011-07-"+String(i+1).padStart(2,"0");
+  return [date,{status:"verified_no_entry",detail:"No new date-specific bookstore stock or book-unlock event is listed for this date in the complete book-acquisition indexes and July walkthrough sources. This is scoped to new dated book events only: the Guide to Pests reward unlocked by Quest 34 on July 3 may still be claimed later if that quest remains incomplete.",sources:julyBookNoEntrySources}];
+}));
+Object.assign(julyBookDateAudit,{
+  "2011-07-03":{status:"conditional_entry",detail:"Guide to Pests becomes available through Quest 34 from July 3, after Quest 20 is complete; trade five Thick Hides for Hard Boots with the Avid Reader. The reward can be claimed later if Quest 34 remains open. One XBSX daily walkthrough records a July 4 completion in its own route; that is a later completion date, not a later unlock date.",sources:["tenSquareBooks","neoseekerJuly","rpgSiteQuestGuide","hXcHectorBooks","playstationTrophiesPs4","twinfiniteBooks","tenSquareJulyXbsx"]},
+  "2011-07-15":{status:"source_cross_checked",detail:"Yomenaido Bookstore restock: Man of History (¥1,200) (Courage) and Home Gardening (¥3,600) (crops mature one day sooner). The July datebook also has a separate conditional room-entry phone trigger for the July 17 Strength invitation; do not merge that trigger with the bookstore stock event.",sources:["tenSquareBooks","neoseekerJuly","ludoJuly","playstationTrophiesPs4","twinfiniteBooks"]},
+  "2011-07-17":{status:"conditional_entry",detail:"Poly-land is a conditional, missable Strength-invitation book reward. Check the room on July 15, receive and accept the July 17 invitation, then choose the allergy response. TenSquare3 Books gives “You're allergic to math”; the July daily walkthroughs use “I'm allergic to math”. The July 15 Strength-rank thresholds differ by club route/source; see the invitation-trigger audit and do not assume one universal gate.",sources:["tenSquareBooks","neoseekerJuly","samuraiJuly","tenSquareJulyXbsx","playstationTrophiesPs4","hXcHectorBooks"]}
+});
+
+const julyShopStockSources = ["tenSquareJulyXbsx","neoseekerJuly"];
+const julyShopStockAudit = Object.fromEntries(Array.from({length:31},(_,i)=>{
+  const date="2011-07-"+String(i+1).padStart(2,"0");
+  return [date,{status:"indexed_unverified",detail:"The reviewed July daily walkthrough and Tanaka schedule do not itemize a date-specific stock change for this date. This remains indexed/unverified, not a verified absence; do not infer that every shop's stock is unchanged.",sources:julyShopStockSources}];
+}));
+Object.assign(julyShopStockAudit,{
+  "2011-07-01":{status:"indexed_unverified",detail:"Daidara Metalworks is listed as open late tonight. The source does not itemize a new stock change, so retain this as an access-hours note rather than inventing an item restock.",sources:["tenSquareJulyXbsx","neoseekerJuly"]},
+  "2011-07-03":{status:"source_cross_checked",detail:"Tanaka TV Shopping starts today. Choose one set only: Armada Bustier ×1 + Giant Candy ×2 (¥20,800), or Peach Seed ×30 + Soul Drop ×10 (¥2,980). The same offer window runs through Tuesday, July 5; it is not a new bundle on Monday or Tuesday.",sources:["tanakaCommodities","tenSquareTanakaXbsx","samuraiJuly","neoseekerJuly","goldenCalendar"]},
+  "2011-07-04":{status:"conditional_entry",detail:"Continuation of the July 3 Tanaka offer if no set has already been ordered; only one set may be purchased, and the window ends July 5. The XBSX July walkthrough also records a vending-machine refill today; that refill is source-indexed, not direct Switch observation.",sources:["tanakaCommodities","tenSquareTanakaXbsx","tenSquareJulyXbsx"]},
+  "2011-07-05":{status:"conditional_entry",detail:"Final day of the July 3 Tanaka offer window. The same two July 3 sets remain available only if no set has already been ordered; this is not a second purchase or new Tuesday bundle.",sources:["tanakaCommodities","tenSquareTanakaXbsx"]},
+  "2011-07-11":{status:"source_cross_checked",detail:"Tanaka TV Shopping is first accessible today. Choose one set only: Blessed Hands ×1 + Giant Candy ×2 (¥39,800), or Growth 2 ×1 + Hell Magatama ×2 (¥24,800). The Golden Tanaka source notes TV cannot be used on Sunday July 10; do not move this offer to July 10. The three-day program's remaining accessible continuation is July 12.",sources:["tanakaCommodities","tenSquareTanakaXbsx","samuraiJuly","neoseekerJuly"]},
+  "2011-07-12":{status:"conditional_entry",detail:"Continuation of the July 11 Tanaka offer if no set has already been ordered; only one set may be purchased. The XBSX July walkthrough also records a vending-machine refill today; it is source-indexed, not direct Switch observation.",sources:["tanakaCommodities","tenSquareTanakaXbsx","tenSquareJulyXbsx"]},
+  "2011-07-15":{status:"source_cross_checked",detail:"Yomenaido Bookstore restock: Man of History (¥1,200) and Home Gardening (¥3,600). These are dated stock additions, separate from the conditional July 17 Poly-land invitation reward.",sources:["tenSquareBooks","neoseekerJuly","ludoJuly","playstationTrophiesPs4","twinfiniteBooks"]},
+  "2011-07-17":{status:"source_cross_checked",detail:"Tanaka TV Shopping starts today. Choose one set only: Purple Suit ×1 + Giant Candy ×2 (¥20,800), or Diamond Shield ×2 + Heavy Soup ×6 (¥8,800). The same offer continues through Tuesday, July 19; the July 18 daily-walkthrough listing is consistent with this continuation, not a second bundle.",sources:["tanakaCommodities","tenSquareTanakaXbsx","samuraiJuly","neoseekerJuly","goldenCalendar"]},
+  "2011-07-18":{status:"conditional_entry",detail:"Continuation of the July 17 Tanaka offer if no set has already been ordered. The XBSX daily walkthrough lists the same Purple Suit / Diamond Shield offer today; the Tanaka table and other July guides date the offer's start to July 17. Treat July 18 as the second day of the same three-day window, not a second offer.",sources:["tanakaCommodities","tenSquareTanakaXbsx","tenSquareJulyXbsx","samuraiJuly","neoseekerJuly"]},
+  "2011-07-19":{status:"conditional_entry",detail:"Final day of the July 17 Tanaka offer window. The same Purple Suit / Diamond Shield choice remains available only if no set has already been ordered; this falls on the exam-restricted day, so TV access is story-restricted and not guaranteed.",sources:["tanakaCommodities","tenSquareTanakaXbsx"]},
+  "2011-07-24":{status:"source_cross_checked",detail:"Tanaka TV Shopping starts today. Choose one set only: Kitchen Knife ×1 + Giant Candy ×2 (¥11,800), or Second Maid ×24 + Dr Salt NEO ×24 (¥7,800). The Housewife's seed rotation adds Eggplant Seedling (¥3,000; one harvest; nine days to mature), and the XBSX July walkthrough records vending machines refilled today. The Tanaka offer continues through July 26.",sources:["tanakaCommodities","tenSquareTanakaXbsx","tenSquareJulyXbsx","samuraiJuly","neoseekerJuly","goldenCalendar"]},
+  "2011-07-25":{status:"conditional_entry",detail:"Continuation of the July 24 Tanaka offer if no set has already been ordered; only one set may be purchased. The July 24 Housewife seed rotation and vending-machine refill are separate stock notes, not new July 25 items.",sources:["tanakaCommodities","tenSquareTanakaXbsx","tenSquareJulyXbsx"]},
+  "2011-07-26":{status:"conditional_entry",detail:"Final day of the July 24 Tanaka offer window. The same Kitchen Knife / Second Maid choice remains available only if no set has already been ordered; the investigation evening is home-only, so TV access is not guaranteed.",sources:["tanakaCommodities","tenSquareTanakaXbsx"]},
+  "2011-07-31":{status:"source_cross_checked",detail:"Tanaka TV Shopping starts today. Choose one set only: Maneki Neko ×1 + Giant Candy ×2 (¥7,980), or Smart Bomb ×2 + Super Sonic ×2 (¥6,980). The same three-day offer window continues through August 2; only July 31 falls within this audit month.",sources:["tanakaCommodities","tenSquareTanakaXbsx","samuraiJuly","neoseekerJuly","goldenCalendar"]}
+});
+
 function calendarCoverageDatebookRecord(date) {
   if (typeof mayCalendarData !== "undefined" && mayCalendarData[date]) return mayCalendarData[date];
   if (typeof juneCalendarData !== "undefined" && juneCalendarData[date]) return juneCalendarData[date];
@@ -561,7 +598,9 @@ function calendarCoverageForDate(date) {
     if (key === "books" && datedBooks.length) status = "indexed_unverified";
     if (key === "books" && month === "05" && mayBookDateAudit[date]) status = mayBookDateAudit[date].status;
     if (key === "books" && month === "06" && juneBookDateAudit[date]?.status) status = juneBookDateAudit[date].status;
+    if (key === "books" && month === "07" && julyBookDateAudit[date]?.status) status = julyBookDateAudit[date].status;
     if (key === "shopStock" && month === "06" && juneShopStockStatus[date]) status = juneShopStockStatus[date];
+    if (key === "shopStock" && month === "07" && julyShopStockAudit[date]?.status) status = julyShopStockAudit[date].status;
     if (key === "walkthroughReferences" && sources.length) status = sourceConflict ? "source_conflict" : "indexed_unverified";
     if (key === "fusionForecast" && month === "06" && calendarCoverageHasContent(value)) status = "indexed_unverified";
     if (key === "fusionForecast" && month === "06" && [2,3,4,7,9,10,12,13,14,21,24,28,30].some(day => date === "2011-06-"+String(day).padStart(2,"0"))) {
@@ -662,6 +701,10 @@ function calendarCoverageForDate(date) {
         value = juneBookDateAudit[date].detail;
         detail = juneBookDateAudit[date].detail;
         sourceLabels = juneBookDateAudit[date].sources;
+      } else if (month === "07" && julyBookDateAudit[date]) {
+        value = julyBookDateAudit[date].detail;
+        detail = julyBookDateAudit[date].detail;
+        sourceLabels = julyBookDateAudit[date].sources.map(calendarCoverageSourceDisplay);
       } else {
         value = datedBooks;
         detail = datedBooks.length ? "A dated book entry exists; verify first availability, stock, price and acquisition route." : "";
@@ -672,9 +715,9 @@ function calendarCoverageForDate(date) {
       detail = value ? (record?.availabilityNotes || dateNote.note || "A monthly/datebook source reference is attached; daily candidate lists remain route-specific.") : "";
       sourceLabels = sources.map(calendarCoverageSourceDisplay);
     } else if (key === "shopStock") {
-      value = month === "05" ? mayShopStockAudit[date] || null : month === "06" ? juneShopStockAudit[date] : null;
-      detail = month === "05" ? mayShopStockAudit[date]?.detail || "" : juneShopStockAudit[date] || "";
-      sourceLabels = month === "05" ? mayShopStockAudit[date]?.sources || [] : juneShopStockSources[date] || [];
+      value = month === "05" ? mayShopStockAudit[date] || null : month === "06" ? juneShopStockAudit[date] : month === "07" ? julyShopStockAudit[date]?.detail : null;
+      detail = month === "05" ? mayShopStockAudit[date]?.detail || "" : month === "06" ? juneShopStockAudit[date] || "" : month === "07" ? julyShopStockAudit[date]?.detail || "" : "";
+      sourceLabels = month === "05" ? mayShopStockAudit[date]?.sources || [] : month === "06" ? juneShopStockSources[date] || [] : month === "07" ? (julyShopStockAudit[date]?.sources || []).map(calendarCoverageSourceDisplay) : [];
     } else if (key === "jobShifts") {
       const shiftRecord = month === "05" ? calendarCoverageMayJobShiftRecord(date, record) : month === "06" ? calendarCoverageJuneJobShiftRecord(date, record) : null;
       value = shiftRecord ? shiftRecord.value : null;

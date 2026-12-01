@@ -1,15 +1,16 @@
-# CURRENT HANDOFF — v0.8.18 published; May and June complete; July next (2026-12-01)
+# CURRENT HANDOFF — v0.8.18 live; PR #79 candidate classifies July books and shop stock (2026-12-01)
 
 ## Repository and publication
 
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
-- Current main commit after PR #77: `de2af9b207b077989042b00a8275ac7513dc3816`.
+- Current main commit after PR #78: `6090931af73ff00160d238bddaa912c2e8e99173`.
 - Main app version: v0.8.18; **v0.8.18 is confirmed live**.
-- Post-merge main smoke #1305 [run 46686518323](https://github.com/smudge3000/p0gger0n1/actions/runs/46686518323) passed **736/736**. GitHub Pages deployment #124 [run 46686514000](https://github.com/smudge3000/p0gger0n1/actions/runs/46686514000) succeeded for the same main commit.
+- Post-merge main smoke #1309 [run 46688662639](https://github.com/smudge3000/p0gger0n1/actions/runs/46688662639) passed **736/736**. GitHub Pages deployment #125 [run 46688659099](https://github.com/smudge3000/p0gger0n1/actions/runs/46688659099) succeeded for the same main commit.
 - Live service-worker cache: `inaba-web-v0818-june-daily-calendar-completeness-1`.
-- PR #77 was squash-merged as `de2af9b207b077989042b00a8275ac7513dc3816`. Exact PR head `d73933351ed827547a6a9088f26bde0746479ede`; exact-head smoke #1304 [run 46686214443](https://github.com/smudge3000/p0gger0n1/actions/runs/46686214443) passed **736/736**.
+- PR #77 completed June classification and was squash-merged as `de2af9b207b077989042b00a8275ac7513dc3816`; PR #78 was squash-merged as `6090931af73ff00160d238bddaa912c2e8e99173` to refresh the four documentation files and current handoff.
+- **PR #79 candidate:** branch `audit/july-books-shopstock-2026-12-01`; app v0.8.19 candidate, cache `inaba-web-v0819-july-books-shopstock-1`. It adds July books/shop-stock coverage, daily details, source/platform notes and regression tests. It is not live until exact-head checks pass, it merges, and GitHub Pages deploys.
 - No manual browser visual QA has been performed or claimed.
 
 ## User progress and spoiler boundary
@@ -29,7 +30,21 @@
 - PR #74's documentation publication checkpoint is merged at `40dd05a0fb8f8f98f03cb7a954ee124b8a27e9c3`.
 - PR #75 added the May per-link optional evening-hangout candidates and completed May dated shop-stock classifications.
 - PR #76 updated README.md, ROADMAP.md and this handoff to distinguish main from last-confirmed-live state.
-- Both are merged. Post-merge main smoke #1280 passed 715/715 and Pages deployment #123 succeeded for commit 378c4ea5; v0.8.17 is live.
+- Both are merged. Post-merge main smoke #1280 passed 715/715 and Pages deployment #123 succeeded for commit 378c4ea5; v0.8.17 was live before the later v0.8.18 release.
+
+### PR #78 — v0.8.18 documentation checkpoint
+
+PR #78 is merged as `6090931af73ff00160d238bddaa912c2e8e99173`. Post-merge main smoke #1309 passed 736/736 and GitHub Pages deployment #125 succeeded. The four documentation files now agree that May and June classifications are complete and July is the remaining calendar priority.
+
+### PR #79 candidate — July books and shop stock (not yet published)
+
+Candidate branch: `audit/july-books-shopstock-2026-12-01`.
+
+- App candidate: v0.8.19; cache `inaba-web-v0819-july-books-shopstock-1`.
+- Books: all 31 July dates classified — 28 verified no new dated book event, July 3 Guide to Pests conditional on Quest 34 / Quest 20, July 15 Man of History and Home Gardening stock cross-checked, July 17 Poly-land conditional and missable.
+- Shop stock / TV Shopping: all 31 July dates classified — 18 indexed/unverified, six source-cross-checked dates, seven conditional Tanaka continuation dates. Five Tanaka offer starts and one-set-only purchase windows are recorded; July 11's Sunday TV restriction, July 18 continuation, July 19/26 story restrictions, vending-machine refills and July 24 Eggplant Seedling stock are retained.
+- Updated daily event notes, Poly-land's source-conflicted route-gate wording, source registry and regression tests.
+- Main remains v0.8.18 until PR #79 passes exact-head checks, merges and deploys.
 
 ### PR #77 — v0.8.18 June audit published
 
@@ -51,15 +66,15 @@ All counts below are research classifications, not gameplay completion.
 
 - **June 1–30:** 390/390 rows classified; **0 not researched**, **30 indexed/unverified**, **265 verified no entry**, **49 source conflicts**, **34 source cross-checked**, **9 conditional**, **3 save-dependent**.
 - **May 23–31 + June 1–30:** 507/507 rows classified; **0 not researched**, **32 indexed/unverified**, **337 verified no entry**, **75 source conflicts**, **42 source cross-checked**, **13 conditional**, **8 save-dependent**.
-- **Wider 192-date / 2,496-row matrix:** **1,684 not researched**, **218 indexed/unverified**, **356 verified no entry**, **120 source conflicts**, **79 source cross-checked**, **28 conditional**, **11 save-dependent**.
+- **Wider 192-date / 2,496-row matrix:** PR #79 candidate branch has **1,625 not researched**, **233 indexed/unverified**, **384 verified no entry**, **120 source conflicts**, **86 source cross-checked**, **37 conditional**, **11 save-dependent**. Main remains at the v0.8.18 counts until the candidate is published.
 - Remaining June unresolved states are intentional: all **30 job-shift rows remain source conflicts** because the Pub Dishwasher date/gate claims disagree; **27 walkthrough references remain indexed/unverified** and three are source conflicts. The Vita GameFAQs Activities guide lists Dishwashing from April 23 with no stat requirement, while Golden-specific sources place Pub Dishwasher from May 25 and disagree on the gate. Keep these claims separate; do not silently relabel them as verified.
-- **July 1–31:** 403 rows currently contain 307 not researched, 38 indexed/unverified, 19 verified no entry, 7 source conflicts, 25 source cross-checked, 6 conditional and 1 save-dependent.
+- **July 1–31:** PR #79 candidate branch has 403 rows: **233 not researched**, **56 indexed/unverified**, **47 verified no entry**, **7 source conflicts**, **44 source cross-checked**, **15 conditional** and **1 save-dependent**. Books: 28 no-entry / 2 conditional / 1 cross-checked. Shop stock: 18 indexed / 7 conditional / 6 cross-checked.
 
 ## Immediate next priorities
 
-1. Begin the July 1–31 completeness audit on current `main`. Independently inspect README.md, ROADMAP.md, SOURCES.md and AI_WORKING_README.md before continuing.
-2. Reuse, do not restart, the existing July research: study activities, evening hangouts, day-off invitations, phone invitations, invitation triggers, classroom/cooking and fusion forecasts.
-3. Audit all 13 categories for all 31 dates. Prioritize the genuinely unresearched books, shop stock / TV Shopping, part-time job shifts, optional outings, missables and date-specific walkthrough/source references. Reconcile NPC daytime/nighttime availability against the existing Neoseeker, Zoel and Golden-calendar research.
+1. Continue the July 1–31 completeness audit on the existing candidate branch; do not restart the research or create unrelated feature work.
+2. Reuse the existing July study, evening-hangout, day-off invitation, phone invitation, invitation-trigger, classroom/cooking and fusion research. The candidate already classifies all 31 book and shop-stock rows.
+3. Prioritize remaining NPC daytime/nighttime availability, part-time job shifts, optional outings, missables and date-specific walkthrough/source references. Audit all 13 categories across all 31 dates.
 4. Preserve existing July conflicts: July 2–3 Sun invitation trigger versus Golden-calendar Phone1 alignment; July 3 day-off invitation date/weekday discrepancy; July 15 club-dependent Strength rank requirements; July 16 study candidate-list disagreement; conditional July 17 group study and invitation. Keep Switch/Vita/XBSX/PC/PS4 source limitations visible.
 5. Show source-supported names and actionable details for the tracked current day and within the seven-day window; do not expose future identities beyond that boundary. Preserve both club-route alternatives unless the player's choice is known. Do not hide genuinely missable information.
 6. Do not turn empty arrays into verified absences. Keep conditional opportunities separate from guaranteed events and retain all unresolved source conflicts.

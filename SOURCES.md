@@ -992,9 +992,9 @@ Validation for stage 3: GitHub Actions run 46340223785 passed **565/565** smoke 
 
 ## Current release and verification status — v0.8.18 (2026-12-01)
 
-PR #77 is merged into `main` as `de2af9b207b077989042b00a8275ac7513dc3816`; v0.8.18 is published on GitHub Pages. The exact PR head `d73933351ed827547a6a9088f26bde0746479ede` passed smoke run #1304 (736/736). Post-merge main smoke run #1305 [passed 736/736](https://github.com/smudge3000/p0gger0n1/actions/runs/46686518323), and GitHub Pages deployment #124 [succeeded](https://github.com/smudge3000/p0gger0n1/actions/runs/46686514000) for the merge commit. Current service-worker cache: `inaba-web-v0818-june-daily-calendar-completeness-1`. No manual browser visual QA or direct North American Switch observation is claimed.
+PR #77 is merged into `main` as `de2af9b207b077989042b00a8275ac7513dc3816`; PR #78 refreshed the four documentation files and merged as `6090931af73ff00160d238bddaa912c2e8e99173`. v0.8.18 is published on GitHub Pages. Post-merge main smoke #1309 [passed 736/736](https://github.com/smudge3000/p0gger0n1/actions/runs/46688662639), and GitHub Pages deployment #125 [succeeded](https://github.com/smudge3000/p0gger0n1/actions/runs/46688659099) for the merge commit. Current service-worker cache: `inaba-web-v0818-june-daily-calendar-completeness-1`. No manual browser visual QA or direct North American Switch observation is claimed. PR #79 is the current July books/shop-stock candidate branch; v0.8.19 is not yet published.
 
-The May 23–31 audit (117 rows) and June 1–30 audit (390 rows) are fully classified across all 13 categories. June has 0 not-researched rows; 30 job-shift source conflicts and 27 indexed / 3 conflicted walkthrough references remain explicitly classified. The May–June matrix has 507 rows and 0 not-researched rows. The wider 2,496-row calendar still has 1,684 not-researched rows. July 1–31 is the next priority: 403 rows currently include 307 not researched, 38 indexed/unverified, 19 verified no entry, 7 source conflicts, 25 source cross-checked, 6 conditional and 1 save-dependent. Reuse the existing July research and finish the remaining categories before unrelated features.
+The May 23–31 audit (117 rows) and June 1–30 audit (390 rows) are fully classified across all 13 categories. June has 0 not-researched rows; 30 job-shift source conflicts and 27 indexed / 3 conflicted walkthrough references remain explicitly classified. The May–June matrix has 507 rows and 0 not-researched rows. PR #79 candidate branch July matrix: 403 rows with 233 not researched, 56 indexed/unverified, 47 verified no entry, 7 source conflicts, 44 source cross-checked, 15 conditional and 1 save-dependent. The candidate also classifies all 31 book rows and all 31 shop-stock rows. The wider candidate 2,496-row matrix has 1,625 not researched, 233 indexed/unverified, 384 verified no entry, 120 source conflicts, 86 source cross-checked, 37 conditional and 11 save-dependent. Main remains v0.8.18 until PR #79 merges and deploys.
 
 ### Historical v0.8.4 release record
 
@@ -1388,3 +1388,40 @@ All additions remain research references, not direct in-game confirmation on the
 - [Megami Tensei Wiki — Tanaka's Amazing Commodities](https://megatenwiki.com/wiki/Tanaka%27s_Amazing_Commodities) lists the Persona 4 Golden May 29 offers: Adios Shoes ×1 + Slimming Food ×2 (¥5,980), or Medical Kit ×1 + Medicine ×4 (¥2,980). Only one set can be ordered. SAMURAI GAMERS independently lists the same offers. The Tanaka page states that in Golden the program airs Sunday through Tuesday, so the May 29 offer window remains available on May 30 and May 31 if no order has already been placed. These are conditional continuation days for the same offer, not new daily stock updates or repeat orders. The May 23–28 no-entry classifications apply only to dated stock changes/TV Shopping; they do not mean ordinary shops are closed or that no purchases are possible.
 
 The optional-event and calendar sources are not direct North American Nintendo Switch observations. Preserve the XBSX/Japanese-guidebook caveats, route variants, rank/follow-up conditions and source-list disagreements. Never convert these guide candidates into guaranteed availability or player progress.
+
+
+## July 2011 books and shop-stock audit — 2026-12-01
+
+The existing July datebook already contains the three July book dates. This batch classifies all 31 July rows for **Books** and **Shop stock / TV Shopping** without restarting the existing study, hangout, invitation, classroom or fusion research.
+
+### Books — all 31 dates classified
+
+- **July 3 — Guide to Pests (conditional):** Quest 34: Acquire Hard Boots becomes available from July 3 after Quest 20 is cleared. The reward requires trading five Thick Hides for Hard Boots with the Avid Reader. The book can be claimed later if Quest 34 remains incomplete; the date is the unlock/availability date, not an expiry.
+- **July 15 — bookstore stock (source-cross-checked):** Yomenaido adds *Man of History* (¥1,200; Courage) and *Home Gardening* (¥3,600; crops mature one day sooner).
+- **July 17 — Poly-land (conditional and missable):** the book is tied to the Strength invitation triggered by entering the bedroom on July 15 and accepting the July 17 group-study invitation. The allergy-response wording differs: TenSquare3 Books uses “You're allergic to math”; Neoseeker/SAMURAI and the daily walkthrough use “I'm allergic to math”. The July 15 Strength rank thresholds also differ by club route/source; use the invitation-trigger audit and do not present one universal gate.
+- The other 28 dates are verified_no_entry for **new date-specific book stock or book-unlock events** according to the complete 32-book acquisition indexes and July walkthrough references. This is category-scoped only: it does not mean no other activity occurs, and the Guide to Pests reward remains claimable after July 3 if Quest 34 is still open.
+- July 4 in the XBSX daily walkthrough is a route-specific Guide to Pests completion date, not a separate July 4 unlock. Neoseeker, the book indexes and quest references date availability from July 3.
+
+### Shop stock and TV Shopping — all 31 dates classified
+
+- **July 3:** Armada Bustier ×1 + Giant Candy ×2 (¥20,800), or Peach Seed ×30 + Soul Drop ×10 (¥2,980).
+- **July 11:** Blessed Hands ×1 + Giant Candy ×2 (¥39,800), or Growth 2 ×1 + Hell Magatama ×2 (¥24,800). The Golden Tanaka reference notes that TV cannot be used on Sunday July 10, so July 11 is the first accessible date; the same offer's remaining accessible continuation is July 12.
+- **July 17:** Purple Suit ×1 + Giant Candy ×2 (¥20,800), or Diamond Shield ×2 + Heavy Soup ×6 (¥8,800). July 18's XBSX daily-walkthrough entry is the same offer's continuation within the three-day window, not a second bundle.
+- **July 24:** Kitchen Knife ×1 + Giant Candy ×2 (¥11,800), or Second Maid ×24 + Dr Salt NEO ×24 (¥7,800).
+- **July 31:** Maneki Neko ×1 + Giant Candy ×2 (¥7,980), or Smart Bomb ×2 + Super Sonic ×2 (¥6,980). The three-day window continues through August 2, outside this audit month.
+- Tanaka's program is available for three days, normally Sunday through Tuesday. **Only one of the two sets can be ordered per offer**; Monday/Tuesday entries are continuations of the same offer, not new bundles or repeat orders. July 19 and July 26 are story-restricted evenings, so scheduled Tuesday continuation does not guarantee the TV can be accessed.
+- Other dated stock/access notes: Daidara Metalworks is listed as open late on July 1 (access-hours note, not a stock change); vending machines are refilled July 4, July 12 and July 24; the Housewife's seed rotation adds Eggplant Seedling on July 24 (¥3,000; one harvest; nine days to mature).
+- **Coverage state:** six dates are source_cross_checked (July 3, 11, 15, 17, 24 and 31); seven are conditional_entry continuation dates (July 4, 5, 12, 18, 19, 25 and 26); the remaining 18 are indexed_unverified. The latter are not marked verified no-entry because the consulted daily sources do not exhaustively itemize every shop's stock.
+
+### Sources and platform limitations
+
+- [GameFAQs — TenSquare3 Books guide (XBSX)](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/books): all 32 book acquisitions, July 3 / 15 / 17 dates, Quest 34 prerequisite and Poly-land invitation/response/rank claims.
+- [GameFAQs — TenSquare3 Tanaka's Amazing Commodities (XBSX)](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/tanakas-amazing-commodities): July 3, 11, 17, 24 and 31 bundles, prices, one-of-two choice and three-day Sunday–Tuesday program rule.
+- [GameFAQs — TenSquare3 July walkthrough (XBSX)](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/july): daily stock notes, vending-machine refills, July 24 Eggplant Seedling and the July 18 continuation listing.
+- [Megami Tensei Wiki — Tanaka's Amazing Commodities](https://megatenwiki.com/wiki/Tanaka%27s_Amazing_Commodities): supplementary Golden schedule and access notes.
+- [Neoseeker — July walkthrough](https://www.neoseeker.com/p4golden/July) and [SAMURAI GAMERS — July walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-july-walkthrough/): daily event and book cross-checks; Neoseeker monthly pages are used from indexed excerpts where direct retrieval is blocked.
+- [Twinfinite — How to Get All Books](https://twinfinite.net/guides/persona-4-golden-how-to-get-all-books/): independent 32-book list and July availability dates.
+- [RPG Site — Quest guide](https://www.rpgsite.net/feature/9890-persona-4-golden-quests-guide-complete-quest-walkthrough-and-rewards), [hXcHector — Books guide](https://www.hxchector.com/persona-4-golden-walkthrough/books/) and [PlayStationTrophies — Persona 4 Golden trophy guide (PS4)](https://www.playstationtrophies.org/game/persona-4-golden-v0/guide/): supplementary Quest 34 and missable-book cross-checks.
+- [Ludo.guide — July walkthrough](https://origin.ludo.guide/guide/persona-4-golden/story-progression-walkthrough/july): community-verified July event and bookstore cross-check.
+- TenSquare3 explicitly labels its guides XBSX; PlayStationTrophies is PS4; Ludo/Neoseeker/SAMURAI/Twinfinite are general Golden references. None is a direct North American Nintendo Switch observation. Keep these limitations visible; broad port parity is not date-specific Switch verification.
+
