@@ -136,7 +136,7 @@ const mayBookDateAudit = {
   },
   "2011-05-31": {
     status: "verified_no_entry",
-    detail: "No separate date-specific book acquisition or bookstore restock is identified. The Gentle Way remains obtainable through the ongoing Quest 18. The next Golden-specific bookstore restock identified by the consulted guides is June 11, not June 1; the older GameFAQs June 1 Forever Macho entry applies to original Persona 4. Ordinary at-home reading is not a dated acquisition event.",
+    detail: "No separate date-specific book acquisition or bookstore restock is identified. The May 20 bookstore stock included English Made Easy and Easy Origami; no new May 23–31 bookstore restock was identified. The Gentle Way remains obtainable through the ongoing Quest 18. The next Golden-specific bookstore restock identified by the consulted guides is June 11, not June 1; the older GameFAQs June 1 Forever Macho entry applies to original Persona 4. Ordinary at-home reading is not a dated acquisition event.",
     sources: ["GameFAQs Activities guide (Vita)","TenSquare3 Books guide (XBSX)","Megami Tensei Wiki Forever Macho item page","Megami Tensei Wiki Golden calendar"]
   }
 };
