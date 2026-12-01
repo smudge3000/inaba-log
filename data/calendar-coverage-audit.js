@@ -445,6 +445,7 @@ function calendarCoverageForDate(date) {
     if (key === "studyActivities" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "studyActivities" && month === "05" && mayStudyActivitiesAudit[date]) status = mayStudyActivitiesAudit[date].status;
     if (key === "eveningHangouts" && month === "05" && mayEveningHangoutAudit[date]?.status) status = mayEveningHangoutAudit[date].status;
+    if (key === "eveningHangouts" && month === "06" && juneEveningHangoutAudit[date]?.status) status = juneEveningHangoutAudit[date].status;
     if (key === "classroomCooking" && month === "05" && mayClassroomCookingAudit[date]) status = mayClassroomCookingAudit[date].status;
     if (key === "fusionForecast" && month === "05" && mayFusionForecastAudit[date]) status = mayFusionForecastAudit[date].status;
     if (key === "shopStock" && month === "05" && mayShopStockAudit[date]) status = mayShopStockAudit[date].status;
@@ -518,6 +519,9 @@ function calendarCoverageForDate(date) {
     } else if (key === "eveningHangouts" && month === "05" && mayEveningHangoutAudit[date]) {
       detail = mayEveningHangoutAudit[date].detail;
       sourceLabels = mayEveningHangoutAudit[date].sources;
+    } else if (key === "eveningHangouts" && month === "06" && juneEveningHangoutAudit[date]) {
+      detail = juneEveningHangoutAudit[date].detail;
+      sourceLabels = juneEveningHangoutAudit[date].sources;
     } else if (key === "eveningHangouts" && month === "07" && julyEveningHangoutsAudit[date]) {
       detail = julyEveningHangoutsAudit[date].detail;
       sourceLabels = julyEveningHangoutsAudit[date].sources.map(calendarCoverageSourceDisplay);
@@ -601,8 +605,9 @@ function calendarCoverageForDate(date) {
       } else if (key === "dayOffInvites" && month === "06" && !calendarCoverageHasContent(value)) {
         detail = "No Special Social Link Invite/day-off invitation is listed in the June event schedule or reviewed invitation index. The Golden calendar matrix's 'Special' marker is Jester-only: Adachi's day/night availability changes with his Social Link rank, and his hangouts are daytime. It is not a Special Invite/day-off invitation. The June 12 regular invitation is a separate category. This is a source-scoped absence, not a guarantee about every possible save route.";
         sourceLabels = ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar","TenSquare3 Social Activities Breakdown"];
-      } else if (key === "eveningHangouts" && calendarCoverageHasContent(value) && month === "06") {
-        sourceLabels = ["TenSquare3 Social Activities Breakdown"];
+      } else if (key === "eveningHangouts" && month === "06" && juneEveningHangoutAudit[date]) {
+        detail = juneEveningHangoutAudit[date].detail;
+        sourceLabels = juneEveningHangoutAudit[date].sources;
       } else if (["phoneInvitations","invitationTriggers","optionalOutings"].includes(key) && month === "06" && (calendarCoverageHasContent(value) || date === "2011-06-12")) {
         sourceLabels = ["Zoel/GameFAQs chronological walkthrough","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","Megami Tensei Wiki Golden calendar"];
       } else if (key === "missables" && calendarCoverageHasContent(value) && month === "06") {
