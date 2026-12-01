@@ -2,18 +2,18 @@
 
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
 
-## Authoritative current checkpoint — PR #62 published (2026-11-30)
+## Authoritative current checkpoint — PR #64 merged (2026-12-01)
 
-- **Current main:** `d097dcb3115cb09b4d378239d983e4ab9588407e` (PR #62 merge commit).
-- **Merged work:** PRs #54, #55, #56, #57, #61 and #62. PR #60 is closed as superseded and must not be reopened or merged.
-- **Verification:** PR #62 exact-head smoke [46537847354](https://github.com/smudge3000/p0gger0n1/actions/runs/46537847354) passed; post-merge main smoke [46538050197](https://github.com/smudge3000/p0gger0n1/actions/runs/46538050197) passed 677/677; GitHub Pages deployment [46538048905](https://github.com/smudge3000/p0gger0n1/actions/runs/46538048905) succeeded. Service-worker cache: `inaba-web-v0815-may28-29-invitation-audit-1`. Deployment is verified; independent browser visual QA is not claimed.
+- **Latest app/data checkpoint:** `0bcfbcdbf69734f2bfcc754d24ccf35cc2724020` (PR #64 merge commit).
+- **Merged work:** PRs #54, #55, #56, #57, #61, #62, #63 and #64. PR #60 is closed as superseded and must not be reopened or merged.
+- **Verification:** PR #64 exact-head smoke [46542411710](https://github.com/smudge3000/p0gger0n1/actions/runs/46542411710) passed 684/684; post-merge main smoke [46542636883](https://github.com/smudge3000/p0gger0n1/actions/runs/46542636883) passed 684/684; GitHub Pages deployment [46542635586](https://github.com/smudge3000/p0gger0n1/actions/runs/46542635586) succeeded. The service-worker cache is being refreshed to `inaba-web-v0815-may23-31-club-route-audit-1`. Deployment is verified; independent browser visual QA is not claimed.
+- **May 23–27:** location disagreements and club-route alternatives are explicit; the first hospital shift is not presented as confirmed Devil-link activation; Friday May 27 no longer lists the Tutor-linked candidate.
 - **Hosting:** GitHub Pages only. Never use Netlify.
-- **Next priority:** continue the 39-date (May 23–31 and June 1–30) × 13-category audit. The existing 192-date / 2,496-row calendar audit remains intact. June's v0.8.6 category batch is already published; reconcile it rather than restarting June. Preserve PR #55's Neoseeker named candidate lists, PR #57's potential job shifts, and PR #61's separate Zoel Vita candidate lists. Keep platform/source caveats and all unresolved conflicts visible.
+- **Next priority:** continue the 39-date (May 23–31 and June 1–30) × 13-category audit. The existing 192-date / 2,496-row calendar remains intact. June's v0.8.6 category batch is already published; reconcile it rather than restarting June. Preserve PR #55's Neoseeker named candidate lists, PR #57's potential job shifts, and PR #61's separate Zoel Vita candidate lists. Keep platform/source caveats and all unresolved conflicts visible.
 - **May 28–29:** retain the distinct May 28 Zoel phone chronology, May 29 Golden Calendar Phone1 marker, accepted day-off outing, Witch Detective book reward, and Kanji-rescue special invite. The phone-date relationship and Witch Detective Kanji prerequisite remain unresolved source disagreements.
 - **Do not claim:** all 507 checks complete, all 39 dates complete, guaranteed candidate availability, North American Switch in-game confirmation, or browser visual QA unless separately established.
 
 The following roadmap sections are retained as dated historical project notes. Their older checkpoint SHAs and next-task descriptions are not the current repository state; use this section and the current AI working handoff as authoritative.
-
 ## Current priorities and next research sequence (2026-11-30; v0.8.15 published; current main 6ce905a)
 
 **Verified published checkpoint:** PR #54 merged at `84af622fafaed91259a95235901122d3eed5f2da`; its exact-head smoke passed [run 46518339431](https://github.com/smudge3000/p0gger0n1/actions/runs/46518339431), post-merge main smoke passed [run 46518547125](https://github.com/smudge3000/p0gger0n1/actions/runs/46518547125), and GitHub Pages deployment succeeded [run 46518544348](https://github.com/smudge3000/p0gger0n1/actions/runs/46518544348). PR #55, #56 and #57 are also merged. Current main is `6ce905ae7302c1351b3318ec3866122ef455eb38`; main smoke [46520733360](https://github.com/smudge3000/p0gger0n1/actions/runs/46520733360) and Pages deployment [46520731771](https://github.com/smudge3000/p0gger0n1/actions/runs/46520731771) both succeeded. GitHub Pages only; never Netlify. Live visual QA is not claimed because the live site could not be loaded in this session.
