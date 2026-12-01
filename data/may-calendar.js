@@ -177,7 +177,7 @@ const mayCalendarData = {
       ["Fridge · expired milk","Evening at home","Available","Eating it raises Courage and consumes the evening, so it replaces other night activities."]
     ],
     missables:["Time-limited fridge opportunity · expired milk — GameFAQs Activities (Vita) lists May 30 only; Megami Tensei Wiki (Fandom) Refrigerator page lists May 30–June 1. Eating it raises Courage but uses the evening. Preserve the disputed availability window; this is not the Witch Detective book missable."],
-    priorities:["Choose between the expired milk's Courage increase and an evening Social Link / job; eating it uses the evening."]
+    priorities:["If you have not ordered Tanaka's May 29 set, today remains in the Sunday–Tuesday order window.","Choose between the expired milk's Courage increase and an evening Social Link / job; eating it uses the evening."]
   },
   "2011-05-31": {
     weekday:"Tuesday", weather:["Cloudy","Cloudy","Cloudy"], freeTime:{day:"Available",night:"Available"}, fox:"Normal",
@@ -195,6 +195,6 @@ const mayCalendarData = {
       ["Fusion forecast · Shiisaa","Velvet Room","Conditional","Use Shiisaa as a fusion ingredient for the forecast stat / bonus-EXP effect."],
       ["TV Shopping · May 29 offer window","At home · TV","Conditional","Tanaka’s May 29 program remains available through Tuesday, May 31. If you have not already ordered, choose one set before the program ends: Adios Shoes ×1 + Slimming Food ×2 for ¥5,980, or Medical Kit ×1 + Medicine ×4 for ¥2,980. This is the final day of the same May 29 offer window, not a new Tuesday restock or a second order."]
     ],
-    priorities:["If Kanji is not rescued, the Yakiniku cooking event is unavailable in the current save state."]
+    priorities:["If you have not ordered the May 29 Tanaka set, May 31 is the final order day.","If Kanji is not rescued, the Yakiniku cooking event is unavailable in the current save state."]
   }
 };
