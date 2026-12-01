@@ -91,6 +91,56 @@ const juneShopStockSources = {
   "2011-06-26": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
   "2011-06-28": ["GameFAQs Activities guide","TenSquare3 Books guide","Megami Tensei Wiki Golden calendar"]
 };
+// May books audit. Quest 18 is available from May 23 onward, not a May 23 expiry;
+// Witch Detective is a separate conditional May 29 outing reward.
+const mayBookDateAudit = {
+  "2011-05-23": {
+    status: "conditional_entry",
+    detail: "Quest 18: Book Exchange is available from May 23 onward. Speak to the Avid Reader outside Yomenaido and exchange a Peach Seed for The Gentle Way. May 23 is the quest's availability start, not an expiry; the quest and book reward can be completed later. The book is conditional on completing the quest, not an automatic date-specific pickup. The May 20 bookstore stock (English Made Easy and Easy Origami) is not a May 23 restock.",
+    sources: ["RPG Site Persona 4 Golden Quests guide","GameFAQs Activities guide (Vita)","TenSquare3 Books guide (XBSX)","Megami Tensei Wiki Golden calendar (Japanese guidebook-derived)"]
+  },
+  "2011-05-24": {
+    status: "verified_no_entry",
+    detail: "No separate date-specific book acquisition is identified. The Gentle Way remains obtainable through Quest 18, which has been available since May 23 and does not expire on May 23. Ordinary at-home reading is not a dated acquisition event.",
+    sources: ["RPG Site Persona 4 Golden Quests guide","GameFAQs Activities guide (Vita)","TenSquare3 Books guide (XBSX)","Megami Tensei Wiki Golden calendar"]
+  },
+  "2011-05-25": {
+    status: "verified_no_entry",
+    detail: "No separate date-specific book acquisition is identified. The Gentle Way remains obtainable through the ongoing Quest 18; ordinary at-home reading is not a dated acquisition event.",
+    sources: ["RPG Site Persona 4 Golden Quests guide","GameFAQs Activities guide (Vita)","TenSquare3 Books guide (XBSX)","Megami Tensei Wiki Golden calendar"]
+  },
+  "2011-05-26": {
+    status: "verified_no_entry",
+    detail: "No separate date-specific book acquisition is identified. The Gentle Way remains obtainable through the ongoing Quest 18; ordinary at-home reading is not a dated acquisition event.",
+    sources: ["RPG Site Persona 4 Golden Quests guide","GameFAQs Activities guide (Vita)","TenSquare3 Books guide (XBSX)","Megami Tensei Wiki Golden calendar"]
+  },
+  "2011-05-27": {
+    status: "verified_no_entry",
+    detail: "No separate date-specific book acquisition is identified. The Gentle Way remains obtainable through the ongoing Quest 18; ordinary at-home reading is not a dated acquisition event.",
+    sources: ["RPG Site Persona 4 Golden Quests guide","GameFAQs Activities guide (Vita)","TenSquare3 Books guide (XBSX)","Megami Tensei Wiki Golden calendar"]
+  },
+  "2011-05-28": {
+    status: "verified_no_entry",
+    detail: "No separate date-specific book acquisition is identified. The May 28 Strength phone trigger is separate from the May 29 outing and is not itself a book reward. The Gentle Way remains obtainable through the ongoing Quest 18; ordinary at-home reading is not a dated acquisition event.",
+    sources: ["RPG Site Persona 4 Golden Quests guide","GameFAQs Activities guide (Vita)","TenSquare3 Books guide (XBSX)","Megami Tensei Wiki Golden calendar","Zoel/GameFAQs Persona 4 Golden walkthrough (Vita)"]
+  },
+  "2011-05-29": {
+    status: "save_dependent",
+    detail: "Witch Detective is a conditional book reward during the May 29 Strength-club outing. Receive and accept the relevant invitation, meet the Steamy Bathhouse completion prerequisite, and accept the book during the event. Preserve the route conflicts: Kou/Basketball rank wording differs between guides; Daisuke/Soccer has different rank restrictions. hXcHector adds a Kanji-rescue requirement, but the other consulted book guides do not. The Golden Calendar's Kanji-rescue condition belongs to its separate Chariot/Strength Special Invite and must not be transferred to the Witch Detective book reward. This event is not guaranteed for every save.",
+    sources: ["Megami Tensei Wiki Golden calendar","GameFAQs Activities guide (Vita)","TenSquare3 Books guide (XBSX)","hXcHector Persona 4 Golden Books guide","Steam Community All Equipment + Books guide","PlayStationTrophies Persona 4 Golden trophy guide (PS4)"]
+  },
+  "2011-05-30": {
+    status: "verified_no_entry",
+    detail: "No separate date-specific book acquisition is identified. The Witch Detective reward belongs to the conditional May 29 outing, while The Gentle Way remains obtainable through the ongoing Quest 18. Ordinary at-home reading and the May 30 fridge interaction are separate categories.",
+    sources: ["RPG Site Persona 4 Golden Quests guide","GameFAQs Activities guide (Vita)","TenSquare3 Books guide (XBSX)","Megami Tensei Wiki Golden calendar"]
+  },
+  "2011-05-31": {
+    status: "verified_no_entry",
+    detail: "No separate date-specific book acquisition or bookstore restock is identified. The May 20 bookstore stock included English Made Easy and Easy Origami; no new May 23–31 bookstore restock was identified. The Gentle Way remains obtainable through the ongoing Quest 18. The next Golden-specific bookstore restock identified by the consulted guides is June 11, not June 1; the older GameFAQs June 1 Forever Macho entry applies to original Persona 4. Ordinary at-home reading is not a dated acquisition event.",
+    sources: ["GameFAQs Activities guide (Vita)","TenSquare3 Books guide (XBSX)","Megami Tensei Wiki Forever Macho item page","Megami Tensei Wiki Golden calendar"]
+  }
+};
+
 const juneBookDateAudit = {
   "2011-06-01": {
     detail: "English Made Easy (¥3,200) and Easy Origami (¥3,000) are both listed as June 1 bookstore stock by GameFAQs Activities and TenSquare3 Books. The older GameFAQs Activities table also lists Forever Macho on June 1, but the Golden-specific Megami Tensei Wiki item page distinguishes original Persona 4 (June 1) from Persona 4 Golden (June 11); do not add Forever Macho to June 1 Golden stock.",
@@ -349,6 +399,7 @@ function calendarCoverageForDate(date) {
     if (key === "classroomCooking" && month === "07" && answers.length && julyClassroomCookingAudit[date]?.status === "source_cross_checked") status = "source_cross_checked";
     if (key === "classroomCooking" && month === "07" && !answers.length && julyClassroomCookingVerifiedNoEntryDates.includes(date)) status = "verified_no_entry";
     if (key === "books" && datedBooks.length) status = "indexed_unverified";
+    if (key === "books" && month === "05" && mayBookDateAudit[date]) status = mayBookDateAudit[date].status;
     if (key === "books" && month === "06" && ["2011-06-01","2011-06-11"].includes(date)) status = "source_cross_checked";
     if (key === "books" && month === "06" && date === "2011-06-28") status = "source_cross_checked";
     if (key === "shopStock" && month === "06" && juneShopStockAudit[date]) status = "indexed_unverified";
@@ -436,7 +487,11 @@ function calendarCoverageForDate(date) {
         sourceLabels = month === "06" ? ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"] : [];
       }
     } else if (key === "books") {
-      if (month === "06" && juneBookDateAudit[date]) {
+      if (month === "05" && mayBookDateAudit[date]) {
+        value = mayBookDateAudit[date].detail;
+        detail = mayBookDateAudit[date].detail;
+        sourceLabels = mayBookDateAudit[date].sources;
+      } else if (month === "06" && juneBookDateAudit[date]) {
         value = juneBookDateAudit[date].detail;
         detail = juneBookDateAudit[date].detail;
         sourceLabels = juneBookDateAudit[date].sources;
