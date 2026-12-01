@@ -2,10 +2,11 @@
 
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
 
-## Authoritative current checkpoint — PR #69 calendar fix merged; May outing/missable audit in progress (2026-11-30)
+## Authoritative current checkpoint — PR #70 May outing/missable audit merged (2026-11-30)
 
-- **Current main:** PR #69 merged at `8550988d91fc05b93d19b965f7bed76fe1b17e85`. PRs #54–#69 are merged except #60, which is closed as superseded and must not be reopened.
-- **PR #69 verification:** exact-head smoke [46550169755](https://github.com/smudge3000/p0gger0n1/actions/runs/46550169755) passed 692/692. Post-merge main smoke and GitHub Pages deployment have not yet been independently verified. Independent browser visual QA is not claimed.
+- **Current main:** PR #70 merged at `1dcddfbaaeb8cfb6fd4a012f9172368b8f9a2946`. PRs #54–#70 are merged except #60, which is closed as superseded and must not be reopened.
+- **PR #69 calendar fix:** exact-head smoke [46550169755](https://github.com/smudge3000/p0gger0n1/actions/runs/46550169755) passed 692/692. It fixes double-escaped spoiler-protection spans in May and monthly calendar summaries.
+- **PR #70 May audit:** exact-head smoke [46551011288](https://github.com/smudge3000/p0gger0n1/actions/runs/46551011288) passed 695/695. Post-merge main smoke and GitHub Pages deployment for the latest main have not yet been independently verified. Independent browser visual QA is not claimed.
 - **Published app/cache:** app version remains v0.8.15; cache remains `inaba-web-v0815-may23-31-invitation-audit-1`. Hosting is GitHub Pages only.
 - **May study opportunities:** all nine dates May 23–31 are verified-no-entry for dated after-school/group study; routine at-home desk study remains separate.
 - **May phone/invitation audit:** phone invitations and invitation triggers are verified-no-entry May 23–27 and May 30–31; preserve May 28's conditional Zoel call and May 29's Golden Calendar Phone1 / Zoel timing conflict. Special day-off invitations are verified-no-entry May 23–28 and May 30–31; May 29 remains save-dependent.
