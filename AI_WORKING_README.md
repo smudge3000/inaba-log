@@ -18,6 +18,7 @@
 - User reports the in-game date is **May 28, 2011**.
 - Keep the seven-day-ahead spoiler boundary. Show current-day names/details and actionable information through June 4.
 - May 29 Witch Detective/book event is already known to the user; do not repeat completed May book research.
+- May 29: the Strength outing / Witch Detective event remains save-dependent; the user already knows the book event.
 - **June 4 is the current-dungeon rescue deadline** and now appears in the datebook. It is conditional on the save: if Kanji has already been rescued, the deadline no longer applies.
 - June 3 Quest 20 can award **The Punk's Way** after Quest 18; it is not a June 11-only book event. Preserve the Switch guide's rain caveat as a source disagreement and do not use Inaba Trout if it is being saved for Quest 32.
 
@@ -25,6 +26,7 @@
 
 ### PR #75 and #76
 
+- PR #73 (Expand May daily calendar completeness audit beyond books) is merged at `f80ecfbee70674617721ac11240d64713b6cdcd5`; PR #74 documentation handoff commit is `b2a6ce45cbc42cb38a40204c506378c0b99c57c5`.
 - PR #75 added the May per-link optional evening-hangout candidates and completed May dated shop-stock classifications.
 - PR #76 updated README.md, ROADMAP.md and this handoff to distinguish main from last-confirmed-live state.
 - Both are merged. Public Pages deployment after v0.8.17 is still unverified.
