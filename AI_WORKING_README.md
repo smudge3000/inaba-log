@@ -9,8 +9,8 @@
 - Main app version: v0.8.17; **v0.8.17 is confirmed live**.
 - Main smoke #1280 [run 46567236689](https://github.com/smudge3000/p0gger0n1/actions/runs/46567236689) passed **715/715**. GitHub Pages deployment #123 [run 46567234969](https://github.com/smudge3000/p0gger0n1/actions/runs/46567234969) succeeded for the same main commit.
 - Live service-worker cache: `inaba-web-v0817-may-evening-hangouts-shop-stock-1`.
-- PR #77 candidate branch: `audit/june-daily-calendar-completeness-2026-11-30`; candidate app v0.8.18; current head `04e3981aa0b40233a7873811a1ab4e04cf304514`; cache `inaba-web-v0818-june-daily-calendar-completeness-1`.
-- PR #77 exact-head smoke #1297 [run 46570214802](https://github.com/smudge3000/p0gger0n1/actions/runs/46570214802) passed **726/726** on that head. PR #77 remains open, not merged or live. Any new commit requires a new exact-head smoke run.
+- PR #77 candidate branch: `audit/june-daily-calendar-completeness-2026-11-30`; candidate app v0.8.18; cache `inaba-web-v0818-june-daily-calendar-completeness-1`.
+- PR #77 remains open, not merged or live. Check its latest GitHub Actions run and confirm it tests the current exact PR head; rerun after every commit. Do not rely on an earlier head's passing result.
 - No manual browser visual QA has been performed or claimed.
 
 ## User progress and spoiler boundary
@@ -43,7 +43,7 @@ Implemented in the candidate branch:
 - Completed June fusion forecast classification: 16 no-entry dates, 13 cross-checked forecasts, and the June 27 Jester-versus-Hunger conflict retained.
 - Completed June classroom/cooking classification: 22 no-entry dates and eight cross-checked dates.
 - Completed June shop-stock classification: 16 no-entry dates, six conditional Tanaka Monday/Tuesday continuation dates, two indexed Shiroku Pub markers, three clothing-stock conflicts and three cross-checked dates. June 5/12/19/26 offers remain one-set-only Sunday–Tuesday windows, not new bundles or repeat orders. June 14/21 story-restricted evenings are not guaranteed TV access.
-- Completed June phone invitation, trigger, outing and missable classifications. Preserve the June 11/12 phone-call timing conflict; June 12 Yukiko outing is save-dependent on receiving and accepting the call. June 4 Kanji deadline, June 17 Courage Rank 4 campout choice, and June 8 optional boss note remain distinct.
+- Completed June phone invitation, trigger, outing and missable classifications. Preserve the June 11/12 phone-call timing conflict; June 12 Yukiko outing is save-dependent on receiving and accepting the call. June 4 Kanji deadline, June 17 campout choice pair remains distinct: “Eat it” requires Courage Rank 4 / Daring; “Don't do this” requires Expression Rank 3 / Persuasive. The Switch-listed GameFAQs guide body identifies Vita; Zoel uses “Let's eat” as an alternate wording. June 8 optional boss note remains distinct.
 - Updated SOURCES.md with source-specific details and daily candidate rows; updated smoke tests; bumped app to v0.8.18 and refreshed the service-worker cache. No save/schema migration.
 
 ## Audit status
