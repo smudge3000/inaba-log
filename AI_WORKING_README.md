@@ -5,35 +5,35 @@
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
-- Current published main commit: `40dd05a0fb8f8f98f03cb7a954ee124b8a27e9c3`.
-- **Published app version:** v0.8.16.
+- Current main commit after PR #75: `06d823f082db6472b256abf77c586e12abecacc8`.
+- **Last confirmed live app version:** v0.8.16. Main now contains v0.8.17; its Pages deployment is not yet verified.
 - PR #73 (Expand May daily calendar completeness audit beyond books) is merged at `f80ecfbee70674617721ac11240d64713b6cdcd5`.
 - PR #73 exact tested head: `b2a6ce45cbc42cb38a40204c506378c0b99c57c5`; smoke run [#1245](https://github.com/smudge3000/p0gger0n1/actions/runs/46557286792) passed **710/710**.
 - Post-merge main smoke [#1247](https://github.com/smudge3000/p0gger0n1/actions/runs/46557515678) passed **710/710** on `f80ecfbee70674617721ac11240d64713b6cdcd5`.
-- PR #74 refreshed the publication handoff and merged at `40dd05a0fb8f8f98f03cb7a954ee124b8a27e9c3`. PR #73 GitHub Pages deployment #120 [run 46557513724](https://github.com/smudge3000/p0gger0n1/actions/runs/46557513724) succeeded. Latest main smoke run #1253 passed **710/710**; the latest GitHub Pages deployment #121 also succeeded.
+- PR #74 refreshed the publication handoff and merged at `40dd05a0fb8f8f98f03cb7a954ee124b8a27e9c3`. PR #73 GitHub Pages deployment #120 [run 46557513724](https://github.com/smudge3000/p0gger0n1/actions/runs/46557513724) succeeded. Latest confirmed main smoke run #1253 passed **710/710**; the latest confirmed GitHub Pages deployment #121 also succeeded. PR #75 exact-head smoke [run #1276](https://github.com/smudge3000/p0gger0n1/actions/runs/46566214590) passed **715/715**. Post-merge main smoke and Pages deployment for `06d823f0` are not yet verified.
 - Deployment success is verified; **manual browser visual QA has not been performed**.
-- Live service-worker cache: `inaba-web-v0816-may-daily-calendar-completeness-1`.
+- Last confirmed live service-worker cache: `inaba-web-v0816-may-daily-calendar-completeness-1`. Main contains `inaba-web-v0817-may-evening-hangouts-shop-stock-1`, pending Pages verification.
 
-## Current candidate — PR #75
+## Merged update — PR #75; post-merge Pages verification pending
 
-- Branch: `audit/may-shop-hangout-completeness-2026-11-30`.
-- Candidate app version: **v0.8.17**.
-- Candidate cache: `inaba-web-v0817-may-evening-hangouts-shop-stock-1`.
-- Changes in this branch:
+- Merged from branch: `audit/may-shop-hangout-completeness-2026-11-30`.
+- App version on main: **v0.8.17** (not yet deployment-confirmed).
+- Main service-worker cache: `inaba-web-v0817-may-evening-hangouts-shop-stock-1`.
+- Changes merged to main:
   - Added missing optional evening-hangout candidates from TenSquare3's per-Social-Link Optional Events index.
   - Preserved candidate-list differences between that index and the separate Social Activities Breakdown.
   - Added source-scoped verified-no-entry records for May 26 and May 28 optional evening hangouts.
   - Classified May 23–28 as source-scoped no-entry for dated shop stock/TV Shopping; May 29 Tanaka offers remain cross-checked, and May 30–31 retain the conditional continuation of that same Sunday–Tuesday program if no order has already been placed.
   - Updated SOURCES.md, README.md, ROADMAP.md, this handoff, version/cache and smoke tests.
-- The branch is not published until exact-head tests pass, the PR is reviewed and merged, and a new GitHub Pages deployment succeeds.
+- PR #75 is merged and exact-head tests passed 715/715. The new main commit is verified; public Pages publication is not confirmed until a post-merge deployment is recorded.
 
 ## May 23–31 completeness audit — every category now classified
 
 - Exact scope: 9 dates × 13 categories = **117 rows**.
 - Current candidate-branch status: **72 verified no entry**, **26 source conflicts**, **8 source cross-checked**, **5 save-dependent**, **2 indexed/unverified**, **4 conditional**, **0 not researched**.
 - These are research classifications, not gameplay completion. Keep unresolved source conflicts visible; do not turn indexed candidates into guarantees.
-- May 23–31 + June 1–30 = **39 dates × 13 categories = 507 rows**. Candidate-branch status: **220 not researched**, **33 indexed/unverified**, **66 source conflicts**, **132 verified no entry**, **35 source cross-checked**, **13 conditional**, **8 save-dependent**.
-- Wider 192-date / 2,496-row status on this branch: **1,904 not researched**, **219 indexed/unverified**, **111 source conflicts**, **151 verified no entry**, **72 source cross-checked**, **28 conditional**, **11 save-dependent**.
+- May 23–31 + June 1–30 = **39 dates × 13 categories = 507 rows**. Main-branch status: **220 not researched**, **33 indexed/unverified**, **66 source conflicts**, **132 verified no entry**, **35 source cross-checked**, **13 conditional**, **8 save-dependent**.
+- Wider 192-date / 2,496-row app summary: **1,904 not researched**, **219 indexed/unverified**, **111 source conflicts**, **151 verified no entry**, **72 source cross-checked**, **28 conditional**, **11 save-dependent**.
 
 ### May optional evening hangouts
 
@@ -102,10 +102,10 @@
 
 ## Immediate workflow
 
-1. Complete PR #75 exact-head smoke and review the full diff. Do not weaken assertions.
-2. Merge only after all exact-head checks pass. Verify new main SHA, post-merge smoke and GitHub Pages deployment. Do not claim visual QA without actually using a browser.
-3. Update the publication checkpoint in README.md, ROADMAP.md, SOURCES.md and this handoff as needed; keep all documents aligned.
-4. Continue June 1–30 against existing v0.8.6 data. Finish the remaining category research and source conflicts without restarting the month.
+1. PR #75 is merged at `06d823f0`; its exact-head smoke passed 715/715. Do not repeat or revert the May work.
+2. The last confirmed Pages deployment remains #121 on v0.8.16. Verify the post-merge main smoke and new GitHub Pages deployment before calling v0.8.17 live; do not claim visual QA without a browser.
+3. Finish the PR #75 publication checkpoint documentation in README.md, ROADMAP.md and this handoff; keep the last-confirmed-live version separate from the main-branch version.
+4. Continue June 1–30 against existing v0.8.6 data. Finish remaining category research and source conflicts without restarting the month.
 5. Finish July 1–31 after June. Do not move to unrelated features before June and July are complete.
 6. Always end every substantial project update with a fresh, complete, copy-ready continuation prompt for the next chat.
 
