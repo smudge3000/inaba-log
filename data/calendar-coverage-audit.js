@@ -547,7 +547,10 @@ function calendarCoverageForDate(date) {
       sourceLabels = ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
     } else {
       detail = calendarCoverageHasContent(value) ? "" : "Not researched or not indexed for this date. Empty arrays are not verified absences.";
-      if (key === "studyActivities" && month === "06" && !calendarCoverageHasContent(value)) {
+      if (key === "eveningHangouts" && month === "05" && mayEveningHangoutAudit[date]) {
+        detail = mayEveningHangoutAudit[date].detail;
+        sourceLabels = mayEveningHangoutAudit[date].sources;
+      } else if (key === "studyActivities" && month === "06" && !calendarCoverageHasContent(value)) {
         detail = "No separate Study marker appears in the June availability matrix, and no dated study/group-study opportunity is listed in the June walkthrough summaries reviewed. This is a source-scoped absence; ordinary at-home studying and other activities are separate.";
         sourceLabels = ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
       } else if (key === "dayOffInvites" && month === "06" && !calendarCoverageHasContent(value)) {
