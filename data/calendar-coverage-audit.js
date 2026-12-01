@@ -97,6 +97,30 @@ const juneShopStockAudit = {
   "2011-06-26": "TV Shopping: choose one bundle — Myth-like Sword + 2 Herbal Pill (¥9,800), or 2 Purifying Salt (called Purified Salt in the GameFAQs Activities table) + 2 Segaki Rice. GameFAQs Activities lists the second bundle at ¥3,980 and calls the item Purified Salt; SAMURAI GAMERS lists ¥3,900 and calls it Purifying Salt. The Golden calendar independently confirms TV Shopping on June 26 but does not give the bundle price. Preserve the price/name conflict and check the in-game offer.",
   "2011-06-28": "Yomenaido Bookstore restock: Short on Cash (¥1,500) and Expert Fishing (¥4,800). Cross-listed in the Golden calendar and GameFAQs book references."
 };
+Object.assign(juneShopStockAudit,{
+  "2011-06-05": juneShopStockAudit["2011-06-05"]+" The same Tanaka offer is broadcast Sunday through Tuesday in Golden; if not yet ordered, it remains the same one-set choice on June 6–7. Only one set can be purchased; this is not a second bundle.",
+  "2011-06-06": juneShopStockAudit["2011-06-06"]+" Tanaka's June 5 offer is also scheduled today; if no set has been ordered, the same two bundles remain on the TV program. This is a conditional evening home-TV action, not a new stock set.",
+  "2011-06-07": "Tanaka's June 5 offer is scheduled through Tuesday, June 7. If no set has been ordered, choose one of the same June 5 bundles from the home TV; only one set can be purchased. This is a conditional evening action, not a new offer.",
+  "2011-06-13": "Tanaka's June 12 offer is scheduled Sunday through Tuesday, June 14. If no set has been ordered, the same two June 12 bundles remain on the home TV today; only one set can be purchased. This is a conditional evening action, not a new offer.",
+  "2011-06-14": "Final scheduled day for Tanaka's June 12 offer window. The program is listed through Tuesday, but this date's evening is restricted by the story schedule; do not treat TV access as guaranteed. If possible, order the one chosen set on June 12 or 13.",
+  "2011-06-19": juneShopStockAudit["2011-06-19"]+" The same Tanaka offer is scheduled through Tuesday, June 21; only one set can be purchased. June 20 is the less story-constrained continuation opportunity; June 21's investigation evening may restrict access.",
+  "2011-06-20": "Tanaka's June 19 offer is scheduled Sunday through Tuesday, June 21. If no set has been ordered, the same two June 19 bundles remain on the home TV today; only one set can be purchased. This is a conditional evening action, not a new offer.",
+  "2011-06-21": "Final scheduled day for Tanaka's June 19 offer window. The investigation period makes the evening story-occupied/home-only; do not assume the TV program can be selected. If possible, order the one chosen set on June 19 or 20.",
+  "2011-06-26": juneShopStockAudit["2011-06-26"]+" The same Tanaka offer is scheduled through Tuesday, June 28; only one set can be purchased. The June 27–28 entries are continuation reminders, not new bundles.",
+  "2011-06-27": "Tanaka's June 26 offer is scheduled Sunday through Tuesday, June 28. If no set has been ordered, the same two June 26 bundles remain on the home TV today; only one set can be purchased. This is a conditional evening action, not a new offer.",
+  "2011-06-28": juneShopStockAudit["2011-06-28"]+" Tanaka's June 26 TV Shopping offer is also scheduled through Tuesday, June 28; if no set has been ordered, the same one-set choice remains on the home TV. The bookstore restock is separate from this conditional evening action."
+});
+const juneShopStockConditionalDates=["2011-06-07","2011-06-13","2011-06-14","2011-06-20","2011-06-21","2011-06-27"];
+const juneShopStockVerifiedNoEntryDates=["2011-06-01","2011-06-02","2011-06-03","2011-06-04","2011-06-08","2011-06-09","2011-06-15","2011-06-16","2011-06-17","2011-06-18","2011-06-22","2011-06-23","2011-06-24","2011-06-25","2011-06-29","2011-06-30"];
+const juneShopStockStatus=Object.fromEntries(Array.from({length:30},(_,i)=>{
+  const date="2011-06-"+String(i+1).padStart(2,"0");
+  const status=["2011-06-05","2011-06-12","2011-06-28"].includes(date)?"source_cross_checked":
+    ["2011-06-11","2011-06-19","2011-06-26"].includes(date)?"source_conflict":
+    ["2011-06-06","2011-06-10"].includes(date)?"indexed_unverified":
+    juneShopStockConditionalDates.includes(date)?"conditional_entry":"verified_no_entry";
+  return [date,status];
+}));
+Object.assign(juneShopStockAudit,Object.fromEntries(juneShopStockVerifiedNoEntryDates.map(date=>[date,"No dated non-bookstore shop-stock change or Tanaka TV Shopping start is listed for this date in the reviewed June Golden calendar and walkthrough sources. Weekly TV Shopping continuation dates are recorded separately as conditional entries; the June 6 and June 10 Shiroku Pub markers and the June 11/19/26 costume conflicts remain separately classified."])));
 const juneShopStockSources = {
   "2011-06-05": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
   "2011-06-06": ["Megami Tensei Wiki Golden calendar"],
