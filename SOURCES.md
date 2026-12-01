@@ -54,6 +54,18 @@ Sources:
 - [Neoseeker — Persona 4 Golden Max Social Link Guide v1.45](https://www.neoseeker.com/p4golden/faqs/256555-persona-4-golden-max-social.html) (indexed date-by-date excerpts; direct page retrieval may return 403).
 - [Zoel — Persona 4 Golden chronological walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387) (Vita guide; supplementary date-by-date comparison).
 
+## May 23–31 phone, invitation-trigger and special day-off audit — 2026-12-01
+
+- The Golden Calendar May availability matrix has no Phone1/Phone2 marker on May 23–28 or May 30–31. Neoseeker's Persona 4 Golden Max Social Link Guide v1.45 and Zoel's Vita day-by-day guide list no dated phone invitation on May 23–27 or May 30–31. Those seven dates are now `verified_no_entry` for both **Phone invitations** and **Invitation triggers**.
+- Keep May 28 conditional: Zoel records a Daisuke phone-call chronology, while the Golden Calendar has no Phone1 marker on May 28. Keep May 29 as the unresolved timing conflict: the Golden Calendar marks Strength Phone1 on May 29, while Zoel's chronology places the call on May 28. Neoseeker does not establish a second confirmed phone call. Do not duplicate the call or silently choose one date.
+- The Golden Calendar's May daily schedule lists the Kanji-rescue Chariot/Strength Special Social Link Invite on May 29 only. Neoseeker and Zoel list no such special day-off invitation on May 23–28 or May 30–31; those eight dates are now `verified_no_entry` for **Special day-off invitations**. May 29 remains save-dependent.
+- Keep the May 29 accepted Strength-club outing, Witch Detective book reward, and separate Kanji-rescue Chariot/Strength special invite in their distinct categories. The optional outing is not the phone trigger or the special invite.
+
+Sources:
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) (Japanese guidebook-derived availability matrix and daily event markers).
+- [Neoseeker — Persona 4 Golden Max Social Link Guide v1.45](https://www.neoseeker.com/p4golden/faqs/256555-persona-4-golden-max-social.html) (indexed date-by-date excerpts; direct page retrieval may return 403).
+- [Zoel — Persona 4 Golden chronological walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387) (Vita guide; supplementary phone-call chronology).
+
 ## May 23–31 candidate and night-job cross-check — 2026-11-30
 
 This is a first source-reconciliation checkpoint, not a declaration that the May calendar is complete. The May 23–31 walkthrough candidate lists must remain separate because Neoseeker and Zoel often disagree. Neoseeker's direct monthly page currently returns HTTP 403; the details below use indexed search excerpts. Zoel's GameFAQs guide is explicitly a PlayStation Vita guide (version 0.83, updated 2013-01-14), so it is supplementary evidence, not direct North American Switch confirmation. The Megami Tensei Wiki Golden calendar is based on a Japanese P4G guidebook and itself warns that dates and availability may differ.
