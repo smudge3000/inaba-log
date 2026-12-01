@@ -423,7 +423,7 @@ function calendarCoverageForDate(date) {
     if (key === "phoneInvitations" && month === "07" && julyPhoneInvitationsAudit[date]) status = julyPhoneInvitationsAudit[date].status;
     if (key === "invitationTriggers" && month === "07" && julyInvitationTriggersAudit[date]) status = julyInvitationTriggersAudit[date].status;
     if (key === "dayOffInvites" && month === "07" && julyDayOffInvitesAudit[date]) status = julyDayOffInvitesAudit[date].status;
-    if (key === "classroomCooking" && answers.length) status = "indexed_unverified";
+    if (key === "classroomCooking" && answers.length && !(month === "05" && mayClassroomCookingAudit[date])) status = "indexed_unverified";
     if (key === "classroomCooking" && month === "06" && ["2011-06-08","2011-06-12","2011-06-13","2011-06-15","2011-06-20","2011-06-27","2011-06-29","2011-06-30"].includes(date)) status = "source_cross_checked";
     if (key === "classroomCooking" && month === "07" && answers.length && julyClassroomCookingAudit[date]?.status === "source_cross_checked") status = "source_cross_checked";
     if (key === "classroomCooking" && month === "07" && !answers.length && julyClassroomCookingVerifiedNoEntryDates.includes(date)) status = "verified_no_entry";
