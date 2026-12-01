@@ -94,7 +94,8 @@ const juneEveningHangouts={
   ["Ai (Moon)","Not specified by source","Per-link Optional Events index only; subject to the guide's below-Rank-5 or above-Rank-6 gate. The Social Activities Breakdown does not list this date."]
  ],
  29:[
-  ["Chie","Not specified by source","Per-link Optional Events index only; includes a separate Chariot hangout entry in addition to the follow-up sequence. The Social Activities Breakdown does not list this date."]
+  ["Chie","Not specified by source","Per-link Optional Events index only; includes a separate Chariot hangout entry in addition to the follow-up sequence. The Social Activities Breakdown does not list this date."],
+  ["Chie","Not specified by source","A second, separate Chariot Optional Events table also lists a June 29 evening hangout with a distinct “What” prompt. Keep it separate from the other June 29 follow-up sequence; the Social Activities Breakdown does not list this date."]
  ],
  30:[
   ["Kanji","Not specified by source","Per-link Optional Events index only; the Social Activities Breakdown does not list this date."]
