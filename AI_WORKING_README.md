@@ -10,7 +10,7 @@
 - PR #73 (Expand May daily calendar completeness audit beyond books) is merged at `f80ecfbee70674617721ac11240d64713b6cdcd5`.
 - PR #73 exact tested head: `b2a6ce45cbc42cb38a40204c506378c0b99c57c5`; smoke run [#1245](https://github.com/smudge3000/p0gger0n1/actions/runs/46557286792) passed **710/710**.
 - Post-merge main smoke [#1247](https://github.com/smudge3000/p0gger0n1/actions/runs/46557515678) passed **710/710** on `f80ecfbee70674617721ac11240d64713b6cdcd5`.
-- PR #74 refreshed the publication handoff and merged at `40dd05a0fb8f8f98f03cb7a954ee124b8a27e9c3`. Latest main smoke run #1253 passed **710/710**; GitHub Pages deployment #121 succeeded.
+- PR #74 refreshed the publication handoff and merged at `40dd05a0fb8f8f98f03cb7a954ee124b8a27e9c3`. PR #73 GitHub Pages deployment #120 [run 46557513724](https://github.com/smudge3000/p0gger0n1/actions/runs/46557513724) succeeded. Latest main smoke run #1253 passed **710/710**; the latest GitHub Pages deployment #121 also succeeded.
 - Deployment success is verified; **manual browser visual QA has not been performed**.
 - Live service-worker cache: `inaba-web-v0816-may-daily-calendar-completeness-1`.
 
