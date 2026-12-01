@@ -1276,3 +1276,38 @@ The app now stores the May 28 phone call and its trigger conditions on May 28, t
 ### Platform-label correction — RagingTasmanian GameFAQs guide
 
 The GameFAQs page is filed under the Nintendo Switch platform, but the embedded guide itself is headed **“Guide and Walkthrough (VITA)”** and its version history describes the author's Vita playthrough. Treat it as Vita evidence, not direct Switch evidence. The XBSX books guide is also a separate platform. No direct North American Switch verification is claimed for the May 28–29 invitation details.
+
+
+## May 23–31 optional outings and missables audit (2026-11-30)
+
+This pass covers only **Other optional outings** and **Missable reminders** in the 507-row matrix. It does not complete the remaining May categories or any of June.
+
+### Other optional outings
+
+- The Golden Calendar's May date-by-date schedule marks the separate Chariot/Strength Special Social Link Invite on May 29 only. SAMURAI's May daily walkthrough, Neoseeker's indexed May date entries and Zoel's chronological Vita walkthrough show no additional non-Social-Link optional outing on May 23–28 or May 30–31. Those eight dates are now source-scoped `verified_no_entry` for **Other optional outings**.
+- This category deliberately excludes ordinary evening hangouts and special day-off invitations; those have their own rows. In particular, Zoel's May 28 phone call is a trigger, not an outing.
+- May 29 remains a **source conflict**: the Golden Calendar's special Chariot/Strength invite is conditional on Kanji being rescued, but the sources do not establish whether it overlaps the accepted Strength-club outing and Witch Detective reward in the same time slot. Keep all three records distinct and do not double-count two guaranteed appointments.
+
+### Missable reminders
+
+- May 23 is not a missable-book deadline. Quest 18 becomes available from May 23 onward; The Gentle Way is the reward for completing it, and the consulted quest guides state no May 23 expiry. The fridge Ham is not edible in the GameFAQs Activities table.
+- May 24's conditional Sweet & Sour Pork lunch, May 25's Ai day-off invitation, May 26's classroom answer, May 28's phone trigger, and May 31's Yakiniku Bento remain in their own categories. They are not duplicated as separate permanent missable rewards.
+- May 29's Witch Detective book remains the May missable. The accepted May 28 Strength call and clearing Steamy Bathhouse are prerequisites in the consulted GameFAQs guides. The Golden Calendar gives the choices “Sure” then “Thanks”; SAMURAI's walkthrough uses different first-choice wording, so follow the actual in-game prompt. Basketball/Kou rank wording conflicts: Steam says Kou does not call at Rank 4 or higher, while PlayStationTrophies says above Rank 4; both say the Daisuke/Soccer route has no corresponding gate. hXcHector additionally says Kanji must be rescued for the book, while the consulted GameFAQs Vita/XBSX book guides do not state Kanji rescue as a book prerequisite. The Golden Calendar attaches its Kanji-rescue condition to the separate Chariot/Strength special invite. Preserve the conflict.
+- May 30 now carries a visible time-limited fridge reminder for expired milk. GameFAQs Activities (Vita) lists it on May 30, edible for Courage with time passing; the Megami Tensei Wiki (Fandom) Refrigerator page lists May 30–June 1. Keep the availability window disputed. It is a temporary fridge opportunity, not the Witch Detective book missable.
+- The May missables audit is now source-scoped: May 23–28 and May 31 are `verified_no_entry`; May 29 remains `save_dependent`; May 30 is `source_conflict` because of the fridge-item date window.
+
+### Source/platform limits
+
+- [Megami Tensei Wiki — Golden Calendar](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden): Japanese guidebook-derived calendar; its own page warns that dates and availability may differ.
+- [SAMURAI GAMERS — May walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-may-walkthrough/): date-by-date May schedule, including May 29 holiday event and May 23 Quest 18.
+- [Neoseeker — May walkthrough](https://www.neoseeker.com/p4golden/May): indexed daily excerpts; direct monthly page retrieval may return 403.
+- [Zoel — GameFAQs chronological walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387): Vita daybook and May 28 phone-call chronology; supplementary only.
+- [GameFAQs — Activities guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/activities): explicitly identifies itself as a Vita guide; lists the May 23 ham as inedible and expired milk on May 30 as edible, Courage-increasing and time-consuming.
+- [RPG Site — Quest guide](https://www.rpgsite.net/feature/9890-persona-4-golden-quests-guide-complete-quest-walkthrough-and-rewards): Quest 18 is available from May 23 onward and rewards The Gentle Way.
+- [Steam Community — All Equipment + Books](https://steamcommunity.com/sharedfiles/filedetails/?id=2135350537): supplementary book list; says Witch Detective requires clearing Steamy Bathhouse and describes the Basketball/Kou Rank 4 gate.
+- [PlayStationTrophies — Persona 4 Golden trophy guide](https://www.playstationtrophies.org/game/persona-4-golden-v0/guide/): indexed trophy-guide excerpt calls Witch Detective a May 29-only missable and phrases the Kou gate as above Rank 4; direct page retrieval may be blocked.
+- [TenSquare3 — GameFAQs XBSX Books guide](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/books): XBSX source; supplementary Witch Detective book and Strength-rank details.
+- [hXcHector — Books guide](https://www.hxchector.com/persona-4-golden-walkthrough/books/): adds the disputed Kanji-rescue condition for Witch Detective.
+- [Megami Tensei Wiki (Fandom) — Refrigerator](https://megamitensei.fandom.com/wiki/Refrigerator): lists the Golden expired-milk window as May 30–June 1, conflicting with the GameFAQs Activities date of May 30.
+
+These are guide-based classifications and source conflicts, not direct North American Nintendo Switch observations.
