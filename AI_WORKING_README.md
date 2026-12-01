@@ -9,7 +9,7 @@
 - Main app version: v0.8.19; **v0.8.19 is confirmed live**.
 - Post-merge main smoke #1326 [run 46693151944](https://github.com/smudge3000/p0gger0n1/actions/runs/46693151944) passed **748/748**. GitHub Pages deployment #126 [run 46693148731](https://github.com/smudge3000/p0gger0n1/actions/runs/46693148731) succeeded for the same main commit.
 - Live service-worker cache: `inaba-web-v0819-july-books-shopstock-1`.
-- PR #77 completed June classification; PR #78 refreshed the four documentation files; PR #79 was squash-merged as `66ce43f5e0bb2127767a586e52ce5fe935075ce8` to publish the July book/shop-stock audit.
+- PR #77 completed June classification and was squash-merged as `de2af9b207b077989042b00a8275ac7513dc3816`; PR #78 refreshed the four documentation files and was squash-merged as `6090931af73ff00160d238bddaa912c2e8e99173`; PR #79 was squash-merged as `66ce43f5e0bb2127767a586e52ce5fe935075ce8` to publish the July book/shop-stock audit.
 - PR #79 exact head `0a0e06803c988563e6eb331645f91ed73e85b0ac`; exact-head smoke #1325 [run 46692904439](https://github.com/smudge3000/p0gger0n1/actions/runs/46692904439) passed **748/748**.
 - No manual browser visual QA has been performed or claimed.
 
