@@ -1098,9 +1098,21 @@ Report four evidence types separately: (1) source verification, (2) code/data-pa
 - [SlashGear — Persona 4 Golden Switch Review](https://www.slashgear.com/1179687/persona-4-golden-switch-review-as-good-as-ever/) (Rob Rich, 2023-01-26; accessed 2026-11-30): describes the Switch release as a port of the Golden/Vita version with no significant content differences and identifies the suspend-save option as the notable Switch addition. This supports broad content parity but is not a mechanical test of each forecast; it does not erase the GameFAQs guide's platform-label caveat.
 - [Persona 4 Golden Persona name reference — Pyro Jack](https://persona.mtwildwood.net/personas/pyro-jack/) (accessed 2026-11-30): the language table identifies Pyro Jack as the English name and ジャックランタン as Japanese; Jack-o'-Lantern is an alternate French/Italian name. Used only to reconcile the July 24 naming alias, not as a date source.
 
-### Platform caveat for the previously indexed July meeting candidates
+### July daytime/nighttime NPC candidate audit — named labels published v0.8.20
 
-The existing July daytime/nighttime candidate arrays were originally mapped from the [Neoseeker July walkthrough](https://www.neoseeker.com/p4golden/July) and compared with [Zoel's GameFAQs Persona 4 Golden guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387), whose game listing is Vita. These are general Golden guide references, not direct North American Switch observations. The Switch port comparison above supports broad Golden content parity, but it is not a test of each NPC candidate, rank gate or route exception. The arrays therefore remain guide-listed candidates with conditional availability; their existence does not establish guaranteed Switch appearances or rank-ups. Do not upgrade them to Switch-specific in-game verified status without stronger, fact-specific evidence.
+The July 1–31 daytime and nighttime candidate arrays now display named people and location/condition notes instead of generic Arcana labels. The underlying date-by-date candidate lists are preserved. The [Neoseeker July walkthrough](https://www.neoseeker.com/p4golden/July) supplies the full-month date-specific lists; the [LUDO.guide July walkthrough](https://www.ludo.guide/guide/persona-4-golden/story-progression-walkthrough/july) independently cross-checks the July 1–16 segment. July 17–31 remains indexed from Neoseeker rather than being presented as independently corroborated by LUDO.
+
+Locations and prerequisites are cross-referenced against the existing Social Link references in this file. The [Golden calendar](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) remains supplementary because its availability matrix has known date/phone-marker disagreements; it is not treated as an override for the date-specific walkthrough candidates. Adachi's date-specific July availability and Rise's regular Friday/Saturday/Sunday schedule are kept separate from the generic date-by-date candidate arrays; the July 25 Rise entry remains an explicit source conflict rather than being silently normalized. Zoel's GameFAQs Social Links guide is a Vita guide and is not direct Switch evidence. The candidate lists are not guarantees, and no direct North American Switch observation is claimed.
+
+Important distinctions retained in the data:
+- Kou/Daisuke and Ayane/Yumi remain alternate Basketball/Soccer and Music/Drama club routes, not simultaneous options.
+- Nanako and Dojima compete for the same family evening; their availability depends on story/dungeon state.
+- Adachi's date-specific July availability (July 2, 4, 5, 12, 14, 24 and 25) and rank-dependent day/night events remain separate from generic candidate listings.
+- Rise's July 25 Neoseeker daytime listing conflicts with independent weekly schedules that list Friday/Saturday/Sunday only. The candidate remains visible with an explicit conflict note, not a guarantee.
+- Party-member nighttime candidates are labelled as optional evening hangouts, not automatic Social Link rank-ups. Job-linked candidates remain separate from job acceptance, completed shifts and Social Link activation.
+- The July 1–16 LUDO cross-check is not direct Switch observation. The sources are general Persona 4 Golden references, not Switch-specific proof.
+
+The app/cache version is v0.8.20 / inaba-web-v0820-july-npc-names-1.
 
 ### Category findings
 
