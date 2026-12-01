@@ -23,17 +23,17 @@
   - Added missing optional evening-hangout candidates from TenSquare3's per-Social-Link Optional Events index.
   - Preserved candidate-list differences between that index and the separate Social Activities Breakdown.
   - Added source-scoped verified-no-entry records for May 26 and May 28 optional evening hangouts.
-  - Classified May 23–28 and May 30–31 shop stock/TV Shopping as source-scoped no-entry; May 29 Tanaka offers remain cross-checked.
+  - Classified May 23–28 as source-scoped no-entry for dated shop stock/TV Shopping; May 29 Tanaka offers remain cross-checked, and May 30–31 retain the conditional continuation of that same Sunday–Tuesday program if no order has already been placed.
   - Updated SOURCES.md, README.md, ROADMAP.md, this handoff, version/cache and smoke tests.
 - The branch is not published until exact-head tests pass, the PR is reviewed and merged, and a new GitHub Pages deployment succeeds.
 
 ## May 23–31 completeness audit — every category now classified
 
 - Exact scope: 9 dates × 13 categories = **117 rows**.
-- Current candidate-branch status: **74 verified no entry**, **25 source conflicts**, **8 source cross-checked**, **5 save-dependent**, **3 indexed/unverified**, **2 conditional**, **0 not researched**.
+- Current candidate-branch status: **72 verified no entry**, **25 source conflicts**, **8 source cross-checked**, **5 save-dependent**, **3 indexed/unverified**, **4 conditional**, **0 not researched**.
 - These are research classifications, not gameplay completion. Keep unresolved source conflicts visible; do not turn indexed candidates into guarantees.
-- May 23–31 + June 1–30 = **39 dates × 13 categories = 507 rows**. Candidate-branch status: **221 not researched**, **33 indexed/unverified**, **65 source conflicts**, **134 verified no entry**, **35 source cross-checked**, **11 conditional**, **8 save-dependent**.
-- Wider 192-date / 2,496-row status on this branch: **1,966 not researched**, **170 indexed/unverified**, **110 source conflicts**, **153 verified no entry**, **60 source cross-checked**, **26 conditional**, **11 save-dependent**.
+- May 23–31 + June 1–30 = **39 dates × 13 categories = 507 rows**. Candidate-branch status: **221 not researched**, **33 indexed/unverified**, **65 source conflicts**, **132 verified no entry**, **35 source cross-checked**, **13 conditional**, **8 save-dependent**.
+- Wider 192-date / 2,496-row status on this branch: **1,966 not researched**, **170 indexed/unverified**, **110 source conflicts**, **151 verified no entry**, **60 source cross-checked**, **28 conditional**, **11 save-dependent**.
 
 ### May optional evening hangouts
 
@@ -55,7 +55,7 @@
 - May 29: choose one Tanaka bundle only:
   - Adios Shoes ×1 + Slimming Food ×2 — ¥5,980.
   - Medical Kit ×1 + Medicine ×4 — ¥2,980.
-- May 23–28 and May 30–31: no dated restock/TV Shopping entry in the reviewed SAMURAI May walkthrough and Golden calendar/Tanaka date list. This is source-scoped to dated stock changes only; ordinary store purchases remain possible.
+- May 23–28: no dated restock/TV Shopping entry in the reviewed SAMURAI May walkthrough and Golden calendar/Tanaka date list. May 30–31 are not no-entry dates: the Golden Tanaka page says the May 29 program remains available Sunday through Tuesday. Show the same one-set offer as conditional on both days if no order has already been placed; do not invent a new daily restock or repeat order. Ordinary store purchases remain possible.
 - Preserve May 20 Yomenaido stock and the June 11 Golden-specific Forever Macho restock distinction.
 
 ## June 1–30 — next priority; reconcile, do not restart
