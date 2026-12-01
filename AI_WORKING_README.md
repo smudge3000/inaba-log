@@ -5,7 +5,7 @@
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
-- **Current main commit:** `f80ecfbee70674617721ac11240d64713b6cdcd5`.
+- **v0.8.16 app release commit:** `f80ecfbee70674617721ac11240d64713b6cdcd5`.
 - **Current app version:** v0.8.16.
 - PR #73 (Expand May daily calendar completeness audit beyond books) is merged.
 - PR #73 exact tested head: `b2a6ce45cbc42cb38a40204c506378c0b99c57c5`. PR-head smoke run [#1245](https://github.com/smudge3000/p0gger0n1/actions/runs/46557286792) passed **710/710**.
