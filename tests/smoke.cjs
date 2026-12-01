@@ -153,6 +153,9 @@ const firstBathhouseEnemy=a.bathhouseFloors[0][1].split(', ')[0];a.state.done.ba
 check('Later dungeon index remains hidden until explicitly reached',!a.dungeonAvailable('Marukyu'));a.state.done.spoilerThirdDungeonReached=true;check('Later dungeon index unlocks only after explicit reached confirmation',a.dungeonAvailable('Marukyu'));
 a.go('My save');check('My Save exposes a separate Bathhouse floor progress setting',output().includes('Highest Bathhouse floor reached')&&output().includes('does not use the general current-floor tracker'));
 check('June phone invitation is stored on its June 11 trigger date',b.juneCalendarData['2011-06-11'].phoneInvitations?.some(x=>x[0]==='Yukiko')&&b.juneCalendarData['2011-06-12'].optionalOutings?.some(x=>x[0]==='Yukiko'));
+b.state.date='2011-05-28';const june4DeadlinePlan=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-06-04'));
+check('June 4 rescue deadline remains visible at the seven-day spoiler boundary',june4DeadlinePlan.includes('Steamy Bathhouse')&&june4DeadlinePlan.includes('June 4')&&june4DeadlinePlan.includes('Kanji'));
+
 check('July 3 phone invitation is stored on July 2 and mapped to Sun Arcana',b.julyCalendarData['2011-07-02'].phoneInvitations?.some(x=>x[0]==='Sun Arcana')&&!b.julyCalendarData['2011-07-03'].phoneInvitations?.length&&b.julyCalendarData['2011-07-03'].dayOffInvites?.length===1);
 check('July 17 phone invitation is stored on July 15 and linked to day-off study',b.julyCalendarData['2011-07-15'].phoneInvitations?.some(x=>x[0]==='Strength Arcana')&&b.julyCalendarData['2011-07-17'].dayOffInvites?.length===1);
 const julyEveningAuditDates=['2011-07-03','2011-07-04','2011-07-05','2011-07-13','2011-07-15','2011-07-17','2011-07-24','2011-07-25'];const julyEveningAuditNames=julyEveningAuditDates.flatMap(d=>b.julyCalendarData[d]?.eveningHangouts||[]).map(x=>x[0]).join(' ');
