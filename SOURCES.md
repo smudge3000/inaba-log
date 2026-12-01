@@ -1108,7 +1108,7 @@ Important distinctions retained in the data:
 - Kou/Daisuke and Ayane/Yumi remain alternate Basketball/Soccer and Music/Drama club routes, not simultaneous options.
 - Nanako and Dojima compete for the same family evening; their availability depends on story/dungeon state.
 - Adachi's date-specific July availability (July 2, 4, 5, 12, 14, 24 and 25) and rank-dependent day/night events remain separate from generic candidate listings.
-- Rise's July 25 Neoseeker daytime listing conflicts with independent weekly schedules that list Friday/Saturday/Sunday only. The candidate remains visible with an explicit conflict note, not a guarantee.
+- Rise's July 25 Neoseeker nighttime/evening-hangout candidate conflicts with independent weekly schedules that list Friday/Saturday/Sunday only. The candidate remains visible with an explicit conflict note, not a guarantee.
 - Party-member nighttime candidates are labelled as optional evening hangouts, not automatic Social Link rank-ups. Job-linked candidates remain separate from job acceptance, completed shifts and Social Link activation.
 - The July 1–16 LUDO cross-check is not direct Switch observation. The sources are general Persona 4 Golden references, not Switch-specific proof.
 
