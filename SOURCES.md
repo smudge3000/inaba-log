@@ -44,14 +44,14 @@ Sources:
 **Scope:** this category tracks dated after-school/group-study opportunities, not the ordinary at-home desk-study action.
 
 - The Megami Tensei Wiki Golden Calendar availability matrix marks Study on May 2 (Magician and Justice) but has no Study marker on May 23–31. The same page's May daily schedule lists the date-specific events for May 23–31 without a study/group-study event.
-- Neoseeker's May daily walkthrough entries for May 23–31 do not list a dated study or group-study opportunity. The monthly page is currently available only through indexed excerpts because direct retrieval returns 403.
+- Neoseeker's Persona 4 Golden Max Social Link Guide v1.45 has date-by-date entries for May 23–31 but lists no Study-in-room or group-study event on those dates. The same guide explicitly lists Study-in-room on earlier May dates, so this is a meaningful date-specific omission. It is currently available only through indexed excerpts because direct retrieval returns 403.
 - Zoel's Vita day-by-day walkthrough entries for May 23–31 likewise list the day's scheduled activities without a dated study/group-study opportunity. This is a Vita guide and remains supplementary to the target North American Switch version.
 
 **Classification:** all nine May 23–31 Study opportunities rows are now `verified_no_entry`. This is limited to date-specific after-school/group study. It does **not** mean the player cannot study at home in the evening, and it is not direct North American Switch in-game confirmation.
 
 Sources:
 - [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) (Japanese guidebook-derived availability matrix; its page warns that guidebook date discrepancies can occur).
-- [Neoseeker — May walkthrough](https://www.neoseeker.com/p4golden/May) (indexed daily excerpts; direct monthly page retrieval may return 403).
+- [Neoseeker — Persona 4 Golden Max Social Link Guide v1.45](https://www.neoseeker.com/p4golden/faqs/256555-persona-4-golden-max-social.html) (indexed date-by-date excerpts; direct page retrieval may return 403).
 - [Zoel — Persona 4 Golden chronological walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387) (Vita guide; supplementary date-by-date comparison).
 
 ## May 23–31 candidate and night-job cross-check — 2026-11-30
