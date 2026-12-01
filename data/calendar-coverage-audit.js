@@ -51,7 +51,7 @@ const calendarCoverageSourceLabels = {
   steamBooks: "Steam Community All Equipment + Books guide",
   hXcHectorBooks: "hXcHector Persona 4 Golden Books guide",
   rpgSiteQuestGuide: "RPG Site Persona 4 Golden Quests guide",
-  megatenRefrigerator: "Megami Tensei Wiki Refrigerator reference"
+  megatenRefrigerator: "Megami Tensei Wiki (Fandom) Refrigerator page"
 };
 function calendarCoverageSourceDisplay(sourceId) {
   return calendarCoverageSourceLabels[sourceId] || sourceId;
