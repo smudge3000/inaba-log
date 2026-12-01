@@ -272,4 +272,4 @@ PR #57 adds date-specific potential job-shift candidates for May 23–31 and Jun
 
 The July 1–31 daily planner now displays named NPC candidates, locations and relevant conditions instead of generic Arcana labels. Neoseeker provides the full-month daily candidate lists; LUDO.guide independently cross-checks July 1–16. Later July dates remain Neoseeker-indexed. These are guide-listed candidates, not guaranteed appearances or rank-ups, and they are not direct North American Switch observations.
 
-Club-route alternatives (Kou/Daisuke and Ayane/Yumi), Adachi's date-specific availability, Rise's July 25 weekly-schedule disagreement, home-evening competition between Dojima and Nanako, job-gated NPCs, and optional evening hangouts remain explicitly qualified. See SOURCES.md for provenance and caveats. Published app/cache: v0.8.20 / inaba-web-v0820-july-npc-names-1.
+Club-route alternatives, date-specific availability disagreements, shared home-evening constraints, job-gated NPCs, and optional evening hangouts remain explicitly qualified. See SOURCES.md for provenance and caveats. Published app/cache: v0.8.20 / inaba-web-v0820-july-npc-names-1.

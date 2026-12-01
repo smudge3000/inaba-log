@@ -956,4 +956,4 @@ PR #57 adds date-specific potential shifts for May 23–31 and June 1–30 and s
 
 The July 1–31 daily candidate lists now display named people and locations/conditions. Neoseeker supplies the full month; LUDO.guide cross-checks July 1–16. July 17–31 remains Neoseeker-indexed. The lists are conditional candidates, not guarantees or direct Switch observations.
 
-Preserved: club-route alternatives, Adachi's separate date-specific list, Rise's July 25 source conflict, Dojima/Nanako shared-evening constraints, job-gated NPC distinctions, and optional evening hangouts versus actual Social Link rank-ups. Next July priority: complete the part-time job shift audit across all 31 dates, then optional outings/missables and remaining walkthrough references.
+Preserved: club-route alternatives, date-specific source conflicts, shared-evening constraints, job-gated NPC distinctions, and optional evening hangouts versus actual Social Link rank-ups. Next July priority: complete the part-time job shift audit across all 31 dates, then optional outings/missables and remaining walkthrough references.
