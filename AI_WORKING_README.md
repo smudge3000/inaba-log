@@ -48,6 +48,8 @@
 - May 31: Ai and Yosuke; the Social Activities index lists Ai, while the per-link index additionally lists Yosuke and a conditional follow-up.
 - The XBSX per-link guide and Social Activities index are not direct North American Switch observations. Preserve the list differences, route variants, rank/follow-up conditions and location caveats. Do not invent a sub-area or merge these optional hangouts with Neoseeker nighttime candidates.
 
+- May 29: Strength outing / Witch Detective remains save-dependent; retain the invitation, dungeon-clear and book-acceptance conditions.
+
 ### May shop stock / TV Shopping
 
 - May 29: choose one Tanaka bundle only:
