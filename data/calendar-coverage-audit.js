@@ -479,6 +479,7 @@ function calendarCoverageForDate(date) {
     if (key === "dayOffInvites" && month === "07" && julyDayOffInvitesAudit[date]) status = julyDayOffInvitesAudit[date].status;
     if (key === "classroomCooking" && answers.length && !(month === "05" && mayClassroomCookingAudit[date])) status = "indexed_unverified";
     if (key === "classroomCooking" && month === "06" && ["2011-06-08","2011-06-12","2011-06-13","2011-06-15","2011-06-20","2011-06-27","2011-06-29","2011-06-30"].includes(date)) status = "source_cross_checked";
+    if (key === "classroomCooking" && month === "06" && juneClassroomCookingVerifiedNoEntryDates.includes(date)) status = "verified_no_entry";
     if (key === "classroomCooking" && month === "07" && answers.length && julyClassroomCookingAudit[date]?.status === "source_cross_checked") status = "source_cross_checked";
     if (key === "classroomCooking" && month === "07" && !answers.length && julyClassroomCookingVerifiedNoEntryDates.includes(date)) status = "verified_no_entry";
     if (key === "books" && datedBooks.length) status = "indexed_unverified";
@@ -498,6 +499,7 @@ function calendarCoverageForDate(date) {
       status = "source_conflict";
       sourceLabels = ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
     }
+    if (key === "fusionForecast" && month === "06" && juneFusionForecastVerifiedNoEntryDates.includes(date)) status = "verified_no_entry";
     rows.push({key,label,status,detail:detail || (status === "not_researched" ? "Not researched or not indexed for this date. No absence is implied." : "An entry exists in the current index; independent category-level verification is still required."),sources:sourceLabels,value});
   };
   for (const [key,label,field] of calendarCoverageCategoryDefinitions) {
