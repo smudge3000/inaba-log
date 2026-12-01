@@ -2,11 +2,11 @@
 
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
 
-## Authoritative current checkpoint — v0.8.21 published; July audit in progress (2026-12-01)
+## Authoritative current checkpoint — v0.8.20 live; PR #82 pending (2026-12-01)
 
 - **Repository:** `smudge3000/p0gger0n1`; GitHub Pages only. Never use Netlify. PR #81's merge commit (the main baseline before the July job-shift batch) is `ebc87dda6ae4919b85cd58a173688a86b8bfbb51`.
-- **Live release:** v0.8.21 / `inaba-web-v0821-july-job-shifts-1`. PR #81 exact-head smoke #1332 passed 756/756; post-merge main smoke #1333 passed 756/756; GitHub Pages deployment #128 succeeded. PR #82's exact-head, post-merge and Pages verification details are in AI_WORKING_README.md. No manual browser visual QA is claimed.
-- **Publication history:** PR #80 documentation checkpoint merged at `d7da56931191dc6bb2ae35a55b63d6c8a92056f4`; PR #81 published named July NPC daytime/nighttime candidates at `ebc87dda6ae4919b85cd58a173688a86b8bfbb51`; PR #82 publishes the July job-shift audit in v0.8.21.
+- **Live release:** v0.8.20 / `inaba-web-v0820-july-npc-names-1`. PR #81 exact-head smoke #1332 and post-merge main smoke #1333 passed 756/756; GitHub Pages deployment #128 succeeded for main commit `ebc87dda6ae4919b85cd58a173688a86b8bfbb51`. PR #82 is open, not merged or deployed; latest exact-head smoke #1339 failed 764/765 on one stale Pub Dishwasher source assertion. No manual browser visual QA is claimed.
+- **Publication history:** PR #80 documentation checkpoint merged at `d7da56931191dc6bb2ae35a55b63d6c8a92056f4`; PR #81 published named July NPC daytime/nighttime candidates at `ebc87dda6ae4919b85cd58a173688a86b8bfbb51`; PR #82 proposes the July job-shift audit for v0.8.21; it remains pending.
 - **May 23–31:** all 117 rows are classified: 72 verified no entry, 26 source conflicts, 8 source cross-checked, 5 save-dependent, 2 indexed/unverified, 4 conditional, 0 not researched.
 - **June 1–30:** all 390 rows are classified: 0 not researched, 30 indexed/unverified, 265 verified no entry, 49 source conflicts, 34 source cross-checked, 9 conditional, 3 save-dependent. All 30 June job-shift rows remain source conflicts; 27 walkthrough references remain indexed/unverified and three remain source conflicts.
 - **July 1–31:** all 403 rows retain the 13-category scope. Current classifications: 202 not researched, 56 indexed/unverified, 47 verified no entry, 38 source conflicts, 44 source cross-checked, 15 conditional and 1 save-dependent. The prior checkpoint had 233 not researched and seven source conflicts; the July job-shift batch moved 31 rows to source_conflict because of Pub Dishwasher requirement/pay disagreement; Tutor rainy-night availability is a separate source disagreement.
