@@ -1,16 +1,16 @@
-# CURRENT HANDOFF — v0.8.19 live; PR #79 published July books and shop stock (2026-12-01)
+# CURRENT HANDOFF — v0.8.20 live; PR #82 July job-shift audit pending (2026-12-01)
 
 ## Repository and publication
 
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
-- Current main commit after PR #79: `66ce43f5e0bb2127767a586e52ce5fe935075ce8`.
-- Main app version: v0.8.19; **v0.8.19 is confirmed live**.
-- Post-merge main smoke #1326 [run 46693151944](https://github.com/smudge3000/p0gger0n1/actions/runs/46693151944) passed **748/748**. GitHub Pages deployment #126 [run 46693148731](https://github.com/smudge3000/p0gger0n1/actions/runs/46693148731) succeeded for the same main commit.
-- Live service-worker cache: `inaba-web-v0819-july-books-shopstock-1`.
-- PR #77 completed June classification and was squash-merged as `de2af9b207b077989042b00a8275ac7513dc3816`; PR #78 refreshed the four documentation files and was squash-merged as `6090931af73ff00160d238bddaa912c2e8e99173`; PR #79 was squash-merged as `66ce43f5e0bb2127767a586e52ce5fe935075ce8` to publish the July book/shop-stock audit.
-- PR #79 exact head `0a0e06803c988563e6eb331645f91ed73e85b0ac`; exact-head smoke #1325 [run 46692904439](https://github.com/smudge3000/p0gger0n1/actions/runs/46692904439) passed **748/748**.
+- Current main commit: `ebc87dda6ae4919b85cd58a173688a86b8bfbb51` (PR #81).
+- Main app version: v0.8.20; live service-worker cache: `inaba-web-v0820-july-npc-names-1`.
+- PR #81 exact-head smoke #1332 passed **756/756**; post-merge main smoke #1333 passed **756/756**; GitHub Pages deployment #128 succeeded for the same main commit.
+- PR #82, “Complete July 1–31 part-time job shift audit,” is open on branch `audit/july-job-shifts`, latest head `cfc5139a23f7ee1d49a6a6e3d181cf4f4c8f014a`. It is **not merged or live**.
+- Latest PR #82 smoke #1339 [run 46722613426](https://github.com/smudge3000/p0gger0n1/actions/runs/46722613426) failed **764/765**. The only failing assertion still expects the old Pub Dishwasher source wording, while SOURCES.md now correctly records that Quest Compendium lists the job but does not state a stat gate. Update the assertion to match the revised evidence, rerun on the exact latest head, review the full diff, then merge only if all checks pass.
+- PR #81 published named July daytime/nighttime NPC candidates across all 31 dates. PR #79 published July books and shop stock. PR #82 is the current job-shift candidate batch.
 - No manual browser visual QA has been performed or claimed.
 
 ## User progress and spoiler boundary
