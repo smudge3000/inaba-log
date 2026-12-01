@@ -11,7 +11,7 @@
 - PR #75 merged app v0.8.17 at `06d823f082db6472b256abf77c586e12abecacc8`; exact-head smoke [#1276](https://github.com/smudge3000/p0gger0n1/actions/runs/46566214590) passed 715/715.
 - PR #76 merged documentation checkpoint at `378c4ea554d9e1a89c371d9f5391eb13d1853690`; documentation-only exact-head smoke [#1279](https://github.com/smudge3000/p0gger0n1/actions/runs/46566923331) passed 715/715.
 - No post-merge main smoke or Pages deployment after PR #75/#76 has been independently verified. Do not claim v0.8.17 is live. No manual browser visual QA has been performed.
-- Candidate v0.8.18 cache: `inaba-web-v0818-june-daily-calendar-completeness-1`. It is not on main and is not published yet.
+- Candidate v0.8.18 cache: `inaba-web-v0818-june-daily-calendar-completeness-1`. It is not on main and is not published yet. PR #77 is open for review; the latest exact-head smoke is still pending.
 
 ## User progress and spoiler boundary
 
