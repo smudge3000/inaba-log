@@ -35,7 +35,7 @@ This branch reconciles the existing published v0.8.6 June batch; do not restart 
 
 Implemented in the candidate branch:
 
-- Expanded June optional evening hangouts from the per-link Optional Events index: **28 candidates across 16 dates**. Seven dates overlap the Social Activities Breakdown, nine additional dates are source conflicts, and 14 dates are source-scoped no-entry. Preserve names, route alternatives, rank gates, follow-up requirements and the XBSX/Vita/ Switch caveats. Do not invent locations.
+- Expanded June optional evening hangouts from the per-link Optional Events index: **29 candidates across 16 dates**. Seven dates overlap the Social Activities Breakdown, nine additional dates are source conflicts, and 14 dates are source-scoped no-entry. Preserve names, route alternatives, rank gates, follow-up requirements and the XBSX/Vita/ Switch caveats. Do not invent locations.
 - Completed the June book-date audit: 26 no-entry dates, June 1/11/28 stock cross-checked, June 3 Quest 20/The Punk's Way conditional reward.
 - Completed June fusion forecast classification: 16 no-entry dates, 13 cross-checked forecasts, and the June 27 Jester-versus-Hunger conflict retained.
 - Completed June classroom/cooking classification: 22 no-entry dates and eight cross-checked dates.
