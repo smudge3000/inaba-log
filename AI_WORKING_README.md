@@ -1,33 +1,36 @@
-# CURRENT HANDOFF — PR #64 merged; May–June audit continues (2026-12-01)
+# CURRENT HANDOFF — May 23–31 study audit; May–June 507-row review continues (2026-12-01)
 
-## Authoritative repository and publication checkpoint
+## Repository and verified checkpoint
 
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
-- Latest app/data checkpoint (PR #64 merge commit): `0bcfbcdbf69734f2bfcc754d24ccf35cc2724020`.
-- Merged: PRs #54, #55, #56, #57, #61, #62, #63 and #64. PR #60 is closed as superseded. Never reopen or merge its stale branch.
-- PR #64 exact-head smoke [46542411710](https://github.com/smudge3000/p0gger0n1/actions/runs/46542411710) passed **684/684**. Post-merge main smoke [46542636883](https://github.com/smudge3000/p0gger0n1/actions/runs/46542636883) passed **684/684**. GitHub Pages deployment [46542635586](https://github.com/smudge3000/p0gger0n1/actions/runs/46542635586) succeeded. The service-worker cache refresh is `inaba-web-v0815-may23-31-club-route-audit-1`.
-- Deployment is verified. Independent browser visual QA/runtime inspection is unavailable and must not be claimed.
-- Two unrelated open PRs remain: #31 and #32 (Persona acquisition/prerequisite research). Do not merge, close or retarget them as part of the calendar audit.
+- PR #66 baseline main: `a7148080ab78be9d742bb200dbc05d6a052c3bd6`. PRs #54, #55, #56, #57, #61, #62, #63, #64, #65 and #66 are merged. PR #60 is closed as superseded. Never reopen or merge its stale branch.
+- PR #66 exact-head smoke [46543274135](https://github.com/smudge3000/p0gger0n1/actions/runs/46543274135) passed 686/686. Post-merge main smoke [46543505861](https://github.com/smudge3000/p0gger0n1/actions/runs/46543505861) passed 686/686. GitHub Pages deployment [46543504785](https://github.com/smudge3000/p0gger0n1/actions/runs/46543504785) succeeded.
+- Cache label for the May study update: `inaba-web-v0815-may23-31-study-audit-1`. Deployment is verified; independent browser visual QA is not claimed.
 
-## Current work and immediate priority
+## Current May–June audit status
 
-1. Continue the May 23–31 and June 1–30 audit: exactly 39 dates × 13 categories = 507 date/category checks. The 192-date / 2,496-row calendar remains intact. Do not claim completion prematurely.
-2. May 23–27 corrections are merged: preserve the Yosuke Junes vs weekday Classroom Building 2F location disagreement; use Kou/Basketball vs Daisuke/Soccer and Ayane/Music vs Yumi/Drama; preserve the Practice Building 1F/2F disagreement; do not show the first Hospital Janitor shift as confirmed Sayoko activation; remove Shu from Friday May 27 because Tutor/Tower runs Tuesday/Thursday/Saturday.
-3. Preserve the Sayoko source conflict: Steam and Zoel say two hospital shifts; Neoseeker’s dedicated page says the link starts on the first day. The datebook does not treat the first shift as confirmed activation pending in-game confirmation.
-4. June already has the published v0.8.6 category batch. Reconcile existing main-branch data and audit classifications rather than restarting June. Preserve PR #55 Neoseeker named candidate/location work, PR #57 potential job shifts, and PR #61's separate Zoel Vita candidate lists.
-5. Keep Neoseeker and Zoel lists separate; preserve June conflicts: Eri June 1/9 candidate vs shift schedule; June 11/12 Priestess phone timing; June 11/19 Agent Set, Tsukesage and Cleaning Uniform; June 26 TV Shopping; June 27 Jester/Hunger fusion; June 6/10 Pub markers without item-level confirmation.
-6. Preserve the May 28–29 PR #62 distinctions: Zoel May 28 Strength-club phone chronology; Golden Calendar May 29 Strength Phone1 marker; accepted Strength-club day-off outing; Witch Detective book reward; separate Kanji-rescue Chariot/Strength special invite. Phone timing and Witch Detective Kanji gate remain disputed.
-7. Preserve July phone/invitation distinctions and all permanent save/spoiler safeguards below.
+- Exact scope: May 23–31 and June 1–30 = 39 dates × 13 categories = 507 date/category rows. The wider 192-date / 2,496-row calendar remains intact.
+- Current status matrix after the May study update: **294 not researched**, **42 indexed/unverified**, **58 source conflicts**, **69 verified no entry**, **27 source cross-checked**, **10 conditional**, **7 save-dependent**. Do not claim the audit is complete.
+- May 23–31 study opportunities: all nine dates are now verified no-entry for dated after-school/group study. The Golden Calendar marks Study on May 2 but not May 23–31; Neoseeker and Zoel's Vita daybook entries also list no dated study/group-study event. This does not mean routine at-home desk study is unavailable.
+- May 23–27 corrections merged in PR #64: Yosuke's Junes vs weekday Classroom Building 2F conflict; Strength route Kou/Basketball vs Daisuke/Soccer; Sun route Ayane/Music vs Yumi/Drama; Practice Building 1F/2F disagreement; May 25 first hospital shift not treated as confirmed Devil-link activation; May 27 Friday Tutor-linked candidate removed.
+- Preserve the Sayoko source conflict: Steam and Zoel say two hospital shifts; Neoseeker's dedicated page says first day. The datebook does not treat the first shift as confirmed activation pending in-game confirmation.
+- June already has the published v0.8.6 category batch. Reconcile existing main data rather than restarting June. Preserve PR #55 Neoseeker named candidate/location lists, PR #57 potential job shifts, and PR #61's separate Zoel Vita candidate lists. Never combine source lists into a guaranteed roster.
+- June conflicts to preserve: Eri June 1/9 candidate vs shift schedule; June 11/12 Priestess phone timing; June 11/19 Agent Set, Tsukesage and Cleaning Uniform; June 26 TV Shopping; June 27 Jester/Hunger fusion; June 6/10 Pub markers without item-level confirmation.
+- Preserve July work: July 2 Sun phone trigger/July 3 activity, both Strength-club July 3 calls, separate Sun-table call, July 15 Strength invitation/July 17 activity, Football/Basketball rank conflict, one July 17 group-study appointment, plus existing fusion and classroom/cooking batches.
 
-## Current test and publication status
+## Next concrete task
 
-- PR #64 exact-head smoke: [run 46542411710](https://github.com/smudge3000/p0gger0n1/actions/runs/46542411710), passed 684/684.
-- Post-merge main smoke: [run 46542636883](https://github.com/smudge3000/p0gger0n1/actions/runs/46542636883), passed 684/684.
-- GitHub Pages deployment: [run 46542635586](https://github.com/smudge3000/p0gger0n1/actions/runs/46542635586), succeeded.
-- Service-worker cache: `inaba-web-v0815-may23-31-club-route-audit-1`.
-- No independent browser visual QA is claimed.
+Continue the remaining May 23–31 categories using the new 507-row matrix. Prioritize phone invitations and triggers, optional outings, missables, books, classroom/cooking answers, fusion forecasts and shop stock. Mark verified no-entry only when the consulted sources explicitly support absence. Then reconcile June against the existing published batch. Preserve all source/platform caveats and do not invent availability.
+
+## Permanent safeguards
+
+- No save/schema migration without asking. Preserve localStorage, JSON backup/restore, personal progress defaults, encounter confirmation and accepted-quest deadline personalization.
+- Never auto-store job acceptance, invitation acceptance or completed shifts in personal progress.
+- Maximum seven-day-ahead spoiler boundary; show names/details for the current in-game day; do not unnecessarily hide missables.
+- Separate source evidence from in-game confirmation; conditional opportunity from guaranteed availability; phone trigger from accepted invitation and actual event; job application/acceptance/potential shift/completed shift.
+- No GitHub Pages visual QA claim without an actual browser/device check.
 
 ## Historical handoff snapshots
 
