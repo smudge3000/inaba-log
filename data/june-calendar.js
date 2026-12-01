@@ -39,14 +39,68 @@ const juneMissables={"4":["Current dungeon deadline"],"11":["Check the condition
 for(const [day,items] of Object.entries(juneMissables))juneCalendarData["2011-06-"+String(day).padStart(2,"0")].missables=items;
 
 const juneEveningHangouts={
-1:[["Chariot Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]],
-5:[["Priestess Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]],
-6:[["Strength Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]],
-7:[["Moon Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]],
-10:[["Sun Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]],
-12:[["Priestess Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]],
-15:[["Chariot Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]]
+ 1:[
+  ["Chie","Shopping District","Optional evening hangout. Both TenSquare3's Social Activities Breakdown and per-link Optional Events index list this date; candidate, not guaranteed on Switch."]
+ ],
+ 5:[
+  ["Yukiko","Shopping District","Optional evening hangout. Both indexes list Yukiko; the per-link index also lists Chie as a separate candidate on this date."],
+  ["Chie","Not specified by source","Per-link Optional Events index only; the Social Activities Breakdown does not list Chie on this date. Preserve as a source-list conflict, not a guaranteed appearance."]
+ ],
+ 6:[
+  ["Daisuke (Soccer)","Shopping District","Strength-route optional hangout. Both indexes list Daisuke; route depends on choosing the Soccer Club."],
+  ["Kou (Basketball)","Not specified by source","Per-link Optional Events index lists the Basketball Club alternative on the same date. Available only on the Basketball Club route and subject to the guide's rank gate (below Rank 4 or above Rank 6)."]
+ ],
+ 7:[
+  ["Ai (Moon)","Shopping District","Optional evening hangout. Both indexes list Ai; the per-link index also lists Yosuke as a separate candidate on this date."],
+  ["Yosuke","Not specified by source","Per-link Optional Events index only; the Social Activities Breakdown does not list Yosuke on this date. Preserve as a source-list conflict."]
+ ],
+ 10:[
+  ["Ayane (Music) / Yumi (Drama)","Shopping District","Sun-route optional hangout. Both indexes list the Sun link; choose the route matching the club. Yumi's route has the guide's below-Rank-4 or Rank-10-romance condition."],
+  ["Yosuke","Not specified by source","Per-link Optional Events index only; this is a follow-up hangout and requires the previous hangout."],
+  ["Yukiko","Not specified by source","Per-link Optional Events index only; the second hangout requires the previous hangout. The Social Activities Breakdown does not list Yukiko on this date."]
+ ],
+ 12:[
+  ["Yukiko","Shopping District","Optional evening hangout. Both indexes list Yukiko; the per-link index also lists a follow-up event requiring the previous hangout."],
+  ["Chie","Not specified by source","Per-link Optional Events index only; follow-up requires the previous hangout. The Social Activities Breakdown does not list Chie on this date."]
+ ],
+ 13:[
+  ["Kanji","Not specified by source","Per-link Optional Events index only; the Social Activities Breakdown has no June 13 evening-hangout entry."],
+  ["Daisuke (Soccer) / Kou (Basketball)","Not specified by source","Strength-route alternatives on the per-link index. Daisuke requires the Soccer Club; Kou requires the Basketball Club and is subject to the below-Rank-4 or above-Rank-6 gate."]
+ ],
+ 15:[
+  ["Chie","Shopping District","Optional evening hangout. Both indexes list Chie; the per-link index marks this as a follow-up requiring the previous hangout."]
+ ],
+ 16:[
+  ["Kanji","Not specified by source","Per-link Optional Events index only; this is a follow-up event requiring the previous hangout. The Social Activities Breakdown does not list this date."]
+ ],
+ 20:[
+  ["Kanji","Not specified by source","Per-link Optional Events index only; the Social Activities Breakdown does not list this date."]
+ ],
+ 24:[
+  ["Ayane (Music) / Yumi (Drama)","Not specified by source","Per-link Optional Events index only; Sun-route alternatives. Yumi's route has the guide's below-Rank-4 or Rank-10-romance condition. The Social Activities Breakdown does not list this date."]
+ ],
+ 26:[
+  ["Chie","Not specified by source","Per-link Optional Events index only; a separate Chariot optional-event entry. Do not merge with the other June 29 follow-up row."],
+  ["Yukiko","Not specified by source","Per-link Optional Events index only; the Social Activities Breakdown does not list this date."],
+  ["Naoki","Not specified by source","Per-link Optional Events index only; the Hanged Man hangout is listed before the June 29 Social Link rank-up. The Social Activities Breakdown does not list this date."]
+ ],
+ 27:[
+  ["Kanji","Not specified by source","Per-link Optional Events index only; the Social Activities Breakdown does not list this date."],
+  ["Daisuke (Soccer)","Not specified by source","Strength-route follow-up on the Soccer Club path; the previous hangout is required."],
+  ["Kou (Basketball)","Not specified by source","Strength-route follow-up on the Basketball Club path; the previous hangout and dungeon-clear condition apply, with the guide's rank gate."]
+ ],
+ 28:[
+  ["Yosuke","Not specified by source","Per-link Optional Events index only; the Social Activities Breakdown does not list this date."],
+  ["Ai (Moon)","Not specified by source","Per-link Optional Events index only; subject to the guide's below-Rank-5 or above-Rank-6 gate. The Social Activities Breakdown does not list this date."]
+ ],
+ 29:[
+  ["Chie","Not specified by source","Per-link Optional Events index only; includes a separate Chariot hangout entry in addition to the follow-up sequence. The Social Activities Breakdown does not list this date."]
+ ],
+ 30:[
+  ["Kanji","Not specified by source","Per-link Optional Events index only; the Social Activities Breakdown does not list this date."]
+ ]
 };
+for(const [day,rows] of Object.entries(juneEveningHangouts))juneCalendarData["2011-06-"+String(day).padStart(2,"0")].eveningHangouts=rows;
 for(const [day,rows] of Object.entries(juneEveningHangouts))juneCalendarData["2011-06-"+String(day).padStart(2,"0")].eveningHangouts=rows;
 juneCalendarData["2011-06-11"].phoneInvitations=[["Priestess Arcana","Phone invitation for June 12","Zoel's chronological walkthrough places the call at home on June 11; the Golden calendar matrix marks Phone 1 on June 12. Accepting the call unlocks the conditional June 12 hangout."]];
 juneCalendarData["2011-06-11"].invitationTriggers=[["Priestess Arcana","Phone invitation trigger and condition","The call is indexed on June 11 by the chronological walkthrough, while the Golden calendar matrix marks Phone 1 on June 12. Accept the call to unlock the June 12 outing; exact trigger timing remains disputed."]];
