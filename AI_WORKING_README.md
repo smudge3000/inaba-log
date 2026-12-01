@@ -11,7 +11,7 @@
 - PR #73 exact tested head: `b2a6ce45cbc42cb38a40204c506378c0b99c57c5`; smoke run [#1245](https://github.com/smudge3000/p0gger0n1/actions/runs/46557286792) passed **710/710**.
 - Post-merge main smoke [#1247](https://github.com/smudge3000/p0gger0n1/actions/runs/46557515678) passed **710/710** on `f80ecfbee70674617721ac11240d64713b6cdcd5`.
 - PR #74 refreshed the publication handoff and merged at `40dd05a0fb8f8f98f03cb7a954ee124b8a27e9c3`. PR #73 GitHub Pages deployment #120 [run 46557513724](https://github.com/smudge3000/p0gger0n1/actions/runs/46557513724) succeeded. Latest confirmed main smoke run #1253 passed **710/710**; the latest confirmed GitHub Pages deployment #121 also succeeded. PR #75 exact-head smoke [run #1276](https://github.com/smudge3000/p0gger0n1/actions/runs/46566214590) passed **715/715**. Post-merge main smoke and Pages deployment for `06d823f0` are not yet verified.
-- Deployment success is verified; **manual browser visual QA has not been performed**.
+- Previous Pages deployment #121 success is verified; the post-merge deployment for `06d823f0` is not. **Manual browser visual QA has not been performed**.
 - Last confirmed live service-worker cache: `inaba-web-v0816-may-daily-calendar-completeness-1`. Main contains `inaba-web-v0817-may-evening-hangouts-shop-stock-1`, pending Pages verification.
 
 ## Merged update — PR #75; post-merge Pages verification pending
