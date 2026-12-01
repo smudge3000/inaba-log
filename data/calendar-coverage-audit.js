@@ -523,7 +523,10 @@ function calendarCoverageForDate(date) {
   const rows = [];
   const push = (key,label,value,detail,sourceLabels=[]) => {
     let status = calendarCoverageHasContent(value) ? calendarCoverageStatusForEntry(value,date,key) : "not_researched";
-    if (key === "phoneInvitations" && (date === "2011-06-11" || date === "2011-06-12")) status = "source_conflict";
+    if (key === "phoneInvitations" && month === "06" && junePhoneInvitationAudit[date]) status = junePhoneInvitationAudit[date].status;
+    if (key === "invitationTriggers" && month === "06" && juneInvitationTriggerAudit[date]) status = juneInvitationTriggerAudit[date].status;
+    if (key === "optionalOutings" && month === "06" && juneOptionalOutingAudit[date]) status = juneOptionalOutingAudit[date].status;
+    if (key === "missables" && month === "06" && juneMissableAudit[date]) status = juneMissableAudit[date].status;
     if (key === "invitationTriggers" && date === "2011-05-28") status = "source_conflict";
     if (key === "optionalOutings" && date === "2011-05-29") status = "source_conflict";
     if (key === "phoneInvitations" && date === "2011-05-29") status = "source_conflict";
@@ -702,11 +705,18 @@ function calendarCoverageForDate(date) {
       } else if (key === "fusionForecast" && month === "06" && juneFusionForecastVerifiedNoEntryDates.includes(date)) {
         detail = "No daily fusion-forecast entry is listed for this date in the reviewed June forecast schedule. The 13 cross-checked forecast dates and the June 27 Jester-versus-Hunger conflict remain separately recorded. This is a source-scoped no-entry classification.";
         sourceLabels = ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
-      }  else if (["phoneInvitations","invitationTriggers","optionalOutings"].includes(key) && month === "06" && (calendarCoverageHasContent(value) || date === "2011-06-12")) {
-        sourceLabels = ["Zoel/GameFAQs chronological walkthrough","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","Megami Tensei Wiki Golden calendar"];
-      } else if (key === "missables" && calendarCoverageHasContent(value) && month === "06") {
-        detail = Array.isArray(value) ? value.join(" ") : String(value);
-        sourceLabels = date === "2011-06-11" || date === "2011-06-12" ? ["Zoel/GameFAQs chronological walkthrough","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","Megami Tensei Wiki Golden calendar"] : ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
+      } else if (key === "phoneInvitations" && month === "06" && junePhoneInvitationAudit[date]) {
+        detail = junePhoneInvitationAudit[date].detail;
+        sourceLabels = junePhoneInvitationAudit[date].sources;
+      } else if (key === "invitationTriggers" && month === "06" && juneInvitationTriggerAudit[date]) {
+        detail = juneInvitationTriggerAudit[date].detail;
+        sourceLabels = juneInvitationTriggerAudit[date].sources;
+      } else if (key === "optionalOutings" && month === "06" && juneOptionalOutingAudit[date]) {
+        detail = juneOptionalOutingAudit[date].detail;
+        sourceLabels = juneOptionalOutingAudit[date].sources;
+      } else if (key === "missables" && month === "06" && juneMissableAudit[date]) {
+        detail = juneMissableAudit[date].detail;
+        sourceLabels = juneMissableSources;
       } else {
         sourceLabels = calendarCoverageHasContent(value) && month === "06" ? sources.map(calendarCoverageSourceDisplay) : [];
       }
