@@ -1,12 +1,12 @@
-# CURRENT HANDOFF — May optional outings/missables audited; May–June 507-row review continues (2026-11-30)
+# CURRENT HANDOFF — May books audit implemented in feature branch; May–June 507-row review continues (2026-11-30)
 
 ## Repository and verified checkpoint
 
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
-- PRs #54–#70 are merged except #60, which is closed as superseded. Never reopen or merge its stale branch.
-- Current main merge: PR #70 at `1dcddfbaaeb8cfb6fd4a012f9172368b8f9a2946`.
+- PRs #54–#71 are reported merged except #60, which is closed as superseded. Never reopen or merge its stale branch. PR #71 is titled “Refresh project handoff after PR70 merge”; its issue is closed and the supplied main SHA includes its documentation commit. Verify full PR merge metadata independently where available.
+- Latest supplied main documentation commit: `addeabc88a65dbb582c3ef859abba1db8d122ff2` (PR #71 handoff update). PR #70's application/data checkpoint remains `1dcddfbaaeb8cfb6fd4a012f9172368b8f9a2946`.
 - PR #69 exact-head smoke [46550169755](https://github.com/smudge3000/p0gger0n1/actions/runs/46550169755) passed **692/692**. PR #70 exact-head smoke [46551011288](https://github.com/smudge3000/p0gger0n1/actions/runs/46551011288) passed **695/695**.
 - Post-merge main smoke and GitHub Pages deployment for the latest main have not yet been independently verified. Independent browser visual QA is not claimed.
 - Published app version remains v0.8.15. Current service-worker cache remains `inaba-web-v0815-may23-31-invitation-audit-1`.
@@ -15,7 +15,7 @@
 ## Current May–June audit status
 
 - Exact scope: May 23–31 and June 1–30 = 39 dates × 13 categories = 507 date/category rows. The wider 192-date / 2,496-row calendar remains intact.
-- Current status matrix: **256 not researched**, **42 indexed/unverified**, **59 source conflicts**, **106 verified no entry**, **27 source cross-checked**, **10 conditional**, **7 save-dependent**. Do not claim the audit is complete.
+- Current status matrix: **248 not researched**, **41 indexed/unverified**, **59 source conflicts**, **113 verified no entry**, **27 source cross-checked**, **11 conditional**, **8 save-dependent**. Do not claim the audit is complete.
 - May 23–31 study opportunities: all nine dates are verified no-entry for dated after-school/group study. Routine at-home desk study remains a separate normal action.
 - May phone invitations and triggers: May 23–27 and May 30–31 are verified no-entry. Keep May 28 as a conditional Zoel phone-call chronology and May 29 as the unresolved Golden Calendar Phone1 vs Zoel timing conflict. Do not invent a second confirmed phone call.
 - May special day-off invitations: May 23–28 and May 30–31 are verified no-entry; May 29 remains save-dependent.
@@ -30,7 +30,7 @@
 
 ## Next concrete task
 
-Continue the remaining May 23–31 categories using the 507-row matrix. Prioritize **books**, **classroom/cooking answers**, **fusion forecasts**, **shop stock and TV Shopping**, then **job-shift source reconciliation**. Reconcile June against its existing published batch rather than restarting it. Preserve all source/platform caveats and do not invent availability.
+The May books audit is implemented on branch `audit/may-books-coverage-2026-11-30` and awaits smoke/PR review. It classifies Quest 18 / The Gentle Way as conditional from May 23 onward (not a May 23 expiry), Witch Detective on May 29 as save-dependent, and May 24–28 / May 30–31 as no separate acquisition. It preserves the May 29 rank and Kanji-gate conflicts and the May 20 / June 11 bookstore stock distinction. Next: **classroom/cooking answers**, **fusion forecasts**, **shop stock and TV Shopping**, then **job-shift source reconciliation**. Reconcile June against its existing published batch rather than restarting it. Preserve all source/platform caveats and do not invent availability.
 
 
 ## Permanent safeguards
