@@ -39,19 +39,105 @@ const juneMissables={"4":["Current dungeon deadline"],"11":["Check the condition
 for(const [day,items] of Object.entries(juneMissables))juneCalendarData["2011-06-"+String(day).padStart(2,"0")].missables=items;
 
 const juneEveningHangouts={
-1:[["Chariot Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]],
-5:[["Priestess Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]],
-6:[["Strength Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]],
-7:[["Moon Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]],
-10:[["Sun Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]],
-12:[["Priestess Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]],
-15:[["Chariot Arcana","Shopping District","Optional evening hangout; one guide-route candidate, not a guaranteed appearance."]]
+ 1:[
+  ["Chie","Shopping District","Optional evening hangout. Both TenSquare3's Social Activities Breakdown and per-link Optional Events index list this date; candidate, not guaranteed on Switch."]
+ ],
+ 5:[
+  ["Yukiko","Shopping District","Optional evening hangout. Both indexes list Yukiko; the per-link index also lists Chie as a separate candidate on this date."],
+  ["Chie","Not specified by source","Per-link Optional Events index only; the Social Activities Breakdown does not list Chie on this date. Preserve as a source-list conflict, not a guaranteed appearance."]
+ ],
+ 6:[
+  ["Daisuke (Soccer)","Shopping District","Strength-route optional hangout. Both indexes list Daisuke; route depends on choosing the Soccer Club."],
+  ["Kou (Basketball)","Not specified by source","Per-link Optional Events index lists the Basketball Club alternative on the same date. Available only on the Basketball Club route and subject to the guide's rank gate (below Rank 4 or above Rank 6)."]
+ ],
+ 7:[
+  ["Ai (Moon)","Shopping District","Optional evening hangout. Both indexes list Ai; the per-link index also lists Yosuke as a separate candidate on this date."],
+  ["Yosuke","Not specified by source","Per-link Optional Events index only; the Social Activities Breakdown does not list Yosuke on this date. Preserve as a source-list conflict."]
+ ],
+ 10:[
+  ["Ayane (Music) / Yumi (Drama)","Shopping District","Sun-route optional hangout. Both indexes list the Sun link; choose the route matching the club. Yumi's route has the guide's below-Rank-4 or Rank-10-romance condition."],
+  ["Yosuke","Not specified by source","Per-link Optional Events index only; this is a follow-up hangout and requires the previous hangout."],
+  ["Yukiko","Not specified by source","Per-link Optional Events index only; the second hangout requires the previous hangout. The Social Activities Breakdown does not list Yukiko on this date."]
+ ],
+ 12:[
+  ["Yukiko","Shopping District","Optional evening hangout. Both indexes list Yukiko; the per-link index also lists a follow-up event requiring the previous hangout."],
+  ["Chie","Not specified by source","Per-link Optional Events index only; follow-up requires the previous hangout. The Social Activities Breakdown does not list Chie on this date."]
+ ],
+ 13:[
+  ["Kanji","Not specified by source","Per-link Optional Events index only; the Social Activities Breakdown has no June 13 evening-hangout entry."],
+  ["Daisuke (Soccer) / Kou (Basketball)","Not specified by source","Strength-route alternatives on the per-link index. Daisuke requires the Soccer Club; Kou requires the Basketball Club and is subject to the below-Rank-4 or above-Rank-6 gate."]
+ ],
+ 15:[
+  ["Chie","Shopping District","Optional evening hangout. Both indexes list Chie; the per-link index marks this as a follow-up requiring the previous hangout."]
+ ],
+ 16:[
+  ["Kanji","Not specified by source","Per-link Optional Events index only; this is a follow-up event requiring the previous hangout. The Social Activities Breakdown does not list this date."]
+ ],
+ 20:[
+  ["Kanji","Not specified by source","Per-link Optional Events index only; the Social Activities Breakdown does not list this date."]
+ ],
+ 24:[
+  ["Ayane (Music) / Yumi (Drama)","Not specified by source","Per-link Optional Events index only; Sun-route alternatives. Yumi's route has the guide's below-Rank-4 or Rank-10-romance condition. The Social Activities Breakdown does not list this date."]
+ ],
+ 26:[
+  ["Chie","Not specified by source","Per-link Optional Events index only; a separate Chariot optional-event entry. Do not merge with the other June 29 follow-up row."],
+  ["Yukiko","Not specified by source","Per-link Optional Events index only; the Social Activities Breakdown does not list this date."],
+  ["Naoki","Not specified by source","Per-link Optional Events index only; the Hanged Man hangout is listed before the June 29 Social Link rank-up. The Social Activities Breakdown does not list this date."]
+ ],
+ 27:[
+  ["Kanji","Not specified by source","Per-link Optional Events index only; the Social Activities Breakdown does not list this date."],
+  ["Daisuke (Soccer)","Not specified by source","Strength-route follow-up on the Soccer Club path; the previous hangout is required."],
+  ["Kou (Basketball)","Not specified by source","Strength-route follow-up on the Basketball Club path; the previous hangout and dungeon-clear condition apply, with the guide's rank gate."]
+ ],
+ 28:[
+  ["Yosuke","Not specified by source","Per-link Optional Events index only; the Social Activities Breakdown does not list this date."],
+  ["Ai (Moon)","Not specified by source","Per-link Optional Events index only; subject to the guide's below-Rank-5 or above-Rank-6 gate. The Social Activities Breakdown does not list this date."]
+ ],
+ 29:[
+  ["Chie","Not specified by source","Per-link Optional Events index only; includes a separate Chariot hangout entry in addition to the follow-up sequence. The Social Activities Breakdown does not list this date."],
+  ["Chie","Not specified by source","A second, separate Chariot Optional Events table also lists a June 29 evening hangout with a distinct “What” prompt. Keep it separate from the other June 29 follow-up sequence; the Social Activities Breakdown does not list this date."]
+ ],
+ 30:[
+  ["Kanji","Not specified by source","Per-link Optional Events index only; the Social Activities Breakdown does not list this date."]
+ ]
 };
 for(const [day,rows] of Object.entries(juneEveningHangouts))juneCalendarData["2011-06-"+String(day).padStart(2,"0")].eveningHangouts=rows;
 juneCalendarData["2011-06-11"].phoneInvitations=[["Priestess Arcana","Phone invitation for June 12","Zoel's chronological walkthrough places the call at home on June 11; the Golden calendar matrix marks Phone 1 on June 12. Accepting the call unlocks the conditional June 12 hangout."]];
 juneCalendarData["2011-06-11"].invitationTriggers=[["Priestess Arcana","Phone invitation trigger and condition","The call is indexed on June 11 by the chronological walkthrough, while the Golden calendar matrix marks Phone 1 on June 12. Accept the call to unlock the June 12 outing; exact trigger timing remains disputed."]];
 juneCalendarData["2011-06-12"].invitationTriggers=[["Conditional outing prerequisite","Accepted phone invitation","The June 12 outing is available only if the prior phone invitation was accepted. The datebook keeps the call date separate from the outing date."]];
 juneCalendarData["2011-06-12"].optionalOutings=[["Priestess Arcana","Conditional invitation hangout","Available only if the June 11 phone invitation was accepted; the Golden calendar matrix instead marks Phone 1 on June 12. This is separate from the regular meeting list."]];
+juneCalendarData["2011-06-01"].interactions[0][3]="Optional evening shopping with Dojima may be available if the current dungeon has been cleared. Separately, Yomenaido bookstore stock includes English Made Easy and Easy Origami.";
+juneCalendarData["2011-06-03"].interactions.push(["Quest 20: Please Feed the Cat","Samegawa Flood Plain → Avid Reader","Conditional","Quest 20 becomes available after Quest 18 is completed. Feed a fish to the cat and return to Avid Reader to receive The Punk's Way. The Switch walkthrough flags rain as a restriction; save Inaba Trout for Quest 32 if you still need it. This reward can be earned from the quest unlock onward, not only on June 11."]);
+juneCalendarData["2011-06-11"].interactions[0][3]="New quests and bookstore restock: Forever Macho, 100 Ghost Stories and Catching Bugs. Quest 20 can also be completed if its prerequisites are met, awarding The Punk's Way; this is not a June 11-only deadline. Some daytime and evening candidates depend on school and job state.";
+juneCalendarData["2011-06-28"].interactions[0][3]="Yomenaido bookstore restock and fishing-related book opportunity: Short on Cash and Expert Fishing. Tanaka's June 26 Tuesday continuation is recorded as a separate TV Shopping interaction.";
+juneCalendarData["2011-06-05"].interactions[0][3]="Sunday: new daytime route, several quests, TV shopping and store restock. TV Shopping offers Jingi Fundoshi + 2 Slimming Food (¥11,800) OR Inaba Trout + Amber Seema (¥2,980); choose one set only. The same offer airs through Tuesday, June 7. If using the fish bundle for Quest 20, Amber Seema can be used while saving Inaba Trout for Quest 32.";
+juneCalendarData["2011-06-12"].interactions[0][3]="Phone invitation may arrive. Boxed-lunch cooking opportunity and Sunday TV shopping. TV Shopping offers Fire Suppressor + 2 Herbal Pill (¥4,980) OR Balm of Life + 4 Curse Paper (¥2,980); choose one set only. The same offer remains through Tuesday, June 14.";
+juneCalendarData["2011-06-19"].interactions[0][3]="Sunday TV shopping and store restock; evening is restricted. Offers: Power Belt + 2 Herbal Pill (¥4,980) OR Huge Fish + 4 Ice Cube (¥9,800); choose one set only. The same offer remains through Tuesday, June 21; June 20 is the clearer continuation opportunity.";
+juneCalendarData["2011-06-26"].interactions[0][3]="Sunday TV shopping and regular activities resume. Offers: Myth-like Sword + 2 Herbal Pill (¥9,800) OR 2 Purifying/Purified Salt + 2 Segaki Rice. Sources disagree on the second set's item name and price (¥3,900 vs ¥3,980); check the in-game offer. Choose one set only; the same program remains through Tuesday, June 28.";
+const juneTanakaContinuationWindows={
+ "2011-06-06":["June 5","June 7","The same June 5 bundles remain on the home TV if no set has been ordered; only one set can be purchased. This is the Monday continuation, not a new bundle. Evening is available."],
+ "2011-06-07":["June 5","June 7","Final scheduled day for the June 5 offer. If no set has been ordered, choose one of the same two June 5 bundles from the home TV; only one set can be purchased."],
+ "2011-06-13":["June 12","June 14","The same June 12 bundles remain on the home TV if no set has been ordered; only one set can be purchased. This is the Monday continuation, not a new bundle."],
+ "2011-06-14":["June 12","June 14","Final scheduled day for the June 12 offer. The evening is restricted by the story schedule, so TV access is not guaranteed; if possible, order on June 12 or 13."],
+ "2011-06-20":["June 19","June 21","The same June 19 bundles remain on the home TV if no set has been ordered; only one set can be purchased. This is the Monday continuation, not a new bundle."],
+ "2011-06-21":["June 19","June 21","Final scheduled day for the June 19 offer. The investigation evening is story-occupied/home-only; do not assume the TV program can be selected. If possible, order on June 19 or 20."],
+ "2011-06-27":["June 26","June 28","The same June 26 bundles remain on the home TV if no set has been ordered; only one set can be purchased. This is the Monday continuation, not a new bundle."],
+ "2011-06-28":["June 26","June 28","Final scheduled day for the June 26 offer. If no set has been ordered, the same one-set choice remains on the home TV; no new bundle is offered."]
+};
+for(const [date,[start,end,detail]] of Object.entries(juneTanakaContinuationWindows))juneCalendarData[date].interactions.push(["TV Shopping · "+start+" offer window","At home · TV (evening)","Conditional",detail+" Tanaka's Amazing Commodities airs Sunday, Monday and Tuesday in Golden."]);
+juneCalendarData["2011-06-04"].interactions[0][3]="Final day to rescue Kanji from Steamy Bathhouse. If Kanji is not rescued by the June 4 deadline, the story reaches a game-over condition. Evening is home-only; complete the current dungeon before the deadline.";
+juneCalendarData["2011-06-04"].priorities=["Final day to rescue Kanji from Steamy Bathhouse by June 4; if already rescued, this deadline no longer applies. The evening is home-only."];
+juneCalendarData["2011-06-04"].missables=["Kanji rescue deadline: clear Steamy Bathhouse by June 4 or reach a game-over condition."];
+juneCalendarData["2011-06-11"].phoneInvitations=[["Yukiko","Phone invitation for the June 12 outing","Zoel's chronological walkthrough places the call at home on June 11; the Golden calendar matrix marks Phone 1 on June 12. Accept if the call appears; the exact trigger date remains disputed."]];
+juneCalendarData["2011-06-11"].invitationTriggers=[["Yukiko","Phone invitation trigger and condition","The call is indexed on June 11 by Zoel, while the Golden calendar matrix marks Phone 1 on June 12. Accept the call to unlock the conditional June 12 outing; preserve the timing conflict."]];
+juneCalendarData["2011-06-11"].missables=["Check for Yukiko's conditional phone invitation at home; Zoel places it June 11 while the Golden calendar marks Phone 1 on June 12. Accepting it is required for the June 12 outing."];
+juneCalendarData["2011-06-12"].invitationTriggers=[["Yukiko outing prerequisite","Accepted phone invitation","The June 12 outing is available only if Yukiko's prior phone invitation was received and accepted. The call date remains disputed between June 11 and June 12."]];
+juneCalendarData["2011-06-12"].optionalOutings=[["Yukiko","Conditional invitation outing","Available only if the prior phone invitation was received and accepted. Zoel places the call June 11; the Golden calendar matrix instead marks Phone 1 on June 12. This is separate from regular meetings and special day-off invitations."]];
+juneCalendarData["2011-06-12"].missables=["Conditional Yukiko outing: only available if the disputed phone invitation was received and accepted; this is not a special day-off invite."];
+juneCalendarData["2011-06-17"].interactions[0][3]="School campout occupies daytime and evening. “Eat it” requires Courage Rank 4 (Daring) for Chie/Yukiko points; later “Don't do this” requires Expression Rank 3 (Persuasive) for Expression. Zoel's PS4-listed/Vita-body guide calls the first choice “Let's eat”; Switch-listed GameFAQs and other Golden guides use “Eat it.”";
+juneCalendarData["2011-06-17"].priorities=["School campout restricts ordinary free time. Courage Rank 4 (Daring) unlocks “Eat it” for Chie/Yukiko points; Expression Rank 3 (Persuasive) unlocks the later “Don't do this” choice for Expression."];
+juneCalendarData["2011-06-17"].missables=["School campout choice pair: “Eat it” requires Courage Rank 4 (Daring) for Chie/Yukiko points; “Don't do this” requires Expression Rank 3 (Persuasive) for Expression. Zoel's PS4-listed/Vita-body guide uses “Let's eat” for the first choice; Switch-listed GameFAQs and other Golden guides use “Eat it.” These are conditional dialogue options, not separate Social Link events."];
+
 
 
 const juneDailyMeetings={

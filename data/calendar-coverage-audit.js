@@ -72,6 +72,62 @@ const calendarCoverageCategoryDefinitions = [
   ["shopStock","Shop stock and TV shopping","shopStock"],
   ["jobShifts","Part-time job shifts","jobShifts"]
 ];
+const juneEveningHangoutCrossCheckedDates = ["2011-06-01","2011-06-05","2011-06-06","2011-06-07","2011-06-10","2011-06-12","2011-06-15"];
+const juneEveningHangoutConflictDates = ["2011-06-13","2011-06-16","2011-06-20","2011-06-24","2011-06-26","2011-06-27","2011-06-28","2011-06-29","2011-06-30"];
+const juneEveningHangoutSources = ["TenSquare3 Optional Events: Base Values and Responses (XBSX guide)","TenSquare3 Social Activities Breakdown (XBSX guide)"];
+const juneEveningHangoutAudit = Object.fromEntries(Array.from({length:30},(_,i)=>{
+  const date="2011-06-"+String(i+1).padStart(2,"0");
+  const status=juneEveningHangoutCrossCheckedDates.includes(date)?"source_cross_checked":juneEveningHangoutConflictDates.includes(date)?"source_conflict":"verified_no_entry";
+  const detail=status==="source_cross_checked"
+    ?"Both TenSquare3 indexes list at least one optional evening-hangout candidate for this date. The per-link index may list additional route-specific candidates; see the datebook entries. These are optional, not guaranteed appearances."
+    :status==="source_conflict"
+      ?"The per-link Optional Events index lists one or more evening-hangout candidates, but the separate Social Activities Breakdown omits this date. Preserve the source-list discrepancy and route/rank/follow-up conditions; do not treat the candidate as guaranteed on Switch."
+      :"Neither the per-link Optional Events index nor the Social Activities Breakdown lists a separate optional evening hangout for this date. This is a source-scoped absence only; regular daytime/nighttime Social Link candidates remain separate.";
+  return [date,{status,detail,sources:juneEveningHangoutSources}];
+}));
+const junePhoneInvitationSources=["Zoel Persona 4 Golden Guide and Walkthrough","Megami Tensei Wiki Golden calendar","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)"];
+const junePhoneInvitationAudit=Object.fromEntries(Array.from({length:30},(_,i)=>{
+  const date="2011-06-"+String(i+1).padStart(2,"0");
+  const status=(date==="2011-06-11"||date==="2011-06-12")?"source_conflict":"verified_no_entry";
+  const detail=date==="2011-06-11"
+    ?"Zoel's chronological walkthrough places Yukiko's phone invitation at home on June 11; the Golden calendar matrix instead marks Phone 1 on June 12. Keep the trigger date disputed and do not move the outing onto the call date."
+    :date==="2011-06-12"
+      ?"The Golden calendar matrix marks Phone 1 on June 12, while Zoel places the call on June 11. This is the conflicting trigger date; the conditional outing itself is a separate June 12 event."
+      :"No special phone-invitation trigger is listed for this date in the reviewed June walkthrough and Social Activities sources. Ordinary phone calls and regular Social Link events are not included in this category.";
+  return [date,{status,detail,sources:junePhoneInvitationSources}];
+}));
+const juneInvitationTriggerAudit=Object.fromEntries(Array.from({length:30},(_,i)=>{
+  const date="2011-06-"+String(i+1).padStart(2,"0");
+  const status=date==="2011-06-11"?"source_conflict":date==="2011-06-12"?"save_dependent":"verified_no_entry";
+  const detail=date==="2011-06-11"
+    ?"The invitation trigger is source-disputed: Zoel records the phone call on June 11, while the Golden calendar marks Phone 1 on June 12. Preserve both dates; do not assume a guaranteed call."
+    :date==="2011-06-12"
+      ?"The outing prerequisite is an accepted June phone invitation. This datebook trigger is save-dependent: the player must have received and accepted the call on the disputed prior date."
+      :"No special phone-invitation trigger is listed for this date in the reviewed June sources; do not infer one from ordinary calls or social-link scenes.";
+  return [date,{status,detail,sources:junePhoneInvitationSources}];
+}));
+const juneOptionalOutingAudit=Object.fromEntries(Array.from({length:30},(_,i)=>{
+  const date="2011-06-"+String(i+1).padStart(2,"0");
+  const status=date==="2011-06-12"?"save_dependent":"verified_no_entry";
+  const detail=date==="2011-06-12"
+    ?"Yukiko's optional outing is available only if the prior phone invitation was received and accepted. The June 11 versus June 12 call date remains disputed; this outing is separate from regular daytime/evening Social Link candidates and is not a special day-off invite."
+    :"No separate optional outing is listed for this date in the reviewed June walkthrough and Social Activities sources. Regular meetings and ordinary hangouts remain separate.";
+  return [date,{status,detail,sources:["Zoel Persona 4 Golden Guide and Walkthrough","Megami Tensei Wiki Golden calendar","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)"]}];
+}));
+const juneMissableSources=["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
+const juneMissableAudit=Object.fromEntries(Array.from({length:30},(_,i)=>{
+  const date="2011-06-"+String(i+1).padStart(2,"0");
+  const special={
+    "2011-06-04":{status:"conditional_entry",detail:"Final day to rescue Kanji from Steamy Bathhouse. If Kanji is not rescued by the June 4 deadline, the story reaches a game-over condition. This reminder is conditional on current save progress; if Kanji has already been rescued, no further deadline action is needed.",sources:["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)"]},
+    "2011-06-11":{status:"indexed_unverified",detail:"Zoel places the Yukiko phone invitation on June 11, while the Golden calendar matrix marks Phone 1 on June 12. Keep the call timing as a source conflict; the potential June 12 outing depends on accepting the invitation.",sources:["Zoel Persona 4 Golden Guide and Walkthrough","Megami Tensei Wiki Golden calendar","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)"]},
+    "2011-06-12":{status:"save_dependent",detail:"Conditional Yukiko outing: only available if the disputed prior phone invitation was received and accepted. Do not treat it as a guaranteed event or a special day-off invite.",sources:["Zoel Persona 4 Golden Guide and Walkthrough","Megami Tensei Wiki Golden calendar","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)"]},
+    "2011-06-17":{status:"conditional_entry",detail:"The school campout has two one-time stat-gated choices: “Eat it” requires Courage Rank 4 (Daring) for Chie/Yukiko points; later, “Don't do this” requires Expression Rank 3 (Persuasive) for Expression. The Switch-listed RagingTasmanian guide body identifies Vita; it and other Golden walkthroughs use “Eat it,” while Zoel's PS4-listed/Vita-body guide says “Let's eat.” The campout itself is fixed; the dialogue options are conditional.",sources:["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar","GameFAQs RagingTasmanian walkthrough (Switch-listed; guide body identifies Vita)","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","Zoel GameFAQs walkthrough (PS4-listed; guide body identifies Vita; alternate wording)"]}
+  };
+  return [date,special[date]||{status:"verified_no_entry",detail:"No separate deadline, missable reward or one-time interaction is listed for this date in the reviewed June walkthrough and missables references."}];
+}));
+juneMissableAudit["2011-06-08"]={status:"verified_no_entry",detail:"No separate missable deadline or one-time interaction is listed for this date. The optional boss availability is a separate event note, not a missable deadline.",sources:["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"]};
+const juneFusionForecastVerifiedNoEntryDates = ["2011-06-01","2011-06-05","2011-06-06","2011-06-08","2011-06-11","2011-06-15","2011-06-16","2011-06-17","2011-06-18","2011-06-19","2011-06-20","2011-06-22","2011-06-23","2011-06-25","2011-06-26","2011-06-29"];
+const juneClassroomCookingVerifiedNoEntryDates = ["2011-06-01","2011-06-02","2011-06-03","2011-06-04","2011-06-05","2011-06-06","2011-06-07","2011-06-09","2011-06-10","2011-06-11","2011-06-14","2011-06-16","2011-06-17","2011-06-18","2011-06-19","2011-06-21","2011-06-22","2011-06-23","2011-06-24","2011-06-25","2011-06-26","2011-06-28"];
 const juneShopStockAudit = {
   "2011-06-05": "TV Shopping: choose one bundle — Jingi Fundoshi + 2 Slimming Food (¥11,800), or Inaba Trout + Amber Seema (¥2,980). Shiroku Store adds Ointment (¥1,600), Medical Kit (¥3,400), San-zun Tama (¥850), Dry Ice (¥850), Yashichi (¥850) and Tesla Coil (¥850). Published stock only; no purchase is recorded.",
   "2011-06-06": "The Golden calendar marks a Shiroku Pub product update, but the sources consulted do not itemize a June 6 stock change; retain the date as indexed, with exact stock unresolved.",
@@ -82,6 +138,30 @@ const juneShopStockAudit = {
   "2011-06-26": "TV Shopping: choose one bundle — Myth-like Sword + 2 Herbal Pill (¥9,800), or 2 Purifying Salt (called Purified Salt in the GameFAQs Activities table) + 2 Segaki Rice. GameFAQs Activities lists the second bundle at ¥3,980 and calls the item Purified Salt; SAMURAI GAMERS lists ¥3,900 and calls it Purifying Salt. The Golden calendar independently confirms TV Shopping on June 26 but does not give the bundle price. Preserve the price/name conflict and check the in-game offer.",
   "2011-06-28": "Yomenaido Bookstore restock: Short on Cash (¥1,500) and Expert Fishing (¥4,800). Cross-listed in the Golden calendar and GameFAQs book references."
 };
+Object.assign(juneShopStockAudit,{
+  "2011-06-05": juneShopStockAudit["2011-06-05"]+" The same Tanaka offer is broadcast Sunday through Tuesday in Golden; if not yet ordered, it remains the same one-set choice on June 6–7. Only one set can be purchased; this is not a second bundle.",
+  "2011-06-06": juneShopStockAudit["2011-06-06"]+" Tanaka's June 5 offer is also scheduled today; if no set has been ordered, the same two bundles remain on the TV program. This is a conditional evening home-TV action, not a new stock set.",
+  "2011-06-07": "Tanaka's June 5 offer is scheduled through Tuesday, June 7. If no set has been ordered, choose one of the same June 5 bundles from the home TV; only one set can be purchased. This is a conditional evening action, not a new offer.",
+  "2011-06-13": "Tanaka's June 12 offer is scheduled Sunday through Tuesday, June 14. If no set has been ordered, the same two June 12 bundles remain on the home TV today; only one set can be purchased. This is a conditional evening action, not a new offer.",
+  "2011-06-14": "Final scheduled day for Tanaka's June 12 offer window. The program is listed through Tuesday, but this date's evening is restricted by the story schedule; do not treat TV access as guaranteed. If possible, order the one chosen set on June 12 or 13.",
+  "2011-06-19": juneShopStockAudit["2011-06-19"]+" The same Tanaka offer is scheduled through Tuesday, June 21; only one set can be purchased. June 20 is the less story-constrained continuation opportunity; June 21's investigation evening may restrict access.",
+  "2011-06-20": "Tanaka's June 19 offer is scheduled Sunday through Tuesday, June 21. If no set has been ordered, the same two June 19 bundles remain on the home TV today; only one set can be purchased. This is a conditional evening action, not a new offer.",
+  "2011-06-21": "Final scheduled day for Tanaka's June 19 offer window. The investigation period makes the evening story-occupied/home-only; do not assume the TV program can be selected. If possible, order the one chosen set on June 19 or 20.",
+  "2011-06-26": juneShopStockAudit["2011-06-26"]+" The same Tanaka offer is scheduled through Tuesday, June 28; only one set can be purchased. The June 27–28 entries are continuation reminders, not new bundles.",
+  "2011-06-27": "Tanaka's June 26 offer is scheduled Sunday through Tuesday, June 28. If no set has been ordered, the same two June 26 bundles remain on the home TV today; only one set can be purchased. This is a conditional evening action, not a new offer.",
+  "2011-06-28": juneShopStockAudit["2011-06-28"]+" Tanaka's June 26 TV Shopping offer is also scheduled through Tuesday, June 28; if no set has been ordered, the same one-set choice remains on the home TV. The bookstore restock is separate from this conditional evening action."
+});
+const juneShopStockConditionalDates=["2011-06-07","2011-06-13","2011-06-14","2011-06-20","2011-06-21","2011-06-27"];
+const juneShopStockVerifiedNoEntryDates=["2011-06-01","2011-06-02","2011-06-03","2011-06-04","2011-06-08","2011-06-09","2011-06-15","2011-06-16","2011-06-17","2011-06-18","2011-06-22","2011-06-23","2011-06-24","2011-06-25","2011-06-29","2011-06-30"];
+const juneShopStockStatus=Object.fromEntries(Array.from({length:30},(_,i)=>{
+  const date="2011-06-"+String(i+1).padStart(2,"0");
+  const status=["2011-06-05","2011-06-12","2011-06-28"].includes(date)?"source_cross_checked":
+    ["2011-06-11","2011-06-19","2011-06-26"].includes(date)?"source_conflict":
+    ["2011-06-06","2011-06-10"].includes(date)?"indexed_unverified":
+    juneShopStockConditionalDates.includes(date)?"conditional_entry":"verified_no_entry";
+  return [date,status];
+}));
+Object.assign(juneShopStockAudit,Object.fromEntries(juneShopStockVerifiedNoEntryDates.map(date=>[date,"No dated non-bookstore shop-stock change or Tanaka TV Shopping start is listed for this date in the reviewed June Golden calendar and walkthrough sources. Weekly TV Shopping continuation dates are recorded separately as conditional entries; the June 6 and June 10 Shiroku Pub markers and the June 11/19/26 costume conflicts remain separately classified."])));
 const juneShopStockSources = {
   "2011-06-05": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
   "2011-06-06": ["Megami Tensei Wiki Golden calendar"],
@@ -92,6 +172,13 @@ const juneShopStockSources = {
   "2011-06-26": ["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"],
   "2011-06-28": ["GameFAQs Activities guide","TenSquare3 Books guide","Megami Tensei Wiki Golden calendar"]
 };
+const juneTanakaProgramSource="Megami Tensei Wiki Tanaka's Amazing Commodities page";
+const juneShopStockNoEntrySources=["Megami Tensei Wiki Golden calendar","GameFAQs Activities guide","SAMURAI GAMERS June walkthrough",juneTanakaProgramSource];
+for(const date of juneShopStockVerifiedNoEntryDates)juneShopStockSources[date]=juneShopStockNoEntrySources;
+for(const date of juneShopStockConditionalDates)juneShopStockSources[date]=["GameFAQs Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar",juneTanakaProgramSource];
+for(const date of ["2011-06-05","2011-06-06","2011-06-12","2011-06-19","2011-06-20","2011-06-21","2011-06-26","2011-06-27","2011-06-28"]) {
+  juneShopStockSources[date]=[...new Set([...(juneShopStockSources[date]||[]),juneTanakaProgramSource])];
+}
 // May books audit. Quest 18 is available from May 23 onward, not a May 23 expiry;
 // Witch Detective is a separate conditional May 29 outing reward.
 const mayBookDateAudit = {
@@ -187,16 +274,33 @@ const mayEveningHangoutAudit = {
   "2011-05-31": {status:"source_conflict",detail:"TenSquare3’s Social Activities Breakdown lists Ai, while its per-link Optional Events index additionally lists a Yosuke evening hangout and a follow-up conditional on the previous Yosuke hangout. Preserve both source-specific candidates instead of treating the shorter list as exhaustive. This is separate from Neoseeker’s nighttime Ai and Yosuke candidates; the guides are XBSX-labeled and do not constitute direct North American Switch observation.",sources:["socialActivities","tenSquareOptionalEventsXbsx","goldenCalendarEveningHangouts"]}
 };
 
-const juneBookDateAudit = {
+const juneBookNoEntrySources = ["TenSquare3 Books guide","RPG Site Persona 4 Golden Books guide","Megami Tensei Wiki Golden calendar"];
+const juneBookDateAudit = Object.fromEntries(Array.from({length:30},(_,i)=>{
+  const date="2011-06-"+String(i+1).padStart(2,"0");
+  return [date,{status:"verified_no_entry",detail:"No dated bookstore stock addition or date-locked book acquisition is listed for this date in the reviewed Golden-specific bookstore schedule. The separate June 3 Quest 20 book reward remains a conditional quest entry; ordinary book reading is not a dated stock event.",sources:juneBookNoEntrySources}];
+}));
+Object.assign(juneBookDateAudit,{
   "2011-06-01": {
-    detail: "English Made Easy (¥3,200) and Easy Origami (¥3,000) are both listed as June 1 bookstore stock by GameFAQs Activities and TenSquare3 Books. The older GameFAQs Activities table also lists Forever Macho on June 1, but the Golden-specific Megami Tensei Wiki item page distinguishes original Persona 4 (June 1) from Persona 4 Golden (June 11); do not add Forever Macho to June 1 Golden stock.",
-    sources: ["GameFAQs Activities guide","TenSquare3 Books guide","Megami Tensei Wiki Forever Macho item page"]
+    status:"source_cross_checked",
+    detail:"English Made Easy (¥3,200) and Easy Origami (¥3,000) are listed as June 1 bookstore stock by GameFAQs Activities, TenSquare3 Books and the Persona 4 Golden book list. The older GameFAQs Activities table also lists Forever Macho on June 1, but the Golden-specific Megami Tensei Wiki item page distinguishes original Persona 4 (June 1) from Persona 4 Golden (June 11); do not add Forever Macho to June 1 Golden stock.",
+    sources:["GameFAQs Activities guide","TenSquare3 Books guide","RPG Site Persona 4 Golden Books guide","Megami Tensei Wiki Forever Macho item page"]
+  },
+  "2011-06-03": {
+    status:"conditional_entry",
+    detail:"Quest 20, Please Feed the Cat, becomes available after Quest 18 is completed. Completing it by feeding a fish to the Samegawa Flood Plain cat and returning to Avid Reader awards The Punk's Way. The Switch walkthrough and hXcHector flag rain as a restriction, while RPG Site and Megami Tensei Wiki do not state it; preserve this source caveat. If Inaba Trout is being saved for Quest 32, use another fish. This is a conditional book reward available from the quest unlock onward, not a fixed June 11 deadline.",
+    sources:["GameFAQs Switch Quest guide","RPG Site Persona 4 Golden quest list","Megami Tensei Wiki Quest 20 page","hXcHector Quest guide"]
   },
   "2011-06-11": {
-    detail: "The three listed Golden bookstore books are Forever Macho (¥1,200), 100 Ghost Stories (¥3,400) and Catching Bugs (¥1,800). The Golden-specific Megami Tensei Wiki item page confirms Forever Macho starts June 11 in P4G; its June 1 date applies to original Persona 4. Neoseeker and TenSquare3 Books also list June 11. The Golden date is cross-checked, not in-game observed.",
-    sources: ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide","Megami Tensei Wiki Forever Macho item page","Megami Tensei Wiki Golden calendar","GameFAQs Activities guide"]
+    status:"source_cross_checked",
+    detail:"The three listed Golden bookstore books are Forever Macho (¥1,200), 100 Ghost Stories (¥3,400) and Catching Bugs (¥1,800). The Golden-specific Megami Tensei Wiki item page confirms Forever Macho starts June 11 in P4G; its June 1 date applies to original Persona 4. Neoseeker and TenSquare3 Books also list June 11. Quest 20's Punk's Way reward is a separate conditional quest acquisition and can be earned from June 3 onward; June 11 is a walkthrough route choice, not its only date.",
+    sources:["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","TenSquare3 Books guide","RPG Site Persona 4 Golden Books guide","Megami Tensei Wiki Forever Macho item page","Megami Tensei Wiki Golden calendar","GameFAQs Activities guide"]
+  },
+  "2011-06-28": {
+    status:"source_cross_checked",
+    detail:"Short on Cash and Expert Fishing are the listed June 28 Yomenaido bookstore additions. This is a dated stock change; the Tanaka June 26 TV Shopping program's Tuesday continuation is a separate shop-stock opportunity.",
+    sources:["TenSquare3 Books guide","RPG Site Persona 4 Golden Books guide","GameFAQs Activities guide","Megami Tensei Wiki Golden calendar"]
   }
-};
+});
 
 // July school/cooking answer audit. Cooking dates are the evening preparation dates,
 // not the following school-day lunch dates. Source status is reference research, not Switch
@@ -365,7 +469,7 @@ function calendarCoverageJobShiftRecord(date, record, month) {
     candidates.push(["Daycare Assistant","Bus stop → Day Care (afternoon)","Potential Monday/Friday/Saturday afternoon shift in good weather." + dayBlockedNote + daycareMorningRainNote + " Requires an accepted job; Eri's Temperance link starts on the second shift."]);
   }
   if (newNightJobsPosted) {
-    candidates.push(["Pub Dishwasher","Shiroku Pub, Central Shopping District (night)","Potential shift on any night from May 25." + nightBlockedNote + " Source conflict on the Understanding gate: Megami Tensei Wiki and GameFAQs Activities list Rank 2; Neoseeker's indexed excerpt says Reliable / Rank 3; RPG Site does not state a gate. Pay also differs by guide. Confirm eligibility and pay in-game."]);
+    candidates.push(["Pub Dishwasher","Shiroku Pub, Central Shopping District (night)","Potential shift on any night from May 25." + nightBlockedNote + " Source conflict on the Pub Dishwasher start date/gate: Golden-specific sources place it from May 25; Megami Tensei Wiki lists Understanding Rank 2, while Neoseeker's indexed excerpt says Reliable / Rank 3 and RPG Site does not specify a gate. Quest Compendium's current part-time-jobs page is incomplete and does not list Pub Dishwasher. The Vita GameFAQs Activities guide instead lists Dishwashing from April 23, every day, with no stat requirement. Keep these claims separate and check the in-game job board. Pay also differs by guide. Confirm eligibility and pay in-game."]);
     if (["Wednesday","Thursday","Friday"].includes(weekday)) {
       candidates.push(["Hospital Janitor","Bus stop → Hospital (night)","Potential Wednesday/Thursday/Friday night shift from May 25." + nightBlockedNote + " Requires Diligence Rank 3 / Strong. Raises Courage. Sayoko's Devil link starts on the second hospital shift, not the first. Hospital work is listed as available in rainy weather."]);
     }
@@ -379,8 +483,9 @@ function calendarCoverageJobShiftRecord(date, record, month) {
     detail,
     sources:[
       "Megami Tensei Wiki Part-Time Jobs",
-      "GameFAQs Activities guide",
+      "GameFAQs Activities guide (Vita; Dishwashing date/gate discrepancy)",
       "RPG Site Persona 4 Golden part-time jobs guide",
+      "Quest Compendium part-time jobs guide",
       month === "05" ? "Neoseeker May walkthrough (indexed excerpts; direct page retrieval blocked)" : "Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)"
     ]
   };
@@ -420,7 +525,10 @@ function calendarCoverageForDate(date) {
   const rows = [];
   const push = (key,label,value,detail,sourceLabels=[]) => {
     let status = calendarCoverageHasContent(value) ? calendarCoverageStatusForEntry(value,date,key) : "not_researched";
-    if (key === "phoneInvitations" && (date === "2011-06-11" || date === "2011-06-12")) status = "source_conflict";
+    if (key === "phoneInvitations" && month === "06" && junePhoneInvitationAudit[date]) status = junePhoneInvitationAudit[date].status;
+    if (key === "invitationTriggers" && month === "06" && juneInvitationTriggerAudit[date]) status = juneInvitationTriggerAudit[date].status;
+    if (key === "optionalOutings" && month === "06" && juneOptionalOutingAudit[date]) status = juneOptionalOutingAudit[date].status;
+    if (key === "missables" && month === "06" && juneMissableAudit[date]) status = juneMissableAudit[date].status;
     if (key === "invitationTriggers" && date === "2011-05-28") status = "source_conflict";
     if (key === "optionalOutings" && date === "2011-05-29") status = "source_conflict";
     if (key === "phoneInvitations" && date === "2011-05-29") status = "source_conflict";
@@ -432,6 +540,7 @@ function calendarCoverageForDate(date) {
     if (key === "studyActivities" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "studyActivities" && month === "05" && mayStudyActivitiesAudit[date]) status = mayStudyActivitiesAudit[date].status;
     if (key === "eveningHangouts" && month === "05" && mayEveningHangoutAudit[date]?.status) status = mayEveningHangoutAudit[date].status;
+    if (key === "eveningHangouts" && month === "06" && juneEveningHangoutAudit[date]?.status) status = juneEveningHangoutAudit[date].status;
     if (key === "classroomCooking" && month === "05" && mayClassroomCookingAudit[date]) status = mayClassroomCookingAudit[date].status;
     if (key === "fusionForecast" && month === "05" && mayFusionForecastAudit[date]) status = mayFusionForecastAudit[date].status;
     if (key === "shopStock" && month === "05" && mayShopStockAudit[date]) status = mayShopStockAudit[date].status;
@@ -446,16 +555,13 @@ function calendarCoverageForDate(date) {
     if (key === "dayOffInvites" && month === "07" && julyDayOffInvitesAudit[date]) status = julyDayOffInvitesAudit[date].status;
     if (key === "classroomCooking" && answers.length && !(month === "05" && mayClassroomCookingAudit[date])) status = "indexed_unverified";
     if (key === "classroomCooking" && month === "06" && ["2011-06-08","2011-06-12","2011-06-13","2011-06-15","2011-06-20","2011-06-27","2011-06-29","2011-06-30"].includes(date)) status = "source_cross_checked";
+    if (key === "classroomCooking" && month === "06" && juneClassroomCookingVerifiedNoEntryDates.includes(date)) status = "verified_no_entry";
     if (key === "classroomCooking" && month === "07" && answers.length && julyClassroomCookingAudit[date]?.status === "source_cross_checked") status = "source_cross_checked";
     if (key === "classroomCooking" && month === "07" && !answers.length && julyClassroomCookingVerifiedNoEntryDates.includes(date)) status = "verified_no_entry";
     if (key === "books" && datedBooks.length) status = "indexed_unverified";
     if (key === "books" && month === "05" && mayBookDateAudit[date]) status = mayBookDateAudit[date].status;
-    if (key === "books" && month === "06" && ["2011-06-01","2011-06-11"].includes(date)) status = "source_cross_checked";
-    if (key === "books" && month === "06" && date === "2011-06-28") status = "source_cross_checked";
-    if (key === "shopStock" && month === "06" && juneShopStockAudit[date]) status = "indexed_unverified";
-    if (key === "shopStock" && month === "06" && ["2011-06-11","2011-06-19"].includes(date)) status = "source_conflict";
-    if (key === "shopStock" && month === "06" && ["2011-06-05","2011-06-12","2011-06-28"].includes(date)) status = "source_cross_checked";
-    if (key === "shopStock" && month === "06" && date === "2011-06-26") status = "source_conflict";
+    if (key === "books" && month === "06" && juneBookDateAudit[date]?.status) status = juneBookDateAudit[date].status;
+    if (key === "shopStock" && month === "06" && juneShopStockStatus[date]) status = juneShopStockStatus[date];
     if (key === "walkthroughReferences" && sources.length) status = sourceConflict ? "source_conflict" : "indexed_unverified";
     if (key === "fusionForecast" && month === "06" && calendarCoverageHasContent(value)) status = "indexed_unverified";
     if (key === "fusionForecast" && month === "06" && [2,3,4,7,9,10,12,13,14,21,24,28,30].some(day => date === "2011-06-"+String(day).padStart(2,"0"))) {
@@ -466,6 +572,7 @@ function calendarCoverageForDate(date) {
       status = "source_conflict";
       sourceLabels = ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
     }
+    if (key === "fusionForecast" && month === "06" && juneFusionForecastVerifiedNoEntryDates.includes(date)) status = "verified_no_entry";
     rows.push({key,label,status,detail:detail || (status === "not_researched" ? "Not researched or not indexed for this date. No absence is implied." : "An entry exists in the current index; independent category-level verification is still required."),sources:sourceLabels,value});
   };
   for (const [key,label,field] of calendarCoverageCategoryDefinitions) {
@@ -505,6 +612,9 @@ function calendarCoverageForDate(date) {
     } else if (key === "eveningHangouts" && month === "05" && mayEveningHangoutAudit[date]) {
       detail = mayEveningHangoutAudit[date].detail;
       sourceLabels = mayEveningHangoutAudit[date].sources;
+    } else if (key === "eveningHangouts" && month === "06" && juneEveningHangoutAudit[date]) {
+      detail = juneEveningHangoutAudit[date].detail;
+      sourceLabels = juneEveningHangoutAudit[date].sources;
     } else if (key === "eveningHangouts" && month === "07" && julyEveningHangoutsAudit[date]) {
       detail = julyEveningHangoutsAudit[date].detail;
       sourceLabels = julyEveningHangoutsAudit[date].sources.map(calendarCoverageSourceDisplay);
@@ -588,13 +698,27 @@ function calendarCoverageForDate(date) {
       } else if (key === "dayOffInvites" && month === "06" && !calendarCoverageHasContent(value)) {
         detail = "No Special Social Link Invite/day-off invitation is listed in the June event schedule or reviewed invitation index. The Golden calendar matrix's 'Special' marker is Jester-only: Adachi's day/night availability changes with his Social Link rank, and his hangouts are daytime. It is not a Special Invite/day-off invitation. The June 12 regular invitation is a separate category. This is a source-scoped absence, not a guarantee about every possible save route.";
         sourceLabels = ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar","TenSquare3 Social Activities Breakdown"];
-      } else if (key === "eveningHangouts" && calendarCoverageHasContent(value) && month === "06") {
-        sourceLabels = ["TenSquare3 Social Activities Breakdown"];
-      } else if (["phoneInvitations","invitationTriggers","optionalOutings"].includes(key) && month === "06" && (calendarCoverageHasContent(value) || date === "2011-06-12")) {
-        sourceLabels = ["Zoel/GameFAQs chronological walkthrough","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","Megami Tensei Wiki Golden calendar"];
-      } else if (key === "missables" && calendarCoverageHasContent(value) && month === "06") {
-        detail = Array.isArray(value) ? value.join(" ") : String(value);
-        sourceLabels = date === "2011-06-11" || date === "2011-06-12" ? ["Zoel/GameFAQs chronological walkthrough","Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","Megami Tensei Wiki Golden calendar"] : ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
+      } else if (key === "eveningHangouts" && month === "06" && juneEveningHangoutAudit[date]) {
+        detail = juneEveningHangoutAudit[date].detail;
+        sourceLabels = juneEveningHangoutAudit[date].sources;
+      } else if (key === "classroomCooking" && month === "06" && juneClassroomCookingVerifiedNoEntryDates.includes(date)) {
+        detail = "No classroom-answer, exam-answer or boxed-lunch preparation entry is listed for this date in the reviewed June school/cooking indexes. This is a source-scoped absence for this category; it does not mean no other daily activity occurs.";
+        sourceLabels = ["RPG Site school/exam answers","GameFAQs School Questions and Activities guide","SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
+      } else if (key === "fusionForecast" && month === "06" && juneFusionForecastVerifiedNoEntryDates.includes(date)) {
+        detail = "No daily fusion-forecast entry is listed for this date in the reviewed June forecast schedule. The 13 cross-checked forecast dates and the June 27 Jester-versus-Hunger conflict remain separately recorded. This is a source-scoped no-entry classification.";
+        sourceLabels = ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
+      } else if (key === "phoneInvitations" && month === "06" && junePhoneInvitationAudit[date]) {
+        detail = junePhoneInvitationAudit[date].detail;
+        sourceLabels = junePhoneInvitationAudit[date].sources;
+      } else if (key === "invitationTriggers" && month === "06" && juneInvitationTriggerAudit[date]) {
+        detail = juneInvitationTriggerAudit[date].detail;
+        sourceLabels = juneInvitationTriggerAudit[date].sources;
+      } else if (key === "optionalOutings" && month === "06" && juneOptionalOutingAudit[date]) {
+        detail = juneOptionalOutingAudit[date].detail;
+        sourceLabels = juneOptionalOutingAudit[date].sources;
+      } else if (key === "missables" && month === "06" && juneMissableAudit[date]) {
+        detail = juneMissableAudit[date].detail;
+        sourceLabels = juneMissableAudit[date].sources || juneMissableSources;
       } else {
         sourceLabels = calendarCoverageHasContent(value) && month === "06" ? sources.map(calendarCoverageSourceDisplay) : [];
       }

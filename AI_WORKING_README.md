@@ -1,124 +1,79 @@
-# CURRENT HANDOFF — v0.8.17 merged; Pages verification pending; May classification complete; June then July next (2026-11-30)
+# CURRENT HANDOFF — v0.8.18 June audit candidate; May and June classified; July next (2026-12-01)
 
-## Repository and published checkpoint
+## Repository and publication
 
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
-- Current main commit after PR #75: `06d823f082db6472b256abf77c586e12abecacc8`.
-- **Last confirmed live app version:** v0.8.16. Main now contains v0.8.17; its Pages deployment is not yet verified.
-- PR #73 (Expand May daily calendar completeness audit beyond books) is merged at `f80ecfbee70674617721ac11240d64713b6cdcd5`.
-- PR #73 exact tested head: `b2a6ce45cbc42cb38a40204c506378c0b99c57c5`; smoke run [#1245](https://github.com/smudge3000/p0gger0n1/actions/runs/46557286792) passed **710/710**.
-- Post-merge main smoke [#1247](https://github.com/smudge3000/p0gger0n1/actions/runs/46557515678) passed **710/710** on `f80ecfbee70674617721ac11240d64713b6cdcd5`.
-- PR #74 refreshed the publication handoff and merged at `40dd05a0fb8f8f98f03cb7a954ee124b8a27e9c3`. PR #73 GitHub Pages deployment #120 [run 46557513724](https://github.com/smudge3000/p0gger0n1/actions/runs/46557513724) succeeded. Latest confirmed main smoke run #1253 passed **710/710**; the latest confirmed GitHub Pages deployment #121 also succeeded. PR #75 exact-head smoke [run #1276](https://github.com/smudge3000/p0gger0n1/actions/runs/46566214590) passed **715/715**. Post-merge main smoke and Pages deployment for `06d823f0` are not yet verified.
-- Previous Pages deployment #121 success is verified; the post-merge deployment for `06d823f0` is not. **Manual browser visual QA has not been performed**.
-- Last confirmed live service-worker cache: `inaba-web-v0816-may-daily-calendar-completeness-1`. Main contains `inaba-web-v0817-may-evening-hangouts-shop-stock-1`, pending Pages verification.
+- Current main commit after PR #76: `378c4ea554d9e1a89c371d9f5391eb13d1853690`.
+- Main app version: v0.8.17; **v0.8.17 is confirmed live**.
+- Main smoke #1280 [run 46567236689](https://github.com/smudge3000/p0gger0n1/actions/runs/46567236689) passed **715/715**. GitHub Pages deployment #123 [run 46567234969](https://github.com/smudge3000/p0gger0n1/actions/runs/46567234969) succeeded for the same main commit.
+- Live service-worker cache: `inaba-web-v0817-may-evening-hangouts-shop-stock-1`.
+- PR #77 candidate branch: `audit/june-daily-calendar-completeness-2026-11-30`; candidate app v0.8.18; cache `inaba-web-v0818-june-daily-calendar-completeness-1`.
+- PR #77 remains open, not merged or live. Check its latest GitHub Actions run and confirm it tests the current exact PR head; rerun after every commit. Do not rely on an earlier head's passing result.
+- No manual browser visual QA has been performed or claimed.
 
-## Merged update — PR #75; post-merge Pages verification pending
+## User progress and spoiler boundary
 
-- Merged from branch: `audit/may-shop-hangout-completeness-2026-11-30`.
-- App version on main: **v0.8.17** (not yet deployment-confirmed).
-- Main service-worker cache: `inaba-web-v0817-may-evening-hangouts-shop-stock-1`.
-- Changes merged to main:
-  - Added missing optional evening-hangout candidates from TenSquare3's per-Social-Link Optional Events index.
-  - Preserved candidate-list differences between that index and the separate Social Activities Breakdown.
-  - Added source-scoped verified-no-entry records for May 26 and May 28 optional evening hangouts.
-  - Classified May 23–28 as source-scoped no-entry for dated shop stock/TV Shopping; May 29 Tanaka offers remain cross-checked, and May 30–31 retain the conditional continuation of that same Sunday–Tuesday program if no order has already been placed.
-  - Updated SOURCES.md, README.md, ROADMAP.md, this handoff, version/cache and smoke tests.
-- PR #75 is merged and exact-head tests passed 715/715. The new main commit is verified; public Pages publication is not confirmed until a post-merge deployment is recorded.
+- User reports the in-game date is **May 28, 2011**.
+- Keep the seven-day-ahead spoiler boundary. Show current-day names/details and actionable information through June 4.
+- May 29 Witch Detective/book event is already known to the user; do not repeat completed May book research.
+- May 29: Strength outing / Witch Detective remains save-dependent; the user already knows the book event.
+- **June 4 is the current-dungeon rescue deadline** and now appears in the datebook. It is conditional on the save: if Kanji has already been rescued, the deadline no longer applies.
+- June 3 Quest 20 can award **The Punk's Way** after Quest 18; it is not a June 11-only book event. Preserve the Switch guide's rain caveat as a source disagreement and do not use Inaba Trout if it is being saved for Quest 32.
 
-## May 23–31 completeness audit — every category now classified
+## Merged and candidate work
 
-- Exact scope: 9 dates × 13 categories = **117 rows**.
-- Current main-branch status (deployment not yet confirmed): **72 verified no entry**, **26 source conflicts**, **8 source cross-checked**, **5 save-dependent**, **2 indexed/unverified**, **4 conditional**, **0 not researched**.
-- These are research classifications, not gameplay completion. Keep unresolved source conflicts visible; do not turn indexed candidates into guarantees.
-- May 23–31 + June 1–30 = **39 dates × 13 categories = 507 rows**. Main-branch status: **220 not researched**, **33 indexed/unverified**, **66 source conflicts**, **132 verified no entry**, **35 source cross-checked**, **13 conditional**, **8 save-dependent**.
-- Wider 192-date / 2,496-row app summary: **1,904 not researched**, **219 indexed/unverified**, **111 source conflicts**, **151 verified no entry**, **72 source cross-checked**, **28 conditional**, **11 save-dependent**.
+### PR #75 and #76
 
-### May optional evening hangouts
+- PR #73 (Expand May daily calendar completeness audit beyond books) is merged at `f80ecfbee70674617721ac11240d64713b6cdcd5`. Its exact tested head was `b2a6ce45cbc42cb38a40204c506378c0b99c57c5`; PR-head smoke [#1245](https://github.com/smudge3000/p0gger0n1/actions/runs/46557286792) passed 710/710. Post-merge main smoke [#1247](https://github.com/smudge3000/p0gger0n1/actions/runs/46557515678) passed 710/710; Pages deployment #120 [run 46557513724](https://github.com/smudge3000/p0gger0n1/actions/runs/46557513724) succeeded.
+- PR #74's documentation publication checkpoint is merged at `40dd05a0fb8f8f98f03cb7a954ee124b8a27e9c3`.
+- PR #75 added the May per-link optional evening-hangout candidates and completed May dated shop-stock classifications.
+- PR #76 updated README.md, ROADMAP.md and this handoff to distinguish main from last-confirmed-live state.
+- Both are merged. Post-merge main smoke #1280 passed 715/715 and Pages deployment #123 succeeded for commit 378c4ea5; v0.8.17 is live.
 
-- May 23: Kou (Basketball) / Daisuke (Football/Soccer). Only the joined-club character applies. TenSquare3's per-link index gives a Basketball rank condition; the Football entry does not list the same gate. The separate Social Activities Breakdown lists Daisuke only.
-- May 24: Yosuke and Ai (Moon). The per-link index lists both, while the separate Social Activities Breakdown has no May 24 entry; Yosuke also has a follow-up requiring the previous hangout.
-- May 25: Chie; listed by both TenSquare3 indexes.
-- May 26: no separate optional evening hangout in the two reviewed indexes. This is not a claim that no regular nighttime Social Link or job is available.
-- May 27: Yosuke, Yukiko and Ayane (Music Club) / Yumi (Drama Club). Yosuke and Yukiko have follow-up events requiring the previous hangout; Yumi has a route/rank condition. The shorter Social Activities index lists Ayane only.
-- May 28: no separate optional evening hangout in the two reviewed indexes. Regular night candidates remain separate.
-- May 29: Yukiko and Chie; both per-link sections list follow-ups requiring the previous hangout, while the Social Activities index lists Yukiko only. This is separate from the conditional Strength day-off invitation.
-- May 30: Kou/Daisuke Strength route alternative; the Social Activities index has no entry on this date.
-- May 31: Ai and Yosuke; the Social Activities index lists Ai, while the per-link index additionally lists Yosuke and a conditional follow-up.
-- The XBSX per-link guide and Social Activities index are not direct North American Switch observations. Preserve the list differences, route variants, rank/follow-up conditions and location caveats. Do not invent a sub-area or merge these optional hangouts with Neoseeker nighttime candidates.
+### Current v0.8.18 candidate — June daily calendar completeness
 
-- May 29: Strength outing / Witch Detective remains save-dependent; retain the invitation, dungeon-clear and book-acceptance conditions.
+This branch reconciles the existing published v0.8.6 June batch; do not restart June.
 
-### May shop stock / TV Shopping
+Implemented in the candidate branch:
 
-- May 29: choose one Tanaka bundle only:
-  - Adios Shoes ×1 + Slimming Food ×2 — ¥5,980.
-  - Medical Kit ×1 + Medicine ×4 — ¥2,980.
-- May 23–28: no dated restock/TV Shopping entry in the reviewed SAMURAI May walkthrough and Golden calendar/Tanaka date list. May 30–31 are not no-entry dates: the Golden Tanaka page says the May 29 program remains available Sunday through Tuesday. Show the same one-set offer as conditional on both days if no order has already been placed; do not invent a new daily restock or repeat order. Ordinary store purchases remain possible.
-- Preserve May 20 Yomenaido stock and the June 11 Golden-specific Forever Macho restock distinction.
+- Expanded June optional evening hangouts from the per-link Optional Events index: **29 candidates across 16 dates**. Seven dates overlap the Social Activities Breakdown, nine additional dates are source conflicts, and 14 dates are source-scoped no-entry. Preserve names, route alternatives, rank gates, follow-up requirements and the XBSX/Vita/ Switch caveats. Do not invent locations.
+- Completed the June book-date audit: 26 no-entry dates, June 1/11/28 stock cross-checked, June 3 Quest 20/The Punk's Way conditional reward.
+- Completed June fusion forecast classification: 16 no-entry dates, 13 cross-checked forecasts, and the June 27 Jester-versus-Hunger conflict retained.
+- Completed June classroom/cooking classification: 22 no-entry dates and eight cross-checked dates.
+- Completed June shop-stock classification: 16 no-entry dates, six conditional Tanaka Monday/Tuesday continuation dates, two indexed Shiroku Pub markers, three clothing-stock conflicts and three cross-checked dates. June 5/12/19/26 offers remain one-set-only Sunday–Tuesday windows, not new bundles or repeat orders. June 14/21 story-restricted evenings are not guaranteed TV access.
+- Completed June phone invitation, trigger, outing and missable classifications. Preserve the June 11/12 phone-call timing conflict; June 12 Yukiko outing is save-dependent on receiving and accepting the call. June 4 Kanji deadline, June 17 campout choice pair remains distinct: “Eat it” requires Courage Rank 4 / Daring; “Don't do this” requires Expression Rank 3 / Persuasive. The Switch-listed GameFAQs guide body identifies Vita; Zoel uses “Let's eat” as an alternate wording. June 8 optional boss note remains distinct.
+- Updated SOURCES.md with source-specific details and daily candidate rows; updated smoke tests; bumped app to v0.8.18 and refreshed the service-worker cache. No save/schema migration.
 
-## June 1–30 — next priority; reconcile, do not restart
+## Audit status
 
-- The existing published v0.8.6 batch remains in place.
-- Exact scope: 30 dates × 13 categories = **390 rows**.
-- Current classifications: **220 not researched**, **31 indexed/unverified**, **60 verified no entry**, **9 conditional**, **40 source conflicts**, **27 source cross-checked**, **3 save-dependent**.
-- Category snapshot:
-  - Study opportunities: 30 verified no-entry.
-  - Optional evening hangouts: 7 conditional, 23 not researched.
-  - Phone invitations: 28 not researched, 2 conflicts.
-  - Special day-off invitations: 30 verified no-entry.
-  - Invitation triggers: 28 not researched, 1 conflict, 1 save-dependent.
-  - Optional outings: 29 not researched, 1 save-dependent.
-  - Missables: 26 not researched, 1 indexed, 2 conditional, 1 save-dependent.
-  - Classroom/cooking: 8 source-cross-checked, 22 not researched.
-  - Books: 3 source-cross-checked, 27 not researched.
-  - Fusion forecasts: 13 source-cross-checked, 1 conflict, 16 not researched.
-  - Walkthrough/source references: 27 indexed/unverified, 3 conflicts.
-  - Shop stock: 3 source-cross-checked, 3 conflicts, 2 indexed, 22 not researched.
-  - Job shifts: all 30 remain source conflicts requiring schedule/requirement reconciliation.
-- Keep June 11 vs June 12 Priestess phone timing conflict. Keep call trigger, acceptance and June 12 outing separate.
-- Preserve June 11/19 Agent Set, Tsukesage and Cleaning Uniform date/prerequisite conflicts; June 26 TV Shopping price/item-name conflict; June 27 Jester vs Hunger fusion forecast; June 6/10 Shiroku Pub stock markers without item-level confirmation.
-- June Neoseeker named candidate lists and separate Zoel Vita candidate lists remain separate. Do not restart or replace them with generic Arcana labels.
+All counts below are research classifications, not gameplay completion.
 
-## July 1–31 — finish after June, before unrelated work
+- **June 1–30:** 390/390 rows classified; **0 not researched**, **30 indexed/unverified**, **265 verified no entry**, **49 source conflicts**, **34 source cross-checked**, **9 conditional**, **3 save-dependent**.
+- **May 23–31 + June 1–30:** 507/507 rows classified; **0 not researched**, **32 indexed/unverified**, **337 verified no entry**, **75 source conflicts**, **42 source cross-checked**, **13 conditional**, **8 save-dependent**.
+- **Wider 192-date / 2,496-row matrix:** **1,684 not researched**, **218 indexed/unverified**, **356 verified no entry**, **120 source conflicts**, **79 source cross-checked**, **28 conditional**, **11 save-dependent**.
+- Remaining June unresolved states are intentional: all **30 job-shift rows remain source conflicts** because the Pub Dishwasher date/gate claims disagree; **27 walkthrough references remain indexed/unverified** and three are source conflicts. The Vita GameFAQs Activities guide lists Dishwashing from April 23 with no stat requirement, while Golden-specific sources place Pub Dishwasher from May 25 and disagree on the gate. Keep these claims separate; do not silently relabel them as verified.
+- **July 1–31:** 403 rows currently contain 307 not researched, 38 indexed/unverified, 19 verified no entry, 7 source conflicts, 25 source cross-checked, 6 conditional and 1 save-dependent.
 
-- Exact scope: 31 dates × 13 categories = **403 rows**.
-- Current classifications: **307 not researched**, **38 indexed/unverified**, **19 verified no entry**, **7 source conflicts**, **25 source cross-checked**, **1 save-dependent**, **6 conditional**.
-- Existing work worth preserving:
-  - Study opportunities: 5 source-cross-checked, 1 conflict, 1 conditional; 24 remain not researched.
-  - Evening hangouts: 8 source-cross-checked; 23 remain not researched.
-  - Phone invitations: July 2 and July 15 source conflicts; 29 remain not researched.
-  - Day-off invites: July 3 date/weekday conflict and July 17 conditional event; 29 remain not researched.
-  - Invitation triggers: July 2 and July 15 conflicts, one indexed record; 28 remain not researched.
-  - Classroom/cooking: 19 source-scoped verified no-entry and 12 not researched.
-  - Fusion forecasts: 12 source-cross-checked, 1 conflict, 1 indexed, 17 not researched.
-  - Missables: 4 indexed, 4 conditional, 1 save-dependent, 22 not researched.
-  - Books, shop stock and job shifts remain unresearched for all 31 dates; walkthrough references are indexed but unverified for all 31.
-- Preserve July 2 Sun phone trigger vs July 3 activity and the Golden calendar Phone1 alignment conflict.
-- Preserve the July 3 day-off date/weekday mismatch: TenSquare's index labels 07/02 Sunday although July 2, 2011 was Saturday; Neoseeker and Golden calendar support July 3.
-- July 15 Strength invitation trigger and July 17 conditional group-study activity are distinct. Preserve Football/Soccer vs Basketball rank-condition disagreements; do not impose a universal gate or count multiple invitations as separate appointments.
-- July fusion naming: Flauros/Power Charge terminology conflict; Pyro Jack vs Jack-o'-Lantern is a name alias. Keep the Switch/XBSX/Vita caveats.
+## Immediate next priorities
 
-## Immediate workflow
+1. Finish reviewing the complete v0.8.18 candidate diff and run the full smoke suite on the exact latest PR head. Do not weaken assertions.
+2. Create/review/merge the June PR only after exact-head smoke passes. Verify the resulting main SHA and post-merge smoke; separately verify GitHub Pages deployment. Do not claim visual QA without using a browser.
+3. Preserve the documented June job-shift source conflicts; do not infer job availability, application, acceptance, stat eligibility, Dojima permission, completed shifts or Social Link activation from one another.
+4. Then finish July 1–31 across all 13 categories, reusing the existing research rather than restarting it. No unrelated app features until July is complete.
+5. End every substantial update with a fresh, complete, copy-ready continuation prompt for the next chat.
 
-1. PR #75 is merged at `06d823f0`; its exact-head smoke passed 715/715. Do not repeat or revert the May work.
-2. The last confirmed Pages deployment remains #121 on v0.8.16. Verify the post-merge main smoke and new GitHub Pages deployment before calling v0.8.17 live; do not claim visual QA without a browser.
-3. PR #76 is the documentation-only checkpoint for PR #75's merge; update README.md, ROADMAP.md and this handoff, and keep the last-confirmed-live version separate from the main-branch version.
-4. Continue June 1–30 against existing v0.8.6 data. Finish remaining category research and source conflicts without restarting the month.
-5. Finish July 1–31 after June. Do not move to unrelated features before June and July are complete.
-6. Always end every substantial project update with a fresh, complete, copy-ready continuation prompt for the next chat.
+## Permanent safeguards
 
-## Current player progress and permanent safeguards
-
-- User reports being on **May 28, 2011**. Prioritize May 28 and May 29 actionable information. Keep the seven-day-ahead spoiler boundary.
-- Target Persona 4 Golden, North American/USA Nintendo Switch. Never fabricate NPC availability, locations, prerequisites or absences.
-- Preserve source conflicts and platform limitations. Neoseeker excerpts may be indexed where direct retrieval is blocked; Zoel is Vita; TenSquare3 is XBSX; the Golden calendar is Japanese guidebook-derived.
-- Keep conditional opportunities separate from guaranteed events; invitation trigger separate from acceptance and activity; job application/acceptance/stat gate/permission/potential shift/completed shift/SL activation separate.
-- Do not automatically store job acceptance, invitation acceptance or completed shifts in personal progress.
-- No save/schema migration without asking. Preserve localStorage, JSON backup/restore, personal progress defaults, encounter confirmation and accepted-quest deadline personalization.
-- Do not ask the user to inspect code or inaccessible future dates. Own research, coding, tests and QA.
-- Start user-facing updates with a plain-English TL;DR. Always explain what changed and whether it is live.
+- Target Persona 4 Golden, North American/USA Nintendo Switch.
+- Preserve Vita, XBSX, Japanese-guidebook and other platform/source caveats.
+- Never fabricate NPC availability, locations, prerequisites or absences. Empty arrays are not evidence of absence.
+- Preserve source conflicts; keep optional evening hangouts separate from ordinary daytime/nighttime Social Link candidates.
+- Keep the seven-day-ahead spoiler boundary and do not unnecessarily hide missable information.
+- No save/schema migration without asking. Preserve localStorage, JSON backup/restore, personal progress defaults and encounter confirmation.
+- Never automatically store job acceptance, invitation acceptance or completed shifts in personal progress.
+- GitHub Pages only. Never use Netlify.
 
 ## Historical handoff snapshots
 
@@ -144,7 +99,7 @@ The dated handoffs and implementation notes below are retained as project histor
 - PR: https://github.com/smudge3000/p0gger0n1/pull/57. Branch: feat/may-june-job-shift-audit-2026-11-30.
 - Latest code head before this documentation sync: 81239043eba26b2b27734131084ab040151c3dbd. Exact PR synthetic-merge smoke run https://github.com/smudge3000/p0gger0n1/actions/runs/46520243213 passed 664/664; branch push smoke https://github.com/smudge3000/p0gger0n1/actions/runs/46520232517 passed 663/663. This documentation sync advances the head, so rerun and verify the new exact head before merge.
 - Adds date-specific potential shifts for May 23–31 and June 1–30, including daily work-table options, weather-dependent Daycare Assistant afternoons and the Pub Dishwasher / Hospital Janitor / Tutor night schedules. Daily Plan now displays potential shifts with location, prerequisites and date-slot restrictions.
-- Corrects the prior June job-shift audit that treated Pub Dishwasher Understanding Rank 2 as settled. Gate disagreement: Megami Tensei Wiki and GameFAQs Activities say Rank 2; Neoseeker indexed excerpt says Reliable / Rank 3; RPG Site does not state a gate. Salary also differs. Keep both conflicts visible.
+- Corrects the prior June job-shift audit that treated Pub Dishwasher Understanding Rank 2 as settled and misattributed it to GameFAQs Activities. Megami Tensei Wiki lists Rank 2; Neoseeker's indexed excerpt says Reliable / Rank 3; RPG Site does not specify a gate. The Vita GameFAQs Activities table explicitly lists no stat requirement but gives an April 23 start, unlike Golden-specific May 25 sources. Quest Compendium's current part-time-jobs page is incomplete and does not list Pub Dishwasher. Keep the date/gate claims separate.
 - Job posting, application, acceptance, stat gate, Dojima permission to leave home at night, completed work shift and job-linked Social Link activation are distinct. Candidate shifts are reference data only, not personal save state. Origami Crane Folder is a daily at-home work-table activity, not a new May 25 night job.
 - The first PR #57 test run failed two assertions (May 23 weather expectation and an over-specific Pub Dishwasher display string); both assertions were corrected. Do not report the earlier 660/662 run as a pass. Latest exact PR-head run is 664/664 as above.
 
