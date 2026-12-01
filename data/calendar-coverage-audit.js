@@ -413,7 +413,10 @@ function calendarCoverageForDate(date) {
     if (key === "missables" && month === "05" && mayMissableAudit[date]) status = mayMissableAudit[date].status;
     if (key === "dayOffInvites" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
     if (key === "studyActivities" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
-    if (key === "studyActivities" && month === "05" && mayStudyActivitiesAudit[date]) status = mayStudyActivitiesAudit[date].status;\n    if (key === "classroomCooking" && month === "05" && mayClassroomCookingAudit[date]) status = mayClassroomCookingAudit[date].status;\n    if (key === "fusionForecast" && month === "05" && mayFusionForecastAudit[date]) status = mayFusionForecastAudit[date].status;\n    if (key === "shopStock" && month === "05" && mayShopStockAudit[date]) status = mayShopStockAudit[date].status;
+    if (key === "studyActivities" && month === "05" && mayStudyActivitiesAudit[date]) status = mayStudyActivitiesAudit[date].status;
+    if (key === "classroomCooking" && month === "05" && mayClassroomCookingAudit[date]) status = mayClassroomCookingAudit[date].status;
+    if (key === "fusionForecast" && month === "05" && mayFusionForecastAudit[date]) status = mayFusionForecastAudit[date].status;
+    if (key === "shopStock" && month === "05" && mayShopStockAudit[date]) status = mayShopStockAudit[date].status;
     if (key === "phoneInvitations" && month === "05" && mayPhoneInvitationAudit[date]) status = mayPhoneInvitationAudit[date].status;
     if (key === "invitationTriggers" && month === "05" && mayInvitationTriggerAudit[date]) status = mayInvitationTriggerAudit[date].status;
     if (key === "dayOffInvites" && month === "05" && mayDayOffInviteAudit[date]) status = mayDayOffInviteAudit[date].status;
@@ -481,7 +484,10 @@ function calendarCoverageForDate(date) {
     } else if (key === "dayOffInvites" && month === "07" && julyDayOffInvitesAudit[date]) {
       detail = julyDayOffInvitesAudit[date].detail;
       sourceLabels = julyDayOffInvitesAudit[date].sources.map(calendarCoverageSourceDisplay);
-    } else if (key === "eveningHangouts" && month === "05" && mayEveningHangoutAudit[date]) {\n      detail = mayEveningHangoutAudit[date].detail;\n      sourceLabels = mayEveningHangoutAudit[date].sources;\n    } else if (key === "eveningHangouts" && month === "07" && julyEveningHangoutsAudit[date]) {
+    } else if (key === "eveningHangouts" && month === "05" && mayEveningHangoutAudit[date]) {
+      detail = mayEveningHangoutAudit[date].detail;
+      sourceLabels = mayEveningHangoutAudit[date].sources;
+    } else if (key === "eveningHangouts" && month === "07" && julyEveningHangoutsAudit[date]) {
       detail = julyEveningHangoutsAudit[date].detail;
       sourceLabels = julyEveningHangoutsAudit[date].sources.map(calendarCoverageSourceDisplay);
     } else if (key === "phoneInvitations" && month === "05" && mayPhoneInvitationAudit[date]) {
@@ -499,7 +505,11 @@ function calendarCoverageForDate(date) {
     } else if (key === "studyActivities" && month === "07" && julyStudyActivitiesAudit[date]) {
       detail = julyStudyActivitiesAudit[date].detail;
       sourceLabels = julyStudyActivitiesAudit[date].sources.map(calendarCoverageSourceDisplay);
-    } else if (key === "classroomCooking" && month === "05" && mayClassroomCookingAudit[date]) {\n      value = mayClassroomCookingAudit[date].detail;\n      detail = mayClassroomCookingAudit[date].detail;\n      sourceLabels = mayClassroomCookingAudit[date].sources;\n    } else if (key === "classroomCooking") {
+    } else if (key === "classroomCooking" && month === "05" && mayClassroomCookingAudit[date]) {
+      value = mayClassroomCookingAudit[date].detail;
+      detail = mayClassroomCookingAudit[date].detail;
+      sourceLabels = mayClassroomCookingAudit[date].sources;
+    } else if (key === "classroomCooking") {
       value = answers;
       detail = answers.length ? "A date-specific classroom or cooking answer is indexed; verify wording, time period and source agreement." : "";
       if (date === "2011-06-12") detail = "The cooking method is listed by both June guides; the English wording varies slightly (mash/smash while hot). Treat the in-game lunch prompt as final.";
@@ -542,7 +552,11 @@ function calendarCoverageForDate(date) {
       value = shiftRecord ? shiftRecord.value : null;
       detail = shiftRecord ? shiftRecord.detail : "Exact shift dates, accepted-job prerequisites and completion state are not yet indexed for this month. Do not infer a shift from a job posting or a Social Link candidate.";
       sourceLabels = shiftRecord ? shiftRecord.sources : [];
-    } else if (key === "fusionForecast" && month === "05" && mayFusionForecastAudit[date]) {\n      value = mayFusionForecastAudit[date].detail;\n      detail = mayFusionForecastAudit[date].detail;\n      sourceLabels = mayFusionForecastAudit[date].sources;\n    } else if (key === "fusionForecast" && date === "2011-06-27") {
+    } else if (key === "fusionForecast" && month === "05" && mayFusionForecastAudit[date]) {
+      value = mayFusionForecastAudit[date].detail;
+      detail = mayFusionForecastAudit[date].detail;
+      sourceLabels = mayFusionForecastAudit[date].sources;
+    } else if (key === "fusionForecast" && date === "2011-06-27") {
       detail = "Source conflict: the Golden calendar lists a Jester-Arcana fusion condition, while SAMURAI GAMERS lists a Hunger-Arcana fusion condition. The current datebook retains the Golden-calendar wording as a candidate; verify the in-game forecast before relying on it.";
       sourceLabels = ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
     } else {
