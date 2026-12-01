@@ -16,7 +16,7 @@ const julyEventNotes={
 10:"Fixed story day with no free time. Multi-Persona fusion options unlock after the event. TV Shopping is not available today.",
 11:"Daytime is restricted by a fixed school event that includes a group study; evening remains available. Tanaka TV Shopping is first accessible today because TV cannot be used on Sunday July 10: Blessed Hands ×1 + Giant Candy ×2 (¥39,800), or Growth 2 ×1 + Hell Magatama ×2 (¥24,800). Choose one set only; the same offer continues through July 12. Fridge interaction and shop restock.",
 12:"Optional dungeon encounter, quest update, shop restock and cooking opportunity. The July 11 Tanaka offer continues if no set has already been ordered; one set only. Vending machines are refilled. Weather differs by source: the Golden calendar and independent two-slot forecast agree on afternoon storm and cloudy evening; one July walkthrough lists evening rain. Keep the two-source match and flag the evening for in-game verification.",
-13:"Quest update and classroom answer. July 16 study candidate lists disagree by source; Neoseeker's candidates are not guarantees, so keep the alternatives visible.",
+13:"Quest update and classroom answer.",
 14:"Cooking opportunity, classroom answer and fusion forecast.",
 15:"Yomenaido Bookstore restock: Man of History (¥1,200) and Home Gardening (¥3,600). A room-entry phone invitation may trigger the conditional July 17 Strength group-study/day-off event; route-specific rank conditions differ between sources. Check the bedroom in the evening.",
 16:"Quest update and classroom answer. July 16 study candidate lists disagree by source; Neoseeker's candidates are not guarantees, so keep the alternatives visible.",
