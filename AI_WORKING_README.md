@@ -8,8 +8,8 @@
 - Current main commit: `ebc87dda6ae4919b85cd58a173688a86b8bfbb51` (PR #81).
 - Main app version: v0.8.20; live service-worker cache: `inaba-web-v0820-july-npc-names-1`.
 - PR #81 exact-head smoke #1332 passed **756/756**; post-merge main smoke #1333 passed **756/756**; GitHub Pages deployment #128 succeeded for the same main commit.
-- PR #82, “Complete July 1–31 part-time job shift audit,” is open on branch `audit/july-job-shifts`, latest head `cfc5139a23f7ee1d49a6a6e3d181cf4f4c8f014a`. It is **not merged or live**.
-- Latest PR #82 smoke #1339 [run 46722613426](https://github.com/smudge3000/p0gger0n1/actions/runs/46722613426) failed **764/765**. The only failing assertion still expects the old Pub Dishwasher source wording, while SOURCES.md now correctly records that Quest Compendium lists the job but does not state a stat gate. Update the assertion to match the revised evidence, rerun on the exact latest head, review the full diff, then merge only if all checks pass.
+- PR #82, “Complete July 1–31 part-time job shift audit,” is open on branch `audit/july-job-shifts`, latest branch tip at this checkpoint is `4d467dca2000ca067d92bc91d5e40bd6b95fb438`. It is **not merged or live**.
+- PR #82's earlier smoke #1339 [run 46722613426](https://github.com/smudge3000/p0gger0n1/actions/runs/46722613426) failed **764/765** because one test still expected Quest Compendium not to list Pub Dishwasher. The source note has since been corrected: Quest Compendium now lists the job but does not state a stat gate. A second stale-test issue was found in documentation assertions that still expected the older v0.8.19/v0.8.21 publication wording. Those assertions are being updated to test the accurate v0.8.20-live / PR #82-pending state. Do not merge until the complete smoke suite passes on the final exact PR head.
 - PR #81 published named July daytime/nighttime NPC candidates across all 31 dates. PR #79 published July books and shop stock. PR #82 is the current job-shift candidate batch.
 - No manual browser visual QA has been performed or claimed.
 
