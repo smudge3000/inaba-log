@@ -1,19 +1,21 @@
-# CURRENT HANDOFF — May 23–31 study audit; May–June 507-row review continues (2026-12-01)
+# CURRENT HANDOFF — May invitation audit; May–June 507-row review continues (2026-12-01)
 
 ## Repository and verified checkpoint
 
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
-- PR #66 baseline main: `a7148080ab78be9d742bb200dbc05d6a052c3bd6`. PRs #54, #55, #56, #57, #61, #62, #63, #64, #65 and #66 are merged. PR #60 is closed as superseded. Never reopen or merge its stale branch.
-- PR #66 exact-head smoke [46543274135](https://github.com/smudge3000/p0gger0n1/actions/runs/46543274135) passed 686/686. Post-merge main smoke [46543505861](https://github.com/smudge3000/p0gger0n1/actions/runs/46543505861) passed 686/686. GitHub Pages deployment [46543504785](https://github.com/smudge3000/p0gger0n1/actions/runs/46543504785) succeeded.
-- Cache label for the May study update: `inaba-web-v0815-may23-31-study-audit-1`. Deployment is verified; independent browser visual QA is not claimed.
+- PR #67 baseline main: `5ff2a75cdffc7214311887c8da2b26ddaf110ca4`. PRs #54, #55, #56, #57, #61, #62, #63, #64, #65, #66 and #67 are merged. PR #60 is closed as superseded. Never reopen or merge its stale branch.
+- PR #67 exact-head smoke [46544573381](https://github.com/smudge3000/p0gger0n1/actions/runs/46544573381) passed 688/688. Post-merge main smoke [46544780818](https://github.com/smudge3000/p0gger0n1/actions/runs/46544780818) passed 688/688. GitHub Pages deployment [46544779687](https://github.com/smudge3000/p0gger0n1/actions/runs/46544779687) succeeded.
+- Cache label for the May invitation update: `inaba-web-v0815-may23-31-invitation-audit-1`. Deployment is verified; independent browser visual QA is not claimed.
 
 ## Current May–June audit status
 
 - Exact scope: May 23–31 and June 1–30 = 39 dates × 13 categories = 507 date/category rows. The wider 192-date / 2,496-row calendar remains intact.
-- Current status matrix after the May study update: **294 not researched**, **42 indexed/unverified**, **58 source conflicts**, **69 verified no entry**, **27 source cross-checked**, **10 conditional**, **7 save-dependent**. Do not claim the audit is complete.
-- May 23–31 study opportunities: all nine dates are now verified no-entry for dated after-school/group study. The Golden Calendar marks Study on May 2 but not May 23–31; Neoseeker and Zoel's Vita daybook entries also list no dated study/group-study event. This does not mean routine at-home desk study is unavailable.
+- Current status matrix after the invitation audit: **272 not researched**, **42 indexed/unverified**, **58 source conflicts**, **91 verified no entry**, **27 source cross-checked**, **10 conditional**, **7 save-dependent**. Do not claim the audit is complete.
+- May 23–31 study opportunities: all nine dates are verified no-entry for dated after-school/group study. The Golden Calendar marks Study on May 2 but not May 23–31; Neoseeker's date-by-date P4G guide and Zoel's Vita daybook entries also list no dated study/group-study event. Routine at-home desk study remains available as a separate normal action.
+- May phone invitations and triggers: May 23–27 and May 30–31 are verified no-entry. Keep May 28 as a conditional Zoel phone-call chronology and May 29 as the unresolved Golden Calendar Phone1 vs Zoel timing conflict. Do not invent a second confirmed phone call.
+- May special day-off invitations: May 23–28 and May 30–31 are verified no-entry; May 29 remains save-dependent. Keep the accepted Strength-club outing, Witch Detective book reward, and separate Kanji-rescue Chariot/Strength special invite distinct.
 - May 23–27 corrections merged in PR #64: Yosuke's Junes vs weekday Classroom Building 2F conflict; Strength route Kou/Basketball vs Daisuke/Soccer; Sun route Ayane/Music vs Yumi/Drama; Practice Building 1F/2F disagreement; May 25 first hospital shift not treated as confirmed Devil-link activation; May 27 Friday Tutor-linked candidate removed.
 - Preserve the Sayoko source conflict: Steam and Zoel say two hospital shifts; Neoseeker's dedicated page says first day. The datebook does not treat the first shift as confirmed activation pending in-game confirmation.
 - June already has the published v0.8.6 category batch. Reconcile existing main data rather than restarting June. Preserve PR #55 Neoseeker named candidate/location lists, PR #57 potential job shifts, and PR #61's separate Zoel Vita candidate lists. Never combine source lists into a guaranteed roster.
@@ -22,7 +24,7 @@
 
 ## Next concrete task
 
-Continue the remaining May 23–31 categories using the new 507-row matrix. Prioritize phone invitations and triggers, optional outings, missables, books, classroom/cooking answers, fusion forecasts and shop stock. Mark verified no-entry only when the consulted sources explicitly support absence. Then reconcile June against the existing published batch. Preserve all source/platform caveats and do not invent availability.
+Continue the remaining May 23–31 categories using the new 507-row matrix. Prioritize optional outings, missables, books, classroom/cooking answers, fusion forecasts, shop stock and job-shift source reconciliation. Mark verified no-entry only when the consulted sources explicitly support absence. Then reconcile June against the existing published batch. Preserve all source/platform caveats and do not invent availability.
 
 ## Permanent safeguards
 
