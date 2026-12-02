@@ -15,6 +15,9 @@ function lateCalendarResearchSourcesFor(date) {
   if(date==="2012-03-19") return ["neoseekerMarch","ibunrokuCalendar"];
   return ["goldenCalendar","gamefaqsMarchXbsx","neoseekerMarch","zoelWalkthrough","ibunrokuCalendar","tenSquareMarchXbsx","questCompendiumMarch"];
 }
+function lateCalendarResearchMonthSourceIds(date) {
+  return lateCalendarResearchSourcesFor(date).filter(id=>!["goldenCalendar","zoelWalkthrough","ibunrokuCalendar"].includes(id));
+}
 
 function lateCalendarResearchCell(date,key) {
   return lateCalendarResearchDates[date]?.categories?.[key] || null;
