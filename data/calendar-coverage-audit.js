@@ -786,9 +786,9 @@ function calendarCoverageForDate(date) {
     const evidenceCell = earlyCell || lateCell;
     const lateCanonicalClassroom = key === "classroomCooking" && lateCell && date >= "2011-12-01";
     const lateCanonicalBooks = key === "books" && lateCell && date >= "2011-12-01";
+    const examDateRecord = typeof examEvents !== "undefined" ? examEvents.find(x=>x[0]===date) : null;
     const finalStatus = lateCanonicalClassroom ? (answers.length ? "source_cross_checked" : "verified_no_entry") : lateCanonicalBooks ? (datedBooks.length ? "indexed_unverified" : "verified_no_entry") : evidenceCell?.status || status;
     const finalValue = lateCanonicalClassroom ? (answers.length ? answers : date === "2012-02-10" && examDateRecord ? {date,finalExam:true,noSelectableQuestion:true} : []) : lateCanonicalBooks ? datedBooks : evidenceCell?.value ?? value;
-    const examDateRecord = typeof examEvents !== "undefined" ? examEvents.find(x=>x[0]===date) : null;
     const finalDetail = lateCanonicalClassroom
       ? (answers.length ? "The dated classroom/exam/cooking answer is read from canonical data/daily-life.js via answerRows(date), not duplicated in the late research file. The date and answer are cross-checked against the Golden Calendar and TenSquare3 dated walkthrough." : date === "2012-02-10" && examDateRecord ? "The canonical examEvents record confirms this is the final exam day, but schoolAnswers contains no selectable question for February 10. This is a source-scoped no-entry for answer/cooking content, not a claim that no exam occurs." : "No dated classroom answer, exam question or boxed-lunch preparation exists in the canonical data/daily-life.js records for this date; the complete consulted Golden Calendar and TenSquare3 date tables also list no such prompt. This is a source-scoped no-entry, not a claim that no ordinary school or home activity occurs.")
       : lateCanonicalBooks
