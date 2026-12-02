@@ -1,4 +1,4 @@
-# CURRENT HANDOFF - v0.8.24 live; PR #87 June–July readiness candidate open (2026-12-01)
+# CURRENT HANDOFF - v0.8.24 live; PR #87 June–July readiness candidate open (2026-12-02)
 
 ## Repository and publication
 
@@ -12,7 +12,7 @@
 ## Open pull requests
 
 - **PR #86** is open and unmerged. Branch `docs/playthrough-first-june-july-readiness`; exact head `7ee6cb207b519d1abdf852dc5a84b792eb1c82e2`; documentation/test-only; smoke #1375 passed. Do not merge without explicit authorization.
-- **PR #87** is open as a draft on `research/june-july-playthrough-readiness`; exact head `894be8e7cb7315a8187923d34e13b17a7c200dff` (95 commits ahead of main, zero behind). Exact-head smoke #1436 [run 46820967349](https://github.com/smudge3000/p0gger0n1/actions/runs/46820967349) passed **795/795**. It has not been merged or deployed. Recheck the branch head and latest workflow before making further changes.
+- **PR #87** is open as a draft on `research/june-july-playthrough-readiness`. The current exact branch head and latest smoke result are tracked on the pull request. It has not been merged or deployed. Recheck the branch head and latest workflow before making further changes.
 - PR #87 is based on current main, not PR #86. Keep the two PRs separate. The docs in PR #87 must describe its actual candidate state and must not imply that PR #86 is merged.
 
 ## Product purpose and user progress
