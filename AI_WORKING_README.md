@@ -20,7 +20,7 @@
 - Active research branch: `research/full-game-database-foundation`. Re-fetch the branch ref before continuing; this handoff update creates a newer commit.
 - PR #87 remains separate on `research/june-july-playthrough-readiness`, actual head `2ae3d8c364da6d37dbdf3c5443de6166e58dfb9`, based on main `ca64427297587d06be27d28c07a8838448b66063`; open, draft and unmerged. Do not merge or deploy.
 - Full route-inclusive grid: **306 dates × 13 categories = 3,978 potential cells**. The preserved May 23–November 30 baseline is 192 dates / 2,496 cells; April 11–May 22 is 42 dates / 546 cells; December–March is 72 dates / 936 cells, all 936 late cells explicitly classified.
-- Full status totals: **2,030 not researched; 97 indexed/unverified; 1,285 verified no-entry; 146 conditional; 94 source conflicts; 12 save-dependent; 314 source-cross-checked**. Late 936-cell totals: **676 verified no-entry, 135 source-cross-checked, 81 conditional, 38 indexed/unverified, 3 source conflicts and 3 save-dependent**. Early 546-cell totals remain 462 not researched, 47 indexed/unverified, 25 cross-checked, 6 conditional and 6 conflicts. The preserved 2,496-cell baseline is now 1,568 / 12 / 609 / 59 / 85 / 9 / 154 in the same status order.
+- Full status totals: **1,786 not researched; 219 indexed/unverified; 1,393 verified no-entry; 158 conditional; 94 source conflicts; 12 save-dependent; 316 source-cross-checked**. Late 936-cell totals: **676 verified no-entry, 135 source-cross-checked, 81 conditional, 38 indexed/unverified, 3 source conflicts and 3 save-dependent**. Early 546-cell totals remain 462 not researched, 47 indexed/unverified, 25 cross-checked, 6 conditional and 6 conflicts. The preserved 2,496-cell baseline is now 1,324 / 134 / 717 / 71 / 85 / 9 / 156 in the same status order.
 - Research-only owners: `data/calendar-date-universe.js`, `data/early-calendar-research.js`, and `data/late-calendar-research.js`; none is app-loaded. The full 3,978-cell audit is a potential-cell denominator, not a count of ordinary free-time opportunities.
 - Late-game provenance now uses month-scoped sources. December 3 is correctly story-occupied with no external job shift; December 8 Tutor and December 21 Hospital Janitor are source-listed examples. Job candidates remain subject to weekday, weather, free-slot, application, stat and route conditions.
 - Preserve late conflicts: Dec 23/24 prerequisite wording; Dec 22 conservative event cutoff vs Dec 24 absolute deadline; Jan 8/10 Tanaka offer date; Feb 13/14 Valentine's trigger. No direct North American Switch date-by-date capture exists. TenSquare3 is XBSX-labelled shared Golden material, the Golden Calendar is Japanese guidebook-derived and warns of discrepancies, Neoseeker is indexed-only, and Quest Compendium job facts are unchecked.
@@ -1800,11 +1800,20 @@ Updated remaining `not_researched` category gaps:
 
 | Category | Remaining |
 |---|---:|
-| Walkthrough references | 192 |
-| Study activities | 188 |
+| Walkthrough references | 70 |
+| Study activities | 66 |
 | Fusion forecasts | 46 |
 | Classroom/cooking | 144 |
 | Evening hangouts | 164 |
 | Optional outings | 164 |
 
-Do not repeat the completed August–November fusion-forecast audit or September classroom/cooking audit. Continue with the largest remaining month/category gaps, particularly August–November, preserving all existing classifications, source conflicts, applicability states and platform limitations. Current full-grid unknowns: 2,030/3,978.
+August–November walkthrough-reference cells are indexed but still require exhaustive candidate-list reconciliation. August–November study activities are classified with special study events kept separate from ordinary solo study. Do not repeat the completed fusion-forecast or September classroom/cooking batches. Current full-grid unknowns: 1,786/3,978.
+
+
+## August–November walkthrough and study research update — 2026-12-02
+
+- Walkthrough references: 122/122 date sections indexed; 122 remain indexed_unverified pending independent candidate-by-candidate matching. Preserve separate daytime/nighttime candidate lists and the Neoseeker/TenSquare/Golden Calendar platform/source caveats.
+- Study activities: 122/122 classified (12 conditional, two source-cross-checked, 108 source-scoped no-special-study). August summer school and Nanako homework remain conditional; October 12–13 Social Link Study sessions are cross-checked. A no-special-study entry never means ordinary solo studying is unavailable.
+- Full grid: 1,786 not researched, 219 indexed/unverified, 1,393 verified no-entry, 158 conditional, 94 conflicts, 12 save-dependent, 316 cross-checked.
+- Remaining gaps: walkthrough references 70; study activities 66; evening hangouts 164; optional outings 164; classroom/cooking 144; fusion forecasts 46.
+- The full smoke suite has not been run. Targeted validation and syntax checks are the appropriate gate for this batch; run the full suite at the next research milestone.
