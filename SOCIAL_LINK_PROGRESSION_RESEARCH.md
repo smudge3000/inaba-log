@@ -292,3 +292,14 @@ The Golden Calendar source has a research warning and some weekday labels in its
 ## Calendar study-event references — 2026-12-02
 
 The full-game calendar audit now distinguishes special study events from ordinary solo study. August 15–19 summer school is conditional on exam results; August 23–29 homework sessions depend on accepting the August 23 invitation; October 12–13 Social Link Study sessions are cross-checked against the Golden Calendar and TenSquare3 optional-event index. Source-scoped no-special-study entries elsewhere in the August–November batch do not imply ordinary studying is unavailable. These date markers belong to the calendar evidence owner and do not replace or duplicate Social Link rank progression, dialogue, or route prerequisites.
+
+
+## August–November hangout, outing and Adachi date cross-checks — 2026-12-02
+
+Sixteen August–November Adachi availability dates have been cross-checked against the RPG Site Adachi guide and the Megami Tensei Wiki gameplay reference. Preserve the irregular date list, daytime Junes location, nighttime Moel Gas Station rank-up location, rank-specific time windows, one-rank-up-per-day rule and November 1 rank-6 cutoff. August 23, September 1 and October 6 are night-only rank-up candidates because the daytime slot is occupied. This is a targeted Adachi cross-check only; it does not reconcile all daytime/nighttime candidates in the 122 monthly walkthrough records.
+
+The TenSquare3 Social Activities Breakdown contributes 21 August–November evening-hangout date candidates. They remain conditional and non-exhaustive; consult the per-link Optional Events index for previous-hangout, rank and romance conditions. Do not duplicate Social Link rank progression data.
+
+The same activity index contributes four movie dates and five scooter-ride dates. These are outing candidates, not proof of an invitation trigger or accepted state. Seven Day Off Invites index entries are stored separately from phone calls and accepted outings. Preserve scooter unlock/prior-ride gates and all route/save conditions.
+
+The source is XBSX-labelled shared Golden material, not direct Switch-only capture. Do not treat its one-route list as an exhaustive schedule.
