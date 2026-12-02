@@ -367,3 +367,8 @@ Completed all 30 September `classroomCooking` date/category cells in the canonic
 - The ten positive dates reuse canonical answers/cooking records; the audit does not copy them into a new dataset.
 
 The batch upgrades ten existing indexed/unverified cells to cross-checked/conditional and classifies twenty previously unresearched cells as source-scoped no-entry. Classroom/cooking not-researched decreases from 164 to 144. Full-grid totals: 2,091 not researched, 97 indexed/unverified, 1,253 verified no-entry, 146 conditional, 94 source conflicts, 12 save-dependent and 285 source-cross-checked. This is guide-based evidence, not direct Switch capture or app integration.
+
+
+### Evidence regression coverage — 2026-12-02
+
+Updated `tests/smoke.cjs` to reflect the current audited aggregate totals and added four regression checks for the August fusion forecasts, the two retained August conflicts, September fusion forecasts, and September classroom/cooking applicability. The smoke test now contains 776 `check()` assertions (up from 772). The full smoke suite was not run in this research batch; targeted syntax and audit-record validation were performed instead. The existing GitHub Actions workflow targets `main` and `feat/**`, not this `research/**` branch.
