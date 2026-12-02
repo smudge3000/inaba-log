@@ -300,3 +300,8 @@ The current playthrough is at May 28, 2011 (planning context only; not stored in
 ## Full-game calendar applicability checkpoint — 2026-12-02
 
 The research branch now distinguishes the 345 calendar-label envelope from the **306 route-inclusive date labels** reachable on at least one supported route after 39 fixed skipped dates. The full 13-category audit grid is 3,978 potential date/category cells; the existing 2,496 May 23–November 30 classifications remain unchanged. This is not a count of ordinary free-time days. See `FULL_GAME_RESEARCH_DATABASE.md`, `REPOSITORY_COVERAGE_AUDIT.md` and `data/calendar-date-universe.js` for the corrected January 4/6 story dates, fixed skips, conditional December jump and category-applicability policy.
+
+
+## Full-game calendar research update (December 2, 2026)
+
+The research branch now includes a research-only early datebook for April 11–30 and May 1–22. The 13-category audit has expanded to 234 dates / 3,042 cells, preserving the existing 192-date / 2,496-cell May 23–November 30 matrix. The remaining route-inclusive target is 72 dates / 936 cells. Applicability and evidence status remain separate; empty early cells are not treated as verified no-entry. This research file is not loaded by the app. See [FULL_GAME_RESEARCH_DATABASE.md](FULL_GAME_RESEARCH_DATABASE.md) and [REPOSITORY_COVERAGE_AUDIT.md](REPOSITORY_COVERAGE_AUDIT.md).
