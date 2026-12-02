@@ -231,3 +231,18 @@ Key findings:
 - No application, save schema, localStorage, merge or deployment changes were made.
 
 The next phase is to resolve run #1479, confirm the exhaustive repository tree, and establish the full North American Switch playable date universe before adding new calendar rows or starting another large catalogue.
+
+
+## 13. Complete calendar date-universe foundation — 2026-12-02
+
+The first full-game calendar denominator research is recorded in [`data/calendar-date-universe.js`](data/calendar-date-universe.js). It defines the North American Nintendo Switch target and the **345 calendar-label envelope from April 11, 2011 through March 20, 2012**.
+
+This is a calendar-label universe, not a claim that every date is played as an independent free-time day on every route. The definition distinguishes the February 15 story transition, the February 16–March 18 fixed time skip (32 dates), March 19 packing/departure story date, and March 20 final playable day. March 21 is retained as a source outlier, not counted as playable.
+
+The data also records four important time-jump transitions: the route-dependent early Magatsu Inaba clear that can fast-forward to December 24; the December 26 to December 31 jump; the January 3 to January 9 jump; and the February 15 to March 19 jump. These must not be flattened into verified no-entry claims.
+
+The existing `app/coverage.js` helper returns 311 dates after excluding February 15–March 19. That is a regular-guidance projection, not the full date universe: it omits the two story-only dates together with the 32-day fixed skip. The 13-category matrix denominator is intentionally **not finalized** until date-level applicability and route-dependent jumps are represented. Existing 192 detailed datebook dates and 2,496 classifications remain untouched.
+
+Platform evidence: the Japanese-guidebook-derived Golden calendar supplies the broad date schedule but warns of possible date discrepancies; SAMURAI GAMERS and English Golden walkthroughs provide supplementary date-specific evidence. RPG Site and SlashGear support broad Switch-port gameplay parity, not direct Switch verification of every date-specific activity. See the new calendar-universe section in `SOURCES.md` for source limitations.
+
+The exhaustive Git tree audit is now complete: 37 original tracked files were verified with an untruncated recursive tree; the new research-only date-universe file brings the branch to 38 files. It is not loaded by the application.
