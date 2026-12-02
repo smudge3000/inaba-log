@@ -569,6 +569,8 @@ function calendarCoverageJobShiftRecord(date, record, month) {
     detail,
     sources:[
       "Megami Tensei Wiki Part-Time Jobs",
+      "GameWith Japanese P4G Part-Time Jobs",
+      "Privespa Japanese P4G Part-Time Jobs",
       "GameFAQs Activities guide (Vita; Dishwashing date/gate discrepancy)",
       "RPG Site Persona 4 Golden part-time jobs guide",
       "Quest Compendium part-time jobs guide",
