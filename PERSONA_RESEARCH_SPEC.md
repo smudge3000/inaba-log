@@ -432,3 +432,8 @@ The second batch does not alter the local save schema, player progress, daily pl
 ## Current release status — v0.8.4 (2026-11-29)
 
 The focused acquisition/prerequisite audit, screen-level spoiler gates, Social Link answer finder and Daily Plan progression panels are published in v0.8.4. PR #33 merged to `main` at `348022c3dc8867b267f5d965140085b74c614b8b`. GitHub Pages deployment run 46341206460 and post-merge main smoke run 46341207225 completed successfully. Final PR-head mocked-DOM run 46340453991 passed 565/565 on `9509cf4e7827d365c64745a188b393cabcc62725`. Real-browser/mobile visual QA remains outstanding because the live URL could not be retrieved in the verification session. Earlier candidate/unmerged statements below are historical snapshots; do not treat them as current release status.
+
+
+## Full-game calendar date-universe linkage — 2026-12-02
+
+The research-only calendar-label envelope is now defined in `data/calendar-date-universe.js`: April 11, 2011–March 20, 2012 inclusive (345 labels). It distinguishes ordinary calendar-date records, the February 15 story transition, the February 16–March 18 fixed time skip, March 19 packing/departure, March 20 final playable day, and a March 21 source outlier. It also records route-dependent/fixed time jumps in December and January. This file is not loaded by the application. The 13-category matrix denominator remains open until per-date applicability is modeled; do not infer it from the existing 311-date application projection.
