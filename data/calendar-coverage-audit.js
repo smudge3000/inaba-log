@@ -750,6 +750,17 @@ const julyStudyActivitiesRemainderAudit = Object.fromEntries(julyStudyActivities
   sources:["tenSquareOptionalEvents","tenSquareJulyXbsx","neoseekerJuly","goldenCalendar"]
 }]));
 
+// Shared Adachi slot rules for the date-specific candidate checks below.
+const augustNovemberAdachiScheduleRules = {
+  daytimeLocation:"Junes entrance",
+  nighttimeRankUpLocation:"Moel Gas Station, South Shopping District",
+  rankTiming:{"1-2":"afternoon","3-5":"evening","6":"afternoon"},
+  genericHangouts:"Adachi has generic afternoon Junes hangouts only; he has no generic nighttime hangout.",
+  oneRankUpPerDay:true,
+  nightOnlyDates:["2011-08-23","2011-09-01","2011-10-06"],
+  deadline:"Reach rank 6 by the end of 2011-11-01.",
+  sources:["rpgSiteAdachi","megatenAdachi"]
+};
 // Date-specific Adachi candidate cross-checks are deliberately narrower than the
 // monthly candidate lists: they verify one named candidate's date/slot rules only.
 const augustNovemberWalkthroughCandidateCrossChecks = {
