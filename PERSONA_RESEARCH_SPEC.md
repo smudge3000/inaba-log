@@ -2,13 +2,19 @@
 
 **Status:** Approved research and implementation brief  
 **Game scope:** Persona 4 Golden only  
-**Progression guide start:** May 23, 2011  
-**First complete Persona indexing milestone:** Base levels 1–40 inclusive  
-**Database ambition:** All 205 Persona 4 Golden Personas  
+**Historical first published daily-guide date:** May 23, 2011; full-game research now includes earlier and later/epilogue dates  
+**Historical first complete Persona indexing milestone:** Base levels 1–40 inclusive  
+**Full detailed profile target:** All 205 Persona 4 Golden Personas  
 **Fusion scope:** Normal two-Persona fusion and fixed special fusion  
 **Spoiler policy:** Generic Persona combat/fusion reference fields visible; acquisition, route, provenance and major story details remain encounter-gated
 
 This document defines the agreed scope and data requirements. Section 11 records the current implementation and verification status; the all-205 Persona compendium remains a longer-term target.
+
+## Full-game research scope override — 2026-12-02
+
+The approved full-game research scope supersedes the earlier limits and deferrals in this specification. The 90 detailed base-level 1–40 profiles remain a completed historical milestone, not the final catalogue. Research now targets detailed, source-traceable coverage of all 205 Golden Personas, all relevant skills and skill cards, all fusion systems including Triangle Spread and other advanced systems, and their acquisition, inheritance, and progression conditions. The previous May 23 calendar start and the instruction not to research December–January are also superseded at the project level by FULL_GAME_RESEARCH_SPEC.md.
+
+The older Deferred lists, phased work plan, and non-goals below describe the earlier Persona indexing phase. They must not be interpreted as exclusions from the new full-game research target. Their implementation-status statements remain useful historical evidence: skill cards, worked inheritance chains, Triangle Spread, and advanced fusion are not currently indexed as complete. Researching them does not authorize a broad UI rewrite or any save/localStorage/schema migration. Preserve all existing 90 profiles, 205 ingredient records, 183 natural-skill definitions, 6,160 normal recipes in the current result scope, two fixed special recipes, source conflicts, and spoiler safeguards.
 
 **Current display-policy override (2026-11-30):** This supersedes older broad instructions below that required all Persona details to remain hidden until encounter confirmation. Generic Persona combat and fusion data is reference information and should be visible for every full profile. Keep acquisition, story/route prerequisites, Shuffle Time locations and provenance protected. Do not change the 90 full-profile / 115 summary-only data boundary, save schema or personal-progress safeguards.
 
