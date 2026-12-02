@@ -1077,7 +1077,7 @@ Do not repeat August–November fusion forecasts or September classroom/cooking.
 
 - Indexed all 122 August–November date-specific walkthrough-reference cells. They remain indexed_unverified because the existing daytime/nighttime candidate lists have not yet been exhaustively matched to an independent candidate list. Neoseeker is indexed-only where direct retrieval is blocked; TenSquare3 is XBSX-labelled shared Golden material; Golden Calendar is Japanese guidebook-derived. Preserve candidate-only semantics.
 - Classified all 122 August–November study-activity cells: 12 conditional special study/school entries, two cross-checked Social Link Study dates (October 12–13), and 108 source-scoped no-special-study dates. Ordinary solo study is not ruled out on no-entry dates.
-- Remaining unknowns: 1,786/3,978. Remaining walkthrough-reference gap: 70; study-activity gap: 66. Next priorities: evening hangouts and optional outings after continuing these date/category batches.
+- The previously reported 1,786/3,978 unknown total is now provisional pending reconciliation with the runtime audit summary. The 66-cell study gap is closed. The 70 walkthrough figure remains an independent candidate-reconciliation workstream, not a trustworthy runtime not-researched count. The current runtime summary reports 143 evening-hangout and 155 optional-outing not-researched cells after the latest candidate indexing.
 - No application integration, PR changes, merge or deployment.
 
 
