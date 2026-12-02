@@ -1,0 +1,283 @@
+// INABA LOG — research-only late-game calendar evidence index.
+// Target: North American Switch Persona 4 Golden; cross-platform guides are supplementary.
+// This file records source-scoped findings, not guaranteed save-specific appearances.
+// It is intentionally not loaded by the application or written to player save data.
+const lateCalendarResearchSourceLabels = {
+  tenSquareDecemberXbsx: "GameFAQs TenSquare3 December walkthrough (XBSX-labelled shared Golden reference)",
+  tenSquareJanuaryXbsx: "GameFAQs TenSquare3 January walkthrough (XBSX-labelled shared Golden reference)",
+  tenSquareFebruaryXbsx: "GameFAQs TenSquare3 February walkthrough (XBSX-labelled shared Golden reference)",
+  tenSquareMarchXbsx: "GameFAQs TenSquare3 March walkthrough (XBSX-labelled shared Golden reference)",
+  tenSquareFusionForecast: "GameFAQs TenSquare3 Daily Fusion Forecast (XBSX-labelled shared Golden reference)",
+  tenSquareBooks: "GameFAQs TenSquare3 Books catalogue (XBSX-labelled shared Golden reference)",
+  tenSquareTanaka: "GameFAQs TenSquare3 Tanaka's Amazing Commodities dated stock list (XBSX-labelled shared Golden reference)",
+  tenSquareOptionalEvents: "GameFAQs TenSquare3 Social Links Optional Events index (XBSX-labelled shared Golden reference)",
+  tenSquareSocialActivities: "GameFAQs TenSquare3 Social Activities Breakdown (XBSX-labelled shared Golden reference)",
+  ibunrokuCalendar: "ibunroku Persona 4 Golden 732-day calendar (community reference; cross-platform parity not independently captured)",
+  questCompendiumDecember: "Quest Compendium December: Magatsu Mandala chapter (partially source-checked)",
+  questCompendiumJanuary: "Quest Compendium January: Ski Trip chapter",
+  questCompendiumFebruary: "Quest Compendium February: Hollow Forest chapter (partially source-checked)",
+  questCompendiumMarch: "Quest Compendium March: True Ending chapter",
+  neoseekerJanuary: "Neoseeker Persona 4 Golden January walkthrough (indexed excerpts; direct retrieval blocked)"
+};
+const lateCalendarResearchDates = {};
+function lateCalendarResearchSet(date,key,cell) {
+  if(!lateCalendarResearchDates[date]) lateCalendarResearchDates[date]={categories:{}};
+  lateCalendarResearchDates[date].categories[key]=cell;
+}
+function lateCalendarResearchSourcesFor(date) {
+  if(date.startsWith("2011-12-")) return ["goldenCalendar","gamefaqsDecemberXbsx","neoseekerDecember","zoelWalkthrough","ibunrokuCalendar","tenSquareDecemberXbsx","questCompendiumDecember"];
+  if(date.startsWith("2012-01-")) return ["goldenCalendar","gamefaqsJanuaryXbsx","neoseekerJanuary","zoelWalkthrough","ibunrokuCalendar","tenSquareJanuaryXbsx","questCompendiumJanuary"];
+  if(date.startsWith("2012-02-")) return ["goldenCalendar","gamefaqsFebruaryXbsx","neoseekerFebruary","zoelWalkthrough","ibunrokuCalendar","tenSquareFebruaryXbsx","questCompendiumFebruary"];
+  return ["goldenCalendar","gamefaqsMarchXbsx","neoseekerMarch","zoelWalkthrough","ibunrokuCalendar","tenSquareMarchXbsx","questCompendiumMarch"];
+}
+function lateCalendarResearchCell(date,key) {
+  return lateCalendarResearchDates[date]?.categories?.[key] || null;
+}
+function lateCalendarResearchSetMany(dates,key,cell) {
+  dates.forEach(date=>lateCalendarResearchSet(date,key,cell));
+}
+const lateCalendarResearchDateLabels = [];
+for(let t=Date.parse("2011-12-01T00:00:00Z");t<=Date.parse("2011-12-26T00:00:00Z");t+=86400000) lateCalendarResearchDateLabels.push(new Date(t).toISOString().slice(0,10));
+lateCalendarResearchDateLabels.push("2011-12-31");
+for(let day=1;day<=31;day++) if(![5,7,8].includes(day)) lateCalendarResearchDateLabels.push("2012-01-"+String(day).padStart(2,"0"));
+for(let day=1;day<=15;day++) lateCalendarResearchDateLabels.push("2012-02-"+String(day).padStart(2,"0"));
+lateCalendarResearchDateLabels.push("2012-03-19","2012-03-20");
+
+// All 72 reachable late-game labels have date-specific walkthrough references.
+// The classification confirms source coverage, not direct Switch capture or guaranteed events.
+lateCalendarResearchDateLabels.forEach(date=>{
+  lateCalendarResearchSet(date,"walkthroughReferences",{
+    status:"source_cross_checked",
+    applicability:"available",
+    value:lateCalendarResearchSourcesFor(date),
+    detail:"This date is represented in the consulted Golden calendar and at least one date-scoped walkthrough/calendar reference. The sources are cross-platform Golden references; this is not direct North American Switch capture, and listed candidates remain conditional on route, rank, relationship, job and save state.",
+    sources:lateCalendarResearchSourcesFor(date)
+  });
+  lateCalendarResearchSet(date,"books",{
+    status:"verified_no_entry",
+    applicability:"not_applicable",
+    value:[],
+    detail:"The consulted complete 32-book acquisition index places the final dated book acquisition on November 1. No new book acquisition is listed for this late-game date. This does not restrict reading books already owned during an available evening.",
+    sources:["tenSquareBooks","twinfiniteBooks","goldenCalendar"]
+  });
+});
+
+// The two date-indexed forecast tables agree on these late-game forecasts.
+// A no-entry here means no forecast is listed for that date in the complete tables,
+// not that Velvet Room fusion itself is unavailable.
+const lateCalendarFusionForecasts = {
+  "2011-12-08":"Fuse Hell Biker: Evade Ice; bonus stats",
+  "2011-12-11":"Use a Judgement Persona as fusion material: Fire skill, Elec skill and increased Social Link bonus EXP",
+  "2011-12-12":"Increased Social Link bonus EXP",
+  "2011-12-13":"Skill change",
+  "2011-12-15":"Fuse Alice: Angelic Grace",
+  "2011-12-16":"Bonus stats",
+  "2011-12-17":"Increased Social Link bonus EXP",
+  "2011-12-19":"Fuse Yoshitsune: Arms Master",
+  "2011-12-21":"Fuse Ishtar: Insta-Heal and a Fire skill",
+  "2011-12-23":"Bonus stats and increased Social Link bonus EXP",
+  "2011-12-24":"Fuse Yoshitsune: Debilitate",
+  "2012-01-11":"Use an Aeon Persona as fusion material: Enduring Soul",
+  "2012-01-13":"Skill change",
+  "2012-01-14":"Use Fool and Judgement Personas as fusion materials: Salvation",
+  "2012-01-16":"Bonus stats",
+  "2012-01-17":"Skill change",
+  "2012-01-18":"Fuse Suparna: bonus stats and Evade Elec",
+  "2012-01-21":"Increased Social Link bonus EXP",
+  "2012-01-24":"Skill change and bonus stats",
+  "2012-01-27":"Use a Fortune Persona as fusion material: bonus stats and an Ice skill",
+  "2012-01-28":"Increased Social Link bonus EXP",
+  "2012-01-31":"Use a Death Persona as fusion material: Recovery skill",
+  "2012-02-01":"Bonus stats",
+  "2012-02-03":"Fuse a Moon Persona: Unshaken Will",
+  "2012-02-13":"Bonus stats",
+  "2012-03-20":"Bonus stats"
+};
+lateCalendarResearchDateLabels.forEach(date=>{
+  const forecast=lateCalendarFusionForecasts[date];
+  lateCalendarResearchSet(date,"fusionForecast",{
+    status:forecast?"source_cross_checked":"verified_no_entry",
+    applicability:forecast?"available":"not_applicable",
+    value:forecast||[],
+    detail:forecast
+      ?"Date-specific forecast is listed by both the Megami Tensei Wiki Golden calendar and TenSquare3's Daily Fusion Forecast index. Persona/material conditions are part of the forecast; do not treat the bonus as unconditional."
+      :"Neither consulted complete date-indexed forecast table lists a fusion forecast for this date. This is a source-scoped no-entry, not a claim that fusion or Velvet Room access is unavailable.",
+    sources:["goldenCalendar","tenSquareFusionForecast"]
+  });
+});
+
+// The Golden calendar's Points and Stats table and the day-by-day walkthrough
+// identify the following classroom, exam and boxed-lunch/cooking entries.
+const lateCalendarClassroomCooking = {
+  "2011-12-01":"Exam answers: No country; the Fibonacci sequence",
+  "2011-12-02":"Exam answers: Namib; Mochi",
+  "2011-12-09":"Class answer: Transparent",
+  "2011-12-10":"Class answer: The cross-section",
+  "2011-12-17":"Class answer: Compassion makes you look better",
+  "2011-12-21":"Class answer: VII",
+  "2012-01-10":"Class answer: An orange",
+  "2012-01-11":"Boxed-lunch preparation: Olive oil",
+  "2012-01-14":"Class answer: Bury the demons",
+  "2012-01-16":"Boxed-lunch preparation: Mayonnaise",
+  "2012-01-19":"Class answer: Cat",
+  "2012-01-23":"Boxed-lunch preparation: Keep on a low flame and do not boil",
+  "2012-01-25":"Class answer: Red",
+  "2012-01-26":"Boxed-lunch preparation: Dump in all the cold milk",
+  "2012-01-30":"Class answer: Petabyte",
+  "2012-02-01":"Class answer: White; boxed-lunch preparation: Wrap it tightly",
+  "2012-02-06":"Exam answers: Beta; attendance logs",
+  "2012-02-07":"Exam answers: Toso; sphenopalatine ganglioneuralgia",
+  "2012-02-08":"Exam answers: Rabbit; turnips",
+  "2012-02-09":"Exam answers: White; Sahara Desert sand",
+  "2012-02-10":"Final exam day; the consulted day-by-day guide records automatic answers rather than a player-selected answer"
+};
+lateCalendarResearchDateLabels.forEach(date=>{
+  const value=lateCalendarClassroomCooking[date];
+  lateCalendarResearchSet(date,"classroomCooking",{
+    status:value?"source_cross_checked":"verified_no_entry",
+    applicability:value?"available":"not_applicable",
+    value:value||[],
+    detail:value
+      ?"Date-specific classroom, exam or boxed-lunch entry cross-checked against the Golden calendar and TenSquare3's dated walkthrough; exam answer wording should follow the existing canonical school-answer reference."
+      :"No dated classroom answer, exam question or boxed-lunch preparation is listed for this date in the consulted calendar and day-by-day reference tables. This does not mean no ordinary school or evening activity occurs.",
+    sources:["goldenCalendar","tenSquareDecemberXbsx","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","rpgSiteAnswers","pushSquareAnswers"]
+  });
+});
+
+// Date-specific missable and route reminders. Story-sensitive wording remains in research only.
+const lateCalendarMissables = {
+  "2011-12-03":{status:"save_dependent",value:"Preserve a separate save before the major early-December route/ending decision sequence; the sequence is not ordinary free time."},
+  "2011-12-07":{status:"conditional_entry",value:"A one-time social-progression branch is available under its rank and dialogue conditions. Keep the exact identity and dialogue behind the existing spoiler safeguards."},
+  "2011-12-22":{status:"conditional_entry",value:"Conservative recommended cutoff for preserving the Christmas Eve event; distinct from the absolute dungeon deadline on December 24."},
+  "2011-12-23":{status:"source_conflict",value:"Last-day requirement for the Hollow Forest unlock is source-disputed: the guidebook-derived calendar cites December 23, while other guides phrase the Marie deadline as December 24 or before the dungeon clear. Preserve both claims."},
+  "2011-12-24":{status:"conditional_entry",value:"Absolute Magatsu Inaba rescue deadline. The Christmas Eve event has a stricter conservative cutoff; do not conflate the two."},
+  "2012-01-02":{status:"save_dependent",value:"If the relevant Aeon progression is complete, speak to Margaret in the Velvet Room and accept the search prompt to preserve the later optional dungeon route."},
+  "2012-01-10":{status:"conditional_entry",value:"Quests 60–64 become available in the consulted walkthrough; the Black Frost doll can be won from the crane game through February 5. Quest access and item collection are separate."},
+  "2012-01-23":{status:"conditional_entry",value:"Quest 69, the final numbered quest, becomes available. This is an unlock date, not proof the player has the prerequisites or completed it."},
+  "2012-02-05":{status:"conditional_entry",value:"Quest Compendium recommends Marie's Aeon Rank 10 by this point and the January 2 Margaret prompt for the optional Hollow Forest route; source wording differs on the exact Aeon deadline."},
+  "2012-02-13":{status:"conditional_entry",value:"The Hollow Forest is a one-day access window on this date if its route prerequisites were met. Preserve its separate dungeon and ending safeguards."},
+  "2012-02-14":{status:"conditional_entry",value:"Valentine's event and exam results; the next story transition advances the calendar. Keep the event's relationship/choice conditions save-dependent."},
+  "2012-03-20":{status:"save_dependent",value:"Final playable day: farewell visits and a consequential ending-route decision. Keep exact dialogue, route outcomes and dungeon details internal and spoiler-gated."}
+};
+Object.entries(lateCalendarMissables).forEach(([date,record])=>lateCalendarResearchSet(date,"missables",{
+  status:record.status,applicability:"conditional",value:record.value,
+  detail:record.value+" The record is a reminder candidate, not a claim that the user's save meets its conditions.",
+  sources:date.startsWith("2011-12-")?["goldenCalendar","tenSquareDecemberXbsx","neoseekerDecember","questCompendiumDecember"]:date.startsWith("2012-01-")?["tenSquareJanuaryXbsx","neoseekerJanuary","zoelWalkthrough","questCompendiumJanuary"]:date.startsWith("2012-02-")?["goldenCalendar","tenSquareFebruaryXbsx","neoseekerFebruary","questCompendiumFebruary"]:["tenSquareMarchXbsx","neoseekerMarch","questCompendiumMarch"]
+}));
+
+// Invitation event dates are not the same as phone-call trigger dates.
+const lateCalendarDayOffInvites = {
+  "2011-12-23":{status:"conditional_entry",value:"Christmas Eve invitations are presented to eligible current romantic relationships; the event itself is on December 24. The default group scene is a separate fallback."},
+  "2012-01-01":{status:"save_dependent",value:"New Year's date invitations are relationship-dependent; the consulted guide notes that Marie does not receive the same date scene."},
+  "2012-02-14":{status:"save_dependent",value:"Valentine's date invitations and event scenes depend on relationship state and the player's selection."}
+};
+Object.entries(lateCalendarDayOffInvites).forEach(([date,record])=>lateCalendarResearchSet(date,"dayOffInvites",{
+  status:record.status,applicability:"conditional",value:record.value,
+  detail:record.value+" Candidate availability is not guaranteed on every save.",
+  sources:["tenSquareDecemberXbsx","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","neoseekerDecember","neoseekerJanuary","neoseekerFebruary"]
+}));
+const lateCalendarInvitationTriggers = {
+  "2011-12-23":{status:"conditional_entry",value:"Christmas Eve invite prompt occurs on December 23 for eligible relationships; keep the invitation trigger separate from the December 24 outing."},
+  "2012-01-01":{status:"conditional_entry",value:"New Year's date invitations are issued on January 1 during the special New Year sequence."},
+  "2012-02-13":{status:"source_conflict",value:"Neoseeker describes a Valentine's invitation text on February 13, while TenSquare3 describes receiving the date invitations early on February 14. Preserve the one-day trigger discrepancy."},
+  "2012-02-14":{status:"conditional_entry",value:"TenSquare3's day-by-day walkthrough places the Valentine's date invitations in the early morning on February 14."}
+};
+Object.entries(lateCalendarInvitationTriggers).forEach(([date,record])=>lateCalendarResearchSet(date,"invitationTriggers",{
+  status:record.status,applicability:"conditional",value:record.value,
+  detail:record.value+" This is an invitation condition/trigger, not a confirmed phone call.",
+  sources:["tenSquareDecemberXbsx","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","neoseekerDecember","neoseekerFebruary"]
+}));
+
+// Specific optional outings, rides, movies and special events indexed by date.
+// Candidate outings remain conditional on route, unlocks, rank and relationship state.
+const lateCalendarOptionalOutings = {
+  "2011-12-24":"Christmas Eve event; conditional on the prior invitation and dungeon-clear timing.",
+  "2011-12-25":"Christmas Day story/family event; not a normal free-time outing.",
+  "2012-01-01":"New Year shrine/date event; relationship-dependent.",
+  "2012-01-02":"New Year greeting visits and special Velvet Room interaction; restricted story movement.",
+  "2012-01-14":"Scooter ride candidate with Yukiko in the Social Activities index.",
+  "2012-01-21":"Scooter ride candidate with Yukiko in the Social Activities index.",
+  "2012-01-30":"Movie outing candidate with Naoto (Obatar) in the Social Activities index.",
+  "2012-01-31":"Scooter ride candidate with Rise in the Social Activities index.",
+  "2012-02-04":"Movie outing candidate with Teddie (Orso Rosso) in the Social Activities index.",
+  "2012-02-11":"Ski-trip story outing; route and prior decisions affect the later event sequence.",
+  "2012-02-12":"Ski-trip story outing and special relationship scenes; not ordinary town free time.",
+  "2012-02-14":"Valentine's event outing; relationship and selection dependent.",
+  "2012-03-20":"Final-day farewell route around Inaba; locations depend on which Social Links were maxed."
+};
+Object.entries(lateCalendarOptionalOutings).forEach(([date,value])=>lateCalendarResearchSet(date,"optionalOutings",{
+  status:"conditional_entry",applicability:"conditional",value,
+  detail:value+" This is a source-listed candidate/event, not a guarantee that it is available on the user's save.",
+  sources:["tenSquareSocialActivities","tenSquareDecemberXbsx","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","tenSquareMarchXbsx","neoseekerJanuary","neoseekerFebruary","neoseekerMarch","questCompendiumMarch"]
+}));
+
+// Optional per-link evening hangout candidates from the source's date-indexed tables.
+// These are distinct from regular Social Link rank-up schedules.
+const lateCalendarEveningHangoutDates = [
+  "2011-12-09","2011-12-11","2011-12-13","2011-12-16","2011-12-18","2011-12-20","2011-12-23",
+  "2012-01-10","2012-01-13","2012-01-15","2012-01-17","2012-01-24","2012-01-27","2012-01-29","2012-01-31",
+  "2012-02-01","2012-02-02","2012-02-03","2012-02-04","2012-02-05"
+];
+lateCalendarEveningHangoutDates.forEach(date=>lateCalendarResearchSet(date,"eveningHangouts",{
+  status:"conditional_entry",applicability:"available",
+  value:"One or more optional per-link evening hangout events are indexed for this date. Character, rank, romance, prior-event and save conditions differ by entry; consult the per-link optional-event record rather than treating this as a guaranteed group appearance.",
+  detail:"TenSquare3's per-Social-Link Optional Events tables list dated evening hangout candidates on this date. These are not the same as regular rank-up availability and are XBSX-labelled shared Golden evidence.",
+  sources:["tenSquareOptionalEvents","tenSquareSocialActivities","goldenCalendar"]
+}));
+
+// Explicit study-event candidates, separate from ordinary room/library studying.
+["2012-02-03","2012-02-04"].forEach(date=>lateCalendarResearchSet(date,"studyActivities",{
+  status:"conditional_entry",applicability:"available",
+  value:"A character-specific Study event is listed in the per-link optional-event index; it is not a generic guarantee that the protagonist can study with any character.",
+  detail:"The source index lists a Study-type optional Social Link event for this date. Character and route prerequisites remain attached to the source entry.",
+  sources:["tenSquareOptionalEvents","goldenCalendar"]
+}));
+
+// Examples of dated job shifts explicitly used in the walkthrough.
+// This is a positive candidate index, not an exhaustive shift calendar.
+const lateCalendarJobShiftExamples = {
+  "2011-12-03":"Hospital Janitor shift example (evening);",
+  "2011-12-10":"Tutor shift example (evening);",
+  "2011-12-13":"Tutor shift example (evening);",
+  "2011-12-14":"Hospital Janitor shift example (evening);",
+  "2011-12-15":"Tutor shift example (evening);",
+  "2012-01-11":"Hospital Janitor shift example (evening);",
+  "2012-01-12":"Hospital Janitor shift example (evening);",
+  "2012-01-13":"Daycare Assistant afternoon and Hospital Janitor evening shift examples;",
+  "2012-01-18":"Hospital Janitor shift example (evening);",
+  "2012-01-19":"Hospital Janitor shift example (evening);",
+  "2012-01-21":"Daycare Assistant afternoon shift example;",
+  "2012-02-03":"Daycare Assistant afternoon shift example;"
+};
+Object.entries(lateCalendarJobShiftExamples).forEach(([date,value])=>lateCalendarResearchSet(date,"jobShifts",{
+  status:"conditional_entry",applicability:"conditional",
+  value:value+" Job acceptance, weekday, weather, current slot, stat requirements and story state must be checked; the walkthrough is one route example, not an exhaustive availability list.",
+  detail:"A dated shift appears in the TenSquare3 walkthrough. The source does not establish universal availability or that the user's save has accepted the job.",
+  sources:["tenSquareDecemberXbsx","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","gamefaqsActivities","goldenCalendar"]
+}));
+
+// Tanaka's dated winter offers. January 8 is listed in the resource table but is a
+// fixed skipped calendar label; the main January walkthrough instead says the
+// programme resumes on the reached January 10. Preserve this as a source conflict.
+const lateCalendarTanakaOffers = {
+  "2012-01-10":{status:"source_conflict",value:"Accessible-day walkthrough lists Auto-Mataru + Wasabi Jelly and Tetracorn + Makaracorn offers from the programme resuming today. The separate resource table dates the same set to January 8, a fixed skipped label in the route-inclusive calendar; retain both source dates."},
+  "2012-01-15":{status:"source_cross_checked",value:"Book of the Void + Giant Candy; or Bead Chain + Cyclone Magatama."},
+  "2012-01-22":{status:"source_cross_checked",value:"Soul Food + Diet Food; or Ryugu Stone + Amrita Soda."},
+  "2012-01-29":{status:"source_cross_checked",value:"Wizard's Mark + Longevity Pill; or Masuda Stone + Kaiou Stone."},
+  "2012-02-05":{status:"source_cross_checked",value:"Sonidori Wear + Slimming Food; or Homunculus + Chest Key."}
+};
+Object.entries(lateCalendarTanakaOffers).forEach(([date,record])=>lateCalendarResearchSet(date,"shopStock",{
+  status:record.status,applicability:"available",value:record.value,
+  detail:record.value+" Only one set can be purchased per broadcast; the January 8/10 date discrepancy is preserved rather than silently normalized.",
+  sources:["tenSquareTanaka","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","goldenCalendar"]
+}));
+
+const lateCalendarResearchMeta = {
+  dateCount:72,
+  categories:13,
+  targetCells:936,
+  scope:"December 1–26 and 31, January 1–4/6/9–31, February 1–15, March 19–20",
+  status:"source_scoped_research_batch",
+  platformNote:"No direct North American Switch date-by-date capture was available. TenSquare3 references are XBSX-labelled shared Golden guides; Zoel is a Vita guide; Megami Tensei Wiki is based on a Japanese guidebook and warns of date discrepancies; Neoseeker pages are indexed excerpts where direct retrieval was blocked.",
+  lastChecked:"2026-12-02"
+};
