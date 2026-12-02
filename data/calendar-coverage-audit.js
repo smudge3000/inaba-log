@@ -896,7 +896,7 @@ const augustNovemberScooterProgressionRules = {
   areaUnlocks:{shortRidesRequired:3,shortRideUnlock:"Okina City",longRideCourageRequirement:3,longRidesRequired:3,longRideUnlock:"Shichiri Beach"},
   partyMemberRides:{tripsForFullSkillSet:5,skillPerTrip:"A new skill or recall of a forgotten skill",timeSlot:"daytime",socialLinkRankUp:false,postSkillSetRide:"Can re-learn a skill previously deleted"},
   scheduleIndexLimit:"TenSquare3's five August–November bike-ride entries are one-route schedule examples, not a complete availability matrix or proof of accepted rides.",
-  sources:["questCompendiumBikeRides","megatenWikiScooters","neoseekerJune","neoseekerScooter"]
+  sources:["questCompendiumBikeRides","megatenWikiScooters","neoseekerJune","neoseekerJune"]
 };
 
 const augustFusionForecastAudit = {
