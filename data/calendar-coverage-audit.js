@@ -961,9 +961,9 @@ const augustNovemberInvitationTriggerAudit = (() => {
   }));
 })();
 const augustNovemberDayOffOutingChoiceAudit = {
-  "2011-11-22":{status:"conditional_entry",applicability:"conditional",value:[{type:"Nanako_visit_follow_up",sourceVariants:[{source:"TenSquare3 Optional Events",playerAction:"Invite Yosuke"},{source:"Neoseeker November",playerAction:"Yosuke calls about hanging out tomorrow; Daisuke also comes along"}],acceptedStateRequired:true,acceptedStateConfirmed:false}],detail:"The sources describe a follow-up daytime invitation/visit chain. Neoseeker says Yosuke calls about hanging out tomorrow and Daisuke joins; TenSquare3's Optional Events table lists 'Invite Yosuke'. Keep the trigger and follow-up date separate; only record an outing after the player accepts.",sources:["tenSquareOptionalEvents","neoseekerNovember"]},
-  "2011-11-23":{status:"source_conflict",applicability:"conditional",value:[{type:"Nanako_visit_follow_up",sourceVariants:[{source:"TenSquare3 Optional Events",playerAction:"Invite Chie"},{source:"Neoseeker November",playerAction:"Speak to Naoto in Samegawa Flood Plain and visit Nanako"}],acceptedStateRequired:true,acceptedStateConfirmed:false}],detail:"The source tables disagree on the November 23 participant/action: TenSquare3 lists 'Invite Chie', while Neoseeker describes speaking to Naoto and visiting Nanako. Preserve the conflict; do not infer that Chie and Naoto are interchangeable or that the outing was accepted.",sources:["tenSquareOptionalEvents","neoseekerNovember"]},
-  "2011-11-24":{status:"conditional_entry",applicability:"conditional",value:[{type:"Nanako_visit_follow_up",sourceVariants:[{source:"TenSquare3 Optional Events",playerAction:"Invite Rise"},{source:"Neoseeker November",playerAction:"Speak to Rise and agree to visit Nanako"}],acceptedStateRequired:true,acceptedStateConfirmed:false}],detail:"TenSquare3 and Neoseeker both list a Rise-linked daytime visit choice. The event still depends on choosing/accepting the invitation; the source does not establish accepted state on the player's save.",sources:["tenSquareOptionalEvents","neoseekerNovember"]}
+  "2011-11-22":{status:"conditional_entry",applicability:"conditional",value:[{type:"Nanako_visit_choice",sourceVariants:[{source:"TenSquare3 Optional Events",playerAction:"Invite Yosuke"},{source:"Neoseeker November",playerAction:"Talk to Yosuke to visit Nanako"}],acceptedStateRequired:true,acceptedStateConfirmed:false},{type:"next_day_phone_invitation",character:"Yosuke",followUpDate:"2011-11-23",additionalParticipant:"Daisuke",acceptedStateRequired:true,acceptedStateConfirmed:false}],detail:"Neoseeker says the player can talk to Yosuke to visit Nanako today; if the player goes to the room, Yosuke calls about hanging out tomorrow and Daisuke joins. TenSquare3's Optional Events table lists 'Invite Yosuke'. Keep today's Nanako visit separate from the next-day accepted outing.",sources:["tenSquareOptionalEvents","neoseekerNovember"]},
+  "2011-11-23":{status:"conditional_entry",applicability:"conditional",value:[{type:"accepted_invitation_follow_up_outing",character:"Yosuke",additionalParticipant:"Daisuke",trigger:"Accept Yosuke's November 22 phone invitation",acceptedStateRequired:true,acceptedStateConfirmed:false,relationshipVariant:"If dating both Rise and Ayane/Yumi, an additional movie-related scene is listed"},{type:"Nanako_visit_choice",sourceVariants:[{source:"TenSquare3 Optional Events",playerAction:"Invite Chie"},{source:"Neoseeker November",playerAction:"Talk to Chie or Naoto to visit Nanako"}],acceptedStateRequired:true,acceptedStateConfirmed:false}],detail:"Neoseeker confirms the Yosuke/Daisuke follow-up outing if the November 22 invitation was accepted, with a further relationship-dependent scene if both Rise and Ayane/Yumi are romantic partners. A separate Nanako visit can be initiated through Chie or Naoto; TenSquare3's route table records Chie. These are separate optional choices, not guaranteed events.",sources:["tenSquareOptionalEvents","neoseekerNovember"]},
+  "2011-11-24":{status:"conditional_entry",applicability:"conditional",value:[{type:"Nanako_visit_choice",sourceVariants:[{source:"TenSquare3 Optional Events",playerAction:"Invite Rise"},{source:"Neoseeker November",playerAction:"Talk to Kanji or Rise to visit Nanako"}],acceptedStateRequired:true,acceptedStateConfirmed:false}],detail:"TenSquare3 lists Rise as the optional invite choice; Neoseeker says either Kanji or Rise can initiate the Nanako visit. The invitation must be chosen; do not infer acceptance or show both routes as simultaneous.",sources:["tenSquareOptionalEvents","neoseekerNovember"]}
 };
 const augustNovemberScooterProgressionRules = {
   licenseTiming:{status:"source_conflict",candidates:["2011-06-08","2011-06-09"],detail:"Quest Compendium lists the scooter license as obtained automatically June 8; Neoseeker's June 9 walkthrough describes the license outing with Yosuke, and the Megami Tensei Wiki describes scooter unlocking on June 9. Keep the event/availability timing distinction unresolved."},
@@ -973,6 +973,71 @@ const augustNovemberScooterProgressionRules = {
   sources:["questCompendiumBikeRides","megatenWikiScooters","neoseekerJune","neoseekerJune"]
 };
 
+// Neoseeker's date-specific scooter ride availability is broader than
+// TenSquare3's five-date one-route Bike Rides schedule. Preserve both lists.
+const augustNovemberNeoseekerScooterRideCandidates = {
+  "2011-08-26":["Yosuke"],
+  "2011-09-04":["Rise"],"2011-09-05":["Kanji"],"2011-09-07":["Chie"],
+  "2011-09-11":["Chie"],"2011-09-12":["Rise"],"2011-09-13":["Kanji"],
+  "2011-09-18":["Yukiko"],"2011-09-19":["Rise"],"2011-09-20":["Yosuke"],
+  "2011-09-21":["Chie"],"2011-09-22":["Rise"],"2011-09-23":["Kanji"],
+  "2011-09-24":["Yukiko"],"2011-09-25":["Teddie"],"2011-09-27":["Yosuke"],
+  "2011-09-28":["Chie"],"2011-09-29":["Rise"],"2011-09-30":["Yukiko"],
+  "2011-10-02":["Teddie"],"2011-10-03":["Kanji"],"2011-10-13":["Teddie"],
+  "2011-10-16":["Yukiko"],"2011-10-20":["Rise"],"2011-10-21":["Kanji"],
+  "2011-10-23":["Chie"],"2011-10-24":["Kanji"],"2011-10-26":["Yosuke"],
+  "2011-10-31":["Naoto"],
+  "2011-11-01":["Yosuke"],"2011-11-02":["Yukiko"],"2011-11-07":["Teddie"],
+  "2011-11-08":["Kanji"],"2011-11-09":["Chie"],"2011-11-10":["Teddie"],
+  "2011-11-12":["Yukiko"],"2011-11-13":["Naoto"],"2011-11-14":["Rise"],
+  "2011-11-15":["Yosuke"],"2011-11-16":["Chie"],"2011-11-17":["Teddie"],
+  "2011-11-22":["Kanji"],"2011-11-23":["Rise"],"2011-11-24":["Teddie"],
+  "2011-11-25":["Yosuke"],"2011-11-27":["Yukiko"]
+};
+const augustNovemberScooterRideCandidateAudit = Object.fromEntries(
+  Object.entries(augustNovemberNeoseekerScooterRideCandidates).map(([date,characters])=>{
+    const tenSquare=(augustNovemberOptionalOutingAudit[date]?.value||[]).filter(x=>x.type==="scooter_ride");
+    const matches=characters.filter(name=>tenSquare.some(x=>x.character===name));
+    const month=Number(date.slice(5,7));
+    const source=({8:"neoseekerAugust",9:"neoseekerSeptember",10:"neoseekerOctober",11:"neoseekerNovember"})[month];
+    return [date,{
+      status:"indexed_unverified",applicability:"conditional",
+      value:characters.map(character=>({type:"scooter_ride",character,timeSlot:"daytime",candidateOnly:true,acceptanceConfirmed:false})),
+      neoseekerCandidates:characters,tenSquareScheduleCandidates:tenSquare,
+      crossSourceMatches:matches,
+      detail:"Neoseeker lists this party member as available for a scooter ride. This is a daytime candidate, not proof the player took the ride. The outing consumes the daytime slot and requires scooter progression; compare the separate TenSquare3 one-route schedule without treating its omissions as negative evidence.",
+      sources:[source,"tenSquareSocialActivities","questCompendiumBikeRides"]
+    }];
+  })
+);
+const augustNovemberMovieInvitationTriggerAudit = {
+  "2011-08-01":{status:"indexed_unverified",applicability:"conditional",value:[{type:"movie_invitation_trigger",character:"Chie",contactMethod:"room_prompt",trigger:"If the player goes to their room, Chie asks them to watch a movie today",acceptanceRequired:true}],detail:"Neoseeker lists a Chie movie invitation prompt on this date. Keep the trigger separate from the TenSquare3 movie-date index; the invitation must be accepted.",sources:["neoseekerAugust","tenSquareSocialActivities"]},
+  "2011-09-01":{status:"indexed_unverified",applicability:"conditional",value:[{type:"movie_invitation_trigger",character:"Yukiko",contactMethod:"text",trigger:"Yukiko texts asking the player to watch a movie",acceptanceRequired:true,possibleOutingDate:"2011-09-02"}],detail:"Neoseeker records a Yukiko text invitation on September 1; TenSquare3's separate movie index lists a Yukiko outing on September 2. Preserve trigger date and candidate outing date separately.",sources:["neoseekerSeptember","tenSquareSocialActivities"]},
+  "2011-10-01":{status:"indexed_unverified",applicability:"conditional",value:[{type:"movie_invitation_trigger",character:"Kanji",contactMethod:"text",trigger:"Kanji texts about watching a movie today",acceptanceRequired:true}],detail:"Neoseeker records a Kanji movie text on October 1; TenSquare3 separately indexes a Kanji movie outing on October 12. These are source-specific route/date entries, not a confirmed single invitation chain.",sources:["neoseekerOctober","tenSquareSocialActivities"]},
+  "2011-11-02":{status:"indexed_unverified",applicability:"conditional",value:[{type:"movie_invitation_trigger",character:"Rise",contactMethod:"text",trigger:"If the player goes to their room, Rise texts about watching a movie",acceptanceRequired:true,possibleOutingDates:["2011-11-03","2011-11-04"]}],detail:"Neoseeker records a Rise movie text on November 2 and a route action to invite Rise to Okina City on November 3; TenSquare3's separate movie index lists Rise on November 4. Preserve both candidate dates and the invitation/acceptance dependency.",sources:["neoseekerNovember","tenSquareSocialActivities"]}
+};
+const augustNovemberMovieOutingRouteCandidates = {
+  "2011-08-01":[{character:"Chie",source:"Neoseeker August",type:"movie",triggerDate:"2011-08-01",acceptedStateConfirmed:false}],
+  "2011-08-11":[{character:"Chie",source:"TenSquare3 Social Activities",type:"movie",acceptedStateConfirmed:false}],
+  "2011-09-02":[{character:"Yukiko",source:"TenSquare3 Social Activities",type:"movie",triggerDate:"2011-09-01",acceptedStateConfirmed:false}],
+  "2011-10-01":[{character:"Kanji",source:"Neoseeker October",type:"movie",acceptedStateConfirmed:false}],
+  "2011-10-12":[{character:"Kanji",source:"TenSquare3 Social Activities",type:"movie",acceptedStateConfirmed:false}],
+  "2011-11-03":[{character:"Rise",source:"Neoseeker November",type:"movie",triggerDate:"2011-11-02",acceptedStateConfirmed:false}],
+  "2011-11-04":[{character:"Rise",source:"TenSquare3 Social Activities",type:"movie",triggerDate:"2011-11-02",acceptedStateConfirmed:false}]
+};
+const augustNovemberOptionalOutingEvidenceAudit = (() => {
+  const dates=[...new Set([...Object.keys(augustNovemberOptionalOutingAudit),...Object.keys(augustNovemberDayOffOutingChoiceAudit),...Object.keys(augustNovemberScooterRideCandidateAudit),...Object.keys(augustNovemberMovieOutingRouteCandidates)])];
+  return Object.fromEntries(dates.map(date=>{
+    const schedule=augustNovemberOptionalOutingAudit[date];
+    const dayOff=augustNovemberDayOffOutingChoiceAudit[date];
+    const scooter=augustNovemberScooterRideCandidateAudit[date];
+    const movie=augustNovemberMovieOutingRouteCandidates[date]||[];
+    const value=[...(schedule?.value||[]),...(scooter?.value||[]),...(dayOff?.value||[]),...movie];
+    const sources=[...new Set([...(schedule?.sources||[]),...(scooter?.sources||[]),...(dayOff?.sources||[]),...(movie.length?["neoseekerAugust","neoseekerSeptember","neoseekerOctober","neoseekerNovember","tenSquareSocialActivities"]:[])])];
+    const status=dayOff?.status==="source_conflict"?"source_conflict":"indexed_unverified";
+    return [date,{status,applicability:"conditional",value,detail:[schedule?.detail,scooter?.detail,dayOff?.detail,movie.length?"Neoseeker and TenSquare3 movie outing route examples are retained separately; none proves that the player accepted the invitation.":null].filter(Boolean).join(" "),sources}];
+  }));
+})();
 const augustFusionForecastAudit = {
   "2011-08-01": { status: "source_cross_checked", detail: "No material condition; the forecast grants increased Social Link bonus EXP.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
   "2011-08-02": { status: "source_conflict", detail: "Condition: use Samael as a fusion material. The Golden Calendar and TenSquare3 list skill change; SAMURAI GAMERS additionally lists a stat increase. Preserve the effect disagreement rather than combining both effects as settled.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
@@ -1419,10 +1484,10 @@ function calendarCoverageForDate(date) {
     const earlyStudyCell = key === "studyActivities" ? earlyStudyActivitiesAudit[date] : null;
     const julyStudyCell = key === "studyActivities" ? julyStudyActivitiesRemainderAudit[date] : null;
     const monthlyHangoutCell = key === "eveningHangouts" ? augustNovemberEveningHangoutEvidenceAudit[date] : null;
-    const monthlyOutingCell = key === "optionalOutings" ? (augustNovemberOptionalOutingAudit[date] || augustNovemberDayOffOutingChoiceAudit[date]) : null;
+    const monthlyOutingCell = key === "optionalOutings" ? augustNovemberOptionalOutingEvidenceAudit[date] : null;
     const monthlyDayOffInviteCell = key === "dayOffInvites" ? augustNovemberDayOffInviteIndex[date] : null;
     const monthlyPhoneCallCell = key === "phoneInvitations" ? augustNovemberPhoneInvitationEvidenceAudit[date] : null;
-    const monthlyAcceptedInviteTriggerCell = key === "invitationTriggers" ? augustNovemberInvitationTriggerAudit[date] : null;
+    const monthlyAcceptedInviteTriggerCell = key === "invitationTriggers" ? (augustNovemberInvitationTriggerAudit[date] || augustNovemberMovieInvitationTriggerAudit[date]) : null;
     const evidenceCell = earlyStudyCell || julyStudyCell || earlyCell || lateCell || monthlyWalkthroughCell || monthlyStudyCell || monthlyHangoutCell || monthlyOutingCell || monthlyDayOffInviteCell || monthlyPhoneCallCell || monthlyAcceptedInviteTriggerCell;
     const lateCanonicalClassroom = key === "classroomCooking" && lateCell && date >= "2011-12-01";
     const lateCanonicalBooks = key === "books" && lateCell && date >= "2011-12-01";
