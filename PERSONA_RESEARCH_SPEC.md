@@ -463,3 +463,13 @@ The 936 late cells contain 676 verified no-entry, 135 source-cross-checked, 81 c
 ### Calendar study-event research boundary — 2026-12-02
 
 Date-specific Social Link Study markers and special school/homework events are indexed in data/calendar-coverage-audit.js. Keep these distinct from ordinary solo studying, which may remain available whenever the schedule provides a free slot. No-special-study source classifications are deliberately narrow and do not assert that the player cannot study. Date-specific Social Link availability remains candidate-only and does not duplicate rank dialogue, progression prerequisites or route logic in this document.
+
+
+## Calendar evidence category boundaries — 2026-12-02
+
+- `studyActivities`: special Social Link/group Study events and conditional school/homework study sequences. Do not include routine solo desk study as a special event, and do not infer it is unavailable from a no-special-study finding.
+- `eveningHangouts`: optional non-rank-up Social Link hangout sequences, separate from ordinary evening Social Link rank-up candidates. Record the evening slot and previous-event/rank/romance gates.
+- `dayOffInvites`: invitation-index entries only. Do not infer a phone trigger, acceptance or completed outing from the date index.
+- `optionalOutings`: accepted or date-indexed movie/scooter/day-off activities, with invitation trigger and accepted state stored separately when evidence exists.
+- `walkthroughReferences`: a date-specific walkthrough reference must be evidenced as such; a generic datebook source list alone must not automatically count as a walkthrough reference.
+- Keep candidate, conditional, source-conflict and verified-absence states distinct. Preserve platform labels and selected-route limitations.
