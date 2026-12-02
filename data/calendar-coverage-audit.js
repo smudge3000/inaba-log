@@ -975,23 +975,26 @@ function calendarCoverageForDate(date) {
   return {date,month,weekday:record?.weekday || "",categories:rows,sourceNote:dateNote.note || record?.availabilityNotes || calendarCoverageDateApplicabilityNote(date),monthSources:earlyCalendarResearchDates[date] ? sources.map(calendarCoverageSourceDisplay) : month === "06" ? sources.map(calendarCoverageSourceDisplay) : sources};
 }
 function calendarCoverageDateApplicability(date,key) {
-  const socialTimeCategories=["studyActivities","eveningHangouts","phoneInvitations","invitationTriggers","optionalOutings","jobShifts","books","shopStock"];
-  const daytimeCategories=["dayOffInvites","optionalOutings"];
+  const socialTimeCategories=["studyActivities","eveningHangouts","phoneInvitations","dayOffInvites","invitationTriggers","optionalOutings","jobShifts","books","shopStock"];
   if(key==="walkthroughReferences") return "available";
-  if(date>="2011-12-09"&&date<="2011-12-23") return "conditional";
+  const universe=typeof calendarDateUniverse!=="undefined"?calendarDateUniverse:null;
+  const routeRange=universe?.applicabilityModel?.routeDependentRanges?.find(x=>date>=x.startDate&&date<=x.endDate);
+  if(routeRange) return "conditional";
+  const storyWindow=universe?.applicabilityModel?.storyOccupiedAndRestrictedWindows?.find(x=>date>=x.startDate&&date<=x.endDate);
+  const state=storyWindow?.state||"";
+  if(["story_occupied","story_return_date","special_event_restricted","restricted_movement","story_transition","story_only_packing"].includes(state)&&socialTimeCategories.includes(key)) return "restricted";
+  if(state==="deadline_day_restricted"&&socialTimeCategories.includes(key)) return "conditional";
   const late=typeof laterDay==="function"?laterDay(date):null;
   if(late) {
     const daySlot=late[2],nightSlot=late[3];
     const dayOpen=daySlot==="F",nightOpen=nightSlot==="F";
     const dayConditional=["C","W","D"].includes(daySlot),nightConditional=["C","W","D"].includes(nightSlot);
     const dayRestricted=["R","I"].includes(daySlot),nightRestricted=["R","I"].includes(nightSlot);
-    if(daytimeCategories.includes(key)) return dayOpen?"available":dayConditional?"conditional":dayRestricted?"restricted":"unknown";
+    if(["dayOffInvites","optionalOutings"].includes(key)) return dayOpen?"available":dayConditional?"conditional":dayRestricted?"restricted":"unknown";
     if(key==="studyActivities"||key==="eveningHangouts") return nightOpen?"available":nightConditional?"conditional":nightRestricted?"restricted":"unknown";
     if(key==="phoneInvitations"||key==="invitationTriggers") return dayOpen||nightOpen?"available":dayConditional||nightConditional?"conditional":dayRestricted&&nightRestricted?"restricted":"unknown";
     if(key==="jobShifts"||key==="books"||key==="shopStock") return dayOpen||nightOpen?"available":dayConditional||nightConditional?"conditional":dayRestricted&&nightRestricted?"restricted":"unknown";
   }
-  const storyRestricted=["2012-01-03","2012-01-04","2012-01-06","2012-01-09","2012-02-15","2012-03-19"];
-  if(storyRestricted.includes(date)&&socialTimeCategories.includes(key)) return "restricted";
   if(date==="2011-12-22"||date==="2011-12-23"||date==="2011-12-24") {
     if(["missables","dayOffInvites","invitationTriggers","optionalOutings","phoneInvitations"].includes(key)) return "conditional";
   }
@@ -999,24 +1002,37 @@ function calendarCoverageDateApplicability(date,key) {
 }
 function calendarCoverageDateApplicabilityNote(date) {
   const notes=[];
-  const late=typeof laterDay==="function"?laterDay(date):null;
-  if(date>="2011-12-09"&&date<="2011-12-23") notes.push("Route-conditional date label: an early dungeon clear can skip this date range; the date is reachable on the alternate route.");
+  const universe=typeof calendarDateUniverse!=="undefined"?calendarDateUniverse:null;
+  const routeRange=universe?.applicabilityModel?.routeDependentRanges?.find(x=>date>=x.startDate&&date<=x.endDate);
+  const storyWindow=universe?.applicabilityModel?.storyOccupiedAndRestrictedWindows?.find(x=>date>=x.startDate&&date<=x.endDate);
+  if(routeRange) notes.push("Route-conditional date label: "+routeRange.condition+"; "+routeRange.effect+".");
+  if(storyWindow) notes.push("Calendar applicability window: "+storyWindow.state+".");
+  const transitions=universe?.timeJumpTransitions?.filter(x=>x.fromDate===date)||[];
+  transitions.forEach(x=>notes.push("Time-jump reference: "+(x.note||x.trigger+"; destination "+x.destinationDate+".") ));
   if(date==="2011-12-22") notes.push("Commonly cited conservative Christmas-event cutoff; keep separate from the absolute dungeon deadline.");
-  if(date==="2011-12-23") notes.push("Early-clear destination is source-disputed (December 23 versus December 24); preserve the route-dependent date transition.");
+  if(date==="2011-12-23") notes.push("Early-clear destination is source-disputed (December 23 versus December 24); preserve both candidates.");
   if(date==="2011-12-24") notes.push("Absolute dungeon deadline; do not substitute the conservative December 22 event cutoff.");
-  if(date==="2011-12-26") notes.push("Story event may advance the calendar to December 31; December 27–30 are fixed skipped labels.");
-  if(date==="2012-01-03") notes.push("Story event can advance the calendar to January 9.");
-  if(date==="2012-01-04"||date==="2012-01-06") notes.push("Reached story-occupied date; not a fixed skipped date.");
   if(date==="2012-01-09") notes.push("Reached return/story date; ordinary January schedules resume January 10.");
   if(date==="2012-02-14") notes.push("Valentine's event date; keep separate from the February 15 story transition.");
-  if(date==="2012-02-15") notes.push("Reached story-transition date; February 16–March 18 are the fixed skipped interval.");
-  if(date==="2012-03-19") notes.push("Story-only packing/departure date; not an ordinary free-time date.");
   if(date==="2012-03-20") notes.push("Final playable date; retain final-day decision and save safeguards in the internal research.");
+  const late=typeof laterDay==="function"?laterDay(date):null;
   if(late&&late[4]) notes.push("Existing late-calendar event index: "+late[4]+".");
   return notes.join(" ");
 }
 function calendarCoverageAllDates() {
   const dates=[];
+  const universe=typeof calendarDateUniverse!=="undefined"?calendarDateUniverse:null;
+  if(universe?.calendarRange?.startDate&&universe?.calendarRange?.endDate) {
+    const start=new Date(universe.calendarRange.startDate+"T00:00:00Z").getTime();
+    const end=new Date(universe.calendarRange.endDate+"T00:00:00Z").getTime();
+    const skips=universe.applicabilityModel?.fixedSkipIntervals||[];
+    for(let time=start;time<=end;time+=86400000) {
+      const date=new Date(time).toISOString().slice(0,10);
+      if(!skips.some(x=>date>=x.startDate&&date<=x.endDate)) dates.push(date);
+    }
+    return dates;
+  }
+  // Fallback for isolated inspection when the research-only date-universe module was not loaded.
   for(let day=11;day<=30;day++) dates.push("2011-04-"+String(day).padStart(2,"0"));
   for(let day=1;day<=22;day++) dates.push("2011-05-"+String(day).padStart(2,"0"));
   for(let month=5;month<=11;month++) {
