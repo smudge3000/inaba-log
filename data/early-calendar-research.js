@@ -50,7 +50,9 @@ function earlyCalendarResearchCell(date,key) {
   if(!record) return null;
   const applicability=record.categoryApplicability?.[key] || "unassessed";
   const fieldByKey={studyActivities:"studyActivities",eveningHangouts:"eveningHangouts",phoneInvitations:"phoneInvitations",dayOffInvites:"dayOffInvites",invitationTriggers:"invitationTriggers",optionalOutings:"optionalOutings",missables:"missables",classroomCooking:"answers",books:"books",fusionForecast:"fusionForecast",walkthroughReferences:"sources",shopStock:"shopStock",jobShifts:"jobShifts"};
-  const value=record[fieldByKey[key]];
+  // Datebook-level sources support the researched facts for the day; they are
+  // not themselves a date-specific walkthrough section/candidate-list reference.
+  const value=key==="walkthroughReferences" ? (record.walkthroughReference || record.availabilitySource || null) : record[fieldByKey[key]];
   let status="not_researched";
   if(Array.isArray(value)&&value.length) status="indexed_unverified";
   if(key==="walkthroughReferences"&&Array.isArray(value)&&value.length) status=(record.verification?.dateNotes?.[date]?.labels||[]).some(x=>/disagreement|conflict/i.test(x))?"source_conflict":"indexed_unverified";
@@ -63,5 +65,5 @@ function earlyCalendarResearchCell(date,key) {
   if(key==="shopStock"&&Array.isArray(value)&&value.length) status="indexed_unverified";
   if(key==="jobShifts"&&Array.isArray(value)&&value.length) status="conditional_entry";
   if(key==="books"&&Array.isArray(value)&&value.length) status="indexed_unverified";
-  return {date,key,applicability,status,detail:record.categoryDetails?.[key]||(Array.isArray(value)&&value.length?value.join("; "):"Not researched or not indexed for this date. Empty arrays are not verified absences."),value:value||null,sources:(record.sources||[]).map(calendarCoverageSourceDisplay)};
+  return {date,key,applicability,status,detail:record.categoryDetails?.[key]||(Array.isArray(value)&&value.length?value.join("; "):"Not researched or not indexed for this date. Empty arrays are not verified absences."),value:value||null,sources:key==="walkthroughReferences"&&!value?[]:(record.sources||[]).map(calendarCoverageSourceDisplay)};
 }
