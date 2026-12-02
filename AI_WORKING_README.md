@@ -17,9 +17,19 @@
 
 ## Full-game research scope override (2026-12-02)
 
-## Full-game research scope override (2026-12-02)
+The user now wants reliable research for the entire playable Persona 4 Golden calendar and reference systems, including early dates before May 23 and relevant later/epilogue dates. This explicitly supersedes older scope restrictions in this handoff, README, roadmap and Persona research specification that excluded May 1–22 or required separate authorization for December–January. Preserve the existing PR #87 work and all prior research. Do not assume the existing 192-date May 23–November 30 daybook or the 2,496-row matrix represents the full game. The next phase is a file-by-file/domain inventory, expected-denominator audit and canonical data plan before additional feature implementation. Full plan: [FULL_GAME_RESEARCH_DATABASE.md](FULL_GAME_RESEARCH_DATABASE.md). The measured application-loaded inventory, canonical ownership map, existing duplicate risks, coverage counts and unresolved CI/tree-audit blockers are recorded in [REPOSITORY_COVERAGE_AUDIT.md](REPOSITORY_COVERAGE_AUDIT.md).
 
-The user now wants reliable research for the entire playable Persona 4 Golden calendar and reference systems, including early dates before May 23 and relevant later/epilogue dates. This explicitly supersedes older scope restrictions in this handoff, README, roadmap and Persona research specification that excluded May 1–22 or required separate authorization for December–January. Preserve the existing PR #87 work and all prior research. Do not assume the existing 192-date May 23–November 30 daybook or the 2,496-row matrix represents the full game. The next phase is a file-by-file/domain inventory, expected-denominator audit and canonical data plan before additional feature implementation. Full plan: [FULL_GAME_RESEARCH_DATABASE.md](FULL_GAME_RESEARCH_DATABASE.md).
+
+
+## Repository coverage audit checkpoint (2026-12-02)
+
+- The first application-loaded inventory covers all 14 data modules referenced by the main page, the four named app modules, the main/lite entry points, smoke tests and workflow. The connected GitHub interface did not expose a recursive tree listing, so orphaned or unused files still need a final tree check.
+- Existing datebook coverage is 192 dates / 2,496 category rows (May 23–November 30, 2011). The recorded classifications are 1,433 not researched, 211 indexed/unverified, 532 verified no entry, 131 conflicts, 112 cross-checked, 66 conditional and 11 save-dependent.
+- The app's April 11, 2011–March 20, 2012 range is a provisional code envelope, not a verified full-game date denominator.
+- The current structural inventory includes 69 quests, 118 school-answer rows, 5 exam records, 310 weather records, 90 full Persona profiles, 205 ingredient entries, 183 skills and 23 Social Link directory rows. Books/jobs/items are still partly embedded in index.html.
+- See [REPOSITORY_COVERAGE_AUDIT.md](REPOSITORY_COVERAGE_AUDIT.md) for the complete inventory, canonical ownership map, duplication risks and domain gap list.
+- Smoke #1478 and #1480 are historical failures on older code heads. The exact #1479 run and current exact-head CI state remain unresolved. Never claim a current-head pass based on these older runs.
+- No application rewrite, data migration, save change, merge or deployment was made during the audit.
 
 ## Product purpose and user progress
 
