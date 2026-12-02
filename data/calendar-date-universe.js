@@ -1,0 +1,142 @@
+// Research-only calendar date-universe definition for Persona 4 Golden.
+// This file is intentionally NOT loaded by index.html; it does not alter Daily Plan behavior.
+// Calendar labels, actual date progression, route-dependent skips and activity-slot availability are separate concepts.
+const calendarDateUniverse = {
+  id: "p4g-calendar-date-universe-2011-04-11-to-2012-03-20",
+  schemaVersion: 1,
+  game: "Persona 4 Golden",
+  target: {
+    platform: "Nintendo Switch",
+    region: "North America",
+    applicability: "Golden gameplay calendar; Switch-port parity is supported at broad content level, not by direct date-by-date Switch capture."
+  },
+  calendarRange: {
+    startDate: "2011-04-11",
+    endDate: "2012-03-20",
+    inclusiveCalendarDays: 345,
+    definition: "Calendar-label envelope, not a claim that every date is visited as an independently playable day on every route."
+  },
+  dateSegments: [
+    {
+      id: "calendar-segment-2011-04-11-through-2012-02-14",
+      startDate: "2011-04-11",
+      endDate: "2012-02-14",
+      inclusiveCalendarDays: 310,
+      classification: "main_calendar_envelope",
+      note: "Includes ordinary activity dates, story-occupied dates and internal conditional time-jump windows. Individual slots and whether a date is reached depend on story progression."
+    },
+    {
+      id: "calendar-segment-valentines-transition-2012-02-15",
+      startDate: "2012-02-15",
+      endDate: "2012-02-15",
+      inclusiveCalendarDays: 1,
+      classification: "story_transition_date",
+      note: "A story date after the Valentine's event; the game then advances to March 19. Do not treat it as a normal free-time day."
+    },
+    {
+      id: "calendar-segment-fixed-time-skip-2012-02-16-through-2012-03-18",
+      startDate: "2012-02-16",
+      endDate: "2012-03-18",
+      inclusiveCalendarDays: 32,
+      classification: "fixed_time_skip_interval",
+      note: "Calendar dates crossed by the post-Valentine fast-forward; not separate daily activity opportunities."
+    },
+    {
+      id: "calendar-segment-packing-2012-03-19",
+      startDate: "2012-03-19",
+      endDate: "2012-03-19",
+      inclusiveCalendarDays: 1,
+      classification: "story_only_packing_date",
+      note: "The departure-preparation/packing day after the time jump. Keep as a story-date record, not an ordinary daily-plan date."
+    },
+    {
+      id: "calendar-segment-final-playable-day-2012-03-20",
+      startDate: "2012-03-20",
+      endDate: "2012-03-20",
+      inclusiveCalendarDays: 1,
+      classification: "final_playable_day",
+      note: "Final day in Inaba; limited, route-dependent farewell and ending itinerary."
+    }
+  ],
+  timeJumpTransitions: [
+    {
+      id: "time-jump-magatsu-clear-before-deadline",
+      trigger: "Magatsu Inaba is cleared before 2011-12-24",
+      earliestStartDate: "2011-12-08",
+      latestPreDeadlineDate: "2011-12-23",
+      destinationDate: "2011-12-24",
+      classification: "route_dependent_skip",
+      skippedDateRange: "Variable subset of 2011-12-09 through 2011-12-23",
+      note: "If the dungeon is cleared before the deadline, the game fast-forwards to December 24. Preserve the intervening dates as possible calendar dates for routes that have not yet cleared the dungeon."
+    },
+    {
+      id: "time-jump-winter-break-2011-12-26",
+      trigger: "Rest in the protagonist's room after the December 26 event",
+      fromDate: "2011-12-26",
+      destinationDate: "2011-12-31",
+      classification: "fixed_story_skip",
+      skippedDateRange: "2011-12-27 through 2011-12-30",
+      skippedCalendarDays: 4
+    },
+    {
+      id: "time-jump-new-year-2012-01-03",
+      trigger: "January 3 event scene",
+      fromDate: "2012-01-03",
+      destinationDate: "2012-01-09",
+      classification: "fixed_story_skip",
+      skippedDateRange: "2012-01-04 through 2012-01-08",
+      skippedCalendarDays: 5
+    },
+    {
+      id: "time-jump-post-valentines-2012-02-15",
+      trigger: "February 15 story transition after Valentine's Day",
+      fromDate: "2012-02-15",
+      destinationDate: "2012-03-19",
+      classification: "fixed_story_skip",
+      skippedDateRange: "2012-02-16 through 2012-03-18",
+      skippedCalendarDays: 32
+    }
+  ],
+  sourceOutliers: [
+    {
+      id: "calendar-source-outlier-2012-03-21",
+      date: "2012-03-21",
+      sourceId: "megaten-golden-calendar",
+      classification: "listed_after_final_playable_day",
+      treatment: "Exclude from the playable date denominator unless direct North American Switch evidence establishes a player-controlled day.",
+      note: "The Japanese-guidebook-derived calendar page lists March 21 after marking March 20 as the start/end date of Yomotsu Hirasaka. Multiple English Golden walkthrough references identify March 20 as the last day in Inaba/final playable day. Preserve this as a source outlier, not an additional playable date."
+    }
+  ],
+  currentApplicationProjection: {
+    function: "coverageDates()",
+    sourceFile: "app/coverage.js",
+    inclusiveRangeStart: "2011-04-11",
+    inclusiveRangeEnd: "2012-03-20",
+    excludedBySkippedLateDate: "2012-02-15 through 2012-03-19",
+    returnedDateCount: 311,
+    interpretation: "Current regular-guidance projection only. It omits the February 15 story-transition date and March 19 packing date along with the 32-day fixed skip. It is not the full calendar-label universe and must not be described as the total number of playable dates.",
+    implementationStatus: "Research finding only; no application code changed."
+  },
+  coveragePolicy: {
+    calendarLabelDenominator: 345,
+    ordinaryDailyGuidanceDates: "To be calculated from date-level applicability and route-dependent time-jump rules; do not infer it solely from coverageDates().",
+    storyOnlyDateRecords: ["2012-02-15", "2012-03-19"],
+    fixedSkipIntervals: ["2012-02-16/2012-03-18"],
+    matrixExpansion: "Do not expand the 13-category matrix until each date's applicability is represented. A skipped date is not a verified no-entry date; a story-only date is not an ordinary free-time date."
+  },
+  provenance: {
+    sourceIds: [
+      "megaten-golden-calendar",
+      "samurai-gamers-april",
+      "neoseeker-february",
+      "neoseeker-march",
+      "zoel-gamefaqs-ps4",
+      "rpgsite-switch-port",
+      "slashgear-switch-port"
+    ],
+    verificationStatus: "cross_source_supported_with_platform_and_date_scope_caveats",
+    confidence: "high_for_calendar_envelope_and_major_time_jumps; medium_for_date_level_slot_applicability",
+    platformNotes: "The target is North American Nintendo Switch. Switch-port reviews support broad gameplay/content parity with Golden's PC/Vita lineage, but date-specific candidate lists and guidebook-derived daily availability remain supplementary evidence, not direct Switch observations.",
+    lastChecked: "2026-12-02"
+  }
+};
