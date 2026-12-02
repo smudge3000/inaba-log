@@ -111,43 +111,13 @@ lateCalendarResearchDateLabels.forEach(date=>{
   });
 });
 
-// The Golden calendar's Points and Stats table and the day-by-day walkthrough
-// identify the following classroom, exam and boxed-lunch/cooking entries.
-const lateCalendarClassroomCooking = {
-  "2011-12-01":"Exam answers: No country; the Fibonacci sequence",
-  "2011-12-02":"Exam answers: Namib; Mochi",
-  "2011-12-09":"Class answer: Transparent",
-  "2011-12-10":"Class answer: The cross-section",
-  "2011-12-17":"Class answer: Compassion makes you look better",
-  "2011-12-21":"Class answer: VII",
-  "2012-01-10":"Class answer: An orange",
-  "2012-01-11":"Boxed-lunch preparation: Olive oil",
-  "2012-01-14":"Class answer: Bury the demons",
-  "2012-01-16":"Boxed-lunch preparation: Mayonnaise",
-  "2012-01-19":"Class answer: Cat",
-  "2012-01-23":"Boxed-lunch preparation: Keep on a low flame and do not boil",
-  "2012-01-25":"Class answer: Red",
-  "2012-01-26":"Boxed-lunch preparation: Dump in all the cold milk",
-  "2012-01-30":"Class answer: Petabyte",
-  "2012-02-01":"Class answer: White; boxed-lunch preparation: Wrap it tightly",
-  "2012-02-06":"Exam answers: Beta; attendance logs",
-  "2012-02-07":"Exam answers: Toso; sphenopalatine ganglioneuralgia",
-  "2012-02-08":"Exam answers: Rabbit; turnips",
-  "2012-02-09":"Exam answers: White; Sahara Desert sand",
-  "2012-02-10":"Final exam day; the consulted day-by-day guide records automatic answers rather than a player-selected answer"
-};
-lateCalendarResearchDateLabels.forEach(date=>{
-  const value=lateCalendarClassroomCooking[date];
-  lateCalendarResearchSet(date,"classroomCooking",{
-    status:value?"source_cross_checked":"verified_no_entry",
-    applicability:value?"available":"not_applicable",
-    value:value||[],
-    detail:value
-      ?"Date-specific classroom, exam or boxed-lunch entry cross-checked against the Golden calendar and TenSquare3's dated walkthrough; exam answer wording should follow the existing canonical school-answer reference."
-      :"No dated classroom answer, exam question or boxed-lunch preparation is listed for this date in the consulted calendar and day-by-day reference tables. This does not mean no ordinary school or evening activity occurs.",
-    sources:["goldenCalendar",...lateCalendarResearchMonthSourceIds(date),"rpgSiteAnswers","pushSquareAnswers","tenSquare3LunchXbsx","megatenCooking"]
-  });
-});
+// School-answer and boxed-lunch content remains in the canonical daily-life owner.
+// The audit reads answerRows(date) from data/daily-life.js and only stores evidence status/source scope here.
+lateCalendarResearchDateLabels.forEach(date=>lateCalendarResearchSet(date,"classroomCooking",{
+  status:"source_cross_checked",applicability:"unknown",value:null,
+  detail:"Use canonical data/daily-life.js answerRows(date) for the actual classroom, exam and cooking payload. This research record only stores the date-level evidence/source assessment and does not duplicate answer text.",
+  sources:["goldenCalendar","tenSquareDecemberXbsx","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","rpgSiteAnswers","pushSquareAnswers"]
+}));
 
 // Date-specific missable and route reminders. Story-sensitive wording remains in research only.
 const lateCalendarMissables = {
