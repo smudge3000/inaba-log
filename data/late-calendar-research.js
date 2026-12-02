@@ -355,7 +355,7 @@ lateCalendarResearchDateLabels.forEach(date=>{
   const nightConditional=["C","D","W"].includes(nightSlot);
   lateCalendarResearchSet(date,"eveningHangouts",{
     status:night.length?(nightConditional?"conditional_entry":"indexed_unverified"):"verified_no_entry",
-    applicability:night.length?(nightConditional?"conditional":"available"):"not_applicable",
+    applicability:night.length?(nightConditional?"conditional":"available"):(late&&["R","I","H"].includes(nightSlot)?"restricted":"not_applicable"),
     value:{nightCandidates:night,dayCandidates:day},
     detail:night.length
       ?"The guidebook-derived Golden Calendar Availability table lists these Arcana as evening candidates (Night or Day and Night). These are candidate references, not guaranteed appearances; route, rank, weather, relationship and save conditions still apply. Daytime candidates are retained alongside them."
@@ -364,7 +364,7 @@ lateCalendarResearchDateLabels.forEach(date=>{
   });
   lateCalendarResearchSet(date,"studyActivities",{
     status:study.length?"conditional_entry":"verified_no_entry",
-    applicability:study.length?"conditional":"not_applicable",
+    applicability:study.length?"conditional":(late&&["R","I","H"].includes(nightSlot)?"restricted":"not_applicable"),
     value:study.length?{studyCandidates:study}:[],
     detail:study.length
       ?"The Availability table explicitly marks a character-specific Study candidate. This is a special Social Link study event, not generic studying at the desk or library; character and save prerequisites apply."
@@ -378,7 +378,7 @@ lateCalendarResearchDateLabels.forEach(date=>{
   if(lateCalendarOptionalOutings[date]&&!lateCalendarSpecialOutingEvents[date]) outingValue.push(lateCalendarOptionalOutings[date]);
   lateCalendarResearchSet(date,"optionalOutings",{
     status:outingValue.length?"conditional_entry":"verified_no_entry",
-    applicability:outingValue.length?"conditional":"not_applicable",
+    applicability:outingValue.length?"conditional":(late&&["R","I","H"].includes(daySlot)?"restricted":"not_applicable"),
     value:outingValue.length?outingValue:[],
     detail:outingValue.length
       ?"The date-indexed Availability table and/or day-by-day event guide lists this outing candidate. It is route, rank, relationship or save dependent; a Ride marker identifies a candidate outing, not a guaranteed visit."
