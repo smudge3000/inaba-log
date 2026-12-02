@@ -296,3 +296,18 @@ The canonical `data/calendar-coverage-audit.js` now classifies all 61 August–S
 | **Combined** | **34** | **2** | **25** | **0** | **61** |
 
 Fusion-forecast not-researched count: 107. Full-grid not-researched count: 2,111/3,978. The August 2/August 6 disagreements remain open. September 21's Golden Calendar typo is preserved in the evidence note, with TenSquare3 supplying the complete effect. Research status does not imply direct Switch verification or integration readiness.
+
+
+## 2026-12-02 — September classroom and cooking category batch
+
+The canonical `data/calendar-coverage-audit.js` now classifies all 30 September `classroomCooking` cells while reusing the answer and lunch records in `data/daily-life.js`.
+
+| Classification | Cells |
+|---|---:|
+| Source-cross-checked | 7 |
+| Conditional (dungeon-clear gated lunches) | 3 |
+| Source-scoped no-entry | 20 |
+| Not researched | 0 |
+| **Total** | **30** |
+
+Ten existing indexed answer/lunch records were upgraded to cross-checked or conditional; twenty unresearched dates received source-scoped no-entry findings. The category's not-researched count is now 144. Full-grid not-researched is 2,091/3,978. The three lunch prerequisite gates remain explicit; no canonical school/cooking data was duplicated.
