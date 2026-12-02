@@ -268,3 +268,18 @@ The full smoke suite was not run on this research branch. `tests/smoke.cjs` now 
 
 
 Late-game provenance IDs were reconciled with `SOURCES.md`; the duplicate `goldenCalendar` registry row was removed, the Vita GameFAQs Activities reference was registered, and all source IDs used by the 936 late cells now resolve. A new smoke assertion checks registry uniqueness and late-cell provenance references.
+
+
+## 2026-12-02 — August fusion forecast category batch
+
+The canonical `data/calendar-coverage-audit.js` now classifies all 31 August 2011 `fusionForecast` cells. The batch reuses the existing August–September daybook and registered sources; no new domain dataset was added.
+
+| August fusion forecast | Cells |
+|---|---:|
+| Source-cross-checked | 16 |
+| Source conflicts | 2 |
+| Source-scoped no-entry | 13 |
+| Not researched | 0 |
+| **Total** | **31** |
+
+The two conflicts remain August 2 (stat increase claim) and August 6 (Null Exhaust / Null Enervate). The TenSquare3 index omission for August 29 is documented without overriding the two-source positive claim. Full-grid not-researched is now 2,141/3,978; the fusion-forecast category has 137 not-researched cells remaining. This is research classification, not direct Switch verification or application integration.
