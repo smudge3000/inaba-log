@@ -15,20 +15,20 @@ const julyEventNotes={
 9:"Deadline day. Evening is home-only; finish the current dungeon before the deadline.",
 10:"Fixed story day with no free time. Multi-Persona fusion options unlock after the event. TV Shopping is not available today.",
 11:"Daytime is restricted by a fixed school event that includes a group study; evening remains available. Tanaka TV Shopping is first accessible today because TV cannot be used on Sunday July 10: Blessed Hands ×1 + Giant Candy ×2 (¥39,800), or Growth 2 ×1 + Hell Magatama ×2 (¥24,800). Choose one set only; the same offer continues through July 12. Fridge interaction and shop restock.",
-12:"Optional dungeon encounter, quest update, shop restock and cooking opportunity. The July 11 Tanaka offer continues if no set has already been ordered; one set only. Vending machines are refilled. Weather differs by source: the Golden calendar and independent two-slot forecast agree on afternoon storm and cloudy evening; one July walkthrough lists evening rain. Keep the two-source match and flag the evening for in-game verification.",
+12:"Optional boss Momentary Child spawns in Marukyu Striptease; reward Bear Claw and Courage +1. This is an optional encounter, not a one-day missable. Quest 27, Acquire a Charmed Veil, opens if Quest 26 is complete: request it from the Timid Female Student in Classroom 2-2, obtain the Charmed Veil from a Liberating Idol in Marukyu Striptease 5–10F, and claim 5 Chest Keys. The July 11 Tanaka offer continues if no set has already been ordered; one set only. Vending machines are refilled. Weather differs by source: the Golden calendar and independent two-slot forecast agree on afternoon storm and cloudy evening; one July walkthrough lists evening rain. Keep the two-source match and flag the evening for in-game verification.",
 13:"Quest update and classroom answer.",
 14:"Cooking opportunity, classroom answer and fusion forecast.",
-15:"Yomenaido Bookstore restock: Man of History (¥1,200) and Home Gardening (¥3,600). A room-entry phone invitation may trigger the conditional July 17 Strength group-study/day-off event; route-specific rank conditions differ between sources. Check the bedroom in the evening.",
+15:"Yomenaido Bookstore restock: Man of History (¥1,200) and Home Gardening (¥3,600). A room-entry phone invitation may trigger the conditional July 17 Strength group-study/day-off event; route-specific rank conditions differ between sources. Check the bedroom in the evening. Exam preparation: reach Knowledge Rank 4 by July 18 if aiming for the highest result and full exam rewards; exams run July 19–23.",
 16:"Quest update and classroom answer. July 16 study candidate lists disagree by source; Neoseeker's candidates are not guarantees, so keep the alternatives visible.",
 17:"Conditional Strength group-study/day-off event if the July 15 invitation was accepted; choosing the allergy response awards the missable Poly-land book. Tanaka TV Shopping: Purple Suit ×1 + Giant Candy ×2 (¥20,800), or Diamond Shield ×2 + Heavy Soup ×6 (¥8,800). Choose one set only; the same offer continues through July 19, subject to story access.",
-18:"Public holiday and fridge interaction; normal free time is available. The July 17 Tanaka offer remains available as the same one-set purchase; this is a continuation, not a second bundle.",
+18:"Public holiday and fridge interaction; normal free time is available. This is the final full day before exams to reach Knowledge Rank 4 if aiming for the highest result. The July 17 Tanaka offer remains available as the same one-set purchase; this is a continuation, not a second bundle.",
 19:"First-semester exams begin. No ordinary daytime or nighttime free time. The July 17 Tanaka offer's scheduled Tuesday continuation falls on this story-restricted day; TV access is not guaranteed.",
 20:"Exams continue. No ordinary daytime or nighttime free time.",
 21:"Exams continue. No ordinary daytime or nighttime free time.",
 22:"Final regular exam period day. No ordinary daytime or nighttime free time.",
-23:"Final exam day. Daytime remains restricted and evening is home-only; a new route unlocks after the fixed event.",
+23:"Final exam day. There are no additional question prompts; the final result depends on Knowledge and earlier answers. Daytime remains restricted and evening is home-only; a new route unlocks after the fixed event.",
 24:"Sunday quest update and Tanaka TV Shopping: Kitchen Knife ×1 + Giant Candy ×2 (¥11,800), or Second Maid ×24 + Dr Salt NEO ×24 (¥7,800). Choose one set only; the same offer continues through July 26. Housewife's seed rotation adds Eggplant Seedling (¥3,000; one harvest; nine days to mature). Vending machines are refilled. Regular free time resumes.",
-25:"Exam results posted. The July 24 Tanaka offer continues if no set has already been ordered; one set only. Fridge interaction and dated social opportunities.",
+25:"Exam results posted. For first place, collect the top-rank rewards: ¥40,000 from Dojima, Paper Armband from Nanako, three Magic Mirrors from the history teacher and +3 relationship points for every Social Link. Top 10 has a smaller reward tier. The July 24 Tanaka offer continues if no set has already been ordered; one set only. Fridge interaction and dated social opportunities.",
 26:"Investigation event; evening is home-only. Final day of the July 24 Tanaka offer window, but TV access is not guaranteed during the story restriction.",
 27:"Investigation and information-gathering activities. Regular free time is available.",
 28:"Regular schedule and daytime/nighttime candidates resume.",
@@ -58,7 +58,7 @@ const julyFusionForecasts={
 30:"No special material required: a random skill changes."
 };
 for(const [day,forecast] of Object.entries(julyFusionForecasts))julyCalendarData["2011-07-"+String(day).padStart(2,"0")].fusionForecast=forecast;
-const julyMissables={"9":["Current dungeon deadline"],"12":["Optional dungeon encounter becomes available"],"15":["Enter the bedroom to trigger the conditional invitation for the 17th"],"17":["Accept the July 15 invitation and attend the July 17 group study for a missable book opportunity"],"19":["First-semester exam period begins"],"23":["Final exam day and fixed evening restriction"],"29":["Evening free time is conditional on the dungeon-clear date"],"30":["Evening free time is conditional on the dungeon-clear date"],"31":["Evening free time is conditional on the dungeon-clear date"]};
+const julyMissables={"9":["Current dungeon deadline"],"15":["Enter the bedroom to trigger the conditional invitation for the 17th"],"17":["Accept the July 15 invitation and attend the July 17 group study for the missable Poly-land book"],"18":["Preparation deadline: reach Knowledge Rank 4 for the highest exam result and full rewards"]};
 for(const [day,items] of Object.entries(julyMissables))julyCalendarData["2011-07-"+String(day).padStart(2,"0")].missables=items;
 
 const julyEveningHangouts={
