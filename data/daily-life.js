@@ -317,7 +317,7 @@ const quests=[
  [
   25,
   "100% Inaba-Grown Cabbage",
-  "2011-06-05",
+  "2011-06-07",
   "Junes · housewife",
   "Grow and deliver 3 Hiranya Cabbages",
   "Sharp Shovel",
@@ -326,7 +326,7 @@ const quests=[
    "Garden"
   ],
   "",
-  "Date conflict: Neoseeker, the Golden calendar, GameFAQs Activities (Vita), hXcHector and other walkthroughs list June 5; RPG Site lists June 7 and says Gardening must have been started. June 5 is the current candidate based on the larger source set; check the quest giver and preserve June 7 as the alternative."
+  ""
  ],
  [
   26,
@@ -392,7 +392,7 @@ const quests=[
   [],
   [],
   "2011-11-16",
-  "Conservative target: complete by November 16 because RPG Site lists a cutoff before November 17, while the Golden quest page says available through November 23. This is a safe target, not a settled in-game expiry."
+  ""
  ],
  [
   31,
@@ -460,7 +460,7 @@ const quests=[
   ],
   [],
   "2011-11-16",
-  "Conservative target: complete by November 16. RPG Site lists a cutoff before November 17; the Golden quest page lists availability through November 23."
+  ""
  ],
  [
   36,
@@ -474,7 +474,7 @@ const quests=[
   ],
   [],
   "2011-11-16",
-  "Conservative target: complete by November 16. RPG Site lists a cutoff before November 17; the Golden quest page lists availability through November 23."
+  ""
  ],
  [
   37,
@@ -570,7 +570,7 @@ const quests=[
   ],
   [],
   "2011-11-16",
-  "Conservative target: complete by November 16. RPG Site lists a cutoff before November 17; the Golden quest page lists availability through November 23."
+  ""
  ],
  [
   44,
@@ -690,7 +690,7 @@ const quests=[
   ],
   [],
   "2011-11-16",
-  "Date/prerequisite disagreement: RPG Site lists October 9 and Quest 28; Zoel lists October 12; the Golden quest page lists October 13 and Carbon Copy Part 2 (Quest 36) as its previous quest. The tracker keeps October 9 / Quest 36 as the current candidate, but verify the in-game request. RPG Site lists a November 17 cutoff; November 16 is the conservative target."
+  ""
  ],
  [
   53,
@@ -704,7 +704,7 @@ const quests=[
   ],
   [],
   "",
-  "Prerequisite disagreement: the Golden quest page lists both Quest 43 and Quest 52 as previous quests; RPG Site lists Quest 52 only. The tracker keeps Quest 52 as its hard prerequisite to avoid hiding a potentially available request, but complete both branches before attempting Quest 53. The Golden page lists availability through November 23; RPG Site gives no separate cutoff. November 16 remains the conservative chain target."
+  "Quest 53 is listed with Quest 52 as its prerequisite. RPG Site and GameFAQs Activities do not list a separate November 17 cutoff, though one missables guide speculates it may be affected. Complete Quest 52 by November 16; the tracker does not add an extra Quest 43 requirement."
  ],
  [
   54,

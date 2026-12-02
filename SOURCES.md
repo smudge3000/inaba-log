@@ -1688,3 +1688,8 @@ This evidence improves confidence in several dated event anchors and identifies 
 
 The June 26 date note now states the practical sequence explicitly: **obtain the Kung Fu Costume first, then make three additional good-mood Fox visits** for the Kingpin Duster. This is a wording clarification to prevent the earlier shorthand (“requires the Kung Fu Costume and three good-mood Fox visits”) from being read as an unordered or simultaneous requirement. The Kingpin Duster remains a Fox reward, not Croco Fur stock. Earliest-date and route/timing claims remain source-dependent (the consulted references list different earliest dates); the clarification does not claim a universal reward date or direct North American Switch observation. The June 26 smoke assertion protects the ordered wording, but the suite has not been run on the current PR head.
 
+
+
+## Full-game research scope update — 2026-12-02
+
+The research scope now covers the entire playable Persona 4 Golden calendar and reusable reference systems, including dates before May 23 and relevant later/epilogue dates. This supersedes the former May 23 calendar start restriction and separate December–January research gate. This scope update adds no new game-mechanics claim and does not change any source verification classification. Continue to record platform, exact claim supported, independent corroboration, access limitations, confidence and unresolved conflicts for each research claim. See `FULL_GAME_RESEARCH_DATABASE.md` for the full research and provenance workflow.

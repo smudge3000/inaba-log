@@ -12,6 +12,9 @@ This document defines the agreed scope and data requirements. Section 11 records
 
 **Current display-policy override (2026-11-30):** This supersedes older broad instructions below that required all Persona details to remain hidden until encounter confirmation. Generic Persona combat and fusion data is reference information and should be visible for every full profile. Keep acquisition, story/route prerequisites, Shuffle Time locations and provenance protected. Do not change the 90 full-profile / 115 summary-only data boundary, save schema or personal-progress safeguards.
 
+
+**Full-game research scope override (2026-12-02):** This newer user-approved scope supersedes the May 23 progression-guide starting restriction and all statements below that prohibit retrospective May 1–22 calendar research or require separate authorization for December–January. Research the entire playable Persona 4 Golden calendar, including early dates, later dates and relevant epilogue/postgame dates, plus the full reusable game reference systems. The May 23–November 30 daybook remains an existing partial dataset and must be preserved. Research future content internally without revealing it in chat or bypassing encounter confirmation and the seven-day Daily Plan boundary. Keep player save information separate. The canonical research plan and repository inventory are in [FULL_GAME_RESEARCH_DATABASE.md](FULL_GAME_RESEARCH_DATABASE.md).
+
 ## 1. Product goals
 
 Inaba Log's Persona area has two connected purposes:
@@ -19,7 +22,7 @@ Inaba Log's Persona area has two connected purposes:
 1. **Reference database:** searchable catalogue of every Persona in Persona 4 Golden, with detailed profiles.
 2. **Progression companion:** practical, balanced recommendations that connect Persona profiles, skills, affinities, fusion recipes and the player's current story progress.
 
-The catalogue ambition remains all 205 Golden Personas. The first complete Persona indexing milestone is every Persona with a compendium/fusion **base level from 1 through 40 inclusive**. This supersedes the earlier 22–30 starter slice. The daily-life guide begins on May 23. Do not add a retrospective May 1–22 daily walkthrough.
+The catalogue ambition remains all 205 Golden Personas. The first complete Persona indexing milestone is every Persona with a compendium/fusion **base level from 1 through 40 inclusive**. This supersedes the earlier 22–30 starter slice. The full-game calendar now includes retrospective dates before May 23; the former May 23 starting boundary is superseded by the 2026-12-02 full-game research scope override.
 
 ### Persona Index search behavior
 
@@ -317,7 +320,7 @@ The current audit explicitly distinguishes:
 
 Skill-card acquisition and recipe-specific inherited-skill chains remain unimplemented and are now the next research priorities. The current skill dataset contains natural skill definitions and progression only; the normal fusion matrix stores ingredient pairs and result eligibility, not a guaranteed transfer path. Initial chain research is limited to curated source-backed routes; it does not authorize a generic planner. Triangle Spread is not included. Do not imply these features are complete.
 
-This specification does not authorize changes to the user's save data, local-storage key, schema, roster, inventory, calendar progress or saved plans. It does not authorize December–January calendar expansion. The next research sequence is skill-card acquisition locations, recipe-specific inherited-skill chains, nine provisional Ailment profiles, four disputed Support profiles, the skill-name terminology disagreement, the 241-versus-240 recipe-count disagreement, and Triangle Spread. Fishing and bug-catching remain deferred until those priorities are addressed and separately authorized.
+This specification does not authorize changes to the user's save data, local-storage key, schema, roster, inventory, calendar progress or saved plans. Full-game calendar research, including December–January and relevant later/epilogue dates, is now authorized as research under the 2026-12-02 scope override; this does not authorize save changes, merging or deployment. The next research sequence is skill-card acquisition locations, recipe-specific inherited-skill chains, nine provisional Ailment profiles, four disputed Support profiles, the skill-name terminology disagreement, the 241-versus-240 recipe-count disagreement, and Triangle Spread. Fishing and bug-catching remain deferred until those priorities are addressed and separately authorized.
 
 
 ## 2026-11-29 — Daily Plan redesign (candidate v0.8.1)

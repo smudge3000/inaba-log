@@ -1,0 +1,214 @@
+# Inaba Log — Full-Game Research Database and Integration Plan
+
+**Status:** Research foundation / architecture audit  
+**Scope adopted:** Persona 4 Golden full playable game calendar and reference systems  
+**Target build:** North American Nintendo Switch version; other platforms are supplementary evidence only  
+**Branch lineage:** Successor research branch based on the current PR #87 candidate  
+**Last audited:** 2026-12-02
+
+## 1. Purpose and scope authority
+
+This document establishes the full-game research foundation for Inaba Log. It supersedes earlier project statements that limited the daily calendar to May 23 onward or required separate authorization for December–January calendar research.
+
+Research the entire playable Persona 4 Golden calendar, including dates before May 23, all currently unsupported date ranges, and relevant later/epilogue dates where applicable. Research the full game's reusable reference systems as well. The intended target is North American Nintendo Switch Persona 4 Golden. Record platform, source access, and compatibility caveats for every relevant claim.
+
+This is a research-scope change, not permission to rewrite the application, change the player's save, alter the existing localStorage format, merge a PR, or deploy. Research future content internally without revealing story discoveries in chat or bypassing the application's encounter and seven-day spoiler protections.
+
+The player's personal save state is separate from static game research. Do not infer or commit a current save date, route, roster, inventory, rescue state, or completion state from historical handoffs.
+
+## 2. Repository audit and preserved foundation
+
+The audit was performed against the current PR #87 candidate tree, not only the published `main` branch. Existing work must be preserved and reconciled before new research is added.
+
+### Existing repository structure
+
+| Area | Existing files | Current role |
+| --- | --- | --- |
+| Calendar | `data/may-calendar.js`, `june-calendar.js`, `july-calendar.js`, `august-september-calendar.js`, `october-november-calendar.js`, `late-calendar.js`, `expansion.js` | Datebook entries, weather, schedule/slot codes, candidate meetings, events, missables and later-month schedule references |
+| Calendar audit | `data/calendar-coverage-audit.js`, `app/coverage.js` | Date/category coverage classifications, source-scoped findings, coverage presentation |
+| Daily-life reference | `data/daily-life.js`, `data/bathhouse.js` | Quest records, classroom/exam data, weather and selected dungeon/floor reference |
+| Persona | `data/persona-index.js`, `data/persona-fusion.js`, `data/persona-skills.js` | Persona profiles, ingredient/recipe indexes, fusion rules, skill definitions and inheritance rules |
+| Social progression | `data/social-progression.js`, `app/social-progression.js`, `app/social-plan.js` | Selected rank dialogue, deadlines, stat milestones and level-pacing references |
+| Application | `index.html`, `lite.html`, `app/*` | Existing application and rendering modules |
+| Verification | `tests/smoke.cjs`, `.github/workflows/smoke.yml` | Mocked-DOM regression suite and GitHub Actions workflow |
+| Provenance and operating docs | `SOURCES.md`, `README.md`, `ROADMAP.md`, `AI_WORKING_README.md`, `PERSONA_RESEARCH_SPEC.md`, `SOCIAL_LINK_PROGRESSION_RESEARCH.md` | Source registry, project status, research requirements and handoff instructions |
+
+The repository is currently a compact static application with factual datasets in plain JavaScript files. Do not introduce a database server, framework migration, or large new abstraction solely to satisfy the research objective.
+
+### Existing research that must be reused
+
+- The date/category matrix currently covers May 23–November 30, 2011: 192 dates × 13 categories = 2,496 classifications.
+- Its current wider-calendar classification counts are 1,433 not researched, 211 indexed/unverified, 532 verified no entry, 131 source conflicts, 112 source-cross-checked, 66 conditional and 11 save-dependent. These are the recorded audit counts at this checkpoint, not full-game coverage.
+- The May–June and July audits, named candidate work, books, shop-stock, job-shift, invitation, outing and optional-evening audits already documented in PR #87 must not be restarted or discarded.
+- The existing detailed daybook runs May 23–November 30. Later schedule/slot references exist separately, including an August 2011–March 2012 compact schedule index; those are not equivalent to complete date-by-date event research.
+- The existing Persona Index makes all 205 canonical names searchable, but detailed profiles currently cover a 90-profile base-level 1–40 slice; the other 115 are summary-only. Existing normal-fusion and fixed-special recipe research also focuses on in-range results.
+- The current skill catalogue represents natural skill definitions/progression for the existing Persona slice. Skill-card acquisition, full inheritance edge cases and recipe-specific inherited-skill routes remain incomplete or deferred.
+- Social Link progression data contains selected answer, deadline, stat and level-pacing records. It is not a complete all-character, all-rank dialogue and event database.
+- The quest, classroom and exam records in `data/daily-life.js` are existing reusable sources, but full-catalogue completeness must be measured before it is claimed.
+- The source registry is extensive. Preserve source IDs and historical conflict notes; do not replace them with a new untraceable list.
+
+## 3. Canonical data strategy
+
+Use a **small set of domain datasets plus a central research index**, not one enormous file and not a separate file for every subtopic.
+
+The first pass should retain existing files as canonical wherever they already own the facts. New data files should be created only when an actual domain has no sensible home or the current structure prevents reliable cross-referencing.
+
+### Proposed canonical domains
+
+| Domain | Canonical home / approach | Key relationships |
+| --- | --- | --- |
+| Calendar and availability | Extend existing month/daybook files and calendar audit; create missing date ranges without duplicating reference facts | Date → activity, event, schedule, weather, source and condition IDs |
+| Social Links | Extend `data/social-progression.js` or a focused companion dataset after schema review | Character/Arcana → rank, dialogue, schedule, invitation, deadline and prerequisite |
+| Books | Reuse existing datebook/source records initially; create a canonical book catalogue only if no complete stable catalogue exists | Book → acquisition source, date/window, reading sessions, reward, deadline |
+| Quests | Audit and normalize `quests` in `data/daily-life.js` | Quest → prerequisite quest, item, enemy, location, deadline, reward |
+| Personas | Extend `data/persona-index.js` and existing fusion index | Persona → Arcana, level, profile, skills, affinities, acquisition and recipe |
+| Fusion | Extend `data/persona-fusion.js` | Recipe → ingredient Persona IDs, result Persona ID, rule and restrictions |
+| Skills and cards | Extend `data/persona-skills.js`; add skill-card acquisition records only after source/schema audit | Skill → effect, cost, inheritance; card → skill, source and acquisition condition |
+| Dungeons, enemies and combat | Audit `data/bathhouse.js` and existing encounter references; add a reusable enemy/floor dataset if needed | Dungeon/floor → enemy, affinity, skill, drop, chest, boss and restriction |
+| Items, equipment and shops | Identify existing embedded records before creating a normalized catalogue | Item → source/drop/chest/shop; equipment → materials and crafting; shop → stock window |
+| School, attributes and exams | Extend `data/daily-life.js` or a dedicated school reference if it becomes independently large | Question → date/context/answer; activity → stat yield; exam → schedule/reward |
+| Jobs and optional activities | Reuse datebook and daily-life records, normalizing shared job/activity definitions | Activity → schedule, weather, stat gate, reward and date availability |
+| Completion and miscellaneous | Add only after system inventory identifies real gaps | Unlock/ending/achievement → prerequisite and source |
+
+### Record contract
+
+New or materially revised canonical records should use stable IDs and the smallest set of applicable fields:
+
+- `id`: stable machine-readable identifier.
+- `name` / `canonicalName`: canonical display name where applicable.
+- `domain` and `recordType`.
+- `platformScope` / `versionScope`.
+- `date`, `startDate`, `endDate`, or progression window where relevant.
+- `prerequisiteIds`, `conditionIds`, `dependencyIds`, and typed cross-reference IDs.
+- `sourceIds` and claim-level provenance where a record contains claims with different evidence.
+- `verificationStatus`, `confidence`, `lastChecked`, and explicit conflict/limitation notes.
+- `spoilerTier` or the existing equivalent when content is story-, route-, encounter- or date-sensitive.
+
+Do not force every record to carry irrelevant fields. Preserve existing schemas unless a measured problem justifies migration. Prefer references to canonical records over duplicated requirements or copied prose.
+
+### Provenance and classification
+
+Retain existing classifications and use them consistently:
+
+- Verified.
+- Cross-checked.
+- Conditional.
+- Save-dependent.
+- Source conflict.
+- Indexed/unverified.
+- Not researched.
+- Verified no entry / confirmed unavailable, where a defined audit scope and adequate evidence support that conclusion.
+
+A source being indexed or searchable does not make a claim verified. A source omission, blank array, empty slot, missing record, or inaccessible page is not proof of absence. A researched record is not automatically verified; a verified record is not automatically integration-ready.
+
+## 4. Coverage model
+
+Maintain separate measurements for:
+
+1. **Research coverage:** whether a defined record/date/category has been investigated.
+2. **Verification coverage:** the evidence status of each claim.
+3. **Integration readiness:** whether schema, dependencies, provenance and spoiler handling are sufficient for application use.
+4. **Application implementation:** whether the app actually consumes and correctly renders the record.
+
+Report counts with explicit denominators. Do not calculate a percentage where the full expected catalogue or date range has not yet been established.
+
+### Calendar coverage
+
+First establish the exact playable date universe for North American Switch Golden, including opening dates, school calendar, holidays, story-locked days, ending/epilogue period and any date-specific postgame activities. Keep source-derived date facts distinct from an inferred date range.
+
+Then build a date × category matrix across the complete date universe. Preserve the existing 13 categories and their definitions unless an audit identifies a justified correction. Add earlier dates and later dates as research records rather than pretending the existing 192-date matrix covers the whole game.
+
+Each matrix row must distinguish positive evidence, source-scoped no-entry findings, conditional opportunities, save-dependent availability, conflicts, indexed-only evidence and unresearched categories. Do not infer universal absence from a guide's empty day.
+
+### Domain coverage
+
+For every catalogue, first establish an expected denominator (for example, total Persona count, quest count, book count, skill count or enemy count) using the strongest available game-specific reference. Track records discovered, records with minimum fields, records source-reviewed, cross-checked records, conflicts and unresearched records separately.
+
+For the 205 Persona target, keep name/index coverage separate from full profile coverage, fusion coverage, skill coverage, acquisition coverage and platform verification. Do not report a complete 205-profile compendium merely because 205 names are searchable.
+
+## 5. Research order and batch definition
+
+1. Finish and preserve the current PR #87 work; verify its current exact head and resolve its outstanding CI failure before claiming it is ready.
+2. Audit the repository and create a full-game domain/coverage inventory. Confirm every existing dataset's owner, record count, schema, source coverage and downstream consumers.
+3. Establish the complete playable calendar date universe and category matrix, including previously excluded early dates and later/epilogue coverage.
+4. Research and reconcile Social Link schedules, rank progression, dialogue, invitations, phone events, branches, deadlines and reversal/reconciliation mechanics.
+5. Complete book, quest, school/exam, job, shop, item and optional-activity catalogues, cross-referencing calendar availability.
+6. Complete Persona catalogue profiles, fusion, skills and skill-card research, preserving the current 90-profile foundation.
+7. Complete dungeon, enemy, combat, drop, equipment and crafting reference domains.
+8. Complete endings, New Game Plus, achievements, costumes and remaining completion systems.
+9. Cross-reference all domains, resolve what can be resolved, preserve the rest as conflicts, and publish a measurable readiness audit.
+10. Plan small application integration batches only after the research datasets have passed integrity and provenance validation.
+
+A batch should have a bounded domain or date range, explicit expected records, a source plan, and a completion criterion. Do not repeatedly research or re-enter the same fact in calendar notes, feature modules and documentation.
+
+## 6. Source verification rules
+
+- Target North American Nintendo Switch Persona 4 Golden.
+- Use in-game evidence and platform-specific sources where available.
+- Use other platform guides as supplementary evidence, with their platform stated.
+- Preserve existing source keys and the `SOURCES.md` ledger.
+- Record the exact claim supported by a source, not merely that a page was consulted.
+- Cross-check important claims independently when possible.
+- Retain source conflicts with both claims, platform context and the evidence needed to resolve them.
+- Distinguish direct observation, source-derived fact, inference, editorial recommendation and unknown.
+- Do not invent missing values to complete a schema.
+
+## 7. Spoiler and save-state boundaries
+
+Complete future research may exist in the repository. It must not be surfaced indiscriminately in the application or in chat.
+
+- Preserve the maximum seven-in-game-day future-detail boundary in the Daily Plan.
+- Preserve encounter identity confirmation and all existing per-surface spoiler filters.
+- Generic Persona, skill, fusion, enemy and equipment reference information may remain visible where already permitted by the current research specification.
+- Gate story events, future character revelations, acquisition routes and progression-sensitive details using the existing controls.
+- Do not expose hidden content through counts, search snippets, summaries, cross-links, default views or source-note previews.
+- Do not change the localStorage key, save schema, personal defaults, roster, inventory, saved plans or journal as part of research.
+- Keep the player's save and progress outside committed static research datasets.
+
+## 8. Efficient validation strategy
+
+During research batches, validate only what the change affects:
+
+- Schema and required fields.
+- Stable ID uniqueness and reference resolution.
+- Date coverage, date ordering and category denominator.
+- Duplicate records and canonical-name collisions.
+- Prerequisite/dependency references and graph integrity.
+- Source IDs, source status, platform scope and confidence.
+- Cross-domain relationships.
+- Spoiler classification and visibility metadata where relevant.
+
+During application integration, run relevant unit/targeted tests after each coherent code batch. Documentation-only and isolated data-only edits do not automatically require rerunning the entire mocked-DOM smoke suite.
+
+At the end of a research/integration phase, run one comprehensive data-integrity validation and the full required smoke suite on the exact final branch head. Do not weaken tests or skip required verification. Fewer redundant test runs must not mean less confidence.
+
+Record the test command, branch, exact commit SHA, run ID, result and what it covers. Distinguish mocked-DOM tests, static data validation, real-browser QA and GitHub Pages deployment verification.
+
+## 9. Integration contract
+
+The research datasets must be usable independently of the daily planner. The planner should query canonical records through stable IDs and date/condition relationships. It should not own a second copy of a Social Link's rank gate, a quest's reward, a book's acquisition condition, or a Persona's skill list.
+
+Before integration, produce a mapping from each canonical domain to its application consumer, identify duplicated embedded data and obsolete representations, and list missing UI behavior. Prefer incremental adapters and migrations that preserve existing functionality. No large rewrite is authorized merely because research coverage expands.
+
+## 10. Current limitations and first audit deliverables
+
+This is an architecture and scope checkpoint, not a claim that the game has now been fully researched.
+
+The next audit must produce:
+
+- A complete file-by-file data inventory with record counts and top-level schema.
+- A domain-by-domain expected denominator and research/verification status.
+- A complete playable calendar date-universe definition.
+- A cross-reference map between calendar, Social Links, quests, books, jobs, items, Persona and dungeon records.
+- A list of existing duplicate facts and the canonical owner for each.
+- A gap list distinguishing absent research from absent application functionality.
+- A staged integration plan.
+- A spoiler-safety audit plan for all existing surfaces.
+
+No 100% coverage claim is justified by the current May–November datebook or the 1–40 Persona profile slice. The present database is a strong starting foundation, not the finished full-game database.
+
+## 11. Checkpoint and change history
+
+- 2026-12-02: Adopted the user's full-game research directive. Supersedes the May 23 calendar starting restriction and the separate December–January authorization gate.
+- 2026-12-02: Audited the current PR #87 candidate tree and identified the existing canonical data files listed above. Preserved the 2,496-row wider-calendar audit and existing Persona/Social Link work as partial foundations.
+- 2026-12-02: Created a successor research branch from the current PR #87 candidate. PR #87 remains open, draft and unmerged; this branch does not merge it or change `main`.

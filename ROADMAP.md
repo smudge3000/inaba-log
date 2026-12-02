@@ -4,6 +4,11 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 
 ## Authoritative current checkpoint - v0.8.24 live; PR #87 June–July readiness candidate open (2026-12-02)
 
+## New full-game research direction (2026-12-02)
+
+The user has expanded the research scope to the entire playable Persona 4 Golden calendar and all reusable game reference systems. This supersedes the older May 23 starting restriction and separate December–January authorization gate. Preserve PR #87 and its existing research; do not restart completed audits. The next phase is a full repository/domain inventory and canonical research database foundation, followed by full-calendar and cross-domain research. Research comes before broad integration. Keep save state separate, preserve the seven-day spoiler boundary, and do not merge or deploy without explicit authorization. See [FULL_GAME_RESEARCH_DATABASE.md](FULL_GAME_RESEARCH_DATABASE.md) for the detailed plan.
+
+
 - **Repository:** `smudge3000/p0gger0n1`; default branch `main`; GitHub Pages only. Never use Netlify.
 - **Live main:** v0.8.24, cache `inaba-web-v0824-july-phone-invitations-1`, commit `ca64427297587d06be27d28c07a8838448b66063`. PR #85 is merged. Main smoke #1370 passed 771/771; GitHub Pages deployment #132 succeeded. No manual browser visual QA is claimed.
 - **PR #86:** open and unmerged; branch `docs/playthrough-first-june-july-readiness`; exact head `7ee6cb207b519d1abdf852dc5a84b792eb1c82e2`; documentation/test-only; smoke #1375 passed. Keep it separate and do not merge without explicit authorization.
