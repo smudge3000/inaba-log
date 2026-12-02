@@ -1851,6 +1851,6 @@ The source registry already contains the TenSquare3 Social Activities Breakdown,
 - Movie invitation triggers from Neoseeker (Chie, Yukiko, Kanji and Rise) are stored separately from movie outing route-date examples. The current route-date index contains seven source-specific dates across Neoseeker and TenSquare3; none proves that an invitation was accepted.
 - Incoming phone invitations, direct invitations, text/movie prompts and accepted-invite phone follow-ups are distinct. The six incoming phone-invitation dates are not interchangeable with the six accepted-invite follow-up conditions.
 - November 22–24 outing/visit records preserve the Yosuke/Daisuke follow-up and the Nanako-visit choices. The November 23 route requires accepting Yosuke's November 22 invitation; other visit choices remain alternatives.
-- Thirty-five sample walkthrough comparisons retain separate daytime and nighttime candidate pools. They compare specific selected-route actions against candidate lists but do not certify an entire date's candidate set. The sixteen Adachi checks remain a separate targeted audit.
+- Thirty-four sample walkthrough comparisons retain separate daytime and nighttime candidate pools. They compare specific selected-route actions against candidate lists but do not certify an entire date's candidate set. The sixteen Adachi checks remain a separate targeted audit.
 
 The July 17–31 independent event-anchor audit does not change any of the fifteen row classifications.

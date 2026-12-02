@@ -779,6 +779,7 @@ const augustNovemberWalkthroughCandidateSampleAudit = Object.fromEntries(
       weatherForecastPeriodOrder:["morning","afternoon","evening"],
       freeTimeSlots:datebookRecord?.freeTime||null,
       candidatePoolCompleteness:"not_established",
+      platformLimitation:"TenSquare3 is an Xbox Series X selected-route guide; the Neoseeker monthly candidate lists are a separate reference with no verified platform/version parity. Candidate lists are not exhaustive.",
       wholeDateCandidateSetCrossChecked:false,
       note:row.note,
       sources:[({ "08":"neoseekerAugust","09":"neoseekerSeptember","10":"neoseekerOctober","11":"neoseekerNovember" })[row.month],"tenSquareMonthlyWalkthroughXbsx"]

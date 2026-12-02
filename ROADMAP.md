@@ -1106,7 +1106,7 @@ Completed in this pass:
 - Expanded August–November optional evening hangouts to 267 per-link sequence candidates across 12 Social Links and 75 unique dates, retaining the separate 21-date route example.
 - Added incoming phone invitation triggers, accepted-invite follow-ups, Day Off Invite index distinctions, movie invitation/date distinctions, and November 22–24 outing follow-ups.
 - Added 46 Neoseeker party-member scooter ride date/character candidates and preserved five matching TenSquare3 route examples.
-- Expanded the partial daytime/nighttime walkthrough candidate comparisons to 35 dates; retained the 16 targeted Adachi checks without broadening their meaning.
+- Expanded the partial daytime/nighttime walkthrough candidate comparisons to 34 dates; retained the 16 targeted Adachi checks without broadening their meaning.
 
 Current priority order:
 1. Continue the remaining 70-date walkthrough candidate reconciliation, keeping daytime/nighttime candidates, route examples, prerequisites, weather, rank, story restrictions and guaranteed appearances separate.

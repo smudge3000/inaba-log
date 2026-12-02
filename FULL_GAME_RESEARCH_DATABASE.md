@@ -465,7 +465,7 @@ Classroom/cooking remains a separate evidence category: 95 not researched, 27 in
 
 ### Walkthrough candidate reconciliation
 
-The walkthrough category currently contains 51 not-researched, 164 indexed/unverified, 3 source-conflict and 88 source-cross-checked cells. The August–November 122-date reference index remains indexed/unverified except for separately recorded targeted checks. Thirty-five partial date samples now compare Neoseeker daytime and nighttime candidate pools against TenSquare3 selected-route actions. These are partial route comparisons only: they do not certify every candidate on those dates or promote the full date to source-cross-checked. The existing 16 Adachi date/slot checks remain separate and unchanged. The broader 70-date candidate-reconciliation workstream is still open.
+The walkthrough category currently contains 51 not-researched, 164 indexed/unverified, 3 source-conflict and 88 source-cross-checked cells. The August–November 122-date reference index remains indexed/unverified except for separately recorded targeted checks. Thirty-four partial date samples now compare Neoseeker daytime and nighttime candidate pools against TenSquare3 selected-route actions. These are partial route comparisons only: they do not certify every candidate on those dates or promote the full date to source-cross-checked. The existing 16 Adachi date/slot checks remain separate and unchanged. The broader 70-date candidate-reconciliation workstream is still open.
 
 ### Evening hangouts
 
