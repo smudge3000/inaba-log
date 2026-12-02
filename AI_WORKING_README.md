@@ -1,19 +1,21 @@
-# CURRENT HANDOFF — v0.8.20 live; PR #82 July job-shift audit pending (2026-12-01)
+# CURRENT HANDOFF — v0.8.21 live; PR #83 July optional-outings audit in progress (2026-12-02)
 
 ## Repository and publication
 
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
-- Current main commit: `ebc87dda6ae4919b85cd58a173688a86b8bfbb51` (PR #81).
-- Main app version: v0.8.20; live service-worker cache: `inaba-web-v0820-july-npc-names-1`.
-- PR #81 exact-head smoke #1332 and post-merge main smoke #1333 passed **756/756**; GitHub Pages deployment #128 succeeded.
-- PR #82, “Complete July 1–31 part-time job shift audit,” is open on branch `audit/july-job-shifts`; current branch tip is `77998cf8e3bb5e67cccfaac73aad9f14030237e0`. It is **not merged or live**.
-- PR #82 smoke #1343 [run 46773753768](https://github.com/smudge3000/p0gger0n1/actions/runs/46773753768) failed **762/765** on three stale documentation assertions. Smoke #1344 [run 46773935249](https://github.com/smudge3000/p0gger0n1/actions/runs/46773935249) then failed **763/765** because two of those assertions still expected outdated wording. The candidate-branch documentation and assertions have since been adjusted. Exact-head smoke #1346 [run 46776251774](https://github.com/smudge3000/p0gger0n1/actions/runs/46776251774) passed **765/765** on the previous head `439c8c2d71166e8993b250a0ae0a9b19ac34c608`. Final exact-head smoke #1347 [run 46776415591](https://github.com/smudge3000/p0gger0n1/actions/runs/46776415591) passed **765/765** on the current head `77998cf8e3bb5e67cccfaac73aad9f14030237e0`; all job steps succeeded.
-- The earlier Pub Dishwasher source assertion was corrected: Quest Compendium now lists the job but does not state a stat gate. The final exact-head smoke requirement is satisfied; review the current full diff and verify the head again immediately before squash merge.
-- PR #79 published July books and shop stock. PR #81 published named July daytime/nighttime NPC candidates across all 31 dates. PR #82 is the candidate job-shift batch.
-- Live main July counts remain 233 not researched and 7 source conflicts. PR #82 candidate counts are 202 not researched and 38 source conflicts after classifying 31 job-shift rows as source_conflict. Do not describe candidate counts as live until merged.
-- No manual browser visual QA has been performed or claimed.
+- Current main commit: `190295452519e1c41eda8eddb4e8045fd6a5006d` (PR #82 squash merge).
+- Main app version: v0.8.21; live service-worker cache: `inaba-web-v0821-july-job-shifts-1`.
+- Post-merge main smoke #1350 [run 46778089126](https://github.com/smudge3000/p0gger0n1/actions/runs/46778089126) passed **765/765**; GitHub Pages deployment #129 [run 46778087498](https://github.com/smudge3000/p0gger0n1/actions/runs/46778087498) succeeded. No manual browser visual QA is claimed.
+- PR #82, “Complete July 1–31 part-time job shift audit,” is merged and published. All 31 job-shift rows remain source conflicts because the Pub Dishwasher gate/pay disagreement is unresolved; this does not mean every other job schedule is disputed.
+- Current candidate: branch `audit/july-optional-outings`, proposed PR #83, app version v0.8.22 and cache `inaba-web-v0822-july-optional-outings-1`. It is not merged or live. Verify the final exact branch head and its smoke run before any merge.
+- PR #83 classifies all 31 July other-optional-outings dates and adds a cross-checked July 1 Yosuke movie invitation trigger. Candidate July counts: 172 not researched, 54 indexed/unverified, 72 verified no entry, 41 source conflicts, 48 source cross-checked, 15 conditional and 1 save-dependent. The wider candidate matrix: 1,564 not researched, 231 indexed/unverified, 409 verified no entry, 154 source conflicts, 90 source cross-checked, 37 conditional and 11 save-dependent.
+- Optional outing findings: July 9 and 12 neighborhood scooter rides; July 16 Yosuke's Dumminator II movie outing; July 26–28 scooter long-ride timing/type disagreements across standard, New Game Plus and Steam guide routes. July 1's room-entry text is the invitation trigger, not the outing. Keep scooter ride count, Courage, Okina access, route and unlock state conditional.
+- July 2–3 Sun invitation timing, July 3 day-off weekday/date discrepancy, July 15 club-dependent Strength requirements, July 16 study candidate-list disagreement and July 17 conditional group study/invitation remain unresolved and must be preserved.
+- PR #79 published July books and shop stock; PR #81 published named July daytime/nighttime NPC candidates; PR #82 published July job shifts. Do not restart these audits.
+- No unrelated app features until July is complete. Remaining priorities: missable reminders/rewards, special day-off invitations, phone invitations and triggers, conditional evening activities, and date-specific walkthrough references. Audit all 31 dates across all 13 categories and preserve all seven states.
+
 
 ## User progress and spoiler boundary
 
