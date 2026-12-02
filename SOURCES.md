@@ -1514,3 +1514,96 @@ The July job-shift category now contains potential candidates for all 31 dates. 
 - **State separation:** job-board availability, applying, acceptance, meeting the stat gate, permission to leave home at night, working a shift, and Social Link activation are separate. No acceptance, shift completion, or Social Link rank is inferred or saved as player progress.
 
 All 31 July job-shift rows are classified `source_conflict` because the Pub Dishwasher requirement/pay disagreement remains unresolved. This is not a claim that all other job schedules conflict. The data is general Persona 4 Golden research, not direct North American Switch observation.
+
+## June–July playthrough readiness reconciliation — 2026-12-01
+
+This research batch makes the existing daily planner more actionable without changing the save schema, localStorage, calendar category count or spoiler window.
+
+### June date-specific walkthrough-reference audit
+
+The previous 27 indexed/unverified and 3 source-conflict walkthrough-reference rows were initially being populated from the same shared monthly verification.sources registry on every date. Those rows did not, by themselves, prove that 30 independently cited daily references existed.
+
+The audit now uses each date's availabilitySource, availabilityNotes, named dayLinks and nightLinks to identify the corresponding **June N daily section** of the Neoseeker walkthrough. It displays the actual daytime/nighttime candidate names and locations when present, and explicitly says when the guide lists no regular candidates for a slot. Empty candidate lists are not proof that nothing else can be done.
+
+- **27 dates:** indexed/unverified date-specific sections. Neoseeker's June page is searchable/indexed, but direct page retrieval returned HTTP 403; the extracted candidate lists are not direct North American Switch observations.
+- **June 11 and June 12:** source-conflict rows because the Yukiko phone-trigger date is disputed (Zoel places the call June 11; the Golden calendar marks Phone 1 on June 12). Keep the June 12 outing conditional on accepting the call.
+- **June 27:** source-conflict row because the fusion forecast differs (Golden calendar: Jester; SAMURAI GAMERS: Hunger).
+- SAMURAI GAMERS' June walkthrough and the Japanese-guidebook-derived Golden calendar are used to cross-check fixed events, dates and schedule restrictions; they are not treated as proof that every Neoseeker meeting candidate is guaranteed.
+- Named alternatives remain explicit: Kou/Basketball versus Daisuke/Soccer, and Ayane/Music versus Yumi/Drama. A daily candidate is not a guaranteed appearance or rank-up.
+
+Sources: [Neoseeker June walkthrough](https://www.neoseeker.com/p4golden/June) (indexed excerpts; direct retrieval blocked); [SAMURAI GAMERS June walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-june-walkthrough/); [Megami Tensei Wiki Golden calendar](https://megatenwiki.com/wiki/Calendar_(Persona_4_Golden)).
+
+### June job-shift reconciliation
+
+June's 30 job-shift rows should no longer all be marked source-conflict merely because Pub Dishwasher has a disputed gate. The overall category is now **conditional_entry**; the Pub Dishwasher disagreement stays localized inside that job's own description.
+
+| Job | Schedule | Gate / condition |
+| --- | --- | --- |
+| Envelope Constructor | Daily, at home | Diligence; no stat gate listed |
+| Translator | Daily, at home | Knowledge Rank 2 in stronger-ranked sources; some sources omit the rank |
+| Origami Crane Folder | Daily, at home | Diligence Rank 2; raises Understanding; unpaid |
+| Daycare Assistant | Monday/Friday/Saturday afternoons | Good weather; rain blocks the shift; Eri's Temperance link begins after the second shift |
+| Hospital Janitor | Wednesday/Thursday/Friday nights | Diligence Rank 3 / Strong; Sayoko's Devil link begins after the second shift |
+| Tutor | Tuesday/Thursday/Saturday nights | Understanding Rank 5 / Saintly; Shu's Tower link begins after the first tutoring session |
+| Pub Dishwasher | Any night from May 25 in Golden | Stat gate disputed: Understanding Rank 2 (Megami Tensei Wiki), Understanding with no rank (hXcHector), Reliable / Rank 3 (Neoseeker indexed excerpt), or no stated gate (RPG Site, Quest Compendium, Final Weapon). Vita GameFAQs' April 23 entry is not the Golden-specific May 25 unlock date. |
+
+June datebook candidate shifts:
+- Daycare: June 11, 13, 20, 24 and 27.
+- Hospital: June 1–3, 9–10, 15–16, 24 and 29–30.
+- Tutor: June 7, 9, 11, 16, 28 and 30; June 2 and 25 remain rainy-night caveats.
+- At-home jobs remain flexible where the story permits. Applying, accepting, meeting a stat gate, receiving permission to leave home, completing a shift and activating the linked Social Link are separate states.
+- June 25: if the player rescues Rise that day, the evening story sequence blocks a Tutor shift. Tutoring is only a candidate if the rescue is deferred, and the rainy-night disagreement still applies.
+
+The localized job disagreement does not make the Daycare, Hospital Janitor or Tutor weekday schedules disputed. These remain schedule candidates, not accepted jobs or completed work.
+
+### June date-specific corrections and preserved conflicts
+
+- **June 1:** Yosuke's Junes Apron costume is obtained from the seedling seller. Dojima's optional Junes shopping/conversation depends on clearing the current dungeon.
+- **June 3:** Quest 20, Please Feed the Cat, opens after Quest 18 and rewards The Punk's Way. The cat can be fed after the unlock date; June 11 is not the only completion opportunity. Sources: [Megami Tensei Wiki — Please Feed the Cat](https://megatenwiki.com/wiki/Please_Feed_the_Cat), [RPG Site quest guide](https://www.rpgsite.net/feature/9890-persona-4-golden-quests-guide-complete-quest-walkthroughs-and-rewards).
+- **June 5:** Bug-net chain begins; Quests 23–25 open. Tanaka's Inaba Trout bundle is useful preparation for Quest 32. Sources: [GameFAQs PS4 quest guide](https://gamefaqs.gamespot.com/ps4/370927-persona-4-golden/faqs/68730), [SAMURAI GAMERS June walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-june-walkthrough/).
+- **June 7–8:** Naoki's Health Association introduction occurs June 7; the Hanged Man link still requires follow-up conversations and Understanding Rank 3. The Intolerant Officer spawns June 7 and can be fought after the next TV entry, with Iron Plate and Courage +1 as the listed reward. Quest 26's start date differs (GameFAQs PS4 quest list: June 7; Neoseeker June daily walkthrough: June 8). Do not collapse the spawn date, fight opportunity and quest date into one event. Sources: [Neoseeker June walkthrough](https://www.neoseeker.com/p4golden/June), [GameFAQs PS4 quest guide](https://gamefaqs.gamespot.com/ps4/370927-persona-4-golden/faqs/68730), [Megami Tensei Wiki TV World](https://megatenwiki.com/wiki/TV_World).
+- **June 8–9:** Scooter-license story precedes practical use. Three rides are needed; the third ride unlocks Okina City and Shichiri Beach without consuming a time slot. Kanji's Emperor link and bug catching become practical after their introduction steps. Quests 29 and 30 open June 9.
+- **June 9 / Quest 30:** Please Find My Younger Twin opens and begins a branching quest chain. Complete it early; see the chain reconciliation below.
+- **June 11:** Quest 19 and Quest 31 open; Golden bookstore additions are Forever Macho, 100 Ghost Stories and Catching Bugs. The Yukiko phone-trigger date remains disputed with June 12.
+- **June 14:** Quest 32, Acquire Inaba Trout, opens at Daidara; the fish can be caught or bought from the June 5 Tanaka offer.
+- **June 17–18:** Campout occupies normal free time. The June 17 Courage Rank 4 / Daring and Expression Rank 3 / Persuasive responses are separate choices; June 18 has a separate Chie-or-Yukiko relationship response.
+- **June 13 classroom answer:** Anaerobics (choice 1) is supported by Neoseeker, RPG Site, Push Square, PC Gamer, Steam, GameFAQs and GameRiv. SAMURAI GAMERS' June page places the July 13 brain-freeze answer on June 13; its July guide and the other answer guides place Sphenopalatine ganglioneuralgia on July 13. Use Anaerobics on June 13. Sources: [Neoseeker June](https://www.neoseeker.com/p4golden/June), [RPG Site answers](https://www.rpgsite.net/feature/9825-persona-4-golden-answers-school-class-quiz-classroom-test-and-exam-questions-and-solutions), [Push Square answers](https://www.pushsquare.com/guides/persona-4-golden-exam-answers-all-school-questions-answered), [PC Gamer answers](https://www.pcgamer.com/persona-4-golden-classroom-quiz-answers/), [GameFAQs Vita school answers](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/68731), [SAMURAI GAMERS June](https://samurai-gamers.com/persona-4-golden/p4g-june-walkthrough/).
+- **June 28:** Bookstore additions are Short on Cash and Expert Fishing.
+- **June 29:** Hamburger lunch's good preparation is “Cut a hole and look for juice.” Neoseeker's June 29 entry says Quest 32 is available, but Quest 32 is already listed from June 14 by RPG Site and other quest references; do not treat June 29 as a second unlock.
+- **June 30:** Quest 33, Acquire a Silver Lump, opens after Quest 6 and rewards two Uplifting Radios. Quest 34, Acquire Hard Boots, is listed for July 3 by RPG Site and the Golden quest page, while the SAMURAI June walkthrough appears to place it in the June 30 entry. The tracker retains July 3, but the discrepancy remains documented. Sources: [RPG Site quest guide](https://www.rpgsite.net/feature/9890-persona-4-golden-quests-guide-complete-quest-walkthroughs-and-rewards), [Megami Tensei Wiki — Acquire Hard Boots](https://megatenwiki.com/wiki/Acquire_Hard_Boots), [SAMURAI GAMERS June](https://samurai-gamers.com/persona-4-golden/p4g-june-walkthrough/).
+
+### Quest 30 twin-chain reconciliation
+
+The chain is a **branching graph**, not a single linear sequence:
+
+- Quest 30 — Please Find My Younger Twin (June 9) branches to:
+  - Quest 35 — Carbon Copy (July 13) → Quest 36 — Carbon Copy Part 2 (August 22) → Quest 52 — A Twin's Independence (October date disputed).
+  - Quest 43 — Experiments in Telepathy (September 5).
+- Quest 53 — Experiments in Telepathy Part 2 (October 31) follows the Quest 43 and Quest 52 branches according to the Golden quest pages. RPG Site lists Quest 52 only as its prerequisite.
+
+Disagreements retained:
+- Quest 30, 35, 36 and 43: RPG Site lists completion before November 17; the Golden quest pages list availability through November 23.
+- Quest 52: RPG Site lists October 9, Quest 28 as prerequisite and a November 17 cutoff; Zoel lists October 12; the Golden quest page lists October 13 and Carbon Copy Part 2 (Quest 36) as its previous quest.
+- Quest 53: Golden quest page lists both Quest 43 and Quest 52 as previous quests and availability through November 23; RPG Site lists Quest 52 only and no separate November 17 cutoff.
+- The tracker keeps Quest 52 as Quest 36-dependent and Quest 53 as Quest 52-dependent so it does not hide a potentially available request. For a completionist route, finish **both branches** and target November 16 for the whole chain. This is a conservative safety target, not a claim that every source agrees on the exact expiry.
+
+Sources: [RPG Site quest guide](https://www.rpgsite.net/feature/9890-persona-4-golden-quests-guide-complete-quest-walkthroughs-and-rewards); [Quest 30](https://megatenwiki.com/wiki/Please_Find_My_Younger_Twin); [Quest 35](https://megatenwiki.com/wiki/Carbon_Copy); [Quest 36](https://megatenwiki.com/wiki/Carbon_Copy,_Part_2); [Quest 43](https://megatenwiki.com/wiki/Experiments_in_Telepathy); [Quest 52](https://megatenwiki.com/wiki/A_Twin%27s_Independence); [Quest 53](https://megatenwiki.com/wiki/Experiments_in_Telepathy_Part_2).
+
+### July missable, preparation and conditional-time audit
+
+The July missables field now separates actual missables from optional encounters and schedule restrictions:
+
+- **July 9 — critical rescue deadline:** retain prominently.
+- **July 12 — Momentary Child:** optional Marukyu Striptease boss; Bear Claw and Courage +1. This is an optional encounter, not a one-day missable.
+- **July 12 — Quest 27:** Acquire a Charmed Veil opens after Quest 26; the reward is five Chest Keys.
+- **July 15 — invitation trigger:** check the protagonist's bedroom and accept the conditional July 17 Strength invitation.
+- **July 17 — Poly-land:** genuine conditional/missable book reward. Keep the “You're allergic to math” versus “I'm allergic to math” wording disagreement and route-specific Strength thresholds.
+- **July 18 — exam preparation target:** reach Knowledge Rank 4 (Professor) by the end of the day to qualify for first place if the answers are correct. Exams run July 19–23; results are posted July 25.
+- **July 25 — exam rewards:** first place is listed with ¥40,000 from Dojima, Paper Armband from Nanako, three Magic Mirrors from the history teacher and +3 relationship points for every Social Link. Top 10 has a smaller reward tier.
+- July 19/23 exam restrictions and July 29–31 conditional dungeon-clear evenings are schedule/preparation notes, not missable rewards.
+
+The eight previously audited optional July evening-hangout dates remain intact. July 29–31 retain conditional evening slots: the evening is unavailable if that is the dungeon-clear day, not automatically blocked on all three dates.
+
+Sources: [Megami Tensei Wiki TV World / optional bosses](https://megatenwiki.com/wiki/TV_World); [GameFAQs PS4 quest guide](https://gamefaqs.gamespot.com/ps4/370927-persona-4-golden/faqs/68730); [RPG Site exam answers](https://www.rpgsite.net/feature/9825-persona-4-golden-answers-school-class-quiz-classroom-test-and-exam-questions-and-solutions); [Push Square exam answers](https://www.pushsquare.com/guides/persona-4-golden-exam-answers-all-school-questions-answered); [SAMURAI GAMERS July walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-july-walkthrough/); [Neoseeker July walkthrough](https://www.neoseeker.com/p4golden/July).
+
+**Platform/confidence note:** North American Nintendo Switch remains the target. Neoseeker, Vita GameFAQs and XBSX-labelled TenSquare3 material are supplementary Golden references, not direct Switch observations. Keep route/save-dependent conditions and unresolved source disagreements visible. No save schema, localStorage, or personal-progress state was changed.
