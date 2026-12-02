@@ -253,6 +253,14 @@ Use Neoseeker as a route-oriented candidate source where accessible/indexed, Zoe
 
 Do not resolve these by guessing. Add a source-complete no-entry classification only when the relevant category has actually been checked; otherwise preserve not researched, indexed/unverified, conditional, save-dependent or source-conflict states. No direct Switch observation is implied by this audit kickoff.
 
+### Independent walkthrough cross-check of the indexed Neoseeker dates
+
+Neoseeker's June page still returns HTTP 403 on direct retrieval, but current search-index results expose extensive date-by-date text, including its named daytime/nighttime candidates and practical June instructions. A newly opened independent [GameFAQs TenSquare3 XBSX June walkthrough](https://gamefaqs.gamespot.com/switch/371758-persona-4-golden/faqs/81937/june) is available as a full June 1–30 route, with locations, jobs, quests, item preparation, story restrictions and time-slot actions. It is labelled XBSX, not a direct North American Switch playthrough. Its selected route actions are not an exhaustive NPC availability list. Use it to cross-check actionable plans and identify disagreements, but do not promote all 27 Neoseeker candidate references from indexed/unverified to source-cross-checked merely because an independent route exists. The indexed Neoseeker candidate list remains source-specific and is not guaranteed availability.
+
+### July 29–31 conditional evenings
+
+The Golden calendar marks the July 29, 30 and 31 evening slots conditional: free time is unavailable only when that date is the day Void Quest is cleared. Neoseeker's route clears Void Quest on July 29 and records the Investigation Team story evening (including the Rise relationship response and Star rank 4); its July 30–31 candidate lists are ordinary alternatives after that clear. TenSquare3's XBSX route records a Nanako evening on July 29 rather than a same-day dungeon-clear event, demonstrating why July 29 cannot be treated as universally blocked. Keep all three dates conditional on the player's actual clear date; do not convert the source author's route into a fixed story restriction. XBSX and Neoseeker guide evidence is not direct Switch observation. Sources: [Golden calendar](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden); [Neoseeker July](https://www.neoseeker.com/p4golden/July); [TenSquare3 XBSX July](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/july).
+
 
 ## Persona Index search behavior and reference visibility (v0.8.10 published)
 
