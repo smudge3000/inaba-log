@@ -1792,3 +1792,19 @@ Next: review the remaining 2,172 not-researched early and May–November cells, 
 - Golden Calendar and TenSquare3 agree on all 29 positive October/November date/effect rows. Keep weekday metadata errors explicit: Oct 16, Oct 23, Nov 13 and Nov 20 are labelled Monday by both tables but are Sundays. Do not turn those into date/effect conflicts.
 - Full grid: 2,030 not researched, 97 indexed/unverified, 1,285 verified no-entry, 146 conditional, 94 conflicts, 12 save-dependent, 314 cross-checked.
 - `tests/smoke.cjs` now has 778 checks after adding October/November forecast regression assertions and updating aggregate expectations. Full suite not run; workflow excludes `research/**`. Run at the next appropriate milestone.
+
+
+## Next research priorities after the August–November batches — 2026-12-02
+
+Updated remaining `not_researched` category gaps:
+
+| Category | Remaining |
+|---|---:|
+| Walkthrough references | 192 |
+| Study activities | 188 |
+| Fusion forecasts | 46 |
+| Classroom/cooking | 144 |
+| Evening hangouts | 164 |
+| Optional outings | 164 |
+
+Do not repeat the completed August–November fusion-forecast audit or September classroom/cooking audit. Continue with the largest remaining month/category gaps, particularly August–November, preserving all existing classifications, source conflicts, applicability states and platform limitations. Current full-grid unknowns: 2,030/3,978.
