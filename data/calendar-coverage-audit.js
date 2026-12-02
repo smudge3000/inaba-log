@@ -563,7 +563,7 @@ function calendarCoverageJobShiftRecord(date, record, month) {
     }
   }
   if (date === "2011-06-25") { const tutor = candidates.find(x => x[0] === "Tutor"); if (tutor) tutor[2] += " If you rescue Rise today, the evening story sequence occupies the slot; tutoring is only a candidate if you defer the rescue, and rainy-night availability remains disputed."; }
-  const detail = "Potential shift candidates for " + weekday + ": " + candidates.map(x => x[0] + " — " + x[2]).join(" ") + " These are schedule candidates only. Applying for a job, accepting it, meeting its stat gate, receiving permission to leave home at night, completing an actual shift and activating a job-linked Social Link are separate states. Fixed story events or unavailable time slots can block a listed shift; no job acceptance or completed shift is assumed. Pub Dishwasher gate, unlock-date and pay claims remain disputed across Golden guides. This is a localized conflict; it does not mean every other job schedule is disputed.";
+  const detail = "Potential shift candidates for " + weekday + ": " + candidates.map(x => x[0] + " — " + x[2]).join(" ") + " These are schedule candidates only. Applying for a job, accepting it, meeting its stat gate, receiving permission to leave home at night, completing an actual shift and activating a job-linked Social Link are separate states. Fixed story events or unavailable time slots can block a listed shift; no job acceptance or completed shift is assumed. Pub Dishwasher gate, unlock-date and pay claims remain disputed across Golden guides; this remains a localized source_conflict and does not mean every other job schedule is disputed.";
   return {
     value:candidates,
     detail,
