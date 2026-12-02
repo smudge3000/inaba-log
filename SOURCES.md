@@ -1682,3 +1682,9 @@ Sources: [Megami Tensei Wiki TV World / optional bosses](https://megatenwiki.com
 **Sources consulted:** [SAMURAI GAMERS July walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-july-walkthrough/); [GameFAQs TenSquare3 July guide (XBSX-labelled)](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/july); [Steam Community achievement walkthrough](https://steamcommunity.com/sharedfiles/filedetails/?id=2671023876); [Megami Tensei Wiki Golden calendar](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden). The Steam guide is a PC community route; TenSquare3 is XBSX-labelled; the Golden calendar is Japanese guidebook-derived and warns of date/availability discrepancies. The Neoseeker source remains indexed-only in this audit.
 
 This evidence improves confidence in several dated event anchors and identifies a weekday transcription error in one secondary source. It does **not** resolve the Neoseeker candidate-list retrieval gap, change any of the fifteen row classifications, change the 403-row July state counts, or authorize repeating the completed July evening-hangout audit.
+
+
+## June 26 Kingpin Duster prerequisite wording — 2026-12-02
+
+The June 26 date note now states the practical sequence explicitly: **obtain the Kung Fu Costume first, then make three additional good-mood Fox visits** for the Kingpin Duster. This is a wording clarification to prevent the earlier shorthand (“requires the Kung Fu Costume and three good-mood Fox visits”) from being read as an unordered or simultaneous requirement. The Kingpin Duster remains a Fox reward, not Croco Fur stock. Earliest-date and route/timing claims remain source-dependent (the consulted references list different earliest dates); the clarification does not claim a universal reward date or direct North American Switch observation. The June 26 smoke assertion protects the ordered wording, but the suite has not been run on the current PR head.
+
