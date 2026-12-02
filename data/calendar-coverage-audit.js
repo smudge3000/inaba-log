@@ -1002,7 +1002,7 @@ function calendarCoverageDateApplicability(date,key) {
   if(routeRange) return "conditional";
   const storyWindow=universe?.applicabilityModel?.storyOccupiedAndRestrictedWindows?.find(x=>date>=x.startDate&&date<=x.endDate);
   const state=storyWindow?.state||"";
-  if(["story_occupied","story_return_date","special_event_restricted","restricted_movement","story_transition","story_only_packing"].includes(state)&&socialTimeCategories.includes(key)) return "restricted";
+  if(["story_occupied","story_return_date","special_event_restricted","restricted_movement","story_transition","story_only_packing","exam_restricted","late_story_and_event_window","final_playable_day"].includes(state)&&socialTimeCategories.includes(key)) return "restricted";
   if(state==="deadline_day_restricted"&&socialTimeCategories.includes(key)) return "conditional";
   const late=typeof laterDay==="function"?laterDay(date):null;
   if(late) {
