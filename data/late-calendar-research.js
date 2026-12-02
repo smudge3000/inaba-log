@@ -148,9 +148,11 @@ lateCalendarResearchDateLabels.forEach(date=>{
 const lateCalendarMissables = {
   "2011-12-03":{status:"save_dependent",value:"Preserve a separate save before the major early-December route/ending decision sequence; the sequence is not ordinary free time."},
   "2011-12-07":{status:"conditional_entry",value:"A one-time social-progression branch is available under its rank and dialogue conditions. Keep the exact identity and dialogue behind the existing spoiler safeguards."},
+  "2011-12-08":{status:"conditional_entry",value:"The next dungeon becomes accessible; clearing it immediately advances the calendar. Preserve the conservative December 22 event cutoff and December 24 absolute deadline as separate facts."},
   "2011-12-22":{status:"conditional_entry",value:"Conservative recommended cutoff for preserving the Christmas Eve event; distinct from the absolute dungeon deadline on December 24."},
   "2011-12-23":{status:"source_conflict",value:"Last-day requirement for the Hollow Forest unlock is source-disputed: the guidebook-derived calendar cites December 23, while other guides phrase the Marie deadline as December 24 or before the dungeon clear. Preserve both claims."},
   "2011-12-24":{status:"conditional_entry",value:"Absolute Magatsu Inaba rescue deadline. The Christmas Eve event has a stricter conservative cutoff; do not conflate the two."},
+  "2011-12-26":{status:"conditional_entry",value:"Story transition precedes the fixed December 27–30 skipped interval; keep this date as reached and do not create four ordinary daily entries for the skipped labels."},
   "2012-01-02":{status:"save_dependent",value:"If the relevant Aeon progression is complete, speak to Margaret in the Velvet Room and accept the search prompt to preserve the later optional dungeon route."},
   "2012-01-10":{status:"conditional_entry",value:"Quests 60–64 become available in the consulted walkthrough; the Black Frost doll can be won from the crane game through February 5. Quest access and item collection are separate."},
   "2012-01-23":{status:"conditional_entry",value:"Quest 69, the final numbered quest, becomes available. This is an unlock date, not proof the player has the prerequisites or completed it."},
@@ -165,17 +167,25 @@ Object.entries(lateCalendarMissables).forEach(([date,record])=>lateCalendarResea
   sources:date.startsWith("2011-12-")?["goldenCalendar","tenSquareDecemberXbsx","neoseekerDecember","questCompendiumDecember"]:date.startsWith("2012-01-")?["tenSquareJanuaryXbsx","neoseekerJanuary","zoelWalkthrough","questCompendiumJanuary"]:date.startsWith("2012-02-")?["goldenCalendar","tenSquareFebruaryXbsx","neoseekerFebruary","questCompendiumFebruary"]:["tenSquareMarchXbsx","neoseekerMarch","questCompendiumMarch"]
 }));
 
-// Invitation event dates are not the same as phone-call trigger dates.
-const lateCalendarDayOffInvites = {
-  "2011-12-23":{status:"conditional_entry",value:"Christmas Eve invitations are presented to eligible current romantic relationships; the event itself is on December 24. The default group scene is a separate fallback."},
-  "2012-01-01":{status:"save_dependent",value:"New Year's date invitations are relationship-dependent; the consulted guide notes that Marie does not receive the same date scene."},
-  "2012-02-14":{status:"save_dependent",value:"Valentine's date invitations and event scenes depend on relationship state and the player's selection."}
-};
-Object.entries(lateCalendarDayOffInvites).forEach(([date,record])=>lateCalendarResearchSet(date,"dayOffInvites",{
-  status:record.status,applicability:"conditional",value:record.value,
-  detail:record.value+" Candidate availability is not guaranteed on every save.",
-  sources:["tenSquareDecemberXbsx","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","neoseekerDecember","neoseekerJanuary","neoseekerFebruary"]
+// The full Social Activities Breakdown's Day Off Invites index ends on October 31.
+// Seasonal Christmas/New Year/Valentine invitations are recorded separately below as
+// invitation triggers; they are not ordinary Day Off Invite events.
+lateCalendarResearchDateLabels.forEach(date=>lateCalendarResearchSet(date,"dayOffInvites",{
+  status:"verified_no_entry",applicability:"not_applicable",value:[],
+  detail:"The consulted complete Social Activities Breakdown lists no Day Off Invite event for this date; its final indexed ordinary Day Off Invite is October 31. Seasonal Christmas, New Year and Valentine's date invitations are tracked separately under invitationTriggers.",
+  sources:["tenSquareSocialActivities","goldenCalendar"]
 }));
+
+// The per-link Optional Events index contains no late-game phone-call invitations.
+// Seasonal text/date invitations are not phone calls and remain in invitationTriggers.
+lateCalendarResearchDateLabels.forEach(date=>lateCalendarResearchSet(date,"phoneInvitations",{
+  status:"verified_no_entry",applicability:"not_applicable",value:[],
+  detail:"No phone-call invitation is listed for this date in the consulted per-link Optional Events index. Seasonal date/text invitations are separate events and are recorded under invitationTriggers; this is a source-scoped no-entry, not a claim that no dialogue or invitation text occurs.",
+  sources:["tenSquareOptionalEvents","tenSquareSocialActivities"]
+}));
+
+// Invitation event dates are not the same as phone-call trigger dates.
+const lateCalendarDayOffInvites = {};
 const lateCalendarInvitationTriggers = {
   "2011-12-23":{status:"conditional_entry",value:"Christmas Eve invite prompt occurs on December 23 for eligible relationships; keep the invitation trigger separate from the December 24 outing."},
   "2012-01-01":{status:"conditional_entry",value:"New Year's date invitations are issued on January 1 during the special New Year sequence."},
@@ -226,7 +236,7 @@ lateCalendarEveningHangoutDates.forEach(date=>lateCalendarResearchSet(date,"even
 }));
 
 // Explicit study-event candidates, separate from ordinary room/library studying.
-["2012-02-03","2012-02-04"].forEach(date=>lateCalendarResearchSet(date,"studyActivities",{
+["2012-01-31","2012-02-01","2012-02-02","2012-02-03","2012-02-04"].forEach(date=>lateCalendarResearchSet(date,"studyActivities",{
   status:"conditional_entry",applicability:"available",
   value:"A character-specific Study event is listed in the per-link optional-event index; it is not a generic guarantee that the protagonist can study with any character.",
   detail:"The source index lists a Study-type optional Social Link event for this date. Character and route prerequisites remain attached to the source entry.",
