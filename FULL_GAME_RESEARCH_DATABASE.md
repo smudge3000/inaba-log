@@ -371,7 +371,7 @@ The batch upgrades ten existing indexed/unverified cells to cross-checked/condit
 
 ### Evidence regression coverage — 2026-12-02
 
-Updated `tests/smoke.cjs` to reflect the current audited aggregate totals and added four regression checks for the August fusion forecasts, the two retained August conflicts, September fusion forecasts, and September classroom/cooking applicability. The smoke test now contains 776 `check()` assertions (up from 772). The full smoke suite was not run in this research batch; targeted syntax and audit-record validation were performed instead. The existing GitHub Actions workflow targets `main` and `feat/**`, not this `research/**` branch.
+Updated `tests/smoke.cjs` to reflect the current audited aggregate totals and added four regression checks for the August fusion forecasts, the two retained August conflicts, September fusion forecasts, and September classroom/cooking applicability. The smoke test now contains 778 `check()` assertions (up from 772). The full smoke suite was not run in this research batch; targeted syntax and audit-record validation were performed instead. The existing GitHub Actions workflow targets `main` and `feat/**`, not this `research/**` branch.
 
 
 ## October–November 2011 fusion forecast evidence batch — 2026-12-02
