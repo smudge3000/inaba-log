@@ -1001,10 +1001,10 @@ The user's current in-game date is May 28, 2011. This is planning context only a
 - [x] Establish a route-inclusive date-label grid and separate activity applicability from evidence status.
 - [x] Correct January 4 and January 6 as story-occupied dates; retain January 5 and January 7–8 as fixed skips.
 - [x] Preserve the December early-clear destination disagreement (December 23 vs 24).
-- [ ] Research April 11–30 and May 1–22 date-specific activity batches without restarting May–July.
-- [ ] Complete December and January date-specific activity/category evidence using the applicability rules.
-- [ ] Complete February 1–15 and March 19–20 ending/epilogue references.
-- [ ] Expand the existing 13-category grid from 2,496 to 3,978 potential cells in coherent batches, preserving unknowns and conflicts.
+- [x] Research April 11–30 and May 1–22 date-specific activity batches without restarting May–July.
+- [x] Complete December and January date-specific activity/category evidence using the applicability rules.
+- [x] Complete February 1–15 and March 19–20 ending/epilogue references.
+- [x] Expand the existing 13-category grid from 2,496 to 3,978 potential cells in coherent batches, preserving unknowns and conflicts.
 
 The 306-date grid is not 306 ordinary free-time days. Do not integrate it into the app until category-specific applicability and source conflicts are resolved.
 
@@ -1021,9 +1021,10 @@ The 306-date grid is not 306 ordinary free-time days. Do not integrate it into t
 ### Late-game calendar evidence audit checkpoint — 2026-12-02
 
 - Added research-only `data/late-calendar-research.js` for all 72 reachable late-game date labels / 936 date-category cells. Every cell now has an explicit evidence status; no late-game cell remains `not_researched`.
-- The full 306 × 13 grid remains 3,978 cells. Current totals: 2,172 not researched; 108 indexed/unverified; 1,207 verified no-entry; 144 conditional; 92 source conflicts; 12 save-dependent; 243 source-cross-checked.
-- The 936 late cells classify as 675 verified no-entry, 134 cross-checked, 82 conditional, 39 indexed/unverified, 3 conflicts and 3 save-dependent. The original 2,496 baseline and 546-cell early batch retain their previous totals.
+- The full 306 × 13 grid remains 3,978 cells. Current totals: 2,172 not researched; 107 indexed/unverified; 1,207 verified no-entry; 143 conditional; 92 source conflicts; 12 save-dependent; 245 source-cross-checked.
+- The 936 late cells classify as 675 verified no-entry, 136 source-cross-checked, 81 conditional, 38 indexed/unverified, 3 source conflicts and 3 save-dependent. The original 2,496 baseline and 546-cell early batch retain their previous totals.
 - Reused the Golden Calendar availability, fusion forecast, classroom/cooking and schedule tables; TenSquare3's date walkthrough, optional events, social activities, books and Tanaka references; Quest Compendium chapter/job references; and existing late-calendar slot/weather flags.
 - Source-scoped no-entry definitions are narrow. They do not claim that reading, ordinary study, normal shop stock, at-home work or ordinary Social Link progression is unavailable. External job shifts exclude at-home desk jobs.
+- Provenance follow-up: date-specific late-game sources are now month-scoped. The December job-shift examples were reconciled to the dated walkthrough: the story-occupied December 3 entry was removed, and December 8/21 examples were added without turning route-conditional opportunities into guarantees.
 - Keep the four unresolved late conflicts visible: Dec 23/24 early-clear destination wording; Dec 22 Christmas cutoff versus Dec 24 absolute dungeon deadline; Jan 8/10 Tanaka date; Feb 13/14 Valentine's invite trigger. The guidebook-derived calendar's weekday labels and cross-platform guide headings remain caveated.
 - No application integration, save-state changes, merge or deployment. Continue with source reconciliation and review of category scope before any application wiring.
