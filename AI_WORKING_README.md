@@ -1,22 +1,27 @@
-# CURRENT HANDOFF — v0.8.22 live; PR #84 July special day-off invitation audit in progress (2026-12-02)
+# CURRENT HANDOFF — v0.8.23 live; PR #85 July phone invitation audit in progress (2026-12-02)
 
 ## Repository and publication
 
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
-- Current main commit: `ab4adab569514428be1c3168d6f197ed42999fe3` (PR #83 squash merge).
-- Main app version: v0.8.22; live service-worker cache: `inaba-web-v0822-july-optional-outings-1`.
-- Post-merge main smoke #1358 [run 46786123331](https://github.com/smudge3000/p0gger0n1/actions/runs/46786123331) passed **768/768**; GitHub Pages deployment #130 [run 46786121601](https://github.com/smudge3000/p0gger0n1/actions/runs/46786121601) succeeded. No manual browser visual QA is claimed.
-- PR #82 merged and published: “Complete July 1–31 part-time job shift audit.” All 31 job-shift rows remain source conflicts because the Pub Dishwasher gate/pay disagreement is unresolved; this does not mean every other job schedule is disputed.
-- PR #83 merged and published the July other-optional-outings audit as v0.8.22. Live July counts: 172 not researched, 56 indexed/unverified, 72 verified no entry, 42 source conflicts, 45 source cross-checked, 15 conditional and 1 save-dependent. Live wider 2,496-row matrix: 1,564 not researched, 233 indexed/unverified, 409 verified no entry, 155 source conflicts, 87 source cross-checked, 37 conditional and 11 save-dependent.
-- PR #84 candidate classifies all 31 July day-off invitation dates: July 3 source conflict, July 17 conditional, and 29 source-scoped verified no-entry. Candidate July counts: 143 not researched, 56 indexed/unverified, 101 verified no entry, 42 source conflicts, 45 source cross-checked, 15 conditional and 1 save-dependent. Candidate wider matrix: 1,535 not researched, 233 indexed/unverified, 438 verified no entry, 155 source conflicts, 87 source cross-checked, 37 conditional and 11 save-dependent.
-- Current candidate: branch `audit/july-day-off-invitations`, proposed PR #84, app version v0.8.23 and cache `inaba-web-v0823-july-day-off-invitations-1`. It classifies all 31 July day-off invitation dates: July 3 source conflict, July 17 conditional, and the other 29 dates source-scoped verified no-entry. Exact candidate head `57403464e0246494abdae908c6e7ace32ed0f487` passed PR-head smoke #1362 [run 46787929887](https://github.com/smudge3000/p0gger0n1/actions/runs/46787929887), **769/769** with zero failures. The version-label and stale-version assertions are included in that passing suite. This handoff update creates a new candidate head, so run and verify a fresh exact-head smoke before merging.
-- Optional outing findings: July 9 and 12 neighborhood scooter rides; July 16 Yosuke's Dumminator II movie outing; July 26–28 scooter-route disagreement on long-ride timing/type across standard, New Game Plus and Steam guide routes. July 1's room-entry text is the invitation trigger, not the outing. Keep scooter ride count, Courage, Okina access, route and unlock state conditional.
-- July 2–3 Sun invitation timing, July 3 day-off weekday/date discrepancy, July 15 club-dependent Strength requirements, July 16 study candidate-list disagreement and July 17 conditional group study/invitation remain unresolved and must be preserved.
-- PR #79 published July books and shop stock; PR #81 published named July daytime/nighttime NPC candidates; PR #82 published July job shifts. Do not restart these audits.
-- Keep the seven-day spoiler boundary (seven days ahead). No unrelated app features until July is complete. Remaining priorities, in order: phone invitations; invitation triggers and prerequisites; missable reminders/rewards; conditional evening activities; and date-specific walkthrough references. Audit all 31 dates across all 13 categories and preserve all seven states.
+- Current main commit: `5eb388b02192e7a637c84b70b9c478dc04fe099d` (PR #84 squash merge).
+- Main app version: v0.8.23; live service-worker cache: `inaba-web-v0823-july-day-off-invitations-1`.
+- PR #84 exact-candidate smoke #1363 [run 46788567601](https://github.com/smudge3000/p0gger0n1/actions/runs/46788567601) passed **769/769**. Its PR merge checkout tree exactly matched candidate head `79a28eceaa9c3a6ea4a6dd1adc58b30a2996ef74`.
+- Post-merge main smoke #1364 [run 46790859309](https://github.com/smudge3000/p0gger0n1/actions/runs/46790859309) passed **769/769**; GitHub Pages deployment #131 [run 46790857426](https://github.com/smudge3000/p0gger0n1/actions/runs/46790857426) succeeded. The deployed artifact contains the v0.8.23 visible/accessibility version label and cache `inaba-web-v0823-july-day-off-invitations-1`. No manual browser visual QA is claimed.
+- PR #84 published the July special day-off invitation audit: July 3 source conflict, July 17 conditional activity, and 29 source-scoped verified no-entry dates. Preserve the July 2 Sun phone trigger, July 15 Strength room-entry trigger and July 17 accepted activity as separate records.
+- PR #85 candidate: branch `audit/july-phone-invitations`, proposed app v0.8.24 and cache `inaba-web-v0824-july-phone-invitations-1`. It audits all 31 July phone-invitation dates: July 2 and July 15 are source conflicts; the other 29 are source-scoped verified no-entry. It separately audits all 31 invitation-trigger dates: July 1 Yosuke text is conditional, July 2 Sun / July 3 Jester Phone1 marker / July 15 Strength trigger are source conflicts, and 27 dates are source-scoped verified no-entry.
+- Preserve July 2 phone trigger versus July 3 accepted Sun activity; the Golden calendar's July 3 Phone1 marker is under Jester; TenSquare3's three July 3 phone-call rows are separately indexed and not proven to be the original invitation trigger.
+- Preserve July 15 room-entry trigger versus July 17 activity. Strength rank requirements differ across Football/Soccer and Basketball guides; do not encode a universal rank threshold. July 1 Yosuke's movie text remains a separate invitation trigger; its optional outing remains on July 16.
+- Current priorities after the phone-invitation audit: invitation triggers/prerequisites, missable reminders/rewards, conditional evening activities, then date-specific walkthrough references. Do not restart July books, shop stock, NPC research, job shifts, optional outings or special day-off invitations.
 
+## Audit and QA safeguards
+
+- Audit all 31 dates and keep research status, evidence status and personal save completion separate. Empty arrays and guide omissions are not verified absences.
+- Target North American/USA Nintendo Switch Persona 4 Golden. Record source-platform and access limitations. Neoseeker direct page retrieval can return 403; Zoel/KADFC are Vita, TenSquare3 is XBSX-labelled, PlayStationTrophies is PS4, and the Golden calendar is Japanese guidebook-derived. No direct Switch observation is claimed unless actually performed.
+- Maximum seven-day-ahead spoiler boundary. Show current-day names/details; preserve the existing localStorage and personal progress. No save/schema migrations without asking.
+- Preserve JSON backup/restore, all 13 calendar categories and seven classification states. No unrelated features before July's calendar audit is complete.
+- Focused GitHub feature branches and PRs. Verify the exact PR head/tree before merge; after merge independently verify main smoke and GitHub Pages deployment. GitHub Pages only; never Netlify.
 
 ## User progress and spoiler boundary
 
