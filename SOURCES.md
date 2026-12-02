@@ -1,5 +1,19 @@
 # Game data provenance
 
+## Project research and delivery method — current direction (2026-12-02)
+
+The primary purpose of Inaba Log is to support the user's first, completionist Persona 4 Golden playthrough. Research should answer practical playthrough questions before unrelated feature development: what can be done on a given day, what conditions apply, what should be prepared, and what may be missed.
+
+**Research-first, incremental workflow:** complete a coherent research slice before implementing it; reconcile conflicting sources and record provenance, platform, confidence, prerequisites and conditions; implement the verified batch; then run regression tests and inspect how the guidance appears in the app. Do not alternate tiny code edits with unfinished research when a complete date/category audit can be finished first. Do not defer all useful releases until the entire game is researched.
+
+**Immediate scope:** make June 1–30 and July 1–31 actionable and comprehensive before the user begins June. June's 390 rows are classified, but 30 job-shift rows remain source conflicts and 27 walkthrough references remain indexed/unverified (three more are source conflicts). July's remaining research priorities are missable reminders/rewards, conditional evening activities and date-specific walkthrough references. Reuse completed July research for books, shop stock, NPC candidates, job shifts, optional outings, special day-off invitations, phone invitations and invitation triggers; do not restart those audits.
+
+For daily guidance, preserve separate labels for actionable today, conditional/save-dependent, preparation, missable reminders, optional activities and personal completion. A research classification is not proof of a guaranteed in-game appearance. Research status, evidence confidence and the user's save completion must never be collapsed into one state. A source-scoped no-entry classification is limited to the references actually reviewed.
+
+The full-game calendar and completionist reference layers follow the June–July milestone. Keep the seven-day-ahead spoiler boundary in daily guidance, and retain the separate authorization gate for December–January calendar research.
+
+---
+
 Inaba Log is an unofficial fan-made Persona 4 Golden companion. Data entries are factual game mechanics, short answer labels, and independently summarized activity descriptions; no guide prose or artwork is imported. External sites may reveal future story events.
 
 ## July phone invitations and invitation-trigger audit — 2026-12-02
