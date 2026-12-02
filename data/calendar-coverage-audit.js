@@ -1031,6 +1031,152 @@ Object.assign(julyShopStockAudit,{
   "2011-07-31":{status:"source_cross_checked",detail:"Tanaka TV Shopping starts today. Choose one set only: Maneki Neko ×1 + Giant Candy ×2 (¥7,980), or Smart Bomb ×2 + Super Sonic ×2 (¥6,980). The same three-day offer window continues through August 2; only July 31 falls within this audit month.",sources:["tanakaCommodities","tenSquareTanakaXbsx","samuraiJuly","neoseekerJuly","goldenCalendar"]}
 });
 
+// Per-Social-Link optional evening-hangout candidates from TenSquare3's
+// Optional Events tables. These are date/sequence candidates, not guaranteed
+// appearances. Keep this index separate from the single-route Social Activities
+// Breakdown schedule below and from ordinary nighttime rank-up candidates.
+const augustNovemberPerLinkEveningHangoutGroups = [
+  {character:"Yosuke",arcana:"Magician",groups:[
+    {sequence:"A",dates:["08/02","08/05","08/09","08/23","08/26"]},
+    {sequence:"B",dates:["08/05","08/09","08/23","08/26"],requiresPreviousEvent:true},
+    {sequence:"A",dates:["09/02","09/06"]},
+    {sequence:"B",dates:["09/06","09/13","09/20","09/23","09/27","09/30"],requiresPreviousEvent:true},
+    {sequence:"A",dates:["10/07","10/11","10/21","10/25"]},
+    {sequence:"B",dates:["10/11","10/21","10/25"],requiresPreviousEvent:true},
+    {sequence:"A",dates:["11/01","11/08","11/15","11/22","11/25"]},
+    {sequence:"B",dates:["11/08","11/15","11/22","11/25"],requiresPreviousEvent:true}
+  ]},
+  {character:"Yukiko",arcana:"Priestess",groups:[
+    {sequence:"A",dates:["08/05","08/07","08/14"]},
+    {sequence:"B",dates:["08/07","08/14","08/26","08/28"],requiresPreviousEvent:true},
+    {sequence:"C",dates:["08/14","08/26","08/28"],requiresPreviousEvent:true},
+    {sequence:"A",dates:["09/02","09/04","09/18","09/23","09/25","09/30"]},
+    {sequence:"B",dates:["09/04","09/18","09/23","09/25","09/30"],requiresPreviousEvent:true},
+    {sequence:"C",dates:["09/18","09/23","09/25","09/30"],requiresPreviousEvent:true},
+    {sequence:"A",dates:["10/02","10/07","10/16","10/21","10/23"]},
+    {sequence:"B",dates:["10/07","10/16","10/21","10/23"],requiresPreviousEvent:true},
+    {sequence:"A",dates:["11/13","11/25","11/27"]},
+    {sequence:"B",dates:["11/25","11/27"],requiresPreviousEvent:true}
+  ]},
+  {character:"Kanji",arcana:"Emperor",groups:[
+    {sequence:"A",dates:["08/01","08/04","08/08","08/22","08/25","08/29"]},
+    {sequence:"B",dates:["08/04","08/08","08/22","08/25","08/29"],requiresPreviousEvent:true},
+    {sequence:"A",dates:["09/01","09/05"]},
+    {sequence:"B",dates:["09/05","09/22","09/29"],requiresPreviousEvent:true},
+    {sequence:"C",dates:["09/19","09/22","09/29"],requiresPreviousEvent:true},
+    {sequence:"A",dates:["10/03","10/06","10/13","10/24","10/27"]},
+    {sequence:"B",dates:["10/06","10/13","10/24","10/27"],requiresPreviousEvent:true},
+    {sequence:"A",dates:["11/03","11/07","11/10","11/14","11/17","11/21","11/24"]},
+    {sequence:"B",dates:["11/07","11/10","11/14","11/17","11/21","11/24"],requiresPreviousEvent:true}
+  ]},
+  {character:"Rise",arcana:"Lovers",groups:[
+    {sequence:"A",dates:["08/01","08/04","08/08"]},
+    {sequence:"B",dates:["08/04","08/08","08/22","08/25","08/29"],requiresPreviousEvent:true},
+    {sequence:"C",dates:["08/08","08/22","08/25","08/29"],requiresPreviousEvent:true},
+    {sequence:"A",dates:["09/01","09/05","09/22","09/29"]},
+    {sequence:"B",dates:["09/05","09/22","09/29"],requiresPreviousEvent:true},
+    {sequence:"C",dates:["09/19","09/22","09/29"],requiresPreviousEvent:true},
+    {sequence:"A",dates:["10/03","10/06","10/13","10/24","10/27"]},
+    {sequence:"B",dates:["10/06","10/13","10/24","10/27"],requiresPreviousEvent:true},
+    {sequence:"A",dates:["11/03","11/07","11/10","11/14","11/17","11/21","11/24"]},
+    {sequence:"B",dates:["11/07","11/10","11/14","11/17","11/21","11/24"],requiresPreviousEvent:true}
+  ]},
+  {character:"Chie",arcana:"Chariot",groups:[
+    {sequence:"A",dates:["08/03","08/07","08/10","08/14"]},
+    {sequence:"B",dates:["08/07","08/10","08/14","08/28"],requiresPreviousEvent:true},
+    {sequence:"additional",dates:["08/24","08/28"]},
+    {sequence:"A",dates:["09/04"]},
+    {sequence:"A",dates:["09/11","09/18","09/21","09/25","09/28"]},
+    {sequence:"B",dates:["09/18","09/21","09/25","09/28"],requiresPreviousEvent:true},
+    {sequence:"A",dates:["10/02","10/12","10/16","10/23","10/26"]},
+    {sequence:"B",dates:["10/12","10/16","10/26"],requiresPreviousEvent:true},
+    {sequence:"A",dates:["11/02","11/09","11/13","11/16","11/23","11/27"]},
+    {sequence:"B",dates:["11/09","11/13","11/16","11/23","11/27"],requiresPreviousEvent:true}
+  ]},
+  {character:"Naoto",arcana:"Fortune",groups:[
+    {sequence:"additional",dates:["10/26"]},
+    {sequence:"A",dates:["11/02","11/09","11/12","11/16","11/23","11/26"]},
+    {sequence:"B",dates:["11/09","11/12","11/16","11/23","11/26"],requiresPreviousEvent:true}
+  ]},
+  {character:"Daisuke",arcana:"Strength",route:"Football",groups:[
+    {sequence:"A",dates:["08/01","08/08","08/22","08/29"]},
+    {sequence:"A",dates:["09/05"],rankCondition:"Below Rank 7, or Rank 10"},
+    {sequence:"A",dates:["10/03","10/24"],rankCondition:"Below Rank 7, or Rank 10"},
+    {sequence:"A",dates:["11/07","11/14","11/21"],rankCondition:"Below Rank 7, or Rank 10"}
+  ]},
+  {character:"Kou",arcana:"Strength",route:"Basketball",groups:[
+    {sequence:"A",dates:["08/01","08/08","08/22","08/29"],rankCondition:"Below Rank 4, or Above Rank 6"},
+    {sequence:"A",dates:["09/05"],rankCondition:"Below Rank 4, or Above Rank 6"},
+    {sequence:"A",dates:["10/03","10/24"],rankCondition:"Below Rank 4, or Above Rank 9"},
+    {sequence:"A",dates:["11/07","11/14","11/21"],rankCondition:"Below Rank 4, or Above Rank 9"}
+  ]},
+  {character:"Naoki",arcana:"Hanged Man",groups:[
+    {sequence:"additional",dates:["08/27"]},
+    {sequence:"A",dates:["09/03"],rankCondition:"Below Rank 8"},
+    {sequence:"A",dates:["09/03"],rankCondition:"Above Rank 9"},
+    {sequence:"A",dates:["09/17","09/24"],rankCondition:"Below Rank 8"},
+    {sequence:"A",dates:["09/17","09/24"],rankCondition:"Above Rank 9"},
+    {sequence:"A",dates:["10/08","10/22"]},
+    {sequence:"A",dates:["11/12","11/26"]}
+  ]},
+  {character:"Ai",arcana:"Moon",groups:[
+    {sequence:"A",dates:["08/02","08/08","08/23"]},
+    {sequence:"A",dates:["09/06","09/20","09/27"]},
+    {sequence:"A",dates:["10/11","10/25"]},
+    {sequence:"A",dates:["11/01","11/08","11/15","11/22"]}
+  ]},
+  {character:"Ayane",arcana:"Sun",route:"Music",groups:[
+    {sequence:"A",dates:["08/05","08/26"]},
+    {sequence:"A",dates:["09/02","09/30"]},
+    {sequence:"additional",dates:["09/30"]},
+    {sequence:"A",dates:["10/07","10/21"]},
+    {sequence:"A",dates:["11/25"]}
+  ]},
+  {character:"Yumi",arcana:"Sun",route:"Drama",relationshipCondition:"Below Rank 4, or Rank 10 (Romance)",groups:[
+    {sequence:"A",dates:["08/05","08/26"]},
+    {sequence:"A",dates:["09/02","09/30"]},
+    {sequence:"additional",dates:["09/30"]},
+    {sequence:"A",dates:["10/07","10/21"]},
+    {sequence:"A",dates:["11/25"]}
+  ]}
+];
+const augustNovemberPerLinkEveningHangoutCandidates = (() => {
+  const out = {};
+  augustNovemberPerLinkEveningHangoutGroups.forEach(link => link.groups.forEach(group => group.dates.forEach(mmdd => {
+    const [month,day] = mmdd.split("/");
+    const date = "2011-"+month+"-"+day;
+    (out[date] ||= []).push({
+      character:link.character,arcana:link.arcana,route:link.route||"shared",
+      sequence:group.sequence,requiresPreviousEvent:!!group.requiresPreviousEvent,
+      rankCondition:group.rankCondition||null,relationshipCondition:link.relationshipCondition||null,
+      timeSlot:"evening",candidateOnly:true
+    });
+  })));
+  return out;
+})();
+const augustNovemberEveningHangoutEvidenceAudit = Object.fromEntries(
+  [8,9,10,11].flatMap(month => Array.from({length:new Date(Date.UTC(2011,month,0)).getUTCDate()},(_,i)=>{
+    const date="2011-"+String(month).padStart(2,"0")+"-"+String(i+1).padStart(2,"0");
+    const perLink=augustNovemberPerLinkEveningHangoutCandidates[date]||[];
+    const oneRoute=augustNovemberEveningHangoutAudit[date]?.value||[];
+    const merged=[...perLink];
+    oneRoute.forEach(x=>{if(!merged.some(y=>y.character===x.character)) merged.push({...x,arcana:"source_schedule",route:"one-route-example",sequence:"schedule",candidateOnly:true});});
+    const hasCandidates=merged.length>0;
+    return [date,{
+      status:hasCandidates?"indexed_unverified":"verified_no_entry",
+      applicability:hasCandidates?"conditional":"unknown",
+      value:merged,perLinkCandidates:perLink,oneRouteScheduleCandidates:oneRoute,
+      candidateListIsExhaustive:false,
+      detail:hasCandidates
+        ? "TenSquare3's per-Social-Link Optional Events index lists these date/character candidates. Keep each sequence stage, prior-event requirement, route and rank condition separate; the evening slot is occupied only if the player can and chooses to take that optional event. The separate Social Activities Breakdown is a single-route example, retained in oneRouteScheduleCandidates and not treated as exhaustive. These are not ordinary nighttime Social Link rank-up candidates."
+        : "Neither TenSquare3's per-Social-Link Optional Events index nor its separate one-route Social Activities Breakdown lists an optional evening hangout for this date. This is a source-scoped no-entry only, not proof that no alternate-route or in-game event can occur. Ordinary nighttime Social Link rank-up candidates remain separate.",
+      sources:["tenSquareOptionalEvents","tenSquareSocialActivities"]
+    }];
+  }))
+);
+
+// Existing one-route schedule index is retained unchanged for provenance and comparison.
+
 function calendarCoverageDatebookRecord(date) {
   if (typeof earlyCalendarResearchDates !== "undefined" && earlyCalendarResearchDates[date]) return earlyCalendarResearchDates[date];
   if (typeof mayCalendarData !== "undefined" && mayCalendarData[date]) return mayCalendarData[date];
@@ -1109,7 +1255,7 @@ function calendarCoverageForDate(date) {
     if (key === "books" && month === "07" && julyBookDateAudit[date]?.status) status = julyBookDateAudit[date].status;
     if (key === "shopStock" && month === "06" && juneShopStockStatus[date]) status = juneShopStockStatus[date];
     if (key === "shopStock" && month === "07" && julyShopStockAudit[date]?.status) status = julyShopStockAudit[date].status;
-    if (key === "walkthroughReferences" && sources.length) status = sourceConflict ? "source_conflict" : "indexed_unverified";
+    if (key === "walkthroughReferences" && record?.availabilitySource) status = sourceConflict ? "source_conflict" : "indexed_unverified";
     if (key === "walkthroughReferences" && augustNovemberWalkthroughReferenceAudit[date]) status = augustNovemberWalkthroughReferenceAudit[date].status;
     if (key === "walkthroughReferences" && augustNovemberWalkthroughCandidateCrossChecks[date]) sourceLabels = [...new Set([...(augustNovemberWalkthroughReferenceAudit[date]?.sources || []),...augustNovemberWalkthroughCandidateCrossChecks[date].sources || []])];
     if (key === "studyActivities" && augustNovemberStudyActivityAudit[date]) status = augustNovemberStudyActivityAudit[date].status;
@@ -1142,7 +1288,7 @@ function calendarCoverageForDate(date) {
     const monthlyStudyCell = key === "studyActivities" ? augustNovemberStudyActivityAudit[date] : null;
     const earlyStudyCell = key === "studyActivities" ? earlyStudyActivitiesAudit[date] : null;
     const julyStudyCell = key === "studyActivities" ? julyStudyActivitiesRemainderAudit[date] : null;
-    const monthlyHangoutCell = key === "eveningHangouts" ? augustNovemberEveningHangoutAudit[date] : null;
+    const monthlyHangoutCell = key === "eveningHangouts" ? augustNovemberEveningHangoutEvidenceAudit[date] : null;
     const monthlyOutingCell = key === "optionalOutings" ? augustNovemberOptionalOutingAudit[date] : null;
     const monthlyDayOffInviteCell = key === "dayOffInvites" ? augustNovemberDayOffInviteIndex[date] : null;
     const evidenceCell = earlyStudyCell || julyStudyCell || earlyCell || lateCell || monthlyWalkthroughCell || monthlyStudyCell || monthlyHangoutCell || monthlyOutingCell || monthlyDayOffInviteCell;
@@ -1276,9 +1422,13 @@ function calendarCoverageForDate(date) {
         detail = "Date-specific Neoseeker July walkthrough section for July " + dayNumber + ". Daytime candidate list: " + list(record.dayLinks) + ". Nighttime candidate list: " + list(record.nightLinks) + ". " + (record.availabilityNotes || "No additional date note is indexed.") + " LUDO.guide independently cross-checks the July 1–16 daily candidate lists; July 17–31 remains Neoseeker-indexed. The Neoseeker July page is indexed but was not directly retrievable in this audit. The Golden calendar and SAMURAI GAMERS provide fixed-event and schedule context, not exhaustive confirmation of every candidate. These are conditional candidates, not guaranteed appearances or rank-ups, and are not direct North American Switch observations." + (dateNote.note ? " Date-specific source note: " + dateNote.note : "");
         sourceLabels = (dayNumber <= 16 ? ["neoseekerJuly","ludoJuly","goldenCalendar","samuraiJuly","switchPortParity"] : ["neoseekerJuly","goldenCalendar","samuraiJuly","switchPortParity"]).map(calendarCoverageSourceDisplay);
       } else {
-        value = sources.length || record?.availabilitySource;
-        detail = value ? (record?.availabilityNotes || dateNote.note || "A monthly/datebook source reference is attached; daily candidate lists remain route-specific.") : "";
-        sourceLabels = sources.map(calendarCoverageSourceDisplay);
+        // General verification.sources are provenance for the datebook record, not
+        // proof that a date-specific walkthrough section/candidate list is indexed.
+        value = record?.availabilitySource || null;
+        detail = value
+          ? (record?.availabilityNotes || dateNote.note || "A date-specific walkthrough reference is indexed; candidate lists remain route-specific.")
+          : "No date-specific walkthrough section is indexed for this date. General datebook verification sources are not counted as walkthrough references.";
+        sourceLabels = value ? sources.map(calendarCoverageSourceDisplay) : [];
       }
     } else if (key === "missables" && month === "07" && julyMissableAudit[date]) {
       detail = julyMissableAudit[date].detail;
