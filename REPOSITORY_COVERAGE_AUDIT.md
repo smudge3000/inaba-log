@@ -349,3 +349,36 @@ The August–November fusion-forecast cells and September classroom/cooking cell
 - Study activities: 122/122 cells classified: 12 conditional special study/school activities, two source-cross-checked Social Link Study dates, 108 source-scoped no-special-study dates. Ordinary solo studying remains possible when the actual schedule permits and is not ruled out by no-entry.
 - Remaining category gaps: 70 walkthrough references; 66 study activities; 164 evening hangouts; 164 optional outings; 144 classroom/cooking; 46 fusion forecasts.
 - Updated full-grid totals: 1,786 not researched; 219 indexed/unverified; 1,393 verified no-entry; 158 conditional; 94 conflicts; 12 save-dependent; 316 cross-checked.
+
+
+## Special-study completion and August–November social-activity evidence — 2026-12-02
+
+### Special study activities
+
+The remaining 66 study-activity date cells have now been classified in `data/calendar-coverage-audit.js`:
+
+- Early calendar: 42 dates (April 11–30 and May 1–22). Forty-one are source-scoped no-special-study findings; May 2 remains an explicit source conflict. Neoseeker's May walkthrough says Yosuke and Chie are study candidates, while TenSquare3's per-Social-Link optional-event index records a Study marker under Chariot/Chie only. The sources may describe a group activity versus a per-link marker, but this is not resolved.
+- Remaining July: 24 dates (July 1–10 and July 18–31), all source-scoped no-special-study findings.
+- The 66-cell gap is closed. Across the full 306-date study category, the current runtime summary reports 0 not researched, 278 verified no-entry, 19 conditional, 2 source conflicts and 7 source-cross-checked.
+- These no-entry findings concern special Social Link/group Study events only. They do not imply ordinary solo desk study is unavailable. Date applicability and free time remain separate.
+- The completed August–November study audit is preserved: 12 conditional school/homework activities, two cross-checked Social Link Study dates and 108 source-scoped no-special-study dates.
+
+### Walkthrough candidate cross-checks
+
+Sixteen date-specific Adachi candidates across August–November are now cross-checked against RPG Site's Adachi guide and the Golden calendar wiki. The data retains daytime Junes candidates separately from nighttime rank-up candidates. Rank 1–2 and rank 6 events are afternoon; ranks 3–5 are evening at the Moel Gas Station; generic hangouts are daytime only; at most one rank-up can occur per day; rank 6 must be reached by November 1. August 23, September 1 and October 6 are night-only rank-up candidates because daytime is occupied by protagonist commitments.
+
+This is a targeted candidate check, not full walkthrough reconciliation. All 122 August–November walkthrough-reference cells remain `indexed_unverified`; the existing daytime and nighttime candidate lists remain candidate-only. Neoseeker's monthly references may be search-indexed with direct retrieval blocked, TenSquare3 is XBSX-labelled shared Golden material, and the Golden Calendar is Japanese guidebook-derived with date-accuracy caveats.
+
+### First August–November hangout and outing index
+
+- 21 evening-hangout date entries are indexed from TenSquare3's one-route Social Activities Breakdown. They are conditional candidates, occupy the evening slot, and are not exhaustive or guaranteed. Per-link previous-event, rank and romance conditions remain authoritative where recorded in the optional-events index.
+- Nine optional-outing date entries are indexed: four movie candidates and five scooter-ride candidates. Scooter progression and prior-ride requirements remain relevant. A listed outing date does not establish the invitation trigger or accepted state.
+- Seven Day Off Invites index entries are stored separately. The index alone does not prove a phone trigger, acceptance or completed outing. Do not merge these entries with `phoneInvitations`, `invitationTriggers` or `optionalOutings`.
+
+### Aggregate coverage reconciliation warning
+
+The latest in-memory evaluation of `calendarCoverageAuditSummary()` returns **1,528 not researched; 359 indexed/unverified; 1,458 verified no-entry; 168 conditional; 107 source conflicts; 14 save-dependent; and 344 source-cross-checked** across 3,978 cells. This does not reconcile with the previously reported snapshot of **1,786 / 219 / 1,393 / 158 / 94 / 12 / 316** or the preserved May–November baseline. Do not silently replace either set of totals.
+
+A likely status-mapping issue needs a dedicated audit: the generic `walkthroughReferences` fallback currently treats any datebook `record.sources` list as an indexed walkthrough reference, producing zero runtime not-researched cells for that category despite the separately reported 70-cell reconciliation gap. Classroom/cooking totals also differ from the previous snapshot. Reconcile category-level status derivation and the aggregate assertions before using full-grid totals as authoritative or beginning broad integration.
+
+The smoke file now contains 793 assertions. JavaScript syntax and map-level validation passed, but the full smoke suite was not run. The existing aggregate assertions have not been weakened or silently rewritten to fit the divergent runtime summary.
