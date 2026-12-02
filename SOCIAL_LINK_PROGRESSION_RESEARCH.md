@@ -151,7 +151,7 @@ The first source-backed answer dataset and the three progression panels are now 
 
 Keep the user's current save snapshot as conversation context only unless they explicitly ask to enter it into the app. Do not add personal save data to default seed data. Any future UI must let the user manually update their date, level, links and stats without overwriting existing saves.
 
-Maintain encounter-based identity confirmation and the independent seven-day future-detail boundary. The fact that the user knows a name, has a rank, has a date, or meets a level does not independently authorize unrelated character/story details. Do not reveal December–January calendar specifics beyond the already approved high-level Marie deadline and the January return nuance for the two family links. Do not start fishing or bug-catching research.
+Maintain encounter-based identity confirmation and the independent seven-day future-detail boundary. The fact that the user knows a name, has a rank, has a date, or meets a level does not independently authorize unrelated character/story details. Internal calendar research now includes the complete December–March period, but do not reveal future story specifics in chat or expose them on user-facing surfaces beyond the approved seven-day detail window. Fishing and bug-catching are included in the full-game research scope, but should not preempt the remaining calendar evidence work.
 
 ## 7. Sources and confidence notes
 
