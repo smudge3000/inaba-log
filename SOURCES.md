@@ -1842,3 +1842,13 @@ The source registry already contains the TenSquare3 Social Activities Breakdown,
 - TenSquare3's five-date scooter and movie schedule entries remain one-route examples. They are compared with, not substituted for, the broader Neoseeker availability lists.
 - Quest Compendium Bike Rides and Megami Tensei Wiki Scooters are used for progression rules. The June 8/9 license timing difference is explicitly retained rather than silently resolved.
 - Incoming phone calls, direct invitations, text/movie prompts, accepted-invite phone follow-ups, Day Off Invites, movie outing dates, scooter ride candidates and Nanako-visit follow-ups are separate evidence types. A trigger never proves that an invitation was accepted.
+
+
+## 2026-12-02 — Source use and scope for the optional-activity expansion
+
+- The Neoseeker August–November date pages now contribute **46 party-member scooter ride date/character candidates**. Five candidates also appear in TenSquare3's five-date one-route scooter schedule. The other Neoseeker dates are not negative evidence against TenSquare3; the schedule is a selected route, not an exhaustive availability table.
+- Scooter progression is cross-referenced against Quest Compendium Bike Rides and Megami Tensei Wiki Scooters. The June 8/9 license timing discrepancy remains unresolved; area-unlock progression and party-member skill trips are kept separate from daily ride availability.
+- Movie invitation triggers from Neoseeker (Chie, Yukiko, Kanji and Rise) are stored separately from movie outing route-date examples. The current route-date index contains seven source-specific dates across Neoseeker and TenSquare3; none proves that an invitation was accepted.
+- Incoming phone invitations, direct invitations, text/movie prompts and accepted-invite phone follow-ups are distinct. The six incoming phone-invitation dates are not interchangeable with the six accepted-invite follow-up conditions.
+- November 22–24 outing/visit records preserve the Yosuke/Daisuke follow-up and the Nanako-visit choices. The November 23 route requires accepting Yosuke's November 22 invitation; other visit choices remain alternatives.
+- Fourteen sample walkthrough comparisons retain separate daytime and nighttime candidate pools. They compare specific selected-route actions against candidate lists but do not certify an entire date's candidate set. The sixteen Adachi checks remain a separate targeted audit.
