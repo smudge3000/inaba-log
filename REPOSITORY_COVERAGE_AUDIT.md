@@ -396,6 +396,6 @@ The previous aggregate snapshots `1,786 / 219 / 1,393 / 158 / 94 / 12 / 316` and
 - Phone invitations: 6 incoming phone invitation dates; phone-call evidence covers 12 dates. Invitation triggers and accepted-invite follow-ups remain distinct.
 - Optional outings: 46 Neoseeker party-member scooter ride date/character candidates; 7 movie route-date candidates; 4 movie invitation trigger dates; 3 November follow-up outing-choice dates. Five scooter candidates cross-match TenSquare3's route example.
 
-**Walkthrough work remaining:** 14 sample daytime/nighttime candidate comparisons were added; these are partial route comparisons, not blanket validation. The 16 Adachi checks remain targeted only. The broader 70-date reconciliation remains open.
+**Walkthrough work remaining:** 35 partial daytime/nighttime candidate comparisons are now recorded; these are partial route comparisons, not blanket validation. The 16 Adachi checks remain targeted only. The broader 70-date reconciliation remains open.
 
 Do not treat these status totals as a percentage-complete claim. Indexed, conditional, source-scoped no-entry, and source-cross-checked are different evidence states.
