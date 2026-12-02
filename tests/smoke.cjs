@@ -409,6 +409,10 @@ const savedPhoneAuditDate=b.state.date;b.setDate('2011-06-25');const july2PhoneP
 check('Daily Plan shows July 2 phone-trigger provenance within seven days',july2PhonePlan.includes('Phone1 marker')&&july2PhonePlan.includes('Zoel/GameFAQs'));
 check('Daily Plan shows July 15 route-specific phone conditions within seven days',july15PhonePlan.includes('Football')&&july15PhonePlan.includes('Basketball')&&july15PhonePlan.includes('TenSquare3'));
 check('Daily Plan continues to hide July 2 phone-invitation details beyond seven days',!farJuly2PhonePlan.includes('Phone1 marker')&&!farJuly2PhonePlan.includes('Sun invitation timing'));
+const savedHangoutDate=b.state.date;b.setDate('2011-07-02');const july2HangoutPlan=b.dailyPlanDatebookContent('2011-07-02');b.setDate('2011-07-25');const july31HangoutPlan=b.dailyPlanDatebookContent('2011-07-31');b.setDate('2011-07-02');const farJuly31HangoutPlan=b.dailyPlanDatebookContent('2011-07-31');b.setDate(savedHangoutDate);
+check('Daily Plan renders the newly indexed July 2 Naoki evening candidate on its date',july2HangoutPlan.includes('Optional evening hangouts')&&july2HangoutPlan.includes('Naoki (Hanged Man)'));
+check('Daily Plan renders July 31 Yukiko and Chie candidates inside the seven-day window',july31HangoutPlan.includes('Optional evening hangouts')&&july31HangoutPlan.includes('Yukiko (Priestess)')&&july31HangoutPlan.includes('Chie (Chariot)'));
+check('Daily Plan keeps July 31 evening-hangout identities hidden outside the seven-day window',!farJuly31HangoutPlan.includes('Yukiko (Priestess)')&&!farJuly31HangoutPlan.includes('Chie (Chariot)'));
 
 
 check('August daybook has 31 complete date records',Object.keys(b.augustCalendarData).length===31&&Object.keys(b.augustCalendarData).every(d=>b.augustCalendarData[d].weather.length===3&&b.augustCalendarData[d].freeTime.day&&b.augustCalendarData[d].freeTime.night));
