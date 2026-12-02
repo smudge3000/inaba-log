@@ -2,6 +2,12 @@
 
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
 
+## Full-game research priority — scope updated 2026-12-02
+
+The next overarching milestone is a reusable, verified research foundation for the entire playable game. The former May 23 calendar start, exclusion of earlier dates, December–January deferral, Persona level 1–40 completion boundary, and Triangle Spread deferral are historical scope decisions and are superseded for research.
+
+Read the [full-game research specification](FULL_GAME_RESEARCH_SPEC.md) and [coverage/readiness audit](RESEARCH_COVERAGE_AUDIT.md). Preserve all existing research and continue from the PR #87 candidate rather than restarting June–July or duplicating completed audits. The full-game date denominator and several domain catalogues still need to be established; no 100% claim is warranted. Research first, canonicalize second, integrate in small batches third.
+
 ## Authoritative current checkpoint - v0.8.24 live; PR #87 June–July readiness candidate open (2026-12-02)
 
 - **Repository:** `smudge3000/p0gger0n1`; default branch `main`; GitHub Pages only. Never use Netlify.
