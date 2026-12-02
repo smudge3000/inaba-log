@@ -2,6 +2,55 @@
 
 Inaba Log is an unofficial fan-made Persona 4 Golden companion. Data entries are factual game mechanics, short answer labels, and independently summarized activity descriptions; no guide prose or artwork is imported. External sites may reveal future story events.
 
+## July phone invitations and invitation-trigger audit — 2026-12-02
+
+**Scope:** all 31 dates, July 1–31. This is a source-scoped audit of invitation triggers, not a claim that every possible phone call or Social Link event has been observed on North American Switch. Reviewed the complete July daily walkthroughs and the per-Social-Link optional-event tables rather than treating empty app arrays as proof of absence. LUDO covers July 1–16 only; Neoseeker's July page is indexed/searchable but direct retrieval returned 403; Zoel is a Vita guide; TenSquare3's optional-event tables are XBSX-labelled; SAMURAI is an additional July day-by-day reference; the Golden calendar is based on a Japanese guidebook and explicitly warns about research/date discrepancies.
+
+### Phone invitations — all 31 dates
+
+| Date(s) | Status | Finding |
+| --- | --- | --- |
+| July 1 | Verified no entry | Yosuke's room-entry movie text is a separate non-phone invitation trigger; it is not a phone invitation. |
+| July 2 | Source conflict | Sun invitation trigger is supported by the July 3 activity being described as following a call from the previous day. Keep July 2 as trigger and July 3 as accepted activity. |
+| July 3–14 | Verified no entry | No additional day-off phone invitation trigger is established. July 3's generic Jester Phone1 marker and TenSquare3 call entries are retained separately under Invitation conditions. |
+| July 15 | Source conflict | Strength room-entry call triggers the conditional July 17 event. Football/Soccer and Basketball rank claims differ; no universal Strength threshold. |
+| July 16–31 | Verified no entry | The July 17 activity is the accepted event date, not another phone-trigger date; no later July phone invitation trigger is established in the reviewed references. |
+
+**July 2 / July 3 evidence split**
+
+- Zoel's Vita chronological walkthrough describes the July 3 Sun event as available via a phone call from the previous day, supporting July 2 as the trigger. Neoseeker's July walkthrough is consistent with the previous-day trigger. The July 3 accepted Sun activity remains a separate record.
+- The Golden calendar legend defines Phone1 as a call from the named Social Link and its July 3 matrix places Phone1 under **Jester**, not Sun. That marker is not evidence that the Sun invitation trigger moved to July 3.
+- TenSquare3's XBSX Optional Events index separately lists **three** July 3 Phone Call entries: two in the Strength Football/Basketball tables (one conditional on accepting the Sun invite, one with no listed condition) and one in the Sun table awarding Strength points. None is explicitly identified as the original July 2 invitation call. Keep these separate; do not merge them into one confirmed invitation or count them as a replacement trigger.
+
+### Invitation triggers — all 31 dates
+
+| Date | Status | Record |
+| --- | --- | --- |
+| July 1 | Conditional entry | Yosuke's room-entry text inviting the protagonist to a movie in Okina City. This is a text-message trigger, not a phone invitation. Keep it separate from the July 16 movie outing; actual access depends on prior scooter rides and available time. |
+| July 2 | Source conflict | Sun phone-invitation trigger; preserve the July 2 / July 3 timing conflict and the Jester Phone1 marker. |
+| July 3 | Source conflict | Generic Jester Phone1 marker and the three TenSquare3 phone-call entries; their relationship to the Sun trigger is unresolved. |
+| July 4–14 | Verified no entry | No separate invitation trigger identified in the reviewed date-by-date and per-link sources. |
+| July 15 | Source conflict | Strength room-entry phone trigger for July 17; retain route-specific rank disagreement. |
+| July 16–31 | Verified no entry | July 17 is the accepted activity, not a trigger; no additional July invitation trigger identified. |
+
+**July 15 / July 17 Strength event**
+
+- Keep July 15 room entry and the July 17 group-study/day-off activity as separate records. The book reward *Poly-land* is tied to the accepted July 17 event and the correct response; the activity is not a second invitation trigger.
+- TenSquare3's Football/Soccer table gives below Rank 10; its Basketball table gives below Rank 4 or above Rank 7. KADFC's Vita walkthrough and the PS4 trophy guide describe a Basketball restriction around ranks 5–6. Zoel's older Vita guide gives a narrower Rank 3–4 window. A maxed link is also reported as ineligible. These do not establish a universal Strength-rank prerequisite.
+- SAMURAI's July 17 daily row says to get a call from Kou, while its strategy note points to an earlier room-entry invitation (and contains a date typo). Preserve the discrepancy without moving the trigger away from July 15 or the accepted activity away from July 17.
+
+### Sources
+
+- [Neoseeker — July walkthrough](https://www.neoseeker.com/p4golden/July) (indexed page; direct retrieval returned 403).
+- [Zoel — Persona 4 Golden Vita walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387) (supplementary Vita evidence).
+- [Megami Tensei Wiki — Golden calendar](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) (Japanese guidebook-derived matrix; Phone1 legend and Jester marker).
+- [TenSquare3 — Social Links Optional Events: Base Values and Responses](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses) (XBSX-labelled; per-link Phone Call entries).
+- [LUDO.guide — July walkthrough](https://www.ludo.guide/guide/persona-4-golden/story-progression-walkthrough/july) (July 1–16 only; community-verified).
+- [SAMURAI GAMERS — July walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-july-walkthrough/).
+- [KADFC — Vita walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/65714/detailed-list) and [PlayStationTrophies — PS4 guide](https://www.playstationtrophies.org/game/persona-4-golden/guide/) (supplementary Strength-rank claims).
+
+---
+
 ## July optional outings and scooter routes — 2026-12-02
 
 PR #83 adds a source-scoped 31-date audit of the `optionalOutings` category. This category is separate from regular daytime/nighttime Social Link candidates, optional evening hangouts, phone invitation triggers and special day-off invitations.
