@@ -121,7 +121,7 @@ const calendarDateUniverse = {
     calendarLabelDenominator: 345,
     ordinaryDailyGuidanceDates: "To be calculated from date-level applicability and route-dependent time-jump rules; do not infer it solely from coverageDates().",
     storyOnlyDateRecords: ["2012-02-15", "2012-03-19"],
-    fixedSkipIntervals: ["2012-02-16/2012-03-18"],
+    fixedSkipIntervals: ["2011-12-27/2011-12-30", "2012-01-04/2012-01-08", "2012-02-16/2012-03-18"],
     matrixExpansion: "Do not expand the 13-category matrix until each date's applicability is represented. A skipped date is not a verified no-entry date; a story-only date is not an ordinary free-time date."
   },
   provenance: {
