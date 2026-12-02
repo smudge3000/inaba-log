@@ -212,3 +212,22 @@ No 100% coverage claim is justified by the current May–November datebook or th
 - 2026-12-02: Adopted the user's full-game research directive. Supersedes the May 23 calendar starting restriction and the separate December–January authorization gate.
 - 2026-12-02: Audited the current PR #87 candidate tree and identified the existing canonical data files listed above. Preserved the 2,496-row wider-calendar audit and existing Persona/Social Link work as partial foundations.
 - 2026-12-02: Created a successor research branch from the current PR #87 candidate. PR #87 remains open, draft and unmerged; this branch does not merge it or change `main`.
+
+
+## 12. Repository coverage audit results — 2026-12-02
+
+The first verified application-loaded data inventory and canonical ownership map are now recorded in [REPOSITORY_COVERAGE_AUDIT.md](REPOSITORY_COVERAGE_AUDIT.md).
+
+Key findings:
+
+- Fourteen data modules are loaded by the main application. The audit records their structural counts, current roles, limitations and known overlaps.
+- The existing detailed daybook covers 192 dates from May 23 through November 30, 2011. The 13-category matrix contains 2,496 rows with 1,433 not researched, 211 indexed/unverified, 532 verified no entry, 131 source conflicts, 112 source-cross-checked, 66 conditional and 11 save-dependent classifications.
+- The existing application defines a provisional April 11, 2011–March 20, 2012 date envelope, but this is not yet a verified expected playable date universe. Do not use it as a full-game denominator.
+- Existing reusable foundations include 69 quest rows, 118 school-answer rows, 5 exam rows, 310 weather records, 90 full Persona profiles, 205 Persona ingredient entries, 183 skill definitions and 23 Social Link directory rows.
+- Books, jobs and item references still partly live inside `index.html`; the 32-book, 6-job and 10-item structures must be audited before any migration.
+- The canonical ownership map, duplication risks, platform caveats and domain gaps are documented in the audit report.
+- The repository inventory is complete for the 14 application-loaded data modules and known consumers. A recursive Git tree listing was not available in the audit environment, so confirmation of unused/orphaned files remains outstanding.
+- Smoke #1478 and #1480 were inspected as historical runs on older code heads. The exact run #1479 and exact-head CI state remain unresolved; see the audit report. No historical result is being treated as a pass for the current branch.
+- No application, save schema, localStorage, merge or deployment changes were made.
+
+The next phase is to resolve run #1479, confirm the exhaustive repository tree, and establish the full North American Switch playable date universe before adding new calendar rows or starting another large catalogue.
