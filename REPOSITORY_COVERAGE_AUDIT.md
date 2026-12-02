@@ -327,3 +327,17 @@ Updated the aggregate smoke expectations to the current 3,978-cell status totals
 | **Combined** | **29** | **0** | **32** | **0** | **61** |
 
 Together with the August–September batch, the full August–November fusion-forecast category is 122/122 classified: 63 cross-checked, two retained August conflicts and 57 source-scoped no-entry. Fusion forecast has 46 not-researched cells remaining. Full-grid not-researched is now 2,030/3,978. Shared weekday typos on Oct 16/23 and Nov 13/20 are documented without misclassifying matching date/effect data as conflicts.
+
+
+## Current category gaps after August–November research — 2026-12-02
+
+| Category | Remaining not researched |
+|---|---:|
+| Walkthrough references | 192 |
+| Study activities | 188 |
+| Fusion forecasts | 46 |
+| Classroom/cooking | 144 |
+| Evening hangouts | 164 |
+| Optional outings | 164 |
+
+The August–November fusion-forecast cells and September classroom/cooking cells are complete for their audited date ranges. Remaining full-grid unknowns: 2,030/3,978. Prioritize remaining category/month gaps rather than re-auditing completed dates.
