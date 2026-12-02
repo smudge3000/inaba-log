@@ -20,7 +20,7 @@
 - Active research branch: `research/full-game-database-foundation`. Last verified parent snapshot before this handoff edit: `b8c3baff7becc4773c7e6f3e3b673766d604533b`; re-fetch the branch ref before continuing because this handoff update itself creates a newer commit.
 - PR #87: `research/june-july-playthrough-readiness` at `2ae3d8c364da6d37dbdf3c5443de6166e58dfb9`, based on `main` at `ca64427297587d06be27d28c07a8838448b66063`; open, draft and unmerged.
 - At the last verified comparison the research branch was 24 commits ahead and zero behind PR #87; nine paths differ (seven docs and two research data files). Original PR #87 code/data changes remain preserved.
-- Recursive tree: 38 tracked files, 15 data files (14 app-loaded plus one research-only), four app modules; no tree truncation. `data/calendar-date-universe.js` is deliberately not loaded by the app.
+- Recursive tree: 39 tracked files, 15 data files (14 app-loaded plus one research-only), four app modules; no tree truncation. `data/calendar-date-universe.js` is deliberately not loaded by the app.
 - No combined status entries or exact-head Actions runs were returned for the research branch or PR head. Historical #1478/#1479/#1480 are failures, not passes for the current head. No merge/deployment occurred.
 
 ## Full-game research scope override (2026-12-02)
@@ -1710,8 +1710,8 @@ Next: research April 11–30 and May 1–22; then complete December/January cate
 
 - Active branch: `research/full-game-database-foundation`; latest commit after this checkpoint is recorded in the Git handoff below. Re-fetch the branch before continuing.
 - Added research-only `data/early-calendar-research.js` with April 11–30 and May 1–22 date records (42 dates). It is not loaded by the application. It preserves story restrictions and candidate source lists, and reuses canonical quest/answer/job/book owners.
-- The audit now covers 234 dates × 13 categories = 3,042 cells. Existing 192 dates / 2,496 classifications remain present; 72 dates / 936 cells remain to reach the 306-date route-inclusive target.
-- Early batch: 546 cells; 461 not researched, 46 indexed/unverified, 24 source-cross-checked, 9 conditional, 6 conflicts, zero verified no-entry. Applicability is a separate field. No empty record was converted to verified absence.
+- The audit now enumerates all 306 route-inclusive dates × 13 categories = 3,978 cells. Existing 192 dates / 2,496 classifications remain present; 42 early dates add 546 cells; the remaining 72 late-game dates / 936 cells are explicit not-researched placeholders.
+- Early batch: 546 cells; 462 not researched, 47 indexed/unverified, 25 source-cross-checked, 6 conditional, 6 conflicts, zero verified no-entry. Applicability is a separate field. No empty record was converted to verified absence.
 - Preserve source disagreements: May 4 Phone2 vs Special Invite; May 8 Chariot phone timing; Quest 16 May 18 vs May 20. The May 19 dungeon start is conditional on story prerequisites; May 21 evening depends on whether the bathhouse has been cleared.
 - Existing May 23–31, June and July work was not restarted. PR #87 remains a separate open draft on `research/june-july-playthrough-readiness`; do not update its branch accidentally. No merge/deploy/app integration/save change.
 
