@@ -91,6 +91,8 @@ const calendarCoverageSourceLabels = {
   megatenAdachi: "Megami Tensei Wiki Adachi gameplay and date-specific availability reference",
   tenSquareMonthlyWalkthroughXbsx: "GameFAQs TenSquare3 monthly day-by-day walkthrough sections for August–November (XBSX-labelled shared Golden reference)",
   tenSquareSocialActivities: "GameFAQs TenSquare3 Social Activities Breakdown (XBSX-labelled shared Golden reference)",
+  questCompendiumBikeRides: "Quest Compendium Persona 4 Golden Bike Rides guide",
+  megatenWikiScooters: "Megami Tensei Wiki Scooters mechanics reference",
   ibunrokuCalendar: "ibunroku Persona 4 Golden 732-day calendar (community reference; cross-platform parity not independently captured)",
   questCompendiumDecember: "Quest Compendium December: Magatsu Mandala chapter (partially source-checked)",
   questCompendiumJanuary: "Quest Compendium January: Ski Trip chapter",
