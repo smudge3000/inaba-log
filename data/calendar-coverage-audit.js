@@ -727,6 +727,7 @@ function calendarCoverageForDate(date) {
     if (key === "shopStock" && month === "06" && juneShopStockStatus[date]) status = juneShopStockStatus[date];
     if (key === "shopStock" && month === "07" && julyShopStockAudit[date]?.status) status = julyShopStockAudit[date].status;
     if (key === "walkthroughReferences" && sources.length) status = sourceConflict ? "source_conflict" : "indexed_unverified";
+    if (key === "walkthroughReferences" && month === "07" && record?.availabilitySource) status = Number(date.slice(8,10)) <= 16 ? "source_cross_checked" : "indexed_unverified";
     if (key === "missables" && month === "07" && julyMissableAudit[date]) status = julyMissableAudit[date].status;
     if (key === "fusionForecast" && month === "06" && calendarCoverageHasContent(value)) status = "indexed_unverified";
     if (key === "fusionForecast" && month === "06" && [2,3,4,7,9,10,12,13,14,21,24,28,30].some(day => date === "2011-06-"+String(day).padStart(2,"0"))) {
@@ -850,6 +851,12 @@ function calendarCoverageForDate(date) {
         value = record.availabilitySource + " — June " + dayNumber + " daily section";
         detail = "Date-specific Neoseeker June walkthrough section for June " + dayNumber + ". Daytime candidate list: " + list(record.dayLinks) + ". Nighttime candidate list: " + list(record.nightLinks) + ". " + (record.availabilityNotes || "No additional date note is indexed.") + " These are conditional candidates, not guaranteed appearances or rank-ups. The Neoseeker page is indexed, but direct retrieval is blocked; SAMURAI GAMERS and the Golden calendar are used for fixed-event and schedule cross-checks." + (dateNote.note ? " Date-specific source note: " + dateNote.note : "");
         sourceLabels = ["neoseekerJune","samuraiJune","goldenCalendar"].map(calendarCoverageSourceDisplay);
+      } else if (month === "07" && record?.availabilitySource) {
+        const dayNumber = Number(date.slice(8,10));
+        const list = items => Array.isArray(items) && items.length ? items.map(x => x[0] + (x[1] ? " (" + x[1] + ")" : "")).join("; ") : "No regular candidates listed in that slot (not proof that no other activity exists)";
+        value = record.availabilitySource + " — July " + dayNumber + " daily section";
+        detail = "Date-specific Neoseeker July walkthrough section for July " + dayNumber + ". Daytime candidate list: " + list(record.dayLinks) + ". Nighttime candidate list: " + list(record.nightLinks) + ". " + (record.availabilityNotes || "No additional date note is indexed.") + " LUDO.guide independently cross-checks the July 1–16 daily candidate lists; July 17–31 remains Neoseeker-indexed. The Neoseeker July page is indexed but was not directly retrievable in this audit. The Golden calendar and SAMURAI GAMERS provide fixed-event and schedule context, not exhaustive confirmation of every candidate. These are conditional candidates, not guaranteed appearances or rank-ups, and are not direct North American Switch observations." + (dateNote.note ? " Date-specific source note: " + dateNote.note : "");
+        sourceLabels = (dayNumber <= 16 ? ["neoseekerJuly","ludoJuly","goldenCalendar","samuraiJuly"] : ["neoseekerJuly","goldenCalendar","samuraiJuly"]).map(calendarCoverageSourceDisplay);
       } else {
         value = sources.length || record?.availabilitySource;
         detail = value ? (record?.availabilityNotes || dateNote.note || "A monthly/datebook source reference is attached; daily candidate lists remain route-specific.") : "";
