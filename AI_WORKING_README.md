@@ -1,5 +1,17 @@
 # CURRENT HANDOFF - v0.8.24 live; PR #87 June–July readiness candidate open (2026-12-02)
 
+## Authoritative scope override — full-game research foundation (2026-12-02)
+
+The user's new approved scope supersedes earlier instructions that limited the calendar to May 23 onward, deferred December–January research, treated Persona levels 1–40 as the final profile boundary, or excluded Triangle Spread/advanced fusion from the research target. Research the entire playable game, including earlier calendar dates and later/epilogue periods. Preserve the existing May–November work and PR #87; do not restart completed audits.
+
+Primary documents:
+- FULL_GAME_RESEARCH_SPEC.md — full research scope, canonical record requirements, source classifications, spoiler policy, workflow, testing and integration readiness.
+- RESEARCH_COVERAGE_AUDIT.md — measurable current inventory, calendar matrix counts, domain gaps, and PR #87 CI blocker.
+
+Current work is on successor branch research/full-game-research-foundation-2026-12-02-v2, created from the latest inspected PR #87 branch head 2ae3d8c364da6d37dbdf3c5443de6166e58dfb9b. PR #87 remains draft/open/unmerged. Its earlier inspected workflow #1480 failed 809/812 on head 338ea6ff6eb08c3295f315944c7e047d402c988e; recheck the latest exact head and workflow before treating those failures as current. Do not claim that exact older head is verified. Do not merge, deploy, or change main.
+
+Immediate workflow: finish the existing-data and application-consumer inventory; establish the full playable calendar denominator; then research missing date periods and domains in coherent batches. Keep research, verification, spoiler safety, save progress, and integration status separate. Do not assume the old May 28 save snapshot is current. Keep the seven-day-ahead spoiler boundary and never disclose future story/date discoveries in chat.
+
 ## Repository and publication
 
 - Repository: https://github.com/smudge3000/p0gger0n1
