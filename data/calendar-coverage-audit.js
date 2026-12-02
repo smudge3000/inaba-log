@@ -843,6 +843,62 @@ const augustNovemberDayOffInviteIndex = {
   "2011-10-31":{status:"indexed_unverified",applicability:"conditional",value:[{invitees:["Yosuke"]}],detail:"TenSquare3's Day Off Invites index lists Yosuke on this date. Keep this invitation-index entry distinct from the Halloween preparation activity, the invitation trigger and whether the player accepted.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]}
 };
 
+// Per-link phone-call follow-ups and accepted-invite conditions from TenSquare3's
+// Optional Events tables. A listed condition is not proof the player accepted it.
+const augustNovemberPhoneCallFollowUpAudit = {
+  "2011-08-05":{status:"indexed_unverified",applicability:"conditional",value:[{type:"accepted_invite_follow_up",inviteAcceptance:"Accept Naoki's Invite",affectedLinks:["Naoki (Hanged Man)"],pointBonus:10,sourceSection:"Emperor (Kanji)"}],detail:"The Optional Events table records a phone-call follow-up after accepting Naoki's invite, awarding +10 Hanged Man points. The invite's appearance and acceptance remain save-dependent.",sources:["tenSquareOptionalEvents"]},
+  "2011-08-08":{status:"indexed_unverified",applicability:"conditional",value:[{type:"accepted_invite_follow_up",inviteAcceptance:"Accept Ai's Invite",affectedLinks:["Ai (Moon)"],pointBonus:10,sourceSection:"Magician (Yosuke)"}],detail:"The Optional Events table records a phone-call follow-up after accepting Ai's invite, awarding +10 Moon points. Keep this separate from the Day Off Invites index entry and do not infer acceptance.",sources:["tenSquareOptionalEvents"]},
+  "2011-08-10":{status:"indexed_unverified",applicability:"conditional",value:[{type:"accepted_invite_follow_up",inviteAcceptance:"Accept Strength's Invite",affectedLinks:["Nanako (Justice)"],pointBonus:10,routeVariants:[{route:"Football / Daisuke",rankCondition:"Below Rank 10"},{route:"Basketball / Kou",rankCondition:"Below Rank 4, or Above Rank 7"}]}],detail:"The Optional Events tables record a Nanako phone-call follow-up after accepting the Strength invite. Daisuke and Kou sections state different rank conditions; preserve the club-route variants instead of merging them.",sources:["tenSquareOptionalEvents"]},
+  "2011-08-21":{status:"indexed_unverified",applicability:"conditional",value:[{type:"relationship_dependent_phone_event",variants:[
+    {link:"Yukiko",condition:"Rank 9/10 (Romance)",outcome:"+15 Closer"},
+    {link:"Chie",condition:"Rank 9/10 (Romance)",outcome:"+15 Closer"},
+    {link:"Rise",condition:"No rank condition listed",outcome:"+15 Closer"},
+    {link:"Ai",condition:"Rank 3 or Above",outcome:"+15 Closer"},
+    {link:"Ayane",condition:"Rank 3 or Above",outcome:"+15 Closer"},
+    {link:"Yumi",condition:"Below Rank 2, or Rank 10 (Romance)",outcome:"+15 Closer"}
+  ]},{type:"relationship_dependent_phone_event",condition:"Reject All Invites (Go Alone)",outcome:"+05 All Girls (Girlfriend)"}],detail:"The guide lists multiple route/relationship-dependent phone-call variants on this date. Keep the per-Social-Link rank/romance conditions and the separate all-girls girlfriend condition; do not represent this as a generic invitation trigger.",sources:["tenSquareOptionalEvents"]},
+  "2011-08-28":{status:"indexed_unverified",applicability:"conditional",value:[{type:"social_link_event_call",link:"Rise (Lovers)",pointBonus:null,condition:"Social Link Event"}],detail:"The Optional Events table lists a Rise Social Link Event phone call. It is not listed as a day-off invitation trigger.",sources:["tenSquareOptionalEvents"]},
+  "2011-09-04":{status:"indexed_unverified",applicability:"conditional",value:[{type:"social_link_event_call",link:"Yukiko (Priestess)",pointBonus:null,condition:"Social Link Event"}],detail:"The Optional Events table lists a Yukiko Social Link Event phone call. It is not listed as a day-off invitation trigger.",sources:["tenSquareOptionalEvents"]},
+  "2011-09-25":{status:"indexed_unverified",applicability:"conditional",value:[{type:"phone_call_event",link:"Ai (Moon)",pointBonus:10,condition:"No additional condition listed"}],detail:"The Optional Events table lists an Ai phone call awarding +10 Moon points. No invitation acceptance condition is supplied in the table.",sources:["tenSquareOptionalEvents"]},
+  "2011-10-02":{status:"source_conflict",applicability:"conditional",value:[{type:"accepted_invite_follow_up",inviteAcceptance:"Accept Chie's Invite",sourceVariants:[
+    {sourceSection:"Priestess (Yukiko)",affectedLinks:["Chie","Kanji","Rise"]},
+    {sourceSection:"Emperor (Kanji)",affectedLinks:["Chie","Rise","Yukiko"]},
+    {sourceSection:"Lovers (Rise)",affectedLinks:["Chie","Kanji","Yukiko"]},
+    {sourceSection:"Chariot (Chie)",affectedLinks:["Kanji","Rise","Yukiko"],condition:"No acceptance condition shown"}
+  ]}],detail:"The Optional Events tables link an October 2 phone-call follow-up to accepting Chie's invite, but the affected Social Link lists differ by section and one section omits the acceptance condition. Preserve these source variants; do not flatten them into one guaranteed recipient list.",sources:["tenSquareOptionalEvents"]},
+  "2011-10-16":{status:"source_conflict",applicability:"conditional",value:[{type:"accepted_invite_follow_up",inviteAcceptance:"Accept Yosuke's Invite",sourceVariants:[
+    {sourceSection:"Priestess (Yukiko)",affectedLinks:["Chie","Rise","Yosuke"]},
+    {sourceSection:"Lovers (Rise)",affectedLinks:["Chie","Yosuke","Yukiko"]},
+    {sourceSection:"Chariot (Chie)",affectedLinks:["Rise","Yosuke","Yukiko"]}
+  ]},{type:"phone_call_event",sourceSection:"Magician (Yosuke)",affectedLinks:["Chie","Rise","Yukiko"],condition:"No acceptance condition shown"}],detail:"The Optional Events tables list October 16 phone-call bonuses across several Social Links. Recipient lists and whether Yosuke's invite must be accepted vary by section; retain the variants rather than inventing a single trigger.",sources:["tenSquareOptionalEvents"]},
+  "2011-11-22":{status:"indexed_unverified",applicability:"conditional",value:[
+    {type:"accepted_invite_follow_up",inviteAcceptance:"Accept Yosuke's Invite; go to the room to receive the call",affectedLinks:["Yosuke (Magician)"],pointBonus:10,sourceSection:"Strength (Daisuke)"},
+    {type:"accepted_invite_follow_up",inviteAcceptance:"Accept Strength's Invite",affectedLinks:["Strength (Football/Basketball route)"],pointBonus:10,sourceSection:"Magician (Yosuke)"}
+  ],detail:"The Optional Events tables record separate November 22 phone-call follow-ups: one requires accepting Yosuke's invite and going to the room; another requires accepting the Strength invite. Keep these as two separate trigger chains.",sources:["tenSquareOptionalEvents"]}
+};
+const augustNovemberAcceptedInviteTriggerAudit = Object.fromEntries(
+  Object.entries(augustNovemberPhoneCallFollowUpAudit)
+    .filter(([,row])=>row.value.some(x=>x.type==="accepted_invite_follow_up"))
+    .map(([date,row])=>[date,{
+      status:row.status,applicability:row.applicability,
+      value:row.value.filter(x=>x.type==="accepted_invite_follow_up"),
+      detail:"This is an explicit accepted-invite condition from the per-link Optional Events table. The invitation must actually be received and accepted; the date index does not establish acceptance on the player's save.",
+      sources:row.sources
+    }])
+);
+const augustNovemberDayOffOutingChoiceAudit = {
+  "2011-11-22":{status:"conditional_entry",applicability:"conditional",value:[{type:"player_initiated_day_outing",character:"Yosuke",playerAction:"Invite Yosuke",acceptedStateRequired:true,acceptedStateConfirmed:false}],detail:"TenSquare3's Optional Events table lists a Day event with the action 'Invite Yosuke'. This is a player-initiated outing choice, not one of the separate Day Off Invites index entries. Record the outing only if the player chooses and accepts the invitation; the source does not prove acceptance.",sources:["tenSquareOptionalEvents"]},
+  "2011-11-23":{status:"conditional_entry",applicability:"conditional",value:[{type:"player_initiated_day_outing",character:"Chie",playerAction:"Invite Chie",acceptedStateRequired:true,acceptedStateConfirmed:false}],detail:"TenSquare3's Optional Events table lists a Day event with the action 'Invite Chie'. This is a player-initiated outing choice, not one of the separate Day Off Invites index entries. Record the outing only if the player chooses and accepts the invitation; the source does not prove acceptance.",sources:["tenSquareOptionalEvents"]},
+  "2011-11-24":{status:"conditional_entry",applicability:"conditional",value:[{type:"player_initiated_day_outing",character:"Rise",playerAction:"Invite Rise",acceptedStateRequired:true,acceptedStateConfirmed:false}],detail:"TenSquare3's Optional Events table lists a Day event with the action 'Invite Rise'. This is a player-initiated outing choice, not one of the separate Day Off Invites index entries. Record the outing only if the player chooses and accepts the invitation; the source does not prove acceptance.",sources:["tenSquareOptionalEvents"]}
+};
+const augustNovemberScooterProgressionRules = {
+  licenseTiming:{status:"source_conflict",candidates:["2011-06-08","2011-06-09"],detail:"Quest Compendium lists the scooter license as obtained automatically June 8; Neoseeker's June 9 walkthrough describes the license outing with Yosuke, and the Megami Tensei Wiki describes scooter unlocking on June 9. Keep the event/availability timing distinction unresolved."},
+  areaUnlocks:{shortRidesRequired:3,shortRideUnlock:"Okina City",longRideCourageRequirement:3,longRidesRequired:3,longRideUnlock:"Shichiri Beach"},
+  partyMemberRides:{tripsForFullSkillSet:5,skillPerTrip:"A new skill or recall of a forgotten skill",timeSlot:"daytime",socialLinkRankUp:false,postSkillSetRide:"Can re-learn a skill previously deleted"},
+  scheduleIndexLimit:"TenSquare3's five August–November bike-ride entries are one-route schedule examples, not a complete availability matrix or proof of accepted rides.",
+  sources:["questCompendiumBikeRides","megatenWikiScooters","neoseekerJune","neoseekerScooter"]
+};
+
 const augustFusionForecastAudit = {
   "2011-08-01": { status: "source_cross_checked", detail: "No material condition; the forecast grants increased Social Link bonus EXP.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
   "2011-08-02": { status: "source_conflict", detail: "Condition: use Samael as a fusion material. The Golden Calendar and TenSquare3 list skill change; SAMURAI GAMERS additionally lists a stat increase. Preserve the effect disagreement rather than combining both effects as settled.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
@@ -1289,9 +1345,11 @@ function calendarCoverageForDate(date) {
     const earlyStudyCell = key === "studyActivities" ? earlyStudyActivitiesAudit[date] : null;
     const julyStudyCell = key === "studyActivities" ? julyStudyActivitiesRemainderAudit[date] : null;
     const monthlyHangoutCell = key === "eveningHangouts" ? augustNovemberEveningHangoutEvidenceAudit[date] : null;
-    const monthlyOutingCell = key === "optionalOutings" ? augustNovemberOptionalOutingAudit[date] : null;
+    const monthlyOutingCell = key === "optionalOutings" ? (augustNovemberOptionalOutingAudit[date] || augustNovemberDayOffOutingChoiceAudit[date]) : null;
     const monthlyDayOffInviteCell = key === "dayOffInvites" ? augustNovemberDayOffInviteIndex[date] : null;
-    const evidenceCell = earlyStudyCell || julyStudyCell || earlyCell || lateCell || monthlyWalkthroughCell || monthlyStudyCell || monthlyHangoutCell || monthlyOutingCell || monthlyDayOffInviteCell;
+    const monthlyPhoneCallCell = key === "phoneInvitations" ? augustNovemberPhoneCallFollowUpAudit[date] : null;
+    const monthlyAcceptedInviteTriggerCell = key === "invitationTriggers" ? augustNovemberAcceptedInviteTriggerAudit[date] : null;
+    const evidenceCell = earlyStudyCell || julyStudyCell || earlyCell || lateCell || monthlyWalkthroughCell || monthlyStudyCell || monthlyHangoutCell || monthlyOutingCell || monthlyDayOffInviteCell || monthlyPhoneCallCell || monthlyAcceptedInviteTriggerCell;
     const lateCanonicalClassroom = key === "classroomCooking" && lateCell && date >= "2011-12-01";
     const lateCanonicalBooks = key === "books" && lateCell && date >= "2011-12-01";
     const examDateRecord = typeof examEvents !== "undefined" ? examEvents.find(x=>x[0]===date) : null;
