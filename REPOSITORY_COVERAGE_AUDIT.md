@@ -9,7 +9,7 @@
 
 This audit inspected the 14 data modules loaded by `index.html`, all four `app/` modules, the main and lightweight HTML entry points, the smoke-test file, the smoke workflow, and the seven governing research/handoff documents. It then retrieved the recursive Git tree for the audited commit and verified the complete tracked-file inventory.
 
-The original tree response contained 42 entries and 37 blobs before research-only `data/calendar-date-universe.js` and `data/early-calendar-research.js` were added. The current branch contains 40 tracked files (40 blobs plus the five tree entries). The original 37-blob inventory is augmented by three research-only files: `data/calendar-date-universe.js`, `data/early-calendar-research.js` and `data/late-calendar-research.js`. No additional `data/` or `app/` files were omitted from the tree audit.
+The original tree response contained 42 entries and 37 blobs before the three research-only files `data/calendar-date-universe.js`, `data/early-calendar-research.js` and `data/late-calendar-research.js` were added. The current branch contains 40 tracked files (40 blobs plus the five tree entries). The original 37-blob inventory is augmented by three research-only files: `data/calendar-date-universe.js`, `data/early-calendar-research.js` and `data/late-calendar-research.js`. No additional `data/` or `app/` files were omitted from the tree audit.
 
 Record counts below are structural counts from the checked-in source or the existing application coverage audit. They do not establish factual correctness, complete catalogues, platform verification or playthrough completion.
 
@@ -24,7 +24,7 @@ Record counts below are structural counts from the checked-in source or the exis
 | `data/october-november-calendar.js` | 31 October + 30 November date records; weather, meetings, events, missables and invitation notes | Two monthly datebooks; not evidence that all activity categories are complete. |
 | `data/late-calendar.js` | 8 month definitions generating 199 date-keyed schedule entries (August–February plus March 20), plus weather and rank-choice metadata | Compact later schedule index; not a date-by-date December–March daybook. |
 | `data/expansion.js` | 31 July fact rows; 23 Social Link directory rows; 25 third-dungeon Shadow entries; weekday and slot metadata | Mixed legacy expansion data. Contains overlapping calendar, Social Link and enemy reference material. |
-| `data/calendar-coverage-audit.js` | 13 category definitions; 69 calendar source-label keys; 306 date labels × 13 categories | Canonical owner for full 3,978-cell date/category grid, evidence classifications and separate applicability states. The 72 late-game dates / 936 cells remain not researched, not verified no-entry. |
+| `data/calendar-coverage-audit.js` | 13 category definitions; 89 calendar source-label keys; 306 date labels × 13 categories | Canonical owner for full 3,978-cell date/category grid, evidence classifications and separate applicability states. |
 | `data/daily-life.js` | 69 quest rows; 118 school-answer rows; 5 exam-event rows; 310 date-keyed weather records | Canonical owner for quest, classroom-answer, exam and legacy daily-weather facts. Expected catalogue denominators still require source confirmation. |
 | `data/bathhouse.js` | 10 floor records | Steamy Bathhouse floor, enemy and loot index. Does not constitute full dungeon coverage. |
 | `data/persona-index.js` | 90 full Persona profile records | Detailed profiles for the base-level 1–40 slice; not all 205 full profiles. |
@@ -32,6 +32,8 @@ Record counts below are structural counts from the checked-in source or the exis
 | `data/persona-skills.js` | 183 skill definitions; 7 inheritance-rule groups | Natural skill catalogue and inheritance metadata. Skill-card acquisition and complete inherited-skill routing are not represented. |
 | `data/social-progression.js` | 23 detailed answer records; 5 deadline records; 10 stat milestones; 8 level bands; source metadata | Selected Social Link progression reference, not a complete all-character/all-rank database. |
 | `data/calendar-date-universe.js` | 1 canonical universe object; 5 date-range segments; 4 time-jump transitions; 1 out-of-range source record | Research-only date-universe definition; deliberately not loaded by the application. Separates calendar labels, fixed/conditional time jumps, story-only dates and activity-slot applicability. |
+| `data/early-calendar-research.js` | 42 early dates; 546 category cells | Research-only April 11–30 and May 1–22 datebook. Reuses existing school, quest, weather and activity owners; not app-loaded. |
+| `data/late-calendar-research.js` | 72 late dates; 936 category cells; per-date Social Link day/night candidates and special activity markers | Research-only December–March evidence datebook. All 936 cells have explicit source-scoped statuses; not app-loaded and not a replacement for canonical domain owners. |
 
 
 ### Exhaustive tracked-file tree (verified)
@@ -43,7 +45,7 @@ The original recursive tree contained 37 blobs; the current branch contains 39 t
 - **Application modules (4):** `app/coverage.js`, `app/social-plan.js`, `app/social-progression.js`, `app/strategist.js`.
 - **Data modules (14 at tree audit):** `data/august-september-calendar.js`, `data/bathhouse.js`, `data/calendar-coverage-audit.js`, `data/daily-life.js`, `data/expansion.js`, `data/july-calendar.js`, `data/june-calendar.js`, `data/late-calendar.js`, `data/may-calendar.js`, `data/october-november-calendar.js`, `data/persona-fusion.js`, `data/persona-index.js`, `data/persona-skills.js`, `data/social-progression.js`.
 - **Tests and workflows:** `.github/workflows/smoke.yml`, `tests/smoke.cjs`.
-- **New research-only data files (added after the tree snapshot):** `data/calendar-date-universe.js`, `data/early-calendar-research.js`.
+- **New research-only data files (added after the tree snapshot):** `data/calendar-date-universe.js`, `data/early-calendar-research.js`, `data/late-calendar-research.js`.
 
 The tree contained no other files under `data/` or `app/`. The date-universe file is not referenced by `index.html` and does not alter runtime behavior.
 
