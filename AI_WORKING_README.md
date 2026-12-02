@@ -1829,7 +1829,7 @@ August–November walkthrough-reference cells are indexed but still require exha
 
 ## 2026-12-02 — Current continuation state
 
-Read the current branch and PR state before making changes. Research branch: `research/full-game-database-foundation`. This pass has corrected the generic-source walkthrough fallback and expanded optional activity evidence. Current full-grid totals: 1,465 not researched; 399 indexed/unverified; 1,504 verified no-entry; 166 conditional; 100 conflicts; 12 save-dependent; 332 source-cross-checked (3,978 total).
+Read the current branch and PR state before making changes. Research branch: `research/full-game-database-foundation`. This pass has corrected the generic-source walkthrough fallback and expanded optional activity evidence. Current full-grid totals: 1,417 not researched; 435 indexed/unverified; 1,504 verified no-entry; 166 conditional; 100 conflicts; 12 save-dependent; 344 source-cross-checked (3,978 total).
 
 Important evidence distinctions:
 - General datebook `sources` / `verification.sources` are provenance, not a date-specific walkthrough reference.

@@ -450,18 +450,18 @@ This is the current research snapshot for this branch. Earlier aggregate snapsho
 
 | Evidence state | Cells |
 |---|---:|
-| Not researched | 1,465 |
-| Indexed / unverified | 399 |
+| Not researched | 1,417 |
+| Indexed / unverified | 435 |
 | Verified no-entry (source-scoped) | 1,504 |
 | Conditional entry | 166 |
 | Source conflict | 100 |
 | Save-dependent | 12 |
-| Source-cross-checked | 332 |
+| Source-cross-checked | 344 |
 | **Total** | **3,978** |
 
 The walkthrough fallback was corrected: a datebook's general `sources` or `verification.sources` list is provenance for the date record, not proof that a date-specific walkthrough section or candidate list has been indexed. Walkthrough coverage now requires an explicit date-specific `availabilitySource` or a dedicated date-level audit. The early 546-cell matrix is now 462 not researched, 8 indexed/unverified, 41 verified no-entry, 6 conditional, 4 conflicts and 25 source-cross-checked. The former 42 generic-source walkthrough entries are no longer counted as indexed walkthrough references.
 
-Classroom/cooking remains a separate evidence category: 134 not researched, 119 verified no-entry, 3 conditional and 50 source-cross-checked. The canonical daily-life answer data remains the payload source; no answer records are duplicated.
+Classroom/cooking remains a separate evidence category: 95 not researched, 27 indexed/unverified, 119 verified no-entry, 3 conditional and 62 source-cross-checked. The canonical daily-life answer data remains the payload source; no answer records are duplicated.
 
 ### Walkthrough candidate reconciliation
 
