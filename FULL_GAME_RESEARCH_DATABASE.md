@@ -39,7 +39,7 @@ The repository is currently a compact static application with factual datasets i
 
 - The full route-inclusive date/category grid now covers 306 dates × 13 categories = 3,978 potential cells.
 - The original May 23–November 30 block retains 192 dates / 2,496 classifications. April 11–May 22 adds 42 dates / 546 cells. The December–March block has 72 dates / 936 cells, all explicitly classified with separate applicability and source-scope notes.
-- Current full-grid counts: **2,030 not researched; 97 indexed/unverified; 1,285 verified no-entry; 146 conditional; 94 source conflicts; 12 save-dependent; 314 source-cross-checked**. The preserved May 23–November 30 baseline now stands at **1,568 not researched; 12 indexed/unverified; 609 verified no-entry; 59 conditional; 85 source conflicts; 9 save-dependent; 154 source-cross-checked**.
+- Current full-grid counts: **1,786 not researched; 219 indexed/unverified; 1,393 verified no-entry; 158 conditional; 94 source conflicts; 12 save-dependent; 316 source-cross-checked**. The preserved May 23–November 30 baseline now stands at **1,324 not researched; 134 indexed/unverified; 717 verified no-entry; 71 conditional; 85 source conflicts; 9 save-dependent; 156 source-cross-checked**.
 - The May–June and July audits, named candidate work, books, shop-stock, job-shift, invitation, outing and optional-evening audits already documented in PR #87 must not be restarted or discarded.
 - The existing detailed daybook runs May 23–November 30. Later schedule/slot references exist separately, including an August 2011–March 2012 compact schedule index; those are not equivalent to complete date-by-date event research.
 - The existing Persona Index makes all 205 canonical names searchable, but detailed profiles currently cover a 90-profile base-level 1–40 slice; the other 115 are summary-only. Existing normal-fusion and fixed-special recipe research also focuses on in-range results.
@@ -401,3 +401,10 @@ The August–November fusion-forecast category and September classroom/cooking d
 | Optional outings | 164 |
 
 Continue with coherent month/category batches, focusing on August–November where the largest monthly gaps remain. Do not repeat August–November fusion forecasts or September classroom/cooking. Preserve the two August forecast conflicts, September lunch prerequisites, existing datebooks and source/platform caveats. Full-grid not-researched count is 2,030/3,978.
+
+
+## August–November walkthrough-reference and study-activity checkpoint — 2026-12-02
+
+The existing August–November month datebooks were audited against date-specific Neoseeker walkthrough sections, TenSquare3's XBSX-labelled monthly chronology, and the guidebook-derived Golden Calendar. All 122 walkthrough-reference cells are now indexed_unverified: the date sections are indexed, but the existing daytime/nighttime candidate lists still need a complete independent date-by-date reconciliation. Do not promote candidate lists to guaranteed appearances or collapse daytime and nighttime.
+
+All 122 study-activity cells are classified: 12 conditional special study/school activities (August 15–19 summer school, conditional on exam results, and August 23–29 homework sequence, conditional on accepting the August 23 invitation), two source-cross-checked Social Link Study dates (October 12–13), and 108 source-scoped no-special-study entries. The latter do not establish that ordinary solo studying is unavailable. The 3,978-cell full-grid totals are now 1,786 not researched; 219 indexed/unverified; 1,393 verified no-entry; 158 conditional; 94 source conflicts; 12 save-dependent; and 316 source-cross-checked.
