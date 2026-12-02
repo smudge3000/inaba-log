@@ -330,3 +330,16 @@ The Megami Tensei Wiki calendar is Japanese guidebook-derived and explicitly mar
 Recomputed the full matrix from the checked-in canonical date universe, early and late research datebooks, daily-life answers and calendar audit code. The result is **3,978 cells**: 2,172 not researched; 107 indexed/unverified; 1,208 verified no-entry; 143 conditional; 92 source conflicts; 12 save-dependent; 244 source-cross-checked. The early 546-cell block is 462 / 47 / 0 / 6 / 6 / 0 / 25 in the status order above; the late 936-cell block is 0 / 38 / 676 / 81 / 3 / 3 / 135. The preserved 2,496-cell May 23–November 30 baseline is 1,710 / 22 / 532 / 56 / 83 / 9 / 84.
 
 Reconciled late research source IDs against `SOURCES.md`: replaced stale GameFAQs aliases with the canonical TenSquare3 source IDs, consolidated book and school-answer references under their existing registry entries, registered the supplementary Vita GameFAQs Activities source, removed a duplicate `goldenCalendar` registry row, and added a smoke assertion that all late-game source IDs resolve to unique registry entries. The late batch remains source-scoped cross-platform research, not direct North American Switch capture. The 2,172 remaining `not_researched` cells are in the early and original May–November blocks; they are not late-game placeholders.
+
+
+## August 2011 fusion forecast evidence batch — 2026-12-02
+
+Completed the 31 August date/category cells for `fusionForecast` in the canonical `data/calendar-coverage-audit.js` owner. No duplicate forecast dataset was created. The existing August–September datebook and canonical source registry were reused.
+
+- 31/31 August fusion-forecast cells now have explicit evidence classifications: 16 source-cross-checked, 2 source conflicts, 13 source-scoped no-entry.
+- August 2 remains disputed: SAMURAI GAMERS includes a stat increase alongside skill change; the Golden Calendar and TenSquare3 list skill change only.
+- August 6 remains disputed: SAMURAI GAMERS says Null Exhaust; the Golden Calendar and TenSquare3 say Null Enervate. The additional Social Link bonus EXP is common to the claims.
+- August 29 is listed by SAMURAI GAMERS and the Golden Calendar but omitted by TenSquare3; the omission is not treated as proof of absence.
+- The fusion-forecast category's remaining not-researched count decreases from 168 to 137. Full-grid not-researched decreases from 2,172 to 2,141; no other category or date block was changed. Updated full-grid totals: 2,141 not researched, 107 indexed/unverified, 1,221 verified no-entry, 143 conditional, 94 source conflicts, 12 save-dependent and 260 source-cross-checked.
+
+Evidence is guide-based and cross-platform. No direct North American Switch observation is claimed. Source IDs and platform caveats are recorded in `SOURCES.md`. The batch does not establish integration readiness or authorize application changes.
