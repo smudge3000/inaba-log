@@ -6,6 +6,8 @@
 **Branch lineage:** Successor research branch based on the current PR #87 candidate  
 **Last audited:** 2026-12-02
 
+**Current reconciled baseline (2026-12-02):** 306 dates × 13 categories = **3,978 cells**. Status totals (not researched / indexed-unverified / verified no-entry / conditional / source conflict / save-dependent / source-cross-checked): **1,417 / 435 / 1,504 / 166 / 100 / 12 / 344**. The 42-date early block (546 cells) is **462 / 8 / 41 / 6 / 4 / 0 / 25**; the preserved 192-date May 23–November 30 block (2,496 cells) is **955 / 389 / 787 / 79 / 93 / 9 / 184**; the 72-date late block (936 cells) is **0 / 38 / 676 / 81 / 3 / 3 / 135**. Earlier aggregate snapshots retained below are historical and superseded by this full-application reconciliation.
+
 ## 1. Purpose and scope authority
 
 This document establishes the full-game research foundation for Inaba Log. It supersedes earlier project statements that limited the daily calendar to May 23 onward or required separate authorization for December–January calendar research.
@@ -296,7 +298,7 @@ Early-calendar research anchors include the April 29 rescue deadline; April 18�
 
 The full route-inclusive grid contains **306 date labels × 13 categories = 3,978 potential cells**. The original May 23–November 30 block remains unchanged at 192 dates / 2,496 classifications. April 11–May 22 contributes 42 dates / 546 cells. The late-game batch now covers all 72 reachable labels / 936 cells: December 1–26 and 31; January 1–4, 6 and 9–31; February 1–15; and March 19–20. All 936 late-game cells now have explicit evidence classifications; none remain `not_researched`. This does not mean all opportunities are guaranteed or directly Switch-captured.
 
-Current full-grid status totals: **2,030 not researched; 97 indexed/unverified; 1,285 verified no-entry; 146 conditional; 94 source conflicts; 12 save-dependent; 314 source-cross-checked**. The late-game 936-cell batch contributes 676 verified no-entry, 135 source-cross-checked, 81 conditional, 38 indexed/unverified, 3 source conflicts and 3 save-dependent. The early 546-cell batch remains 462 not researched, 47 indexed/unverified, 25 cross-checked, 6 conditional and 6 conflicts. The preserved May 23–November 30 baseline is now 1,568 not researched, 12 indexed/unverified, 609 verified no-entry, 59 conditional, 85 source conflicts, 9 save-dependent and 154 cross-checked.
+Historical pre-reconciliation checkpoint (superseded 2026-12-02): **2,030 not researched; 97 indexed/unverified; 1,285 verified no-entry; 146 conditional; 94 source conflicts; 12 save-dependent; 314 source-cross-checked**. The late-game 936-cell batch contributes 676 verified no-entry, 135 source-cross-checked, 81 conditional, 38 indexed/unverified, 3 source conflicts and 3 save-dependent. The early 546-cell batch remains 462 not researched, 47 indexed/unverified, 25 cross-checked, 6 conditional and 6 conflicts. The preserved May 23–November 30 baseline is now 1,568 not researched, 12 indexed/unverified, 609 verified no-entry, 59 conditional, 85 source conflicts, 9 save-dependent and 154 cross-checked.
 
 ### Provenance refinement
 
@@ -327,7 +329,7 @@ The Megami Tensei Wiki calendar is Japanese guidebook-derived and explicitly mar
 
 ## Historical late-game provenance and count reconciliation (before August–November category batches) — 2026-12-02
 
-Recomputed the full matrix from the checked-in canonical date universe, early and late research datebooks, daily-life answers and calendar audit code. The result is **3,978 cells**: 2,172 not researched; 107 indexed/unverified; 1,208 verified no-entry; 143 conditional; 92 source conflicts; 12 save-dependent; 244 source-cross-checked. The early 546-cell block is 462 / 47 / 0 / 6 / 6 / 0 / 25 in the status order above; the late 936-cell block is 0 / 38 / 676 / 81 / 3 / 3 / 135. The preserved 2,496-cell May 23–November 30 baseline is 1,710 / 22 / 532 / 56 / 83 / 9 / 84.
+Historical intermediate evaluation before full-application answer-row reconciliation (superseded 2026-12-02): the matrix calculation reported **3,978 cells**: 2,172 not researched; 107 indexed/unverified; 1,208 verified no-entry; 143 conditional; 92 source conflicts; 12 save-dependent; 244 source-cross-checked. The early 546-cell block is 462 / 47 / 0 / 6 / 6 / 0 / 25 in the status order above; the late 936-cell block is 0 / 38 / 676 / 81 / 3 / 3 / 135. The preserved 2,496-cell May 23–November 30 baseline is 1,710 / 22 / 532 / 56 / 83 / 9 / 84.
 
 Reconciled late research source IDs against `SOURCES.md`: replaced stale GameFAQs aliases with the canonical TenSquare3 source IDs, consolidated book and school-answer references under their existing registry entries, registered the supplementary Vita GameFAQs Activities source, removed a duplicate `goldenCalendar` registry row, and added a smoke assertion that all late-game source IDs resolve to unique registry entries. The late batch remains source-scoped cross-platform research, not direct North American Switch capture. At this late-game checkpoint, the 2,172 `not_researched` cells were in the early and original May–November blocks; they were not late-game placeholders.
 
@@ -436,7 +438,7 @@ This is a targeted candidate check, not full walkthrough reconciliation. All 122
 
 ### Aggregate coverage reconciliation warning
 
-The latest in-memory evaluation of `calendarCoverageAuditSummary()` returns **1,528 not researched; 359 indexed/unverified; 1,458 verified no-entry; 168 conditional; 107 source conflicts; 14 save-dependent; and 344 source-cross-checked** across 3,978 cells. This does not reconcile with the previously reported snapshot of **1,786 / 219 / 1,393 / 158 / 94 / 12 / 316** or the preserved May–November baseline. Do not silently replace either set of totals.
+Historical runtime snapshot before generic-source fallback correction: `calendarCoverageAuditSummary()` returned **1,528 not researched; 359 indexed/unverified; 1,458 verified no-entry; 168 conditional; 107 source conflicts; 14 save-dependent; and 344 source-cross-checked** across 3,978 cells. This does not reconcile with the previously reported snapshot of **1,786 / 219 / 1,393 / 158 / 94 / 12 / 316** or the preserved May–November baseline. Do not silently replace either set of totals.
 
 A likely status-mapping issue needs a dedicated audit: the generic `walkthroughReferences` fallback currently treats any datebook `record.sources` list as an indexed walkthrough reference, producing zero runtime not-researched cells for that category despite the separately reported 70-cell reconciliation gap. Classroom/cooking totals also differ from the previous snapshot. Reconcile category-level status derivation and the aggregate assertions before using full-grid totals as authoritative or beginning broad integration.
 

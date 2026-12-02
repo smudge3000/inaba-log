@@ -13,6 +13,8 @@ The original tree response contained 42 entries and 37 blobs before the three re
 
 Record counts below are structural counts from the checked-in source or the existing application coverage audit. They do not establish factual correctness, complete catalogues, platform verification or playthrough completion.
 
+**Current reconciled coverage (2026-12-02):** 306 dates × 13 categories = **3,978 cells**; status totals are **1,417 not researched, 435 indexed/unverified, 1,504 verified no-entry, 166 conditional, 100 conflicts, 12 save-dependent and 344 source-cross-checked**. The early 546 cells are **462 / 8 / 41 / 6 / 4 / 0 / 25**; the preserved 2,496-cell May–November subset is **955 / 389 / 787 / 79 / 93 / 9 / 184**; the late 936 cells are **0 / 38 / 676 / 81 / 3 / 3 / 135**. Older totals later in this audit are historical snapshots, not current values.
+
 ## 2. Data-module inventory
 
 | File | Top-level structures / observed record counts | Current role and limitations |
@@ -254,7 +256,7 @@ The research-only early datebook preserves the April 29 deadline and story-occup
 
 The canonical date universe drives the **306 route-inclusive date labels × 13 categories = 3,978 potential cells**. The original 192-date / 2,496-cell May 23–November 30 baseline remains unchanged. The early April 11–May 22 batch adds 42 dates / 546 cells. The late-game batch adds 72 dates / 936 cells, and every late-game date/category cell now has an explicit evidence classification.
 
-Full-grid status totals: 2,030 not researched; 97 indexed/unverified; 1,285 verified no-entry; 146 conditional; 94 source conflicts; 12 save-dependent; 314 source-cross-checked. The late 936 cells contain 676 verified no-entry, 135 source-cross-checked, 81 conditional, 38 indexed/unverified, 3 source conflicts and 3 save-dependent. The preserved 2,496-cell baseline is now 1,568 not researched, 12 indexed/unverified, 609 verified no-entry, 59 conditional, 85 source conflicts, 9 save-dependent and 154 source-cross-checked. At this late-game checkpoint, the 2,172 not-researched cells were in the preserved baseline and early batch; they were not late-game placeholders.
+Historical pre-reconciliation full-grid status totals: 2,030 not researched; 97 indexed/unverified; 1,285 verified no-entry; 146 conditional; 94 source conflicts; 12 save-dependent; 314 source-cross-checked. The late 936 cells contain 676 verified no-entry, 135 source-cross-checked, 81 conditional, 38 indexed/unverified, 3 source conflicts and 3 save-dependent. The preserved 2,496-cell baseline is now 1,568 not researched, 12 indexed/unverified, 609 verified no-entry, 59 conditional, 85 source conflicts, 9 save-dependent and 154 source-cross-checked. At this late-game checkpoint, the 2,172 not-researched cells were in the preserved baseline and early batch; they were not late-game placeholders.
 
 Late-game provenance was tightened after source review: per-date source arrays now point to the matching month rather than all winter-month guides. The December 3 job example was removed because that date is story-occupied; the December 8 Tutor and December 21 Hospital Janitor examples are retained as conditional/source-listed candidates.
 
@@ -377,7 +379,7 @@ This is a targeted candidate check, not full walkthrough reconciliation. All 122
 
 ### Aggregate coverage reconciliation warning
 
-The latest in-memory evaluation of `calendarCoverageAuditSummary()` returns **1,528 not researched; 359 indexed/unverified; 1,458 verified no-entry; 168 conditional; 107 source conflicts; 14 save-dependent; and 344 source-cross-checked** across 3,978 cells. This does not reconcile with the previously reported snapshot of **1,786 / 219 / 1,393 / 158 / 94 / 12 / 316** or the preserved May–November baseline. Do not silently replace either set of totals.
+Historical runtime snapshot before generic-source fallback correction: `calendarCoverageAuditSummary()` returned **1,528 not researched; 359 indexed/unverified; 1,458 verified no-entry; 168 conditional; 107 source conflicts; 14 save-dependent; and 344 source-cross-checked** across 3,978 cells. This does not reconcile with the previously reported snapshot of **1,786 / 219 / 1,393 / 158 / 94 / 12 / 316** or the preserved May–November baseline. Do not silently replace either set of totals.
 
 A likely status-mapping issue needs a dedicated audit: the generic `walkthroughReferences` fallback currently treats any datebook `record.sources` list as an indexed walkthrough reference, producing zero runtime not-researched cells for that category despite the separately reported 70-cell reconciliation gap. Classroom/cooking totals also differ from the previous snapshot. Reconcile category-level status derivation and the aggregate assertions before using full-grid totals as authoritative or beginning broad integration.
 
@@ -385,7 +387,7 @@ The smoke file now contains 794 assertions. JavaScript syntax and map-level vali
 
 ## 2026-12-02 — Coverage reconciliation checkpoint
 
-The previous aggregate snapshots `1,786 / 219 / 1,393 / 158 / 94 / 12 / 316` and `1,528 / 359 / 1,458 / 168 / 107 / 14 / 344` are not interchangeable baselines. The former was a prior snapshot; the latter reflected an over-broad walkthrough fallback. The current code no longer counts generic datebook provenance as a date-specific walkthrough reference.
+The previous aggregate snapshots `1,786 / 219 / 1,393 / 158 / 94 / 12 / 316` and `1,528 / 359 / 1,458 / 168 / 107 / 14 / 344` are historical and superseded. The second reflected an over-broad walkthrough fallback; the current code no longer counts generic datebook provenance as a date-specific walkthrough reference. The full-context CI summary now reports `1,417 / 435 / 1,504 / 166 / 100 / 12 / 344`.
 
 **Current 3,978-cell status totals:** 1,417 not researched; 435 indexed/unverified; 1,504 verified no-entry; 166 conditional; 100 source conflicts; 12 save-dependent; 344 source-cross-checked.
 

@@ -6,7 +6,7 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 
 ## New full-game research direction (2026-12-02)
 
-The user has expanded the research scope to the entire playable Persona 4 Golden calendar and all reusable game reference systems. This supersedes the older May 23 starting restriction and separate December–January authorization gate. Preserve PR #87 and its existing research; do not restart completed audits. The recursive Git tree inventory is now verified (37 original tracked files; 38 after adding the research-only date-universe definition). The calendar-label envelope is defined as April 11, 2011–March 20, 2012 (345 labels), with fixed and route-dependent time jumps and story-only dates separated in `data/calendar-date-universe.js`. The next phase is date-level applicability and matrix-denominator research, followed by missing full-calendar and cross-domain research. Research comes before broad integration. Keep save state separate, preserve the seven-day spoiler boundary, and do not merge or deploy without explicit authorization. See [FULL_GAME_RESEARCH_DATABASE.md](FULL_GAME_RESEARCH_DATABASE.md) for the detailed plan and [REPOSITORY_COVERAGE_AUDIT.md](REPOSITORY_COVERAGE_AUDIT.md) for the verified data inventory, canonical owners, measurable coverage and remaining gaps.
+The full-game research scope is now established and the 306-date × 13-category denominator is reconciled at 3,978 cells. Current status totals are 1,417 not researched, 435 indexed/unverified, 1,504 verified no-entry, 166 conditional, 100 conflicts, 12 save-dependent and 344 source-cross-checked. The early 546-cell block was corrected to 462 / 8 / 41 / 6 / 4 / 0 / 25 after removing the generic datebook-source fallback; the preserved May 23–November 30 subset is 955 / 389 / 787 / 79 / 93 / 9 / 184, and all 936 late cells are classified. The remaining research includes the 70-date walkthrough reconciliation, source conflicts and cross-domain completeness. Thirty-four selected-route comparisons remain explicitly partial, with 16 targeted Adachi checks kept separate. Research comes before broad integration. Keep save state separate, preserve the seven-day spoiler boundary, and do not merge or deploy without explicit authorization. See [FULL_GAME_RESEARCH_DATABASE.md](FULL_GAME_RESEARCH_DATABASE.md) and [REPOSITORY_COVERAGE_AUDIT.md](REPOSITORY_COVERAGE_AUDIT.md) for the current baseline and remaining gaps.
 
 
 - **Repository:** `smudge3000/p0gger0n1`; default branch `main`; GitHub Pages only. Never use Netlify.
@@ -1081,17 +1081,17 @@ Do not repeat August–November fusion forecasts or September classroom/cooking.
 - No application integration, PR changes, merge or deployment.
 
 
-## Latest research checkpoint — 2026-12-02 (study completion; August–November activity indexing)
+## Historical checkpoint — 2026-12-02 before full-grid reconciliation (superseded below)
 
 - Completed the remaining 66 study-activity cells: 42 early-calendar and 24 July dates. Statuses: 65 source-scoped no-special-study findings and one unresolved May 2 participant/index conflict. Ordinary solo studying remains separate.
 - Added 16 targeted Adachi date/slot cross-checks to the August–November walkthrough records. This does not complete the 122-cell walkthrough reconciliation; all 122 remain indexed_unverified.
 - Indexed 21 August–November evening-hangout candidates, 9 movie/scooter outing candidates and 7 Day Off Invites index entries. They remain conditional, candidate-only and non-exhaustive. Phone triggers and accepted outings remain separate.
 - New source IDs are registered in SOURCES.md: rpgSiteAdachi, megatenAdachi, neoseekerJuly, tenSquareJulyXbsx and tenSquareMoviesAndDollsXbsx. RPG Site and wiki evidence is not direct Switch capture; TenSquare3 is XBSX-labelled shared Golden material.
 - Current runtime category gaps after this batch: studyActivities 0; eveningHangouts 143; optionalOutings 155; dayOffInvites 155. The walkthroughReferences status count is not reliable yet: a generic record.sources fallback makes all dates appear indexed/cross-checked, conflicting with the separately tracked 70-cell reconciliation gap.
-- Aggregate reconciliation is a blocker before integration. The runtime summary currently reports 1,528 / 359 / 1,458 / 168 / 107 / 14 / 344, while the prior reported snapshot was 1,786 / 219 / 1,393 / 158 / 94 / 12 / 316. Preserve both as discrepant evidence; do not silently update the baseline or weaken its regression assertion.
-- Smoke suite: 794 assertions. Syntax and targeted map/source validation passed; full smoke suite not run.
+- Historical pre-reconciliation blocker: the runtime summary and earlier snapshot disagreed. This was resolved by removing the generic datebook-source fallback and validating the full application context; use the reconciled totals in the current checkpoint below.
+- Historical test state at this checkpoint: 794 assertions existed and the full suite had not yet been run. The current suite now passes 890/890 (see the checkpoint below).
 
-### Next order
+### Historical next order (superseded by the current priorities below)
 
 1. Reconcile the 70 walkthrough-reference cells and fix the overly broad source-presence fallback without promoting monthly candidate lists to verified.
 2. Independently reconcile remaining daytime and nighttime candidate lists, keeping route variants and slot rules separate.
@@ -1099,7 +1099,7 @@ Do not repeat August–November fusion forecasts or September classroom/cooking.
 4. Separate invitation trigger dates from accepted day-off/movie/scooter outings and reconcile route/save dependencies.
 5. Reconcile runtime status totals with the preserved baseline and smoke assertions; only then consider broader evidence integration.
 
-## 2026-12-02 — Research checkpoint and next work
+## 2026-12-02 — Reconciled full-grid checkpoint and next work
 
 Completed in this pass:
 - Corrected date-specific walkthrough coverage so general datebook provenance is not counted as a daily walkthrough reference.
@@ -1107,11 +1107,13 @@ Completed in this pass:
 - Added incoming phone invitation triggers, accepted-invite follow-ups, Day Off Invite index distinctions, movie invitation/date distinctions, and November 22–24 outing follow-ups.
 - Added 46 Neoseeker party-member scooter ride date/character candidates and preserved five matching TenSquare3 route examples.
 - Expanded the partial daytime/nighttime walkthrough candidate comparisons to 34 dates; retained the 16 targeted Adachi checks without broadening their meaning.
+- Reconciled full-grid totals: **1,417 / 435 / 1,504 / 166 / 100 / 12 / 344** across 3,978 cells. Early 546-cell totals are **462 / 8 / 41 / 6 / 4 / 0 / 25**; the 192-date baseline is **955 / 389 / 787 / 79 / 93 / 9 / 184**; late 936-cell totals remain **0 / 38 / 676 / 81 / 3 / 3 / 135**. The correction reclassified 42 early walkthrough cells (39 previously indexed and 3 conflicts) as not researched because general source presence is not date-specific walkthrough evidence.
+- The expanded full smoke suite passed **890/890** on exact code/test commit `be460f995812ff27e7b6a0f77a25d53cf9e541ac` (Actions run [46991178881](https://github.com/smudge3000/p0gger0n1/actions/runs/46991178881)). No save/localStorage changes, merge, deployment or live-site update occurred.
 
 Current priority order:
 1. Continue the remaining 70-date walkthrough candidate reconciliation, keeping daytime/nighttime candidates, route examples, prerequisites, weather, rank, story restrictions and guaranteed appearances separate.
 2. Finish source reconciliation for phone invitations, movie outings, scooter follow-ups and Day Off Invite acceptance.
 3. Reconcile remaining study, classroom/cooking, fusion, missable and shop/job categories.
-4. Run and preserve the full smoke suite before any broader Daily Plan integration.
+4. Keep the 890/890 smoke suite passing; consider broader Daily Plan integration only after research reconciliation is complete and explicitly authorized.
 
 Do not change localStorage, save schemas/defaults, or the live site. Do not merge or deploy. GitHub Pages only; never Netlify. Do not modify PR #87.
