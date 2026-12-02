@@ -2,7 +2,7 @@
 
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. The primary product goal is useful, accurate guidance for the user's first completionist playthrough, with preservation of existing local saves.
 
-## Authoritative current checkpoint — v0.8.24 live; June–July Playthrough Readiness is next (2026-12-02)
+## Authoritative current checkpoint — v0.8.24 live; June–July Playthrough Readiness is next (2026-12-01)
 
 - **Repository:** `smudge3000/p0gger0n1`; GitHub Pages only. Never use Netlify.
 - **Live release:** v0.8.24 / `inaba-web-v0824-july-phone-invitations-1`; main commit `ca64427297587d06be27d28c07a8838448b66063` (PR #85 squash merge).
