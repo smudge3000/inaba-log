@@ -1,4 +1,4 @@
-# CURRENT HANDOFF — v0.8.24 live; June–July Playthrough Readiness next (2026-12-02)
+# CURRENT HANDOFF — v0.8.24 live; June–July Playthrough Readiness next (2026-12-01)
 
 ## Repository and publication
 
@@ -790,7 +790,7 @@ Final pre-edit checklist:
 
 ## 23. Working README update history
 
-- **2026-12-02:** Reoriented the authoritative handoff to first-playthrough guidance and June–July readiness. Adopted research-first, incremental implementation; separated actionable/conditional/preparation/missable/optional guidance from source confidence and personal completion; refreshed the v0.8.24 publication checkpoint after PR #85. No app, data, save, version or cache changes in this documentation-only branch.
+- **2026-12-01:** Reoriented the authoritative handoff to first-playthrough guidance and June–July readiness. Adopted research-first, incremental implementation; separated actionable/conditional/preparation/missable/optional guidance from source confidence and personal completion; refreshed the v0.8.24 publication checkpoint after PR #85. No app, data, save, version or cache changes in this documentation-only branch.
 
 - **2026-11-29:** Initial `AI_WORKING_README.md` created and merged in PR #19. Established mandatory reading, repository workflow, spoiler protections, save/offline compatibility, testing, and continuation handoffs.
 - **2026-11-29:** Expanded the document into a living project handoff after auditing the current `main` branch, roadmap, source ledger, Persona research specification, app entry point, data modules, strategist, coverage audit, tests, and service worker. Added current architecture, data coverage, release baseline, source caveats, known documentation discrepancy, next priorities, and mandatory same-PR documentation updates.
