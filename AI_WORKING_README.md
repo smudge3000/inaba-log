@@ -20,7 +20,7 @@
 - Active research branch: `research/full-game-database-foundation`. Last verified parent snapshot before this handoff edit: `b8c3baff7becc4773c7e6f3e3b673766d604533b`; re-fetch the branch ref before continuing because this handoff update itself creates a newer commit.
 - PR #87: `research/june-july-playthrough-readiness` at `2ae3d8c364da6d37dbdf3c5443de6166e58dfb9`, based on `main` at `ca64427297587d06be27d28c07a8838448b66063`; open, draft and unmerged.
 - At the last verified comparison the research branch was 24 commits ahead and zero behind PR #87; nine paths differ (seven docs and two research data files). Original PR #87 code/data changes remain preserved.
-- Recursive tree: 39 tracked files, 15 data files (14 app-loaded plus one research-only), four app modules; no tree truncation. `data/calendar-date-universe.js` is deliberately not loaded by the app.
+- Recursive tree: 40 tracked files, 17 data files (14 app-loaded plus three research-only), four app modules; no tree truncation. `data/calendar-date-universe.js`, `data/early-calendar-research.js` and `data/late-calendar-research.js` are deliberately not loaded by the app.
 - No combined status entries or exact-head Actions runs were returned for the research branch or PR head. Historical #1478/#1479/#1480 are failures, not passes for the current head. No merge/deployment occurred.
 
 ## Full-game research scope override (2026-12-02)
