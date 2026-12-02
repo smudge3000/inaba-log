@@ -296,7 +296,11 @@ Early-calendar research anchors include the April 29 rescue deadline; April 18�
 
 The full route-inclusive grid contains **306 date labels × 13 categories = 3,978 potential cells**. The original May 23–November 30 block remains unchanged at 192 dates / 2,496 classifications. April 11–May 22 contributes 42 dates / 546 cells. The late-game batch now covers all 72 reachable labels / 936 cells: December 1–26 and 31; January 1–4, 6 and 9–31; February 1–15; and March 19–20. All 936 late-game cells now have explicit evidence classifications; none remain `not_researched`. This does not mean all opportunities are guaranteed or directly Switch-captured.
 
-Current full-grid status totals: **2,172 not researched; 108 indexed/unverified; 1,207 verified no-entry; 144 conditional; 92 source conflicts; 12 save-dependent; 243 source-cross-checked**. The late-game 936-cell batch contributes 675 verified no-entry, 134 source-cross-checked, 82 conditional, 39 indexed/unverified, 3 source conflicts and 3 save-dependent cells. The early 546-cell batch remains 462 not researched, 47 indexed/unverified, 25 cross-checked, 6 conditional and 6 conflicts. The preserved May 23–November 30 baseline remains 1,710 not researched, 22 indexed/unverified, 532 verified no-entry, 56 conditional, 83 source conflicts, 9 save-dependent and 84 cross-checked.
+Current full-grid status totals: **2,172 not researched; 107 indexed/unverified; 1,207 verified no-entry; 143 conditional; 92 source conflicts; 12 save-dependent; 245 source-cross-checked**. The late-game 936-cell batch contributes 675 verified no-entry, 136 source-cross-checked, 81 conditional, 38 indexed/unverified, 3 source conflicts and 3 save-dependent. The early 546-cell batch remains 462 not researched, 47 indexed/unverified, 25 cross-checked, 6 conditional and 6 conflicts. The preserved May 23–November 30 baseline remains 1,710 not researched, 22 indexed/unverified, 532 verified no-entry, 56 conditional, 83 source conflicts, 9 save-dependent and 84 cross-checked.
+
+### Provenance refinement
+
+Late-game category source arrays now use month-specific walkthrough references instead of attaching December, January, February and March guides indiscriminately to the same date. The December job-shift examples were reconciled to the date-indexed walkthrough: December 3 is story-occupied and has no external shift; December 8 and 21 retain the explicitly shown Tutor and Hospital Janitor examples. Candidate status remains distinct from route/save eligibility.
 
 ### What the late-game batch now covers
 
