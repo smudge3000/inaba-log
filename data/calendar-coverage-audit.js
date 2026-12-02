@@ -709,7 +709,7 @@ function calendarCoverageForDate(date) {
     }
     if (key === "fusionForecast" && date === "2011-06-27") {
       status = "source_conflict";
-      sourceLabels = ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
+      sourceLabels = ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar","Zoel/GameFAQs Persona 4 Golden chronological walkthrough (Vita guide; supplementary only)"];
     }
     if (key === "fusionForecast" && month === "06" && juneFusionForecastVerifiedNoEntryDates.includes(date)) status = "verified_no_entry";
     if (key === "classroomCooking" && date === "2011-06-13") { detail = "Classroom answer: Anaerobics (choice 1). Neoseeker June, RPG Site, Push Square, PC Gamer, Steam, GameFAQs and GameRiv agree. The SAMURAI June walkthrough lists the July 13 brain-freeze answer on June 13; its own July guide and the other school-answer references place Sphenopalatine ganglioneuralgia on July 13. Use Anaerobics on June 13. No direct North American Switch observation is claimed."; sourceLabels = ["neoseekerJune","rpgSiteAnswers","pushSquareAnswers","pcGamerAnswers","gamefaqsVitaAnswers","samuraiJune"].map(calendarCoverageSourceDisplay); }
