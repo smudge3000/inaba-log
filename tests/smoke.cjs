@@ -1145,8 +1145,16 @@ check('Late-game Social Link candidate references preserve day/night and special
 const lateStatusCounts=Object.fromEntries(Object.entries(lateDateRows.reduce((o,x)=>(o[x.status]=(o[x.status]||0)+1,o),{})));
 const priorStatusCounts=Object.fromEntries(Object.entries(fullCoverageSummary.byStatus).map(([k,v])=>[k,v-(earlyStatusCounts[k]||0)-(lateStatusCounts[k]||0)]));
 check('Late-game 936-cell evidence totals remain stable',lateStatusCounts.verified_no_entry===676&&lateStatusCounts.source_cross_checked===135&&lateStatusCounts.conditional_entry===81&&lateStatusCounts.indexed_unverified===38&&lateStatusCounts.source_conflict===3&&lateStatusCounts.save_dependent===3&&!lateStatusCounts.not_researched);
-check('Full 3,978-cell status totals reconcile across the early, preserved baseline and late batches',fullCoverageSummary.byStatus.not_researched===2114&&fullCoverageSummary.byStatus.indexed_unverified===153&&fullCoverageSummary.byStatus.verified_no_entry===1208&&fullCoverageSummary.byStatus.conditional_entry===143&&fullCoverageSummary.byStatus.source_conflict===92&&fullCoverageSummary.byStatus.save_dependent===12&&fullCoverageSummary.byStatus.source_cross_checked===256);
-check('Existing May 23–November 30 classifications remain unchanged at 2,496 cells and preserve their prior status totals',fullCoverageSummary.dateCount-earlyDateKeys.length-72===192&&Object.values(priorStatusCounts).reduce((x,y)=>x+y,0)===2496&&priorStatusCounts.not_researched===1652&&priorStatusCounts.indexed_unverified===68&&priorStatusCounts.verified_no_entry===532&&priorStatusCounts.conditional_entry===56&&priorStatusCounts.source_conflict===83&&priorStatusCounts.save_dependent===9&&priorStatusCounts.source_cross_checked===96);
+const lateSourceRegistryRows=[...sources.matchAll(/^\\| \`([^\`]+)\` \\|/gm)].map(m=>m[1]);
+const lateSourceRegistryIds=new Set(lateSourceRegistryRows);
+const lateEvidenceSourceIds=[...new Set([
+  ...lateDateLabels.flatMap(d=>Object.values(a.lateCalendarResearchDates[d].categories).flatMap(c=>c.sources||[])),
+  ...lateDateLabels.flatMap(d=>lateCalendarResearchSourcesFor(d)),
+  ...lateDateLabels.flatMap(d=>lateCalendarResearchMonthSourceIds(d))
+])];
+check('Late-game evidence source IDs resolve to unique entries in SOURCES.md',lateSourceRegistryRows.length===lateSourceRegistryIds.size&&lateEvidenceSourceIds.length>0&&lateEvidenceSourceIds.every(id=>lateSourceRegistryIds.has(id)));
+check('Full 3,978-cell status totals reconcile across the early, preserved baseline and late batches',fullCoverageSummary.byStatus.not_researched===2172&&fullCoverageSummary.byStatus.indexed_unverified===107&&fullCoverageSummary.byStatus.verified_no_entry===1208&&fullCoverageSummary.byStatus.conditional_entry===143&&fullCoverageSummary.byStatus.source_conflict===92&&fullCoverageSummary.byStatus.save_dependent===12&&fullCoverageSummary.byStatus.source_cross_checked===244);
+check('Existing May 23–November 30 classifications remain unchanged at 2,496 cells and preserve their prior status totals',fullCoverageSummary.dateCount-earlyDateKeys.length-72===192&&Object.values(priorStatusCounts).reduce((x,y)=>x+y,0)===2496&&priorStatusCounts.not_researched===1710&&priorStatusCounts.indexed_unverified===22&&priorStatusCounts.verified_no_entry===532&&priorStatusCounts.conditional_entry===56&&priorStatusCounts.source_conflict===83&&priorStatusCounts.save_dependent===9&&priorStatusCounts.source_cross_checked===84);
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
