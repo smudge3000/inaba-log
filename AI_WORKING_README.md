@@ -1817,3 +1817,12 @@ August–November walkthrough-reference cells are indexed but still require exha
 - Full grid: 1,786 not researched, 219 indexed/unverified, 1,393 verified no-entry, 158 conditional, 94 conflicts, 12 save-dependent, 316 cross-checked.
 - Remaining gaps: walkthrough references 70; study activities 66; evening hangouts 164; optional outings 164; classroom/cooking 144; fusion forecasts 46.
 - The full smoke suite has not been run. Targeted validation and syntax checks are the appropriate gate for this batch; run the full suite at the next research milestone.
+
+
+## Full-game social activity evidence handling — 2026-12-02
+
+- Study audits classify special Social Link/group Study events only. A no-special-study finding never means ordinary solo desk study is unavailable.
+- Keep ordinary day/night Social Link candidate lists separate from optional evening hangouts. Optional hangouts consume the evening slot and may require prior hangouts, rank/romance states or route choices.
+- Keep Day Off Invites index dates, phone-call triggers, accepted outings and movie/scooter outing dates as distinct records. An invitation index does not prove the call trigger or acceptance.
+- A one-route walkthrough is not an exhaustive availability matrix. Candidate lists remain candidates until independently reconciled by date and time slot.
+- Preserve the known runtime aggregate mismatch. Do not update aggregate counts or weaken smoke assertions merely to make the totals appear consistent.
