@@ -311,3 +311,8 @@ The canonical `data/calendar-coverage-audit.js` now classifies all 30 September 
 | **Total** | **30** |
 
 Ten existing indexed answer/lunch records were upgraded to cross-checked or conditional; twenty unresearched dates received source-scoped no-entry findings. The category's not-researched count is now 144. Full-grid not-researched is 2,091/3,978. The three lunch prerequisite gates remain explicit; no canonical school/cooking data was duplicated.
+
+
+## 2026-12-02 — Research regression checks
+
+Updated the aggregate smoke expectations to the current 3,978-cell status totals and added four checks covering the August and September evidence batches, including the two retained August source conflicts and September dungeon-clear-gated lunches. `tests/smoke.cjs` now contains 776 checks. No full smoke run was performed; the research branch is not included in the existing workflow's `main` / `feat/**` triggers. Targeted syntax and date/category audit validation passed.
