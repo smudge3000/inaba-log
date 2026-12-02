@@ -333,11 +333,19 @@ Together with the August–September batch, the full August–November fusion-fo
 
 | Category | Remaining not researched |
 |---|---:|
-| Walkthrough references | 192 |
-| Study activities | 188 |
+| Walkthrough references | 70 |
+| Study activities | 66 |
 | Fusion forecasts | 46 |
 | Classroom/cooking | 144 |
 | Evening hangouts | 164 |
 | Optional outings | 164 |
 
-The August–November fusion-forecast cells and September classroom/cooking cells are complete for their audited date ranges. Remaining full-grid unknowns: 2,030/3,978. Prioritize remaining category/month gaps rather than re-auditing completed dates.
+The August–November fusion-forecast cells and September classroom/cooking cells remain complete. August–November walkthrough-reference cells are indexed but still need independent candidate-list reconciliation; the August–November study-activity audit is classified without implying ordinary studying is unavailable. Remaining full-grid unknowns: 1,786/3,978. Prioritize the remaining 70 walkthrough-reference and 66 study-activity cells, then evening hangouts and optional outings.
+
+
+## August–November walkthrough-reference and study-activity audit — 2026-12-02
+
+- Walkthrough references: 122/122 August–November date cells indexed as indexed_unverified. The daytime/nighttime candidates remain separate and candidate-only. Complete independent candidate-by-candidate matching is still outstanding; do not claim this category is fully verified.
+- Study activities: 122/122 cells classified: 12 conditional special study/school activities, two source-cross-checked Social Link Study dates, 108 source-scoped no-special-study dates. Ordinary solo studying remains possible when the actual schedule permits and is not ruled out by no-entry.
+- Remaining category gaps: 70 walkthrough references; 66 study activities; 164 evening hangouts; 164 optional outings; 144 classroom/cooking; 46 fusion forecasts.
+- Updated full-grid totals: 1,786 not researched; 219 indexed/unverified; 1,393 verified no-entry; 158 conditional; 94 conflicts; 12 save-dependent; 316 cross-checked.
