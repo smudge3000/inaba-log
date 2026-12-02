@@ -67,7 +67,7 @@ const calendarDateUniverse = {
       destinationDateCandidates: ["2011-12-23", "2011-12-24"],
       classification: "route_dependent_skip",
       skippedDateRange: "Variable subset of 2011-12-09 through 2011-12-23",
-      note: "If the dungeon is cleared before the deadline, the game fast-forwards to December 24. Preserve the intervening dates as possible calendar dates for routes that have not yet cleared the dungeon."
+      note: "Clearing Magatsu Inaba early skips the remaining conditional dates. Sources disagree whether the return date is December 23 or December 24; preserve both candidates pending direct target-build observation."
     },
     {
       id: "time-jump-winter-break-2011-12-26",
@@ -142,6 +142,53 @@ const calendarDateUniverse = {
     fixedSkipIntervals: ["2011-12-27/2011-12-30", "2012-01-05/2012-01-05", "2012-01-07/2012-01-08", "2012-02-16/2012-03-18"],
     matrixExpansion: "Do not expand the 13-category matrix until each date's applicability is represented. A skipped date is not a verified no-entry date; a story-only date is not an ordinary free-time date."
   },
+  applicabilityModel: {
+    modelVersion: 1,
+    calendarLabelCount: 345,
+    fixedSkippedDateCount: 39,
+    routeInclusiveDateLabelCount: 306,
+    calculation: "345 calendar labels minus 39 fixed skipped labels = 306 labels reachable on at least one supported route. The December early-clear branch can skip a variable subset of December 9–23; those labels remain in the route-inclusive research grid because they are reachable on a route that delays the clear.",
+    fixedSkipIntervals: [
+      { startDate: "2011-12-27", endDate: "2011-12-30", days: 4 },
+      { startDate: "2012-01-05", endDate: "2012-01-05", days: 1 },
+      { startDate: "2012-01-07", endDate: "2012-01-08", days: 2 },
+      { startDate: "2012-02-16", endDate: "2012-03-18", days: 32 }
+    ],
+    routeDependentRanges: [
+      { startDate: "2011-12-09", endDate: "2011-12-23", condition: "Magatsu Inaba has not yet been cleared", effect: "An early clear skips the remaining dates; source-reported destination is December 23 or 24." }
+    ],
+    storyOccupiedAndRestrictedWindows: [
+      { startDate: "2011-12-03", endDate: "2011-12-07", state: "story_occupied" },
+      { startDate: "2011-12-08", endDate: "2011-12-08", state: "ordinary_slots_resume" },
+      { startDate: "2011-12-09", endDate: "2011-12-23", state: "route_conditional" },
+      { startDate: "2011-12-24", endDate: "2011-12-24", state: "deadline_day_restricted" },
+      { startDate: "2011-12-25", endDate: "2011-12-25", state: "story_occupied" },
+      { startDate: "2011-12-26", endDate: "2011-12-26", state: "restricted_day_home_evening" },
+      { startDate: "2011-12-31", endDate: "2011-12-31", state: "story_occupied" },
+      { startDate: "2012-01-01", endDate: "2012-01-01", state: "special_event_restricted" },
+      { startDate: "2012-01-02", endDate: "2012-01-02", state: "restricted_movement" },
+      { startDate: "2012-01-03", endDate: "2012-01-04", state: "story_occupied" },
+      { startDate: "2012-01-06", endDate: "2012-01-06", state: "story_occupied" },
+      { startDate: "2012-01-09", endDate: "2012-01-09", state: "story_return_date" },
+      { startDate: "2012-02-06", endDate: "2012-02-10", state: "exam_restricted" },
+      { startDate: "2012-02-11", endDate: "2012-02-14", state: "late_story_and_event_window" },
+      { startDate: "2012-02-15", endDate: "2012-02-15", state: "story_transition" },
+      { startDate: "2012-03-19", endDate: "2012-03-19", state: "story_only_packing" },
+      { startDate: "2012-03-20", endDate: "2012-03-20", state: "final_playable_day" }
+    ],
+    coverageGrid: {
+      categoryCount: 13,
+      routeInclusiveDateCount: 306,
+      potentialDateCategoryCells: 3978,
+      existingDateCount: 192,
+      existingClassificationCount: 2496,
+      additionalDateCount: 114,
+      additionalPotentialCells: 1482,
+      categoryApplicability: "Separate from evidence status. Assess whether each category's opportunity window exists, is restricted, conditional or not applicable on each date. Do not convert non-applicability into verified_no_entry.",
+      statusPolicy: "Preserve the existing seven evidence classifications. Applicability is a separate dimension."
+    },
+    previousProjectionCorrection: "coverageDates() returns 311 labels by excluding February 15–March 19. It includes seven fixed skipped labels (December 27–30, January 5, January 7–8) and omits the two story dates February 15 and March 19. It is neither the route-inclusive date grid nor the ordinary free-time denominator."
+  },
   provenance: {
     sourceIds: [
       "megaten-golden-calendar",
@@ -153,8 +200,8 @@ const calendarDateUniverse = {
       "slashgear-switch-port"
     ],
     verificationStatus: "cross_source_supported_with_platform_and_date_scope_caveats",
-    confidence: "high_for_calendar_envelope_and_major_time_jumps; medium_for_date_level_slot_applicability",
-    platformNotes: "The target is North American Nintendo Switch. Switch-port reviews support broad gameplay/content parity with Golden's PC/Vita lineage, but date-specific candidate lists and guidebook-derived daily availability remain supplementary evidence, not direct Switch observations.",
+    confidence: "high_for_calendar_envelope_and_December_and_February_transitions; medium_for_January_story_dates_due_to_platform_caveat_and_date_level_slot_applicability",
+    platformNotes: "The target is North American Nintendo Switch. The GameFAQs Switch-listed RagingTasmanian walkthrough identifies itself in its body as a Vita guide; it is supplementary, not direct Switch observation. TenSquare3 December/January pages are XBSX-labelled shared Golden references. Switch-port reviews support broad content parity, not direct date-by-date capture.",
     lastChecked: "2026-12-02"
   }
 };
