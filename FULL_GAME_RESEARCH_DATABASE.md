@@ -38,7 +38,7 @@ The repository is currently a compact static application with factual datasets i
 ### Existing research that must be reused
 
 - The full route-inclusive date/category grid now covers 306 dates × 13 categories = 3,978 potential cells.
-- The original May 23–November 30 block retains 192 dates / 2,496 classifications. April 11–May 22 adds 42 dates / 546 cells. The remaining December–March research block has 72 dates / 936 explicit not-researched cells; it is not verified no-entry.
+- The original May 23–November 30 block retains 192 dates / 2,496 classifications. April 11–May 22 adds 42 dates / 546 cells. The December–March block has 72 dates / 936 cells, all explicitly classified with separate applicability and source-scope notes.
 - Current full-grid counts: 3,108 not researched, 69 indexed/unverified, 532 verified no-entry, 89 source conflicts, 109 source-cross-checked, 62 conditional and 9 save-dependent. The pre-expansion 2,496-cell baseline is preserved with its original status counts.
 - The May–June and July audits, named candidate work, books, shop-stock, job-shift, invitation, outing and optional-evening audits already documented in PR #87 must not be restarted or discarded.
 - The existing detailed daybook runs May 23–November 30. Later schedule/slot references exist separately, including an August 2011–March 2012 compact schedule index; those are not equivalent to complete date-by-date event research.
