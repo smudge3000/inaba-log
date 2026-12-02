@@ -1682,3 +1682,12 @@ Next work order:
 5. Save and synchronize all completed research/data and update README.md, ROADMAP.md, SOURCES.md and this handoff. Only after the information work is saved should the comprehensive smoke pass be run on the exact final PR head. Report actual run results separately from research completion; do not claim checks passed without a run on that exact SHA.
 
 Do not merge PR #87 or deploy. Do not restart completed July categories. GitHub Pages remains the only hosting target.
+
+## Successor branch checkpoint — 2026-12-02
+
+- Authoritative branch: research/full-game-research-foundation-2026-12-02-v2.
+- Exact head: f05ef39abff77a457353381c2ada054b950849e8.
+- Parent/base: latest inspected PR #87 head 2ae3d8c364da6d37dbdf3c5443de6166e58dfb9b.
+- Eight documentation commits ahead of PR #87; zero commits behind. 175 commits ahead of main; zero behind.
+- Changes are documentation/research-scope only. No app code, data, save state, or service-worker changes were made in this successor batch. No smoke suite was run for this documentation-only batch; the PR #87 CI status remains a separate unresolved checkpoint.
+- The earlier branch research/full-game-research-foundation-2026-12-02 is stale and must not be used as the continuation branch. Continue on the v2 branch.
