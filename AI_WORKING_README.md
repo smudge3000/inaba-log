@@ -20,7 +20,7 @@
 - Active research branch: `research/full-game-database-foundation`. Re-fetch the branch ref before continuing; this handoff update creates a newer commit.
 - PR #87 remains separate on `research/june-july-playthrough-readiness`, actual head `2ae3d8c364da6d37dbdf3c5443de6166e58dfb9`, based on main `ca64427297587d06be27d28c07a8838448b66063`; open, draft and unmerged. Do not merge or deploy.
 - Full route-inclusive grid: **306 dates × 13 categories = 3,978 potential cells**. The preserved May 23–November 30 baseline is 192 dates / 2,496 cells; April 11–May 22 is 42 dates / 546 cells; December–March is 72 dates / 936 cells, all 936 late cells explicitly classified.
-- Full status totals: **2,172 not researched; 107 indexed/unverified; 1,208 verified no-entry; 143 conditional; 92 source conflicts; 12 save-dependent; 244 source-cross-checked**. Late 936-cell totals: **676 verified no-entry, 135 source-cross-checked, 81 conditional, 38 indexed/unverified, 3 source conflicts and 3 save-dependent**. Early 546-cell totals remain 462 not researched, 47 indexed/unverified, 25 cross-checked, 6 conditional and 6 conflicts. The preserved 2,496-cell baseline remains 1,710 / 22 / 532 / 56 / 83 / 9 / 84 in the same status order.
+- Full status totals: **2,030 not researched; 97 indexed/unverified; 1,285 verified no-entry; 146 conditional; 94 source conflicts; 12 save-dependent; 314 source-cross-checked**. Late 936-cell totals: **676 verified no-entry, 135 source-cross-checked, 81 conditional, 38 indexed/unverified, 3 source conflicts and 3 save-dependent**. Early 546-cell totals remain 462 not researched, 47 indexed/unverified, 25 cross-checked, 6 conditional and 6 conflicts. The preserved 2,496-cell baseline remains 1,710 / 22 / 532 / 56 / 83 / 9 / 84 in the same status order.
 - Research-only owners: `data/calendar-date-universe.js`, `data/early-calendar-research.js`, and `data/late-calendar-research.js`; none is app-loaded. The full 3,978-cell audit is a potential-cell denominator, not a count of ordinary free-time opportunities.
 - Late-game provenance now uses month-scoped sources. December 3 is correctly story-occupied with no external job shift; December 8 Tutor and December 21 Hospital Janitor are source-listed examples. Job candidates remain subject to weekday, weather, free-slot, application, stat and route conditions.
 - Preserve late conflicts: Dec 23/24 prerequisite wording; Dec 22 conservative event cutoff vs Dec 24 absolute deadline; Jan 8/10 Tanaka offer date; Feb 13/14 Valentine's trigger. No direct North American Switch date-by-date capture exists. TenSquare3 is XBSX-labelled shared Golden material, the Golden Calendar is Japanese guidebook-derived and warns of discrepancies, Neoseeker is indexed-only, and Quest Compendium job facts are unchecked.
@@ -30,7 +30,7 @@
 
 ## Full-game research scope override (2026-12-02)
 
-The user now wants reliable research for the entire playable Persona 4 Golden calendar and reference systems, including early dates before May 23 and relevant later/epilogue dates. This explicitly supersedes older scope restrictions in this handoff, README, roadmap and Persona research specification that excluded May 1–22 or required separate authorization for December–January. Preserve the existing PR #87 work and all prior research. Do not assume the existing 192-date May 23–November 30 daybook or the 2,496-row matrix represents the full game. The repository inventory, date universe, early datebook, late datebook and full 3,978-cell denominator are now established. The remaining 2,172 not-researched cells are in the early and original May–November blocks; do not treat them as absences. Continue source reconciliation and category/domain research before broad application integration. Full plan: [FULL_GAME_RESEARCH_DATABASE.md](FULL_GAME_RESEARCH_DATABASE.md). The measured repository inventory, canonical ownership map, duplicate risks, coverage counts, date-universe findings and CI blockers are recorded in [REPOSITORY_COVERAGE_AUDIT.md](REPOSITORY_COVERAGE_AUDIT.md).
+The user now wants reliable research for the entire playable Persona 4 Golden calendar and reference systems, including early dates before May 23 and relevant later/epilogue dates. This explicitly supersedes older scope restrictions in this handoff, README, roadmap and Persona research specification that excluded May 1–22 or required separate authorization for December–January. Preserve the existing PR #87 work and all prior research. Do not assume the existing 192-date May 23–November 30 daybook or the 2,496-row matrix represents the full game. The repository inventory, date universe, early datebook, late datebook and full 3,978-cell denominator are now established. The remaining 2,030 not-researched cells are in the early and original May–November blocks; do not treat them as absences. Continue source reconciliation and category/domain research before broad application integration. Full plan: [FULL_GAME_RESEARCH_DATABASE.md](FULL_GAME_RESEARCH_DATABASE.md). The measured repository inventory, canonical ownership map, duplicate risks, coverage counts, date-universe findings and CI blockers are recorded in [REPOSITORY_COVERAGE_AUDIT.md](REPOSITORY_COVERAGE_AUDIT.md).
 
 
 
@@ -1702,7 +1702,7 @@ Next work order:
 Do not merge PR #87 or deploy. Do not restart completed July categories. GitHub Pages remains the only hosting target.
 
 
-## 2026-12-02 — Full-game date applicability checkpoint
+## Historical full-game date applicability checkpoint (before August–November category batches) — 2026-12-02
 
 The latest research branch contains a corrected route-inclusive date model. Re-fetch the live branch ref before continuing. The calendar-label envelope is 345; fixed skipped labels total 39 (December 27–30, January 5, January 7–8, and February 16–March 18); 306 date labels are reachable on at least one supported route. This is not an ordinary free-time day count. The 13-category cross-product target is 3,978 potential date/category cells; the existing 2,496 classifications remain untouched.
 
@@ -1721,7 +1721,7 @@ Next: review the remaining 2,172 not-researched early and May–November cells, 
 - Existing May 23–31, June and July work was not restarted. PR #87 remains a separate open draft on `research/june-july-playthrough-readiness`; do not update its branch accidentally. No merge/deploy/app integration/save change.
 
 
-## Full-game calendar handoff — 2026-12-02
+## Historical full-game calendar handoff (pre August–November category research) — 2026-12-02
 
 - Research branch: `research/full-game-database-foundation`. Pre-handoff documentation head: `50d1405a865c6451209f0653dd176034e7d78976`; this handoff update creates a newer commit, so re-fetch the branch ref before any next work. Re-fetch PR #87 independently.
 - Full route-inclusive grid: **306 dates × 13 categories = 3,978 cells**. Original May 23–November 30 baseline: 192 dates / 2,496 cells, preserved exactly. Early April 11–May 22 batch: 42 dates / 546 cells. Late December–March batch: 72 dates / 936 cells, fully classified with zero late `not_researched` cells.
