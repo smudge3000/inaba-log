@@ -196,7 +196,7 @@ Future research may contain late-game facts internally. Chat and user-facing app
 ## 9. CI and PR verification checkpoint
 
 - PR #87 remains open, draft and unmerged. Current PR head: `2ae3d8c364da6d37dbdf3c5443de6166e58dfb9` on `research/june-july-playthrough-readiness`; base: `main` at `ca64427297587d06be27d28c07a8838448b66063`.
-- The research branch is 20 commits ahead of the PR candidate and zero behind. Its nine changed paths relative to PR #87 are seven research/documentation files plus `data/calendar-coverage-audit.js` and the new research-only `data/calendar-date-universe.js`. Comparing against `main` shows the original PR #87 changes are still present; no merge or deployment occurred.
+- At the latest pre-documentation verification snapshot (`b8c3baff7becc4773c7e6f3e3b673766d604533b`), the research branch was 24 commits ahead of the PR candidate and zero behind. Its nine changed paths relative to PR #87 are seven research/documentation files plus `data/calendar-coverage-audit.js` and the new research-only `data/calendar-date-universe.js`. Comparing against `main` shows the original PR #87 changes are still present; no merge or deployment occurred.
 - Smoke #1478 (run ID `46918968064`) ran on older code head `80163e9f97582f7205d7a5d4e118fa5db4bdf7dc` and failed 1 of 809 checks: the July datebook platform-caveat assertion.
 - Smoke #1479 (run ID `46924425422`) tested `be18e8cee92250e65c5e64445b22b5a1707749ce` and failed 2 of 811 checks (809 passed): the June 25 Tutor conditional-shift assertion and the July story-blocked external-shifts assertion.
 - Smoke #1480 (run ID `46925253108`) tested `338ea6ff6eb08c3295f315944c7e047d402c988e` and failed 3 of 812 checks (809 passed): the same two failures plus the July 17–31 independent event-anchor evidence assertion.
@@ -211,7 +211,6 @@ Inspection of the current branch's test predicates and supporting data shows thr
 The PR advanced six commits from the #1480 tested head `338ea6ff6eb08c3295f3159443c7e047d402c988e` to `2ae3d8c364da6d37dbdf3c5443de6166e58dfb9`; the changed files include June calendar data, smoke assertions and documentation. These changes may alter individual outcomes, but no workflow run is associated with the current PR head in the available lookup. Do not mark any of the three assertions resolved until the exact current head is tested.
 
 - Neither historical run verifies the current research branch head. The branch and PR #87 exact-head combined-status lookups returned no status entries, and exact-head workflow-run lookups returned no runs. No local test run was performed in this environment.
-- Smoke #1479 is now identified as run `46924425422`, tested commit `be18e8cee92250e65c5e64445b22b5a1707749ce`, and failed 2 of 811 assertions (809 passed): the June 25 Tutor conditional-shift wording and the July story-blocked external-shift wording. The exact logs were inspected. PR #87 subsequently advanced; this historical run is not an exact-head verification.
 - Combined status lookup returned no status entries for the research branch or PR #87 head. Exact-head CI remains unverified. The research branch does not match the workflow's configured push branch filters, so no smoke workflow was triggered by these documentation/research commits.
 
 ## 10. Next research sequence
