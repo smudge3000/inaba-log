@@ -2,7 +2,7 @@
 
 **Status:** Approved research and implementation brief  
 **Game scope:** Persona 4 Golden only  
-**Progression guide start:** May 23, 2011  
+**Existing detailed datebook coverage starts:** May 23, 2011 (historical partial slice; full-game retrospective research is now in scope)  
 **First complete Persona indexing milestone:** Base levels 1–40 inclusive  
 **Database ambition:** All 205 Persona 4 Golden Personas  
 **Fusion scope:** Normal two-Persona fusion and fixed special fusion  
@@ -22,7 +22,7 @@ Inaba Log's Persona area has two connected purposes:
 1. **Reference database:** searchable catalogue of every Persona in Persona 4 Golden, with detailed profiles.
 2. **Progression companion:** practical, balanced recommendations that connect Persona profiles, skills, affinities, fusion recipes and the player's current story progress.
 
-The catalogue ambition remains all 205 Golden Personas. The first complete Persona indexing milestone is every Persona with a compendium/fusion **base level from 1 through 40 inclusive**. This supersedes the earlier 22–30 starter slice. The full-game calendar now includes retrospective dates before May 23; the former May 23 starting boundary is superseded by the 2026-12-02 full-game research scope override.
+The catalogue ambition remains all 205 Golden Personas. The existing 90 full-profile records and 115 summary-only ingredient records are a measured starting state, not the final coverage denominator for every other Persona-related domain. See [REPOSITORY_COVERAGE_AUDIT.md](REPOSITORY_COVERAGE_AUDIT.md) for the current repository inventory. The first complete Persona indexing milestone is every Persona with a compendium/fusion **base level from 1 through 40 inclusive**. This supersedes the earlier 22–30 starter slice. The full-game calendar now includes retrospective dates before May 23; the former May 23 starting boundary is superseded by the 2026-12-02 full-game research scope override.
 
 ### Persona Index search behavior
 
