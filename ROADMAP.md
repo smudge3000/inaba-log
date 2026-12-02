@@ -1071,3 +1071,11 @@ The 306-date grid is not 306 ordinary free-time days. Do not integrate it into t
 | Optional outings | 164 |
 
 Do not repeat August–November fusion forecasts or September classroom/cooking. Continue the remaining August–November date/category gaps with provenance and applicability kept separate.
+
+
+### Full-game evidence foundation — August–November walkthrough references and study activities (2026-12-02)
+
+- Indexed all 122 August–November date-specific walkthrough-reference cells. They remain indexed_unverified because the existing daytime/nighttime candidate lists have not yet been exhaustively matched to an independent candidate list. Neoseeker is indexed-only where direct retrieval is blocked; TenSquare3 is XBSX-labelled shared Golden material; Golden Calendar is Japanese guidebook-derived. Preserve candidate-only semantics.
+- Classified all 122 August–November study-activity cells: 12 conditional special study/school entries, two cross-checked Social Link Study dates (October 12–13), and 108 source-scoped no-special-study dates. Ordinary solo study is not ruled out on no-entry dates.
+- Remaining unknowns: 1,786/3,978. Remaining walkthrough-reference gap: 70; study-activity gap: 66. Next priorities: evening hangouts and optional outings after continuing these date/category batches.
+- No application integration, PR changes, merge or deployment.
