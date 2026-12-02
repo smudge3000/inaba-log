@@ -316,3 +316,14 @@ Ten existing indexed answer/lunch records were upgraded to cross-checked or cond
 ## 2026-12-02 — Research regression checks
 
 Updated the aggregate smoke expectations to the current 3,978-cell status totals and added four checks covering the August and September evidence batches, including the two retained August source conflicts and September dungeon-clear-gated lunches. `tests/smoke.cjs` now contains 776 checks. No full smoke run was performed; the research branch is not included in the existing workflow's `main` / `feat/**` triggers. Targeted syntax and date/category audit validation passed.
+
+
+## 2026-12-02 — October–November fusion forecast batches
+
+| Month | Cross-checked | Source conflicts | Source-scoped no-entry | Not researched | Total |
+|---|---:|---:|---:|---:|---:|
+| October | 14 | 0 | 17 | 0 | 31 |
+| November | 15 | 0 | 15 | 0 | 30 |
+| **Combined** | **29** | **0** | **32** | **0** | **61** |
+
+Together with the August–September batch, the full August–November fusion-forecast category is 122/122 classified: 63 cross-checked, two retained August conflicts and 57 source-scoped no-entry. Fusion forecast has 46 not-researched cells remaining. Full-grid not-researched is now 2,030/3,978. Shared weekday typos on Oct 16/23 and Nov 13/20 are documented without misclassifying matching date/effect data as conflicts.
