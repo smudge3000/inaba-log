@@ -343,3 +343,15 @@ Completed the 31 August date/category cells for `fusionForecast` in the canonica
 - The fusion-forecast category's remaining not-researched count decreases from 168 to 137. Full-grid not-researched decreases from 2,172 to 2,141; no other category or date block was changed. Updated full-grid totals: 2,141 not researched, 107 indexed/unverified, 1,221 verified no-entry, 143 conditional, 94 source conflicts, 12 save-dependent and 260 source-cross-checked.
 
 Evidence is guide-based and cross-platform. No direct North American Switch observation is claimed. Source IDs and platform caveats are recorded in `SOURCES.md`. The batch does not establish integration readiness or authorize application changes.
+
+
+## September 2011 fusion forecast evidence batch — 2026-12-02
+
+Completed the 30 September date/category cells for `fusionForecast` in the canonical `data/calendar-coverage-audit.js` owner. The existing month datebook, Golden Calendar and TenSquare3 forecast index were reused; no duplicate forecast catalogue was created.
+
+- 18 September dates are source-cross-checked; 12 dates are source-scoped no-entry; zero remain not researched and no new conflict was found.
+- Both consulted forecast tables agree on all 18 listed dates and effects. September 21's Golden Calendar text truncates “Stats increase”; TenSquare3 supplies the full effect.
+- Combined August–September completion: 61/61 cells, 34 source-cross-checked, 2 source conflicts (both August), 25 source-scoped no-entry.
+- Fusion forecast remaining unknowns decrease to 107. Full-grid not-researched decreases to 2,111; updated totals: 2,111 not researched, 107 indexed/unverified, 1,233 verified no-entry, 143 conditional, 94 source conflicts, 12 save-dependent and 278 source-cross-checked.
+
+The evidence remains guide-based and cross-platform. No direct North American Switch observation or application integration is claimed.
