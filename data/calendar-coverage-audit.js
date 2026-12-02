@@ -846,8 +846,8 @@ function calendarCoverageForDate(date) {
       detail = mayFusionForecastAudit[date].detail;
       sourceLabels = mayFusionForecastAudit[date].sources;
     } else if (key === "fusionForecast" && date === "2011-06-27") {
-      detail = "Source conflict: the Golden calendar lists a Jester-Arcana fusion condition, while SAMURAI GAMERS lists a Hunger-Arcana fusion condition. The current datebook retains the Golden-calendar wording as a candidate; verify the in-game forecast before relying on it.";
-      sourceLabels = ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
+      detail = "Source conflict: the Megami Tensei Wiki Golden calendar and Zoel's GameFAQs Vita walkthrough both list a Jester-Arcana fusion condition, while SAMURAI GAMERS lists Hunger Arcana. This is a two-to-one guide split, not direct North American Switch verification; retain Jester as the better-supported candidate and verify the in-game forecast before relying on it.";
+      sourceLabels = ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar","Zoel/GameFAQs Persona 4 Golden chronological walkthrough (Vita guide; supplementary only)"];
     } else {
       detail = calendarCoverageHasContent(value) ? "" : "Not researched or not indexed for this date. Empty arrays are not verified absences.";
       if (key === "eveningHangouts" && month === "05" && mayEveningHangoutAudit[date]) {
