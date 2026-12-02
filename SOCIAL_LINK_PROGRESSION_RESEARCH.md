@@ -275,3 +275,8 @@ Validation: GitHub Actions run 46340223785 passed **565/565** smoke checks with 
 ## Publication status — v0.8.4 (2026-11-29)
 
 The 20-record Social Link answer finder and three Daily Plan progression references are published in v0.8.4. PR #33 merged to `main` at `348022c3dc8867b267f5d965140085b74c614b8b`; GitHub Pages deployment run 46341206460 and post-merge main smoke run 46341207225 succeeded. Final PR-head mocked-DOM run 46340453991 passed 565/565 on `9509cf4e7827d365c64745a188b393cabcc62725`. Exact CP values added in stages 2 and 3 remain single-source from GameFAQs TenSquare3; no independent exact-CP verification is claimed. Real-browser/mobile visual QA remains outstanding because the live URL could not be retrieved during the verification session. The older candidate/unmerged status note below is retained as a historical pre-merge snapshot.
+
+
+## Early calendar schedule evidence handoff — 2026-12-02
+
+The early datebook research now records date-specific candidate Social Link references for April 11–30 and May 1–22. These are source candidates, not a new canonical Social Link schedule catalogue, not guaranteed appearances and not rank-up promises. Preserve branch-specific choices (Basketball/Kou versus Soccer/Daisuke; Music/Ayane versus Drama/Yumi), job prerequisites, rank-dependent Adachi day/night changes, weather restrictions, dungeon-clear dependencies and story-occupied dates. Keep rank dialogue, unlock gates and deadlines in the existing Social Link progression owner; do not duplicate them in the calendar. The Golden Calendar is Japanese guidebook-derived and flags possible date inaccuracies; Neoseeker's early monthly pages were indexed-only in this pass.
