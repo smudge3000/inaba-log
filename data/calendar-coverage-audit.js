@@ -87,6 +87,8 @@ const calendarCoverageSourceLabels = {
   tenSquareBooks: "GameFAQs TenSquare3 Books catalogue (XBSX-labelled shared Golden reference)",
   tenSquareTanaka: "GameFAQs TenSquare3 Tanaka's Amazing Commodities dated stock list (XBSX-labelled shared Golden reference)",
   tenSquareOptionalEvents: "GameFAQs TenSquare3 Social Links Optional Events index (XBSX-labelled shared Golden reference)",
+  rpgSiteAdachi: "RPG Site Persona 4 Golden Adachi Social Link availability guide",
+  megatenAdachi: "Megami Tensei Wiki Adachi gameplay and date-specific availability reference",
   tenSquareMonthlyWalkthroughXbsx: "GameFAQs TenSquare3 monthly day-by-day walkthrough sections for August–November (XBSX-labelled shared Golden reference)",
   tenSquareSocialActivities: "GameFAQs TenSquare3 Social Activities Breakdown (XBSX-labelled shared Golden reference)",
   ibunrokuCalendar: "ibunroku Persona 4 Golden 732-day calendar (community reference; cross-platform parity not independently captured)",
@@ -717,6 +719,119 @@ const augustNovemberStudyActivityAudit = Object.fromEntries(
     });
   })
 );
+
+// April–May and remaining July study-event completion. This category is special
+// Social Link/group Study events only; routine solo desk study remains separate.
+const earlyStudyActivitiesAudit = Object.fromEntries(Object.keys(earlyCalendarResearchDates).map(date => {
+  const isMayTwo = date === "2011-05-02";
+  const month = date.slice(5,7);
+  const sources = month === "04"
+    ? ["goldenCalendar","neoseekerApril","tenSquareOptionalEvents"]
+    : ["goldenCalendar","neoseekerMay","tenSquareOptionalEvents"];
+  return [date,{
+    status:isMayTwo ? "source_conflict" : "verified_no_entry",
+    applicability:earlyCalendarResearchDates[date].categoryApplicability?.studyActivities || "unknown",
+    value:isMayTwo ? ["Yosuke","Chie"] : [],
+    detail:isMayTwo
+      ? "May 2 is a special-study source conflict: Neoseeker's date-specific May walkthrough says the player can study with Yosuke and Chie, while TenSquare3's per-Social-Link optional-event index records a Study event under Chariot/Chie only. These may describe a group opportunity versus an individual Social Link Study marker, but the sources do not resolve the difference. Preserve both claims; do not turn ordinary desk study into a Social Link event."
+      : "The reviewed date-specific early walkthrough references and TenSquare3 per-Social-Link optional-event index list no special Social Link Study event for this date. This is a source-scoped no-entry for special/group Study events only. It does not mean ordinary desk study is unavailable; story restrictions and the datebook's separate time-slot applicability still govern.",
+    sources
+  }];
+}));
+const julyStudyActivitiesRemainderDates = [
+  ...Array.from({length:10},(_,i)=>"2011-07-"+String(i+1).padStart(2,"0")),
+  ...Array.from({length:14},(_,i)=>"2011-07-"+String(i+18).padStart(2,"0"))
+];
+const julyStudyActivitiesRemainderAudit = Object.fromEntries(julyStudyActivitiesRemainderDates.map(date => [date,{
+  status:"verified_no_entry",
+  applicability:"unknown",
+  value:[],
+  detail:"The TenSquare3 per-Social-Link optional-event index lists no special Study event on this date, and the reviewed July date-specific walkthrough references do not identify a Social Link/group Study event. This is a source-scoped no-entry for special study events only. Ordinary solo desk study can still be chosen when the evening slot is free; this record does not promise that the slot is available.",
+  sources:["tenSquareOptionalEvents","tenSquareJulyXbsx","neoseekerJuly","goldenCalendar"]
+}]));
+
+// Date-specific Adachi candidate cross-checks are deliberately narrower than the
+// monthly candidate lists: they verify one named candidate's date/slot rules only.
+const augustNovemberWalkthroughCandidateCrossChecks = {
+  "2011-08-23":{candidate:"Adachi (Jester)",slot:"night_only_rank_up",detail:"Daytime is occupied by a protagonist commitment; only an evening Adachi rank-up candidate remains. Ordinary hangouts are daytime, while rank-up timing changes with rank."},
+  "2011-08-25":{candidate:"Adachi (Jester)",slot:"daytime_candidate",detail:"Daytime Junes candidate; rank 3–5 rank-up scenes may instead be at Moel Gas Station in the evening."},
+  "2011-09-01":{candidate:"Adachi (Jester)",slot:"night_only_rank_up",detail:"Daytime is occupied by a protagonist commitment; only an evening Adachi rank-up candidate remains."},
+  "2011-09-19":{candidate:"Adachi (Jester)",slot:"daytime_candidate",detail:"Daytime Junes candidate; evening location is rank-up dependent."},
+  "2011-09-20":{candidate:"Adachi (Jester)",slot:"daytime_candidate",detail:"Daytime Junes candidate; evening location is rank-up dependent."},
+  "2011-09-21":{candidate:"Adachi (Jester)",slot:"daytime_candidate",detail:"Daytime Junes candidate; evening location is rank-up dependent."},
+  "2011-09-23":{candidate:"Adachi (Jester)",slot:"daytime_candidate",detail:"Daytime Junes candidate; evening location is rank-up dependent."},
+  "2011-09-24":{candidate:"Adachi (Jester)",slot:"daytime_candidate",detail:"Daytime Junes candidate; evening location is rank-up dependent."},
+  "2011-09-27":{candidate:"Adachi (Jester)",slot:"daytime_candidate",detail:"Daytime Junes candidate; evening location is rank-up dependent."},
+  "2011-09-30":{candidate:"Adachi (Jester)",slot:"daytime_candidate",detail:"Daytime Junes candidate; evening location is rank-up dependent."},
+  "2011-10-06":{candidate:"Adachi (Jester)",slot:"night_only_rank_up",detail:"Daytime is occupied by a protagonist commitment; only an evening Adachi rank-up candidate remains."},
+  "2011-10-12":{candidate:"Adachi (Jester)",slot:"daytime_candidate",detail:"Daytime Junes candidate; evening location is rank-up dependent."},
+  "2011-10-21":{candidate:"Adachi (Jester)",slot:"daytime_candidate",detail:"Daytime Junes candidate; evening location is rank-up dependent."},
+  "2011-10-24":{candidate:"Adachi (Jester)",slot:"daytime_candidate",detail:"Daytime Junes candidate; evening location is rank-up dependent."},
+  "2011-10-26":{candidate:"Adachi (Jester)",slot:"daytime_candidate",detail:"Daytime Junes candidate; evening location is rank-up dependent."},
+  "2011-11-01":{candidate:"Adachi (Jester)",slot:"daytime_candidate",detail:"Final listed Adachi availability date; daytime Junes candidate. Preserve the separate rank-6 progression cutoff."}
+};
+Object.entries(augustNovemberWalkthroughCandidateCrossChecks).forEach(([date,check])=>{
+  const row=augustNovemberWalkthroughReferenceAudit[date];
+  if(row){
+    row.candidateCrossChecks=[check];
+    row.sources=[...new Set([...row.sources,"rpgSiteAdachi","megatenAdachi"])];
+  }
+});
+
+// The one-route Social Activities Breakdown index is a candidate calendar, not an
+// exhaustive schedule. Keep these optional evening events separate from ordinary
+// day/night Social Link meeting candidates.
+const augustNovemberEveningHangoutAudit = {
+  "2011-08-03":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Chie",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes a Chie evening hangout on this date. This is an optional non-rank-up candidate, not a guaranteed appearance or an exhaustive list. Apply the per-link prior-hangout, rank/romance and route conditions where listed; the activity occupies the evening slot.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-08-04":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Rise",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes a Rise evening hangout on this date. Candidate only; preserve the per-link previous-event and relationship conditions and the evening time-slot restriction.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-08-05":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Ayane",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes an Ayane evening hangout on this date. Candidate only; relationship/route conditions may apply and the activity occupies the evening slot.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-08-07":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Yukiko",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes a Yukiko evening hangout on this date. Candidate only; preserve the per-link previous-event and romance conditions where listed.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-08-09":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Ai",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes an Ai evening hangout on this date. Candidate only; Ai's relationship/route restrictions remain relevant and the activity occupies the evening slot.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-09-04":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Chie",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes a Chie evening hangout on this date. Candidate only; use the per-link table for prior-event, rank and route conditions. The activity occupies the evening slot.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-09-05":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Rise",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes a Rise evening hangout on this date. Candidate only; preserve previous-event and romance conditions where listed.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-09-06":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Ai",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes an Ai evening hangout on this date. Candidate only; preserve relationship/route restrictions and the evening slot.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-09-16":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Ayane",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes an Ayane evening hangout on this date. Candidate only; preserve the relationship/route branch and evening slot.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-09-25":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Yukiko",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes a Yukiko evening hangout on this date. Candidate only; prior hangout and romance conditions may apply.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-10-03":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Rise",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes a Rise evening hangout on this date. Candidate only; preserve the per-link previous-event and relationship conditions.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-10-07":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Ayane",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes an Ayane evening hangout on this date. Candidate only; preserve the relationship route and evening slot.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-10-11":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Ai",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes an Ai evening hangout on this date. Candidate only; preserve rank/romance conditions and the evening slot.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-10-12":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Chie",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes a Chie evening hangout on this date. Candidate only; preserve per-link previous-event conditions and the evening slot.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-10-21":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Yukiko",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes a Yukiko evening hangout on this date. Candidate only; preserve previous-event and romance conditions where listed.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-10-26":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Naoto",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes a Naoto evening hangout on this date. Candidate only; preserve per-link conditions and the evening slot.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-11-13":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Yukiko",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes a Yukiko evening hangout on this date. Candidate only; preserve previous-event and romance conditions where listed.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-11-14":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Rise",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes a Rise evening hangout on this date. Candidate only; preserve prior-event/relationship conditions and the evening slot.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-11-16":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Naoto",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes a Naoto evening hangout on this date. Candidate only; preserve per-link conditions and the evening slot.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-11-22":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Ai",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes an Ai evening hangout on this date. Candidate only; preserve relationship conditions and the evening slot.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-11-27":{status:"indexed_unverified",applicability:"conditional",value:[{character:"Chie",timeSlot:"evening"}],detail:"TenSquare3's one-route Social Activities Breakdown indexes a Chie evening hangout on this date. Candidate only; preserve previous-event conditions and the evening slot.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]}
+};
+
+// Date-indexed movie/scooter outing candidates. These are not phone-call or
+// invitation-trigger records, and a listed date does not prove acceptance.
+const augustNovemberOptionalOutingAudit = {
+  "2011-08-11":{status:"indexed_unverified",applicability:"conditional",value:[{type:"movie",character:"Chie",title:"Return of the Trial of the Dragon"}],detail:"TenSquare3's Movies index lists a Chie movie outing on this date. This is a date-indexed outing candidate, not an invitation-trigger date or proof the invitation was accepted; preserve movie access and save/route conditions.",sources:["tenSquareSocialActivities","tenSquareMoviesAndDollsXbsx"]},
+  "2011-09-02":{status:"indexed_unverified",applicability:"conditional",value:[{type:"movie",character:"Yukiko",title:"One Missed Text"}],detail:"TenSquare3's Movies index lists a Yukiko movie outing on this date. This is an outing candidate only; do not infer the phone/invitation trigger or accepted state from the movie date.",sources:["tenSquareSocialActivities","tenSquareMoviesAndDollsXbsx"]},
+  "2011-09-05":{status:"indexed_unverified",applicability:"conditional",value:[{type:"scooter_ride",character:"Kanji"}],detail:"TenSquare3's Bike Rides index lists a Kanji ride on this date. Availability depends on scooter progression and prior ride/unlock state; the index is not proof the outing was accepted.",sources:["tenSquareSocialActivities","tenSquareMoviesAndDollsXbsx"]},
+  "2011-09-13":{status:"indexed_unverified",applicability:"conditional",value:[{type:"scooter_ride",character:"Kanji"}],detail:"TenSquare3's Bike Rides index lists a second Kanji ride on this date. Preserve ride progression and prior-ride prerequisites; this is not an invitation trigger or guaranteed accepted outing.",sources:["tenSquareSocialActivities","tenSquareMoviesAndDollsXbsx"]},
+  "2011-10-12":{status:"indexed_unverified",applicability:"conditional",value:[{type:"movie",character:"Kanji",title:"Dachiko Story"}],detail:"TenSquare3's Movies index lists a Kanji movie outing on this date. The listing is a candidate date only; do not merge it with the separate Social Link Study or other events on this date.",sources:["tenSquareSocialActivities","tenSquareMoviesAndDollsXbsx"]},
+  "2011-11-02":{status:"indexed_unverified",applicability:"conditional",value:[{type:"scooter_ride",character:"Yukiko"}],detail:"TenSquare3's Bike Rides index lists a Yukiko ride on this date. Availability depends on scooter progression and prior ride/unlock state; acceptance is not established by the index.",sources:["tenSquareSocialActivities","tenSquareMoviesAndDollsXbsx"]},
+  "2011-11-04":{status:"indexed_unverified",applicability:"conditional",value:[{type:"movie",character:"Rise",title:"Roman Paid Holiday"}],detail:"TenSquare3's Movies index lists a Rise movie outing on this date. This is a date-indexed outing candidate, not proof that the invitation was triggered or accepted.",sources:["tenSquareSocialActivities","tenSquareMoviesAndDollsXbsx"]},
+  "2011-11-12":{status:"indexed_unverified",applicability:"conditional",value:[{type:"scooter_ride",character:"Yukiko"}],detail:"TenSquare3's Bike Rides index lists a Yukiko ride on this date. Preserve scooter unlock/prior-ride conditions; the date index does not establish accepted state.",sources:["tenSquareSocialActivities","tenSquareMoviesAndDollsXbsx"]},
+  "2011-11-27":{status:"indexed_unverified",applicability:"conditional",value:[{type:"scooter_ride",character:"Yukiko"}],detail:"TenSquare3's Bike Rides index lists a Yukiko ride on this date. Preserve scooter unlock/prior-ride conditions; the date index does not establish accepted state.",sources:["tenSquareSocialActivities","tenSquareMoviesAndDollsXbsx"]}
+};
+
+// Day Off Invites index dates are kept separate from the accepted movie/ride
+// outings and from phone-call triggers. The guide's index alone does not establish
+// the trigger mechanism or whether the player accepted the invitation.
+const augustNovemberDayOffInviteIndex = {
+  "2011-08-03":{status:"indexed_unverified",applicability:"conditional",value:[{invitees:["Ai"]}],detail:"TenSquare3's Day Off Invites index lists Ai on this date. Treat this as an invitation-index entry only; the source does not establish the phone trigger, acceptance or a completed outing.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-08-05":{status:"indexed_unverified",applicability:"conditional",value:[{invitees:["Naoki","Ayane"]}],detail:"TenSquare3's Day Off Invites index lists Naoki and Ayane on this date. Keep this invitation-index entry separate from any accepted day-off outing and from phone-call timing.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-08-08":{status:"indexed_unverified",applicability:"conditional",value:[{invitees:["Ai","Teddie","Yosuke"]}],detail:"TenSquare3's Day Off Invites index lists Ai, Teddie and Yosuke on this date. The per-link index separately records an Ai phone-call condition; do not assume every invitee shares that trigger or that any invitation was accepted.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-08-10":{status:"indexed_unverified",applicability:"conditional",value:[{invitees:["Daisuke","Nanako"]}],detail:"TenSquare3's Day Off Invites index lists Daisuke and Nanako on this date. This is not proof of an accepted outing or a phone trigger; retain the index date and invitees only.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-10-02":{status:"indexed_unverified",applicability:"conditional",value:[{invitees:["Kanji","Yukiko","Chie","Rise"]}],detail:"TenSquare3's Day Off Invites index lists Kanji, Yukiko, Chie and Rise on this date. Keep the invite list separate from the per-link phone-call and accepted-outing records.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-10-16":{status:"indexed_unverified",applicability:"conditional",value:[{invitees:["Yosuke","Rise","Chie","Yukiko"]}],detail:"TenSquare3's Day Off Invites index lists Yosuke, Rise, Chie and Yukiko on this date. This is an index entry only; it does not establish the invitation trigger or acceptance.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]},
+  "2011-10-31":{status:"indexed_unverified",applicability:"conditional",value:[{invitees:["Yosuke"]}],detail:"TenSquare3's Day Off Invites index lists Yosuke on this date. Keep this invitation-index entry distinct from the Halloween preparation activity, the invitation trigger and whether the player accepted.",sources:["tenSquareSocialActivities","tenSquareOptionalEvents"]}
+};
+
 const augustFusionForecastAudit = {
   "2011-08-01": { status: "source_cross_checked", detail: "No material condition; the forecast grants increased Social Link bonus EXP.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
   "2011-08-02": { status: "source_conflict", detail: "Condition: use Samael as a fusion material. The Golden Calendar and TenSquare3 list skill change; SAMURAI GAMERS additionally lists a stat increase. Preserve the effect disagreement rather than combining both effects as settled.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
@@ -985,7 +1100,13 @@ function calendarCoverageForDate(date) {
     if (key === "shopStock" && month === "07" && julyShopStockAudit[date]?.status) status = julyShopStockAudit[date].status;
     if (key === "walkthroughReferences" && sources.length) status = sourceConflict ? "source_conflict" : "indexed_unverified";
     if (key === "walkthroughReferences" && augustNovemberWalkthroughReferenceAudit[date]) status = augustNovemberWalkthroughReferenceAudit[date].status;
+    if (key === "walkthroughReferences" && augustNovemberWalkthroughCandidateCrossChecks[date]) sourceLabels = [...new Set([...(augustNovemberWalkthroughReferenceAudit[date]?.sources || []),...augustNovemberWalkthroughCandidateCrossChecks[date].sources || []])];
     if (key === "studyActivities" && augustNovemberStudyActivityAudit[date]) status = augustNovemberStudyActivityAudit[date].status;
+    if (key === "studyActivities" && earlyStudyActivitiesAudit[date]) status = earlyStudyActivitiesAudit[date].status;
+    if (key === "studyActivities" && julyStudyActivitiesRemainderAudit[date]) status = julyStudyActivitiesRemainderAudit[date].status;
+    if (key === "eveningHangouts" && augustNovemberEveningHangoutAudit[date]) status = augustNovemberEveningHangoutAudit[date].status;
+    if (key === "optionalOutings" && augustNovemberOptionalOutingAudit[date]) status = augustNovemberOptionalOutingAudit[date].status;
+    if (key === "dayOffInvites" && augustNovemberDayOffInviteIndex[date]) status = augustNovemberDayOffInviteIndex[date].status;
     if (key === "walkthroughReferences" && month === "07" && record?.availabilitySource) status = Number(date.slice(8,10)) <= 16 ? "source_cross_checked" : "indexed_unverified";
     if (key === "missables" && month === "07" && julyMissableAudit[date]) status = julyMissableAudit[date].status;
     if (key === "fusionForecast" && month === "06" && calendarCoverageHasContent(value)) status = "indexed_unverified";
@@ -1008,7 +1129,12 @@ function calendarCoverageForDate(date) {
     const lateCell = typeof lateCalendarResearchCell === "function" ? lateCalendarResearchCell(date,key) : null;
     const monthlyWalkthroughCell = key === "walkthroughReferences" ? augustNovemberWalkthroughReferenceAudit[date] : null;
     const monthlyStudyCell = key === "studyActivities" ? augustNovemberStudyActivityAudit[date] : null;
-    const evidenceCell = earlyCell || lateCell || monthlyWalkthroughCell || monthlyStudyCell;
+    const earlyStudyCell = key === "studyActivities" ? earlyStudyActivitiesAudit[date] : null;
+    const julyStudyCell = key === "studyActivities" ? julyStudyActivitiesRemainderAudit[date] : null;
+    const monthlyHangoutCell = key === "eveningHangouts" ? augustNovemberEveningHangoutAudit[date] : null;
+    const monthlyOutingCell = key === "optionalOutings" ? augustNovemberOptionalOutingAudit[date] : null;
+    const monthlyDayOffInviteCell = key === "dayOffInvites" ? augustNovemberDayOffInviteIndex[date] : null;
+    const evidenceCell = earlyCell || lateCell || earlyStudyCell || julyStudyCell || monthlyWalkthroughCell || monthlyStudyCell || monthlyHangoutCell || monthlyOutingCell || monthlyDayOffInviteCell;
     const lateCanonicalClassroom = key === "classroomCooking" && lateCell && date >= "2011-12-01";
     const lateCanonicalBooks = key === "books" && lateCell && date >= "2011-12-01";
     const examDateRecord = typeof examEvents !== "undefined" ? examEvents.find(x=>x[0]===date) : null;
