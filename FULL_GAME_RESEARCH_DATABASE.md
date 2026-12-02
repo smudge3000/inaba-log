@@ -325,11 +325,11 @@ The Megami Tensei Wiki calendar is Japanese guidebook-derived and explicitly mar
 `data/late-calendar-research.js` is research-only and is not loaded by the application. It reuses `data/calendar-date-universe.js`, `data/late-calendar.js`, the existing school-answer, job and social-progression owners, and the source indexes rather than introducing duplicate application catalogues. No application integration, save-state changes, merge or deployment is authorized by this checkpoint.
 
 
-## Late-game provenance and count reconciliation — 2026-12-02
+## Historical late-game provenance and count reconciliation (before August–November category batches) — 2026-12-02
 
 Recomputed the full matrix from the checked-in canonical date universe, early and late research datebooks, daily-life answers and calendar audit code. The result is **3,978 cells**: 2,172 not researched; 107 indexed/unverified; 1,208 verified no-entry; 143 conditional; 92 source conflicts; 12 save-dependent; 244 source-cross-checked. The early 546-cell block is 462 / 47 / 0 / 6 / 6 / 0 / 25 in the status order above; the late 936-cell block is 0 / 38 / 676 / 81 / 3 / 3 / 135. The preserved 2,496-cell May 23–November 30 baseline is 1,710 / 22 / 532 / 56 / 83 / 9 / 84.
 
-Reconciled late research source IDs against `SOURCES.md`: replaced stale GameFAQs aliases with the canonical TenSquare3 source IDs, consolidated book and school-answer references under their existing registry entries, registered the supplementary Vita GameFAQs Activities source, removed a duplicate `goldenCalendar` registry row, and added a smoke assertion that all late-game source IDs resolve to unique registry entries. The late batch remains source-scoped cross-platform research, not direct North American Switch capture. The 2,172 remaining `not_researched` cells are in the early and original May–November blocks; they are not late-game placeholders.
+Reconciled late research source IDs against `SOURCES.md`: replaced stale GameFAQs aliases with the canonical TenSquare3 source IDs, consolidated book and school-answer references under their existing registry entries, registered the supplementary Vita GameFAQs Activities source, removed a duplicate `goldenCalendar` registry row, and added a smoke assertion that all late-game source IDs resolve to unique registry entries. The late batch remains source-scoped cross-platform research, not direct North American Switch capture. At this late-game checkpoint, the 2,172 `not_researched` cells were in the early and original May–November blocks; they were not late-game placeholders.
 
 
 ## August 2011 fusion forecast evidence batch — 2026-12-02
