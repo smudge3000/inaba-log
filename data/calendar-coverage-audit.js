@@ -87,6 +87,7 @@ const calendarCoverageSourceLabels = {
   tenSquareBooks: "GameFAQs TenSquare3 Books catalogue (XBSX-labelled shared Golden reference)",
   tenSquareTanaka: "GameFAQs TenSquare3 Tanaka's Amazing Commodities dated stock list (XBSX-labelled shared Golden reference)",
   tenSquareOptionalEvents: "GameFAQs TenSquare3 Social Links Optional Events index (XBSX-labelled shared Golden reference)",
+  tenSquareMonthlyWalkthroughXbsx: "GameFAQs TenSquare3 monthly day-by-day walkthrough sections for August–November (XBSX-labelled shared Golden reference)",
   tenSquareSocialActivities: "GameFAQs TenSquare3 Social Activities Breakdown (XBSX-labelled shared Golden reference)",
   ibunrokuCalendar: "ibunroku Persona 4 Golden 732-day calendar (community reference; cross-platform parity not independently captured)",
   questCompendiumDecember: "Quest Compendium December: Magatsu Mandala chapter (partially source-checked)",
@@ -669,6 +670,53 @@ Object.assign(julyBookDateAudit,{
 });
 
 const julyShopStockSources = ["tenSquareJulyXbsx","neoseekerJuly"];
+
+const augustNovemberWalkthroughReferenceAudit = Object.fromEntries(
+  [8,9,10,11].flatMap(month => {
+    const days = new Date(Date.UTC(2011, month, 0)).getUTCDate();
+    const monthKey = String(month).padStart(2,"0");
+    const neoseekerId = ({8:"neoseekerAugust",9:"neoseekerSeptember",10:"neoseekerOctober",11:"neoseekerNovember"})[month];
+    const sources = [neoseekerId,"goldenCalendar","tenSquareMonthlyWalkthroughXbsx"];
+    if(month===8) sources.push("samuraiAugust");
+    return Array.from({length:days},(_,i)=>{
+      const date="2011-"+monthKey+"-"+String(i+1).padStart(2,"0");
+      return [date,{status:"indexed_unverified",applicability:"available",detail:"A date-specific monthly walkthrough section exists for this date. Keep the existing daytime and nighttime candidate lists separate: they are walkthrough candidates, not guaranteed appearances. The Neoseeker monthly page is indexed but not consistently directly retrievable; TenSquare3 supplies a separate day-by-day chronology but is XBSX-labelled shared Golden material, not Switch-only capture. The Golden Calendar availability matrix is a separate Japanese guidebook-derived reference, not an exhaustive candidate list. This date's candidate list has not yet received a complete independent date-by-date match audit.",sources}];
+    });
+  })
+);
+const augustNovemberStudyActivityAudit = Object.fromEntries(
+  [8,9,10,11].flatMap(month => {
+    const days = new Date(Date.UTC(2011, month, 0)).getUTCDate();
+    const monthKey = String(month).padStart(2,"0");
+    return Array.from({length:days},(_,i)=>{
+      const date="2011-"+monthKey+"-"+String(i+1).padStart(2,"0");
+      let status="verified_no_entry", applicability="unknown", detail="The complete reviewed Golden Calendar availability matrix and TenSquare3 per-link optional-event index list no special Social Link Study event for this date. This is a source-scoped no-entry for special study events only; it does not mean ordinary solo studying is unavailable. Ordinary study remains subject to the actual free-time slot and the player's choices.";
+      let sources=["goldenCalendar","tenSquareOptionalEvents"];
+      if(date>="2011-08-15"&&date<="2011-08-19") {
+        status="conditional_entry"; applicability="conditional";
+        detail="Conditional daytime summer-school activity: the calendar source says the protagonist attends summer school on these dates if first-semester exam results were abysmal; otherwise the alternative is a part-time Junes assignment. This is a special school-program branch, not ordinary evening studying. The August 19 entry records the final-day school reward; keep the exam-result prerequisite explicit.";
+        sources=["goldenCalendar","tenSquareMonthlyWalkthroughXbsx","neoseekerAugust"];
+      } else if(date==="2011-08-23") {
+        status="conditional_entry"; applicability="conditional";
+        detail="The player receives an optional invitation to help with Nanako's homework. Accepting it starts a multi-evening homework/study sequence; declining preserves the ordinary evening slot. This invitation trigger is distinct from the later individual study evenings.";
+        sources=["goldenCalendar","tenSquareMonthlyWalkthroughXbsx","tenSquareOptionalEvents","neoseekerAugust"];
+      } else if(date>="2011-08-24"&&date<="2011-08-29") {
+        status="conditional_entry"; applicability="conditional";
+        detail="Conditional continuation of the Nanako homework/study sequence, available only if the August 23 invitation was accepted. The optional homework event occupies the evening on the applicable dates; daily visitors/point gains vary and the per-link index is not a complete roster of every participant. The protagonist's own summer homework is a separate task that can be worked on before August 29 and is completed automatically on the final day if still unfinished.";
+        sources=["goldenCalendar","tenSquareMonthlyWalkthroughXbsx","tenSquareOptionalEvents","neoseekerAugust"];
+      } else if(date==="2011-10-12") {
+        status="source_cross_checked"; applicability="available";
+        detail="Special Social Link Study sessions are listed for Priestess and Emperor. The Golden Calendar availability matrix and TenSquare3 per-link optional-event index independently list the date. This is a special study event, not the general availability of ordinary solo studying.";
+        sources=["goldenCalendar","tenSquareOptionalEvents"];
+      } else if(date==="2011-10-13") {
+        status="source_cross_checked"; applicability="available";
+        detail="Special Social Link Study sessions are listed for Magician and Justice. The Golden Calendar availability matrix and TenSquare3 per-link optional-event index independently list the date. This is a special study event, not the general availability of ordinary solo studying.";
+        sources=["goldenCalendar","tenSquareOptionalEvents"];
+      }
+      return [date,{status,applicability,detail,sources}];
+    });
+  })
+);
 const augustFusionForecastAudit = {
   "2011-08-01": { status: "source_cross_checked", detail: "No material condition; the forecast grants increased Social Link bonus EXP.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
   "2011-08-02": { status: "source_conflict", detail: "Condition: use Samael as a fusion material. The Golden Calendar and TenSquare3 list skill change; SAMURAI GAMERS additionally lists a stat increase. Preserve the effect disagreement rather than combining both effects as settled.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
@@ -936,6 +984,8 @@ function calendarCoverageForDate(date) {
     if (key === "shopStock" && month === "06" && juneShopStockStatus[date]) status = juneShopStockStatus[date];
     if (key === "shopStock" && month === "07" && julyShopStockAudit[date]?.status) status = julyShopStockAudit[date].status;
     if (key === "walkthroughReferences" && sources.length) status = sourceConflict ? "source_conflict" : "indexed_unverified";
+    if (key === "walkthroughReferences" && augustNovemberWalkthroughReferenceAudit[date]) status = augustNovemberWalkthroughReferenceAudit[date].status;
+    if (key === "studyActivities" && augustNovemberStudyActivityAudit[date]) status = augustNovemberStudyActivityAudit[date].status;
     if (key === "walkthroughReferences" && month === "07" && record?.availabilitySource) status = Number(date.slice(8,10)) <= 16 ? "source_cross_checked" : "indexed_unverified";
     if (key === "missables" && month === "07" && julyMissableAudit[date]) status = julyMissableAudit[date].status;
     if (key === "fusionForecast" && month === "06" && calendarCoverageHasContent(value)) status = "indexed_unverified";
@@ -956,7 +1006,9 @@ function calendarCoverageForDate(date) {
     if (key === "classroomCooking" && date === "2011-06-13") { detail = "Classroom answer: Anaerobics (choice 1). Neoseeker June, RPG Site, Push Square, PC Gamer, Steam, GameFAQs and GameRiv agree. The SAMURAI June walkthrough lists the July 13 brain-freeze answer on June 13; its own July guide and the other school-answer references place Sphenopalatine ganglioneuralgia on July 13. Use Anaerobics on June 13. No direct North American Switch observation is claimed."; sourceLabels = ["neoseekerJune","rpgSiteAnswers","pushSquareAnswers","pcGamerAnswers","gamefaqsVitaAnswers","samuraiJune"].map(calendarCoverageSourceDisplay); }
     const earlyCell = typeof earlyCalendarResearchCell === "function" ? earlyCalendarResearchCell(date,key) : null;
     const lateCell = typeof lateCalendarResearchCell === "function" ? lateCalendarResearchCell(date,key) : null;
-    const evidenceCell = earlyCell || lateCell;
+    const monthlyWalkthroughCell = key === "walkthroughReferences" ? augustNovemberWalkthroughReferenceAudit[date] : null;
+    const monthlyStudyCell = key === "studyActivities" ? augustNovemberStudyActivityAudit[date] : null;
+    const evidenceCell = earlyCell || lateCell || monthlyWalkthroughCell || monthlyStudyCell;
     const lateCanonicalClassroom = key === "classroomCooking" && lateCell && date >= "2011-12-01";
     const lateCanonicalBooks = key === "books" && lateCell && date >= "2011-12-01";
     const examDateRecord = typeof examEvents !== "undefined" ? examEvents.find(x=>x[0]===date) : null;
