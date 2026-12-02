@@ -212,7 +212,7 @@ const lateCalendarOptionalOutings = {
   "2012-01-31":"Scooter ride candidate with Rise in the Social Activities index.",
   "2012-02-04":"Movie outing candidate with Teddie (Orso Rosso) in the Social Activities index.",
   "2012-02-11":"Ski-trip story outing; route and prior decisions affect the later event sequence.",
-  "2012-02-12":"Ski-trip story outing and special relationship scenes; not ordinary town free time.",
+  "2012-02-12":"Ski-trip story outing and special relationship scenes; the calendar also records a daytime choice event involving Naoto, Rise or both; not ordinary town free time.",
   "2012-02-14":"Valentine's event outing; relationship and selection dependent.",
   "2012-03-20":"Final-day farewell route around Inaba; locations depend on which Social Links were maxed."
 };
