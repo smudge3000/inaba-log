@@ -31,6 +31,9 @@ function lateCalendarResearchSourcesFor(date) {
   if(date.startsWith("2012-02-")) return ["goldenCalendar","gamefaqsFebruaryXbsx","neoseekerFebruary","zoelWalkthrough","ibunrokuCalendar","tenSquareFebruaryXbsx","questCompendiumFebruary"];
   return ["goldenCalendar","gamefaqsMarchXbsx","neoseekerMarch","zoelWalkthrough","ibunrokuCalendar","tenSquareMarchXbsx","questCompendiumMarch"];
 }
+function lateCalendarResearchMonthSourceIds(date) {
+  return lateCalendarResearchSourcesFor(date).filter(id=>!["goldenCalendar","zoelWalkthrough","ibunrokuCalendar"].includes(id));
+}
 function lateCalendarResearchCell(date,key) {
   return lateCalendarResearchDates[date]?.categories?.[key] || null;
 }
@@ -141,7 +144,7 @@ lateCalendarResearchDateLabels.forEach(date=>{
     detail:value
       ?"Date-specific classroom, exam or boxed-lunch entry cross-checked against the Golden calendar and TenSquare3's dated walkthrough; exam answer wording should follow the existing canonical school-answer reference."
       :"No dated classroom answer, exam question or boxed-lunch preparation is listed for this date in the consulted calendar and day-by-day reference tables. This does not mean no ordinary school or evening activity occurs.",
-    sources:["goldenCalendar","tenSquareDecemberXbsx","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","rpgSiteAnswers","pushSquareAnswers"]
+    sources:["goldenCalendar",...lateCalendarResearchMonthSourceIds(date),"rpgSiteAnswers","pushSquareAnswers","tenSquare3LunchXbsx","megatenCooking"]
   });
 });
 
@@ -196,7 +199,7 @@ const lateCalendarInvitationTriggers = {
 Object.entries(lateCalendarInvitationTriggers).forEach(([date,record])=>lateCalendarResearchSet(date,"invitationTriggers",{
   status:record.status,applicability:"conditional",value:record.value,
   detail:record.value+" This is an invitation condition/trigger, not a confirmed phone call.",
-  sources:["tenSquareDecemberXbsx","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","neoseekerDecember","neoseekerFebruary"]
+  sources:["goldenCalendar","tenSquareOptionalEvents",...lateCalendarResearchMonthSourceIds(date)]
 }));
 
 // Specific optional outings, rides, movies and special events indexed by date.
@@ -219,7 +222,7 @@ const lateCalendarOptionalOutings = {
 Object.entries(lateCalendarOptionalOutings).forEach(([date,value])=>lateCalendarResearchSet(date,"optionalOutings",{
   status:"conditional_entry",applicability:"conditional",value,
   detail:value+" This is a source-listed candidate/event, not a guarantee that it is available on the user's save.",
-  sources:["tenSquareSocialActivities","tenSquareDecemberXbsx","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","tenSquareMarchXbsx","neoseekerJanuary","neoseekerFebruary","neoseekerMarch","questCompendiumMarch"]
+  sources:["goldenCalendar","tenSquareSocialActivities","tenSquareOptionalEvents",...lateCalendarResearchMonthSourceIds(date)]
 }));
 
 // Optional per-link evening hangout candidates from the source's date-indexed tables.
@@ -247,11 +250,12 @@ lateCalendarEveningHangoutDates.forEach(date=>lateCalendarResearchSet(date,"even
 // Examples of dated job shifts explicitly used in the walkthrough.
 // This is a positive candidate index, not an exhaustive shift calendar.
 const lateCalendarJobShiftExamples = {
-  "2011-12-03":"Hospital Janitor shift example (evening);",
+  "2011-12-08":"Tutor shift example (evening);",
   "2011-12-10":"Tutor shift example (evening);",
   "2011-12-13":"Tutor shift example (evening);",
   "2011-12-14":"Hospital Janitor shift example (evening);",
   "2011-12-15":"Tutor shift example (evening);",
+  "2011-12-21":"Hospital Janitor shift example (evening);",
   "2012-01-11":"Hospital Janitor shift example (evening);",
   "2012-01-12":"Hospital Janitor shift example (evening);",
   "2012-01-13":"Daycare Assistant afternoon and Hospital Janitor evening shift examples;",
@@ -264,7 +268,7 @@ Object.entries(lateCalendarJobShiftExamples).forEach(([date,value])=>lateCalenda
   status:"conditional_entry",applicability:"conditional",
   value:value+" Job acceptance, weekday, weather, current slot, stat requirements and story state must be checked; the walkthrough is one route example, not an exhaustive availability list.",
   detail:"A dated shift appears in the TenSquare3 walkthrough. The source does not establish universal availability or that the user's save has accepted the job.",
-  sources:["tenSquareDecemberXbsx","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","gamefaqsActivities","goldenCalendar"]
+  sources:["goldenCalendar","gamefaqsActivities",...lateCalendarResearchMonthSourceIds(date)]
 }));
 
 // Tanaka's dated winter offers. January 8 is listed in the resource table but is a
@@ -280,7 +284,7 @@ const lateCalendarTanakaOffers = {
 Object.entries(lateCalendarTanakaOffers).forEach(([date,record])=>lateCalendarResearchSet(date,"shopStock",{
   status:record.status,applicability:"available",value:record.value,
   detail:record.value+" Only one set can be purchased per broadcast; the January 8/10 date discrepancy is preserved rather than silently normalized.",
-  sources:["tenSquareTanaka","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","goldenCalendar"]
+  sources:["goldenCalendar","tenSquareTanaka",...lateCalendarResearchMonthSourceIds(date)]
 }));
 
 
@@ -396,7 +400,7 @@ lateCalendarResearchDateLabels.forEach(date=>{
     detail:trigger?.value
       ?trigger.value+" This is a date/text invitation trigger, not a phone call."
       :"No date-specific phone/text/seasonal invitation trigger is indexed for this date in the consulted calendar and complete optional-event tables. Phone calls and seasonal date invitations are audited separately.",
-    sources:trigger?.status?["tenSquareDecemberXbsx","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","tenSquareOptionalEvents","goldenCalendar"]:["tenSquareOptionalEvents","tenSquareSocialActivities","goldenCalendar"]
+    sources:trigger?.status?["goldenCalendar","tenSquareOptionalEvents",...lateCalendarResearchMonthSourceIds(date)]:["tenSquareOptionalEvents","tenSquareSocialActivities","goldenCalendar"]
   });
   const missable=lateCalendarMissables[date];
   lateCalendarResearchSet(date,"missables",{
@@ -406,7 +410,7 @@ lateCalendarResearchDateLabels.forEach(date=>{
     detail:missable?.value
       ?missable.value+" This is a reminder candidate, not a claim that the user's save meets its conditions."
       :"No date-specific deadline, one-time unlock or missable event is indexed for this date in the consulted calendar and chapter missables references. This is source-scoped and does not rule out save-specific objectives or unindexed minor rewards.",
-    sources:missable?.status?["goldenCalendar","tenSquareDecemberXbsx","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","tenSquareMarchXbsx","questCompendiumDecember","questCompendiumJanuary","questCompendiumFebruary","questCompendiumMarch"]:["goldenCalendar","questCompendiumDecember","questCompendiumJanuary","questCompendiumFebruary","questCompendiumMarch"]
+    sources:missable?.status?lateCalendarResearchSourcesFor(date):["goldenCalendar",...lateCalendarResearchMonthSourceIds(date)]
   });
   const stock=lateCalendarTanakaOffers[date];
   lateCalendarResearchSet(date,"shopStock",{
@@ -416,7 +420,7 @@ lateCalendarResearchDateLabels.forEach(date=>{
     detail:stock?.value
       ?stock.value+" Only one set can be purchased per broadcast; the January 8/10 date discrepancy is preserved rather than silently normalized."
       :"No dated Tanaka broadcast, bookstore restock or other scheduled stock-change event is listed for this date in the consulted Golden Calendar and complete Tanaka offer table. This does not claim ordinary shops are closed or that their standing stock is empty.",
-    sources:stock?.status?["goldenCalendar","tenSquareTanaka","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx"]:["goldenCalendar","tenSquareTanaka"]
+    sources:stock?.status?["goldenCalendar","tenSquareTanaka",...lateCalendarResearchMonthSourceIds(date)]:["goldenCalendar","tenSquareTanaka"]
   });
   const weekday=new Date(date+"T00:00:00Z").getUTCDay();
   const weather=typeof laterWeatherFor==="function"?laterWeatherFor(date):null;
@@ -437,7 +441,7 @@ lateCalendarResearchDateLabels.forEach(date=>{
     detail:jobs.length
       ?"External job candidates are derived from the canonical weekly job days and this date's day/night slot plus weather flags. "+(jobExamples?"The date-by-date walkthrough also records a shift example. ":"")+"Day Care Assistant requires a non-rainy Monday/Friday/Saturday afternoon; Tutor is Tuesday/Thursday/Saturday night; Hospital Janitor is Wednesday/Thursday/Friday night. Apply/attribute gates and story/route restrictions still apply. At-home desk jobs are deliberately outside this external-shift category."
       :"No external Day Care Assistant, Tutor or Hospital Janitor shift is available on this date under the consulted weekly schedule, slot and weather rules. This does not rule out at-home desk work or other ordinary activities.",
-    sources:["questCompendiumJobs","goldenCalendar","tenSquareDecemberXbsx","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","gamefaqsActivities"]
+    sources:["questCompendiumJobs","goldenCalendar","gamefaqsActivities",...lateCalendarResearchMonthSourceIds(date)]
   });
 });
 
