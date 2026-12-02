@@ -145,6 +145,12 @@ lateCalendarResearchDateLabels.forEach(date=>lateCalendarResearchSet(date,"phone
 
 // Invitation event dates are not the same as phone-call trigger dates.
 const lateCalendarDayOffInvites = {};
+function lateCalendarResearchMonthSourceIds(date) {
+  if(date.startsWith("2011-12")) return ["tenSquareDecemberXbsx","neoseekerDecember","questCompendiumDecember"];
+  if(date.startsWith("2012-01")) return ["tenSquareJanuaryXbsx","neoseekerJanuary","questCompendiumJanuary"];
+  if(date.startsWith("2012-02")) return ["tenSquareFebruaryXbsx","neoseekerFebruary","questCompendiumFebruary"];
+  return ["tenSquareMarchXbsx","neoseekerMarch","questCompendiumMarch"];
+}
 const lateCalendarInvitationTriggers = {
   "2011-12-23":{status:"conditional_entry",value:"Christmas Eve invite prompt occurs on December 23 for eligible relationships; keep the invitation trigger separate from the December 24 outing."},
   "2012-01-01":{status:"conditional_entry",value:"New Year's date invitations are issued on January 1 during the special New Year sequence."},
