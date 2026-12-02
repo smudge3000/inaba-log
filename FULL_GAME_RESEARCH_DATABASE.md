@@ -306,7 +306,7 @@ Late-game category source arrays now use month-specific walkthrough references i
 
 - **All 72 dates:** date-scoped walkthrough/calendar references, with cross-platform and source-confidence caveats retained.
 - **Fusion forecasts:** 26 dated forecast entries and 46 source-scoped no-forecast dates, cross-checked against the Golden Calendar and TenSquare3 forecast index.
-- **Classroom and cooking:** 20 dated class/exam/cooking entries and 52 source-scoped dates with no indexed answer/cooking prompt. February 10 is retained as an automatic-answer exam day.
+- **Classroom and cooking:** 20 dated class/exam/cooking entries and 52 source-scoped dates with no indexed answer/cooking prompt. February 10 is retained as the final exam day, with no selectable answer row.
 - **Books:** no new book acquisitions are indexed after the complete book list's final dated acquisition on November 1. This does not prevent reading already-owned books.
 - **Social Link candidates:** date-specific day/night Arcana candidates are stored separately from regular rank-up progression. The guidebook-derived availability table identifies night candidates, study markers, rides and Junes events; these remain candidate references, not guaranteed appearances.
 - **Evening hangouts and study:** 42 dates have night candidates; 6 dates have explicit Study markers. Other dates are source-scoped no-entry for those specific calendar-table activities.
