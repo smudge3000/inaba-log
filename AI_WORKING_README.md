@@ -14,7 +14,7 @@
 - Optional outing findings: July 9 and 12 neighborhood scooter rides; July 16 Yosuke's Dumminator II movie outing; July 26–28 scooter-route disagreement on long-ride timing/type across standard, New Game Plus and Steam guide routes. July 1's room-entry text is the invitation trigger, not the outing. Keep scooter ride count, Courage, Okina access, route and unlock state conditional.
 - July 2–3 Sun invitation timing, July 3 day-off weekday/date discrepancy, July 15 club-dependent Strength requirements, July 16 study candidate-list disagreement and July 17 conditional group study/invitation remain unresolved and must be preserved.
 - PR #79 published July books and shop stock; PR #81 published named July daytime/nighttime NPC candidates; PR #82 published July job shifts. Do not restart these audits.
-- Keep the seven-day spoiler boundary (seven days ahead). No unrelated app features until July is complete. Remaining priorities: missable reminders/rewards, special day-off invitations, phone invitations and triggers, conditional evening activities, and date-specific walkthrough references. Audit all 31 dates across all 13 categories and preserve all seven states.
+- Keep the seven-day spoiler boundary (seven days ahead). No unrelated app features until July is complete. Remaining priorities, in order: special day-off invitations; phone invitations; invitation triggers and prerequisites; missable reminders/rewards; conditional evening activities; and date-specific walkthrough references. Audit all 31 dates across all 13 categories and preserve all seven states.
 
 
 ## User progress and spoiler boundary
