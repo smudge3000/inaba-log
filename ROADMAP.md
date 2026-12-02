@@ -7,7 +7,7 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - **Repository:** `smudge3000/p0gger0n1`; default branch `main`; GitHub Pages only. Never use Netlify.
 - **Live main:** v0.8.24, cache `inaba-web-v0824-july-phone-invitations-1`, commit `ca64427297587d06be27d28c07a8838448b66063`. PR #85 is merged. Main smoke #1370 passed 771/771; GitHub Pages deployment #132 succeeded. No manual browser visual QA is claimed.
 - **PR #86:** open and unmerged; branch `docs/playthrough-first-june-july-readiness`; exact head `7ee6cb207b519d1abdf852dc5a84b792eb1c82e2`; documentation/test-only; smoke #1375 passed. Keep it separate and do not merge without explicit authorization.
-- **PR #87:** open draft on `research/june-july-playthrough-readiness`. The live PR shows the current exact head and latest smoke result. It is not live and has not triggered a deployment. Its current changes are research/data, source-ledger, documentation and regression-test updates.
+- **PR #87:** open draft on `research/june-july-playthrough-readiness`. The current exact head and latest smoke result are tracked on the pull request. It is not live and has not triggered a deployment. Its current changes are research/data, source-ledger, documentation and regression-test updates.
 
 ### June candidate state
 

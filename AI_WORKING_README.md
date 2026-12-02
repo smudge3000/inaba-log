@@ -12,7 +12,7 @@
 ## Open pull requests
 
 - **PR #86** is open and unmerged. Branch `docs/playthrough-first-june-july-readiness`; exact head `7ee6cb207b519d1abdf852dc5a84b792eb1c82e2`; documentation/test-only; smoke #1375 passed. Do not merge without explicit authorization.
-- **PR #87** is open as a draft on `research/june-july-playthrough-readiness`. The live PR shows the current exact head and latest smoke result. It has not been merged or deployed. Review the complete diff and current branch head before making further changes.
+- **PR #87** is open as a draft on `research/june-july-playthrough-readiness`. The current exact head and latest smoke result are tracked on the pull request. It has not been merged or deployed. Review the complete diff and current branch head before making further changes.
 - PR #87 is based on current main, not PR #86. Keep the two PRs separate. The docs in PR #87 must describe its actual candidate state and must not imply that PR #86 is merged.
 
 ## Product purpose and user progress
