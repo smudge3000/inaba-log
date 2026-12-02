@@ -1021,7 +1021,7 @@ The 306-date grid is not 306 ordinary free-time days. Do not integrate it into t
 ### Late-game calendar evidence audit checkpoint — 2026-12-02
 
 - Added research-only `data/late-calendar-research.js` for all 72 reachable late-game date labels / 936 date-category cells. Every cell now has an explicit evidence status; no late-game cell remains `not_researched`.
-- The full 306 × 13 grid remains 3,978 cells. Current totals: 2,172 not researched; 107 indexed/unverified; 1,207 verified no-entry; 143 conditional; 92 source conflicts; 12 save-dependent; 245 source-cross-checked.
+- The full 306 × 13 grid remains 3,978 cells. Current totals: 2,114 not researched; 107 indexed/unverified; 1,207 verified no-entry; 143 conditional; 92 source conflicts; 12 save-dependent; 245 source-cross-checked.
 - The 936 late cells classify as 675 verified no-entry, 136 source-cross-checked, 81 conditional, 38 indexed/unverified, 3 source conflicts and 3 save-dependent. The original 2,496 baseline and 546-cell early batch retain their previous totals.
 - Reused the Golden Calendar availability, fusion forecast, classroom/cooking and schedule tables; TenSquare3's date walkthrough, optional events, social activities, books and Tanaka references; Quest Compendium chapter/job references; and existing late-calendar slot/weather flags.
 - Source-scoped no-entry definitions are narrow. They do not claim that reading, ordinary study, normal shop stock, at-home work or ordinary Social Link progression is unavailable. External job shifts exclude at-home desk jobs.
