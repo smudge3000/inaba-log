@@ -1115,7 +1115,7 @@ const lateDateRows=fullDates.filter(d=>d>='2011-12-01').flatMap(d=>a.calendarCov
 check('Remaining 72 late-game date labels contribute 936 explicit not-researched cells',lateDateRows.length===936&&lateDateRows.every(x=>x.status==='not_researched'));
 check('Unresearched late-date cells retain applicability states without false no-entry claims',lateDateRows.every(x=>['available','restricted','conditional','not_applicable','unknown'].includes(x.applicability))&&lateDateRows.every(x=>x.status!=='verified_no_entry'));
 
-const priorStatusCounts=Object.fromEntries(Object.entries(fullCoverageSummary.byStatus).map(([k,v])=>[k,v-(earlyStatusCounts[k]||0)]));
+const priorStatusCounts=Object.fromEntries(Object.entries(fullCoverageSummary.byStatus).map(([k,v])=>[k,v-(earlyStatusCounts[k]||0)-(k==='not_researched'?936:0)]));
 check('Existing May 23–November 30 classifications remain unchanged at 2,496 cells and preserve their prior status totals',fullCoverageSummary.dateCount-earlyDateKeys.length-72===192&&Object.values(priorStatusCounts).reduce((x,y)=>x+y,0)===2496&&priorStatusCounts.not_researched===1710&&priorStatusCounts.indexed_unverified===22&&priorStatusCounts.verified_no_entry===532&&priorStatusCounts.conditional_entry===56&&priorStatusCounts.source_conflict===83&&priorStatusCounts.save_dependent===9&&priorStatusCounts.source_cross_checked===84);
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
