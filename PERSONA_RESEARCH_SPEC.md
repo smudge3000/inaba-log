@@ -437,3 +437,10 @@ The focused acquisition/prerequisite audit, screen-level spoiler gates, Social L
 ## Full-game calendar date-universe linkage — 2026-12-02
 
 The research-only calendar-label envelope is now defined in `data/calendar-date-universe.js`: April 11, 2011–March 20, 2012 inclusive (345 labels). It distinguishes ordinary calendar-date records, the February 15 story transition, the February 16–March 18 fixed time skip, March 19 packing/departure, March 20 final playable day, and a March 21 source outlier. It also records route-dependent/fixed time jumps in December and January. This file is not loaded by the application. The 13-category matrix denominator remains open until per-date applicability is modeled; do not infer it from the existing 311-date application projection.
+
+
+## Full-game date applicability rules — 2026-12-02
+
+The canonical research-only date model is `data/calendar-date-universe.js`. Its 345 calendar labels contain 39 fixed skipped labels and 306 route-inclusive reachable labels. January 4 and January 6 are story-occupied reached dates; January 5 and January 7–8 are skipped. January 9 is a reached return/story date; ordinary schedules resume January 10. December 9–23 is route-conditional and the early-clear destination remains disputed (Dec 23 vs Dec 24). The full date/category cross-product is 3,978 potential cells (306 × 13), but this is not the number of activity-eligible opportunities.
+
+Keep category applicability separate from evidence status. Do not classify fixed skips, story-occupied slots, restricted movement or unavailable time periods as `verified_no_entry` unless the specific category/source scope independently supports that claim. Preserve all 2,496 existing classifications. The applicability model is research-only and must not be loaded into the app until integration is separately planned.
