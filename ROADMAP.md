@@ -1012,7 +1012,7 @@ The 306-date grid is not 306 ordinary free-time days. Do not integrate it into t
 ### Full-game early calendar checkpoint — 2026-12-02
 
 - Added research-only April 11–30 and May 1–22 datebook coverage (42 dates) in `data/early-calendar-research.js`; it is not app-loaded.
-- Expanded the research audit from 192 dates / 2,496 cells to 234 dates / 3,042 cells. Remaining to the 306-date route-inclusive target: 72 dates / 936 cells.
-- Early batch classification: 461 not researched, 46 indexed/unverified, 24 cross-checked, 9 conditional, 6 source conflicts, zero verified no-entry. Applicability is separate from evidence status.
+- Expanded the research audit to all 306 route-inclusive dates / 3,978 potential cells. The original 192-date / 2,496-cell block remains intact; 42 early dates add 546 cells; 72 late-game dates / 936 cells remain explicit not-researched placeholders.
+- Early batch classification: 462 not researched, 47 indexed/unverified, 25 cross-checked, 6 conditional, 6 source conflicts, zero verified no-entry. Applicability is separate from evidence status.
 - Preserve April 29 deadline; May 4 phone marker versus Special Invite; May 8 Chariot invitation timing; May 18/20 Quest 16 date disagreement; May 19 route-conditional dungeon start; and May 21 post-clear evening condition. Existing May 23 onward work is untouched.
-- No app integration, localStorage/save change, merge or deployment. Targeted smoke assertions now cover the early 546-cell batch and the full 3,042-cell denominator.
+- No app integration, localStorage/save change, merge or deployment. Targeted smoke assertions now cover the early 546-cell batch, all 936 late-game placeholders, and the full 3,978-cell denominator.
