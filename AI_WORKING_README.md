@@ -1704,3 +1704,13 @@ The latest research branch contains a corrected route-inclusive date model. Re-f
 Important correction: January 4 and January 6 are reached story-occupied dates. January 5 and January 7–8 are skipped. January 9 is a reached return/story date; ordinary schedules resume January 10. Do not restore the old Jan 4–8 five-day skip. December 9–23 is route-conditional and the early-clear destination remains disputed (Dec 23 vs Dec 24). The current app `coverageDates()` 311 projection is not a valid full-game denominator.
 
 Next: research April 11–30 and May 1–22; then complete December/January category-level evidence, February 1–15 and March 19–20; expand the existing matrix in batches without restarting May–July. Keep applicability distinct from the seven evidence statuses. No app integration, test changes, save/localStorage changes, merge or deployment was made in this checkpoint.
+
+
+## Latest early-calendar research checkpoint — 2026-12-02
+
+- Active branch: `research/full-game-database-foundation`; latest commit after this checkpoint is recorded in the Git handoff below. Re-fetch the branch before continuing.
+- Added research-only `data/early-calendar-research.js` with April 11–30 and May 1–22 date records (42 dates). It is not loaded by the application. It preserves story restrictions and candidate source lists, and reuses canonical quest/answer/job/book owners.
+- The audit now covers 234 dates × 13 categories = 3,042 cells. Existing 192 dates / 2,496 classifications remain present; 72 dates / 936 cells remain to reach the 306-date route-inclusive target.
+- Early batch: 546 cells; 461 not researched, 46 indexed/unverified, 24 source-cross-checked, 9 conditional, 6 conflicts, zero verified no-entry. Applicability is a separate field. No empty record was converted to verified absence.
+- Preserve source disagreements: May 4 Phone2 vs Special Invite; May 8 Chariot phone timing; Quest 16 May 18 vs May 20. The May 19 dungeon start is conditional on story prerequisites; May 21 evening depends on whether the bathhouse has been cleared.
+- Existing May 23–31, June and July work was not restarted. PR #87 remains a separate open draft on `research/june-july-playthrough-readiness`; do not update its branch accidentally. No merge/deploy/app integration/save change.
