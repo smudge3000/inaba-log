@@ -1780,8 +1780,8 @@ Next: review the remaining 2,172 not-researched early and May–November cells, 
 
 ### Regression test update — 2026-12-02
 
-- `tests/smoke.cjs` now contains 776 `check()` assertions (previously 772). Updated the expected full-grid and May–November baseline totals after the August–September audit changes; added four checks for August forecast totals/conflicts, September forecast totals and September classroom/cooking prerequisites.
-- Full smoke suite was not run. Existing workflow triggers only `main` and `feat/**`, so this `research/**` branch does not automatically trigger it. Targeted syntax validation and the 91 forecast + 30 classroom/cooking audit-row integration check passed. Run the full 776-check suite at the next appropriate milestone, not after every documentation edit.
+- `tests/smoke.cjs` now contains 778 `check()` assertions (previously 772). Updated the expected full-grid and May–November baseline totals after the August–September audit changes; added four checks for August forecast totals/conflicts, September forecast totals and September classroom/cooking prerequisites.
+- Full smoke suite was not run. Existing workflow triggers only `main` and `feat/**`, so this `research/**` branch does not automatically trigger it. Targeted syntax validation and the 91 forecast + 30 classroom/cooking audit-row integration check passed. Run the full 778-check suite at the next appropriate milestone, not after every documentation edit.
 
 
 ## 2026-12-02 — October–November fusion forecast completion
