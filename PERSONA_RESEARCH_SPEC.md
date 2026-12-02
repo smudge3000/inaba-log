@@ -449,3 +449,12 @@ Keep category applicability separate from evidence status. Do not classify fixed
 ## Early calendar research reuse note — 2026-12-02
 
 April 11–30 and May 1–22 are now indexed in the research-only `data/early-calendar-research.js` datebook. This does not change Persona, fusion, skill or Social Link progression schemas. Datebook candidates link conceptually to existing domain owners; quest, school-answer, Persona and other catalogue facts must remain in their canonical datasets. The early datebook is not app-loaded and must not be used to infer player-save progress or encounter confirmation. Preserve the seven-day spoiler boundary and the distinction between a candidate appearance and a guaranteed available meeting.
+
+
+## Late-game date/category evidence audit — 2026-12-02
+
+The research-only `data/late-calendar-research.js` now classifies all 72 reachable late-game dates × 13 categories = 936 cells. It reuses the canonical date universe, late-calendar slot/weather flags, school answers, Social Link progression, jobs, books, quests, fusion and shop references. It does not create replacement canonical domain catalogues and is not loaded by the app.
+
+Date-specific Social Link availability is stored as Arcana day/night candidates and separate Study/Ride/Junes markers. These are candidate appearances, not guaranteed meetings or rank-up promises. Job candidates are external Day Care Assistant, Tutor and Hospital Janitor shifts computed from weekday, time slot, weather and the published requirements; at-home desk work remains separate. Books means new acquisitions, not reading already-owned books. No-entry statuses are source-scoped and must not be broadened into claims that generic study, normal shopping, reading, at-home work or ordinary rank-ups are unavailable.
+
+The 936 late cells contain 675 verified no-entry, 134 source-cross-checked, 82 conditional, 39 indexed/unverified, 3 conflicts and 3 save-dependent. Preserve platform caveats and conflicts (Dec 23/24 Marie prerequisite; Dec 22/24 Christmas deadline; Jan 8/10 Tanaka; Feb 13/14 Valentine's invitation). The full 3,978-cell matrix retains the original 2,496 baseline and 546-cell early batch.
