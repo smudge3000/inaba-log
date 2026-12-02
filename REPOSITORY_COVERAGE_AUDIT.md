@@ -167,6 +167,16 @@ Future research may contain late-game facts internally. Chat and user-facing app
 - The new research branch was three commits ahead of that PR candidate and zero commits behind it. Comparing the new branch against the PR candidate showed only the six intended documentation changes; the PR's nine existing changed files and research changes were retained.
 - Smoke #1478 (run ID `46918968064`) ran on older code head `80163e9f97582f7205d7a5d4e118fa5db4bdf7dc` and failed 1 of 809 checks: “July datebook discloses general-guide platform caveat and limited Switch parity evidence.”
 - Smoke #1480 (run ID `46925253108`) ran on older code head `338ea6ff6eb08c3295f315944c7e047d402c988e` and failed 3 of 812 checks: the June 25 Tutor conditional-shift assertion, the July 17–31 independent event-anchor evidence assertion, and the July story-blocked external-shifts assertion.
+### Static triage of the #1480 assertions
+
+Inspection of the current branch's test predicates and supporting data shows three likely assertion/data-contract mismatches. This is static source inspection, not a successful test rerun:
+
+1. **June 25 Tutor wording:** the test looks for `If you rescue Rise today`, while the current June job-shift note says `If you clear Marukyu Striptease today`. The newer wording identifies the actual condition more precisely; the test should assert that wording rather than revert the data.
+2. **July 17–31 evidence boundary:** the test requires the exact sentence `does not change any of the fifteen row classifications`. The source note documents that all fifteen rows remain indexed/unverified, but does not contain that exact sentence. The assertion should verify the recorded classification boundary semantically, or the documentation should use one consistent explicit sentence.
+3. **July story-blocked shifts:** the test expects `not a workable shift today`, while the helper emits `not workable today` for unavailable external shifts and a separate `Conditional; confirm...` note for conditional slots. The predicate also treats every non-`Available` slot as blocked, which incorrectly conflates `Conditional` with `Unavailable` / `Home only`. The test should separately assert conditional handling and blocked-slot handling without weakening either requirement.
+
+The PR advanced six commits from the #1480 tested head `338ea6ff6eb08c3295f3159443c7e047d402c988e` to `2ae3d8c364da6d37dbdf3c5443de6166e58dfb9`; the changed files include June calendar data, smoke assertions and documentation. These changes may alter individual outcomes, but no workflow run is associated with the current PR head in the available lookup. Do not mark any of the three assertions resolved until the exact current head is tested.
+
 - Neither run is an exact-head verification for PR #87's reported head `2ae3d8c364da6d37dbdf3c5443de6166e58dfb9` or this research branch's `1b6682bf5b08a692c0afed431b7026323c044100`.
 - The specifically requested smoke run **#1479** could not be uniquely resolved to a run ID/head SHA using the available Actions lookups in this audit. Do not infer its cause from #1478 or #1480. It remains an explicit CI investigation blocker.
 - Combined status lookup returned no status entries for the new research branch head or PR #87's reported head. The latest exact-head CI state is therefore unverified.
