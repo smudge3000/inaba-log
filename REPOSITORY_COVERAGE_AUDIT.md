@@ -315,7 +315,7 @@ Ten existing indexed answer/lunch records were upgraded to cross-checked or cond
 
 ## 2026-12-02 — Research regression checks
 
-Updated the aggregate smoke expectations to the current 3,978-cell status totals and added four checks covering the August and September evidence batches, including the two retained August source conflicts and September dungeon-clear-gated lunches. `tests/smoke.cjs` now contains 776 checks. No full smoke run was performed; the research branch is not included in the existing workflow's `main` / `feat/**` triggers. Targeted syntax and date/category audit validation passed.
+Updated the aggregate smoke expectations to the current 3,978-cell status totals and added four checks covering the August and September evidence batches, including the two retained August source conflicts and September dungeon-clear-gated lunches. `tests/smoke.cjs` now contains 778 checks. No full smoke run was performed; the research branch is not included in the existing workflow's `main` / `feat/**` triggers. Targeted syntax and date/category audit validation passed.
 
 
 ## 2026-12-02 — October–November fusion forecast batches
