@@ -1766,3 +1766,13 @@ Next: review the remaining 2,172 not-researched early and May–November cells, 
 - Full grid: 2,111 not researched, 107 indexed/unverified, 1,233 verified no-entry, 143 conditional, 94 source conflicts, 12 save-dependent, 278 source-cross-checked. Fusion forecast category: 107 not researched.
 - Keep the August 2 effect-scope and August 6 Null Exhaust/Null Enervate conflicts unresolved. All evidence is guide-based; no direct Switch observation.
 - Next: continue with the largest remaining gaps (walkthrough references, study activities, classroom/cooking, evening hangouts and optional outings), prioritizing August–November while preserving existing classifications. Re-fetch branch and PR #87 before editing. Do not integrate, change save/localStorage, merge or deploy.
+
+
+## 2026-12-02 — September classroom/cooking audit completed
+
+- September `classroomCooking`: 30/30 classified; 7 source-cross-checked, 3 conditional, 20 source-scoped no-entry.
+- Reuse canonical `data/daily-life.js` answer/lunch records. No duplicate data catalogue.
+- Keep September 21 Vichyssoise, September 26 Marinated Spinach and September 29 Tonkatsu conditional on the Secret Laboratory / Naoto-rescue progression gate.
+- The batch upgraded 10 existing indexed/unverified cells and classified 20 previously unresearched cells. Full grid: 2,091 not researched, 97 indexed/unverified, 1,253 verified no-entry, 146 conditional, 94 conflicts, 12 save-dependent, 285 cross-checked. Classroom/cooking not researched: 144.
+- All evidence is guide-based; Neoseeker direct access remains limited, TenSquare3 is XBSX-labelled and Golden Calendar is guidebook-derived. No direct Switch observation.
+- Next: continue the largest remaining category/month gaps. Preserve existing datebooks and completed batches. Re-fetch branch and PR #87. Do not integrate, change saves/localStorage, merge or deploy.
