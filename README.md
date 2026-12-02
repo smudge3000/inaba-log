@@ -315,3 +315,8 @@ The research-only late-game index now classifies all 936 December–March date/c
 ### Full-game research update — August fusion forecasts (2026-12-02)
 
 The full-game research branch now has all 31 August fusion-forecast cells classified: 16 cross-checked, two source conflicts and 13 source-scoped no-entry. August 2 and August 6 disagreements remain visible. The full calendar grid now has 2,141 not-researched cells; fusion forecasts have 137 remaining. This is guide-based evidence, not direct Switch capture or an application integration. See `FULL_GAME_RESEARCH_DATABASE.md` and `SOURCES.md` for details.
+
+
+### Full-game research update — August–September fusion forecasts (2026-12-02)
+
+All 61 August–September fusion-forecast cells are now classified: 34 source-cross-checked, two unresolved August conflicts and 25 source-scoped no-entry. Fusion forecast has 107 not-researched cells remaining; the full 3,978-cell grid has 2,111. Guide/platform caveats and the two conflicts remain documented in `SOURCES.md` and `FULL_GAME_RESEARCH_DATABASE.md`.
