@@ -1036,7 +1036,7 @@ check('July 1 Yosuke movie text remains a separate trigger from the July 16 outi
 
 const julyCoverageAll=julyJobDates.flatMap(d=>a.calendarCoverageForDate(d).categories);
 const julyStatusCounts=Object.fromEntries(['not_researched','indexed_unverified','verified_no_entry','source_conflict','source_cross_checked','conditional_entry','save_dependent'].map(s=>[s,julyCoverageAll.filter(x=>x.status===s).length]));
-check('July 403-row audit totals reflect 31 newly classified job-shift rows without weakening the 13-category scope',julyCoverageAll.length===403&&julyStatusCounts.not_researched===143&&julyStatusCounts.indexed_unverified===56&&julyStatusCounts.verified_no_entry===101&&julyStatusCounts.source_conflict===42&&julyStatusCounts.source_cross_checked===45&&julyStatusCounts.conditional_entry===15&&julyStatusCounts.save_dependent===1);
+check('July 403-row audit totals reflect published job shifts and 31-date day-off invitation classifications',julyCoverageAll.length===403&&julyStatusCounts.not_researched===143&&julyStatusCounts.indexed_unverified===56&&julyStatusCounts.verified_no_entry===101&&julyStatusCounts.source_conflict===42&&julyStatusCounts.source_cross_checked===45&&julyStatusCounts.conditional_entry===15&&julyStatusCounts.save_dependent===1);
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
