@@ -1563,7 +1563,7 @@ June datebook candidate shifts:
 - Hospital: June 1–3, 9–10, 15–16, 24 and 29–30.
 - Tutor: June 7, 9, 11, 16, 28 and 30; June 2 and 25 remain rainy-night caveats.
 - At-home jobs remain flexible where the story permits. Applying, accepting, meeting a stat gate, receiving permission to leave home, completing a shift and activating the linked Social Link are separate states.
-- June 25: if the player rescues Rise that day, the evening story sequence blocks a Tutor shift. Tutoring is only a candidate if the rescue is deferred, and the rainy-night disagreement still applies.
+- June 25: the baseline Golden calendar marks both afternoon and evening free, but completionist walkthrough routes commonly clear Marukyu Striptease on its June 25 opening day. If Rise is rescued that day, the follow-up story sequence occupies the evening; if the player defers the rescue, the ordinary evening may remain available. The Daily Plan therefore labels the evening **Conditional**, not universally Available or universally blocked. The Tutor shift remains only a candidate when the rescue is deferred, and its rainy-night availability disagreement still applies. Sources: [Megami Tensei Wiki Golden calendar](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) (baseline free-time matrix); [GameFAQs Switch June walkthrough](https://gamefaqs.gamespot.com/switch/371758-persona-4-golden/faqs/81937/june); [GameFAQs Vita max Social Link guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64630) (route recommendation to clear that day; platform caveat).
 
 The localized job disagreement does not make the Daycare, Hospital Janitor or Tutor weekday schedules disputed. These remain schedule candidates, not accepted jobs or completed work.
 
