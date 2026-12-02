@@ -26,7 +26,7 @@ const julyEventNotes={
 20:"Exams continue. No ordinary daytime or nighttime free time.",
 21:"Exams continue. No ordinary daytime or nighttime free time.",
 22:"Final regular exam period day. No ordinary daytime or nighttime free time.",
-23:"Final exam day. There are no additional question prompts; the final result depends on Knowledge and earlier answers. Daytime remains restricted and evening is home-only; a new route unlocks after the fixed event.",
+23:"Final exam day: answer today's scheduled exam questions correctly. The highest result depends on Knowledge Rank 4 and correct answers across the exam period. Daytime remains restricted and evening is home-only; a new route unlocks after the fixed event.",
 24:"Sunday quest update and Tanaka TV Shopping: Kitchen Knife ×1 + Giant Candy ×2 (¥11,800), or Second Maid ×24 + Dr Salt NEO ×24 (¥7,800). Choose one set only; the same offer continues through July 26. Housewife's seed rotation adds Eggplant Seedling (¥3,000; one harvest; nine days to mature). Vending machines are refilled. Regular free time resumes.",
 25:"Exam results posted. For first place, collect the top-rank rewards: ¥40,000 from Dojima, Paper Armband from Nanako, three Magic Mirrors from the history teacher and +3 relationship points for every Social Link. Top 10 has a smaller reward tier. The July 24 Tanaka offer continues if no set has already been ordered; one set only. Fridge interaction and dated social opportunities.",
 26:"Investigation event; evening is home-only. Final day of the July 24 Tanaka offer window, but TV access is not guaranteed during the story restriction.",
