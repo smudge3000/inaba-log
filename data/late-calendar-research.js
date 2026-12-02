@@ -354,9 +354,11 @@ lateCalendarResearchDateLabels.forEach(date=>{
   const daySlot=late?.[2]||"R";
   const nightSlot=late?.[3]||"R";
   const nightConditional=["C","D","W"].includes(nightSlot);
+  const storyWindow=calendarDateUniverse.applicabilityModel.storyOccupiedAndRestrictedWindows.find(x=>date>=x.startDate&&date<=x.endDate);
+  const storyRestricted=["story_occupied","story_return_date","special_event_restricted","restricted_movement","story_transition","story_only_packing","exam_restricted","late_story_and_event_window","final_playable_day"].includes(storyWindow?.state);
   lateCalendarResearchSet(date,"eveningHangouts",{
     status:night.length?(nightConditional?"conditional_entry":"indexed_unverified"):"verified_no_entry",
-    applicability:night.length?(nightConditional?"conditional":"available"):(late&&["R","I","H"].includes(nightSlot)?"restricted":"not_applicable"),
+    applicability:night.length?(nightConditional?"conditional":"available"):(storyRestricted||(late&&["R","I","H"].includes(nightSlot))?"restricted":"not_applicable"),
     value:{nightCandidates:night,dayCandidates:day},
     detail:night.length
       ?"The guidebook-derived Golden Calendar Availability table lists these Arcana as evening candidates (Night or Day and Night). These are candidate references, not guaranteed appearances; route, rank, weather, relationship and save conditions still apply. Daytime candidates are retained alongside them."
@@ -379,7 +381,7 @@ lateCalendarResearchDateLabels.forEach(date=>{
   if(lateCalendarOptionalOutings[date]&&!lateCalendarSpecialOutingEvents[date]) outingValue.push(lateCalendarOptionalOutings[date]);
   lateCalendarResearchSet(date,"optionalOutings",{
     status:outingValue.length?"conditional_entry":"verified_no_entry",
-    applicability:outingValue.length?"conditional":(late&&["R","I","H"].includes(daySlot)?"restricted":"not_applicable"),
+    applicability:outingValue.length?"conditional":(storyRestricted||(late&&["R","I","H"].includes(daySlot))?"restricted":"not_applicable"),
     value:outingValue.length?outingValue:[],
     detail:outingValue.length
       ?"The date-indexed Availability table and/or day-by-day event guide lists this outing candidate. It is route, rank, relationship or save dependent; a Ride marker identifies a candidate outing, not a guaranteed visit."
@@ -430,7 +432,7 @@ lateCalendarResearchDateLabels.forEach(date=>{
   const jobExamples=lateCalendarJobShiftExamples[date];
   lateCalendarResearchSet(date,"jobShifts",{
     status:jobs.length?(jobExamples?"source_cross_checked":jobConditional?"conditional_entry":"indexed_unverified"):"verified_no_entry",
-    applicability:jobs.length?(jobConditional?"conditional":"available"):(late&&["R","I","H"].includes(daySlot)&&["R","I","H"].includes(nightSlot)?"restricted":"not_applicable"),
+    applicability:jobs.length?(jobConditional?"conditional":"available"):(storyRestricted||(late&&["R","I","H"].includes(daySlot)&&["R","I","H"].includes(nightSlot))?"restricted":"not_applicable"),
     value:jobs.length?jobs:[],
     detail:jobs.length
       ?"External job candidates are derived from the canonical weekly job days and this date's day/night slot plus weather flags. "+(jobExamples?"The date-by-date walkthrough also records a shift example. ":"")+"Day Care Assistant requires a non-rainy Monday/Friday/Saturday afternoon; Tutor is Tuesday/Thursday/Saturday night; Hospital Janitor is Wednesday/Thursday/Friday night. Apply/attribute gates and story/route restrictions still apply. At-home desk jobs are deliberately outside this external-shift category."
