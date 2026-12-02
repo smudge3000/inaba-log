@@ -967,10 +967,10 @@ const augustNovemberDayOffOutingChoiceAudit = {
 };
 const augustNovemberScooterProgressionRules = {
   licenseTiming:{status:"source_conflict",candidates:["2011-06-08","2011-06-09"],detail:"Quest Compendium lists the scooter license as obtained automatically June 8; Neoseeker's June 9 walkthrough describes the license outing with Yosuke, and the Megami Tensei Wiki describes scooter unlocking on June 9. Keep the event/availability timing distinction unresolved."},
-  areaUnlocks:{shortRidesRequired:3,shortRideUnlock:"Okina City",longRideCourageRequirement:3,longRidesRequired:3,longRideUnlock:"Shichiri Beach"},
-  partyMemberRides:{tripsForFullSkillSet:5,skillPerTrip:"A new skill or recall of a forgotten skill",timeSlot:"daytime",socialLinkRankUp:false,postSkillSetRide:"Can re-learn a skill previously deleted"},
-  scheduleIndexLimit:"TenSquare3's five August–November bike-ride entries are one-route schedule examples, not a complete availability matrix or proof of accepted rides.",
-  sources:["questCompendiumBikeRides","megatenWikiScooters","neoseekerJune","neoseekerJune"]
+  areaUnlocks:{shortRidesRequired:3,shortRideUnlock:"Okina City",longRideCourageRequirement:3,longRidesRequired:3,longRideUnlock:"Shichiri Beach",soloLongRideProgressionDates:["2011-09-02","2011-09-06","2011-09-07"]},
+  partyMemberRides:{appearanceStartDate:"2011-08-25",firstConfirmedRideDate:"2011-08-26",tripsForFullSkillSet:5,skillPerTrip:"A new skill, unlocked sequentially",riseException:"Rise gains an All-Out Attack bonus instead of new combat skills",timeSlot:"daytime",socialLinkRankUp:false,postSkillSetRide:"After the five-skill sequence, a ride can be used to re-learn a previously deleted skill"},
+  scheduleIndexLimit:"TenSquare3's five August–November bike-ride entries are one-route schedule examples. Neoseeker lists 45 party-member ride date/character candidates across August–November; these are still conditional availability candidates, not guaranteed or accepted rides.",
+  sources:["questCompendiumBikeRides","megatenWikiScooters","neoseekerJune","neoseekerAugust","neoseekerSeptember","neoseekerOctober","neoseekerNovember"]
 };
 
 // Neoseeker's date-specific scooter ride availability is broader than
