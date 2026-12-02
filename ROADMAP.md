@@ -1089,7 +1089,7 @@ Do not repeat August–November fusion forecasts or September classroom/cooking.
 - New source IDs are registered in SOURCES.md: rpgSiteAdachi, megatenAdachi, neoseekerJuly, tenSquareJulyXbsx and tenSquareMoviesAndDollsXbsx. RPG Site and wiki evidence is not direct Switch capture; TenSquare3 is XBSX-labelled shared Golden material.
 - Current runtime category gaps after this batch: studyActivities 0; eveningHangouts 143; optionalOutings 155; dayOffInvites 155. The walkthroughReferences status count is not reliable yet: a generic record.sources fallback makes all dates appear indexed/cross-checked, conflicting with the separately tracked 70-cell reconciliation gap.
 - Aggregate reconciliation is a blocker before integration. The runtime summary currently reports 1,528 / 359 / 1,458 / 168 / 107 / 14 / 344, while the prior reported snapshot was 1,786 / 219 / 1,393 / 158 / 94 / 12 / 316. Preserve both as discrepant evidence; do not silently update the baseline or weaken its regression assertion.
-- Smoke suite: 793 assertions. Syntax and targeted map/source validation passed; full smoke suite not run.
+- Smoke suite: 794 assertions. Syntax and targeted map/source validation passed; full smoke suite not run.
 
 ### Next order
 
