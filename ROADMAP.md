@@ -2,24 +2,46 @@
 
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
 
-## Authoritative current checkpoint — v0.8.23 live; PR #85 July phone invitation audit in progress (2026-12-02)
+## Authoritative current checkpoint - v0.8.24 live; PR #87 June–July readiness candidate open (2026-12-02)
 
-- **Repository:** `smudge3000/p0gger0n1`; GitHub Pages only. Never use Netlify.
-- **Live release:** v0.8.23 / `inaba-web-v0823-july-day-off-invitations-1`, main commit `5eb388b02192e7a637c84b70b9c478dc04fe099d`. PR #84 merged; exact-candidate smoke #1363 and post-merge main smoke #1364 both passed 769/769; GitHub Pages deployment #131 succeeded. The deployed artifact confirms the visible/accessibility version label and service-worker cache. No manual browser visual QA is claimed.
-- **Current candidate:** PR #85 branch `audit/july-phone-invitations`, proposed v0.8.24 / `inaba-web-v0824-july-phone-invitations-1`. The audit classifies all 31 July phone-invitation dates (July 2 and 15 source conflicts; 29 source-scoped verified no-entry) and all 31 invitation-trigger dates (July 1 conditional text invitation; July 2, 3 and 15 source conflicts; 27 source-scoped verified no-entry). Candidate July totals: 86 not researched, 55 indexed/unverified, 157 verified no entry, 43 source conflicts, 45 source cross-checked, 16 conditional and 1 save-dependent. Wider matrix: 1,478 not researched, 232 indexed/unverified, 494 verified no entry, 156 source conflicts, 87 source cross-checked, 38 conditional and 11 save-dependent.
-- **May 23–31:** all 117 rows are classified: 72 verified no entry, 26 source conflicts, 8 source cross-checked, 5 save-dependent, 2 indexed/unverified, 4 conditional, 0 not researched.
-- **June 1–30:** all 390 rows are classified: 0 not researched, 30 indexed/unverified, 265 verified no entry, 49 source conflicts, 34 source cross-checked, 9 conditional, 3 save-dependent. All 30 June job-shift rows remain source conflicts; 27 walkthrough references remain indexed/unverified and three remain source conflicts.
-- **Historical July 1–31 live main after PR #82 (before PR #83):** 403 rows across all 13 categories — 202 not researched, 56 indexed/unverified, 47 verified no entry, 38 source conflicts, 44 source cross-checked, 15 conditional and 1 save-dependent.
-- **July 1–31 live main after PR #83:** 403 rows — 172 not researched, 56 indexed/unverified, 72 verified no entry, 42 source conflicts, 45 source cross-checked, 15 conditional and 1 save-dependent. The 31 other-optional-outings dates are classified; July 1's Yosuke movie text is a separate invitation trigger.
-- **July 1–31 PR #84 candidate:** 403 rows — 143 not researched, 56 indexed/unverified, 101 verified no entry, 42 source conflicts, 45 source cross-checked, 15 conditional and 1 save-dependent. All 31 day-off invitation dates are classified: July 3 source conflict, July 17 conditional, other 29 source-scoped verified no-entry.
-- **Published July categories:** books and shop stock/TV Shopping (PR #79), named daytime/nighttime NPC candidates (PR #81), and part-time job shifts (PR #82). Do not restart these audits.
-- **Optional outing findings:** July 9 and 12 neighborhood scooter rides; July 16 Yosuke's Dumminator II movie outing; July 26–28 scooter long-ride timing/type disagreements across standard, New Game Plus and Steam guide routes. Keep ride count, Courage, Okina access, route and unlock state conditional. The July 1 room-entry text is the invitation trigger, not the movie outing.
-- **Next July priorities, in order:** phone invitations; invitation triggers and prerequisites; missable reminders/rewards; conditional evening activities; date-specific walkthrough references. Audit all 31 dates, preserve all 13 categories and all seven classification states, and retain source disagreements.
-- **Preserve:** July 2–3 Sun invitation timing; July 3 day-off weekday/date discrepancy; July 15 club-dependent Strength requirements; July 16 study candidate-list disagreement; July 17 conditional group study/invitation.
-- **Current playthrough:** user reports May 28, 2011. Keep the seven-day spoiler boundary. Do not ask the user to inspect inaccessible future dates.
-- **Permanent safeguards:** North American/USA Nintendo Switch target; preserve Vita/XBSX/Japanese-guidebook caveats; never fabricate NPC availability, locations, prerequisites or absences; no save/schema migration without asking; preserve localStorage, JSON backup/restore, personal defaults and encounter confirmation; never auto-store job acceptance, invitations or completed shifts; GitHub Pages only.
+- **Repository:** `smudge3000/p0gger0n1`; default branch `main`; GitHub Pages only. Never use Netlify.
+- **Live main:** v0.8.24, cache `inaba-web-v0824-july-phone-invitations-1`, commit `ca64427297587d06be27d28c07a8838448b66063`. PR #85 is merged. Main smoke #1370 passed 771/771; GitHub Pages deployment #132 succeeded. No manual browser visual QA is claimed.
+- **PR #86:** open and unmerged; branch `docs/playthrough-first-june-july-readiness`; exact head `7ee6cb207b519d1abdf852dc5a84b792eb1c82e2`; documentation/test-only; smoke #1375 passed. Keep it separate and do not merge without explicit authorization.
+- **PR #87:** open draft on `research/june-july-playthrough-readiness`. The current exact branch head and latest smoke result are tracked on the pull request. It is not live and has not triggered a deployment. Its changes are research/data, source-ledger, documentation and regression-test updates.
 
-All sections below this point are retained as historical release and implementation notes. The authoritative priority is finish the remaining July categories across all 13 audit categories, then return to unrelated work.
+### June candidate state
+
+- 390/390 rows classified: 0 not researched, 29 indexed/unverified, 265 verified no entry, 19 source conflicts, 35 source cross-checked, 39 conditional and 3 save-dependent.
+- All 30 walkthrough-reference rows now point to the date-specific Neoseeker June section and expose named candidate lists and locations when independently supported. Twenty-seven remain indexed/unverified due to blocked direct retrieval; June 11/12 phone timing and June 27 fusion condition remain conflicts. The June 27 Jester candidate has two guide references (Golden calendar and Zoel Vita) versus SAMURAI GAMERS' Hunger condition; keep it disputed for Switch.
+- All 30 job-shift rows are conditional candidates, not blanket source conflicts. Pub Dishwasher gate/date/pay disagreement remains localized. Keep Daycare, Hospital Janitor, Tutor and at-home jobs distinct.
+- First practical Daily Plan review: inspected June 1–30 datebook guidance and time-slot codes against the documented story, weather, quest, preparation and job conditions. June 8 now distinguishes its available afternoon (no named daytime Social Link meetings) from the story-occupied evening. June 25's evening was incorrectly displayed as Available even though clearing Marukyu that day occupies the evening; the slot is now Conditional. A follow-up corrected the job-shift renderer so Conditional is not mislabeled as an automatic block: the Tutor shift is only a candidate if the rescue is deferred, subject to its stat/job gates and rainy-night disagreement. These are targeted corrections, not a claim of manual browser visual QA or completion of every remaining UI check.
+- Preserve June 1 costume/Dojima conditions; June 3 Quest 20 book reward; June 4 rescue deadline; June 5 bug-net/TV Shopping preparation and Quest 25 date disagreement; June 8–9 scooter, bug-catching, Hanged Man/Emperor and quest unlocks; June 11/12 phone disagreement and Croco Fur job-gated costume conflict; June 14 Quest 32; June 17–18 campout choices; June 28 books; June 29 lunch answer; June 30 Quest 33. June 6 Shiroku Pub weapon additions are now itemized; June 10's marker remains unresolved. Quest 30's November 17 versus November 23 cutoff conflict and Quest 52's Quest 28 versus Quest 36 prerequisite conflict are documented.
+
+### July candidate state
+
+- 403/403 rows across all 13 categories: 41 not researched, 35 indexed/unverified, 195 verified no entry, 48 source conflicts, 69 source cross-checked, 14 conditional and 1 save-dependent.
+- The missable audit separates the July 9 rescue deadline, July 15 Strength invitation trigger, July 17 conditional Poly-land reward, and July 18 Knowledge Rank 4 preparation target. July 12's optional boss and Quest 27 are optional encounter/quest content, not one-day missables. July 25 exam rewards are recorded, with a Top 10 reward disagreement preserved.
+- Keep July 2/3 Sun trigger/activity and Jester Phone1/TenSquare3 phone-call records separate; preserve July 15/17 trigger/activity and route-specific Strength rank disagreements; preserve July scooter-route/date conflicts.
+- July 1–31 optional evening-hangout research is now classified across all 31 dates: 15 source-cross-checked, 5 source conflicts (July 11, 12, 16, 28 and 29), 11 source-scoped no-entry and zero not-researched. The 31 July walkthrough-reference rows now display date-specific Neoseeker sections and their named day/night candidate lists; July 1–16 are independently cross-checked by LUDO.guide, while July 17–31 remain indexed/unverified. Nineteen dates have named candidate groups, including 11 additional dates recovered from TenSquare3's per-link Optional Events table. Do not confuse this category with ordinary nighttime Social Link candidates or the separate optional-outings audit.
+- Remaining priorities: finish the practical June Daily Plan readiness review, then complete the remaining July date-specific walkthrough-reference rows. The separate July 29–31 dungeon-clear evening audit is complete and must not be restarted. Do not restart books, shop stock, named NPC candidates, job shifts, optional outings, special day-off invitations, phone invitations, invitation-trigger audits or the completed 31-date evening-hangout audit.
+
+### Combined coverage and active workflow
+
+- May–June candidate matrix: 507 rows; 0 not researched, 31 indexed/unverified, 337 verified no entry, 45 source conflicts, 43 source cross-checked, 43 conditional and 8 save-dependent.
+- Wider candidate matrix: 2,496 rows; 1,433 not researched, 211 indexed/unverified, 532 verified no entry, 131 source conflicts, 112 source cross-checked, 66 conditional and 11 save-dependent.
+- Research classifications, source confidence, spoiler safety and personal save completion are independent. Empty arrays are not proof of absence; guide candidates are not guaranteed appearances.
+- First-person completionist playthrough guidance is the primary product. Finish practical June/July daily readiness before unrelated feature work. Research a coherent slice, reconcile evidence, implement in a batch, update docs/tests, inspect the user-facing guidance, then run the full smoke suite on the exact PR head.
+- The user's exact in-game date is not confirmed. Do not assume the historical May 28 checkpoint.
+- After June–July, resume full-game completionist research: remaining calendar months, Social Links, quests/books, 205 Personas, fusion/skill cards, dungeons/combat, collectibles/activities, Golden content, endings and NG+.
+
+### Permanent safeguards
+
+- North American/USA Nintendo Switch is the target. Preserve Vita, XBSX, PS4/PC and Japanese-guidebook caveats.
+- Maximum seven-day-ahead spoiler boundary. Show useful names and details inside the allowed window; do not unnecessarily hide genuinely missable information.
+- Preserve all 13 calendar categories and seven research states. Do not conflate conditional opportunities, source conflicts or personal completion.
+- No save/schema migration without asking. Preserve localStorage, JSON backup/restore, personal progress and offline behavior. Never auto-store job acceptance, invitation acceptance or completed shifts.
+- Focused branches and PRs. Do not merge PR #86 or PR #87 without explicit authorization. After an authorized merge, verify main smoke and GitHub Pages deployment.
+- No manual visual QA claim unless it is actually performed. Every substantial update starts with a plain-English TL;DR and ends with a complete continuation prompt.
 
 ## Historical roadmap snapshot — v0.8.15 / main 6ce905a (2026-11-30; superseded by the authoritative checkpoint above)
 
@@ -34,7 +56,7 @@ All sections below this point are retained as historical release and implementat
 - May 23–31 Neoseeker and Zoel lists also differ. Verify names, locations, routes, rank/schedule prerequisites and date-specific interactions while preserving each source's claims.
 - The June 11/12 Priestess phone-call timing remains a source conflict (Zoel chronology vs Golden calendar matrix). Keep call trigger, acceptance and outing as distinct records.
 - Continue checking all 13 categories for each date: study, evening hangouts, phone invitations, special day-off invitations, invitation triggers, optional outings, missables, classroom/cooking, books, fusion forecasts, walkthrough/source references, shop stock/TV Shopping, and job shifts.
-- Retain known conflicts: June 11/19 Agent Set, Tsukesage and Cleaning Uniform dates/requirements; June 26 TV Shopping price/item name; June 27 Jester vs Hunger fusion condition; June 6/10 Pub stock markers without item-level confirmation. Empty arrays and guide omissions are not verified absences.
+- Retain known conflicts: June 11/19 Agent Set, Tsukesage and Cleaning Uniform dates/requirements; June 26 TV Shopping's ¥3,900/¥3,980 price/name conflict (¥3,980 / Purifying Salt is better supported); June 27 Jester vs Hunger fusion condition; June 10 Pub update marker without item-level confirmation. June 6 Pub additions are itemized in the daily plan and coverage audit but remain single-source/indexed-unverified. June 26 is continued Croco Fur availability from the June 19 restock, not a new clothing-stock date. The 27 Neoseeker candidate references remain indexed/unverified; the independent XBSX route is useful for practical cross-checking but is not exhaustive Switch candidate verification. Empty arrays and guide omissions are not verified absences.
 - Preserve the existing July research distinctions: July 2 Sun phone trigger / July 3 event; both Strength-club July 3 phone entries; separate Sun-table July 3 call; July 15 Strength invitation / July 17 activity; Football/Basketball rank disagreement; one July 17 group-study appointment.
 - Keep the July 3 Sun day-off event conditional on accepting the Sun invite; do not merge its phone trigger with the event date.
 
@@ -956,3 +978,14 @@ PR #57 adds date-specific potential shifts for May 23–31 and June 1–30 and s
 The July 1–31 daily candidate lists now display named people and locations/conditions. Neoseeker supplies the full month; LUDO.guide cross-checks July 1–16. July 17–31 remains Neoseeker-indexed. The lists are conditional candidates, not guarantees or direct Switch observations.
 
 Preserved: club-route alternatives, date-specific source conflicts, shared-evening constraints, job-gated NPC distinctions, and optional evening hangouts versus actual Social Link rank-ups. This historical priority was superseded by the v0.8.21 job-shift publication and the v0.8.22 optional-outings candidate; see the authoritative checkpoint at the top of this roadmap.
+
+### July 17–31 evidence follow-up — 2026-12-02
+
+- Compared the fifteen remaining Neoseeker-indexed dates against SAMURAI GAMERS, TenSquare3's XBSX-labelled GameFAQs July route, a Steam PC community walkthrough and the Japanese guidebook-derived Golden calendar. Fixed-event anchors are better supported on July 17–25 and July 27–29; July 26's Jack Frost doll deadline and July 30–31 route/product details remain source-limited.
+- SAMURAI's July 18 weekday label (“Sa”) conflicts with the calendar's Monday/Ocean Day date; preserve the discrepancy rather than copying the label. Keep “Charge” versus “Power Charge” as a terminology/source difference.
+- This work does not validate exhaustive daily NPC candidate lists. All fifteen July 17–31 walkthrough-reference rows remain indexed/unverified, LUDO's cross-check boundary remains July 16, and July classifications/counts are unchanged. Full date-by-date findings are in SOURCES.md.
+
+
+## 2026-12-02 — Playthrough-aware research order and June 26 prerequisite clarification
+
+The user's current in-game date is May 28, 2011. This is planning context only and must not be persisted into app defaults or player-save data. Complete May 28–31 practical guidance before treating the playthrough as June-ready, then finish the remaining June readiness and July 17–31 evidence work. The June 26 Kingpin Duster reminder now states the sequence explicitly: obtain the Kung Fu Costume first, then make three additional good-mood Fox visits. Source disagreements about earliest date and route/timing remain unresolved. Comprehensive smoke testing is intentionally deferred until the remaining information has been saved and synchronized; do not report a test pass before running against the exact final PR head.
