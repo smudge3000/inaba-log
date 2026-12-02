@@ -1134,7 +1134,7 @@ function calendarCoverageForDate(date) {
     const monthlyHangoutCell = key === "eveningHangouts" ? augustNovemberEveningHangoutAudit[date] : null;
     const monthlyOutingCell = key === "optionalOutings" ? augustNovemberOptionalOutingAudit[date] : null;
     const monthlyDayOffInviteCell = key === "dayOffInvites" ? augustNovemberDayOffInviteIndex[date] : null;
-    const evidenceCell = earlyCell || lateCell || earlyStudyCell || julyStudyCell || monthlyWalkthroughCell || monthlyStudyCell || monthlyHangoutCell || monthlyOutingCell || monthlyDayOffInviteCell;
+    const evidenceCell = earlyStudyCell || julyStudyCell || earlyCell || lateCell || monthlyWalkthroughCell || monthlyStudyCell || monthlyHangoutCell || monthlyOutingCell || monthlyDayOffInviteCell;
     const lateCanonicalClassroom = key === "classroomCooking" && lateCell && date >= "2011-12-01";
     const lateCanonicalBooks = key === "books" && lateCell && date >= "2011-12-01";
     const examDateRecord = typeof examEvents !== "undefined" ? examEvents.find(x=>x[0]===date) : null;
