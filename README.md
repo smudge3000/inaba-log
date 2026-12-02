@@ -310,3 +310,8 @@ The research branch now includes a research-only early datebook for April 11–3
 ## Late-game calendar evidence audit (December 2, 2026)
 
 The research-only late-game index now classifies all 936 December–March date/category cells in the 3,978-cell full-game grid. Current full-grid status totals: 2,172 not researched; 107 indexed/unverified; 1,208 verified no-entry; 143 conditional; 92 source conflicts; 12 save-dependent; 244 source-cross-checked. The 936 late-game cells contain 676 verified no-entry, 135 source-cross-checked, 81 conditional, 38 indexed/unverified, 3 source conflicts and 3 save-dependent. The original May 23–November 30 2,496-cell baseline and the April 11–May 22 546-cell batch remain preserved. See `data/late-calendar-research.js`, `FULL_GAME_RESEARCH_DATABASE.md` and `REPOSITORY_COVERAGE_AUDIT.md` for scope, evidence limits and source conflicts.
+
+
+### Full-game research update — August fusion forecasts (2026-12-02)
+
+The full-game research branch now has all 31 August fusion-forecast cells classified: 16 cross-checked, two source conflicts and 13 source-scoped no-entry. August 2 and August 6 disagreements remain visible. The full calendar grid now has 2,141 not-researched cells; fusion forecasts have 137 remaining. This is guide-based evidence, not direct Switch capture or an application integration. See `FULL_GAME_RESEARCH_DATABASE.md` and `SOURCES.md` for details.
