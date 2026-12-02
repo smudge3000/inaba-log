@@ -287,3 +287,8 @@ The early datebook research now records date-specific candidate Social Link refe
 The research-only `data/late-calendar-research.js` now stores date-specific day/night Arcana candidates for December 8–23, January 10–31 and February 1–5, plus separate Ride, Study and Junes markers. These references are derived from the guidebook-based Golden Calendar availability table and are kept separate from the canonical Social Link progression data. They are not guaranteed appearances: route, rank, weather, relationship, job and save-state gates still apply. The date index does not duplicate rank dialogue, unlock requirements or progression logic.
 
 The Golden Calendar source has a research warning and some weekday labels in its Points and Stats section do not agree with the date schedule. The date and answer text are retained; questionable weekday labels are not used. TenSquare3's GameFAQs pages are XBSX-labelled shared Golden references, not direct North American Switch capture. Keep the December route-conditional window and the source conflicts in the main calendar audit visible.
+
+
+## Calendar study-event references — 2026-12-02
+
+The full-game calendar audit now distinguishes special study events from ordinary solo study. August 15–19 summer school is conditional on exam results; August 23–29 homework sessions depend on accepting the August 23 invitation; October 12–13 Social Link Study sessions are cross-checked against the Golden Calendar and TenSquare3 optional-event index. Source-scoped no-special-study entries elsewhere in the August–November batch do not imply ordinary studying is unavailable. These date markers belong to the calendar evidence owner and do not replace or duplicate Social Link rank progression, dialogue, or route prerequisites.
