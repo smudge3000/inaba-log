@@ -1158,7 +1158,7 @@ function calendarCoverageForDate(date) {
         : evidenceCell?.detail || detail || (status === "not_researched" ? "Not researched or not indexed for this date. No absence is implied." : "An entry exists in the current index; independent category-level verification is still required.");
     const septemberClassroomApplicability = key === "classroomCooking" && month === "09" && septemberClassroomCookingAudit[date] ? (septemberClassroomCookingAudit[date].status === "conditional_entry" ? "conditional" : septemberClassroomCookingAudit[date].status === "verified_no_entry" ? "not_applicable" : "available") : null;
     const finalApplicability = septemberClassroomApplicability || (lateCanonicalClassroom ? (answers.length ? "available" : "not_applicable") : lateCanonicalBooks ? (datedBooks.length ? "available" : "not_applicable") : evidenceCell?.applicability || record?.categoryApplicability?.[key] || calendarCoverageDateApplicability(date,key));
-    rows.push({key,label,status:finalStatus,applicability:finalApplicability,detail:finalDetail,sources:earlyCell?.sources || (lateCell?.sources || sourceLabels).map(calendarCoverageSourceDisplay),value:finalValue});
+    rows.push({key,label,status:finalStatus,applicability:finalApplicability,detail:finalDetail,sources:(evidenceCell?.sources || earlyCell?.sources || lateCell?.sources || sourceLabels).map(calendarCoverageSourceDisplay),value:finalValue});
   };
   for (const [key,label,field] of calendarCoverageCategoryDefinitions) {
     let value = record ? record[field] : null;
