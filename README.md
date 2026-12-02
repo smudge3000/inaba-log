@@ -304,4 +304,9 @@ The research branch now distinguishes the 345 calendar-label envelope from the *
 
 ## Full-game calendar research update (December 2, 2026)
 
-The research branch now includes a research-only early datebook for April 11–30 and May 1–22. The 13-category audit has expanded to 306 dates / 3,978 cells, preserving the existing 192-date / 2,496-cell May 23–November 30 matrix. The remaining research block is 72 dates / 936 not-researched cells. Applicability and evidence status remain separate; empty early cells and late-game placeholders are not treated as verified no-entry. This research file is not loaded by the app. See [FULL_GAME_RESEARCH_DATABASE.md](FULL_GAME_RESEARCH_DATABASE.md) and [REPOSITORY_COVERAGE_AUDIT.md](REPOSITORY_COVERAGE_AUDIT.md).
+The research branch now includes a research-only early datebook for April 11–30 and May 1–22. The 13-category audit has expanded to 306 dates / 3,978 cells, preserving the existing 192-date / 2,496-cell May 23–November 30 matrix. The 72 late-game dates / 936 cells now have explicit source-scoped evidence classifications, with zero late-game cells left not researched. Applicability and evidence status remain separate; source-scoped no-entry classifications do not imply the activity itself is impossible. The research-only late-calendar file is not loaded by the app. See [FULL_GAME_RESEARCH_DATABASE.md](FULL_GAME_RESEARCH_DATABASE.md) and [REPOSITORY_COVERAGE_AUDIT.md](REPOSITORY_COVERAGE_AUDIT.md).
+
+
+## Late-game calendar evidence audit (December 2, 2026)
+
+The research-only late-game index now classifies all 936 December–March date/category cells in the 3,978-cell full-game grid. Current full-grid status totals: 2,172 not researched, 108 indexed/unverified, 1,207 verified no-entry, 144 conditional, 92 source conflicts, 12 save-dependent and 243 source-cross-checked. The original May 23–November 30 2,496-cell baseline and the April 11–May 22 546-cell batch remain preserved. See `data/late-calendar-research.js`, `FULL_GAME_RESEARCH_DATABASE.md` and `REPOSITORY_COVERAGE_AUDIT.md` for scope, evidence limits and source conflicts.
