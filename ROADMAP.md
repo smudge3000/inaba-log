@@ -1042,3 +1042,11 @@ The 306-date grid is not 306 ordinary free-time days. Do not integrate it into t
 - August–September fusion forecast category complete: 61/61 cells, comprising 34 cross-checked, two unresolved August source conflicts and 25 source-scoped no-entry findings.
 - Remaining full-grid unknowns: 2,111/3,978. Fusion forecast unknowns: 107.
 - Continue bounded research batches across the largest remaining category/month gaps. Do not restart completed datebooks or begin broad app integration before provenance and coverage audits are ready.
+
+
+### Full-game evidence foundation — September classroom/cooking (2026-12-02)
+
+- Completed all 30 September classroom/cooking cells: 7 cross-checked, 3 conditional dungeon-clear-gated lunches, 20 source-scoped no-entry.
+- Reused `data/daily-life.js`; no duplicate answer or cooking dataset.
+- Remaining full-grid unknowns: 2,091/3,978. Classroom/cooking unknowns: 144.
+- Continue category/month batches and preserve prerequisites, source conflicts and platform caveats before any application integration.
