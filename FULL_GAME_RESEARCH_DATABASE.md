@@ -230,7 +230,7 @@ Key findings:
 - Smoke #1478 and #1480 were inspected as historical runs on older code heads. The exact run #1479 and exact-head CI state remain unresolved; see the audit report. No historical result is being treated as a pass for the current branch.
 - No application, save schema, localStorage, merge or deployment changes were made.
 
-The next phase is to resolve run #1479, confirm the exhaustive repository tree, and establish the full North American Switch playable date universe before adding new calendar rows or starting another large catalogue.
+The exact #1479 run and exhaustive repository tree are now resolved. The next phase is to model date-level applicability across the 345-label calendar universe and establish a defensible 13-category matrix denominator before adding new calendar rows or starting another large catalogue.
 
 
 ## 13. Complete calendar date-universe foundation — 2026-12-02
