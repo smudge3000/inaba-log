@@ -3,6 +3,13 @@
 // An empty/missing source field is NOT evidence that an activity is unavailable.
 const calendarCoverageSourceLabels = {
   goldenCalendar: "Megami Tensei Wiki Golden calendar",
+  samuraiApril: "SAMURAI GAMERS Persona 4 Golden April walkthrough",
+  samuraiMay: "SAMURAI GAMERS Persona 4 Golden May walkthrough",
+  neoseekerApril: "Neoseeker Persona 4 Golden April walkthrough (indexed excerpts; direct page retrieval blocked)",
+  neoseekerMay: "Neoseeker Persona 4 Golden May walkthrough (indexed excerpts; direct page retrieval blocked)",
+  gamefaqsApril: "TenSquare3 Persona 4 Golden April walkthrough (XBSX-labelled shared Golden reference)",
+  answers: "RPG Site, Push Square, GameFAQs and PC Gamer Persona 4 Golden school/exam answer references",
+  switchParity: "SlashGear Persona 4 Golden Switch-port comparison (broad parity only)",
   samuraiMay: "SAMURAI GAMERS May walkthrough",
   samuraiJune: "SAMURAI GAMERS June walkthrough",
   neoseekerMay: "Neoseeker May walkthrough (indexed excerpts; direct page retrieval blocked)",
@@ -965,7 +972,7 @@ function calendarCoverageForDate(date) {
     row.detail = "The indexed outing depends on accepting the invitation. Exact call timing remains disputed; do not show it as guaranteed.";
     row.sources = ["Existing datebook","Zoel/GameFAQs chronological walkthrough","Megami Tensei Wiki Golden calendar"];
   }
-  return {date,month,weekday:record?.weekday || "",categories:rows,sourceNote:dateNote.note || record?.availabilityNotes || "",monthSources:month === "06" ? sources.map(calendarCoverageSourceDisplay) : sources};
+  return {date,month,weekday:record?.weekday || "",categories:rows,sourceNote:dateNote.note || record?.availabilityNotes || "",monthSources:earlyCalendarResearchDates[date] ? sources.map(calendarCoverageSourceDisplay) : month === "06" ? sources.map(calendarCoverageSourceDisplay) : sources};
 }
 function calendarCoverageAllDates() {
   const dates = [];
