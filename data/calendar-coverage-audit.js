@@ -91,7 +91,8 @@ const calendarCoverageSourceLabels = {
   questCompendiumDecember: "Quest Compendium December: Magatsu Mandala chapter (partially source-checked)",
   questCompendiumJanuary: "Quest Compendium January: Ski Trip chapter",
   questCompendiumFebruary: "Quest Compendium February: Hollow Forest chapter (partially source-checked)",
-  questCompendiumMarch: "Quest Compendium March: True Ending chapter"
+  questCompendiumMarch: "Quest Compendium March: True Ending chapter",
+  questCompendiumJobs: "Quest Compendium Part-Time Jobs reference (job days and stat gates; not fully source-checked)"
 };
 function calendarCoverageSourceDisplay(sourceId) {
   return calendarCoverageSourceLabels[sourceId] || sourceId;
