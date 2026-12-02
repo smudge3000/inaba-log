@@ -632,7 +632,7 @@ function calendarCoverageJobShiftRecord(date, record, month) {
       candidates.push(["Tutor","Bus stop → Tutor's workplace (night)","Potential Tuesday/Thursday/Saturday night shift from May 25." + nightBlockedNote + " Requires Understanding Rank 5 / Saintly. Raises Expression and Knowledge. Some guides say tutoring is unavailable on rainy nights, while Megami Tensei Wiki's Golden availability table marks eligible rainy-night slots available; retain the weekday candidate and keep this rainy-night availability disagreement explicit. Neoseeker's Tower guide says the Social Link starts after the first tutoring session; applying alone does not activate it."]);
     }
   }
-  if (date === "2011-06-25") { const tutor = candidates.find(x => x[0] === "Tutor"); if (tutor) tutor[2] += " If you clear Marukyu Striptease today, the evening story sequence occupies the slot; tutoring remains a candidate only if you defer the rescue. Understanding Rank 5 / Saintly and job-acceptance requirements still apply, and rainy-night availability remains disputed."; }
+  if (date === "2011-06-25") { const tutor = candidates.find(x => x[0] === "Tutor"); if (tutor) tutor[2] += " If you rescue Rise today by clearing Marukyu Striptease, the evening story sequence occupies the slot; tutoring remains a candidate only if you defer the rescue. Understanding Rank 5 / Saintly and job-acceptance requirements still apply, and rainy-night availability remains disputed."; }
   const detail = "Potential shift candidates for " + weekday + ": " + candidates.map(x => x[0] + " — " + x[2]).join(" ") + " These are schedule candidates only. Applying for a job, accepting it, meeting its stat gate, receiving permission to leave home at night, completing an actual shift and activating a job-linked Social Link are separate states. Fixed story events or unavailable time slots can block a listed shift; no job acceptance or completed shift is assumed. Pub Dishwasher gate, unlock-date and pay claims remain disputed across Golden guides; this remains a localized source_conflict and does not mean every other job schedule is disputed.";
   return {
     value:candidates,
@@ -1493,12 +1493,26 @@ function calendarCoverageForDate(date) {
     const lateCanonicalBooks = key === "books" && lateCell && date >= "2011-12-01";
     const examDateRecord = typeof examEvents !== "undefined" ? examEvents.find(x=>x[0]===date) : null;
     const finalStatus = lateCanonicalClassroom ? (answers.length ? "source_cross_checked" : "verified_no_entry") : lateCanonicalBooks ? (datedBooks.length ? "indexed_unverified" : "verified_no_entry") : evidenceCell?.status || status;
-    const finalValue = lateCanonicalClassroom ? (answers.length ? answers : date === "2012-02-10" && examDateRecord ? {date,finalExam:true,noSelectableQuestion:true} : []) : lateCanonicalBooks ? datedBooks : evidenceCell?.value ?? value;
-    const finalDetail = lateCanonicalClassroom
+    let finalValue = lateCanonicalClassroom ? (answers.length ? answers : date === "2012-02-10" && examDateRecord ? {date,finalExam:true,noSelectableQuestion:true} : []) : lateCanonicalBooks ? datedBooks : evidenceCell?.value ?? value;
+    let finalDetail = lateCanonicalClassroom
       ? (answers.length ? "The dated classroom/exam/cooking answer is read from canonical data/daily-life.js via answerRows(date), not duplicated in the late research file. The date and answer are cross-checked against the Golden Calendar and TenSquare3 dated walkthrough." : date === "2012-02-10" && examDateRecord ? "The canonical examEvents record confirms this is the final exam day, but schoolAnswers contains no selectable question for February 10. This is a source-scoped no-entry for answer/cooking content, not a claim that no exam occurs." : "No dated classroom answer, exam question or boxed-lunch preparation exists in the canonical data/daily-life.js records for this date; the complete consulted Golden Calendar and TenSquare3 date tables also list no such prompt. This is a source-scoped no-entry, not a claim that no ordinary school or home activity occurs.")
       : lateCanonicalBooks
         ? (datedBooks.length ? "A dated book acquisition exists in the canonical book records; verify the route/stock condition against the source." : "The canonical book acquisition list and complete TenSquare3 Books catalogue have no new book acquisition dated after November 1. Reading books already owned remains possible.")
         : evidenceCell?.detail || detail || (status === "not_researched" ? "Not researched or not indexed for this date. No absence is implied." : "An entry exists in the current index; independent category-level verification is still required.");
+    if (key === "jobShifts" && Array.isArray(finalValue)) {
+      const externalSlots = {"Daycare Assistant":"day","Pub Dishwasher":"night","Hospital Janitor":"night","Tutor":"night"};
+      const blocked = [];
+      finalValue = finalValue.map(item => {
+        const slot = externalSlots[item?.[0]];
+        if (!slot) return item;
+        const slotState = record?.freeTime?.[slot];
+        if (slotState === "Available" || !slotState) return item;
+        blocked.push(item[0]);
+        const note = ` The ${slot} slot is ${slotState}; this external shift is not a workable shift today unless the player's save confirms a permitted free-time exception.`;
+        return [item[0],item[1],String(item[2]||"") + (String(item[2]||"").includes("not a workable shift today") ? "" : note)];
+      });
+      if (blocked.length) finalDetail += ` External shift candidates whose slot is not Available (${blocked.join(", ")}) are not workable today unless a save-specific exception permits the activity.`;
+    }
     const septemberClassroomApplicability = key === "classroomCooking" && month === "09" && septemberClassroomCookingAudit[date] ? (septemberClassroomCookingAudit[date].status === "conditional_entry" ? "conditional" : septemberClassroomCookingAudit[date].status === "verified_no_entry" ? "not_applicable" : "available") : null;
     const finalApplicability = septemberClassroomApplicability || (lateCanonicalClassroom ? (answers.length ? "available" : "not_applicable") : lateCanonicalBooks ? (datedBooks.length ? "available" : "not_applicable") : evidenceCell?.applicability || record?.categoryApplicability?.[key] || calendarCoverageDateApplicability(date,key));
     rows.push({key,label,status:finalStatus,applicability:finalApplicability,detail:finalDetail,sources:(evidenceCell?.sources || earlyCell?.sources || lateCell?.sources || sourceLabels).map(calendarCoverageSourceDisplay),value:finalValue});

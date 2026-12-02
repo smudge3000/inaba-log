@@ -72,7 +72,7 @@ function coveragePage(){
   return [label,x.not_researched,x.indexed_unverified,x.conditional_entry,x.source_conflict,x.save_dependent,x.source_cross_checked,x.verified_no_entry];
  });
  const calendarCard=card('Calendar completeness · '+calendarSummary.dateCount+' dates',
-  '<p class="small">May 23–November 30, 2011. Counts describe research/indexing states, not gameplay completion. Browse an individual date in Daily Plan for its source notes.</p>'+
+  '<p class="small">April 11, 2011–March 20, 2012. This is the full-game date universe (306 indexed dates). Counts describe research/indexing states, not gameplay completion. Browse an individual date in Daily Plan for its source notes.</p>'+
   tbl(['Category','Not researched','Indexed · unverified','Conditional','Source conflict','Save-dependent','Cross-checked','Verified no entry'],calendarRows)+
   '<p class="small">An empty field is not a verified absence. Verified-no-entry counts appear only where the consulted sources explicitly support that conclusion.</p><button data-go="Plan">Browse dates in Daily Plan →</button>');
  return heading('Reference / development','Content coverage','Counts are calculated from the current app data. Indexed does not mean complete or verified.')+
