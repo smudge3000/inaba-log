@@ -143,6 +143,9 @@ The authoritative successor branch is research/full-game-research-foundation-202
 
 The first source-discovery pass identified a potential full-year calendar spine, an April walkthrough, a 69-quest supplementary reference, a 205-Persona catalogue, a fusion calculator advertising two- and three-Persona recipes plus 17 special fusions, a skill-card acquisition index, and dungeon-indexed Shadow references. These are research leads, not automatically verified records. See the new dated source map in SOURCES.md for the exact URLs and limitations.
 
+
+The opened Golden calendar source's visible daily schedule begins April 11, 2011 and ends March 21, 2012. This gives a **candidate 346-date inclusive span** for the full calendar universe. It is not yet the final denominator: the source is guidebook-derived, explicitly flags possible date discrepancies, and does not list every date as an individual schedule row. Cross-check the range and date transitions against other P4G sources and in-game progression before generating the final per-date coverage matrix.
+
 Notable scope implications:
 - The Golden calendar source spans April 2011–March 2012 but explicitly warns about guidebook date discrepancies and state-dependent availability. It can help establish the date universe, but cannot alone prove every daily activity.
 - Quest Compendium exposes calendar sections across April–March and reference pages for the requested optional systems. Individual pages still require field-by-field checks.
