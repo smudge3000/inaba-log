@@ -703,6 +703,39 @@ const augustFusionForecastAudit = {
   "2011-08-31": { status: "verified_no_entry", detail: "No August 31 fusion forecast is listed in the reviewed SAMURAI GAMERS August summary, Golden Calendar forecast table or TenSquare3 Daily Fusion Forecast index. This is a source-scoped no-entry only.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
 };
 
+const septemberFusionForecastAudit = {
+  "2011-09-01": { status: "source_cross_checked", detail: "No material condition; random skill change.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-02": { status: "source_cross_checked", detail: "No material condition; increased Social Link bonus EXP.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-03": { status: "source_cross_checked", detail: "Use a Moon-Arcana Persona as a fusion material; learn a Support skill and receive increased stats.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-04": { status: "source_cross_checked", detail: "No material condition; random skill change.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-05": { status: "source_cross_checked", detail: "No material condition; random skill change.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-06": { status: "source_cross_checked", detail: "No material condition; stats increase.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-07": { status: "source_cross_checked", detail: "Fuse Cu Chulainn; learn Null Elec and receive increased stats.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-08": { status: "verified_no_entry", detail: "No September 8 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-09": { status: "verified_no_entry", detail: "No September 9 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-10": { status: "verified_no_entry", detail: "No September 10 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-11": { status: "verified_no_entry", detail: "No September 11 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-12": { status: "verified_no_entry", detail: "No September 12 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-13": { status: "source_cross_checked", detail: "No material condition; stats increase.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-14": { status: "source_cross_checked", detail: "Use Hanuman and Hitokotonusi as fusion materials; learn Arms Master.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-15": { status: "verified_no_entry", detail: "No September 15 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-16": { status: "source_cross_checked", detail: "No material condition; random skill change.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-17": { status: "source_cross_checked", detail: "Use Leanan Sidhe as a fusion material; learn an Ice skill and receive increased Social Link bonus EXP.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-18": { status: "source_cross_checked", detail: "No material condition; random skill change.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-19": { status: "verified_no_entry", detail: "No September 19 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-20": { status: "verified_no_entry", detail: "No September 20 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-21": { status: "source_cross_checked", detail: "Fuse Tam Lin; learn Amrita, receive increased stats and increased Social Link bonus EXP. The Golden Calendar contains a minor typographical truncation (“Stats increas”); TenSquare3 supplies the complete effect.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-22": { status: "source_cross_checked", detail: "No material condition; increased Social Link bonus EXP.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-23": { status: "verified_no_entry", detail: "No September 23 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-24": { status: "verified_no_entry", detail: "No September 24 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-25": { status: "source_cross_checked", detail: "Use Throne as a fusion material; learn an Ice skill, receive increased Social Link bonus EXP and a skill change.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-26": { status: "verified_no_entry", detail: "No September 26 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-27": { status: "source_cross_checked", detail: "No material condition; random skill change.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-28": { status: "source_cross_checked", detail: "No material condition; stats increase.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-29": { status: "verified_no_entry", detail: "No September 29 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-09-30": { status: "source_cross_checked", detail: "No material condition; increased Social Link bonus EXP.", sources: ["goldenCalendar","tenSquareFusionForecast"] }
+};
+
 const julyShopStockAudit = Object.fromEntries(Array.from({length:31},(_,i)=>{
   const date="2011-07-"+String(i+1).padStart(2,"0");
   return [date,{status:"indexed_unverified",detail:"The reviewed July daily walkthrough and Tanaka schedule do not itemize a date-specific stock change for this date. This remains indexed/unverified, not a verified absence; do not infer that every shop's stock is unchanged.",sources:julyShopStockSources}];
@@ -807,6 +840,7 @@ function calendarCoverageForDate(date) {
     if (key === "missables" && month === "07" && julyMissableAudit[date]) status = julyMissableAudit[date].status;
     if (key === "fusionForecast" && month === "06" && calendarCoverageHasContent(value)) status = "indexed_unverified";
     if (key === "fusionForecast" && month === "08" && augustFusionForecastAudit[date]) status = augustFusionForecastAudit[date].status;
+    if (key === "fusionForecast" && month === "09" && septemberFusionForecastAudit[date]) status = septemberFusionForecastAudit[date].status;
     if (key === "fusionForecast" && month === "06" && [2,3,4,7,9,10,12,13,14,21,24,28,30].some(day => date === "2011-06-"+String(day).padStart(2,"0"))) {
       status = "source_cross_checked";
       sourceLabels = ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
@@ -965,6 +999,10 @@ function calendarCoverageForDate(date) {
       value = shiftRecord ? shiftRecord.value : null;
       detail = shiftRecord ? shiftRecord.detail : "Exact shift dates, accepted-job prerequisites and completion state are not yet indexed for this month. Do not infer a shift from a job posting or a Social Link candidate.";
       sourceLabels = shiftRecord ? shiftRecord.sources : [];
+    } else if (key === "fusionForecast" && month === "09" && septemberFusionForecastAudit[date]) {
+      value = septemberFusionForecastAudit[date].detail;
+      detail = septemberFusionForecastAudit[date].detail;
+      sourceLabels = septemberFusionForecastAudit[date].sources.map(calendarCoverageSourceDisplay);
     } else if (key === "fusionForecast" && month === "08" && augustFusionForecastAudit[date]) {
       value = augustFusionForecastAudit[date].detail;
       detail = augustFusionForecastAudit[date].detail;
