@@ -1686,8 +1686,7 @@ Do not merge PR #87 or deploy. Do not restart completed July categories. GitHub 
 ## Successor branch checkpoint — 2026-12-02
 
 - Authoritative branch: research/full-game-research-foundation-2026-12-02-v2.
-- Exact head: f05ef39abff77a457353381c2ada054b950849e8.
-- Parent/base: latest inspected PR #87 head 2ae3d8c364da6d37dbdf3c5443de6166e58dfb9b.
-- Eight documentation commits ahead of PR #87; zero commits behind. 175 commits ahead of main; zero behind.
-- Changes are documentation/research-scope only. No app code, data, save state, or service-worker changes were made in this successor batch. No smoke suite was run for this documentation-only batch; the PR #87 CI status remains a separate unresolved checkpoint.
+- Created from the latest inspected PR #87 branch head 2ae3d8c364da6d37dbdf3c5443de6166e58dfb9b.
+- Recheck the exact current branch head and ahead/behind counts before every continuation; this handoff intentionally avoids a self-staling SHA/count after documentation commits.
+- Changes in this successor batch are documentation/research-scope only. No app code, gameplay data, save state, or service-worker changes were made. No smoke suite was run for this documentation-only batch; PR #87 CI remains a separate checkpoint.
 - The earlier branch research/full-game-research-foundation-2026-12-02 is stale and must not be used as the continuation branch. Continue on the v2 branch.
