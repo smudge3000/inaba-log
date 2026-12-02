@@ -328,3 +328,8 @@ September's 30 classroom/cooking cells are now classified: seven cross-checked, 
 
 
 The research smoke file now contains 776 checks, including regression coverage for the August–September evidence batches. The full suite has not been run on this research branch; targeted audit validation was used for this batch.
+
+
+### Full-game research update — October–November fusion forecasts (2026-12-02)
+
+October and November fusion-forecast cells are now complete (61/61): 29 cross-checked and 32 source-scoped no-entry. Across August–November, 122/122 forecast cells are classified, with two unresolved August conflicts and 46 forecast cells still not researched elsewhere in the calendar. The full 3,978-cell grid has 2,030 not-researched cells. Shared weekday-label errors are documented in `SOURCES.md`.
