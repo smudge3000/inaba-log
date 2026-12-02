@@ -24,7 +24,7 @@ The audit was performed against the current PR #87 candidate tree, not only the 
 
 | Area | Existing files | Current role |
 | --- | --- | --- |
-| Calendar | `data/early-calendar-research.js` (research-only early datebook), `data/may-calendar.js`, `june-calendar.js`, `july-calendar.js`, `august-september-calendar.js`, `october-november-calendar.js`, `late-calendar.js`, `expansion.js` | Datebook entries, weather, schedule/slot codes, candidate meetings, events, missables and later-month schedule references |
+| Calendar | `data/calendar-date-universe.js`, `data/early-calendar-research.js` and `data/late-calendar-research.js` (research-only date universe and early/late evidence datebooks), `data/may-calendar.js`, `june-calendar.js`, `july-calendar.js`, `august-september-calendar.js`, `october-november-calendar.js`, `late-calendar.js`, `expansion.js` | Datebook entries, weather, schedule/slot codes, candidate meetings, events, missables and later-month schedule references |
 | Calendar audit | `data/calendar-coverage-audit.js`, `app/coverage.js` | Date/category coverage classifications, source-scoped findings, coverage presentation |
 | Daily-life reference | `data/daily-life.js`, `data/bathhouse.js` | Quest records, classroom/exam data, weather and selected dungeon/floor reference |
 | Persona | `data/persona-index.js`, `data/persona-fusion.js`, `data/persona-skills.js` | Persona profiles, ingredient/recipe indexes, fusion rules, skill definitions and inheritance rules |
