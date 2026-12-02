@@ -467,7 +467,7 @@ b.go('Social links');check('Social Links separates date-specific candidates from
 noUnconfirmedIdentity('Social Links daily candidates remain spoiler-safe');
 b.setDate('2011-06-01');b.go('Calendar');handlers.click({target:{closest(){return {dataset:{act:'calendarDate',date:'2011-06-01'}}}}});check('Calendar selected-date detail uses date-specific candidate arrays',output().includes('Neoseeker June daily walkthrough')&&output().includes('Yukiko'));
 b.setDate('2011-07-12');b.go('Today');tab('Plan');check('Plan shows July study activities with the named candidates',output().includes('Study opportunities')&&output().includes('Yosuke, Chie or Yukiko'));
-noUnconfirmedIdentity('July Plan shows daily candidates while keeping non-daily identities gated',x=>x.type==='social'||x.type==='persona'||x.type==='interaction'||['Momentary Child','Liberating Idol','Timid Female Student'].includes(x.name));
+noUnconfirmedIdentity('July Plan shows daily candidates while keeping non-daily identities gated',x=>x.type==='social'||x.type==='persona'||x.type==='interaction'||['Momentary Child','Liberating Idol','Timid Female Student','Poly-land','Bear Claw','Charmed Veil'].includes(x.name));
 b.setPath('reveal.confirmedIdentities',[]);for(const [arc] of b.linkDirectory)b.setPath('links.'+arc,0);
 b.go('My save');check('spoiler confirmation controls available',output().includes('encounter confirmations')&&output().includes('confirmedIdentityInput'));
 check('legacy read-only page warns and confirms external spoiler links',lite.includes('unconfirmed identities')&&lite.includes('window.confirm'));
