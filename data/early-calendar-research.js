@@ -79,5 +79,5 @@ function earlyCalendarResearchCell(date,key) {
   if(key==="shopStock"&&Array.isArray(value)&&value.length) status="indexed_unverified";
   if(key==="jobShifts"&&Array.isArray(value)&&value.length) status="conditional_entry";
   if(key==="books"&&Array.isArray(value)&&value.length) status="indexed_unverified";
-  return {date,key,applicability,status,detail:record.categoryDetails?.[key]||"",value:value||null,sources:record.sources||[]};
+  return {date,key,applicability,status,detail:record.categoryDetails?.[key]||(Array.isArray(value)&&value.length?value.join("; "):"Not researched or not indexed for this date. Empty arrays are not verified absences."),value:value||null,sources:(record.sources||[]).map(calendarCoverageSourceDisplay)};
 }
