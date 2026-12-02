@@ -64,7 +64,7 @@ const calendarDateUniverse = {
       trigger: "Magatsu Inaba is cleared before 2011-12-24",
       earliestStartDate: "2011-12-08",
       latestPreDeadlineDate: "2011-12-23",
-      destinationDate: "2011-12-24",
+      destinationDateCandidates: ["2011-12-23", "2011-12-24"],
       classification: "route_dependent_skip",
       skippedDateRange: "Variable subset of 2011-12-09 through 2011-12-23",
       note: "If the dungeon is cleared before the deadline, the game fast-forwards to December 24. Preserve the intervening dates as possible calendar dates for routes that have not yet cleared the dungeon."
@@ -79,13 +79,31 @@ const calendarDateUniverse = {
       skippedCalendarDays: 4
     },
     {
-      id: "time-jump-new-year-2012-01-03",
-      trigger: "January 3 event scene",
+      id: "time-jump-new-year-2012-01-03-to-04",
+      trigger: "January 3 story sequence concludes",
       fromDate: "2012-01-03",
+      destinationDate: "2012-01-04",
+      classification: "story_progression",
+      skippedCalendarDays: 0,
+      note: "January 4 is reached and story-occupied."
+    },
+    {
+      id: "time-jump-new-year-2012-01-04-to-06",
+      trigger: "January 4 story visit sequence",
+      fromDate: "2012-01-04",
+      destinationDate: "2012-01-06",
+      classification: "fixed_story_skip",
+      skippedDateRange: "2012-01-05 through 2012-01-05",
+      skippedCalendarDays: 1
+    },
+    {
+      id: "time-jump-new-year-2012-01-06-to-09",
+      trigger: "January 6 story visit sequence",
+      fromDate: "2012-01-06",
       destinationDate: "2012-01-09",
       classification: "fixed_story_skip",
-      skippedDateRange: "2012-01-04 through 2012-01-08",
-      skippedCalendarDays: 5
+      skippedDateRange: "2012-01-07 through 2012-01-08",
+      skippedCalendarDays: 2
     },
     {
       id: "time-jump-post-valentines-2012-02-15",
@@ -119,9 +137,9 @@ const calendarDateUniverse = {
   },
   coveragePolicy: {
     calendarLabelDenominator: 345,
-    ordinaryDailyGuidanceDates: "To be calculated from date-level applicability and route-dependent time-jump rules; do not infer it solely from coverageDates().",
+    ordinaryDailyGuidanceDates: "Not yet calculated. The route-inclusive date grid includes story-occupied and restricted dates; it is not a count of ordinary free-time days.",
     storyOnlyDateRecords: ["2012-02-15", "2012-03-19"],
-    fixedSkipIntervals: ["2011-12-27/2011-12-30", "2012-01-04/2012-01-08", "2012-02-16/2012-03-18"],
+    fixedSkipIntervals: ["2011-12-27/2011-12-30", "2012-01-05/2012-01-05", "2012-01-07/2012-01-08", "2012-02-16/2012-03-18"],
     matrixExpansion: "Do not expand the 13-category matrix until each date's applicability is represented. A skipped date is not a verified no-entry date; a story-only date is not an ordinary free-time date."
   },
   provenance: {
