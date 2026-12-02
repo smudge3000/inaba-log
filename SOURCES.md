@@ -1569,6 +1569,17 @@ The audit now uses each date's availabilitySource, availabilityNotes, named dayL
 
 Sources: [Neoseeker June walkthrough](https://www.neoseeker.com/p4golden/June) (indexed excerpts; direct retrieval blocked); [SAMURAI GAMERS June walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-june-walkthrough/); [Megami Tensei Wiki Golden calendar](https://megatenwiki.com/wiki/Calendar_(Persona_4_Golden)).
 
+### July date-specific walkthrough-reference audit — 2026-12-02
+
+All 31 July `walkthroughReferences` rows now identify the corresponding Neoseeker July daily section rather than relying on a shared monthly-source placeholder. Each date's audit detail includes the actual daytime and nighttime candidate names/locations from the existing July datebook arrays, the date-specific availability note, and an explicit reminder that an empty slot is not proof of universal absence.
+
+- **July 1–16 (16 rows):** `source_cross_checked`. The Neoseeker July daily sections are independently cross-checked by LUDO.guide's July walkthrough, which explicitly covers July 1st through July 16th and provides daily daytime/nighttime candidate lists. The Golden calendar and SAMURAI GAMERS are retained as fixed-event/time-slot context, not as exhaustive candidate-list sources.
+- **July 17–31 (15 rows):** `indexed_unverified`. Neoseeker's date-specific daily sections remain indexed, but the LUDO guide's July page ends at July 16. Do not extend the LUDO cross-check to the second half of the month or imply direct Switch confirmation.
+- The Neoseeker July page was not directly retrievable in this audit; indexed daily sections remain usable as guide references, not direct in-game evidence. The candidate lists remain conditional on Social Link rank, club route, weather, job acceptance, dungeon and fixed-story restrictions.
+- The separate July evening-hangout audit, phone invitations, day-off invitations, invitation triggers, optional outings, job shifts, books, shop stock and missable research retain their own classifications. A conflict in one category must not automatically turn the date's walkthrough-reference row into a source conflict.
+
+Sources: [Neoseeker July walkthrough](https://www.neoseeker.com/p4golden/July) (indexed daily sections; direct retrieval unavailable in this audit); [LUDO.guide July walkthrough](https://www.ludo.guide/guide/persona-4-golden/story-progression-walkthrough/july) (community-verified daily guide, July 1–16); [Megami Tensei Wiki Golden calendar](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden); [SAMURAI GAMERS July walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-july-walkthrough/).
+
 ### June job-shift reconciliation
 
 June's 30 job-shift rows should no longer all be marked source-conflict merely because Pub Dishwasher has a disputed gate. The overall category is now **conditional_entry**; the Pub Dishwasher disagreement stays localized inside that job's own description. This reconciliation supersedes the older 30-row source-conflict classification in the historical v0.8.6 June batch notes later in this file.
