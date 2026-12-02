@@ -1028,3 +1028,10 @@ The 306-date grid is not 306 ordinary free-time days. Do not integrate it into t
 - Provenance follow-up: date-specific late-game sources are now month-scoped. The December job-shift examples were reconciled to the dated walkthrough: the story-occupied December 3 entry was removed, and December 8/21 examples were added without turning route-conditional opportunities into guarantees.
 - Keep the four unresolved late conflicts visible: Dec 23/24 early-clear destination wording; Dec 22 Christmas cutoff versus Dec 24 absolute dungeon deadline; Jan 8/10 Tanaka date; Feb 13/14 Valentine's invite trigger. The guidebook-derived calendar's weekday labels and cross-platform guide headings remain caveated.
 - No application integration, save-state changes, merge or deployment. Continue with source reconciliation and review of category scope before any application wiring.
+
+
+### Full-game evidence foundation — 2026-12-02 progress
+
+- Completed the August 2011 fusion-forecast category batch (31/31 cells): 16 source-cross-checked, two unresolved source conflicts and 13 source-scoped no-entry.
+- Remaining full-grid unknowns: 2,141/3,978. Fusion forecast unknowns: 137. Preserve the August 2 and August 6 conflicts; do not infer integration readiness from classification completion.
+- Next research batches should continue with the largest category/month gaps, prioritizing study activities, classroom/cooking, evening hangouts, optional outings and walkthrough references. Preserve the original 2,496 classifications except for explicitly researched cells.
