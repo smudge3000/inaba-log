@@ -1108,12 +1108,12 @@ Completed in this pass:
 - Added 46 Neoseeker party-member scooter ride date/character candidates and preserved five matching TenSquare3 route examples.
 - Expanded the partial daytime/nighttime walkthrough candidate comparisons to 34 dates; retained the 16 targeted Adachi checks without broadening their meaning.
 - Reconciled full-grid totals: **1,417 / 435 / 1,504 / 166 / 100 / 12 / 344** across 3,978 cells. Early 546-cell totals are **462 / 8 / 41 / 6 / 4 / 0 / 25**; the 192-date baseline is **955 / 389 / 787 / 79 / 93 / 9 / 184**; late 936-cell totals remain **0 / 38 / 676 / 81 / 3 / 3 / 135**. The correction reclassified 42 early walkthrough cells (39 previously indexed and 3 conflicts) as not researched because general source presence is not date-specific walkthrough evidence.
-- The expanded full smoke suite passed **890/890** on exact code/test commit `be460f995812ff27e7b6a0f77a25d53cf9e541ac` (Actions run [46991178881](https://github.com/smudge3000/p0gger0n1/actions/runs/46991178881)). No save/localStorage changes, merge, deployment or live-site update occurred.
+- The expanded full smoke suite passed **890/890** on the latest research branch commit `ca9d5bd2508e9b6a0b789a7e6bc56d7527c56124` (Actions run [46991534071](https://github.com/smudge3000/p0gger0n1/actions/runs/46991534071)). No save/localStorage changes, merge, deployment or live-site update occurred.
 
 Current priority order:
 1. Continue the remaining 70-date walkthrough candidate reconciliation, keeping daytime/nighttime candidates, route examples, prerequisites, weather, rank, story restrictions and guaranteed appearances separate.
 2. Finish source reconciliation for phone invitations, movie outings, scooter follow-ups and Day Off Invite acceptance.
-3. Reconcile remaining study, classroom/cooking, fusion, missable and shop/job categories.
+3. Continue classroom/cooking, fusion, missable and shop/job cross-checks; the study category is classified, with the May 2 participant/index conflict retained.
 4. Keep the 890/890 smoke suite passing; consider broader Daily Plan integration only after research reconciliation is complete and explicitly authorized.
 
 Do not change localStorage, save schemas/defaults, or the live site. Do not merge or deploy. GitHub Pages only; never Netlify. Do not modify PR #87.
