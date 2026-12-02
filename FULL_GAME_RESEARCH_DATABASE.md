@@ -355,3 +355,15 @@ Completed the 30 September date/category cells for `fusionForecast` in the canon
 - Fusion forecast remaining unknowns decrease to 107. Full-grid not-researched decreases to 2,111; updated totals: 2,111 not researched, 107 indexed/unverified, 1,233 verified no-entry, 143 conditional, 94 source conflicts, 12 save-dependent and 278 source-cross-checked.
 
 The evidence remains guide-based and cross-platform. No direct North American Switch observation or application integration is claimed.
+
+
+## September 2011 classroom and cooking evidence batch — 2026-12-02
+
+Completed all 30 September `classroomCooking` date/category cells in the canonical `data/calendar-coverage-audit.js` owner, reusing the existing `data/daily-life.js` school-answer and lunch records. No duplicate answer catalogue was created.
+
+- 7 dates are source-cross-checked (five classroom answers and two lunch events).
+- 3 lunch dates are conditional because Vichyssoise (September 21), Marinated Spinach (September 26) and Tonkatsu (September 29) require the Secret Laboratory / Naoto-rescue progression condition.
+- 20 dates are source-scoped no-entry for selectable classroom/exam answers and boxed-lunch preparation.
+- The ten positive dates reuse canonical answers/cooking records; the audit does not copy them into a new dataset.
+
+The batch upgrades ten existing indexed/unverified cells to cross-checked/conditional and classifies twenty previously unresearched cells as source-scoped no-entry. Classroom/cooking not-researched decreases from 164 to 144. Full-grid totals: 2,091 not researched, 97 indexed/unverified, 1,253 verified no-entry, 146 conditional, 94 source conflicts, 12 save-dependent and 285 source-cross-checked. This is guide-based evidence, not direct Switch capture or app integration.
