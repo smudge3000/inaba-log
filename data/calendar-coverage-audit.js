@@ -1025,7 +1025,7 @@ function calendarCoverageDateApplicabilityNote(date) {
   const universe=typeof calendarDateUniverse!=="undefined"?calendarDateUniverse:null;
   const routeRange=universe?.applicabilityModel?.routeDependentRanges?.find(x=>date>=x.startDate&&date<=x.endDate);
   const storyWindow=universe?.applicabilityModel?.storyOccupiedAndRestrictedWindows?.find(x=>date>=x.startDate&&date<=x.endDate);
-  if(routeRange) notes.push("Route-conditional date label: "+routeRange.condition+"; "+routeRange.effect+".");
+  if(routeRange) notes.push("Route-conditional date label: "+routeRange.condition+"; "+routeRange.effect.replace(/\\.$/,"")+".");
   if(storyWindow) notes.push("Calendar applicability window: "+storyWindow.state+".");
   const transitions=universe?.timeJumpTransitions?.filter(x=>x.fromDate===date)||[];
   transitions.forEach(x=>notes.push("Time-jump reference: "+(x.note||x.trigger+"; destination "+x.destinationDate+".") ));
