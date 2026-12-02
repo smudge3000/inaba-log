@@ -295,3 +295,8 @@ Historical July status on live main after PR #82 (before PR #83): 403 rows acros
 ## Immediate research order — 2026-12-02
 
 The current playthrough is at May 28, 2011 (planning context only; not stored in app data). Finish May 28–31, then complete June practical Daily Plan readiness and remaining July 17–31 evidence research. The June 26 Kingpin Duster note now makes the prerequisite order explicit: obtain the Kung Fu Costume first, then make three additional good-mood Fox visits. Comprehensive smoke testing is deferred until the information work is saved and synchronized; no test pass is claimed for the current PR head.
+
+
+## Full-game calendar applicability checkpoint — 2026-12-02
+
+The research branch now distinguishes the 345 calendar-label envelope from the **306 route-inclusive date labels** reachable on at least one supported route after 39 fixed skipped dates. The full 13-category audit grid is 3,978 potential date/category cells; the existing 2,496 May 23–November 30 classifications remain unchanged. This is not a count of ordinary free-time days. See `FULL_GAME_RESEARCH_DATABASE.md`, `REPOSITORY_COVERAGE_AUDIT.md` and `data/calendar-date-universe.js` for the corrected January 4/6 story dates, fixed skips, conditional December jump and category-applicability policy.
