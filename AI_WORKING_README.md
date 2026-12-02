@@ -29,6 +29,7 @@ The user now wants reliable research for the entire playable Persona 4 Golden ca
 - The current structural inventory includes 69 quests, 118 school-answer rows, 5 exam records, 310 weather records, 90 full Persona profiles, 205 ingredient entries, 183 skills and 23 Social Link directory rows. Books/jobs/items are still partly embedded in index.html.
 - See [REPOSITORY_COVERAGE_AUDIT.md](REPOSITORY_COVERAGE_AUDIT.md) for the complete inventory, canonical ownership map, duplication risks and domain gap list.
 - Smoke #1478 and #1480 are historical failures on older code heads. The exact #1479 run and current exact-head CI state remain unresolved. Never claim a current-head pass based on these older runs.
+- Static triage of the older #1480 failures found wording/semantics mismatches: June 25 test text expects “rescue Rise” while the data says “clear Marukyu Striptease”; the July evidence assertion requires an exact sentence absent from the source note; and the July shift test conflates Conditional with Unavailable/Home only and expects wording different from the helper. See the audit report. Do not change source classifications or claim the tests pass without an exact-head rerun.
 - No application rewrite, data migration, save change, merge or deployment was made during the audit.
 
 ## Product purpose and user progress
