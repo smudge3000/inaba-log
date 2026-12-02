@@ -441,3 +441,47 @@ The latest in-memory evaluation of `calendarCoverageAuditSummary()` returns **1,
 A likely status-mapping issue needs a dedicated audit: the generic `walkthroughReferences` fallback currently treats any datebook `record.sources` list as an indexed walkthrough reference, producing zero runtime not-researched cells for that category despite the separately reported 70-cell reconciliation gap. Classroom/cooking totals also differ from the previous snapshot. Reconcile category-level status derivation and the aggregate assertions before using full-grid totals as authoritative or beginning broad integration.
 
 The smoke file now contains 794 assertions. JavaScript syntax and map-level validation passed, but the full smoke suite was not run. The existing aggregate assertions have not been weakened or silently rewritten to fit the divergent runtime summary.
+
+## 2026-12-02 — Reconciled status logic and optional-activity expansion
+
+This is the current research snapshot for this branch. Earlier aggregate snapshots in this document are historical and are superseded by the reconciled figures below.
+
+### Full-grid status (3,978 cells)
+
+| Evidence state | Cells |
+|---|---:|
+| Not researched | 1,465 |
+| Indexed / unverified | 399 |
+| Verified no-entry (source-scoped) | 1,504 |
+| Conditional entry | 166 |
+| Source conflict | 100 |
+| Save-dependent | 12 |
+| Source-cross-checked | 332 |
+| **Total** | **3,978** |
+
+The walkthrough fallback was corrected: a datebook's general `sources` or `verification.sources` list is provenance for the date record, not proof that a date-specific walkthrough section or candidate list has been indexed. Walkthrough coverage now requires an explicit date-specific `availabilitySource` or a dedicated date-level audit. The early 546-cell matrix is now 462 not researched, 8 indexed/unverified, 41 verified no-entry, 6 conditional, 4 conflicts and 25 source-cross-checked. The former 42 generic-source walkthrough entries are no longer counted as indexed walkthrough references.
+
+Classroom/cooking remains a separate evidence category: 134 not researched, 119 verified no-entry, 3 conditional and 50 source-cross-checked. The canonical daily-life answer data remains the payload source; no answer records are duplicated.
+
+### Walkthrough candidate reconciliation
+
+The walkthrough category currently contains 51 not-researched, 164 indexed/unverified, 3 source-conflict and 88 source-cross-checked cells. The August–November 122-date reference index remains indexed/unverified except for separately recorded targeted checks. Fourteen additional date samples now compare Neoseeker daytime and nighttime candidate pools against TenSquare3 selected-route actions. These are partial route comparisons only: they do not certify every candidate on those dates or promote the full date to source-cross-checked. The existing 16 Adachi date/slot checks remain separate and unchanged. The broader 70-date candidate-reconciliation workstream is still open.
+
+### Evening hangouts
+
+The original 21-date TenSquare3 Social Activities Breakdown schedule remains intact as a one-route example. The per-Social-Link Optional Events tables now provide 267 date/character/sequence candidate records across 12 Social Links and club-route variants, covering 75 unique dates. The merged 122-date August–November audit has 76 candidate dates (75 per-link dates plus one schedule-only date) and 46 source-scoped no-entry dates.
+
+Sequence stages, previous-event requirements, rank gates and Music/Drama or Football/Basketball route differences remain separate. These are optional evening events, not guaranteed appearances and not ordinary nighttime Social Link rank-up candidates.
+
+### Optional outings and invitations
+
+- The separate Day Off Invites index remains 7 dates.
+- Six incoming phone-invitation trigger dates are indexed; the combined phone-call evidence spans 12 dates, with 9 invitation-trigger dates and 6 accepted-invite follow-up conditions.
+- Four movie-invitation trigger dates and 7 route-specific movie outing date candidates are indexed separately. Trigger date, possible outing date and accepted state are not collapsed.
+- Neoseeker now contributes 46 daytime party-member scooter ride date/character candidates across August–November. Five match TenSquare3's five-date one-route ride schedule. Candidate availability does not prove the player took the ride.
+- Scooter progression retains the June 8/9 license timing discrepancy, three short rides for Okina, Courage rank 3 and three long rides for Shichiri, plus five party-member rides for the skill sequence (Rise receives an All-Out Attack bonus instead of new skills).
+- November 22–24 Nanako-visit and follow-up outing choices remain conditional. The Yosuke/Daisuke outing requires accepting the November 22 invitation; Chie/Naoto and Kanji/Rise visit choices remain alternatives, not simultaneous guaranteed events.
+
+### Integration readiness
+
+This is still a research foundation, not a broad application integration. Preserve candidate-only labels and invitation acceptance state. Continue the 70-date walkthrough reconciliation and remaining source audits before building Daily Plans from these records.

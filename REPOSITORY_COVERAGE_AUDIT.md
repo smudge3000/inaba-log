@@ -382,3 +382,20 @@ The latest in-memory evaluation of `calendarCoverageAuditSummary()` returns **1,
 A likely status-mapping issue needs a dedicated audit: the generic `walkthroughReferences` fallback currently treats any datebook `record.sources` list as an indexed walkthrough reference, producing zero runtime not-researched cells for that category despite the separately reported 70-cell reconciliation gap. Classroom/cooking totals also differ from the previous snapshot. Reconcile category-level status derivation and the aggregate assertions before using full-grid totals as authoritative or beginning broad integration.
 
 The smoke file now contains 794 assertions. JavaScript syntax and map-level validation passed, but the full smoke suite was not run. The existing aggregate assertions have not been weakened or silently rewritten to fit the divergent runtime summary.
+
+## 2026-12-02 — Coverage reconciliation checkpoint
+
+The previous aggregate snapshots `1,786 / 219 / 1,393 / 158 / 94 / 12 / 316` and `1,528 / 359 / 1,458 / 168 / 107 / 14 / 344` are not interchangeable baselines. The former was a prior snapshot; the latter reflected an over-broad walkthrough fallback. The current code no longer counts generic datebook provenance as a date-specific walkthrough reference.
+
+**Current 3,978-cell status totals:** 1,465 not researched; 399 indexed/unverified; 1,504 verified no-entry; 166 conditional; 100 source conflicts; 12 save-dependent; 332 source-cross-checked.
+
+**Category derivation checks**
+- Walkthrough references: 51 not researched, 164 indexed/unverified, 3 conflicts, 88 source-cross-checked. Early datebook source lists no longer automatically create walkthrough entries.
+- Classroom/cooking: 134 not researched, 119 verified no-entry, 3 conditional, 50 source-cross-checked. Answer payloads continue to come from canonical daily-life answer data.
+- Evening hangouts: 75 per-link candidate dates and 267 candidate records across 12 Social Links; separate 21-date one-route schedule retained; 46 source-scoped no-entry dates across the 122-date August–November window.
+- Phone invitations: 6 incoming phone invitation dates; phone-call evidence covers 12 dates. Invitation triggers and accepted-invite follow-ups remain distinct.
+- Optional outings: 46 Neoseeker party-member scooter ride date/character candidates; 7 movie route-date candidates; 4 movie invitation trigger dates; 3 November follow-up outing-choice dates. Five scooter candidates cross-match TenSquare3's route example.
+
+**Walkthrough work remaining:** 14 sample daytime/nighttime candidate comparisons were added; these are partial route comparisons, not blanket validation. The 16 Adachi checks remain targeted only. The broader 70-date reconciliation remains open.
+
+Do not treat these status totals as a percentage-complete claim. Indexed, conditional, source-scoped no-entry, and source-cross-checked are different evidence states.

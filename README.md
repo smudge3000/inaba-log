@@ -338,3 +338,9 @@ October and November fusion-forecast cells are now complete (61/61): 29 cross-ch
 ### Full-game research update — August–November walkthrough references and study activities (2026-12-02)
 
 The research-only calendar audit now indexes all 122 August–November date-specific walkthrough references (still unverified at the candidate-list level) and classifies all 122 study-activity cells: 12 conditional special study/school entries, two cross-checked Social Link Study dates, and 108 source-scoped no-special-study dates. Ordinary solo studying is not ruled out on no-entry dates. Remaining full-grid unknowns: 1,786/3,978. Remaining category gaps: 70 walkthrough references, 66 study activities, 164 evening hangouts and 164 optional outings. No application integration or publication change was made.
+
+## Research foundation status — 2026-12-02
+
+The full-game evidence database is still being researched on `research/full-game-database-foundation`; it has not been broadly integrated into Daily Plans. Current coverage spans 3,978 potential classifications across 306 route-inclusive dates. The reconciled status totals and category-specific evidence rules are recorded in `FULL_GAME_RESEARCH_DATABASE.md` and `REPOSITORY_COVERAGE_AUDIT.md`.
+
+The latest expansion adds per-Social-Link evening-hangout candidates, phone/invitation trigger separation, movie invitation/date separation, and a broader Neoseeker scooter-ride candidate index. These are research candidates, not guarantees. The 70-date walkthrough candidate-reconciliation workstream remains open.

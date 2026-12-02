@@ -473,3 +473,12 @@ Date-specific Social Link Study markers and special school/homework events are i
 - `optionalOutings`: accepted or date-indexed movie/scooter/day-off activities, with invitation trigger and accepted state stored separately when evidence exists.
 - `walkthroughReferences`: a date-specific walkthrough reference must be evidenced as such; a generic datebook source list alone must not automatically count as a walkthrough reference.
 - Keep candidate, conditional, source-conflict and verified-absence states distinct. Preserve platform labels and selected-route limitations.
+
+## 2026-12-02 — Evidence semantics clarification
+
+1. **Walkthrough reference vs provenance:** a generic datebook `sources` list or `verification.sources` list documents provenance for the date record. It does not prove a date-specific walkthrough section or candidate list is indexed. Use explicit `availabilitySource` or a dedicated date-level audit before classifying a walkthrough reference as indexed.
+2. **Candidate vs appearance:** daily daytime and nighttime lists are candidate pools. A selected-route walkthrough can confirm one candidate/action but cannot disprove candidates it does not choose.
+3. **Optional hangouts vs rank-ups:** per-Social-Link evening hangout sequences occupy the evening slot only when their previous-event, route, rank and relationship conditions are met and the player chooses the event. They are not ordinary nighttime rank-up candidates.
+4. **Invitation chain:** keep incoming phone calls, direct invitations, text/movie prompts, Day Off Invite index dates, accepted-invite follow-ups and actual outing dates distinct. An invitation trigger is not proof of acceptance.
+5. **Outing completion:** movie dates and scooter ride availability are candidate evidence; do not mark an outing completed without player-state evidence. Scooter ride progression and slot consumption are separate from Social Link progression.
+6. **Source scope:** TenSquare3's one-route schedules are useful positive examples, not exhaustive negative evidence. Neoseeker monthly guide candidate pools are guide-derived and may be platform/version-specific; record platform limitations and source conflicts explicitly.

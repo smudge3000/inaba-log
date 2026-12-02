@@ -1098,3 +1098,20 @@ Do not repeat August–November fusion forecasts or September classroom/cooking.
 3. Extract the full per-link evening-hangout candidate/prerequisite matrix, including prior-event, rank and romance conditions.
 4. Separate invitation trigger dates from accepted day-off/movie/scooter outings and reconcile route/save dependencies.
 5. Reconcile runtime status totals with the preserved baseline and smoke assertions; only then consider broader evidence integration.
+
+## 2026-12-02 — Research checkpoint and next work
+
+Completed in this pass:
+- Corrected date-specific walkthrough coverage so general datebook provenance is not counted as a daily walkthrough reference.
+- Expanded August–November optional evening hangouts to 267 per-link sequence candidates across 12 Social Links and 75 unique dates, retaining the separate 21-date route example.
+- Added incoming phone invitation triggers, accepted-invite follow-ups, Day Off Invite index distinctions, movie invitation/date distinctions, and November 22–24 outing follow-ups.
+- Added 46 Neoseeker party-member scooter ride date/character candidates and preserved five matching TenSquare3 route examples.
+- Added 14 partial daytime/nighttime walkthrough candidate comparisons; retained the 16 targeted Adachi checks without broadening their meaning.
+
+Current priority order:
+1. Continue the remaining 70-date walkthrough candidate reconciliation, keeping daytime/nighttime candidates, route examples, prerequisites, weather, rank, story restrictions and guaranteed appearances separate.
+2. Finish source reconciliation for phone invitations, movie outings, scooter follow-ups and Day Off Invite acceptance.
+3. Reconcile remaining study, classroom/cooking, fusion, missable and shop/job categories.
+4. Run and preserve the full smoke suite before any broader Daily Plan integration.
+
+Do not change localStorage, save schemas/defaults, or the live site. Do not merge or deploy. GitHub Pages only; never Netlify. Do not modify PR #87.

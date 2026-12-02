@@ -1832,3 +1832,13 @@ The October and November Fusion Forecast tables in the [Megami Tensei Wiki Golde
 | `tenSquareJulyXbsx` | [GameFAQs: TenSquare3 July walkthrough](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/july) | XBSX-labelled shared Golden reference used with the per-link optional-event index; not direct Switch-only capture. |
 | `tenSquareMoviesAndDollsXbsx` | [GameFAQs: TenSquare3 Movies & Dolls](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/movies-and-dolls) | XBSX-labelled shared Golden reference for movie and scooter-ride catalogues. A date in the catalogue is an outing candidate, not proof of an invitation trigger or accepted outing. |
 
+
+## 2026-12-02 — New source-use notes for optional activities
+
+The source registry already contains the TenSquare3 Social Activities Breakdown, TenSquare3 Optional Events tables and Neoseeker's August–November monthly walkthroughs. This checkpoint records how those sources are now used:
+
+- TenSquare3 Optional Events is indexed per Social Link, not only as a single-route daily schedule. It supplies date/sequence candidates, prior-event requirements, route and rank conditions. The 12 Social Links and both Strength/Sun club branches are kept separate.
+- Neoseeker's August–November pages supply date-specific daytime and nighttime candidate pools and party-member scooter ride availability. Search-indexed excerpts were available; direct page retrieval can be blocked. These remain guide-derived candidates, not Switch-captured guaranteed appearances.
+- TenSquare3's five-date scooter and movie schedule entries remain one-route examples. They are compared with, not substituted for, the broader Neoseeker availability lists.
+- Quest Compendium Bike Rides and Megami Tensei Wiki Scooters are used for progression rules. The June 8/9 license timing difference is explicitly retained rather than silently resolved.
+- Incoming phone calls, direct invitations, text/movie prompts, accepted-invite phone follow-ups, Day Off Invites, movie outing dates, scooter ride candidates and Nanako-visit follow-ups are separate evidence types. A trigger never proves that an invitation was accepted.

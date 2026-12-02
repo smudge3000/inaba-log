@@ -1826,3 +1826,19 @@ August–November walkthrough-reference cells are indexed but still require exha
 - Keep Day Off Invites index dates, phone-call triggers, accepted outings and movie/scooter outing dates as distinct records. An invitation index does not prove the call trigger or acceptance.
 - A one-route walkthrough is not an exhaustive availability matrix. Candidate lists remain candidates until independently reconciled by date and time slot.
 - Preserve the known runtime aggregate mismatch. Do not update aggregate counts or weaken smoke assertions merely to make the totals appear consistent.
+
+## 2026-12-02 — Current continuation state
+
+Read the current branch and PR state before making changes. Research branch: `research/full-game-database-foundation`. This pass has corrected the generic-source walkthrough fallback and expanded optional activity evidence. Current full-grid totals: 1,465 not researched; 399 indexed/unverified; 1,504 verified no-entry; 166 conditional; 100 conflicts; 12 save-dependent; 332 source-cross-checked (3,978 total).
+
+Important evidence distinctions:
+- General datebook `sources` / `verification.sources` are provenance, not a date-specific walkthrough reference.
+- Neoseeker daytime and nighttime pools are candidates, not guaranteed appearances. A TenSquare3 selected route does not refute candidates it does not choose.
+- Optional evening hangouts are not ordinary nighttime Social Link rank-ups.
+- Day Off Invites, incoming phone invitations, direct asks, text/movie prompts, accepted-invite phone follow-ups, movie outing dates, scooter ride candidates and Nanako-visit follow-ups remain separate.
+- An invitation trigger does not mean the player received or accepted it; never display an outing as available without the relevant invite/acceptance state.
+- Scooter candidates consume daytime and are route/availability candidates, not completed rides. Keep the June 8/9 license-date conflict.
+
+The August–November hangout index contains 267 per-link sequence candidates across 12 Social Links and 75 unique dates; the separate 21-date one-route schedule is preserved. The Neoseeker scooter audit contains 46 party-member ride candidates; five match the TenSquare3 route example. Four movie invitation triggers and seven movie outing route dates are indexed. Fourteen walkthrough sample comparisons are partial only; the 16 Adachi checks remain targeted only. The 70-date walkthrough reconciliation is not complete.
+
+Continue research-first. Do not broadly integrate into Daily Plans until the evidence foundation and smoke suite are reconciled. No localStorage/save-schema/default changes, no merge/deploy/live-site change, GitHub Pages only, never Netlify, and do not modify PR #87. Always finish substantial Inaba Log work with a fresh continuation prompt.
