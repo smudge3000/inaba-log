@@ -1,22 +1,6 @@
 // INABA LOG — research-only early calendar datebook, April 11–30 and May 1–22, 2011.
 // Not loaded by the application. Reuses quest, answer, Persona, book and job facts from their canonical owners.
 // Candidate meetings are source-indexed possibilities, not guaranteed appearances or player-save facts.
-const earlyCalendarResearchSources = {
-  goldenCalendar: "Megami Tensei Wiki Golden calendar (Japanese guidebook-derived; date and availability matrix; research caveat retained)",
-  samuraiApril: "SAMURAI GAMERS Persona 4 Golden April walkthrough",
-  samuraiMay: "SAMURAI GAMERS Persona 4 Golden May walkthrough",
-  neoseekerApril: "Neoseeker Persona 4 Golden April walkthrough (indexed excerpts; direct page retrieval blocked)",
-  neoseekerMay: "Neoseeker Persona 4 Golden May walkthrough (indexed excerpts; direct page retrieval blocked)",
-  gamefaqsApril: "TenSquare3 Persona 4 Golden April walkthrough (GameFAQs; XBSX-labelled shared Golden reference)",
-  gamefaqsMay: "RagingTasmanian Persona 4 Golden walkthrough (GameFAQs; Vita guide body; supplementary only)",
-  answers: "RPG Site, Push Square, GameFAQs and PC Gamer Persona 4 Golden school/exam answer references",
-  switchParity: "SlashGear Persona 4 Golden Switch-port comparison (broad parity only; not date-specific Switch capture)"
-};
-const earlyCalendarCategoryKeys = [
-  "studyActivities","eveningHangouts","phoneInvitations","dayOffInvites","invitationTriggers",
-  "optionalOutings","missables","classroomCooking","books","fusionForecast",
-  "walkthroughReferences","shopStock","jobShifts"
-];
 const earlyCalendarResearchDates = {
 "2011-04-11":{weekday:"Monday",weather:["Rain","Cloudy","Rain"],dayState:"opening_story",freeTime:{day:"restricted",night:"restricted"},fox:"limited south Central Shopping District only",events:["Opening arrival and limited South Shopping District exploration","Evening at Dojima residence; wrapped fried rice is an interaction, not a normal activity slot"],nightLinks:[],dayLinks:[],sources:["goldenCalendar","samuraiApril","gamefaqsApril"],categoryApplicability:{studyActivities:"restricted",eveningHangouts:"restricted",phoneInvitations:"not_applicable",dayOffInvites:"not_applicable",invitationTriggers:"not_applicable",optionalOutings:"not_applicable",missables:"not_applicable",classroomCooking:"not_applicable",books:"not_applicable",fusionForecast:"not_applicable",walkthroughReferences:"available",shopStock:"unknown",jobShifts:"not_applicable"}},
 "2011-04-12":{weekday:"Tuesday",weather:["Rain","Cloudy","Cloudy"],dayState:"opening_story",freeTime:{day:"restricted",night:"restricted"},events:["First school day and introduction; the response '…You calling me a loser?' raises Courage","After-school story exploration only; evening story/home sequence"],answers:[],socialStatChoices:["Courage response at school"],sources:["goldenCalendar","samuraiApril","gamefaqsApril","answers"],categoryApplicability:{studyActivities:"restricted",eveningHangouts:"restricted",phoneInvitations:"not_applicable",dayOffInvites:"not_applicable",invitationTriggers:"not_applicable",optionalOutings:"not_applicable",missables:"not_applicable",classroomCooking:"available",books:"not_applicable",fusionForecast:"not_applicable",walkthroughReferences:"available",shopStock:"unknown",jobShifts:"not_applicable"}},
