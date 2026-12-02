@@ -110,7 +110,7 @@ All counts below are research classifications, not gameplay completion.
 
 ## Immediate next priorities
 
-1. Continue the practical June 1–30 Daily Plan readiness review date by date. The first pass checked all 30 datebook notes and slot codes and corrected June 25 evening to Conditional; inspect remaining user-facing output and reconcile actionable sequencing, prerequisites, deadlines, rewards and weather/story-slot issues.
+1. Continue the practical June 1–30 Daily Plan readiness review date by date. The first pass checked all 30 datebook notes and slot codes, clarified June 8's available afternoon versus story-occupied evening, and corrected June 25 evening to Conditional; inspect remaining user-facing output and reconcile actionable sequencing, prerequisites, deadlines, rewards and weather/story-slot issues.
 2. After June readiness, complete the remaining July date-specific walkthrough-reference rows. The July optional evening-hangout audit is now complete across 31 dates and must not be repeated; the separate July 29–31 Void Quest clear-day conditional-evening audit is also complete.
 3. Reuse existing July books, shop stock, named daytime/nighttime NPC candidates, job shifts, optional outings, special day-off invitations, phone invitations, invitation triggers, study opportunities, classroom/cooking and fusion research. Do not restart these completed batches.
 4. Preserve existing July conflicts: July 2–3 Sun invitation trigger versus Golden-calendar Phone1 alignment; July 3 day-off invitation date/weekday discrepancy; July 15 club-dependent Strength rank requirements; July 16 study candidate-list disagreement; conditional July 17 group study and invitation. Keep Switch/Vita/XBSX/PC/PS4 source limitations visible.
