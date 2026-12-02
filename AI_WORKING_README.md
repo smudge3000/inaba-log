@@ -15,6 +15,14 @@
 - **PR #87** is open as a draft on `research/june-july-playthrough-readiness`. The current exact branch head and latest smoke result are tracked on the pull request. It has not been merged or deployed. Recheck the branch head and latest workflow before making further changes.
 - PR #87 is based on current main, not PR #86. Keep the two PRs separate. The docs in PR #87 must describe its actual candidate state and must not imply that PR #86 is merged.
 
+## Current research branch checkpoint (2026-12-02)
+
+- Active research branch: `research/full-game-database-foundation`. Last verified parent snapshot before this handoff edit: `b8c3baff7becc4773c7e6f3e3b673766d604533b`; re-fetch the branch ref before continuing because this handoff update itself creates a newer commit.
+- PR #87: `research/june-july-playthrough-readiness` at `2ae3d8c364da6d37dbdf3c5443de6166e58dfb9`, based on `main` at `ca64427297587d06be27d28c07a8838448b66063`; open, draft and unmerged.
+- At the last verified comparison the research branch was 24 commits ahead and zero behind PR #87; nine paths differ (seven docs and two research data files). Original PR #87 code/data changes remain preserved.
+- Recursive tree: 38 tracked files, 15 data files (14 app-loaded plus one research-only), four app modules; no tree truncation. `data/calendar-date-universe.js` is deliberately not loaded by the app.
+- No combined status entries or exact-head Actions runs were returned for the research branch or PR head. Historical #1478/#1479/#1480 are failures, not passes for the current head. No merge/deployment occurred.
+
 ## Full-game research scope override (2026-12-02)
 
 The user now wants reliable research for the entire playable Persona 4 Golden calendar and reference systems, including early dates before May 23 and relevant later/epilogue dates. This explicitly supersedes older scope restrictions in this handoff, README, roadmap and Persona research specification that excluded May 1–22 or required separate authorization for December–January. Preserve the existing PR #87 work and all prior research. Do not assume the existing 192-date May 23–November 30 daybook or the 2,496-row matrix represents the full game. The repository inventory and first calendar date-universe definition are now complete. The next phase is date-level applicability and matrix-denominator research, followed by missing full-calendar and cross-domain research before broad application integration. Full plan: [FULL_GAME_RESEARCH_DATABASE.md](FULL_GAME_RESEARCH_DATABASE.md). The measured repository inventory, canonical ownership map, duplicate risks, coverage counts, date-universe findings and CI blockers are recorded in [REPOSITORY_COVERAGE_AUDIT.md](REPOSITORY_COVERAGE_AUDIT.md).
