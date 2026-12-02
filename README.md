@@ -325,3 +325,6 @@ All 61 August–September fusion-forecast cells are now classified: 34 source-cr
 ### Full-game research update — September classroom and cooking (2026-12-02)
 
 September's 30 classroom/cooking cells are now classified: seven cross-checked, three conditional lunch events and 20 source-scoped no-entry. The existing canonical school-answer and cooking records were reused. Classroom/cooking has 144 not-researched cells remaining; the full calendar grid has 2,091. The three Secret Laboratory-gated lunch opportunities remain conditional.
+
+
+The research smoke file now contains 776 checks, including regression coverage for the August–September evidence batches. The full suite has not been run on this research branch; targeted audit validation was used for this batch.
