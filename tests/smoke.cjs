@@ -1125,6 +1125,15 @@ check('Late-game ordinary Day Off Invite index has no entries; seasonal date inv
 check('Late-game study candidates include the January 31–February 4 source-indexed dates', ['2012-01-31','2012-02-01','2012-02-02','2012-02-03','2012-02-04'].every(d=>a.calendarCoverageForDate(d).categories.find(x=>x.key==='studyActivities').status==='conditional_entry'));
 check('January 8 Tanaka offer conflict is kept separate from the skipped calendar label',!fullDates.includes('2012-01-08')&&a.calendarCoverageForDate('2012-01-10').categories.find(x=>x.key==='shopStock').status==='source_conflict');
 check('December and February invitation triggers retain separate event/trigger dates and the Feb 13/14 conflict',a.calendarCoverageForDate('2011-12-23').categories.find(x=>x.key==='invitationTriggers').status==='conditional_entry'&&a.calendarCoverageForDate('2012-02-13').categories.find(x=>x.key==='invitationTriggers').status==='source_conflict');
+const decMissableSourceIds=a.lateCalendarResearchDates['2011-12-23'].categories.missables.sources;
+const febTriggerSourceIds=a.lateCalendarResearchDates['2012-02-13'].categories.invitationTriggers.sources;
+const janJobSourceIds=a.lateCalendarResearchDates['2012-01-11'].categories.jobShifts.sources;
+check('Late-game missable, invitation and job provenance uses month-scoped walkthrough sources',decMissableSourceIds.includes('tenSquareDecemberXbsx')&&!decMissableSourceIds.some(x=>/January|February|March/.test(x))&&febTriggerSourceIds.includes('tenSquareFebruaryXbsx')&&!febTriggerSourceIds.some(x=>/December|January|March/.test(x))&&janJobSourceIds.includes('tenSquareJanuaryXbsx')&&!janJobSourceIds.some(x=>/December|February|March/.test(x)));
+const dec3Jobs=a.calendarCoverageForDate('2011-12-03').categories.find(x=>x.key==='jobShifts');
+const dec8Jobs=a.calendarCoverageForDate('2011-12-08').categories.find(x=>x.key==='jobShifts');
+const dec21Jobs=a.calendarCoverageForDate('2011-12-21').categories.find(x=>x.key==='jobShifts');
+check('December job candidates respect the story-occupied Dec 3 date and dated Dec 8/21 walkthrough examples',dec3Jobs.value.length===0&&dec3Jobs.applicability==='restricted'&&dec8Jobs.status==='source_cross_checked'&&dec8Jobs.value.some(x=>x.job==='Tutor')&&dec21Jobs.status==='source_cross_checked'&&dec21Jobs.applicability==='conditional'&&dec21Jobs.value.some(x=>x.job==='Hospital Janitor'));
+
 check('All 936 late-game date/category cells have an explicit evidence classification',lateDateRows.length===936&&lateDateRows.every(x=>x.status!=='not_researched'));
 check('The late-game evidence batch has no blank or missing category records',lateDateLabels.every(d=>a.lateCalendarResearchDates[d]&&a.calendarCoverageForDate(d).categories.length===13));
 check('Late-game Social Link candidate references preserve day/night and special-activity distinctions',lateDateLabels.every(d=>a.lateCalendarResearchDates[d].socialLinkCandidates&&Array.isArray(a.lateCalendarResearchDates[d].socialLinkCandidates.night)&&Array.isArray(a.lateCalendarResearchDates[d].socialLinkCandidates.study)));
