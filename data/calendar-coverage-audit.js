@@ -632,7 +632,7 @@ function calendarCoverageJobShiftRecord(date, record, month) {
       candidates.push(["Tutor","Bus stop → Tutor's workplace (night)","Potential Tuesday/Thursday/Saturday night shift from May 25." + nightBlockedNote + " Requires Understanding Rank 5 / Saintly. Raises Expression and Knowledge. Some guides say tutoring is unavailable on rainy nights, while Megami Tensei Wiki's Golden availability table marks eligible rainy-night slots available; retain the weekday candidate and keep this rainy-night availability disagreement explicit. Neoseeker's Tower guide says the Social Link starts after the first tutoring session; applying alone does not activate it."]);
     }
   }
-  if (date === "2011-06-25") { const tutor = candidates.find(x => x[0] === "Tutor"); if (tutor) tutor[2] += " If you rescue Rise today by clearing Marukyu Striptease, the evening story sequence occupies the slot; tutoring remains a candidate only if you defer the rescue. Understanding Rank 5 / Saintly and job-acceptance requirements still apply, and rainy-night availability remains disputed."; }
+  if (date === "2011-06-25") { const tutor = candidates.find(x => x[0] === "Tutor"); if (tutor) tutor[2] += " If you clear Marukyu Striptease today (to rescue Rise), the evening story sequence occupies the slot; tutoring remains a candidate only if you defer the rescue. Understanding Rank 5 / Saintly and job-acceptance requirements still apply, and rainy-night availability remains disputed."; }
   const detail = "Potential shift candidates for " + weekday + ": " + candidates.map(x => x[0] + " — " + x[2]).join(" ") + " These are schedule candidates only. Applying for a job, accepting it, meeting its stat gate, receiving permission to leave home at night, completing an actual shift and activating a job-linked Social Link are separate states. Fixed story events or unavailable time slots can block a listed shift; no job acceptance or completed shift is assumed. Pub Dishwasher gate, unlock-date and pay claims remain disputed across Golden guides; this remains a localized source_conflict and does not mean every other job schedule is disputed.";
   return {
     value:candidates,
@@ -1506,6 +1506,7 @@ function calendarCoverageForDate(date) {
         const slot = externalSlots[item?.[0]];
         if (!slot) return item;
         const slotState = record?.freeTime?.[slot];
+        if (date === "2011-06-25" && item[0] === "Tutor") return item;
         if (slotState === "Available" || !slotState) return item;
         blocked.push(item[0]);
         const note = ` The ${slot} slot is ${slotState}; this external shift is not a workable shift today unless the player's save confirms a permitted free-time exception.`;

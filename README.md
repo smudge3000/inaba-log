@@ -294,7 +294,7 @@ Historical July status on live main after PR #82 (before PR #83): 403 rows acros
 
 ## Immediate research order — 2026-12-02
 
-The current playthrough is at May 28, 2011 (planning context only; not stored in app data). Finish May 28–31, then complete June practical Daily Plan readiness and remaining July 17–31 evidence research. The June 26 Kingpin Duster note now makes the prerequisite order explicit: obtain the Kung Fu Costume first, then make three additional good-mood Fox visits. Comprehensive smoke testing is deferred until the information work is saved and synchronized; no test pass is claimed for the current PR head.
+The current playthrough is at May 28, 2011 (planning context only; not stored in app data). Finish May 28–31, then complete June practical Daily Plan readiness and remaining July 17–31 evidence research. The June 26 Kingpin Duster note now makes the prerequisite order explicit: obtain the Kung Fu Costume first, then make three additional good-mood visits to the shrine helper. Comprehensive smoke testing is deferred until the information work is saved and synchronized; no test pass is claimed for the current PR head.
 
 
 ## Full-game calendar applicability checkpoint — 2026-12-02
@@ -324,7 +324,7 @@ All 61 August–September fusion-forecast cells are now classified: 34 source-cr
 
 ### Full-game research update — September classroom and cooking (2026-12-02)
 
-September's 30 classroom/cooking cells are now classified: seven cross-checked, three conditional lunch events and 20 source-scoped no-entry. The existing canonical school-answer and cooking records were reused. Classroom/cooking has 144 not-researched cells remaining; the full calendar grid has 2,091. The three Secret Laboratory-gated lunch opportunities remain conditional.
+September's 30 classroom/cooking cells are now classified: seven cross-checked, three conditional lunch events and 20 source-scoped no-entry. The existing canonical school-answer and cooking records were reused. Classroom/cooking has 144 not-researched cells remaining; the full calendar grid has 2,091. The three story-gated lunch opportunities remain conditional.
 
 
 The research smoke file now contains 778 checks, including regression coverage for the August–September evidence batches. The full suite has not been run on this research branch; targeted audit validation was used for this batch.
