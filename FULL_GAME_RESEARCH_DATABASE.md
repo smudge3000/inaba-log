@@ -385,3 +385,19 @@ Completed 61 additional `fusionForecast` cells in the canonical `data/calendar-c
 - Combined August–November fusion-forecast completion: 122/122 cells; 63 source-cross-checked, 2 unresolved August source conflicts and 57 source-scoped no-entry. Fusion-forecast not-researched count is now 46.
 
 Full-grid totals: 2,030 not researched, 97 indexed/unverified, 1,285 verified no-entry, 146 conditional, 94 source conflicts, 12 save-dependent and 314 source-cross-checked. This batch changes no other category or datebook and remains guide-based, not direct Switch capture or app integration.
+
+
+## Current remaining category gaps and next research order — 2026-12-02
+
+The August–November fusion-forecast category and September classroom/cooking date batch have now been explicitly audited. Use these updated remaining `not_researched` counts for the next batch; the other listed category counts are unchanged from the prior coverage audit.
+
+| Priority category | Remaining not researched |
+|---|---:|
+| Walkthrough references | 192 |
+| Study activities | 188 |
+| Fusion forecasts | 46 |
+| Classroom/cooking | 144 |
+| Evening hangouts | 164 |
+| Optional outings | 164 |
+
+Continue with coherent month/category batches, focusing on August–November where the largest monthly gaps remain. Do not repeat August–November fusion forecasts or September classroom/cooking. Preserve the two August forecast conflicts, September lunch prerequisites, existing datebooks and source/platform caveats. Full-grid not-researched count is 2,030/3,978.
