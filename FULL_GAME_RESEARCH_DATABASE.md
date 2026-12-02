@@ -372,3 +372,16 @@ The batch upgrades ten existing indexed/unverified cells to cross-checked/condit
 ### Evidence regression coverage — 2026-12-02
 
 Updated `tests/smoke.cjs` to reflect the current audited aggregate totals and added four regression checks for the August fusion forecasts, the two retained August conflicts, September fusion forecasts, and September classroom/cooking applicability. The smoke test now contains 776 `check()` assertions (up from 772). The full smoke suite was not run in this research batch; targeted syntax and audit-record validation were performed instead. The existing GitHub Actions workflow targets `main` and `feat/**`, not this `research/**` branch.
+
+
+## October–November 2011 fusion forecast evidence batch — 2026-12-02
+
+Completed 61 additional `fusionForecast` cells in the canonical `data/calendar-coverage-audit.js` owner, reusing the existing October–November daybooks and registered Golden Calendar / TenSquare3 references.
+
+- October: 31/31 classified, 14 source-cross-checked and 17 source-scoped no-entry.
+- November: 30/30 classified, 15 source-cross-checked and 15 source-scoped no-entry.
+- The two sources agree on all 29 positive date/effect entries and omit the same 32 dates. No new source conflict was found.
+- Preserve shared weekday-label errors for October 16/23 and November 13/20 (each printed as Monday although each date is Sunday); the date/effect claims match and remain usable with this metadata caveat.
+- Combined August–November fusion-forecast completion: 122/122 cells; 63 source-cross-checked, 2 unresolved August source conflicts and 57 source-scoped no-entry. Fusion-forecast not-researched count is now 46.
+
+Full-grid totals: 2,030 not researched, 97 indexed/unverified, 1,285 verified no-entry, 146 conditional, 94 source conflicts, 12 save-dependent and 314 source-cross-checked. This batch changes no other category or datebook and remains guide-based, not direct Switch capture or app integration.
