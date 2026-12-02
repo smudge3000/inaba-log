@@ -1050,3 +1050,10 @@ The 306-date grid is not 306 ordinary free-time days. Do not integrate it into t
 - Reused `data/daily-life.js`; no duplicate answer or cooking dataset.
 - Remaining full-grid unknowns: 2,091/3,978. Classroom/cooking unknowns: 144.
 - Continue category/month batches and preserve prerequisites, source conflicts and platform caveats before any application integration.
+
+
+### Full-game evidence foundation — October–November fusion forecasts (2026-12-02)
+
+- Completed October and November fusion forecast cells (61/61): 29 source-cross-checked, 32 source-scoped no-entry.
+- August–November fusion forecast coverage: 122/122 classified; 63 cross-checked, two unresolved August conflicts, 57 no-entry. Remaining fusion forecast unknowns: 46.
+- Remaining full-grid unknowns: 2,030/3,978. Continue the largest remaining categories/months before broad integration.
