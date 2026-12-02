@@ -283,3 +283,16 @@ The canonical `data/calendar-coverage-audit.js` now classifies all 31 August 201
 | **Total** | **31** |
 
 The two conflicts remain August 2 (stat increase claim) and August 6 (Null Exhaust / Null Enervate). The TenSquare3 index omission for August 29 is documented without overriding the two-source positive claim. Full-grid not-researched is now 2,141/3,978; the fusion-forecast category has 137 not-researched cells remaining. This is research classification, not direct Switch verification or application integration.
+
+
+## 2026-12-02 — August–September fusion forecast batches
+
+The canonical `data/calendar-coverage-audit.js` now classifies all 61 August–September `fusionForecast` cells.
+
+| Month | Cross-checked | Source conflicts | Source-scoped no-entry | Not researched | Total |
+|---|---:|---:|---:|---:|---:|
+| August | 16 | 2 | 13 | 0 | 31 |
+| September | 18 | 0 | 12 | 0 | 30 |
+| **Combined** | **34** | **2** | **25** | **0** | **61** |
+
+Fusion-forecast not-researched count: 107. Full-grid not-researched count: 2,111/3,978. The August 2/August 6 disagreements remain open. September 21's Golden Calendar typo is preserved in the evidence note, with TenSquare3 supplying the complete effect. Research status does not imply direct Switch verification or integration readiness.
