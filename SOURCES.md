@@ -1818,3 +1818,14 @@ The October and November Fusion Forecast tables in the [Megami Tensei Wiki Golde
 - The August–November study-activity audit classifies all 122 dates: 12 conditional special study/school activities, two cross-checked Social Link Study dates, and 108 source-scoped no-special-study entries. The no-entry classification never means ordinary solo studying is unavailable.
 - August 15–19 summer school is conditional on exam results; August 23–29 is the optional Nanako homework sequence gated by accepting the August 23 invitation. October 12 and 13 have separately indexed Social Link Study sessions cross-checked against the optional-events index and Golden Calendar availability matrix.
 - The audit uses the existing month datebooks, `goldenCalendar`, `tenSquareOptionalEvents`, and the newly registered `tenSquareMonthlyWalkthroughXbsx` source. No duplicate Social Link progression, rank-dialogue, or school-answer catalogue was created.
+
+## Additional date-specific study, Adachi and outing references — 2026-12-02
+
+| Source ID | Reference | Use and limitations |
+|---|---|---|
+| `rpgSiteAdachi` | [RPG Site: Persona 4 Golden Adachi Social Link guide](https://www.rpgsite.net/guide/9830-persona-4-golden-adachi-social-link-choices-unlock-guide) | Adachi availability locations and day/night rank-up rules. Use only to cross-check the named Adachi candidate; it does not validate every character in a monthly walkthrough list. |
+| `megatenAdachi` | [Megami Tensei Wiki: Tohru Adachi](https://www.megatenwiki.com/wiki/Gameplay:Tohru_Adachi) | Date-specific Adachi availability and rank-dependent daytime/evening restrictions. Wiki/community reference, not direct North American Switch capture. |
+| `neoseekerJuly` | [Neoseeker: Persona 4 Golden July walkthrough](https://www.neoseeker.com/p4golden/July) | Date-specific July walkthrough excerpts used for special-study absence checks. Indexed page content is useful, but a selected route is not an exhaustive schedule. |
+| `tenSquareJulyXbsx` | [GameFAQs: TenSquare3 July walkthrough](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/july) | XBSX-labelled shared Golden reference used with the per-link optional-event index; not direct Switch-only capture. |
+| `tenSquareMoviesAndDollsXbsx` | [GameFAQs: TenSquare3 Movies & Dolls](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/movies-and-dolls) | XBSX-labelled shared Golden reference for movie and scooter-ride catalogues. A date in the catalogue is an outing candidate, not proof of an invitation trigger or accepted outing. |
+
