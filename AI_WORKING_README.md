@@ -1710,7 +1710,7 @@ Next: research April 11–30 and May 1–22; then complete December/January cate
 
 - Active branch: `research/full-game-database-foundation`; latest commit after this checkpoint is recorded in the Git handoff below. Re-fetch the branch before continuing.
 - Added research-only `data/early-calendar-research.js` with April 11–30 and May 1–22 date records (42 dates). It is not loaded by the application. It preserves story restrictions and candidate source lists, and reuses canonical quest/answer/job/book owners.
-- The audit now enumerates all 306 route-inclusive dates × 13 categories = 3,978 cells. Existing 192 dates / 2,496 classifications remain present; 42 early dates add 546 cells; the remaining 72 late-game dates / 936 cells are explicit not-researched placeholders.
+- The audit derives all 306 route-inclusive dates from `data/calendar-date-universe.js` and enumerates 306 × 13 = 3,978 cells. Existing 192 dates / 2,496 classifications remain present; 42 early dates add 546 cells; the remaining 72 late-game dates / 936 cells are explicit not-researched placeholders.
 - Early batch: 546 cells; 462 not researched, 47 indexed/unverified, 25 source-cross-checked, 6 conditional, 6 conflicts, zero verified no-entry. Applicability is a separate field. No empty record was converted to verified absence.
 - Preserve source disagreements: May 4 Phone2 vs Special Invite; May 8 Chariot phone timing; Quest 16 May 18 vs May 20. The May 19 dungeon start is conditional on story prerequisites; May 21 evening depends on whether the bathhouse has been cleared.
 - Existing May 23–31, June and July work was not restarted. PR #87 remains a separate open draft on `research/june-july-playthrough-readiness`; do not update its branch accidentally. No merge/deploy/app integration/save change.
@@ -1718,7 +1718,7 @@ Next: research April 11–30 and May 1–22; then complete December/January cate
 
 ## Full-game calendar handoff — 2026-12-02
 
-- Research branch: `research/full-game-database-foundation`. The branch was verified through `cc15a6c63f42d1c80427815240a14cf72f5ebb86` before this handoff-document update; re-fetch the branch for the final head.
+- Research branch: `research/full-game-database-foundation`. Source, audit and test updates were verified through `5a78504e6ed0744dbf0e3323085c1c230fab57d7` before this final handoff-document update; re-fetch the branch for the exact final head.
 - Full route-inclusive grid: **306 dates × 13 categories = 3,978 cells**. The existing 192-date / 2,496-cell May 23–November 30 block is preserved. April 11–May 22 adds 42 dates / 546 cells. The remaining 72 December–March dates have 936 explicit `not_researched` cells.
 - Current full-grid statuses: 3,108 not researched; 69 indexed/unverified; 532 verified no-entry; 62 conditional; 89 conflicts; 9 save-dependent; 109 cross-checked. Early 546-cell batch: 462 not researched, 47 indexed/unverified, 25 cross-checked, 6 conditional, 6 conflicts, zero verified-no-entry. Existing 2,496-cell baseline status counts are preserved: 1,710 / 22 / 532 / 56 / 83 / 9 / 84 in the same status order.
 - `data/early-calendar-research.js` is research-only and not loaded by the app. `data/calendar-coverage-audit.js` now includes full 306-date enumeration and a separate applicability state. It reuses `data/late-calendar.js` slot flags for later dates.
