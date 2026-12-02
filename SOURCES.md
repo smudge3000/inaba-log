@@ -308,7 +308,7 @@ The July 11–17 study entries are guide-supported candidates, not guaranteed da
 
 ## July 2011 optional evening hangouts (v0.8.11 published)
 
-This batch audits the eight existing evening-hangout route examples already indexed for July 3, 4, 5, 13, 15, 17, 24 and 25. The TenSquare3 Social Activities Breakdown and the Golden calendar's date-specific evening-availability matrix agree on the date/Arcana pairs; the Steam Community per-Social-Link schedule supplies an additional cross-check. These are source-cross-checked route candidates, not guaranteed availability or a complete list of every possible classmate.
+The original v0.8.11 batch audited eight route examples on July 3, 4, 5, 13, 15, 17, 24 and 25. A December 2, 2026 follow-up completes the separate `eveningHangouts` category across all 31 July dates by reviewing TenSquare3's per-Social-Link Optional Events tables alongside its Social Activities Breakdown and the Golden calendar's date-specific evening-availability matrix. The resulting list is source-scoped, not a claim of direct North American Switch observation or guaranteed availability.
 
 | Date | TenSquare3 route example | Golden calendar availability matrix | Steam guide (supplementary) |
 |---|---|---|---|
@@ -327,12 +327,36 @@ This batch audits the eight existing evening-hangout route examples already inde
 - Social Link rank, club choice and prior-hangout state can affect which person/event is available. The route list is one selected playthrough path; the Steam schedule lists additional candidate dates. This batch does not combine all those schedules into a fabricated exhaustive list.
 - The Megami Tensei Wiki Golden calendar's July availability matrix marks the corresponding Arcana as Night on all eight route dates (July 17 shows Day and Night). Its legend maps evening availability to the Shopping District for Evening Hangouts. The page is based on a Japanese complete guidebook and explicitly warns that date discrepancies may exist; use it as supplementary date-specific corroboration, not direct Switch confirmation. Exact north/south map sub-areas are not confirmed in this batch.
 - The Daisuke/Kou and Ayane/Yumi identities are alternatives determined by club choice. The data displays both alternatives instead of assuming the user's route.
-- The eight July dates are classified source_cross_checked because the XBSX route list and the guidebook-derived availability matrix support the date/Arcana pairs; the removed Steam guide adds a tertiary check. Availability remains conditional and is not confirmed for an individual save. The remaining 23 July dates stay not_researched; no absence is inferred.
+- The original eight route examples remain source_cross_checked. The December 2 per-link audit adds 11 more candidate dates: July 2 (Naoki), 6 (Chie), 7 (Kanji), 11 (Kanji and Strength), 12 (Yosuke and Ai), 14 (Kanji), 16 (Naoki), 18 (Kanji), 29 (Sun), 30 (Naoki) and 31 (Yukiko and Chie). Nine of these date groups match the Golden calendar matrix; July 12's Ai/Moon candidate and July 29's Sun candidate remain source conflicts. July 28 is a separate conflict: the Golden matrix marks Star and Moon as Night, but TenSquare3 does not list an optional hangout for either. Eleven dates have source-scoped no-entry findings: July 1, 8–10, 19–23 and 26–27. All 31 rows are now classified; none of these findings proves that no ordinary NPC or Social Link activity can occur.
 - Platform limitation: the GameFAQs Social Activities Breakdown URL is under the Xbox Series X listing and the guide identifies itself as XBSX; the Steam source is a PC/community guide; the calendar location reference is Japanese guidebook-derived. No direct North American Nintendo Switch observation is available for these events. Switch-port reviews support broad content parity only, not fact-specific calendar equivalence.
+
+### December 2, 2026 — expanded 31-date per-link audit
+
+The TenSquare3 XBSX Optional Events page provides per-link July event dates that were not present in the original one-route Social Activities Breakdown. The Daily Plan now lists the additional named candidates separately, preserving club alternatives and treating them as optional, non-rank-up scenes rather than guaranteed appearances.
+
+| Date | Per-link candidate(s) | Classification |
+|---|---|---|
+| July 2 | Naoki (Hanged Man) | Source-cross-checked |
+| July 6 | Chie (Chariot) | Source-cross-checked |
+| July 7 | Kanji (Emperor) | Source-cross-checked; calendar says Varies and Night |
+| July 11 | Kanji (Emperor); Daisuke/Kou (Strength) | Source-cross-checked; club route determines Strength identity |
+| July 12 | Yosuke (Magician); Ai (Moon) | Source conflict: calendar supports Magician at night but does not mark Moon as Night |
+| July 14 | Kanji (Emperor) | Source-cross-checked |
+| July 16 | Naoki (Hanged Man) | Source-cross-checked |
+| July 18 | Kanji (Emperor) | Source-cross-checked |
+| July 29 | Ayane/Yumi (Sun) | Source conflict: calendar does not mark Sun as Night |
+| July 30 | Naoki (Hanged Man) | Source-cross-checked |
+| July 31 | Yukiko (Priestess); Chie (Chariot) | Source-cross-checked |
+| July 28 | No per-link optional-event entry | Source conflict: Golden matrix marks Star and Moon as Night |
+
+The remaining 11 source-scoped no-entry dates are July 1, 8, 9, 10, 19, 20, 21, 22, 23, 26 and 27. The no-entry finding applies only to the reviewed optional-evening-event indexes; it is not proof that no regular NPC or Social Link activity is available. Story/exam restrictions explain several dates. Other Night markers are not automatically converted into named special hangout events.
+
+**Final July category totals:** 17 source-cross-checked dates, 3 source-conflict dates, 11 verified source-scoped no-entry dates, 0 not-researched dates. The 31-date audit preserves all seven research states and does not modify the separate day-off invitation, phone invitation, invitation-trigger, optional-outing or job-shift categories.
 
 ### July evening-hangout source register
 
 - [GameFAQs — TenSquare3, Social Activities Breakdown](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-activities-breakdown) (accessed 2026-11-30; XBSX guide heading): primary route-list source for the eight date/person pairs above. The guide author's list is one route example, not a universal schedule or exhaustive availability list.
+- [GameFAQs — TenSquare3, Social Links - Optional Events: Base Values and Responses](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses) (accessed 2026-12-02; XBSX guide heading): per-Social-Link July optional-evening-event dates used to expand the audit beyond the original eight route examples. Keep the XBSX platform caveat and the source-specific rank/route conditions.
 - [Steam Community — HayateButler, Complete Social Link Schedule](https://steamcommunity.com/sharedfiles/filedetails/?id=2156615735) (accessed 2026-11-30; Steam/PC community guide): additional per-Social-Link evening-hangout date schedules and general rules (classmates-only, no rank-up, unavailable after spending time with the classmate during the day). Steam currently marks the page removed from the community and says its content is visible only to the owner. It is supplementary and may not be independently accessible to readers; do not rely on it as the sole evidence.
 - [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) (accessed 2026-11-30; Japanese complete-guidebook-derived calendar): its July availability matrix marks the relevant Arcana as Night on the eight route dates, and its legend maps evening availability to the Shopping District for Evening Hangouts. The page explicitly warns that date data may contain discrepancies; use it as supplementary evidence, not direct North American Switch confirmation.
 
