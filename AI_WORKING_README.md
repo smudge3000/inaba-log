@@ -1656,3 +1656,17 @@ The user cannot independently inspect future dates on the live site until their 
 - SAMURAI's July 18 weekday label conflicts with the calendar (Monday/Ocean Day); retain the discrepancy. Preserve “Charge” versus “Power Charge”.
 - Do not promote any of the fifteen July 17–31 walkthrough-reference rows: independent event anchors do not prove the complete Neoseeker daytime/nighttime NPC candidate lists. LUDO coverage still ends July 16. The July 403-row classification counts are unchanged. See SOURCES.md for the date-by-date audit.
 - Next: return to the unfinished practical June Daily Plan readiness review, then continue July only where independent evidence improves the candidate-list confidence. Do not restart completed July categories or the evening-hangout audit.
+
+
+## Playthrough position and next research sequence — 2026-12-02
+
+The user's current in-game date is **May 28, 2011**. Treat this as conversational planning context, not saved game data: do not write it into app defaults, localStorage, sample saves or repository progress fields. The user is close to June and wants the research/data saved before the comprehensive smoke-testing pass.
+
+Next work order:
+1. Finish the May 28–31 practical Daily Plan check first, including the May 28 invitation trigger versus May 29 accepted outing, the conditional Strength-club outing/book reward, and the May 30–31 candidate/availability disagreements. Keep phone triggers separate from accepted activities.
+2. Continue the practical June Daily Plan readiness review and source reconciliation across all 30 dates. Preserve the June 8 afternoon/evening split and June 25 conditional rescue/job-shift logic.
+3. Clarify June 26 Kingpin Duster in the explicit order: obtain the Kung Fu Costume first, then make three additional good-mood Fox visits. Keep earliest-date and route disagreements visible.
+4. Finish the remaining July 17–31 source research without promoting indexed Neoseeker candidate lists to cross-checked status unless independent date-specific evidence actually supports the complete candidate lists.
+5. Save and synchronize all completed research/data and update README.md, ROADMAP.md, SOURCES.md and this handoff. Only after the information work is saved should the comprehensive smoke pass be run on the exact final PR head. Report actual run results separately from research completion; do not claim checks passed without a run on that exact SHA.
+
+Do not merge PR #87 or deploy. Do not restart completed July categories. GitHub Pages remains the only hosting target.
