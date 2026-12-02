@@ -7,10 +7,12 @@
 - Live site: https://smudge3000.github.io/p0gger0n1/
 - Current main commit: `ebc87dda6ae4919b85cd58a173688a86b8bfbb51` (PR #81).
 - Main app version: v0.8.20; live service-worker cache: `inaba-web-v0820-july-npc-names-1`.
-- PR #81 exact-head smoke #1332 passed **756/756**; post-merge main smoke #1333 passed **756/756**; GitHub Pages deployment #128 succeeded for the same main commit.
-- PR #82, “Complete July 1–31 part-time job shift audit,” is open on branch `audit/july-job-shifts`, latest branch tip at this checkpoint is `4d467dca2000ca067d92bc91d5e40bd6b95fb438`. It is **not merged or live**.
-- PR #82's earlier smoke #1339 [run 46722613426](https://github.com/smudge3000/p0gger0n1/actions/runs/46722613426) failed **764/765** because one test still expected Quest Compendium not to list Pub Dishwasher. The source note has since been corrected: Quest Compendium now lists the job but does not state a stat gate. A second stale-test issue was found in documentation assertions that still expected the older v0.8.19/v0.8.21 publication wording. Those assertions are being updated to test the accurate v0.8.20-live / PR #82-pending state. Do not merge until the complete smoke suite passes on the final exact PR head.
-- PR #81 published named July daytime/nighttime NPC candidates across all 31 dates. PR #79 published July books and shop stock. PR #82 is the current job-shift candidate batch.
+- PR #81 exact-head smoke #1332 and post-merge main smoke #1333 passed **756/756**; GitHub Pages deployment #128 succeeded.
+- PR #82, “Complete July 1–31 part-time job shift audit,” is open on branch `audit/july-job-shifts`; current branch tip at this handoff is `62b542732504bf6510f9e55a0ef308f7d8e90089`. It is **not merged or live**.
+- PR #82 smoke #1343 [run 46773753768](https://github.com/smudge3000/p0gger0n1/actions/runs/46773753768) failed **762/765** on three stale documentation assertions. Smoke #1344 [run 46773935249](https://github.com/smudge3000/p0gger0n1/actions/runs/46773935249) then failed **763/765** because two of those assertions still expected outdated wording. The candidate-branch documentation and assertions have since been adjusted; check the latest exact-head run before merging.
+- The earlier Pub Dishwasher source assertion was also corrected: Quest Compendium now lists the job but does not state a stat gate. Do not merge until the complete smoke suite passes on the final exact PR head.
+- PR #79 published July books and shop stock. PR #81 published named July daytime/nighttime NPC candidates across all 31 dates. PR #82 is the candidate job-shift batch.
+- Live main July counts remain 233 not researched and 7 source conflicts. PR #82 candidate counts are 202 not researched and 38 source conflicts after classifying 31 job-shift rows as source_conflict. Do not describe candidate counts as live until merged.
 - No manual browser visual QA has been performed or claimed.
 
 ## User progress and spoiler boundary
