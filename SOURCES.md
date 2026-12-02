@@ -2,6 +2,10 @@
 
 Inaba Log is an unofficial fan-made Persona 4 Golden companion. Data entries are factual game mechanics, short answer labels, and independently summarized activity descriptions; no guide prose or artwork is imported. External sites may reveal future story events.
 
+## June 25 conditional job-shift display correction — 2026-12-02
+
+The June 25 evening is classified **Conditional** because clearing Marukyu Striptease that day occupies the evening, while deferring the rescue may leave the slot available. The Daily Plan's job-shift candidate renderer previously treated every status other than Available as an unconditional block, so the Tutor row could say both that the Conditional evening was not workable and that tutoring remained a candidate if the rescue was deferred. The renderer now distinguishes Unavailable/Home only (external shift blocked), Conditional (check the date-specific save/story condition), and Unverified (check in-game). June 25's Tutor note explicitly states the clear-versus-defer sequence and retains Understanding Rank 5 / Saintly, job acceptance and rainy-night caveats. This is a presentation correction only: no source classification, job status, personal progress, save field or research count changes.
+
 ## July phone invitations and invitation-trigger audit — 2026-12-02
 
 **Scope:** all 31 dates, July 1–31. This is a source-scoped audit of invitation triggers, not a claim that every possible phone call or Social Link event has been observed on North American Switch. Reviewed the complete July daily walkthroughs and the per-Social-Link optional-event tables rather than treating empty app arrays as proof of absence. LUDO covers July 1–16 only; Neoseeker's July page is indexed/searchable but direct retrieval returned 403; Zoel is a Vita guide; TenSquare3's optional-event tables are XBSX-labelled; SAMURAI is an additional July day-by-day reference; the Golden calendar is based on a Japanese guidebook and explicitly warns about research/date discrepancies.

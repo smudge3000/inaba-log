@@ -564,10 +564,16 @@ function calendarCoverageJobShiftRecord(date, record, month) {
   const rainyAfternoon = /(rain|thunder)/i.test(String(weather[1] || ""));
   const daySlot = record?.freeTime?.day || "Unverified";
   const nightSlot = record?.freeTime?.night || "Unverified";
-  const dayBlockedNote = daySlot === "Available" ? "" : " The afternoon slot is " + daySlot + ", so this is not a workable shift today.";
+  const shiftSlotNote = (period, status) => {
+    if (status === "Available") return "";
+    if (status === "Conditional") return " The " + period + " slot is Conditional; confirm the date-specific story/save condition before treating this shift as available.";
+    if (status === "Unverified") return " The " + period + " slot is unverified; check the in-game schedule before treating this shift as available.";
+    return " The " + period + " slot is " + status + ", so this external shift is not workable today.";
+  };
+  const dayBlockedNote = shiftSlotNote("afternoon", daySlot);
   const homeWorkBlockedNote = daySlot === "Unavailable" && nightSlot === "Unavailable" ? " Both day and night are story-blocked; no at-home work-table shift is workable today." : "";
   const daycareMorningRainNote = ["2011-05-23","2011-05-27","2011-05-28"].includes(date) && /(rain|thunder)/i.test(String(weather[0] || "")) ? " Morning Rain is followed by a Cloudy/Clear afternoon; the reviewed job source says no-rain but does not clarify whether earlier rain blocks the later shift, so keep this conditional and check the in-game prompt." : "";
-  const nightBlockedNote = nightSlot === "Available" ? "" : " The evening slot is " + nightSlot + ", so this is not a workable shift today.";
+  const nightBlockedNote = shiftSlotNote("evening", nightSlot);
   const newNightJobsPosted = month === "06" || month === "07" || date >= "2011-05-25";
   const candidates = [
     ["Envelope Constructor","Work table at Dojima Residence","Potential daily at-home shift; no stat gate; raises Diligence and pays by Diligence rank." + homeWorkBlockedNote]
@@ -586,7 +592,7 @@ function calendarCoverageJobShiftRecord(date, record, month) {
       candidates.push(["Tutor","Bus stop → Tutor's workplace (night)","Potential Tuesday/Thursday/Saturday night shift from May 25." + nightBlockedNote + " Requires Understanding Rank 5 / Saintly. Raises Expression and Knowledge. Some guides say tutoring is unavailable on rainy nights, while Megami Tensei Wiki's Golden availability table marks eligible rainy-night slots available; retain the weekday candidate and keep this rainy-night availability disagreement explicit. Neoseeker's Tower guide says the Social Link starts after the first tutoring session; applying alone does not activate it."]);
     }
   }
-  if (date === "2011-06-25") { const tutor = candidates.find(x => x[0] === "Tutor"); if (tutor) tutor[2] += " If you rescue Rise today, the evening story sequence occupies the slot; tutoring is only a candidate if you defer the rescue, and rainy-night availability remains disputed."; }
+  if (date === "2011-06-25") { const tutor = candidates.find(x => x[0] === "Tutor"); if (tutor) tutor[2] += " If you clear Marukyu Striptease today, the evening story sequence occupies the slot; tutoring remains a candidate only if you defer the rescue. Understanding Rank 5 / Saintly and job-acceptance requirements still apply, and rainy-night availability remains disputed."; }
   const detail = "Potential shift candidates for " + weekday + ": " + candidates.map(x => x[0] + " — " + x[2]).join(" ") + " These are schedule candidates only. Applying for a job, accepting it, meeting its stat gate, receiving permission to leave home at night, completing an actual shift and activating a job-linked Social Link are separate states. Fixed story events or unavailable time slots can block a listed shift; no job acceptance or completed shift is assumed. Pub Dishwasher gate, unlock-date and pay claims remain disputed across Golden guides; this remains a localized source_conflict and does not mean every other job schedule is disputed.";
   return {
     value:candidates,
