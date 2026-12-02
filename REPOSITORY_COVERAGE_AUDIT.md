@@ -326,7 +326,7 @@ Updated the aggregate smoke expectations to the current 3,978-cell status totals
 | November | 15 | 0 | 15 | 0 | 30 |
 | **Combined** | **29** | **0** | **32** | **0** | **61** |
 
-Together with the August–September batch, the full August–November fusion-forecast category is 122/122 classified: 63 cross-checked, two retained August conflicts and 57 source-scoped no-entry. Fusion forecast has 46 not-researched cells remaining. Full-grid not-researched is now 2,030/3,978. Shared weekday typos on Oct 16/23 and Nov 13/20 are documented without misclassifying matching date/effect data as conflicts.
+Together with the August–September batch, the full August–November fusion-forecast category is 122/122 classified: 63 cross-checked, two retained August conflicts and 57 source-scoped no-entry. Fusion forecast has 46 not-researched cells remaining. At that earlier checkpoint, full-grid not-researched was 2,030/3,978; subsequent audits changed the matrix. Shared weekday typos on Oct 16/23 and Nov 13/20 are documented without misclassifying matching date/effect data as conflicts.
 
 
 ## Current category gaps after August–November research — 2026-12-02
@@ -381,4 +381,4 @@ The latest in-memory evaluation of `calendarCoverageAuditSummary()` returns **1,
 
 A likely status-mapping issue needs a dedicated audit: the generic `walkthroughReferences` fallback currently treats any datebook `record.sources` list as an indexed walkthrough reference, producing zero runtime not-researched cells for that category despite the separately reported 70-cell reconciliation gap. Classroom/cooking totals also differ from the previous snapshot. Reconcile category-level status derivation and the aggregate assertions before using full-grid totals as authoritative or beginning broad integration.
 
-The smoke file now contains 793 assertions. JavaScript syntax and map-level validation passed, but the full smoke suite was not run. The existing aggregate assertions have not been weakened or silently rewritten to fit the divergent runtime summary.
+The smoke file now contains 794 assertions. JavaScript syntax and map-level validation passed, but the full smoke suite was not run. The existing aggregate assertions have not been weakened or silently rewritten to fit the divergent runtime summary.
