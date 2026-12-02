@@ -12,7 +12,7 @@
 ## Open pull requests
 
 - **PR #86** is open and unmerged. Branch `docs/playthrough-first-june-july-readiness`; exact head `7ee6cb207b519d1abdf852dc5a84b792eb1c82e2`; documentation/test-only; smoke #1375 passed. Do not merge without explicit authorization.
-- **PR #87** is open as a draft on `research/june-july-playthrough-readiness`. The current exact head and latest smoke result are tracked on the pull request. It has not been merged or deployed. Review the complete diff and current branch head before making further changes.
+- **PR #87** is open as a draft on `research/june-july-playthrough-readiness`; exact head `894be8e7cb7315a8187923d34e13b17a7c200dff` (95 commits ahead of main, zero behind). Exact-head smoke #1436 [run 46820967349](https://github.com/smudge3000/p0gger0n1/actions/runs/46820967349) passed **795/795**. It has not been merged or deployed. Recheck the branch head and latest workflow before making further changes.
 - PR #87 is based on current main, not PR #86. Keep the two PRs separate. The docs in PR #87 must describe its actual candidate state and must not imply that PR #86 is merged.
 
 ## Product purpose and user progress
@@ -40,7 +40,7 @@ Daily guidance must distinguish actionable today, conditional/save-dependent, pr
 - Missables/preparation: July 9 rescue deadline; July 15 room-entry trigger; July 17 conditional Poly-land reward; July 18 Knowledge Rank 4 preparation target; July 25 exam rewards and Top 10 reward disagreement. July 12 optional boss and Quest 27 are optional encounter/quest content, not one-day missables.
 - Preserve July 2 Sun trigger / July 3 activity; July 3 Jester Phone1 marker and three separate TenSquare3 call rows; July 15 trigger / July 17 outing; no universal Strength-rank gate; July 26–28 scooter-route disagreements.
 - July 29–31 evening slots are conditional on the actual Void Quest clear date, not universally blocked: the Golden calendar marks only the clear day unavailable; Neoseeker's route clears on July 29 and records the team story evening, while TenSquare3's XBSX route records a Nanako evening on July 29. Preserve the route-dependent distinction.
-- July 29–31 conditional-evening research is complete; do not restart it. Continue only the remaining July date-specific walkthrough references after the June daily-plan audit. Do not restart completed books, shop stock, named NPC candidates, job shifts, optional outings, day-off invitations, phone invitations or invitation-trigger research.
+- July 29–31 conditional-evening research is complete; do not restart it. Next, complete the practical June daily-plan readiness review, then continue only the remaining July date-specific walkthrough-reference rows and unresolved conditional-evening entries. Do not restart completed books, shop stock, named NPC candidates, job shifts, optional outings, day-off invitations, phone invitations or invitation-trigger research.
 
 ## Mandatory repository inspection and workflow
 
@@ -100,11 +100,11 @@ Published work:
 
 All counts below are research classifications, not gameplay completion.
 
-- **June 1–30:** 390/390 rows classified; **0 not researched**, **30 indexed/unverified**, **265 verified no entry**, **49 source conflicts**, **34 source cross-checked**, **9 conditional**, **3 save-dependent**.
-- **May 23–31 + June 1–30:** 507/507 rows classified; **0 not researched**, **32 indexed/unverified**, **337 verified no entry**, **75 source conflicts**, **42 source cross-checked**, **13 conditional**, **8 save-dependent**.
-- **Wider 192-date / 2,496-row matrix:** Live main after PR #83 has **1,564 not researched**, **233 indexed/unverified**, **409 verified no entry**, **155 source conflicts**, **87 source cross-checked**, **37 conditional**, **11 save-dependent**. PR #84 candidate has **1,535 not researched**, **233 indexed/unverified**, **438 verified no entry**, **155 source conflicts**, **87 source cross-checked**, **37 conditional**, **11 save-dependent**.
-- Remaining June unresolved states are intentional: all **30 job-shift rows remain source conflicts** because the Pub Dishwasher date/gate claims disagree; **27 walkthrough references remain indexed/unverified** and three are source conflicts. The Vita GameFAQs Activities guide lists Dishwashing from April 23 with no stat requirement, while Golden-specific sources place Pub Dishwasher from May 25 and disagree on the gate. Keep these claims separate; do not silently relabel them as verified.
-- **July 1–31:** Main July matrix has 403 rows: **233 not researched**, **56 indexed/unverified**, **47 verified no entry**, **7 source conflicts**, **44 source cross-checked**, **15 conditional** and **1 save-dependent**. Books: 28 no-entry / 2 conditional / 1 cross-checked. Shop stock: 18 indexed / 7 conditional / 6 cross-checked.
+- **June 1–30 PR #87 candidate:** 390/390 rows classified; **0 not researched**, **29 indexed/unverified**, **265 verified no entry**, **19 source conflicts**, **35 source cross-checked**, **39 conditional**, **3 save-dependent**. The 30 walkthrough-reference rows comprise 27 indexed/unverified and three source-conflict dates.
+- **May 23–31 + June 1–30 PR #87 candidate:** 507/507 rows classified; **0 not researched**, **31 indexed/unverified**, **337 verified no entry**, **45 source conflicts**, **43 source cross-checked**, **43 conditional**, **8 save-dependent**.
+- **Wider 192-date / 2,496-row PR #87 candidate matrix:** **1,456 not researched**, **227 indexed/unverified**, **521 verified no entry**, **126 source conflicts**, **89 source cross-checked**, **66 conditional**, **11 save-dependent**.
+- June job shifts: all **30 date rows are conditional candidates**; the Pub Dishwasher date/gate/pay disagreement is localized to that job and does not make the other job schedules disputed. The 30 walkthrough-reference rows remain **27 indexed/unverified and three source conflicts**. The Vita GameFAQs Activities guide lists Dishwashing from April 23 with no stat requirement, while Golden-specific sources place Pub Dishwasher from May 25 and disagree on the gate. Keep these claims separate.
+- **July 1–31 PR #87 candidate:** 403 rows: **64 not researched**, **51 indexed/unverified**, **184 verified no entry**, **43 source conflicts**, **46 source cross-checked**, **14 conditional** and **1 save-dependent**. Books and shop-stock audits remain complete; do not restart them.
 
 ## Immediate next priorities
 
