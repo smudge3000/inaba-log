@@ -994,3 +994,16 @@ Preserved: club-route alternatives, date-specific source conflicts, shared-eveni
 ## 2026-12-02 — Playthrough-aware research order and June 26 prerequisite clarification
 
 The user's current in-game date is May 28, 2011. This is planning context only and must not be persisted into app defaults or player-save data. Complete May 28–31 practical guidance before treating the playthrough as June-ready, then finish the remaining June readiness and July 17–31 evidence work. The June 26 Kingpin Duster reminder now states the sequence explicitly: obtain the Kung Fu Costume first, then make three additional good-mood Fox visits. Source disagreements about earliest date and route/timing remain unresolved. Comprehensive smoke testing is intentionally deferred until the remaining information has been saved and synchronized; do not report a test pass before running against the exact final PR head.
+
+
+## Next full-game research checkpoint — 2026-12-02
+
+- [x] Establish a route-inclusive date-label grid and separate activity applicability from evidence status.
+- [x] Correct January 4 and January 6 as story-occupied dates; retain January 5 and January 7–8 as fixed skips.
+- [x] Preserve the December early-clear destination disagreement (December 23 vs 24).
+- [ ] Research April 11–30 and May 1–22 date-specific activity batches without restarting May–July.
+- [ ] Complete December and January date-specific activity/category evidence using the applicability rules.
+- [ ] Complete February 1–15 and March 19–20 ending/epilogue references.
+- [ ] Expand the existing 13-category grid from 2,496 to 3,978 potential cells in coherent batches, preserving unknowns and conflicts.
+
+The 306-date grid is not 306 ordinary free-time days. Do not integrate it into the app until category-specific applicability and source conflicts are resolved.
