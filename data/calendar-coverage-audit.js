@@ -74,7 +74,24 @@ const calendarCoverageSourceLabels = {
   gamefaqsDecemberXbsx: "GameFAQs TenSquare3 Persona 4 Golden December walkthrough (XBSX-labelled shared Golden reference)",
   gamefaqsJanuaryXbsx: "GameFAQs TenSquare3 Persona 4 Golden January walkthrough (XBSX-labelled shared Golden reference)",
   gamefaqsSwitchListedVitaGuide: "GameFAQs RagingTasmanian Golden walkthrough listed under Switch; guide body identifies Vita",
-  neoseekerDecember: "Neoseeker Persona 4 Golden December walkthrough (indexed excerpts; direct retrieval blocked)"
+  neoseekerDecember: "Neoseeker Persona 4 Golden December walkthrough (indexed excerpts; direct retrieval blocked)",
+  gamefaqsFebruaryXbsx: "GameFAQs TenSquare3 Persona 4 Golden February walkthrough (XBSX-labelled shared Golden reference)",
+  gamefaqsMarchXbsx: "GameFAQs TenSquare3 Persona 4 Golden March walkthrough (XBSX-labelled shared Golden reference)",
+  neoseekerJanuary: "Neoseeker Persona 4 Golden January walkthrough (indexed excerpts; direct retrieval blocked)",
+  tenSquareDecemberXbsx: "GameFAQs TenSquare3 December walkthrough (XBSX-labelled shared Golden reference)",
+  tenSquareJanuaryXbsx: "GameFAQs TenSquare3 January walkthrough (XBSX-labelled shared Golden reference)",
+  tenSquareFebruaryXbsx: "GameFAQs TenSquare3 February walkthrough (XBSX-labelled shared Golden reference)",
+  tenSquareMarchXbsx: "GameFAQs TenSquare3 March walkthrough (XBSX-labelled shared Golden reference)",
+  tenSquareFusionForecast: "GameFAQs TenSquare3 Daily Fusion Forecast (XBSX-labelled shared Golden reference)",
+  tenSquareBooks: "GameFAQs TenSquare3 Books catalogue (XBSX-labelled shared Golden reference)",
+  tenSquareTanaka: "GameFAQs TenSquare3 Tanaka's Amazing Commodities dated stock list (XBSX-labelled shared Golden reference)",
+  tenSquareOptionalEvents: "GameFAQs TenSquare3 Social Links Optional Events index (XBSX-labelled shared Golden reference)",
+  tenSquareSocialActivities: "GameFAQs TenSquare3 Social Activities Breakdown (XBSX-labelled shared Golden reference)",
+  ibunrokuCalendar: "ibunroku Persona 4 Golden 732-day calendar (community reference; cross-platform parity not independently captured)",
+  questCompendiumDecember: "Quest Compendium December: Magatsu Mandala chapter (partially source-checked)",
+  questCompendiumJanuary: "Quest Compendium January: Ski Trip chapter",
+  questCompendiumFebruary: "Quest Compendium February: Hollow Forest chapter (partially source-checked)",
+  questCompendiumMarch: "Quest Compendium March: True Ending chapter"
 };
 function calendarCoverageSourceDisplay(sourceId) {
   return calendarCoverageSourceLabels[sourceId] || sourceId;
@@ -764,7 +781,9 @@ function calendarCoverageForDate(date) {
     if (key === "fusionForecast" && month === "06" && juneFusionForecastVerifiedNoEntryDates.includes(date)) status = "verified_no_entry";
     if (key === "classroomCooking" && date === "2011-06-13") { detail = "Classroom answer: Anaerobics (choice 1). Neoseeker June, RPG Site, Push Square, PC Gamer, Steam, GameFAQs and GameRiv agree. The SAMURAI June walkthrough lists the July 13 brain-freeze answer on June 13; its own July guide and the other school-answer references place Sphenopalatine ganglioneuralgia on July 13. Use Anaerobics on June 13. No direct North American Switch observation is claimed."; sourceLabels = ["neoseekerJune","rpgSiteAnswers","pushSquareAnswers","pcGamerAnswers","gamefaqsVitaAnswers","samuraiJune"].map(calendarCoverageSourceDisplay); }
     const earlyCell = typeof earlyCalendarResearchCell === "function" ? earlyCalendarResearchCell(date,key) : null;
-    rows.push({key,label,status:earlyCell?.status || status,applicability:earlyCell?.applicability || record?.categoryApplicability?.[key] || calendarCoverageDateApplicability(date,key),detail:earlyCell?.detail || detail || (status === "not_researched" ? "Not researched or not indexed for this date. No absence is implied." : "An entry exists in the current index; independent category-level verification is still required."),sources:earlyCell?.sources || sourceLabels,value:earlyCell?.value ?? value});
+    const lateCell = typeof lateCalendarResearchCell === "function" ? lateCalendarResearchCell(date,key) : null;
+    const evidenceCell = earlyCell || lateCell;
+    rows.push({key,label,status:evidenceCell?.status || status,applicability:evidenceCell?.applicability || record?.categoryApplicability?.[key] || calendarCoverageDateApplicability(date,key),detail:evidenceCell?.detail || detail || (status === "not_researched" ? "Not researched or not indexed for this date. No absence is implied." : "An entry exists in the current index; independent category-level verification is still required."),sources:earlyCell?.sources || (lateCell?.sources || sourceLabels).map(calendarCoverageSourceDisplay),value:evidenceCell?.value ?? value});
   };
   for (const [key,label,field] of calendarCoverageCategoryDefinitions) {
     let value = record ? record[field] : null;
