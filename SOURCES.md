@@ -1696,3 +1696,36 @@ This evidence improves confidence in several dated event anchors and identifies 
 
 The June 26 date note now states the practical sequence explicitly: **obtain the Kung Fu Costume first, then make three additional good-mood Fox visits** for the Kingpin Duster. This is a wording clarification to prevent the earlier shorthand (“requires the Kung Fu Costume and three good-mood Fox visits”) from being read as an unordered or simultaneous requirement. The Kingpin Duster remains a Fox reward, not Croco Fur stock. Earliest-date and route/timing claims remain source-dependent (the consulted references list different earliest dates); the clarification does not claim a universal reward date or direct North American Switch observation. The June 26 smoke assertion protects the ordered wording, but the suite has not been run on the current PR head.
 
+## Initial full-game source reconnaissance — 2026-12-02
+
+**Classification:** source discovery and scope assessment only. These references are candidate evidence for the new research batches; this section does not promote their individual claims to verified game data. Recheck each relevant page and record the exact fields it supports before using it in canonical records.
+
+### Calendar and daily-life coverage
+
+- Megami Tensei Wiki, [Calendar in Persona 4 Golden](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden). The page covers April 2011–March 2012 and cites the Japanese Dengeki Persona 4 Golden Complete Guide, Chapter 2, pages 93–126. The page explicitly says it needs research and warns that guidebook dates can be discrepant and that availability changes with job acceptance and dungeon-clear state. Use it as a full-year date/weather/event spine and cross-check, not as an unconditional availability authority.
+- SAMURAI GAMERS, [Persona 4 Golden April walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-april-walkthrough/). Its stated scope includes daily activities, Social Link events, classroom answers, dialogue/stat events, dungeon strategies/deadlines, items, Personas, enemies/bosses, side quests, and completion guidance for April. Use as an early-calendar candidate source; platform/version compatibility still needs to be established.
+- Quest Compendium, [Persona 4 Golden guide](https://questcompendium.com/guides/persona-4-golden/). Its navigation exposes monthly calendar sections from April through March, plus reference sections for dungeons, Social Links, jobs, fishing/bug catching, gardening, scooter rides, quests, skill cards, stats, and endings. Treat this as a potentially useful full-year index; inspect individual pages and corroborate before assigning record-level confidence.
+
+### Quests
+
+- Quest Compendium, [Quest List](https://questcompendium.com/guides/persona-4-golden/quest-list/). It describes optional NPC quests, Fox/Hermit dependencies, item/material requirements, and some deadline/reminder claims. The page itself notes unresolved item-location details, so do not assume every field is complete or verified.
+- GameFAQs, Hurricanehaon, [Persona 4 Golden 100% Guide — Activities](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/activities). This is explicitly a Vita guide; it states that it covers all 69 quests and provides a quest table with first day, location, NPC, requirements, objective, reward, and notes. It is useful supplementary coverage, not direct Switch verification.
+
+### Persona catalogue and fusion
+
+- ArcanaFuse, [Persona 4 Golden Persona List](https://arcanafuse.com/p4-golden/personas/). The page advertises 205 Personas with base stats and seven affinities; it notes that some rows have withheld stats. Use for roster/count and profile cross-checking, preserving withheld fields.
+- VelvetCalc, [Persona 4 Golden Fusion Calculator](https://velvetcalc.com/p4g/). The page advertises all 205 Personas, two-Persona and three-Persona fusion, and 17 special fusions. Its data is attributed to a public-domain fusion-tool project. This is a strong candidate cross-check for the existing 1–40-only fusion scope and the currently indexed two special recipes; inspect source provenance and compare the full recipe universe before promotion.
+
+### Skill cards
+
+- Megami Tensei Wiki, [Skill Cards in Persona 4 Golden](https://megatenwiki.com/wiki/Skill_Cards_in_Persona_4_Golden). The page explicitly says not every skill has a card and that skills without cards are omitted. Its table includes card name, Velvet Room price, Shuffle Time rank, and Chagall Persona/level. Do not infer card coverage from the natural-skill catalogue.
+- LUDO.guide, [Skill Cards](https://origin.ludo.guide/guide/persona-4-golden/side-activities-collectibles/skill-cards). It describes Shuffle Time, Chagall Café extraction, Marie registration/repurchase, and Tanaka alternatives, with a Chagall donor/level table. Use as an independent acquisition-method comparison; exact row coverage and conflicts still need a structured audit.
+
+### Dungeons, enemies, and combat
+
+- Persona 4 Golden Wiki (Mt. Wildwood), [Shadows](https://persona.mtwildwood.net/p4g/shadows/). It indexes Shadows by dungeon and level and exposes level, HP, and weakness in the summary table. Individual Shadow pages may provide additional fields; verify before treating the summary as a complete drop/skill/resistance database.
+- LUDO.guide, [Enemy & Shadow Data](https://origin.ludo.guide/guide/persona-4-golden/appendices/enemy-shadow-data). It advertises HP, weaknesses, resistances, and skills, but the opened page currently exposes only a small sample table. Treat as a candidate cross-check, not proof of complete enemy coverage.
+- Steam Community, [Shadow Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=2132014646). It organizes Shadow stats by dungeon and includes detailed fields in its tables, but the author says most data was taken from the wiki. Do not count it as independent corroboration of the same underlying wiki claims without tracing the original source.
+- Megami Tensei Wiki, [P4G Shadow Stats template](https://megatenwiki.com/wiki/Template:P4G_Shadow_Stats). This documents possible Shadow fields such as stats, location, experience, drops, drop rates, and resistance multipliers. It is a schema/field reference, not a source of individual enemy values.
+
+Existing SOURCES.md entries for the Golden calendar, VelvetCalc, ArcanaFuse, the Megami Tensei Wiki skill-card catalogue, and the GameFAQs Vita activities guide remain authoritative ledger entries; this reconnaissance adds current scope notes and new candidate links without changing their verification classifications.
