@@ -132,3 +132,9 @@ No broad application integration is authorized by this baseline. Existing applic
 9. Cross-reference all domains and produce final quantitative coverage and integration-readiness reports.
 
 No merge, deployment, save migration, schema migration, or large application rewrite is part of this phase.
+
+## 8. Branch movement reconciliation — 2026-12-02
+
+After the initial baseline inspection at PR #87 head 338ea6ff6eb08c3295f315944c7e047d402c988e, the source branch advanced by six commits to 2ae3d8c364da6d37dbdf3c5443de6166e58dfb9b. The six-commit delta touched README.md, ROADMAP.md, SOURCES.md, AI_WORKING_README.md, one line in data/june-calendar.js, and one smoke assertion in tests/smoke.cjs. It did not modify data/calendar-coverage-audit.js or the month coverage matrix, so the 2,496-row classification totals above remain the inspected baseline. The later exact head has no returned pull_request workflow run or combined status in this check; do not treat it as verified. The 809/812 failure belongs to the earlier 338ea6f head and must not be reported as a failure on 2ae3d8c without a run.
+
+The authoritative successor branch is research/full-game-research-foundation-2026-12-02-v2, created from PR #87 head 2ae3d8c364da6d37dbdf3c5443de6166e58dfb9b. It contains seven documentation commits, is seven commits ahead of PR #87 and zero behind, and is 174 commits ahead of main with zero behind. The earlier branch research/full-game-research-foundation-2026-12-02 was created from the stale 338ea6f checkpoint; continue only on the v2 branch to retain the six newer PR #87 commits.
