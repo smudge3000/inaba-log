@@ -331,16 +331,16 @@ Together with the August–September batch, the full August–November fusion-fo
 
 ## Current category gaps after August–November research — 2026-12-02
 
-| Category | Remaining not researched |
+| Category / workstream | Latest state |
 |---|---:|
-| Walkthrough references | 70 |
-| Study activities | 66 |
-| Fusion forecasts | 46 |
-| Classroom/cooking | 144 |
-| Evening hangouts | 164 |
-| Optional outings | 164 |
+| Walkthrough candidate reconciliation | 70 date cells still require independent candidate matching; 122 Aug–Nov rows remain indexed_unverified |
+| Study activities | 0 not-researched cells; all 66 formerly open cells classified |
+| Fusion forecasts | 46 not-researched cells |
+| Classroom/cooking | Prior reported gap 144; current runtime summary reports 95, requiring aggregate reconciliation |
+| Evening hangouts | 143 not-researched cells after 21 Aug–Nov date entries indexed |
+| Optional outings | 155 not-researched cells after 9 Aug–Nov date entries indexed |
 
-The August–November fusion-forecast cells and September classroom/cooking cells remain complete. August–November walkthrough-reference cells are indexed but still need independent candidate-list reconciliation; the August–November study-activity audit is classified without implying ordinary studying is unavailable. Remaining full-grid unknowns: 1,786/3,978. Prioritize the remaining 70 walkthrough-reference and 66 study-activity cells, then evening hangouts and optional outings.
+The August–November fusion-forecast cells and September classroom/cooking research remain preserved. The 70 walkthrough figure is a candidate-reconciliation workstream, not a trustworthy runtime not-researched count: the generic source-presence fallback currently marks every date as having a walkthrough reference. The previously reported 1,786/3,978 unknown total is provisional; the latest runtime summary is discrepant and must be reconciled before use.
 
 
 ## August–November walkthrough-reference and study-activity audit — 2026-12-02
