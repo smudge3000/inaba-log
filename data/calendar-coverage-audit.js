@@ -16,6 +16,7 @@ const calendarCoverageSourceLabels = {
   neoseekerMaxGuide: "Neoseeker Persona 4 Golden Max Social Link Guide (indexed excerpt; direct page retrieval blocked)",
   neoseekerJune: "Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)",
   samuraiJuly: "SAMURAI GAMERS July walkthrough",
+  samuraiAugust: "SAMURAI GAMERS Persona 4 Golden August walkthrough",
   neoseekerJuly: "Neoseeker July walkthrough",
   tenSquareJulyXbsx: "GameFAQs TenSquare3 July walkthrough (XBSX heading; shared Golden reference only)",
   tenSquareTanakaXbsx: "GameFAQs TenSquare3 Tanaka’s Amazing Commodities guide (XBSX heading; shared Golden reference only)",
@@ -668,6 +669,40 @@ Object.assign(julyBookDateAudit,{
 });
 
 const julyShopStockSources = ["tenSquareJulyXbsx","neoseekerJuly"];
+const augustFusionForecastAudit = {
+  "2011-08-10": { status: "source_cross_checked", detail: "No material condition; learn a Support skill.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-11": { status: "source_cross_checked", detail: "No material condition; stats increase.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-12": { status: "source_cross_checked", detail: "No material condition; stats increase. SAMURAI GAMERS has a typographical condition label (“Nonce”); the other two references list no condition.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-13": { status: "source_cross_checked", detail: "Fuse a Persona of the Death Arcana; learn Mediarama and receive increased Social Link bonus EXP.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-14": { status: "source_cross_checked", detail: "No material condition; stats increase.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-15": { status: "verified_no_entry", detail: "No August 15 fusion forecast is listed in the reviewed SAMURAI GAMERS August summary, Golden Calendar forecast table or TenSquare3 Daily Fusion Forecast index. This is a source-scoped no-entry only.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-16": { status: "verified_no_entry", detail: "No August 16 fusion forecast is listed in the reviewed SAMURAI GAMERS August summary, Golden Calendar forecast table or TenSquare3 Daily Fusion Forecast index. This is a source-scoped no-entry only.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-17": { status: "verified_no_entry", detail: "No August 17 fusion forecast is listed in the reviewed SAMURAI GAMERS August summary, Golden Calendar forecast table or TenSquare3 Daily Fusion Forecast index. This is a source-scoped no-entry only.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-18": { status: "verified_no_entry", detail: "No August 18 fusion forecast is listed in the reviewed SAMURAI GAMERS August summary, Golden Calendar forecast table or TenSquare3 Daily Fusion Forecast index. This is a source-scoped no-entry only.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-19": { status: "verified_no_entry", detail: "No August 19 fusion forecast is listed in the reviewed SAMURAI GAMERS August summary, Golden Calendar forecast table or TenSquare3 Daily Fusion Forecast index. This is a source-scoped no-entry only.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-20": { status: "verified_no_entry", detail: "No August 20 fusion forecast is listed in the reviewed SAMURAI GAMERS August summary, Golden Calendar forecast table or TenSquare3 Daily Fusion Forecast index. This is a source-scoped no-entry only.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-21": { status: "verified_no_entry", detail: "No August 21 fusion forecast is listed in the reviewed SAMURAI GAMERS August summary, Golden Calendar forecast table or TenSquare3 Daily Fusion Forecast index. This is a source-scoped no-entry only.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-22": { status: "source_cross_checked", detail: "No material condition; random skill change.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-23": { status: "source_cross_checked", detail: "No material condition; random skill change.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-24": { status: "source_cross_checked", detail: "No material condition; increased Social Link bonus EXP.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-25": { status: "source_cross_checked", detail: "No material condition; stats increase.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-26": { status: "source_cross_checked", detail: "No material condition; random skill change.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-27": { status: "source_cross_checked", detail: "Fuse Rangda; learn Null Ice.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-28": { status: "verified_no_entry", detail: "No August 28 fusion forecast is listed in the reviewed SAMURAI GAMERS August summary, Golden Calendar forecast table or TenSquare3 Daily Fusion Forecast index. This is a source-scoped no-entry only.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-29": { status: "source_cross_checked", detail: "No material condition; stats increase. SAMURAI GAMERS and the Golden Calendar list this forecast; the TenSquare3 daily index omits the date, so its omission is not treated as proof of absence.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-30": { status: "verified_no_entry", detail: "No August 30 fusion forecast is listed in the reviewed SAMURAI GAMERS August summary, Golden Calendar forecast table or TenSquare3 Daily Fusion Forecast index. This is a source-scoped no-entry only.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-31": { status: "verified_no_entry", detail: "No August 31 fusion forecast is listed in the reviewed SAMURAI GAMERS August summary, Golden Calendar forecast table or TenSquare3 Daily Fusion Forecast index. This is a source-scoped no-entry only.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-01": { status: "source_cross_checked", detail: "No material condition; the forecast grants increased Social Link bonus EXP.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-02": { status: "source_conflict", detail: "Condition: use Samael as a fusion material. The Golden Calendar and TenSquare3 list skill change; SAMURAI GAMERS additionally lists a stat increase. Preserve the effect disagreement rather than combining both effects as settled.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-03": { status: "verified_no_entry", detail: "No August 3 fusion forecast is listed in the reviewed SAMURAI GAMERS August summary, Golden Calendar forecast table or TenSquare3 Daily Fusion Forecast index. This is a source-scoped no-entry only.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-04": { status: "source_cross_checked", detail: "No material condition; random skill change.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-05": { status: "source_cross_checked", detail: "No material condition; random skill change.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-06": { status: "source_conflict", detail: "Condition: use Orthrus and Yatagarasu as fusion materials. The Golden Calendar and TenSquare3 list Null Enervate; SAMURAI GAMERS lists Null Exhaust. The additional Social Link bonus EXP is common to both claims. Keep the skill-name disagreement visible.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-07": { status: "source_cross_checked", detail: "No material condition; increased Social Link bonus EXP.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-08": { status: "verified_no_entry", detail: "No August 8 fusion forecast is listed in the reviewed SAMURAI GAMERS August summary, Golden Calendar forecast table or TenSquare3 Daily Fusion Forecast index. This is a source-scoped no-entry only.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] },
+  "2011-08-09": { status: "verified_no_entry", detail: "No August 9 fusion forecast is listed in the reviewed SAMURAI GAMERS August summary, Golden Calendar forecast table or TenSquare3 Daily Fusion Forecast index. This is a source-scoped no-entry only.", sources: ["samuraiAugust","goldenCalendar","tenSquareFusionForecast"] }
+};
+
 const julyShopStockAudit = Object.fromEntries(Array.from({length:31},(_,i)=>{
   const date="2011-07-"+String(i+1).padStart(2,"0");
   return [date,{status:"indexed_unverified",detail:"The reviewed July daily walkthrough and Tanaka schedule do not itemize a date-specific stock change for this date. This remains indexed/unverified, not a verified absence; do not infer that every shop's stock is unchanged.",sources:julyShopStockSources}];
@@ -771,6 +806,7 @@ function calendarCoverageForDate(date) {
     if (key === "walkthroughReferences" && month === "07" && record?.availabilitySource) status = Number(date.slice(8,10)) <= 16 ? "source_cross_checked" : "indexed_unverified";
     if (key === "missables" && month === "07" && julyMissableAudit[date]) status = julyMissableAudit[date].status;
     if (key === "fusionForecast" && month === "06" && calendarCoverageHasContent(value)) status = "indexed_unverified";
+    if (key === "fusionForecast" && month === "08" && augustFusionForecastAudit[date]) status = augustFusionForecastAudit[date].status;
     if (key === "fusionForecast" && month === "06" && [2,3,4,7,9,10,12,13,14,21,24,28,30].some(day => date === "2011-06-"+String(day).padStart(2,"0"))) {
       status = "source_cross_checked";
       sourceLabels = ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
@@ -929,6 +965,10 @@ function calendarCoverageForDate(date) {
       value = shiftRecord ? shiftRecord.value : null;
       detail = shiftRecord ? shiftRecord.detail : "Exact shift dates, accepted-job prerequisites and completion state are not yet indexed for this month. Do not infer a shift from a job posting or a Social Link candidate.";
       sourceLabels = shiftRecord ? shiftRecord.sources : [];
+    } else if (key === "fusionForecast" && month === "08" && augustFusionForecastAudit[date]) {
+      value = augustFusionForecastAudit[date].detail;
+      detail = augustFusionForecastAudit[date].detail;
+      sourceLabels = augustFusionForecastAudit[date].sources.map(calendarCoverageSourceDisplay);
     } else if (key === "fusionForecast" && month === "05" && mayFusionForecastAudit[date]) {
       value = mayFusionForecastAudit[date].detail;
       detail = mayFusionForecastAudit[date].detail;
