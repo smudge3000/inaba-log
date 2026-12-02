@@ -444,3 +444,8 @@ The research-only calendar-label envelope is now defined in `data/calendar-date-
 The canonical research-only date model is `data/calendar-date-universe.js`. Its 345 calendar labels contain 39 fixed skipped labels and 306 route-inclusive reachable labels. January 4 and January 6 are story-occupied reached dates; January 5 and January 7–8 are skipped. January 9 is a reached return/story date; ordinary schedules resume January 10. December 9–23 is route-conditional and the early-clear destination remains disputed (Dec 23 vs Dec 24). The full date/category cross-product is 3,978 potential cells (306 × 13), but this is not the number of activity-eligible opportunities.
 
 Keep category applicability separate from evidence status. Do not classify fixed skips, story-occupied slots, restricted movement or unavailable time periods as `verified_no_entry` unless the specific category/source scope independently supports that claim. Preserve all 2,496 existing classifications. The applicability model is research-only and must not be loaded into the app until integration is separately planned.
+
+
+## Early calendar research reuse note — 2026-12-02
+
+April 11–30 and May 1–22 are now indexed in the research-only `data/early-calendar-research.js` datebook. This does not change Persona, fusion, skill or Social Link progression schemas. Datebook candidates link conceptually to existing domain owners; quest, school-answer, Persona and other catalogue facts must remain in their canonical datasets. The early datebook is not app-loaded and must not be used to infer player-save progress or encounter confirmation. Preserve the seven-day spoiler boundary and the distinction between a candidate appearance and a guaranteed available meeting.
