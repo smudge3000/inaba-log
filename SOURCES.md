@@ -2,6 +2,29 @@
 
 Inaba Log is an unofficial fan-made Persona 4 Golden companion. Data entries are factual game mechanics, short answer labels, and independently summarized activity descriptions; no guide prose or artwork is imported. External sites may reveal future story events.
 
+## Full-game calendar date-universe research — 2026-12-02
+
+The canonical research-only definition is `data/calendar-date-universe.js`. The calendar-label envelope is April 11, 2011 through March 20, 2012 inclusive (345 labels). This is not equivalent to 345 independent free-time days: story transitions and automatic time jumps can bypass dates, and daily slots vary by story progress, dungeon clear state, route and other prerequisites.
+
+| Source ID | Reference | Use and limitation |
+|---|---|---|
+| `megaten-golden-calendar` | [Calendar in Persona 4 Golden](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) | Broad date schedule and availability matrix, based on the Japanese “Persona 4 The Golden: The Complete Guide” (2012), pp. 93–126. The page explicitly says it needs research and warns that guidebook dates/availability can be wrong or conditional. Use as a baseline, not sole proof. |
+| `samurai-gamers-april` | [SAMURAI GAMERS April walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-april-walkthrough/) | English Golden-specific April 11–30 day summary and early story/dungeon anchors. Supplementary walkthrough evidence, not a Switch capture. |
+| `neoseeker-february` | [Neoseeker February walkthrough](https://www.neoseeker.com/p4golden/February) | Search-indexed Golden walkthrough excerpt identifies February 15 story transition and jump to March 19. Direct page retrieval was unavailable during this audit; treat as indexed evidence. |
+| `neoseeker-march` | [Neoseeker March walkthrough](https://www.neoseeker.com/p4golden/March) | Search-indexed Golden walkthrough excerpt identifies March 19 packing and March 20 final farewell day. Direct page retrieval was unavailable during this audit; treat as indexed evidence. |
+| `zoel-gamefaqs-ps4` | [Zoel's GameFAQs Golden guide](https://gamefaqs.gamespot.com/ps4/370927-persona-4-golden/faqs/64387) | Page is listed under PS4, but the guide body explicitly labels itself a VITA guide (version 0.83, updated 2013). It documents February 15 fast-forward to March 19 and other December/January automatic skips. Supplementary chronology only; preserve its platform label and age. |
+| `rpgsite-switch-port` | [RPG Site Switch port impressions](https://www.rpgsite.net/feature/13687-persona-4-golden-has-finally-come-out-on-a-portable-system-switch-impressions) | Direct review of the Switch port; says it is essentially the PC conversion and the same Golden game. Broad platform-parity context only, not date-specific event verification. |
+| `slashgear-switch-port` | [SlashGear Switch review](https://www.slashgear.com/1179687/persona-4-golden-switch-review-as-good-as-ever/) | Direct Switch review describing no significant differences from other Golden releases. Broad parity context only. |
+
+### Calendar boundaries and time jumps
+
+- April 11, 2011 is the opening date. March 20, 2012 is the final playable day, supported by the Golden calendar and English Golden walkthroughs.
+- February 15 is a story-transition date. The game then advances to March 19; February 16–March 18 are a 32-day fixed time-skip interval. March 19 is a story-only packing/departure date; March 20 is the final day.
+- March 21 appears as a row in the Japanese-guidebook-derived calendar even though that same source identifies March 20 as the Yomotsu Hirasaka start/end date. English Golden guides also identify March 20 as the final day. Keep March 21 as an outlier, not a playable date.
+- Other time jumps: an early Magatsu Inaba clear can advance to December 24; the December 26 event can advance to December 31; and the January 3 event can advance to January 9. The Magatsu skip is route-dependent.
+- The application helper `coverageDates()` excludes February 15 through March 19 (34 dates), returning 311. This is not the full calendar-label universe because it drops the two story-only dates together with the fixed skip interval. Do not use it as the final date denominator.
+- The full-game calendar-label envelope contains 345 labels. Do not calculate a 13-category coverage denominator until date-level applicability and route-dependent skips have been modeled. A skipped date is not a verified no-entry date.
+
 ## June 25 conditional job-shift display correction — 2026-12-02
 
 The June 25 evening is classified **Conditional** because clearing Marukyu Striptease that day occupies the evening, while deferring the rescue may leave the slot available. The Daily Plan's job-shift candidate renderer previously treated every status other than Available as an unconditional block, so the Tutor row could say both that the Conditional evening was not workable and that tutoring remained a candidate if the rescue was deferred. The renderer now distinguishes Unavailable/Home only (external shift blocked), Conditional (check the date-specific save/story condition), and Unverified (check in-game). June 25's Tutor note explicitly states the clear-versus-defer sequence and retains Understanding Rank 5 / Saintly, job acceptance and rainy-night caveats. This is a presentation correction only: no source classification, job status, personal progress, save field or research count changes.
