@@ -1079,3 +1079,22 @@ Do not repeat August–November fusion forecasts or September classroom/cooking.
 - Classified all 122 August–November study-activity cells: 12 conditional special study/school entries, two cross-checked Social Link Study dates (October 12–13), and 108 source-scoped no-special-study dates. Ordinary solo study is not ruled out on no-entry dates.
 - Remaining unknowns: 1,786/3,978. Remaining walkthrough-reference gap: 70; study-activity gap: 66. Next priorities: evening hangouts and optional outings after continuing these date/category batches.
 - No application integration, PR changes, merge or deployment.
+
+
+## Latest research checkpoint — 2026-12-02 (study completion; August–November activity indexing)
+
+- Completed the remaining 66 study-activity cells: 42 early-calendar and 24 July dates. Statuses: 65 source-scoped no-special-study findings and one unresolved May 2 participant/index conflict. Ordinary solo studying remains separate.
+- Added 16 targeted Adachi date/slot cross-checks to the August–November walkthrough records. This does not complete the 122-cell walkthrough reconciliation; all 122 remain indexed_unverified.
+- Indexed 21 August–November evening-hangout candidates, 9 movie/scooter outing candidates and 7 Day Off Invites index entries. They remain conditional, candidate-only and non-exhaustive. Phone triggers and accepted outings remain separate.
+- New source IDs are registered in SOURCES.md: rpgSiteAdachi, megatenAdachi, neoseekerJuly, tenSquareJulyXbsx and tenSquareMoviesAndDollsXbsx. RPG Site and wiki evidence is not direct Switch capture; TenSquare3 is XBSX-labelled shared Golden material.
+- Current runtime category gaps after this batch: studyActivities 0; eveningHangouts 143; optionalOutings 155; dayOffInvites 155. The walkthroughReferences status count is not reliable yet: a generic record.sources fallback makes all dates appear indexed/cross-checked, conflicting with the separately tracked 70-cell reconciliation gap.
+- Aggregate reconciliation is a blocker before integration. The runtime summary currently reports 1,528 / 359 / 1,458 / 168 / 107 / 14 / 344, while the prior reported snapshot was 1,786 / 219 / 1,393 / 158 / 94 / 12 / 316. Preserve both as discrepant evidence; do not silently update the baseline or weaken its regression assertion.
+- Smoke suite: 793 assertions. Syntax and targeted map/source validation passed; full smoke suite not run.
+
+### Next order
+
+1. Reconcile the 70 walkthrough-reference cells and fix the overly broad source-presence fallback without promoting monthly candidate lists to verified.
+2. Independently reconcile remaining daytime and nighttime candidate lists, keeping route variants and slot rules separate.
+3. Extract the full per-link evening-hangout candidate/prerequisite matrix, including prior-event, rank and romance conditions.
+4. Separate invitation trigger dates from accepted day-off/movie/scooter outings and reconcile route/save dependencies.
+5. Reconcile runtime status totals with the preserved baseline and smoke assertions; only then consider broader evidence integration.
