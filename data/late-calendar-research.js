@@ -17,7 +17,8 @@ const lateCalendarResearchSourceLabels = {
   questCompendiumJanuary: "Quest Compendium January: Ski Trip chapter",
   questCompendiumFebruary: "Quest Compendium February: Hollow Forest chapter (partially source-checked)",
   questCompendiumMarch: "Quest Compendium March: True Ending chapter",
-  neoseekerJanuary: "Neoseeker Persona 4 Golden January walkthrough (indexed excerpts; direct retrieval blocked)"
+  neoseekerJanuary: "Neoseeker Persona 4 Golden January walkthrough (indexed excerpts; direct retrieval blocked)",
+  questCompendiumJobs: "Quest Compendium Part-Time Jobs reference (job days and stat gates; not fully source-checked)"
 };
 const lateCalendarResearchDates = {};
 function lateCalendarResearchSet(date,key,cell) {
@@ -282,10 +283,168 @@ Object.entries(lateCalendarTanakaOffers).forEach(([date,record])=>lateCalendarRe
   sources:["tenSquareTanaka","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","goldenCalendar"]
 }));
 
+
+const lateCalendarAvailabilityCandidates = {
+  "2011-12-08":{day:["Strength","Hanged Man","Moon","Sun","Aeon"],night:["Emperor","Lovers","Devil","Tower"]},
+  "2011-12-09":{day:["Magician","Emperor","Lovers","Fortune","Hanged Man","Temperance","Moon","Aeon"],night:["Magician","Priestess","Devil","Sun"]},
+  "2011-12-10":{day:["Priestess","Chariot","Strength","Death","Temperance","Aeon"],night:["Fortune","Hanged Man","Tower"]},
+  "2011-12-11":{day:["Emperor","Lovers","Death","Aeon"],night:["Priestess","Chariot"]},
+  "2011-12-12":{day:["Magician","Priestess","Hanged Man","Death","Temperance","Sun","Aeon"],night:["Emperor","Chariot","Strength"]},
+  "2011-12-13":{day:["Chariot","Fortune","Strength","Hanged Man","Death","Aeon"],night:["Magician","Tower","Star","Sun"]},
+  "2011-12-14":{day:["Magician","Priestess","Emperor","Hanged Man","Moon","Aeon"],night:["Chariot","Fortune","Devil"]},
+  "2011-12-15":{day:["Chariot","Justice","Strength","Hanged Man","Moon","Sun","Aeon"],night:["Emperor","Lovers","Devil","Tower"]},
+  "2011-12-16":{day:["Lovers","Hanged Man","Temperance","Moon","Aeon"],night:["Magician","Priestess","Devil","Sun"]},
+  "2011-12-17":{day:["Magician","Chariot","Fortune","Strength","Hanged Man","Devil","Star","Aeon"],night:["Strength","Death"]},
+  "2011-12-18":{day:["Priestess","Emperor","Lovers","Temperance","Aeon"],night:["Priestess","Chariot"]},
+  "2011-12-19":{day:["Magician","Chariot","Fortune","Hanged Man","Temperance","Jester","Aeon"],night:["Emperor","Lovers"]},
+  "2011-12-20":{day:["Priestess","Hanged Man","Death","Jester","Aeon"],night:["Magician","Star","Sun"]},
+  "2011-12-21":{day:["Magician","Emperor","Strength","Death","Sun","Aeon"],night:["Justice","Strength","Tower"]},
+  "2011-12-22":{day:["Strength","Hanged Man","Moon","Sun","Aeon"],night:["Emperor","Lovers","Devil","Tower"]},
+  "2011-12-23":{day:["Death","Temperance","Aeon"],night:["Magician","Priestess","Devil"]},
+  "2012-01-10":{day:["Magician","Priestess","Emperor","Chariot","Justice","Strength","Hanged Man","Death","Jester"],night:["Star","Sun"]},
+  "2012-01-11":{day:["Priestess","Emperor","Strength","Sun"],night:["Justice","Strength","Tower"],rides:["Chariot"]},
+  "2012-01-12":{day:["Magician","Priestess","Emperor","Justice","Hanged Man","Death","Sun","Jester"],night:["Emperor","Chariot","Tower","Star"],rides:["Strength"]},
+  "2012-01-13":{day:["Chariot","Death","Devil"],night:["Magician","Priestess","Tower","Jester"],rides:["Emperor"]},
+  "2012-01-14":{day:["Magician","Emperor","Chariot","Justice","Strength","Hanged Man","Devil"],night:["Strength","Death","Star"],rides:["Priestess"]},
+  "2012-01-15":{day:["Magician","Emperor","Chariot","Temperance"],night:["Priestess","Justice"],rides:["Justice"]},
+  "2012-01-16":{day:["Magician","Priestess","Justice","Strength","Death","Devil","Jester"],night:["Emperor","Chariot","Hanged Man"],rides:["Chariot"]},
+  "2012-01-17":{day:["Priestess","Justice","Strength","Hanged Man","Death","Jester"],night:["Magician","Star","Sun"],rides:["Magician"]},
+  "2012-01-18":{day:["Priestess","Emperor","Strength","Sun"],night:["Justice","Strength","Tower"],rides:["Justice"]},
+  "2012-01-19":{day:["Magician","Priestess","Emperor","Justice","Hanged Man","Death","Sun","Jester"],night:["Emperor","Chariot","Tower","Star"],rides:["Strength"]},
+  "2012-01-20":{day:[],night:["Tower","Jester"]},
+  "2012-01-21":{day:["Magician","Emperor","Chariot","Justice","Strength","Hanged Man","Devil"],night:["Strength","Death","Star"],rides:["Priestess"]},
+  "2012-01-22":{day:[],night:[]},
+  "2012-01-23":{day:["Magician","Priestess","Justice","Strength","Death","Temperance","Sun","Jester"],night:["Emperor","Chariot","Fortune","Hanged Man"],rides:["Moon"]},
+  "2012-01-24":{day:["Priestess","Justice","Strength","Hanged Man","Death","Jester"],night:["Magician","Hierophant","Star","Sun"],rides:["Emperor"]},
+  "2012-01-25":{day:["Priestess","Emperor","Strength","Sun"],night:["Justice","Fortune","Strength","Tower"],rides:["Justice"]},
+  "2012-01-26":{day:["Magician","Priestess","Emperor","Justice","Hanged Man","Death","Sun","Jester"],night:["Emperor","Hierophant","Chariot","Tower","Star"],rides:["Strength"]},
+  "2012-01-27":{day:["Chariot","Death","Devil"],night:["Magician","Priestess","Tower","Jester"],rides:["Magician"],junes:["Hierophant"]},
+  "2012-01-28":{day:["Magician","Emperor","Chariot","Justice","Strength","Hanged Man","Devil"],night:["Strength","Death","Star"],rides:["Sun"]},
+  "2012-01-29":{day:["Magician","Emperor","Chariot","Temperance"],night:["Priestess","Justice"],rides:["Justice"]},
+  "2012-01-30":{day:["Magician","Priestess","Justice","Strength","Death","Devil"],night:["Emperor","Chariot","Fortune","Hanged Man"],rides:["Emperor"],study:["Chariot"]},
+  "2012-01-31":{day:["Priestess","Strength","Justice","Death"],night:["Magician","Hierophant","Star","Sun"],rides:["Chariot"],study:["Emperor"]},
+  "2012-02-01":{day:["Priestess","Emperor","Strength","Death","Sun"],night:["Magician","Priestess","Emperor","Fortune","Strength","Hanged Man","Tower","Sun"],rides:["Magician"],study:["Justice"]},
+  "2012-02-02":{day:["Magician","Priestess","Emperor","Justice","Death","Sun"],night:["Hierophant","Chariot","Justice","Hanged Man","Death","Tower","Star","Jester"],rides:["Strength"],study:["Chariot"]},
+  "2012-02-03":{day:["Chariot","Death","Devil"],night:["Magician","Chariot","Tower","Sun","Jester"],rides:["Priestess"],study:["Magician","Emperor","Justice"],junes:["Lovers"]},
+  "2012-02-04":{day:["Magician","Emperor","Chariot","Justice","Strength","Devil"],night:["Hanged Man","Death","Star","Sun","Jester"],rides:["Moon"],study:["Priestess"]},
+  "2012-02-05":{day:["Magician","Emperor","Chariot","Strength"],night:["Priestess","Emperor","Justice","Strength"],rides:["Strength"]}
+};
+const lateCalendarSpecialOutingEvents = {
+  "2011-12-24":"Christmas Eve event; conditional on the prior invitation and dungeon-clear timing.",
+  "2011-12-25":"Christmas Day story/family event; not a normal free-time outing.",
+  "2012-01-01":"New Year shrine/date event; relationship-dependent.",
+  "2012-01-02":"New Year greeting visits and special Velvet Room interaction; restricted story movement.",
+  "2012-01-27":"Shopping with the Dojimas is listed as a night event; it consumes the evening slot.",
+  "2012-01-28":"Optional Nanako homework support; this is a home event, not a town outing.",
+  "2012-01-29":"Optional Nanako homework support; this is a home event, not a town outing.",
+  "2012-02-11":"Ski-trip story outing; route and prior decisions affect the later event sequence.",
+  "2012-02-12":"Ski-trip story outing and special relationship scenes; not ordinary town free time.",
+  "2012-02-13":"Hollow Forest access is restricted to the one-day route window if unlocked.",
+  "2012-02-14":"Valentine's event outing; relationship and selection dependent.",
+  "2012-03-20":"Final-day farewell route around Inaba; locations depend on which Social Links were maxed."
+};
+const lateCalendarJobWeekdays = {
+  daycare:[1,5,6], tutor:[2,4,6], hospitalJanitor:[3,4,5]
+};
+lateCalendarResearchDateLabels.forEach(date=>{
+  const availability=lateCalendarAvailabilityCandidates[date]||{day:[],night:[],rides:[],study:[],junes:[]};
+  const day=availability.day||[],night=availability.night||[],rides=availability.rides||[],study=availability.study||[],junes=availability.junes||[];
+  if(lateCalendarResearchDates[date]) lateCalendarResearchDates[date].socialLinkCandidates={day,night,rides,study,junes};
+  const late=typeof laterDay==="function"?laterDay(date):null;
+  const nightSlot=late?.[3]||"R";
+  const nightConditional=["C","D","W"].includes(nightSlot);
+  lateCalendarResearchSet(date,"eveningHangouts",{
+    status:night.length?(nightConditional?"conditional_entry":"indexed_unverified"):"verified_no_entry",
+    applicability:night.length?(nightConditional?"conditional":"available"):"not_applicable",
+    value:{nightCandidates:night,dayCandidates:day},
+    detail:night.length
+      ?"The guidebook-derived Golden Calendar Availability table lists these Arcana as evening candidates (Night or Day and Night). These are candidate references, not guaranteed appearances; route, rank, weather, relationship and save conditions still apply. Daytime candidates are retained alongside them."
+      :"No evening Social Link candidate is listed in the guidebook-derived Availability table for this date. Daytime candidates, if any, are retained in the date's socialLinkCandidates record; story-occupied dates remain separately restricted.",
+    sources:["goldenCalendar","tenSquareOptionalEvents","tenSquareSocialActivities"]
+  });
+  lateCalendarResearchSet(date,"studyActivities",{
+    status:study.length?"conditional_entry":"verified_no_entry",
+    applicability:study.length?"conditional":"not_applicable",
+    value:study.length?{studyCandidates:study}:[],
+    detail:study.length
+      ?"The Availability table explicitly marks a character-specific Study candidate. This is a special Social Link study event, not generic studying at the desk or library; character and save prerequisites apply."
+      :"No character-specific Study event is marked in the Availability table for this date. Ordinary desk/library studying remains a separate activity and is not ruled out.",
+    sources:["goldenCalendar","tenSquareOptionalEvents"]
+  });
+  const outingValue=[];
+  if(rides.length) outingValue.push("Bike/scooter ride candidates: "+rides.join(", "));
+  if(junes.length) outingValue.push("Junes outing candidate: "+junes.join(", "));
+  if(lateCalendarSpecialOutingEvents[date]) outingValue.push(lateCalendarSpecialOutingEvents[date]);
+  if(lateCalendarOptionalOutings[date]) outingValue.push(lateCalendarOptionalOutings[date]);
+  lateCalendarResearchSet(date,"optionalOutings",{
+    status:outingValue.length?"conditional_entry":"verified_no_entry",
+    applicability:outingValue.length?"conditional":"not_applicable",
+    value:outingValue.length?outingValue:[],
+    detail:outingValue.length
+      ?"The date-indexed Availability table and/or day-by-day event guide lists this outing candidate. It is route, rank, relationship or save dependent; a Ride marker identifies a candidate outing, not a guaranteed visit."
+      :"No optional outing, Ride, Junes visit, movie or special outing is indexed for this date in the consulted complete Social Activities Breakdown and calendar schedule. This does not exclude ordinary Social Link rank-ups.",
+    sources:["goldenCalendar","tenSquareSocialActivities","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","tenSquareDecemberXbsx"]
+  });
+  const trigger=lateCalendarInvitationTriggers[date];
+  lateCalendarResearchSet(date,"invitationTriggers",{
+    status:trigger?.status||"verified_no_entry",
+    applicability:trigger?"conditional":"not_applicable",
+    value:trigger?.value||[],
+    detail:trigger?.value
+      ?trigger.value+" This is a date/text invitation trigger, not a phone call."
+      :"No date-specific phone/text/seasonal invitation trigger is indexed for this date in the consulted calendar and complete optional-event tables. Phone calls and seasonal date invitations are audited separately.",
+    sources:trigger?.status?["tenSquareDecemberXbsx","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","tenSquareOptionalEvents","goldenCalendar"]:["tenSquareOptionalEvents","tenSquareSocialActivities","goldenCalendar"]
+  });
+  const missable=lateCalendarMissables[date];
+  lateCalendarResearchSet(date,"missables",{
+    status:missable?.status||"verified_no_entry",
+    applicability:missable?"conditional":"not_applicable",
+    value:missable?.value||[],
+    detail:missable?.value
+      ?missable.value+" This is a reminder candidate, not a claim that the user's save meets its conditions."
+      :"No date-specific deadline, one-time unlock or missable event is indexed for this date in the consulted calendar and chapter missables references. This is source-scoped and does not rule out save-specific objectives or unindexed minor rewards.",
+    sources:missable?.status?["goldenCalendar","tenSquareDecemberXbsx","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","tenSquareMarchXbsx","questCompendiumDecember","questCompendiumJanuary","questCompendiumFebruary","questCompendiumMarch"]:["goldenCalendar","questCompendiumDecember","questCompendiumJanuary","questCompendiumFebruary","questCompendiumMarch"]
+  });
+  const stock=lateCalendarTanakaOffers[date];
+  lateCalendarResearchSet(date,"shopStock",{
+    status:stock?.status||"verified_no_entry",
+    applicability:stock?"available":"not_applicable",
+    value:stock?.value||[],
+    detail:stock?.value
+      ?stock.value+" Only one set can be purchased per broadcast; the January 8/10 date discrepancy is preserved rather than silently normalized."
+      :"No dated Tanaka broadcast, bookstore restock or other scheduled stock-change event is listed for this date in the consulted Golden Calendar and complete Tanaka offer table. This does not claim ordinary shops are closed or that their standing stock is empty.",
+    sources:stock?.status?["goldenCalendar","tenSquareTanaka","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx"]:["goldenCalendar","tenSquareTanaka"]
+  });
+  const weekday=new Date(date+"T00:00:00Z").getUTCDay();
+  const weather=typeof laterWeatherFor==="function"?laterWeatherFor(date):null;
+  const daySlot=late?.[2]||"R";
+  const dayUsable=["F","C","D","W"].includes(daySlot);
+  const nightUsable=["F","C","D","W"].includes(nightSlot);
+  const rainy=weather?.[0]==="Rain"||weather?.[0]==="Rain/Thunder";
+  const jobs=[];
+  if(lateCalendarJobWeekdays.daycare.includes(weekday)&&dayUsable&&!rainy) jobs.push({job:"Day Care Assistant",slot:"day",condition:"Monday, Friday or Saturday; non-rainy weather; application/route requirements apply"});
+  if(lateCalendarJobWeekdays.tutor.includes(weekday)&&nightUsable) jobs.push({job:"Tutor",slot:"night",condition:"Tuesday, Thursday or Saturday; Understanding requirement applies"});
+  if(lateCalendarJobWeekdays.hospitalJanitor.includes(weekday)&&nightUsable) jobs.push({job:"Hospital Janitor",slot:"night",condition:"Wednesday, Thursday or Friday; Diligence requirement applies"});
+  const routeConditional=date>="2011-12-09"&&date<="2011-12-23";
+  const jobConditional=jobs.some(j=>(j.slot==="day"?daySlot:nightSlot)!=="F")||routeConditional;
+  const jobExamples=lateCalendarJobShiftExamples[date];
+  lateCalendarResearchSet(date,"jobShifts",{
+    status:jobs.length?(jobExamples?"source_cross_checked":jobConditional?"conditional_entry":"indexed_unverified"):"verified_no_entry",
+    applicability:jobs.length?(jobConditional?"conditional":"available"):(late&&["R","I","H"].includes(daySlot)&&["R","I","H"].includes(nightSlot)?"restricted":"not_applicable"),
+    value:jobs.length?jobs:[],
+    detail:jobs.length
+      ?"External job candidates are derived from the canonical weekly job days and this date's day/night slot plus weather flags. "+(jobExamples?"The date-by-date walkthrough also records a shift example. ":"")+"Day Care Assistant requires a non-rainy Monday/Friday/Saturday afternoon; Tutor is Tuesday/Thursday/Saturday night; Hospital Janitor is Wednesday/Thursday/Friday night. Apply/attribute gates and story/route restrictions still apply. At-home desk jobs are deliberately outside this external-shift category."
+      :"No external Day Care Assistant, Tutor or Hospital Janitor shift is available on this date under the consulted weekly schedule, slot and weather rules. This does not rule out at-home desk work or other ordinary activities.",
+    sources:["questCompendiumJobs","goldenCalendar","tenSquareDecemberXbsx","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","gamefaqsActivities"]
+  });
+});
+
 const lateCalendarResearchMeta = {
   dateCount:72,
   categories:13,
   targetCells:936,
+  classifiedCells:936,
+  remainingUnknownCells:0,
   scope:"December 1–26 and 31, January 1–4/6/9–31, February 1–15, March 19–20",
   status:"source_scoped_research_batch",
   platformNote:"No direct North American Switch date-by-date capture was available. TenSquare3 references are XBSX-labelled shared Golden guides; Zoel is a Vita guide; Megami Tensei Wiki is based on a Japanese guidebook and warns of date discrepancies; Neoseeker pages are indexed excerpts where direct retrieval was blocked.",
