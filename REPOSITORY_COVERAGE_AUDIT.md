@@ -226,3 +226,14 @@ The PR advanced six commits from the #1480 tested head `338ea6ff6eb08c3295f31594
 9. Produce an integration mapping and only then plan small application changes.
 
 **No application rewrite, save migration, merge or deployment is part of this audit.**
+
+
+## 2026-12-02 — Date applicability denominator correction
+
+The research-only `data/calendar-date-universe.js` now carries a separate applicability model. The corrected fixed-skip set is December 27–30 (4), January 5 (1), January 7–8 (2), and February 16–March 18 (32): **39 fixed skipped labels**. January 4 and January 6 are reached story-occupied dates, not skipped dates; January 9 is a reached return/story date. The earlier January 4–8 five-day skip assumption is superseded.
+
+The 345-label envelope therefore yields **306 route-inclusive date labels** reachable on at least one supported route. This is not an ordinary free-time day count. The full cross-product audit grid is 306 × 13 = **3,978 potential date/category cells**; the existing 192 × 13 = **2,496 classifications** remain untouched, leaving 114 date labels / 1,482 potential cells to research. Applicability is a separate dimension from the existing seven evidence statuses. Story-occupied, restricted, conditional and non-applicable cells must not be silently labelled verified no-entry.
+
+The December 9–23 early-clear transition now preserves the December 23/24 destination disagreement. The current `coverageDates()` 311-date projection is explicitly disqualified as both the full route-inclusive grid and ordinary free-time denominator: it includes seven fixed skipped dates and omits February 15 and March 19 story dates.
+
+The RagingTasmanian walkthrough is listed under Switch on GameFAQs but identifies itself as a Vita guide in its body; TenSquare3 December/January material is XBSX-labelled. Both remain supplementary Golden evidence, not direct North American Switch observations.
