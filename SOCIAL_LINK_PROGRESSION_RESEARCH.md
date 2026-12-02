@@ -280,3 +280,10 @@ The 20-record Social Link answer finder and three Daily Plan progression referen
 ## Early calendar schedule evidence handoff — 2026-12-02
 
 The early datebook research now records date-specific candidate Social Link references for April 11–30 and May 1–22. These are source candidates, not a new canonical Social Link schedule catalogue, not guaranteed appearances and not rank-up promises. Preserve branch-specific choices (Basketball/Kou versus Soccer/Daisuke; Music/Ayane versus Drama/Yumi), job prerequisites, rank-dependent Adachi day/night changes, weather restrictions, dungeon-clear dependencies and story-occupied dates. Keep rank dialogue, unlock gates and deadlines in the existing Social Link progression owner; do not duplicate them in the calendar. The Golden Calendar is Japanese guidebook-derived and flags possible date inaccuracies; Neoseeker's early monthly pages were indexed-only in this pass.
+
+
+## Late-game Social Link candidate schedule — 2026-12-02
+
+The research-only `data/late-calendar-research.js` now stores date-specific day/night Arcana candidates for December 8–23, January 10–31 and February 1–5, plus separate Ride, Study and Junes markers. These references are derived from the guidebook-based Golden Calendar availability table and are kept separate from the canonical Social Link progression data. They are not guaranteed appearances: route, rank, weather, relationship, job and save-state gates still apply. The date index does not duplicate rank dialogue, unlock requirements or progression logic.
+
+The Golden Calendar source has a research warning and some weekday labels in its Points and Stats section do not agree with the date schedule. The date and answer text are retained; questionable weekday labels are not used. TenSquare3's GameFAQs pages are XBSX-labelled shared Golden references, not direct North American Switch capture. Keep the December route-conditional window and the source conflicts in the main calendar audit visible.
