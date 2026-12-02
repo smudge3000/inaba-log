@@ -1757,3 +1757,12 @@ Next: review the remaining 2,172 not-researched early and May–November cells, 
 - Full grid: 2,141 not researched, 107 indexed/unverified, 1,221 verified no-entry, 143 conditional, 94 conflicts, 12 save-dependent, 260 cross-checked. Fusion forecast: 137 not researched.
 - Source ledger now registers `samuraiAugust`; existing `goldenCalendar` and `tenSquareFusionForecast` entries are reused. All claims remain guide-based; no direct Switch capture.
 - Continue in bounded month/category batches. Do not restart the early or late datebooks, rewrite completed classifications, create duplicate canonical domains, integrate into the app, change saves/localStorage, merge PR #87 or deploy. Re-fetch branch and PR before the next batch.
+
+
+## 2026-12-02 — August–September fusion forecast completion
+
+- August and September are complete for `fusionForecast`: 61/61 cells; 34 source-cross-checked, 2 August source conflicts, 25 source-scoped no-entry, zero not researched.
+- September's 18 positive dates match between `goldenCalendar` and `tenSquareFusionForecast`; 12 dates are omitted from both complete tables. September 21's Golden Calendar typo (“Stats increas”) is noted; TenSquare3 supplies the full stats-increase effect.
+- Full grid: 2,111 not researched, 107 indexed/unverified, 1,233 verified no-entry, 143 conditional, 94 source conflicts, 12 save-dependent, 278 source-cross-checked. Fusion forecast category: 107 not researched.
+- Keep the August 2 effect-scope and August 6 Null Exhaust/Null Enervate conflicts unresolved. All evidence is guide-based; no direct Switch observation.
+- Next: continue with the largest remaining gaps (walkthrough references, study activities, classroom/cooking, evening hangouts and optional outings), prioritizing August–November while preserving existing classifications. Re-fetch branch and PR #87 before editing. Do not integrate, change save/localStorage, merge or deploy.
