@@ -317,7 +317,7 @@ const quests=[
  [
   25,
   "100% Inaba-Grown Cabbage",
-  "2011-06-07",
+  "2011-06-05",
   "Junes · housewife",
   "Grow and deliver 3 Hiranya Cabbages",
   "Sharp Shovel",
@@ -326,7 +326,7 @@ const quests=[
    "Garden"
   ],
   "",
-  ""
+  "Date conflict: Neoseeker, the Golden calendar, GameFAQs Activities (Vita), hXcHector and other walkthroughs list June 5; RPG Site lists June 7 and says Gardening must have been started. June 5 is the current candidate based on the larger source set; check the quest giver and preserve June 7 as the alternative."
  ],
  [
   26,

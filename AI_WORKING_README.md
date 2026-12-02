@@ -12,7 +12,7 @@
 ## Open pull requests
 
 - **PR #86** is open and unmerged. Branch `docs/playthrough-first-june-july-readiness`; exact head `7ee6cb207b519d1abdf852dc5a84b792eb1c82e2`; documentation/test-only; smoke #1375 passed. Do not merge without explicit authorization.
-- **PR #87** is open as a draft. Branch `research/june-july-playthrough-readiness`; exact head `f172bb911acec4c2fb7557f048ab6621287c97e0`; smoke #1384 passed 780/780. It has not been merged or deployed. Review the complete diff and current branch head before making further changes.
+- **PR #87** is open as a draft on `research/june-july-playthrough-readiness`. The live PR shows the current exact head and latest smoke result. It has not been merged or deployed. Review the complete diff and current branch head before making further changes.
 - PR #87 is based on current main, not PR #86. Keep the two PRs separate. The docs in PR #87 must describe its actual candidate state and must not imply that PR #86 is merged.
 
 ## Product purpose and user progress
@@ -29,12 +29,12 @@ Daily guidance must distinguish actionable today, conditional/save-dependent, pr
 - All 30 June job-shift rows are conditional candidates. Pub Dishwasher's gate/date/pay disagreement is localized to that job; do not let it mark Daycare, Hospital Janitor, Tutor and at-home jobs as disputed.
 - Daycare: Monday/Friday/Saturday afternoons in good weather. Hospital Janitor: Wednesday/Thursday/Friday nights, Diligence Rank 3 / Strong. Tutor: Tuesday/Thursday/Saturday nights, Understanding Rank 5 / Saintly, with rainy-night disagreement. June 25 Tutor is only a candidate if the Rise rescue is deferred.
 - Quest 30 opens June 9 and starts a branching chain. November 16 is the conservative completion target, not a settled expiry. Preserve the RPG Site before-November-17 versus Golden-page-through-November-23 disagreement and the Quest 53 prerequisite dispute; completionist advice is to complete both branches.
-- Correct the June 9 datebook note to say November 16, not November 17, is the conservative target. Add a regression assertion.
+- The June 9 datebook note now says November 16, not November 17, is the conservative target; a regression assertion covers it. Preserve the June 5 versus June 7 Quest 25 unlock-date disagreement.
 
 ## July candidate reconciliation
 
 - July 403-row candidate counts: 64 not researched, 51 indexed/unverified, 184 verified no entry, 43 source conflicts, 46 source cross-checked, 14 conditional and 1 save-dependent.
-- Missables/preparation: July 9 rescue deadline; July 15 room-entry trigger; July 17 conditional Poly-land reward; July 18 Knowledge Rank 4 preparation target; July 25 exam rewards. July 12 Momentary Child and Quest 27 are optional encounter/quest content, not one-day missables.
+- Missables/preparation: July 9 rescue deadline; July 15 room-entry trigger; July 17 conditional Poly-land reward; July 18 Knowledge Rank 4 preparation target; July 25 exam rewards and Top 10 reward disagreement. July 12 optional boss and Quest 27 are optional encounter/quest content, not one-day missables.
 - Preserve July 2 Sun trigger / July 3 activity; July 3 Jester Phone1 marker and three separate TenSquare3 call rows; July 15 trigger / July 17 outing; no universal Strength-rank gate; July 26–28 scooter-route disagreements.
 - Still audit July conditional evening activities and remaining date-specific walkthrough references. Do not restart completed books, shop stock, named NPC candidates, job shifts, optional outings, day-off invitations, phone invitations or invitation-trigger research.
 

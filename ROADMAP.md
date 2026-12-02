@@ -7,19 +7,19 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - **Repository:** `smudge3000/p0gger0n1`; default branch `main`; GitHub Pages only. Never use Netlify.
 - **Live main:** v0.8.24, cache `inaba-web-v0824-july-phone-invitations-1`, commit `ca64427297587d06be27d28c07a8838448b66063`. PR #85 is merged. Main smoke #1370 passed 771/771; GitHub Pages deployment #132 succeeded. No manual browser visual QA is claimed.
 - **PR #86:** open and unmerged; branch `docs/playthrough-first-june-july-readiness`; exact head `7ee6cb207b519d1abdf852dc5a84b792eb1c82e2`; documentation/test-only; smoke #1375 passed. Keep it separate and do not merge without explicit authorization.
-- **PR #87:** open draft; branch `research/june-july-playthrough-readiness`; exact head `f172bb911acec4c2fb7557f048ab6621287c97e0`; smoke #1384 passed 780/780. It is not live and has not triggered a deployment. Its current changes are research/data, source-ledger and regression-test updates.
+- **PR #87:** open draft on `research/june-july-playthrough-readiness`. The live PR shows the current exact head and latest smoke result. It is not live and has not triggered a deployment. Its current changes are research/data, source-ledger, documentation and regression-test updates.
 
 ### June candidate state
 
 - 390/390 rows classified: 0 not researched, 30 indexed/unverified, 265 verified no entry, 19 source conflicts, 34 source cross-checked, 39 conditional and 3 save-dependent.
 - All 30 walkthrough-reference rows now point to the date-specific Neoseeker June section and expose named candidate lists and locations when independently supported. Twenty-seven remain indexed/unverified due to blocked direct retrieval; June 11/12 phone timing and June 27 fusion condition remain conflicts.
 - All 30 job-shift rows are conditional candidates, not blanket source conflicts. Pub Dishwasher gate/date/pay disagreement remains localized. Keep Daycare, Hospital Janitor, Tutor and at-home jobs distinct.
-- Preserve June 1 costume/Dojima conditions; June 3 Quest 20 book reward; June 4 rescue deadline; June 5 bug-net/TV Shopping preparation; June 8–9 scooter, bug-catching, Naoki/Kanji and quest unlocks; June 11/12 Yukiko phone disagreement; June 14 Quest 32; June 17–18 campout choices; June 28 books; June 29 lunch answer; June 30 Quest 33.
+- Preserve June 1 costume/Dojima conditions; June 3 Quest 20 book reward; June 4 rescue deadline; June 5 bug-net/TV Shopping preparation and Quest 25 date disagreement; June 8–9 scooter, bug-catching, Hanged Man/Emperor and quest unlocks; June 11/12 phone disagreement; June 14 Quest 32; June 17–18 campout choices; June 28 books; June 29 lunch answer; June 30 Quest 33.
 
 ### July candidate state
 
 - 403/403 rows across all 13 categories: 64 not researched, 51 indexed/unverified, 184 verified no entry, 43 source conflicts, 46 source cross-checked, 14 conditional and 1 save-dependent.
-- The missable audit separates the July 9 rescue deadline, July 15 Strength invitation trigger, July 17 conditional Poly-land reward, and July 18 Knowledge Rank 4 preparation target. July 12 Momentary Child and Quest 27 are optional encounter/quest content, not one-day missables. July 25 exam rewards are recorded.
+- The missable audit separates the July 9 rescue deadline, July 15 Strength invitation trigger, July 17 conditional Poly-land reward, and July 18 Knowledge Rank 4 preparation target. July 12's optional boss and Quest 27 are optional encounter/quest content, not one-day missables. July 25 exam rewards are recorded, with a Top 10 reward disagreement preserved.
 - Keep July 2/3 Sun trigger/activity and Jester Phone1/TenSquare3 phone-call records separate; preserve July 15/17 trigger/activity and route-specific Strength rank disagreements; preserve July scooter-route/date conflicts.
 - Remaining July priorities: conditional evening activities and date-specific walkthrough references. Do not restart books, shop stock, named NPC candidates, job shifts, optional outings, special day-off invitations, phone invitations or invitation-trigger audits.
 
