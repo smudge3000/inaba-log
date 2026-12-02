@@ -1748,3 +1748,12 @@ Next: review the remaining 2,172 not-researched early and May–November cells, 
 - Next: continue with the 2,172 remaining early and May–November not-researched cells in coherent batches. Do not restart the completed late datebook or the early 42-date batch. Preserve source conflicts, platform caveats and the no-empty-record-equals-absence rule.
 
 - The research data and targeted runtime checks were verified at code/data head `f12c1949eb2f4b516a347d9cd3b22c49b2033bc3`; this final AI handoff synchronization is documentation-only. Re-fetch the branch ref for the exact next-chat starting commit.
+
+
+## 2026-12-02 — August fusion forecast batch completed
+
+- Completed August 1–31 `fusionForecast` in `data/calendar-coverage-audit.js`: 16 source-cross-checked, 2 source conflicts, 13 source-scoped no-entry, 0 not researched.
+- Preserve August 2 (SAMURAI reports stats increase + skill change; Golden Calendar and TenSquare3 report skill change only) and August 6 (SAMURAI says Null Exhaust; Golden Calendar and TenSquare3 say Null Enervate). August 29 is in SAMURAI and Golden Calendar but omitted from TenSquare3; omission is not absence evidence.
+- Full grid: 2,141 not researched, 107 indexed/unverified, 1,221 verified no-entry, 143 conditional, 94 conflicts, 12 save-dependent, 260 cross-checked. Fusion forecast: 137 not researched.
+- Source ledger now registers `samuraiAugust`; existing `goldenCalendar` and `tenSquareFusionForecast` entries are reused. All claims remain guide-based; no direct Switch capture.
+- Continue in bounded month/category batches. Do not restart the early or late datebooks, rewrite completed classifications, create duplicate canonical domains, integrate into the app, change saves/localStorage, merge PR #87 or deploy. Re-fetch branch and PR before the next batch.
