@@ -320,3 +320,8 @@ The full-game research branch now has all 31 August fusion-forecast cells classi
 ### Full-game research update — August–September fusion forecasts (2026-12-02)
 
 All 61 August–September fusion-forecast cells are now classified: 34 source-cross-checked, two unresolved August conflicts and 25 source-scoped no-entry. Fusion forecast has 107 not-researched cells remaining; the full 3,978-cell grid has 2,111. Guide/platform caveats and the two conflicts remain documented in `SOURCES.md` and `FULL_GAME_RESEARCH_DATABASE.md`.
+
+
+### Full-game research update — September classroom and cooking (2026-12-02)
+
+September's 30 classroom/cooking cells are now classified: seven cross-checked, three conditional lunch events and 20 source-scoped no-entry. The existing canonical school-answer and cooking records were reused. Classroom/cooking has 144 not-researched cells remaining; the full calendar grid has 2,091. The three Secret Laboratory-gated lunch opportunities remain conditional.
