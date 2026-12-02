@@ -19,7 +19,7 @@
 
 - Audit all 31 dates and keep research status, evidence status and personal save completion separate. Empty arrays and guide omissions are not verified absences.
 - Target North American/USA Nintendo Switch Persona 4 Golden. Record source-platform and access limitations. Neoseeker direct page retrieval can return 403; Zoel/KADFC are Vita, TenSquare3 is XBSX-labelled, PlayStationTrophies is PS4, and the Golden calendar is Japanese guidebook-derived. No direct Switch observation is claimed unless actually performed.
-- Maximum seven-day-ahead spoiler boundary. Show current-day names/details; preserve the existing localStorage and personal progress. No save/schema migrations without asking.
+- Maximum seven-day spoiler boundary (seven days ahead). Show current-day names/details; preserve the existing localStorage and personal progress. No save/schema migrations without asking.
 - Preserve JSON backup/restore, all 13 calendar categories and seven classification states. No unrelated features before July's calendar audit is complete.
 - Focused GitHub feature branches and PRs. Verify the exact PR head/tree before merge; after merge independently verify main smoke and GitHub Pages deployment. GitHub Pages only; never Netlify.
 
