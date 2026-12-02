@@ -665,6 +665,7 @@ Object.assign(julyShopStockAudit,{
 });
 
 function calendarCoverageDatebookRecord(date) {
+  if (typeof earlyCalendarResearchDates !== "undefined" && earlyCalendarResearchDates[date]) return earlyCalendarResearchDates[date];
   if (typeof mayCalendarData !== "undefined" && mayCalendarData[date]) return mayCalendarData[date];
   if (typeof juneCalendarData !== "undefined" && juneCalendarData[date]) return juneCalendarData[date];
   if (typeof julyCalendarData !== "undefined" && julyCalendarData[date]) return julyCalendarData[date];
@@ -755,7 +756,8 @@ function calendarCoverageForDate(date) {
     }
     if (key === "fusionForecast" && month === "06" && juneFusionForecastVerifiedNoEntryDates.includes(date)) status = "verified_no_entry";
     if (key === "classroomCooking" && date === "2011-06-13") { detail = "Classroom answer: Anaerobics (choice 1). Neoseeker June, RPG Site, Push Square, PC Gamer, Steam, GameFAQs and GameRiv agree. The SAMURAI June walkthrough lists the July 13 brain-freeze answer on June 13; its own July guide and the other school-answer references place Sphenopalatine ganglioneuralgia on July 13. Use Anaerobics on June 13. No direct North American Switch observation is claimed."; sourceLabels = ["neoseekerJune","rpgSiteAnswers","pushSquareAnswers","pcGamerAnswers","gamefaqsVitaAnswers","samuraiJune"].map(calendarCoverageSourceDisplay); }
-    rows.push({key,label,status,detail:detail || (status === "not_researched" ? "Not researched or not indexed for this date. No absence is implied." : "An entry exists in the current index; independent category-level verification is still required."),sources:sourceLabels,value});
+    const earlyCell = typeof earlyCalendarResearchCell === "function" ? earlyCalendarResearchCell(date,key) : null;
+    rows.push({key,label,status:earlyCell?.status || status,applicability:earlyCell?.applicability || record?.categoryApplicability?.[key] || "unassessed",detail:earlyCell?.detail || detail || (status === "not_researched" ? "Not researched or not indexed for this date. No absence is implied." : "An entry exists in the current index; independent category-level verification is still required."),sources:earlyCell?.sources || sourceLabels,value:earlyCell?.value ?? value});
   };
   for (const [key,label,field] of calendarCoverageCategoryDefinitions) {
     let value = record ? record[field] : null;
@@ -967,6 +969,8 @@ function calendarCoverageForDate(date) {
 }
 function calendarCoverageAllDates() {
   const dates = [];
+  for(let day=11;day<=30;day++) dates.push("2011-04-"+String(day).padStart(2,"0"));
+  for(let day=1;day<=22;day++) dates.push("2011-05-"+String(day).padStart(2,"0"));
   for (let month=5;month<=11;month++) {
     const year=2011,days=new Date(Date.UTC(year,month,0)).getUTCDate();
     const first=month===5?23:1,last=month===11?30:days;
