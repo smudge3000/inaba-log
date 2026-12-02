@@ -1695,3 +1695,12 @@ Next work order:
 5. Save and synchronize all completed research/data and update README.md, ROADMAP.md, SOURCES.md and this handoff. Only after the information work is saved should the comprehensive smoke pass be run on the exact final PR head. Report actual run results separately from research completion; do not claim checks passed without a run on that exact SHA.
 
 Do not merge PR #87 or deploy. Do not restart completed July categories. GitHub Pages remains the only hosting target.
+
+
+## 2026-12-02 — Full-game date applicability checkpoint
+
+The latest research branch contains a corrected route-inclusive date model. Re-fetch the live branch ref before continuing. The calendar-label envelope is 345; fixed skipped labels total 39 (December 27–30, January 5, January 7–8, and February 16–March 18); 306 date labels are reachable on at least one supported route. This is not an ordinary free-time day count. The 13-category cross-product target is 3,978 potential date/category cells; the existing 2,496 classifications remain untouched.
+
+Important correction: January 4 and January 6 are reached story-occupied dates. January 5 and January 7–8 are skipped. January 9 is a reached return/story date; ordinary schedules resume January 10. Do not restore the old Jan 4–8 five-day skip. December 9–23 is route-conditional and the early-clear destination remains disputed (Dec 23 vs Dec 24). The current app `coverageDates()` 311 projection is not a valid full-game denominator.
+
+Next: research April 11–30 and May 1–22; then complete December/January category-level evidence, February 1–15 and March 19–20; expand the existing matrix in batches without restarting May–July. Keep applicability distinct from the seven evidence statuses. No app integration, test changes, save/localStorage changes, merge or deployment was made in this checkpoint.
