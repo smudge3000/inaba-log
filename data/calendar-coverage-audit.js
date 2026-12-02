@@ -784,7 +784,17 @@ function calendarCoverageForDate(date) {
     const earlyCell = typeof earlyCalendarResearchCell === "function" ? earlyCalendarResearchCell(date,key) : null;
     const lateCell = typeof lateCalendarResearchCell === "function" ? lateCalendarResearchCell(date,key) : null;
     const evidenceCell = earlyCell || lateCell;
-    rows.push({key,label,status:evidenceCell?.status || status,applicability:evidenceCell?.applicability || record?.categoryApplicability?.[key] || calendarCoverageDateApplicability(date,key),detail:evidenceCell?.detail || detail || (status === "not_researched" ? "Not researched or not indexed for this date. No absence is implied." : "An entry exists in the current index; independent category-level verification is still required."),sources:earlyCell?.sources || (lateCell?.sources || sourceLabels).map(calendarCoverageSourceDisplay),value:evidenceCell?.value ?? value});
+    const lateCanonicalClassroom = key === "classroomCooking" && lateCell && date >= "2011-12-01";
+    const lateCanonicalBooks = key === "books" && lateCell && date >= "2011-12-01";
+    const finalStatus = lateCanonicalClassroom ? (answers.length ? "source_cross_checked" : "verified_no_entry") : lateCanonicalBooks ? (datedBooks.length ? "indexed_unverified" : "verified_no_entry") : evidenceCell?.status || status;
+    const finalValue = lateCanonicalClassroom ? answers : lateCanonicalBooks ? datedBooks : evidenceCell?.value ?? value;
+    const finalDetail = lateCanonicalClassroom
+      ? (answers.length ? "The dated classroom/exam/cooking answer is read from canonical data/daily-life.js via answerRows(date), not duplicated in the late research file. The date and answer are cross-checked against the Golden Calendar and TenSquare3 dated walkthrough." : "No dated classroom answer, exam question or boxed-lunch preparation exists in the canonical data/daily-life.js records for this date; the complete consulted Golden Calendar and TenSquare3 date tables also list no such prompt. This is a source-scoped no-entry, not a claim that no ordinary school or home activity occurs.")
+      : lateCanonicalBooks
+        ? (datedBooks.length ? "A dated book acquisition exists in the canonical book records; verify the route/stock condition against the source." : "The canonical book acquisition list and complete TenSquare3 Books catalogue have no new book acquisition dated after November 1. Reading books already owned remains possible.")
+        : evidenceCell?.detail || detail || (status === "not_researched" ? "Not researched or not indexed for this date. No absence is implied." : "An entry exists in the current index; independent category-level verification is still required.");
+    const finalApplicability = lateCanonicalClassroom ? (answers.length ? "available" : "not_applicable") : lateCanonicalBooks ? (datedBooks.length ? "available" : "not_applicable") : evidenceCell?.applicability || record?.categoryApplicability?.[key] || calendarCoverageDateApplicability(date,key);
+    rows.push({key,label,status:finalStatus,applicability:finalApplicability,detail:finalDetail,sources:earlyCell?.sources || (lateCell?.sources || sourceLabels).map(calendarCoverageSourceDisplay),value:finalValue});
   };
   for (const [key,label,field] of calendarCoverageCategoryDefinitions) {
     let value = record ? record[field] : null;
