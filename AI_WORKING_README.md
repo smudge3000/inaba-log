@@ -1,37 +1,52 @@
-# CURRENT HANDOFF — v0.8.23 live; PR #85 July phone invitation audit in progress (2026-12-02)
+# CURRENT HANDOFF — v0.8.24 live; June–July Playthrough Readiness next (2026-12-01)
 
 ## Repository and publication
 
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
-- Current main commit: `5eb388b02192e7a637c84b70b9c478dc04fe099d` (PR #84 squash merge).
-- Main app version: v0.8.23; live service-worker cache: `inaba-web-v0823-july-day-off-invitations-1`.
-- PR #84 exact-candidate smoke #1363 [run 46788567601](https://github.com/smudge3000/p0gger0n1/actions/runs/46788567601) passed **769/769**. Its PR merge checkout tree exactly matched candidate head `79a28eceaa9c3a6ea4a6dd1adc58b30a2996ef74`.
-- Post-merge main smoke #1364 [run 46790859309](https://github.com/smudge3000/p0gger0n1/actions/runs/46790859309) passed **769/769**; GitHub Pages deployment #131 [run 46790857426](https://github.com/smudge3000/p0gger0n1/actions/runs/46790857426) succeeded. The deployed artifact contains the v0.8.23 visible/accessibility version label and cache `inaba-web-v0823-july-day-off-invitations-1`. No manual browser visual QA is claimed.
-- PR #84 published the July special day-off invitation audit: July 3 source conflict, July 17 conditional activity, and 29 source-scoped verified no-entry dates. Preserve the July 2 Sun phone trigger, July 15 Strength room-entry trigger and July 17 accepted activity as separate records.
-- PR #85 candidate: branch `audit/july-phone-invitations`, proposed app v0.8.24 and cache `inaba-web-v0824-july-phone-invitations-1`. It audits all 31 July phone-invitation dates: July 2 and July 15 are source conflicts; the other 29 are source-scoped verified no-entry. It separately audits all 31 invitation-trigger dates: July 1 Yosuke text is conditional, July 2 Sun / July 3 Jester Phone1 marker / July 15 Strength trigger are source conflicts, and 27 dates are source-scoped verified no-entry.
-- Preserve July 2 phone trigger versus July 3 accepted Sun activity; the Golden calendar's July 3 Phone1 marker is under Jester; TenSquare3's three July 3 phone-call rows are separately indexed and not proven to be the original invitation trigger.
-- Preserve July 15 room-entry trigger versus July 17 activity. Strength rank requirements differ across Football/Soccer and Basketball guides; do not encode a universal rank threshold. July 1 Yosuke's movie text remains a separate invitation trigger; its optional outing remains on July 16.
-- Current priorities after the phone-invitation audit: invitation triggers/prerequisites, missable reminders/rewards, conditional evening activities, then date-specific walkthrough references. Do not restart July books, shop stock, NPC research, job shifts, optional outings or special day-off invitations.
+- Current main commit: `ca64427297587d06be27d28c07a8838448b66063` (PR #85 squash merge).
+- Live app version: v0.8.24; service-worker cache: `inaba-web-v0824-july-phone-invitations-1`.
+- PR #85 exact-candidate smoke #1369 [run 46791914083](https://github.com/smudge3000/p0gger0n1/actions/runs/46791914083) passed **771/771**. Post-merge main smoke #1370 [run 46797026241](https://github.com/smudge3000/p0gger0n1/actions/runs/46797026241) passed **771/771**. GitHub Pages deployment #132 [run 46797024031](https://github.com/smudge3000/p0gger0n1/actions/runs/46797024031) succeeded; deployed artifact confirms version label and cache. No manual browser visual QA is claimed.
+- PR #85 completed all 31 July phone-invitation dates and all 31 invitation-trigger dates. Preserve July 2 Sun trigger / July 3 accepted activity; July 3 Jester Phone1 and the three separate TenSquare3 call entries; July 15 Strength room-entry trigger / July 17 accepted activity. Do not invent a universal Strength-rank threshold.
 
-## Audit and QA safeguards
+## Product direction — authoritative
 
-- Audit all 31 dates and keep research status, evidence status and personal save completion separate. Empty arrays and guide omissions are not verified absences.
-- Target North American/USA Nintendo Switch Persona 4 Golden. Record source-platform and access limitations. Neoseeker direct page retrieval can return 403; Zoel/KADFC are Vita, TenSquare3 is XBSX-labelled, PlayStationTrophies is PS4, and the Golden calendar is Japanese guidebook-derived. No direct Switch observation is claimed unless actually performed.
-- Maximum seven-day spoiler boundary (seven days ahead). Show current-day names/details; preserve the existing localStorage and personal progress. No save/schema migrations without asking.
-- Preserve JSON backup/restore, all 13 calendar categories and seven classification states. No unrelated features before July's calendar audit is complete.
-- Focused GitHub feature branches and PRs. Verify the exact PR head/tree before merge; after merge independently verify main smoke and GitHub Pages deployment. GitHub Pages only; never Netlify.
+The user's first, completionist Persona 4 Golden playthrough is the primary purpose of Inaba Log. The most important output is practical day-by-day guidance, not more coding activity or an encyclopedia for its own sake.
 
-## User progress and spoiler boundary
+**Immediate milestone: June + July Playthrough Readiness.** The user says May is nearly complete and they are heading into June. Make all of June 1–30 and July 1–31 actionable and comprehensive before the user starts June. Confirm the current in-game date from the latest user report; old May 28 checkpoint is historical and must not be assumed current.
 
-- User reports the in-game date is **May 28, 2011**.
-- Keep the seven-day-ahead spoiler boundary. Show current-day names/details and actionable information through June 4.
-- May 29 Witch Detective/book event is already known to the user; do not repeat completed May book research.
-- May 29: Strength outing / Witch Detective remains save-dependent; the user already knows the book event.
-- **June 4 is the current-dungeon rescue deadline** and now appears in the datebook. It is conditional on the save: if Kanji has already been rescued, the deadline no longer applies.
-- June 3 Quest 20 can award **The Punk's Way** after Quest 18; it is not a June 11-only book event. Preserve the Switch guide's rain caveat as a source disagreement and do not use Inaba Trout if it is being saved for Quest 32.
+**Research-first, incremental workflow:**
+1. Establish or reuse the stable data structure and audit categories.
+2. Research a coherent date/category slice fully before implementation.
+3. Reconcile source disagreements; record provenance, platform, confidence, prerequisites, route alternatives and conditions.
+4. Implement a coherent, verified batch rather than coding after every small discovery.
+5. Run regression tests and inspect the user-facing Daily Plan/datebook output.
+6. Publish through GitHub Pages and verify the exact deployed artifact.
+Do not wait until the entire game has been researched before publishing useful milestones. Do not let tiny PR/version cycles displace research and playthrough readiness.
 
+**Daily guide must distinguish:** actionable today; conditional/save-dependent; preparation for later; missable reminders/rewards; optional activities; and the user's own completed progress. Research status, source confidence and personal save completion are independent. A guide candidate is never a guarantee.
+
+## Immediate June–July work
+
+- **June 1–30:** 390/390 date/category rows are classified (0 not researched, 30 indexed/unverified, 265 verified no entry, 49 source conflicts, 34 source cross-checked, 9 conditional, 3 save-dependent). This does NOT mean the month is fully reconciled or all guidance is actionable. All 30 job-shift rows remain source conflicts; 27 walkthrough references are indexed/unverified and three are source conflicts. Audit practical daily guidance, retain uncertainty, and do not silently promote unresolved claims.
+- **July 1–31:** 403 rows across all 13 categories. Substantial research is already published for books, shop stock/TV Shopping, named NPC candidates, job shifts, optional outings, special day-off invitations, phone invitations and invitation triggers. Do not restart those audits.
+- **Remaining July priorities:** missable reminders/rewards; conditional evening activities; date-specific walkthrough references. Audit all 31 dates and preserve all 13 categories/seven research states.
+- **Deliverable:** a reconciled June–July readiness review, then coherent implementation batches and full regression checks. Both months should be ready before the user enters June.
+- After June–July: resume the broader game-wide calendar and completionist scope (Social Links, quests/books, Personas/fusion/skill cards, dungeons/combat, collectibles/activities, endings and NG+). Keep the daily guidance spoiler boundary at seven days. December–January calendar research still requires separate explicit authorization.
+
+## Permanent safeguards
+
+- Target North American/USA Nintendo Switch Persona 4 Golden. Preserve Vita, XBSX, PS4/PC and Japanese-guidebook caveats.
+- Maximum seven-day-ahead spoiler boundary. Never expose future identity/story detail beyond the existing rule.
+- Never fabricate NPC availability, locations, prerequisites, absences or guaranteed appearances. Empty arrays are not evidence.
+- Preserve all 13 calendar categories and seven classification states; distinguish source confidence from save progress.
+- No save/schema migration without asking. Preserve localStorage, JSON backup/restore, personal progress defaults and encounter confirmation.
+- Never automatically store job acceptance, invitation acceptance or completed shifts.
+- Focused GitHub feature branches and PRs. Verify exact PR head/tree before merge; after merge verify main smoke and GitHub Pages deployment. GitHub Pages only; never Netlify.
+- Every substantial project update starts with a plain-English TL;DR and ends with a fresh, complete, copy-ready continuation prompt for the next chat.
+
+## Merged and candidate work
 ## Merged and candidate work
 
 ### PR #75 and #76
@@ -716,27 +731,17 @@ Verified published baseline on 2026-11-29:
 - Never copy guide prose or artwork. Summarize facts independently and check licensing before importing third-party data.
 - External sources may contain major spoilers or unconfirmed characters. Research privately and only surface safe, verified information.
 
-## 20. Current priorities and known unfinished work (2026-11-29)
+## 20. Current priorities and known unfinished work (authoritative order in top handoff)
 
-The authoritative next sequence is also recorded at the top of ROADMAP.md.
+The authoritative sequence is at the top of this file and in ROADMAP.md. Older dated handoffs below are retained as history, not active instructions.
 
-1. Finish the focused Persona acquisition/prerequisite audit and project-wide screen-level spoiler gates on the v0.8.0 candidate branch. Do not call it accepted or live until CI passes, the user authorizes the merge, and GitHub Pages deployment is verified.
-2. After that work is accepted and merged, begin the fishing and bug-catching tracker.
-3. Gardening and harvest planner.
-4. Shopping and item guide.
-5. Search improvements and connected trackers.
-6. Remaining Persona levels toward the all-205 compendium.
-7. Optional activities and collections.
-8. December–January calendar expansion remains a separate authorization gate and is not the next project task.
+1. Complete the June 1–30 practical playthrough-readiness audit, retaining all source conflicts and unverified walkthrough references.
+2. Finish July 1–31 missable reminders/rewards, conditional evening activities and date-specific walkthrough references. Reuse, do not restart, already completed July categories.
+3. Reconcile June and July into a coherent day-by-day guide, implement in research batches, test the exact PR head and verify the GitHub Pages publication.
+4. Only after June–July readiness, return to broader calendar and completionist research: Social Links, quests/books, Personas/fusion/skill cards, dungeons/combat, collectibles/side activities, endings and NG+.
+5. December–January calendar research remains separately authorized.
 
-Unfinished Persona work:
-- 14 route-existence disagreements remain unresolved: 13 profiles have no candidate pool assigned and Phoenix has disputed candidate pools. Two additional location-only disagreements affect Legion and Shiisaa. Do not invent dungeon pools or flatten source claims.
-- Nine Ailment eligible-category sets remain provisional; four Support category sets remain disputed.
-- One skill-name terminology disagreement and one 241-versus-240 recipe-count disagreement remain documented.
-- Skill-card locations and recipe-specific inherited-skill chains are not integrated.
-- Triangle Spread and the remaining 115 full Persona profiles remain deferred.
-
-Do not silently reorder this queue or use the live v0.7.9 site as evidence that the v0.8.0 screen-level spoiler fix is already deployed.
+The full-game reference scope is important, but it must not displace the immediate first-playthrough guidance milestone or expose future story details outside the seven-day boundary.
 
 ## 21. Documentation is part of every site update
 
@@ -784,6 +789,8 @@ Final pre-edit checklist:
 - [ ] README, roadmap, and source ledger updates included in the same PR where applicable.
 
 ## 23. Working README update history
+
+- **2026-12-01:** Reoriented the authoritative handoff to first-playthrough guidance and June–July readiness. Adopted research-first, incremental implementation; separated actionable/conditional/preparation/missable/optional guidance from source confidence and personal completion; refreshed the v0.8.24 publication checkpoint after PR #85. No app, data, save, version or cache changes in this documentation-only branch.
 
 - **2026-11-29:** Initial `AI_WORKING_README.md` created and merged in PR #19. Established mandatory reading, repository workflow, spoiler protections, save/offline compatibility, testing, and continuation handoffs.
 - **2026-11-29:** Expanded the document into a living project handoff after auditing the current `main` branch, roadmap, source ledger, Persona research specification, app entry point, data modules, strategist, coverage audit, tests, and service worker. Added current architecture, data coverage, release baseline, source caveats, known documentation discrepancy, next priorities, and mandatory same-PR documentation updates.
