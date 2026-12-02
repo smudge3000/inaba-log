@@ -769,6 +769,73 @@ const septemberClassroomCookingAudit = {
   "2011-09-30": { status: "verified_no_entry", detail: "No dated classroom answer, exam question or boxed-lunch preparation is listed for September 30 in the reviewed Golden Calendar, complete classroom-answer references or dated lunch indexes.", sources: ["goldenCalendar","rpgSiteAnswers","pushSquareAnswers","pcGamerAnswers","gamefaqsVitaAnswers","gameRivAnswers","tenSquare3LunchXbsx"] }
 };
 
+const octoberFusionForecastAudit = {
+  "2011-10-01": { status: "source_cross_checked", detail: "Use a Hermit-Arcana Persona as a fusion material; learn a Recovery skill and receive increased Social Link bonus EXP.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-02": { status: "verified_no_entry", detail: "No October 2 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-03": { status: "source_cross_checked", detail: "No material condition; random skill change.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-04": { status: "source_cross_checked", detail: "No material condition; stats increase.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-05": { status: "source_cross_checked", detail: "No material condition; stats increase.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-06": { status: "verified_no_entry", detail: "No October 6 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-07": { status: "verified_no_entry", detail: "No October 7 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-08": { status: "source_cross_checked", detail: "Fuse Raphael; learn Mind Charge.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-09": { status: "verified_no_entry", detail: "No October 9 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-10": { status: "verified_no_entry", detail: "No October 10 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-11": { status: "source_cross_checked", detail: "No material condition; random skill change.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-12": { status: "source_cross_checked", detail: "No material condition; stats increase.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-13": { status: "verified_no_entry", detail: "No October 13 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-14": { status: "verified_no_entry", detail: "No October 14 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-15": { status: "verified_no_entry", detail: "No October 15 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-16": { status: "source_cross_checked", detail: "Use Justice- and Priestess-Arcana Personas as fusion materials; learn Repel Fire.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-17": { status: "verified_no_entry", detail: "No October 17 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-18": { status: "verified_no_entry", detail: "No October 18 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-19": { status: "verified_no_entry", detail: "No October 19 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-20": { status: "verified_no_entry", detail: "No October 20 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-21": { status: "source_cross_checked", detail: "Use an Empress-Arcana Persona as a fusion material; stats increase and Social Link bonus EXP increases.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-22": { status: "source_cross_checked", detail: "No material condition; stats increase.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-23": { status: "source_cross_checked", detail: "No material condition; increased Social Link bonus EXP. Both forecast tables print Monday for October 23, 2011, although the date is Sunday; preserve the date/effect and treat the weekday as a shared source typo.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-24": { status: "verified_no_entry", detail: "No October 24 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-25": { status: "source_cross_checked", detail: "Fuse Garuda; stats increase, Social Link bonus EXP increases and Spell Master is learned.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-26": { status: "source_cross_checked", detail: "No material condition; random skill change.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-27": { status: "verified_no_entry", detail: "No October 27 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-28": { status: "verified_no_entry", detail: "No October 28 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-29": { status: "verified_no_entry", detail: "No October 29 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-30": { status: "verified_no_entry", detail: "No October 30 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-10-31": { status: "source_cross_checked", detail: "No material condition; random skill change.", sources: ["goldenCalendar","tenSquareFusionForecast"] }
+};
+
+const novemberFusionForecastAudit = {
+  "2011-11-01": { status: "verified_no_entry", detail: "No November 1 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-02": { status: "source_cross_checked", detail: "Use Cerberus as a fusion material; stats increase and Samarecarm is learned.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-03": { status: "source_cross_checked", detail: "No material condition; increased Social Link bonus EXP and random skill change.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-04": { status: "source_cross_checked", detail: "No material condition; stats increase.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-05": { status: "verified_no_entry", detail: "No November 5 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-06": { status: "verified_no_entry", detail: "No November 6 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-07": { status: "source_cross_checked", detail: "No material condition; random skill change.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-08": { status: "source_cross_checked", detail: "Fuse Daisoujou; learn Mind Charge.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-09": { status: "source_cross_checked", detail: "No material condition; random skill change.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-10": { status: "verified_no_entry", detail: "No November 10 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-11": { status: "source_cross_checked", detail: "No material condition; stats increase.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-12": { status: "source_cross_checked", detail: "Use a Magician-Arcana Persona as a fusion material; learn an Elec skill and receive increased Social Link bonus EXP.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-13": { status: "source_cross_checked", detail: "No material condition; stats increase and random skill change.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-14": { status: "verified_no_entry", detail: "No November 14 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-15": { status: "source_cross_checked", detail: "Fuse Siegfried; learn Enduring Soul and receive increased stats.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-16": { status: "verified_no_entry", detail: "No November 16 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-17": { status: "verified_no_entry", detail: "No November 17 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-18": { status: "source_cross_checked", detail: "No material condition; stats increase.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-19": { status: "source_cross_checked", detail: "Fuse Nebiros; learn Ali Dance and receive increased Social Link bonus EXP.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-20": { status: "source_cross_checked", detail: "No material condition; stats increase.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-21": { status: "verified_no_entry", detail: "No November 21 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-22": { status: "verified_no_entry", detail: "No November 22 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-23": { status: "verified_no_entry", detail: "No November 23 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-24": { status: "source_cross_checked", detail: "Fuse Kartikeya; learn Angelic Grace.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-25": { status: "verified_no_entry", detail: "No November 25 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-26": { status: "source_cross_checked", detail: "Fuse a Magician-Arcana Persona; learn Marakukaja.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-27": { status: "verified_no_entry", detail: "No November 27 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-28": { status: "verified_no_entry", detail: "No November 28 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-29": { status: "verified_no_entry", detail: "No November 29 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] },
+  "2011-11-30": { status: "verified_no_entry", detail: "No November 30 fusion forecast is listed in the complete Golden Calendar or TenSquare3 Daily Fusion Forecast tables. This is a source-scoped no-entry only.", sources: ["goldenCalendar","tenSquareFusionForecast"] }
+};
+
 const julyShopStockAudit = Object.fromEntries(Array.from({length:31},(_,i)=>{
   const date="2011-07-"+String(i+1).padStart(2,"0");
   return [date,{status:"indexed_unverified",detail:"The reviewed July daily walkthrough and Tanaka schedule do not itemize a date-specific stock change for this date. This remains indexed/unverified, not a verified absence; do not infer that every shop's stock is unchanged.",sources:julyShopStockSources}];
@@ -875,6 +942,8 @@ function calendarCoverageForDate(date) {
     if (key === "fusionForecast" && month === "08" && augustFusionForecastAudit[date]) status = augustFusionForecastAudit[date].status;
     if (key === "fusionForecast" && month === "09" && septemberFusionForecastAudit[date]) status = septemberFusionForecastAudit[date].status;
     if (key === "classroomCooking" && month === "09" && septemberClassroomCookingAudit[date]) status = septemberClassroomCookingAudit[date].status;
+    if (key === "fusionForecast" && month === "10" && octoberFusionForecastAudit[date]) status = octoberFusionForecastAudit[date].status;
+    if (key === "fusionForecast" && month === "11" && novemberFusionForecastAudit[date]) status = novemberFusionForecastAudit[date].status;
     if (key === "fusionForecast" && month === "06" && [2,3,4,7,9,10,12,13,14,21,24,28,30].some(day => date === "2011-06-"+String(day).padStart(2,"0"))) {
       status = "source_cross_checked";
       sourceLabels = ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
@@ -1042,6 +1111,14 @@ function calendarCoverageForDate(date) {
       value = septemberFusionForecastAudit[date].detail;
       detail = septemberFusionForecastAudit[date].detail;
       sourceLabels = septemberFusionForecastAudit[date].sources.map(calendarCoverageSourceDisplay);
+    } else if (key === "fusionForecast" && month === "10" && octoberFusionForecastAudit[date]) {
+      value = octoberFusionForecastAudit[date].detail;
+      detail = octoberFusionForecastAudit[date].detail;
+      sourceLabels = octoberFusionForecastAudit[date].sources.map(calendarCoverageSourceDisplay);
+    } else if (key === "fusionForecast" && month === "11" && novemberFusionForecastAudit[date]) {
+      value = novemberFusionForecastAudit[date].detail;
+      detail = novemberFusionForecastAudit[date].detail;
+      sourceLabels = novemberFusionForecastAudit[date].sources.map(calendarCoverageSourceDisplay);
     } else if (key === "fusionForecast" && month === "08" && augustFusionForecastAudit[date]) {
       value = augustFusionForecastAudit[date].detail;
       detail = augustFusionForecastAudit[date].detail;
