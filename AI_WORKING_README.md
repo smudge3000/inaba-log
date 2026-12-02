@@ -1,20 +1,20 @@
-# CURRENT HANDOFF — v0.8.21 live; PR #83 July optional-outings audit in progress (2026-12-02)
+# CURRENT HANDOFF — v0.8.22 live; PR #84 July special day-off invitation audit in progress (2026-12-02)
 
 ## Repository and publication
 
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
-- Current main commit: `190295452519e1c41eda8eddb4e8045fd6a5006d` (PR #82 squash merge).
-- Main app version: v0.8.21; live service-worker cache: `inaba-web-v0821-july-job-shifts-1`.
-- Post-merge main smoke #1350 [run 46778089126](https://github.com/smudge3000/p0gger0n1/actions/runs/46778089126) passed **765/765**; GitHub Pages deployment #129 [run 46778087498](https://github.com/smudge3000/p0gger0n1/actions/runs/46778087498) succeeded. No manual browser visual QA is claimed.
+- Current main commit: `ab4adab569514428be1c3168d6f197ed42999fe3` (PR #83 squash merge).
+- Main app version: v0.8.22; live service-worker cache: `inaba-web-v0822-july-optional-outings-1`.
+- Post-merge main smoke #1358 [run 46786123331](https://github.com/smudge3000/p0gger0n1/actions/runs/46786123331) passed **768/768**; GitHub Pages deployment #130 [run 46786121601](https://github.com/smudge3000/p0gger0n1/actions/runs/46786121601) succeeded. No manual browser visual QA is claimed.
 - PR #82 merged and published: “Complete July 1–31 part-time job shift audit.” All 31 job-shift rows remain source conflicts because the Pub Dishwasher gate/pay disagreement is unresolved; this does not mean every other job schedule is disputed.
-- Current candidate: branch `audit/july-optional-outings`, proposed PR #83, app version v0.8.22 and cache `inaba-web-v0822-july-optional-outings-1`. It is not merged or live. Verify the final exact branch head and its smoke run before any merge.
-- PR #83 classifies all 31 July other-optional-outings dates and records the July 1 Yosuke movie invitation trigger as a separate indexed note, still awaiting its own trigger-specific audit. Candidate July counts: 172 not researched, 56 indexed/unverified, 72 verified no entry, 42 source conflicts, 45 source cross-checked, 15 conditional and 1 save-dependent. The wider candidate matrix: 1,564 not researched, 233 indexed/unverified, 409 verified no entry, 155 source conflicts, 87 source cross-checked, 37 conditional and 11 save-dependent.
+- PR #83 merged and published the July other-optional-outings audit as v0.8.22. Candidate and live July counts: 172 not researched, 56 indexed/unverified, 72 verified no entry, 42 source conflicts, 45 source cross-checked, 15 conditional and 1 save-dependent. The wider 2,496-row matrix: 1,564 not researched, 233 indexed/unverified, 409 verified no entry, 155 source conflicts, 87 source cross-checked, 37 conditional and 11 save-dependent.
+- Current candidate: branch `audit/july-day-off-invitations`, proposed PR #84, app version v0.8.23 and cache `inaba-web-v0823-july-day-off-invitations-1`. It classifies all 31 July day-off invitation dates: July 3 source conflict, July 17 conditional, and the other 29 dates source-scoped verified no-entry. Exact-head smoke is pending.
 - Optional outing findings: July 9 and 12 neighborhood scooter rides; July 16 Yosuke's Dumminator II movie outing; July 26–28 scooter-route disagreement on long-ride timing/type across standard, New Game Plus and Steam guide routes. July 1's room-entry text is the invitation trigger, not the outing. Keep scooter ride count, Courage, Okina access, route and unlock state conditional.
 - July 2–3 Sun invitation timing, July 3 day-off weekday/date discrepancy, July 15 club-dependent Strength requirements, July 16 study candidate-list disagreement and July 17 conditional group study/invitation remain unresolved and must be preserved.
 - PR #79 published July books and shop stock; PR #81 published named July daytime/nighttime NPC candidates; PR #82 published July job shifts. Do not restart these audits.
-- Keep the seven-day spoiler boundary (seven days ahead). No unrelated app features until July is complete. Remaining priorities, in order: special day-off invitations; phone invitations; invitation triggers and prerequisites; missable reminders/rewards; conditional evening activities; and date-specific walkthrough references. Audit all 31 dates across all 13 categories and preserve all seven states.
+- Keep the seven-day spoiler boundary (seven days ahead). No unrelated app features until July is complete. Remaining priorities, in order: phone invitations; invitation triggers and prerequisites; missable reminders/rewards; conditional evening activities; and date-specific walkthrough references. Audit all 31 dates across all 13 categories and preserve all seven states.
 
 
 ## User progress and spoiler boundary
