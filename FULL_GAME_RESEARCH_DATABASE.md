@@ -246,3 +246,37 @@ The existing `app/coverage.js` helper returns 311 dates after excluding February
 Platform evidence: the Japanese-guidebook-derived Golden calendar supplies the broad date schedule but warns of possible date discrepancies; SAMURAI GAMERS and English Golden walkthroughs provide supplementary date-specific evidence. RPG Site and SlashGear support broad Switch-port gameplay parity, not direct Switch verification of every date-specific activity. See the new calendar-universe section in `SOURCES.md` for source limitations.
 
 The exhaustive Git tree audit is now complete: 37 original tracked files were verified with an untruncated recursive tree; the new research-only date-universe file brings the branch to 38 files. It is not loaded by the application.
+
+
+## Date applicability and full-game matrix denominator — 2026-12-02
+
+A second-pass applicability audit corrects the initial date-universe model. The January transition is not one continuous January 4–8 skip: the detailed Golden walkthrough records January 4 and January 6 as reached, story-occupied dates, with January 5 skipped between them and January 7–8 skipped after January 6. January 9 is a reached story/return date; ordinary activities resume January 10. The earlier five-day skip interval is superseded.
+
+### Corrected counts
+
+- Calendar-label envelope: **345** (April 11, 2011–March 20, 2012 inclusive).
+- Fixed skipped labels: **39** (December 27–30: 4; January 5: 1; January 7–8: 2; February 16–March 18: 32).
+- Route-inclusive date labels reachable on at least one supported route: **306** (345 − 39). This includes story-occupied, restricted and route-conditional dates; it is not 306 ordinary free-time days and not a claim that every route visits all 306.
+- Existing date/category matrix: **192 × 13 = 2,496** classifications, preserved unchanged.
+- Full route-inclusive cross-product audit grid: **306 × 13 = 3,978 potential date/category cells**. The remaining expansion is **114 dates / 1,482 potential cells**. This is a research grid, not a count of 3,978 activity opportunities.
+
+### Applicability is separate from evidence status
+
+Keep the existing seven evidence classifications intact. Each date/category cell needs a separate applicability assessment: ordinary opportunity, restricted/story-occupied, route-conditional, save-dependent, or not applicable. A category that cannot occur because the date has no corresponding free-time slot must not be called a verified no-entry result. A blank record is still unknown. Do not add rows for fixed skipped dates to the 306-date grid; retain those dates in the 345-label universe and transition ledger.
+
+### December and January findings
+
+- December 3–7 is story-occupied; ordinary activities resume December 8.
+- December 9–23 is route-conditional: clearing Magatsu Inaba early skips the remaining dates. Sources disagree on the exact return label (December 23 versus December 24); preserve both candidates. December 22 is a commonly cited conservative cutoff for preserving the Christmas Eve event, distinct from the absolute December 24 dungeon deadline.
+- December 25 is a fixed story day. December 26 is restricted after school and advances to December 31. December 27–30 are fixed skipped labels.
+- January 1–2 are special restricted New Year dates, not ordinary day/night schedules. January 3–4 are story-occupied; January 5 is skipped; January 6 is story-occupied; January 7–8 are skipped; January 9 is a reached return/story date. Normal activity schedules resume January 10.
+
+### Existing application projection correction
+
+`coverageDates()` currently returns 311 labels because it excludes February 15–March 19. It includes seven fixed skipped labels (December 27–30 and January 5, January 7–8) and omits the two story-only labels February 15 and March 19. The 311 projection is therefore neither the full route-inclusive grid nor the ordinary free-time denominator. Do not reuse it as either.
+
+### Platform and source limits
+
+The GameFAQs RagingTasmanian guide appears under a Switch listing, but its guide body explicitly identifies itself as a Vita walkthrough. TenSquare3 December/January pages are XBSX-labelled. Both are useful Golden chronology cross-checks, not direct North American Switch capture. The Japanese-guidebook-derived calendar explicitly warns that dates and availability can be discrepant. The December early-clear destination conflict remains open pending direct target-build observation.
+
+The applicability rules and transition records live in research-only `data/calendar-date-universe.js`; the file is not loaded by the app. No app, save, localStorage, default, deployment or existing 2,496-row matrix change was made.
