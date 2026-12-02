@@ -37,7 +37,7 @@ Daily guidance must distinguish actionable today, conditional/save-dependent, pr
 
 ## July candidate reconciliation
 
-- July 403-row candidate counts after the expanded evening audit: 41 not researched, 51 indexed/unverified, 195 verified no entry, 48 source conflicts, 53 source cross-checked, 14 conditional and 1 save-dependent.
+- July 403-row candidate counts after the expanded evening audit: 41 not researched, 35 indexed/unverified, 195 verified no entry, 48 source conflicts, 69 source cross-checked, 14 conditional and 1 save-dependent.
 - Missables/preparation: July 9 rescue deadline; July 15 room-entry trigger; July 17 conditional Poly-land reward; July 18 Knowledge Rank 4 preparation target; July 25 exam rewards and Top 10 reward disagreement. July 12 optional boss and Quest 27 are optional encounter/quest content, not one-day missables.
 - Preserve July 2 Sun trigger / July 3 activity; July 3 Jester Phone1 marker and three separate TenSquare3 call rows; July 15 trigger / July 17 outing; no universal Strength-rank gate; July 26–28 scooter-route disagreements.
 - July 29–31 evening slots remain conditional on the actual Void Quest clear date, not universally blocked: the Golden calendar marks only the clear day unavailable; Neoseeker's route clears on July 29 and records the team story evening, while TenSquare3's XBSX route records a Nanako evening on July 29. Preserve the route-dependent distinction.
@@ -104,9 +104,9 @@ All counts below are research classifications, not gameplay completion.
 
 - **June 1–30 PR #87 candidate:** 390/390 rows classified; **0 not researched**, **29 indexed/unverified**, **265 verified no entry**, **19 source conflicts**, **35 source cross-checked**, **39 conditional**, **3 save-dependent**. The 30 walkthrough-reference rows comprise 27 indexed/unverified and three source-conflict dates.
 - **May 23–31 + June 1–30 PR #87 candidate:** 507/507 rows classified; **0 not researched**, **31 indexed/unverified**, **337 verified no entry**, **45 source conflicts**, **43 source cross-checked**, **43 conditional**, **8 save-dependent**.
-- **Wider 192-date / 2,496-row PR #87 candidate matrix:** **1,433 not researched**, **227 indexed/unverified**, **532 verified no entry**, **131 source conflicts**, **96 source cross-checked**, **66 conditional**, **11 save-dependent**.
+- **Wider 192-date / 2,496-row PR #87 candidate matrix:** **1,433 not researched**, **211 indexed/unverified**, **532 verified no entry**, **131 source conflicts**, **112 source cross-checked**, **66 conditional**, **11 save-dependent**.
 - June job shifts: all **30 date rows are conditional candidates**; the Pub Dishwasher date/gate/pay disagreement is localized to that job and does not make the other job schedules disputed. The 30 walkthrough-reference rows remain **27 indexed/unverified and three source conflicts**. The Vita GameFAQs Activities guide lists Dishwashing from April 23 with no stat requirement, while Golden-specific sources place Pub Dishwasher from May 25 and disagree on the gate. Keep these claims separate.
-- **July 1–31 PR #87 candidate:** 403 rows: **41 not researched**, **51 indexed/unverified**, **195 verified no entry**, **48 source conflicts**, **53 source cross-checked**, **14 conditional** and **1 save-dependent**. The optional evening-hangout category is complete across all 31 dates; books and shop-stock audits remain complete; do not restart them.
+- **July 1–31 PR #87 candidate:** 403 rows: **41 not researched**, **35 indexed/unverified**, **195 verified no entry**, **48 source conflicts**, **69 source cross-checked**, **14 conditional** and **1 save-dependent**. The optional evening-hangout category is complete across all 31 dates; books and shop-stock audits remain complete; do not restart them.
 
 ## Immediate next priorities
 
