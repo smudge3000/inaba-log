@@ -1782,3 +1782,13 @@ Next: review the remaining 2,172 not-researched early and May–November cells, 
 
 - `tests/smoke.cjs` now contains 776 `check()` assertions (previously 772). Updated the expected full-grid and May–November baseline totals after the August–September audit changes; added four checks for August forecast totals/conflicts, September forecast totals and September classroom/cooking prerequisites.
 - Full smoke suite was not run. Existing workflow triggers only `main` and `feat/**`, so this `research/**` branch does not automatically trigger it. Targeted syntax validation and the 91 forecast + 30 classroom/cooking audit-row integration check passed. Run the full 776-check suite at the next appropriate milestone, not after every documentation edit.
+
+
+## 2026-12-02 — October–November fusion forecast completion
+
+- October `fusionForecast`: 31/31 classified (14 cross-checked, 17 source-scoped no-entry).
+- November `fusionForecast`: 30/30 classified (15 cross-checked, 15 source-scoped no-entry).
+- August–November combined: 122/122 cells, 63 source-cross-checked, 2 unresolved August source conflicts, 57 source-scoped no-entry. Fusion forecast not-researched: 46.
+- Golden Calendar and TenSquare3 agree on all 29 positive October/November date/effect rows. Keep weekday metadata errors explicit: Oct 16, Oct 23, Nov 13 and Nov 20 are labelled Monday by both tables but are Sundays. Do not turn those into date/effect conflicts.
+- Full grid: 2,030 not researched, 97 indexed/unverified, 1,285 verified no-entry, 146 conditional, 94 conflicts, 12 save-dependent, 314 cross-checked.
+- `tests/smoke.cjs` now has 778 checks after adding October/November forecast regression assertions and updating aggregate expectations. Full suite not run; workflow excludes `research/**`. Run at the next appropriate milestone.
