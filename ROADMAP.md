@@ -19,16 +19,16 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 
 ### July candidate state
 
-- 403/403 rows across all 13 categories: 41 not researched, 51 indexed/unverified, 195 verified no entry, 46 source conflicts, 55 source cross-checked, 14 conditional and 1 save-dependent.
+- 403/403 rows across all 13 categories: 41 not researched, 51 indexed/unverified, 195 verified no entry, 48 source conflicts, 53 source cross-checked, 14 conditional and 1 save-dependent.
 - The missable audit separates the July 9 rescue deadline, July 15 Strength invitation trigger, July 17 conditional Poly-land reward, and July 18 Knowledge Rank 4 preparation target. July 12's optional boss and Quest 27 are optional encounter/quest content, not one-day missables. July 25 exam rewards are recorded, with a Top 10 reward disagreement preserved.
 - Keep July 2/3 Sun trigger/activity and Jester Phone1/TenSquare3 phone-call records separate; preserve July 15/17 trigger/activity and route-specific Strength rank disagreements; preserve July scooter-route/date conflicts.
-- July 1–31 optional evening-hangout research is now classified across all 31 dates: 17 source-cross-checked, 3 source conflicts (July 12, 28 and 29), 11 source-scoped no-entry and zero not-researched. Nineteen dates have named candidate groups, including 11 additional dates recovered from TenSquare3's per-link Optional Events table. Do not confuse this category with ordinary nighttime Social Link candidates or the separate optional-outings audit.
+- July 1–31 optional evening-hangout research is now classified across all 31 dates: 15 source-cross-checked, 5 source conflicts (July 11, 12, 16, 28 and 29), 11 source-scoped no-entry and zero not-researched. Nineteen dates have named candidate groups, including 11 additional dates recovered from TenSquare3's per-link Optional Events table. Do not confuse this category with ordinary nighttime Social Link candidates or the separate optional-outings audit.
 - Remaining priorities: finish the practical June Daily Plan readiness review, then complete the remaining July date-specific walkthrough-reference rows. The separate July 29–31 dungeon-clear evening audit is complete and must not be restarted. Do not restart books, shop stock, named NPC candidates, job shifts, optional outings, special day-off invitations, phone invitations, invitation-trigger audits or the completed 31-date evening-hangout audit.
 
 ### Combined coverage and active workflow
 
 - May–June candidate matrix: 507 rows; 0 not researched, 31 indexed/unverified, 337 verified no entry, 45 source conflicts, 43 source cross-checked, 43 conditional and 8 save-dependent.
-- Wider candidate matrix: 2,496 rows; 1,433 not researched, 227 indexed/unverified, 532 verified no entry, 129 source conflicts, 98 source cross-checked, 66 conditional and 11 save-dependent.
+- Wider candidate matrix: 2,496 rows; 1,433 not researched, 227 indexed/unverified, 532 verified no entry, 131 source conflicts, 96 source cross-checked, 66 conditional and 11 save-dependent.
 - Research classifications, source confidence, spoiler safety and personal save completion are independent. Empty arrays are not proof of absence; guide candidates are not guaranteed appearances.
 - First-person completionist playthrough guidance is the primary product. Finish practical June/July daily readiness before unrelated feature work. Research a coherent slice, reconcile evidence, implement in a batch, update docs/tests, inspect the user-facing guidance, then run the full smoke suite on the exact PR head.
 - The user's exact in-game date is not confirmed. Do not assume the historical May 28 checkpoint.
