@@ -688,6 +688,42 @@ const augustNovemberWalkthroughReferenceAudit = Object.fromEntries(
     });
   })
 );
+// Small, explicit source-comparison sample for the broader 70-date walkthrough
+// reconciliation backlog. The monthly candidate arrays remain Neoseeker-derived;
+// TenSquare3 is a selected route, so an unchosen candidate is not disproved.
+const augustNovemberWalkthroughCandidateSampleRows = [
+  {date:"2011-08-01",month:"08",day:"01",routeActions:{daytime:["Day-care job with Eri (Temperance)"],evening:["Velvet Room fusion preparation"]},overlap:{daytime:["Temperance"],evening:[]},note:"TenSquare3 selects Eri's day-care job, which is one daytime candidate. Its evening fusion preparation does not establish that other nighttime candidates are unavailable."},
+  {date:"2011-08-03",month:"08",day:"03",routeActions:{daytime:["Accept Ai's Day Off Invite"],evening:["Chie optional evening hangout"]},overlap:{daytime:[],evening:[]},note:"The Ai invitation is a separate day-off event, not a regular daytime Social Link candidate. Chie's optional evening hangout is separately indexed and is not a regular nighttime rank-up candidate."},
+  {date:"2011-08-05",month:"08",day:"05",routeActions:{daytime:["Accept Naoki's invite; Ayane joins on the Music Club route"],evening:["Ayane optional evening hangout"]},overlap:{daytime:[],evening:[]},note:"Keep the Naoki/Ayane day-off invite and Ayane's evening optional event separate from regular daytime/nighttime candidate pools; the club route changes the invite group."},
+  {date:"2011-08-08",month:"08",day:"08",routeActions:{daytime:["Accept Ai's invite with Teddie and Yosuke"],evening:["Fridge/book activity"]},overlap:{daytime:[],evening:[]},note:"The special day-off invite is not a regular daytime Social Link candidate; the source does not select a regular evening meeting."},
+  {date:"2011-08-10",month:"08",day:"10",routeActions:{daytime:["Accept Kou's invite; Daisuke and Nanako receive points"],evening:["Book activity"]},overlap:{daytime:[],evening:[]},note:"Kou's invite is a special group invitation and not a regular Strength daytime candidate. Preserve the basketball route and the invitation acceptance state."},
+  {date:"2011-08-12",month:"08",day:"12",routeActions:{daytime:["Read a book while raining"],evening:["No free-time activity; head to room"]},overlap:{daytime:[],evening:[]},note:"Both sources show no regular daytime/nighttime Social Link candidates in the datebook pools. Daytime reading remains possible; the evening is story-restricted. Empty candidate arrays do not mean no daytime activity."},
+  {date:"2011-08-21",month:"08",day:"21",routeActions:{daytime:["Summer Festival invitation sequence"],evening:["Story event"]},overlap:{daytime:[],evening:[]},note:"Festival invitations are a special event, not ordinary daytime candidates. Yukiko/Chie invitation eligibility is relationship-dependent; the evening is story-occupied."},
+  {date:"2011-08-25",month:"08",day:"25",routeActions:{daytime:["Read a book"],evening:["Nanako homework event"]},overlap:{daytime:[],evening:[]},note:"The route selects non-Social-Link activities while the datebook retains Adachi's daytime candidate and separate nighttime candidate pool. Do not treat route non-selection as a contradiction."},
+  {date:"2011-09-01",month:"09",day:"01",routeActions:{daytime:["Story event"],evening:["Nanako (Justice) rank-up"]},overlap:{daytime:[],evening:["Justice"]},note:"The selected Nanako evening rank-up overlaps the nighttime Justice candidate. The other nighttime candidates remain candidates, not guaranteed appearances."},
+  {date:"2011-09-05",month:"09",day:"05",routeActions:{daytime:["Kanji (Emperor) rank-up"],evening:["Rise (Lovers) rank-up"]},overlap:{daytime:["Emperor"],evening:["Lovers"]},note:"Both selected rank-ups overlap the corresponding slot candidate pools. Neoseeker separately lists a Kanji scooter possibility; TenSquare selects the Social Link action, so the ride remains an alternative, not a contradiction."},
+  {date:"2011-10-02",month:"10",day:"02",routeActions:{daytime:["Accept Chie's group invite"],evening:["Maintain the garden for Nanako and Dojima"]},overlap:{daytime:[],evening:[]},note:"The daytime invitation is a special group event, not a regular daytime candidate. Garden maintenance is an evening activity; do not count it as a Dojima rank-up candidate."},
+  {date:"2011-10-12",month:"10",day:"12",routeActions:{daytime:["Marie (Aeon) rank-up"],evening:["Read a book"]},overlap:{daytime:[],evening:[]},note:"Neoseeker's datebook candidate pool lists Adachi (Jester) by day and Nanako (Justice) by night, while TenSquare selects Marie and reading. This is not a contradiction: TenSquare's one-route schedule does not claim to exhaust the candidate pool."},
+  {date:"2011-10-16",month:"10",day:"16",routeActions:{daytime:["Accept Yosuke's group invite"],evening:["Dojima (Hierophant) rank-up"]},overlap:{daytime:[],evening:["Hierophant"]},note:"The selected Dojima evening rank-up overlaps the nighttime Hierophant candidate. The daytime event is a separate invite/study-group route; participant variants are recorded in the invitation audit."},
+  {date:"2011-11-22",month:"11",day:"22",routeActions:{daytime:["Yosuke phone invitation for tomorrow; Daisuke joins the follow-up"],evening:["No selected regular Social Link rank-up"]},overlap:{daytime:[],evening:[]},note:"The visit/invitation chain is a special daytime event, not a regular daytime candidate. Preserve the Tower/Moon nighttime candidates separately; the source does not establish a guaranteed evening appointment."}
+];
+const augustNovemberWalkthroughCandidateSampleAudit = Object.fromEntries(
+  augustNovemberWalkthroughCandidateSampleRows.map(row=>{
+    const monthTable=({ "08":augustDailyMeetings, "09":septemberDailyMeetings, "10":octoberDailyMeetings, "11":novemberDailyMeetings })[row.month];
+    const candidateSlots=monthTable[row.day];
+    return [row.date,{
+      status:"partial_route_comparison",
+      daytimeCandidates:[...candidateSlots[0]],
+      nighttimeCandidates:[...candidateSlots[1]],
+      tenSquareSelectedRoute:row.routeActions,
+      confirmedCandidateExamples:row.overlap,
+      wholeDateCandidateSetCrossChecked:false,
+      note:row.note,
+      sources:[({ "08":"neoseekerAugust","09":"neoseekerSeptember","10":"neoseekerOctober","11":"neoseekerNovember" })[row.month],"tenSquareMonthlyWalkthroughXbsx"]
+    }];
+  })
+);
+
 const augustNovemberStudyActivityAudit = Object.fromEntries(
   [8,9,10,11].flatMap(month => {
     const days = new Date(Date.UTC(2011, month, 0)).getUTCDate();
