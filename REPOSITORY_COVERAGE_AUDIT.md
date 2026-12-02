@@ -9,7 +9,7 @@
 
 This audit inspected the 14 data modules loaded by `index.html`, all four `app/` modules, the main and lightweight HTML entry points, the smoke-test file, the smoke workflow, and the seven governing research/handoff documents. It then retrieved the recursive Git tree for the audited commit and verified the complete tracked-file inventory.
 
-The tree response was not truncated: it contained 42 entries and 37 blobs before the research-only `data/calendar-date-universe.js` file was added. The current branch therefore contains 38 tracked files after that addition. The complete pre-addition file list is recorded below; the new research-only file is listed separately. No additional `data/` or `app/` files were omitted from the tree audit.
+The original tree response contained 42 entries and 37 blobs before research-only `data/calendar-date-universe.js` and `data/early-calendar-research.js` were added. The current branch therefore contains 39 tracked files (39 blobs plus the five tree entries). The complete pre-addition file list is recorded below; both research-only files are listed separately. No additional `data/` or `app/` files were omitted from the tree audit.
 
 Record counts below are structural counts from the checked-in source or the existing application coverage audit. They do not establish factual correctness, complete catalogues, platform verification or playthrough completion.
 
@@ -36,14 +36,14 @@ Record counts below are structural counts from the checked-in source or the exis
 
 ### Exhaustive tracked-file tree (verified)
 
-The recursive tree contained 37 blobs before the new date-universe file was added; the current branch now contains 38 tracked files. The original 37 files were:
+The original recursive tree contained 37 blobs; the current branch contains 39 tracked files after adding the date-universe and early-calendar research files. The original 37 files were:
 
 - **Root and publication:** `.gitignore`, `.nojekyll`, `_headers`, `icon-192.png`, `icon-512.png`, `index.html`, `lite.html`, `manifest.webmanifest`, `sw.js`.
 - **Research and project documentation:** `AI_WORKING_README.md`, `FULL_GAME_RESEARCH_DATABASE.md`, `PERSONA_RESEARCH_SPEC.md`, `README.md`, `REPOSITORY_COVERAGE_AUDIT.md`, `ROADMAP.md`, `SOCIAL_LINK_PROGRESSION_RESEARCH.md`, `SOURCES.md`.
 - **Application modules (4):** `app/coverage.js`, `app/social-plan.js`, `app/social-progression.js`, `app/strategist.js`.
 - **Data modules (14 at tree audit):** `data/august-september-calendar.js`, `data/bathhouse.js`, `data/calendar-coverage-audit.js`, `data/daily-life.js`, `data/expansion.js`, `data/july-calendar.js`, `data/june-calendar.js`, `data/late-calendar.js`, `data/may-calendar.js`, `data/october-november-calendar.js`, `data/persona-fusion.js`, `data/persona-index.js`, `data/persona-skills.js`, `data/social-progression.js`.
 - **Tests and workflows:** `.github/workflows/smoke.yml`, `tests/smoke.cjs`.
-- **New research-only data file (added after the tree snapshot):** `data/calendar-date-universe.js`.
+- **New research-only data files (added after the tree snapshot):** `data/calendar-date-universe.js`, `data/early-calendar-research.js`.
 
 The tree contained no other files under `data/` or `app/`. The date-universe file is not referenced by `index.html` and does not alter runtime behavior.
 
@@ -253,3 +253,6 @@ The research-only early datebook preserves the April 29 deadline and story-occup
 The calendar audit now enumerates 306 route-inclusive labels and 3,978 date/category cells. It retains the original 192 × 13 = 2,496 classifications and adds 42 early dates / 546 cells. The final 72 labels / 936 cells (December 1–26 and 31; January 1–4, 6, 9–31; February 1–15; March 19–20) are explicit `not_researched` rows. Their applicability is separate: the helper reuses `data/late-calendar.js` slot flags, marks December 9–23 route-conditional, preserves January 4/6 story occupancy and January 9 return/story status, and notes January 10 as ordinary schedule resumption. Fixed skipped intervals are excluded.
 
 Full-grid status totals are 3,108 not researched, 69 indexed/unverified, 532 verified no-entry, 62 conditional, 89 conflicts, 9 save-dependent and 109 cross-checked. The 936 late-game placeholders are all not researched; they are not empty verified absences. The early 546-cell block contains 462 not researched, 47 indexed/unverified, 25 cross-checked, 6 conditional and 6 conflicts. The existing 2,496-cell block retains its prior category/status classifications. The full smoke suite is not run on this research branch; targeted data-integrity checks are recorded in the handoff.
+
+
+The 306-date denominator includes 72 late-game date labels represented by 936 explicit not-researched cells. Applicability is derived from the existing `data/late-calendar.js` slot flags where possible; December 9–23 are conditional route labels. The fixed skipped intervals (December 27–30, January 5, January 7–8, February 16–March 18) are excluded. The 72 placeholders are not verified absences.
