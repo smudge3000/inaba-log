@@ -29,6 +29,7 @@ function lateCalendarResearchSourcesFor(date) {
   if(date.startsWith("2011-12-")) return ["goldenCalendar","gamefaqsDecemberXbsx","neoseekerDecember","zoelWalkthrough","ibunrokuCalendar","tenSquareDecemberXbsx","questCompendiumDecember"];
   if(date.startsWith("2012-01-")) return ["goldenCalendar","gamefaqsJanuaryXbsx","neoseekerJanuary","zoelWalkthrough","ibunrokuCalendar","tenSquareJanuaryXbsx","questCompendiumJanuary"];
   if(date.startsWith("2012-02-")) return ["goldenCalendar","gamefaqsFebruaryXbsx","neoseekerFebruary","zoelWalkthrough","ibunrokuCalendar","tenSquareFebruaryXbsx","questCompendiumFebruary"];
+  if(date==="2012-03-19") return ["neoseekerMarch","ibunrokuCalendar"];
   return ["goldenCalendar","gamefaqsMarchXbsx","neoseekerMarch","zoelWalkthrough","ibunrokuCalendar","tenSquareMarchXbsx","questCompendiumMarch"];
 }
 function lateCalendarResearchMonthSourceIds(date) {
@@ -384,7 +385,7 @@ lateCalendarResearchDateLabels.forEach(date=>{
   if(rides.length) outingValue.push("Bike/scooter ride candidates: "+rides.join(", "));
   if(junes.length) outingValue.push("Junes outing candidate: "+junes.join(", "));
   if(lateCalendarSpecialOutingEvents[date]) outingValue.push(lateCalendarSpecialOutingEvents[date]);
-  if(lateCalendarOptionalOutings[date]&&!lateCalendarSpecialOutingEvents[date]) outingValue.push(lateCalendarOptionalOutings[date]);
+  if(lateCalendarOptionalOutings[date]&&!outingValue.includes(lateCalendarOptionalOutings[date])) outingValue.push(lateCalendarOptionalOutings[date]);
   lateCalendarResearchSet(date,"optionalOutings",{
     status:outingValue.length?"conditional_entry":"verified_no_entry",
     applicability:outingValue.length?"conditional":(storyRestricted||(late&&["R","I","H"].includes(daySlot))?"restricted":"not_applicable"),
