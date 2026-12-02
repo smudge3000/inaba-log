@@ -1776,3 +1776,9 @@ Next: review the remaining 2,172 not-researched early and May–November cells, 
 - The batch upgraded 10 existing indexed/unverified cells and classified 20 previously unresearched cells. Full grid: 2,091 not researched, 97 indexed/unverified, 1,253 verified no-entry, 146 conditional, 94 conflicts, 12 save-dependent, 285 cross-checked. Classroom/cooking not researched: 144.
 - All evidence is guide-based; Neoseeker direct access remains limited, TenSquare3 is XBSX-labelled and Golden Calendar is guidebook-derived. No direct Switch observation.
 - Next: continue the largest remaining category/month gaps. Preserve existing datebooks and completed batches. Re-fetch branch and PR #87. Do not integrate, change saves/localStorage, merge or deploy.
+
+
+### Regression test update — 2026-12-02
+
+- `tests/smoke.cjs` now contains 776 `check()` assertions (previously 772). Updated the expected full-grid and May–November baseline totals after the August–September audit changes; added four checks for August forecast totals/conflicts, September forecast totals and September classroom/cooking prerequisites.
+- Full smoke suite was not run. Existing workflow triggers only `main` and `feat/**`, so this `research/**` branch does not automatically trigger it. Targeted syntax validation and the 91 forecast + 30 classroom/cooking audit-row integration check passed. Run the full 776-check suite at the next appropriate milestone, not after every documentation edit.
