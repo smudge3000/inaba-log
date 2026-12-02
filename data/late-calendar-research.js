@@ -2,24 +2,7 @@
 // Target: North American Switch Persona 4 Golden; cross-platform guides are supplementary.
 // This file records source-scoped findings, not guaranteed save-specific appearances.
 // It is intentionally not loaded by the application or written to player save data.
-const lateCalendarResearchSourceLabels = {
-  tenSquareDecemberXbsx: "GameFAQs TenSquare3 December walkthrough (XBSX-labelled shared Golden reference)",
-  tenSquareJanuaryXbsx: "GameFAQs TenSquare3 January walkthrough (XBSX-labelled shared Golden reference)",
-  tenSquareFebruaryXbsx: "GameFAQs TenSquare3 February walkthrough (XBSX-labelled shared Golden reference)",
-  tenSquareMarchXbsx: "GameFAQs TenSquare3 March walkthrough (XBSX-labelled shared Golden reference)",
-  tenSquareFusionForecast: "GameFAQs TenSquare3 Daily Fusion Forecast (XBSX-labelled shared Golden reference)",
-  tenSquareBooks: "GameFAQs TenSquare3 Books catalogue (XBSX-labelled shared Golden reference)",
-  tenSquareTanaka: "GameFAQs TenSquare3 Tanaka's Amazing Commodities dated stock list (XBSX-labelled shared Golden reference)",
-  tenSquareOptionalEvents: "GameFAQs TenSquare3 Social Links Optional Events index (XBSX-labelled shared Golden reference)",
-  tenSquareSocialActivities: "GameFAQs TenSquare3 Social Activities Breakdown (XBSX-labelled shared Golden reference)",
-  ibunrokuCalendar: "ibunroku Persona 4 Golden 732-day calendar (community reference; cross-platform parity not independently captured)",
-  questCompendiumDecember: "Quest Compendium December: Magatsu Mandala chapter (partially source-checked)",
-  questCompendiumJanuary: "Quest Compendium January: Ski Trip chapter",
-  questCompendiumFebruary: "Quest Compendium February: Hollow Forest chapter (partially source-checked)",
-  questCompendiumMarch: "Quest Compendium March: True Ending chapter",
-  neoseekerJanuary: "Neoseeker Persona 4 Golden January walkthrough (indexed excerpts; direct retrieval blocked)",
-  questCompendiumJobs: "Quest Compendium Part-Time Jobs reference (job days and stat gates; not fully source-checked)"
-};
+
 const lateCalendarResearchDates = {};
 function lateCalendarResearchSet(date,key,cell) {
   if(!lateCalendarResearchDates[date]) lateCalendarResearchDates[date]={categories:{}};
@@ -32,21 +15,19 @@ function lateCalendarResearchSourcesFor(date) {
   if(date==="2012-03-19") return ["neoseekerMarch","ibunrokuCalendar"];
   return ["goldenCalendar","gamefaqsMarchXbsx","neoseekerMarch","zoelWalkthrough","ibunrokuCalendar","tenSquareMarchXbsx","questCompendiumMarch"];
 }
-function lateCalendarResearchMonthSourceIds(date) {
-  return lateCalendarResearchSourcesFor(date).filter(id=>!["goldenCalendar","zoelWalkthrough","ibunrokuCalendar"].includes(id));
-}
+
 function lateCalendarResearchCell(date,key) {
   return lateCalendarResearchDates[date]?.categories?.[key] || null;
 }
-function lateCalendarResearchSetMany(dates,key,cell) {
-  dates.forEach(date=>lateCalendarResearchSet(date,key,cell));
-}
+
 const lateCalendarResearchDateLabels = [];
-for(let t=Date.parse("2011-12-01T00:00:00Z");t<=Date.parse("2011-12-26T00:00:00Z");t+=86400000) lateCalendarResearchDateLabels.push(new Date(t).toISOString().slice(0,10));
-lateCalendarResearchDateLabels.push("2011-12-31");
-for(let day=1;day<=31;day++) if(![5,7,8].includes(day)) lateCalendarResearchDateLabels.push("2012-01-"+String(day).padStart(2,"0"));
-for(let day=1;day<=15;day++) lateCalendarResearchDateLabels.push("2012-02-"+String(day).padStart(2,"0"));
-lateCalendarResearchDateLabels.push("2012-03-19","2012-03-20");
+const lateCalendarResearchStart = Date.parse("2011-12-01T00:00:00Z");
+const lateCalendarResearchEnd = Date.parse("2012-03-20T00:00:00Z");
+const lateCalendarFixedSkips = calendarDateUniverse.applicabilityModel.fixedSkipIntervals;
+for(let t=lateCalendarResearchStart;t<=lateCalendarResearchEnd;t+=86400000) {
+  const date=new Date(t).toISOString().slice(0,10);
+  if(!lateCalendarFixedSkips.some(x=>date>=x.startDate&&date<=x.endDate)) lateCalendarResearchDateLabels.push(date);
+}
 
 // All 72 reachable late-game labels have date-specific walkthrough references.
 // The classification confirms source coverage, not direct Switch capture or guaranteed events.
