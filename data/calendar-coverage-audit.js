@@ -58,7 +58,12 @@ const calendarCoverageSourceLabels = {
   steamBooks: "Steam Community All Equipment + Books guide",
   hXcHectorBooks: "hXcHector Persona 4 Golden Books guide",
   rpgSiteQuestGuide: "RPG Site Persona 4 Golden Quests guide",
-  megatenRefrigerator: "Megami Tensei Wiki (Fandom) Refrigerator page"
+  megatenRefrigerator: "Megami Tensei Wiki (Fandom) Refrigerator page",
+  neoseekerFebruary: "Neoseeker Persona 4 Golden February walkthrough (search-indexed excerpt; direct retrieval blocked)",
+  neoseekerMarch: "Neoseeker Persona 4 Golden March walkthrough (search-indexed excerpt; direct retrieval blocked)",
+  zoelGameFAQsPS4: "Zoel/GameFAQs Golden guide listed under PS4; guide body identifies Vita",
+  rpgSiteSwitchPort: "RPG Site Persona 4 Golden Switch port review (broad parity only)",
+  slashGearSwitchPort: "SlashGear Persona 4 Golden Switch review (broad parity only)"
 };
 function calendarCoverageSourceDisplay(sourceId) {
   return calendarCoverageSourceLabels[sourceId] || sourceId;
