@@ -6,6 +6,15 @@ An unofficial, spoiler-conscious Persona 4 Golden companion and personal playthr
 
 Inaba Log combines a date-based daybook, daily planning, quests, classroom and exam answers, Social Link references, combat preparation, Persona research, fusion tools, and a local journey journal. It is designed to help players make informed choices without turning the experience into a plot-revealing linear walkthrough.
 
+## Full-game research foundation — 2026-12-02
+
+The research scope now covers the entire playable Persona 4 Golden game, including calendar dates before the former May 23 start and later/epilogue periods. The previous retrospective-calendar restriction and December–January research deferral are superseded. Research and verification come before broad application integration.
+
+- [Full-game research specification](FULL_GAME_RESEARCH_SPEC.md)
+- [Research coverage and readiness audit](RESEARCH_COVERAGE_AUDIT.md)
+- Preserve existing May–November research, PR #87 work, source conflicts, and platform labels. Do not treat partial catalogues as complete.
+- PR #87 remains draft, open, unmerged, and not live. The full-game research foundation is being prepared on a successor branch based on its inspected head. No merge or deployment has been performed.
+
 ## Current release and next update
 
 - **Last confirmed live version:** v0.8.24 / `inaba-web-v0824-july-phone-invitations-1`. Main commit `ca64427297587d06be27d28c07a8838448b66063` includes merged PR #85. Main smoke #1370 passed 771/771 and GitHub Pages deployment #132 succeeded. The deployed artifact confirms the v0.8.24 label and service-worker cache.
