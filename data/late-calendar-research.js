@@ -9,16 +9,12 @@ function lateCalendarResearchSet(date,key,cell) {
   lateCalendarResearchDates[date].categories[key]=cell;
 }
 function lateCalendarResearchSourcesFor(date) {
-  if(date.startsWith("2011-12-")) return ["goldenCalendar","gamefaqsDecemberXbsx","neoseekerDecember","zoelWalkthrough","ibunrokuCalendar","tenSquareDecemberXbsx","questCompendiumDecember"];
-  if(date.startsWith("2012-01-")) return ["goldenCalendar","gamefaqsJanuaryXbsx","neoseekerJanuary","zoelWalkthrough","ibunrokuCalendar","tenSquareJanuaryXbsx","questCompendiumJanuary"];
-  if(date.startsWith("2012-02-")) return ["goldenCalendar","gamefaqsFebruaryXbsx","neoseekerFebruary","zoelWalkthrough","ibunrokuCalendar","tenSquareFebruaryXbsx","questCompendiumFebruary"];
+  if(date.startsWith("2011-12-")) return ["goldenCalendar","neoseekerDecember","zoelWalkthrough","ibunrokuCalendar","tenSquareDecemberXbsx","questCompendiumDecember"];
+  if(date.startsWith("2012-01-")) return ["goldenCalendar","neoseekerJanuary","zoelWalkthrough","ibunrokuCalendar","tenSquareJanuaryXbsx","questCompendiumJanuary"];
+  if(date.startsWith("2012-02-")) return ["goldenCalendar","neoseekerFebruary","zoelWalkthrough","ibunrokuCalendar","tenSquareFebruaryXbsx","questCompendiumFebruary"];
   if(date==="2012-03-19") return ["neoseekerMarch","ibunrokuCalendar"];
-  return ["goldenCalendar","gamefaqsMarchXbsx","neoseekerMarch","zoelWalkthrough","ibunrokuCalendar","tenSquareMarchXbsx","questCompendiumMarch"];
+  return ["goldenCalendar","neoseekerMarch","zoelWalkthrough","ibunrokuCalendar","tenSquareMarchXbsx","questCompendiumMarch"];
 }
-function lateCalendarResearchMonthSourceIds(date) {
-  return lateCalendarResearchSourcesFor(date).filter(id=>!["goldenCalendar","zoelWalkthrough","ibunrokuCalendar"].includes(id));
-}
-
 function lateCalendarResearchCell(date,key) {
   return lateCalendarResearchDates[date]?.categories?.[key] || null;
 }
@@ -47,7 +43,7 @@ lateCalendarResearchDateLabels.forEach(date=>{
     applicability:"not_applicable",
     value:[],
     detail:"The consulted complete 32-book acquisition index places the final dated book acquisition on November 1. No new book acquisition is listed for this late-game date. This does not restrict reading books already owned during an available evening.",
-    sources:["tenSquareBooks","twinfiniteBooks","goldenCalendar"]
+    sources:["tenSquareBooks","goldenCalendar"]
   });
 });
 
@@ -100,7 +96,7 @@ lateCalendarResearchDateLabels.forEach(date=>{
 lateCalendarResearchDateLabels.forEach(date=>lateCalendarResearchSet(date,"classroomCooking",{
   status:"source_cross_checked",applicability:"unknown",value:null,
   detail:"Use canonical data/daily-life.js answerRows(date) for the actual classroom, exam and cooking payload. This research record only stores the date-level evidence/source assessment and does not duplicate answer text.",
-  sources:["goldenCalendar","tenSquareDecemberXbsx","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","rpgSiteAnswers","pushSquareAnswers"]
+  sources:["goldenCalendar","tenSquareDecemberXbsx","tenSquareJanuaryXbsx","tenSquareFebruaryXbsx","answers"]
 }));
 
 // Date-specific missable and route reminders. Story-sensitive wording remains in research only.
