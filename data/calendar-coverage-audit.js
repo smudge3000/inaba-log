@@ -720,7 +720,7 @@ function calendarCoverageForDate(date) {
   const sources = record?.verification?.sources || [];
   const dateNote = record?.verification?.dateNotes?.[date] || {};
   const sourceConflict = (dateNote.labels || []).some(x => /disagreement|alternate/i.test(x));
-  const answers = typeof answerRows === "function" ? answerRows(date) : [];
+  const answers = typeof answerRows === "function" ? answerRows(date) : date >= "2011-12-01" && typeof schoolAnswers !== "undefined" ? schoolAnswers.filter(x=>x[0]===date) : [];
   const datedBooks = typeof books !== "undefined" && Array.isArray(books) ? books.filter(x => x[0] === date) : [];
   const rows = [];
   const push = (key,label,value,detail,sourceLabels=[]) => {
