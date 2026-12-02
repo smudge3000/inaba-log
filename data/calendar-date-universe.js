@@ -140,7 +140,7 @@ const calendarDateUniverse = {
     ordinaryDailyGuidanceDates: "Not yet calculated. The route-inclusive date grid includes story-occupied and restricted dates; it is not a count of ordinary free-time days.",
     storyOnlyDateRecords: ["2012-02-15", "2012-03-19"],
     fixedSkipIntervals: ["2011-12-27/2011-12-30", "2012-01-05/2012-01-05", "2012-01-07/2012-01-08", "2012-02-16/2012-03-18"],
-    matrixExpansion: "Do not expand the 13-category matrix until each date's applicability is represented. A skipped date is not a verified no-entry date; a story-only date is not an ordinary free-time date."
+    matrixExpansion: "Use the 306-date route-inclusive grid x 13 categories = 3,978 potential cells. This is not 3,978 activity opportunities. Track category applicability separately from evidence status; skipped dates are not verified no-entry."
   },
   applicabilityModel: {
     modelVersion: 1,
@@ -197,7 +197,11 @@ const calendarDateUniverse = {
       "neoseeker-march",
       "zoel-gamefaqs-ps4",
       "rpgsite-switch-port",
-      "slashgear-switch-port"
+      "slashgear-switch-port",
+      "gamefaqsDecemberXbsx",
+      "gamefaqsJanuaryXbsx",
+      "gamefaqsSwitchListedVitaGuide",
+      "neoseekerDecember"
     ],
     verificationStatus: "cross_source_supported_with_platform_and_date_scope_caveats",
     confidence: "high_for_calendar_envelope_and_December_and_February_transitions; medium_for_January_story_dates_due_to_platform_caveat_and_date_level_slot_applicability",
