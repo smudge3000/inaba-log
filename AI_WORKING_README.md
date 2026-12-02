@@ -17,7 +17,7 @@
 
 ## Product purpose and user progress
 
-The user's first Persona 4 Golden playthrough is the primary purpose. The user is a completionist and wants practical daily guidance that prevents missed events, rewards, deadlines, Social Link opportunities, quests, books and activities. The user reports being nearly finished with May and heading into June. The exact in-game date has not been reconfirmed; do not assume the older May 28 checkpoint.
+The user's first Persona 4 Golden playthrough is the primary purpose. The user is a completionist and wants practical daily guidance that prevents missed events, rewards, deadlines, Social Link opportunities, quests, books and activities. The exact in-game date and progress are not reconfirmed. Do not assume the older May 28 checkpoint or infer a current playthrough date.
 
 Daily guidance must distinguish actionable today, conditional/save-dependent, preparation, missable reminders/rewards, optional activities and personally completed progress. Source confidence, spoiler safety and save completion are separate.
 
