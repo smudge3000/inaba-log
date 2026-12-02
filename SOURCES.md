@@ -2,6 +2,14 @@
 
 Inaba Log is an unofficial fan-made Persona 4 Golden companion. Data entries are factual game mechanics, short answer labels, and independently summarized activity descriptions; no guide prose or artwork is imported. External sites may reveal future story events.
 
+## Full-game research scope and evidence policy — 2026-12-02
+
+The research target is now the entire playable Persona 4 Golden game, with North American Nintendo Switch as the compatibility baseline. This supersedes the earlier May 23 calendar start, the exclusion of earlier retrospective dates, the December–January research deferral, the Persona level 1–40 endpoint, and the prior deferral of Triangle Spread/advanced fusion from the research target. These remain historical implementation milestones only.
+
+The existing source ledger and platform labels must be preserved. Vita, XBSX, PS4, PC/Steam, Japanese guidebook-derived and other P4G references are supplementary unless they directly establish Switch compatibility. Record exactly which claim each source supports. Keep source conflicts, indexed-only evidence, save-dependent conditions, and source-scoped no-entry classifications distinct. A missing field, empty array, guide omission, or search-result excerpt is not proof of absence or verification.
+
+The current full-game baseline and measurable gaps are maintained in RESEARCH_COVERAGE_AUDIT.md. The research schema and batch workflow are defined in FULL_GAME_RESEARCH_SPEC.md. This scope update does not itself verify new gameplay claims or promote any existing record.
+
 ## June 25 conditional job-shift display correction — 2026-12-02
 
 The June 25 evening is classified **Conditional** because clearing Marukyu Striptease that day occupies the evening, while deferring the rescue may leave the slot available. The Daily Plan's job-shift candidate renderer previously treated every status other than Available as an unconditional block, so the Tutor row could say both that the Conditional evening was not workable and that tutoring remained a candidate if the rescue was deferred. The renderer now distinguishes Unavailable/Home only (external shift blocked), Conditional (check the date-specific save/story condition), and Unverified (check in-game). June 25's Tutor note explicitly states the clear-versus-defer sequence and retains Understanding Rank 5 / Saintly, job acceptance and rainy-night caveats. This is a presentation correction only: no source classification, job status, personal progress, save field or research count changes.
