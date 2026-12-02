@@ -562,7 +562,8 @@ function calendarCoverageJobShiftRecord(date, record, month) {
       candidates.push(["Tutor","Bus stop → Tutor's workplace (night)","Potential Tuesday/Thursday/Saturday night shift from May 25." + nightBlockedNote + " Requires Understanding Rank 5 / Saintly. Raises Expression and Knowledge. Some guides say tutoring is unavailable on rainy nights, while Megami Tensei Wiki's Golden availability table marks eligible rainy-night slots available; retain the weekday candidate and keep this rainy-night availability disagreement explicit. Neoseeker's Tower guide says the Social Link starts after the first tutoring session; applying alone does not activate it."]);
     }
   }
-  const detail = "Potential shift candidates for " + weekday + ": " + candidates.map(x => x[0] + " — " + x[2]).join(" ") + " These are schedule candidates only. Applying for a job, accepting it, meeting its stat gate, receiving permission to leave home at night, completing an actual shift and activating a job-linked Social Link are separate states. Fixed story events or unavailable time slots can block a listed shift; no job acceptance or completed shift is assumed. The July category remains source_conflict because Pub Dishwasher eligibility and pay are not reconciled across Golden guides; this does not mean every other job schedule is disputed.";
+  if (date === "2011-06-25") { const tutor = candidates.find(x => x[0] === "Tutor"); if (tutor) tutor[2] += " If you rescue Rise today, the evening story sequence occupies the slot; tutoring is only a candidate if you defer the rescue, and rainy-night availability remains disputed."; }
+  const detail = "Potential shift candidates for " + weekday + ": " + candidates.map(x => x[0] + " — " + x[2]).join(" ") + " These are schedule candidates only. Applying for a job, accepting it, meeting its stat gate, receiving permission to leave home at night, completing an actual shift and activating a job-linked Social Link are separate states. Fixed story events or unavailable time slots can block a listed shift; no job acceptance or completed shift is assumed. Pub Dishwasher gate, unlock-date and pay claims remain disputed across Golden guides. This is a localized conflict; it does not mean every other job schedule is disputed.";
   return {
     value:candidates,
     detail,
@@ -578,6 +579,17 @@ function calendarCoverageJobShiftRecord(date, record, month) {
   };
 }
 
+const julyMissableAuditSources = ["neoseekerJuly","samuraiJuly","goldenCalendar","rpgSiteAnswers","rpgSiteQuestGuide"];
+const julyMissableAudit = Object.fromEntries(Array.from({length:31},(_,i)=>{
+  const date="2011-07-"+String(i+1).padStart(2,"0");
+  return [date,{status:"verified_no_entry",detail:"No separate one-day missable reward or deadline is identified for this date in the reviewed July walkthrough, quest and exam references. Optional encounters, repeatable/claim-later quest rewards, exam restrictions and conditional free-time slots are recorded in their own daily guidance and are not automatically classified as missables.",sources:julyMissableAuditSources}];
+}));
+Object.assign(julyMissableAudit,{
+  "2011-07-09":{status:"source_cross_checked",detail:"Hard rescue deadline for the current dungeon. Complete the rescue by today; failure advances to the deadline consequence. This is a genuine critical deadline, not merely a story-occupied slot.",sources:["neoseekerJuly","samuraiJuly","goldenCalendar","rpgSiteQuestGuide"]},
+  "2011-07-15":{status:"conditional_entry",detail:"Room-entry trigger for the July 17 Strength group-study invitation. Check the protagonist bedroom and accept the invitation; this trigger is separate from the July 17 outing and Poly-land reward. Rank conditions differ by club route/source.",sources:["neoseekerJuly","samuraiJuly","goldenCalendar","tenSquareDayOffInvites"]},
+  "2011-07-17":{status:"conditional_entry",detail:"Poly-land is a conditional, missable book reward from the accepted July 15 Strength invitation. Attend the July 17 group study and choose the allergy response. TenSquare3 Books says 'You are allergic to math'; Neoseeker and SAMURAI use 'I am allergic to math'. Preserve the wording conflict and the route-specific rank gates.",sources:["neoseekerJuly","samuraiJuly","tenSquareBooks","tenSquareDayOffInvites"]},
+  "2011-07-18":{status:"save_dependent",detail:"Preparation deadline for the July 19–23 final exams: reach Knowledge Rank 4 (Professor) by the end of today if aiming for first place and the full reward tier. Correct answers alone are not sufficient at lower Knowledge ranks. July 25 results/rewards are listed in the datebook.",sources:["rpgSiteAnswers","samuraiJuly","pushSquareAnswers","gamefaqsVitaAnswers","playstationTrophiesPs4"]}
+});
 const julyBookNoEntrySources = ["tenSquareBooks","neoseekerJuly","rpgSiteQuestGuide","hXcHectorBooks","playstationTrophiesPs4","twinfiniteBooks"];
 const julyBookDateAudit = Object.fromEntries(Array.from({length:31},(_,i)=>{
   const date="2011-07-"+String(i+1).padStart(2,"0");
@@ -669,6 +681,7 @@ function calendarCoverageForDate(date) {
     if (key === "invitationTriggers" && month === "05" && mayInvitationTriggerAudit[date]) status = mayInvitationTriggerAudit[date].status;
     if (key === "dayOffInvites" && month === "05" && mayDayOffInviteAudit[date]) status = mayDayOffInviteAudit[date].status;
     if (key === "jobShifts" && month === "06" && !calendarCoverageHasContent(value)) status = "verified_no_entry";
+    if (key === "jobShifts" && month === "06" && calendarCoverageHasContent(value)) status = "conditional_entry";
     if (key === "jobShifts" && month === "07") status = "source_conflict";
     if (key === "studyActivities" && month === "07" && julyStudyActivitiesAudit[date]) status = julyStudyActivitiesAudit[date].status;
     if (key === "eveningHangouts" && month === "07" && julyEveningHangoutsAudit[date]) status = julyEveningHangoutsAudit[date].status;
@@ -688,6 +701,7 @@ function calendarCoverageForDate(date) {
     if (key === "shopStock" && month === "06" && juneShopStockStatus[date]) status = juneShopStockStatus[date];
     if (key === "shopStock" && month === "07" && julyShopStockAudit[date]?.status) status = julyShopStockAudit[date].status;
     if (key === "walkthroughReferences" && sources.length) status = sourceConflict ? "source_conflict" : "indexed_unverified";
+    if (key === "missables" && month === "07" && julyMissableAudit[date]) status = julyMissableAudit[date].status;
     if (key === "fusionForecast" && month === "06" && calendarCoverageHasContent(value)) status = "indexed_unverified";
     if (key === "fusionForecast" && month === "06" && [2,3,4,7,9,10,12,13,14,21,24,28,30].some(day => date === "2011-06-"+String(day).padStart(2,"0"))) {
       status = "source_cross_checked";
@@ -698,6 +712,7 @@ function calendarCoverageForDate(date) {
       sourceLabels = ["SAMURAI GAMERS June walkthrough","Megami Tensei Wiki Golden calendar"];
     }
     if (key === "fusionForecast" && month === "06" && juneFusionForecastVerifiedNoEntryDates.includes(date)) status = "verified_no_entry";
+    if (key === "classroomCooking" && date === "2011-06-13") { detail = "Classroom answer: Anaerobics (choice 1). Neoseeker June, RPG Site, Push Square, PC Gamer, Steam, GameFAQs and GameRiv agree. The SAMURAI June walkthrough lists the July 13 brain-freeze answer on June 13; its own July guide and the other school-answer references place Sphenopalatine ganglioneuralgia on July 13. Use Anaerobics on June 13. No direct North American Switch observation is claimed."; sourceLabels = ["neoseekerJune","rpgSiteAnswers","pushSquareAnswers","pcGamerAnswers","gamefaqsVitaAnswers","samuraiJune"].map(calendarCoverageSourceDisplay); }
     rows.push({key,label,status,detail:detail || (status === "not_researched" ? "Not researched or not indexed for this date. No absence is implied." : "An entry exists in the current index; independent category-level verification is still required."),sources:sourceLabels,value});
   };
   for (const [key,label,field] of calendarCoverageCategoryDefinitions) {
@@ -803,9 +818,20 @@ function calendarCoverageForDate(date) {
         sourceLabels = datedBooks.length && month === "06" ? ["Neoseeker June walkthrough (indexed excerpts; direct page retrieval blocked)","Megami Tensei Wiki Golden calendar"] : [];
       }
     } else if (key === "walkthroughReferences") {
-      value = sources.length || record?.availabilitySource;
-      detail = value ? (record?.availabilityNotes || dateNote.note || "A monthly/datebook source reference is attached; daily candidate lists remain route-specific.") : "";
-      sourceLabels = sources.map(calendarCoverageSourceDisplay);
+      if (month === "06" && record?.availabilitySource) {
+        const dayNumber = Number(date.slice(8,10));
+        const list = items => Array.isArray(items) && items.length ? items.map(x => x[0] + (x[1] ? " (" + x[1] + ")" : "")).join("; ") : "No regular candidates listed in that slot (not proof that no other activity exists)";
+        value = record.availabilitySource + " — June " + dayNumber + " daily section";
+        detail = "Date-specific Neoseeker June walkthrough section for June " + dayNumber + ". Daytime candidate list: " + list(record.dayLinks) + ". Nighttime candidate list: " + list(record.nightLinks) + ". " + (record.availabilityNotes || "No additional date note is indexed.") + " These are conditional candidates, not guaranteed appearances or rank-ups. The Neoseeker page is indexed, but direct retrieval is blocked; SAMURAI GAMERS and the Golden calendar are used for fixed-event and schedule cross-checks." + (dateNote.note ? " Date-specific source note: " + dateNote.note : "");
+        sourceLabels = ["neoseekerJune","samuraiJune","goldenCalendar"].map(calendarCoverageSourceDisplay);
+      } else {
+        value = sources.length || record?.availabilitySource;
+        detail = value ? (record?.availabilityNotes || dateNote.note || "A monthly/datebook source reference is attached; daily candidate lists remain route-specific.") : "";
+        sourceLabels = sources.map(calendarCoverageSourceDisplay);
+      }
+    } else if (key === "missables" && month === "07" && julyMissableAudit[date]) {
+      detail = julyMissableAudit[date].detail;
+      sourceLabels = julyMissableAudit[date].sources.map(calendarCoverageSourceDisplay);
     } else if (key === "shopStock") {
       value = month === "05" ? mayShopStockAudit[date] || null : month === "06" ? juneShopStockAudit[date] : month === "07" ? julyShopStockAudit[date]?.detail : null;
       detail = month === "05" ? mayShopStockAudit[date]?.detail || "" : month === "06" ? juneShopStockAudit[date] || "" : month === "07" ? julyShopStockAudit[date]?.detail || "" : "";
