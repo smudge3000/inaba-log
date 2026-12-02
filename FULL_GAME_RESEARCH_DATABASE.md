@@ -296,7 +296,7 @@ Early-calendar research anchors include the April 29 rescue deadline; April 18�
 
 The full route-inclusive grid contains **306 date labels × 13 categories = 3,978 potential cells**. The original May 23–November 30 block remains unchanged at 192 dates / 2,496 classifications. April 11–May 22 contributes 42 dates / 546 cells. The late-game batch now covers all 72 reachable labels / 936 cells: December 1–26 and 31; January 1–4, 6 and 9–31; February 1–15; and March 19–20. All 936 late-game cells now have explicit evidence classifications; none remain `not_researched`. This does not mean all opportunities are guaranteed or directly Switch-captured.
 
-Current full-grid status totals: **2,172 not researched; 107 indexed/unverified; 1,207 verified no-entry; 143 conditional; 92 source conflicts; 12 save-dependent; 245 source-cross-checked**. The late-game 936-cell batch contributes 675 verified no-entry, 136 source-cross-checked, 81 conditional, 38 indexed/unverified, 3 source conflicts and 3 save-dependent. The early 546-cell batch remains 462 not researched, 47 indexed/unverified, 25 cross-checked, 6 conditional and 6 conflicts. The preserved May 23–November 30 baseline remains 1,710 not researched, 22 indexed/unverified, 532 verified no-entry, 56 conditional, 83 source conflicts, 9 save-dependent and 84 cross-checked.
+Current full-grid status totals: **2,172 not researched; 107 indexed/unverified; 1,207 verified no-entry; 143 conditional; 92 source conflicts; 12 save-dependent; 245 source-cross-checked**. The late-game 936-cell batch contributes 675 verified no-entry, 136 source-cross-checked, 81 conditional, 38 indexed/unverified, 3 source conflicts and 3 save-dependent. The early 546-cell batch remains 462 not researched, 47 indexed/unverified, 25 cross-checked, 6 conditional and 6 conflicts. The preserved May 23–November 30 baseline remains 1,652 not researched, 68 indexed/unverified, 532 verified no-entry, 56 conditional, 83 source conflicts, 9 save-dependent and 96 cross-checked.
 
 ### Provenance refinement
 
@@ -306,7 +306,7 @@ Late-game category source arrays now use month-specific walkthrough references i
 
 - **All 72 dates:** date-scoped walkthrough/calendar references, with cross-platform and source-confidence caveats retained.
 - **Fusion forecasts:** 26 dated forecast entries and 46 source-scoped no-forecast dates, cross-checked against the Golden Calendar and TenSquare3 forecast index.
-- **Classroom and cooking:** 21 dated class/exam/cooking entries and 51 source-scoped dates with no indexed answer/cooking prompt. February 10 is retained as an automatic-answer exam day.
+- **Classroom and cooking:** 20 dated class/exam/cooking entries and 52 source-scoped dates with no indexed answer/cooking prompt. February 10 is retained as an automatic-answer exam day.
 - **Books:** no new book acquisitions are indexed after the complete book list's final dated acquisition on November 1. This does not prevent reading already-owned books.
 - **Social Link candidates:** date-specific day/night Arcana candidates are stored separately from regular rank-up progression. The guidebook-derived availability table identifies night candidates, study markers, rides and Junes events; these remain candidate references, not guaranteed appearances.
 - **Evening hangouts and study:** 42 dates have night candidates; 6 dates have explicit Study markers. Other dates are source-scoped no-entry for those specific calendar-table activities.
