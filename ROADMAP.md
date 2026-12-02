@@ -37,7 +37,7 @@ The user has expanded the research scope to the entire playable Persona 4 Golden
 - Research classifications, source confidence, spoiler safety and personal save completion are independent. Empty arrays are not proof of absence; guide candidates are not guaranteed appearances.
 - First-person completionist playthrough guidance is the primary product. Finish practical June/July daily readiness before unrelated feature work. Research a coherent slice, reconcile evidence, implement in a batch, update docs/tests, inspect the user-facing guidance, then run the full smoke suite on the exact PR head.
 - The user's exact in-game date is not confirmed. Do not assume the historical May 28 checkpoint.
-- After June–July, resume full-game completionist research: remaining calendar months, Social Links, quests/books, 205 Personas, fusion/skill cards, dungeons/combat, collectibles/activities, Golden content, endings and NG+.
+- After preserving and verifying the existing PR #87 candidate work, continue the full-game research sequence in FULL_GAME_RESEARCH_DATABASE.md. June–July is a preserved research subset, not the boundary of the project scope. Cover the complete playable calendar and all reusable reference domains, including Social Links, quests/books, all 205 Personas, fusion/skills/cards, dungeons/combat, items/equipment, activities, Golden content, endings and NG+.
 
 ### Permanent safeguards
 

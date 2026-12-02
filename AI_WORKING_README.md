@@ -15,11 +15,13 @@
 - **PR #87** is open as a draft on `research/june-july-playthrough-readiness`. The current exact branch head and latest smoke result are tracked on the pull request. It has not been merged or deployed. Recheck the branch head and latest workflow before making further changes.
 - PR #87 is based on current main, not PR #86. Keep the two PRs separate. The docs in PR #87 must describe its actual candidate state and must not imply that PR #86 is merged.
 
-## Product purpose and user progress
+## Full-game research scope override (2026-12-02)
+
 ## Full-game research scope override (2026-12-02)
 
 The user now wants reliable research for the entire playable Persona 4 Golden calendar and reference systems, including early dates before May 23 and relevant later/epilogue dates. This explicitly supersedes older scope restrictions in this handoff, README, roadmap and Persona research specification that excluded May 1–22 or required separate authorization for December–January. Preserve the existing PR #87 work and all prior research. Do not assume the existing 192-date May 23–November 30 daybook or the 2,496-row matrix represents the full game. The next phase is a file-by-file/domain inventory, expected-denominator audit and canonical data plan before additional feature implementation. Full plan: [FULL_GAME_RESEARCH_DATABASE.md](FULL_GAME_RESEARCH_DATABASE.md).
 
+## Product purpose and user progress
 
 The user's first Persona 4 Golden playthrough is the primary purpose. The user is a completionist and wants practical daily guidance that prevents missed events, rewards, deadlines, Social Link opportunities, quests, books and activities. The exact in-game date and progress are not reconfirmed. Do not assume the older May 28 checkpoint or infer a current playthrough date.
 
