@@ -1,0 +1,187 @@
+# Inaba Log — Repository Coverage Audit
+
+**Audit date:** 2026-12-02  
+**Audited ref:** `research/full-game-database-foundation`  
+**Audited commit at start:** `1b6682bf5b08a692c0afed431b7026323c044100`  
+**Purpose:** Establish the existing repository's factual-data inventory, canonical ownership, application consumers, measurable coverage and remaining research gaps before expanding the database.
+
+## 1. Audit method and limits
+
+This audit inspected the 14 data modules loaded by `index.html`, the named application modules, the main and lightweight HTML entry points, the smoke-test file, the smoke workflow, and the seven governing research/handoff documents.
+
+The connected GitHub interface exposed file retrieval but not a recursive Git tree listing. A direct repository clone was also unavailable in this environment. Accordingly, this is a verified inventory of the application's loaded data modules and known consumers, **not a certified exhaustive listing of every tracked or potentially orphaned file in the repository**. The next local/repository-tree audit should confirm there are no additional unused files under `data/` or `app/`.
+
+Record counts below are structural counts from the checked-in source or the existing application coverage audit. They do not establish factual correctness, complete catalogues, platform verification or playthrough completion.
+
+## 2. Data-module inventory
+
+| File | Top-level structures / observed record counts | Current role and limitations |
+|---|---|---|
+| `data/may-calendar.js` | 9 date records (May 23–31); source and verification metadata | Datebook slice only; May 1–22 is not covered by this daybook. |
+| `data/june-calendar.js` | 30 date-keyed records; weather, slot codes, notes, meetings, missables, forecasts and invitations | June datebook and route-specific candidate data; candidates are not guaranteed appearances. |
+| `data/july-calendar.js` | 31 date-keyed records; weather, events, meetings, missables, forecasts and hangouts | July datebook; preserves route conditions and source conflicts. |
+| `data/august-september-calendar.js` | 31 August + 30 September date records; weather, meetings, events, missables and invitation notes | Two monthly datebooks; not evidence that all activity categories are complete. |
+| `data/october-november-calendar.js` | 31 October + 30 November date records; weather, meetings, events, missables and invitation notes | Two monthly datebooks; not evidence that all activity categories are complete. |
+| `data/late-calendar.js` | 8 later-month schedule records, plus weather, extra schedule and rank-choice metadata | Compact later schedule index; not a date-by-date December–March daybook. |
+| `data/expansion.js` | 31 July fact rows; 23 Social Link directory rows; 25 third-dungeon Shadow entries; weekday and slot metadata | Mixed legacy expansion data. Contains overlapping calendar, Social Link and enemy reference material. |
+| `data/calendar-coverage-audit.js` | 13 category definitions; 57 calendar source-label keys; extensive date/category audit structures | Canonical owner for calendar evidence classifications and date/category findings. Current matrix covers 192 dates × 13 categories = 2,496 rows. |
+| `data/daily-life.js` | 69 quest rows; 118 school-answer rows; 5 exam-event rows; 310 date-keyed weather records | Canonical owner for quest, classroom-answer, exam and legacy daily-weather facts. Expected catalogue denominators still require source confirmation. |
+| `data/bathhouse.js` | 10 floor records | Steamy Bathhouse floor, enemy and loot index. Does not constitute full dungeon coverage. |
+| `data/persona-index.js` | 90 full Persona profile records | Detailed profiles for the base-level 1–40 slice; not all 205 full profiles. |
+| `data/persona-fusion.js` | 205 ingredient-index records; 88 normal-fusion result groups; 2 fixed special recipes; Arcana chart and research metadata | Full ingredient-name coverage, but recipe-result coverage is limited to the existing in-range research scope. The previous application audit counted 6,160 normal recipes. |
+| `data/persona-skills.js` | 183 skill definitions; 7 inheritance-rule groups | Natural skill catalogue and inheritance metadata. Skill-card acquisition and complete inherited-skill routing are not represented. |
+| `data/social-progression.js` | 23 detailed answer records; 5 deadline records; 10 stat milestones; 8 level bands; source metadata | Selected Social Link progression reference, not a complete all-character/all-rank database. |
+
+### Other embedded data in the application
+
+The main `index.html` also contains reference structures that do not yet have dedicated canonical data modules:
+
+- 32 book entries.
+- 10 item-reference rows.
+- 6 job summaries.
+- 35 general Shadow entries and 9 curated Persona roster picks.
+- Rank-choice and other activity/reference structures.
+
+These are real existing data and must be reused and audited before deciding whether they should move into dedicated domain files. `lite.html` is a compact entry point and does not load the full data catalogue.
+
+## 3. Application consumers and verification
+
+| Consumer | Current responsibility |
+|---|---|
+| `index.html` | Main application, data loading, embedded books/items/jobs/activities, calendar, Persona, fusion and save-aware UI. |
+| `lite.html` | Lightweight application entry point. |
+| `app/strategist.js` | Derived recommendations, quest reminders and roster/skill coverage. |
+| `app/coverage.js` | Read-only coverage calculations, date/category summaries and missing-information reporting. |
+| `app/social-progression.js` | Social Link answer search, branch identity and visibility filtering. |
+| `app/social-plan.js` | Save-aware deadline and stat-milestone display; does not own player progress. |
+| `tests/smoke.cjs` | Mocked-DOM regression suite; reads the core docs, data modules and app modules. |
+| `.github/workflows/smoke.yml` | Node 22 smoke workflow; triggers on PRs to main and pushes to main/feat branches. |
+
+The main page loads 14 data modules and four application modules. Several facts are therefore shared between static data, inline application structures, the source ledger and calendar audit notes. The integration target should be one canonical fact owner with references from consumers, not a forced migration of every existing structure.
+
+## 4. Measured calendar coverage
+
+### Existing datebook
+
+The existing detailed datebook comprises:
+
+- May 23–31: 9 dates.
+- June: 30 dates.
+- July: 31 dates.
+- August: 31 dates.
+- September: 30 dates.
+- October: 31 dates.
+- November: 30 dates.
+
+**Total: 192 datebook dates**, May 23–November 30, 2011.
+
+The existing calendar coverage matrix has **13 categories × 192 dates = 2,496 classifications**. Its recorded status counts are:
+
+| Classification | Rows |
+|---|---:|
+| Not researched | 1,433 |
+| Indexed / unverified | 211 |
+| Verified no entry | 532 |
+| Source conflict | 131 |
+| Source-cross-checked | 112 |
+| Conditional | 66 |
+| Save-dependent | 11 |
+| **Total** | **2,496** |
+
+These are the existing recorded classifications, not a full-game coverage percentage and not evidence that the 532 source-scoped no-entry rows are universally unavailable.
+
+### Provisional application coverage envelope
+
+`app/coverage.js` currently iterates from April 11, 2011 through March 20, 2012 and removes dates identified by `skippedLateDate()`. The existing smoke output reports 311 regular-route dates in that envelope, 260 dates with indexed time-slot schedules and 308 dates with two indexed weather slots.
+
+This is an **application-defined provisional envelope**, not yet the verified playable date universe for North American Switch Golden. It must not be used as the denominator for a full-game completeness claim until the game's opening, school calendar, story-locked periods, ending/epilogue and postgame date rules are independently established.
+
+### Calendar gaps
+
+- April 11–May 22 has no detailed daybook, although quest and weather records begin earlier.
+- December–January has no full date-by-date daybook.
+- Later schedule metadata extends into 2012, but does not provide complete date/category evidence.
+- The ending, epilogue and postgame date universe has not been formally defined.
+- The 2,496-row matrix must be expanded only after the expected date universe is established; do not pre-fill new rows as researched or unavailable.
+
+## 5. Canonical ownership map
+
+| Research domain | Canonical owner to retain | Secondary references / consumers |
+|---|---|---|
+| Calendar date facts and opportunities | Month-specific `data/*-calendar.js` files | `data/calendar-coverage-audit.js`, `data/late-calendar.js`, `data/expansion.js`, `app/coverage.js`, `index.html` |
+| Calendar verification and category states | `data/calendar-coverage-audit.js` | `SOURCES.md`, `app/coverage.js`, Daily Plan |
+| Quest catalogue | `data/daily-life.js` (`quests`) | Datebook references, strategist and quest UI |
+| School answers and exams | `data/daily-life.js` (`schoolAnswers`, `examEvents`) | Calendar audit, answer UI |
+| Weather | `data/daily-life.js` as the legacy general date-keyed weather owner; month-specific weather remains attached to its calendar datebook pending normalization | `data/*-calendar.js`, `data/late-calendar.js`, `app/coverage.js` |
+| Persona profiles | `data/persona-index.js` | Fusion ingredient index, skill catalogue, Persona UI |
+| Fusion ingredients and recipes | `data/persona-fusion.js` | Persona profiles and fusion UI |
+| Skill definitions and inheritance | `data/persona-skills.js` | Persona natural skill progression and strategist |
+| Social Link answer/deadline/stat references | `data/social-progression.js` | `data/expansion.js` directory, datebook candidate arrays, `index.html` rank choices, Social Plan |
+| Books, jobs and item catalogues | No dedicated module yet; current application owner is embedded `index.html` data | Datebook stock/availability notes and `SOURCES.md` |
+| Dungeon floors and loot | `data/bathhouse.js` for Bathhouse floors | Embedded Shadow lists, `data/expansion.js`, combat UI |
+| Source provenance | `SOURCES.md` source ledger plus record-level source IDs | All data modules and research specifications |
+| Personal save and completion state | Existing local save only | Save-aware application consumers; never static research files |
+
+This is an ownership decision for future consolidation. It does not authorize a schema migration or app rewrite.
+
+## 6. Existing duplication and cross-reference risks
+
+1. **Calendar and weather:** month-specific datebook weather overlaps with `dailyWeather`, legacy `cal`, `laterWeather` and coverage calculations.
+2. **Social Link schedules:** `linkDirectory`, daily day/night candidate arrays, calendar audit rows and inline rank-choice structures repeat related schedule and eligibility facts.
+3. **Persona and fusion:** the 205-entry fusion ingredient index repeats names, Arcana and level information already present in the 90 full profiles.
+4. **Persona skills:** natural skill progressions refer to skill definitions by name/ID; incomplete or inconsistent references could create duplicate skill descriptions.
+5. **Books, jobs and items:** catalogue facts live in `index.html`, while datebook and calendar audit entries repeat date-specific stock, shifts, prerequisites and rewards.
+6. **Enemies and dungeons:** Shadow summaries occur in inline `index.html` structures, `expansion.js` and Bathhouse floor rows.
+7. **Sources:** `SOURCES.md` is a detailed narrative evidence ledger; source IDs and claim-level confidence should remain in the data rather than copying entire source explanations into every consumer.
+
+No duplicate should be deleted until the canonical owner, downstream consumer and all references have been checked.
+
+## 7. Research and verification gaps by domain
+
+| Domain | Existing foundation | Missing / unverified work |
+|---|---|---|
+| Complete calendar | 192 datebooks; 2,496 May–November classifications; later schedule index | Establish full playable date universe; research early dates, December–January and relevant ending/epilogue/postgame dates; extend matrix using defensible denominators. |
+| Social Links | 23 directory rows; selected answer/deadline/stat records; 68 rank-choice target sets across 8 links in the existing app coverage snapshot | All 23 links, every rank and branch, full schedules, phone/invitation events, relationship choices, reversal/reconciliation, deadlines and route dependencies. |
+| Books | 32 embedded entries and date-specific audits | Confirm expected full catalogue, every acquisition route, reading sessions, rewards, deadlines and platform conflicts. |
+| Quests | 69 quest rows | Establish authoritative expected quest count; audit all prerequisites, items, locations, enemy drops, deadlines and rewards. |
+| Personas | 205 names/ingredient entries; 90 detailed profiles | Complete the other 115 profiles; audit acquisition, fusion eligibility, high-level recipes and platform-specific differences. |
+| Fusion | 6,160 existing normal recipes in the previous app audit; 2 fixed specials | Out-of-range result coverage, Triangle Spread and special cases, recipe restrictions and inherited-skill chains. |
+| Skills/cards | 183 skill definitions; 598 natural progression rows in the previous app audit | Full skill-card catalogue, card acquisition and Shuffle Time ranks, prices, Persona/level conditions and complete inheritance edge cases. |
+| Dungeons/combat | 60 Shadow entries; 10 Bathhouse floors; 3 indexed dungeon sections in the existing app audit | Full dungeon/floor/enemy/boss catalogue, affinities, skills, drops, chests, optional encounters and encounter-specific combat data. |
+| Items/equipment/shops | 10 embedded item rows and date-specific shop notes | Full item, equipment, material, crafting, shop inventory, prices, stock windows and do-not-sell reference. |
+| School/attributes | 118 answer rows; 5 exam records; 10 stat milestones | Expected question/event denominator, all exam dates/results, activity yields and attribute prerequisites. |
+| Jobs/activities | 6 job summaries plus date-specific shift and activity audits | Full job catalogue, acceptance gates, shift schedule, pay, rewards, weather/story restrictions and optional activity systems. |
+| Completion | No dedicated achievement/ending database | Endings, New Game Plus, achievements, costumes, collectibles and completion requirements. |
+
+All platform claims remain scoped to North American Nintendo Switch as the target. Existing evidence includes guides labelled XBSX, Vita, PC/Steam and Japanese guidebook-derived calendar data. These are supplementary evidence only unless a source independently establishes parity for the exact claim. No general platform-parity statement upgrades a date-specific or acquisition-specific fact to Switch-verified.
+
+## 8. Personal save separation and spoiler safeguards
+
+`SOCIAL_LINK_PROGRESSION_RESEARCH.md` contains a historical user-provided save snapshot. Its own text identifies that snapshot as personal progress, not static game data. Keep it separate from canonical game research and do not copy it into default app state or this inventory's general catalogue.
+
+Future research may contain late-game facts internally. Chat and user-facing application surfaces must retain the existing seven-in-game-day future-detail boundary, encounter identity confirmation, route/branch filters and per-surface spoiler rules. Generic Persona, skill, fusion, enemy and equipment reference information remains governed by the current approved display policy. Research expansion must not change localStorage, save defaults or personal progress.
+
+## 9. CI and PR verification checkpoint
+
+- PR #87 remains open, draft and unmerged. At the audit start its head was `2ae3d8c364da6d37dbdf3c5443de6166e58dfb9` on `research/june-july-playthrough-readiness`.
+- The new research branch was three commits ahead of that PR candidate and zero commits behind it. Comparing the new branch against the PR candidate showed only the six intended documentation changes; the PR's nine existing changed files and research changes were retained.
+- Smoke #1478 (run ID `46918968064`) ran on older code head `80163e9f97582f7205d7a5d4e118fa5db4bdf7dc` and failed 1 of 809 checks: “July datebook discloses general-guide platform caveat and limited Switch parity evidence.”
+- Smoke #1480 (run ID `46925253108`) ran on older code head `338ea6ff6eb08c3295f315944c7e047d402c988e` and failed 3 of 812 checks: the June 25 Tutor conditional-shift assertion, the July 17–31 independent event-anchor evidence assertion, and the July story-blocked external-shifts assertion.
+- Neither run is an exact-head verification for PR #87's reported head `2ae3d8c364da6d37dbdf3c5443de6166e58dfb9` or this research branch's `1b6682bf5b08a692c0afed431b7026323c044100`.
+- The specifically requested smoke run **#1479** could not be uniquely resolved to a run ID/head SHA using the available Actions lookups in this audit. Do not infer its cause from #1478 or #1480. It remains an explicit CI investigation blocker.
+- Combined status lookup returned no status entries for the new research branch head or PR #87's reported head. The latest exact-head CI state is therefore unverified.
+- The new branch did not trigger a smoke workflow. No tests were run locally in this environment.
+
+## 10. Next research sequence
+
+1. Resolve the exact run #1479 URL/run ID/head SHA and inspect its failed job and logs.
+2. Confirm the exhaustive Git tree inventory, including unused/orphaned `data/` and `app/` files.
+3. Finalize the complete North American Switch playable date universe and date/category denominator before adding calendar rows.
+4. Expand the 13-category matrix to the verified date universe, retaining all existing 2,496 classifications.
+5. Audit the full Social Link system, then books and quests, before starting additional large catalogues.
+6. Complete Persona profiles, fusion, skills and cards while preserving the existing 90-profile foundation.
+7. Research dungeons, enemies, combat, items, equipment, shops, school, jobs, activities, endings and NG+.
+8. Run schema, stable-ID, reference, provenance, platform and spoiler checks after each coherent research batch.
+9. Produce an integration mapping and only then plan small application changes.
+
+**No application rewrite, save migration, merge or deployment is part of this audit.**
