@@ -2,11 +2,11 @@
 
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
 
-## Authoritative current checkpoint — v0.8.22 live; PR #84 day-off invitation audit in progress (2026-12-02)
+## Authoritative current checkpoint — v0.8.23 live; PR #85 July phone invitation audit in progress (2026-12-02)
 
 - **Repository:** `smudge3000/p0gger0n1`; GitHub Pages only. Never use Netlify.
-- **Live release:** v0.8.22 / `inaba-web-v0822-july-optional-outings-1`, main commit `ab4adab569514428be1c3168d6f197ed42999fe3`. PR #83 merged; post-merge smoke #1358 passed 768/768 and Pages deployment #130 succeeded. No manual browser visual QA is claimed.
-- **Current candidate:** PR #84 branch `audit/july-day-off-invitations`, proposed v0.8.23 / `inaba-web-v0823-july-day-off-invitations-1`; pending. It classifies all 31 July special day-off invitation dates without merging the July 2 Sun phone trigger, July 15 room-entry trigger or July 17 group-study activity.
+- **Live release:** v0.8.23 / `inaba-web-v0823-july-day-off-invitations-1`, main commit `5eb388b02192e7a637c84b70b9c478dc04fe099d`. PR #84 merged; exact-candidate smoke #1363 and post-merge main smoke #1364 both passed 769/769; GitHub Pages deployment #131 succeeded. The deployed artifact confirms the visible/accessibility version label and service-worker cache. No manual browser visual QA is claimed.
+- **Current candidate:** PR #85 branch `audit/july-phone-invitations`, proposed v0.8.24 / `inaba-web-v0824-july-phone-invitations-1`. The audit classifies all 31 July phone-invitation dates (July 2 and 15 source conflicts; 29 source-scoped verified no-entry) and all 31 invitation-trigger dates (July 1 conditional text invitation; July 2, 3 and 15 source conflicts; 27 source-scoped verified no-entry).
 - **May 23–31:** all 117 rows are classified: 72 verified no entry, 26 source conflicts, 8 source cross-checked, 5 save-dependent, 2 indexed/unverified, 4 conditional, 0 not researched.
 - **June 1–30:** all 390 rows are classified: 0 not researched, 30 indexed/unverified, 265 verified no entry, 49 source conflicts, 34 source cross-checked, 9 conditional, 3 save-dependent. All 30 June job-shift rows remain source conflicts; 27 walkthrough references remain indexed/unverified and three remain source conflicts.
 - **Historical July 1–31 live main after PR #82 (before PR #83):** 403 rows across all 13 categories — 202 not researched, 56 indexed/unverified, 47 verified no entry, 38 source conflicts, 44 source cross-checked, 15 conditional and 1 save-dependent.
