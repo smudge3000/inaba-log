@@ -1057,3 +1057,17 @@ The 306-date grid is not 306 ordinary free-time days. Do not integrate it into t
 - Completed October and November fusion forecast cells (61/61): 29 source-cross-checked, 32 source-scoped no-entry.
 - August–November fusion forecast coverage: 122/122 classified; 63 cross-checked, two unresolved August conflicts, 57 no-entry. Remaining fusion forecast unknowns: 46.
 - Remaining full-grid unknowns: 2,030/3,978. Continue the largest remaining categories/months before broad integration.
+
+
+### Current category research priorities — 2026-12-02
+
+| Category | Remaining not researched |
+|---|---:|
+| Walkthrough references | 192 |
+| Study activities | 188 |
+| Fusion forecasts | 46 |
+| Classroom/cooking | 144 |
+| Evening hangouts | 164 |
+| Optional outings | 164 |
+
+Do not repeat August–November fusion forecasts or September classroom/cooking. Continue the remaining August–November date/category gaps with provenance and applicability kept separate.
