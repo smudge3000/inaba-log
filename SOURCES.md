@@ -1,6 +1,6 @@
 # Game data provenance
 
-## Project research and delivery method — current direction (2026-12-02)
+## Project research and delivery method — current direction (2026-12-01)
 
 The primary purpose of Inaba Log is to support the user's first, completionist Persona 4 Golden playthrough. Research should answer practical playthrough questions before unrelated feature development: what can be done on a given day, what conditions apply, what should be prepared, and what may be missed.
 
