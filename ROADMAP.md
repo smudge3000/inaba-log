@@ -978,3 +978,9 @@ PR #57 adds date-specific potential shifts for May 23–31 and June 1–30 and s
 The July 1–31 daily candidate lists now display named people and locations/conditions. Neoseeker supplies the full month; LUDO.guide cross-checks July 1–16. July 17–31 remains Neoseeker-indexed. The lists are conditional candidates, not guarantees or direct Switch observations.
 
 Preserved: club-route alternatives, date-specific source conflicts, shared-evening constraints, job-gated NPC distinctions, and optional evening hangouts versus actual Social Link rank-ups. This historical priority was superseded by the v0.8.21 job-shift publication and the v0.8.22 optional-outings candidate; see the authoritative checkpoint at the top of this roadmap.
+
+### July 17–31 evidence follow-up — 2026-12-02
+
+- Compared the fifteen remaining Neoseeker-indexed dates against SAMURAI GAMERS, TenSquare3's XBSX-labelled GameFAQs July route, a Steam PC community walkthrough and the Japanese guidebook-derived Golden calendar. Fixed-event anchors are better supported on July 17–25 and July 27–29; July 26's Jack Frost doll deadline and July 30–31 route/product details remain source-limited.
+- SAMURAI's July 18 weekday label (“Sa”) conflicts with the calendar's Monday/Ocean Day date; preserve the discrepancy rather than copying the label. Keep “Charge” versus “Power Charge” as a terminology/source difference.
+- This work does not validate exhaustive daily NPC candidate lists. All fifteen July 17–31 walkthrough-reference rows remain indexed/unverified, LUDO's cross-check boundary remains July 16, and July classifications/counts are unchanged. Full date-by-date findings are in SOURCES.md.
