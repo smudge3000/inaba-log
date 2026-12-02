@@ -274,7 +274,7 @@ Do not overwrite the working curated recommendations or personal roster. Keep re
 6. **Editorial recommendations:** explain practical roles and trade-offs without assuming the user's roster, inventory, route or progress.
 7. **UI integration:** searchable index, full profiles, recipe links and practical/accessibility filters, preserving identity masking and all existing save behavior.
 8. **Validation:** dataset integrity, exact skill-level checks, affinity/stat schema checks, fusion-rule tests, source/provenance completeness, spoiler-gating across every surface, existing smoke suite and offline asset/cache checks.
-9. **Post-index research sequence (current):** continue source-verified next-rank answer coverage for the user's currently tracked Social Links first; then resume in this order: (1) skill-card acquisition locations; (2) recipe-specific inherited-skill chains; (3) nine provisional Ailment inheritance profiles; (4) four disputed Support inheritance profiles; (5) one skill-name terminology disagreement; (6) the 241-versus-240 recipe-count disagreement; (7) Triangle Spread research. Do not start fishing or bug-catching before these seven priorities are addressed and explicitly authorized. Do not begin December–January calendar research without separate authorization.
+9. **Post-index research sequence (current):** continue source-verified next-rank answer coverage for the user's currently tracked Social Links first; then resume in this order: (1) skill-card acquisition locations; (2) recipe-specific inherited-skill chains; (3) nine provisional Ailment inheritance profiles; (4) four disputed Support inheritance profiles; (5) one skill-name terminology disagreement; (6) the 241-versus-240 recipe-count disagreement; (7) Triangle Spread research. This was the earlier Persona-only sequencing gate. It is superseded by the 2026-12-02 full-game research scope: fishing and bug-catching are included in the full-game activity inventory, and December–January plus relevant later/epilogue calendar research no longer requires separate authorization. Sequence work by dependencies and the full-game research roadmap.
 
 ## 13. Acceptance criteria for the first release
 
@@ -334,7 +334,7 @@ The two existing afternoon/evening plan fields continue to use the same `state.s
 This UI-only Daily Plan redesign does not change Persona datasets, inheritance classifications, skill-card research status, fusion recipes or the outstanding Persona research sequence.
 
 
-The Daily Plan changes are presentation and usability work only. They do not change Persona datasets, skill definitions, acquisition classifications, inheritance matrices, fusion recipes or the research sequence. They do not represent new May–November source research or complete day-by-day coverage. December–January calendar research remains separately gated by explicit authorization.
+The Daily Plan changes are presentation and usability work only. They do not change Persona datasets, skill definitions, acquisition classifications, inheritance matrices, fusion recipes or the research sequence. They do not represent new May–November source research or complete day-by-day coverage. That December–January research gate is superseded by the 2026-12-02 full-game scope override; the research scope now includes the complete playable calendar.
 
 
 ## 2026-11-30 — Social Link and daily progression recommendation layer (approved scope)
