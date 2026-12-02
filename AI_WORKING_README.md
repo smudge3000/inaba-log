@@ -37,7 +37,8 @@ Daily guidance must distinguish actionable today, conditional/save-dependent, pr
 - July 403-row candidate counts: 64 not researched, 51 indexed/unverified, 184 verified no entry, 43 source conflicts, 46 source cross-checked, 14 conditional and 1 save-dependent.
 - Missables/preparation: July 9 rescue deadline; July 15 room-entry trigger; July 17 conditional Poly-land reward; July 18 Knowledge Rank 4 preparation target; July 25 exam rewards and Top 10 reward disagreement. July 12 optional boss and Quest 27 are optional encounter/quest content, not one-day missables.
 - Preserve July 2 Sun trigger / July 3 activity; July 3 Jester Phone1 marker and three separate TenSquare3 call rows; July 15 trigger / July 17 outing; no universal Strength-rank gate; July 26–28 scooter-route disagreements.
-- Still audit July conditional evening activities and remaining date-specific walkthrough references. Do not restart completed books, shop stock, named NPC candidates, job shifts, optional outings, day-off invitations, phone invitations or invitation-trigger research.
+- July 29–31 evening slots are conditional on the actual Void Quest clear date, not universally blocked: the Golden calendar marks only the clear day unavailable; Neoseeker's route clears on July 29 and records the team story evening, while TenSquare3's XBSX route records a Nanako evening on July 29. Preserve the route-dependent distinction.
+- Still audit remaining July conditional evening activities and date-specific walkthrough references. Do not restart completed books, shop stock, named NPC candidates, job shifts, optional outings, day-off invitations, phone invitations or invitation-trigger research.
 
 ## Mandatory repository inspection and workflow
 
