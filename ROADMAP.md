@@ -6,7 +6,7 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 
 - **Repository:** `smudge3000/p0gger0n1`; GitHub Pages only. Never use Netlify.
 - **Live release:** v0.8.21 / `inaba-web-v0821-july-job-shifts-1`, main commit `190295452519e1c41eda8eddb4e8045fd6a5006d`. PR #82 merged; post-merge smoke #1350 passed 765/765 and Pages deployment #129 succeeded. No manual browser visual QA is claimed.
-- **Current candidate:** PR #83 branch `audit/july-optional-outings`, proposed v0.8.22 / `inaba-web-v0822-july-optional-outings-1`; not merged or live. It classifies the 31-date other-optional-outings category and cross-checks the July 1 Yosuke movie invitation trigger.
+- **Current candidate:** PR #83 branch `audit/july-optional-outings`, proposed v0.8.22 / `inaba-web-v0822-july-optional-outings-1`; not merged or live. It classifies the 31-date other-optional-outings category and records the July 1 Yosuke movie invitation trigger as a separate indexed note.
 - **May 23–31:** all 117 rows are classified: 72 verified no entry, 26 source conflicts, 8 source cross-checked, 5 save-dependent, 2 indexed/unverified, 4 conditional, 0 not researched.
 - **June 1–30:** all 390 rows are classified: 0 not researched, 30 indexed/unverified, 265 verified no entry, 49 source conflicts, 34 source cross-checked, 9 conditional, 3 save-dependent. All 30 June job-shift rows remain source conflicts; 27 walkthrough references remain indexed/unverified and three remain source conflicts.
 - **July 1–31 live main:** 403 rows across all 13 categories — 202 not researched, 56 indexed/unverified, 47 verified no entry, 38 source conflicts, 44 source cross-checked, 15 conditional and 1 save-dependent.
