@@ -1007,3 +1007,12 @@ The user's current in-game date is May 28, 2011. This is planning context only a
 - [ ] Expand the existing 13-category grid from 2,496 to 3,978 potential cells in coherent batches, preserving unknowns and conflicts.
 
 The 306-date grid is not 306 ordinary free-time days. Do not integrate it into the app until category-specific applicability and source conflicts are resolved.
+
+
+### Full-game early calendar checkpoint — 2026-12-02
+
+- Added research-only April 11–30 and May 1–22 datebook coverage (42 dates) in `data/early-calendar-research.js`; it is not app-loaded.
+- Expanded the research audit from 192 dates / 2,496 cells to 234 dates / 3,042 cells. Remaining to the 306-date route-inclusive target: 72 dates / 936 cells.
+- Early batch classification: 461 not researched, 46 indexed/unverified, 24 cross-checked, 9 conditional, 6 source conflicts, zero verified no-entry. Applicability is separate from evidence status.
+- Preserve April 29 deadline; May 4 phone marker versus Special Invite; May 8 Chariot invitation timing; May 18/20 Quest 16 date disagreement; May 19 route-conditional dungeon start; and May 21 post-clear evening condition. Existing May 23 onward work is untouched.
+- No app integration, localStorage/save change, merge or deployment. Targeted smoke assertions now cover the early 546-cell batch and the full 3,042-cell denominator.
