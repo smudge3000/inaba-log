@@ -1035,3 +1035,10 @@ The 306-date grid is not 306 ordinary free-time days. Do not integrate it into t
 - Completed the August 2011 fusion-forecast category batch (31/31 cells): 16 source-cross-checked, two unresolved source conflicts and 13 source-scoped no-entry.
 - Remaining full-grid unknowns: 2,141/3,978. Fusion forecast unknowns: 137. Preserve the August 2 and August 6 conflicts; do not infer integration readiness from classification completion.
 - Next research batches should continue with the largest category/month gaps, prioritizing study activities, classroom/cooking, evening hangouts, optional outings and walkthrough references. Preserve the original 2,496 classifications except for explicitly researched cells.
+
+
+### Full-game evidence foundation — 2026-12-02 update
+
+- August–September fusion forecast category complete: 61/61 cells, comprising 34 cross-checked, two unresolved August source conflicts and 25 source-scoped no-entry findings.
+- Remaining full-grid unknowns: 2,111/3,978. Fusion forecast unknowns: 107.
+- Continue bounded research batches across the largest remaining category/month gaps. Do not restart completed datebooks or begin broad app integration before provenance and coverage audits are ready.
