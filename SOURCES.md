@@ -1535,7 +1535,7 @@ Sources: [Neoseeker June walkthrough](https://www.neoseeker.com/p4golden/June) (
 
 ### June job-shift reconciliation
 
-June's 30 job-shift rows should no longer all be marked source-conflict merely because Pub Dishwasher has a disputed gate. The overall category is now **conditional_entry**; the Pub Dishwasher disagreement stays localized inside that job's own description.
+June's 30 job-shift rows should no longer all be marked source-conflict merely because Pub Dishwasher has a disputed gate. The overall category is now **conditional_entry**; the Pub Dishwasher disagreement stays localized inside that job's own description. This reconciliation supersedes the older 30-row source-conflict classification in the historical v0.8.6 June batch notes later in this file.
 
 | Job | Schedule | Gate / condition |
 | --- | --- | --- |

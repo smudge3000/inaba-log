@@ -1,36 +1,58 @@
-# CURRENT HANDOFF — v0.8.23 live; PR #85 July phone invitation audit in progress (2026-12-02)
+# CURRENT HANDOFF - v0.8.24 live; PR #87 June–July readiness candidate open (2026-12-01)
 
 ## Repository and publication
 
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
-- Current main commit: `5eb388b02192e7a637c84b70b9c478dc04fe099d` (PR #84 squash merge).
-- Main app version: v0.8.23; live service-worker cache: `inaba-web-v0823-july-day-off-invitations-1`.
-- PR #84 exact-candidate smoke #1363 [run 46788567601](https://github.com/smudge3000/p0gger0n1/actions/runs/46788567601) passed **769/769**. Its PR merge checkout tree exactly matched candidate head `79a28eceaa9c3a6ea4a6dd1adc58b30a2996ef74`.
-- Post-merge main smoke #1364 [run 46790859309](https://github.com/smudge3000/p0gger0n1/actions/runs/46790859309) passed **769/769**; GitHub Pages deployment #131 [run 46790857426](https://github.com/smudge3000/p0gger0n1/actions/runs/46790857426) succeeded. The deployed artifact contains the v0.8.23 visible/accessibility version label and cache `inaba-web-v0823-july-day-off-invitations-1`. No manual browser visual QA is claimed.
-- PR #84 published the July special day-off invitation audit: July 3 source conflict, July 17 conditional activity, and 29 source-scoped verified no-entry dates. Preserve the July 2 Sun phone trigger, July 15 Strength room-entry trigger and July 17 accepted activity as separate records.
-- PR #85 candidate: branch `audit/july-phone-invitations`, proposed app v0.8.24 and cache `inaba-web-v0824-july-phone-invitations-1`. It audits all 31 July phone-invitation dates: July 2 and July 15 are source conflicts; the other 29 are source-scoped verified no-entry. It separately audits all 31 invitation-trigger dates: July 1 Yosuke text is conditional, July 2 Sun / July 3 Jester Phone1 marker / July 15 Strength trigger are source conflicts, and 27 dates are source-scoped verified no-entry.
-- Preserve July 2 phone trigger versus July 3 accepted Sun activity; the Golden calendar's July 3 Phone1 marker is under Jester; TenSquare3's three July 3 phone-call rows are separately indexed and not proven to be the original invitation trigger.
-- Preserve July 15 room-entry trigger versus July 17 activity. Strength rank requirements differ across Football/Soccer and Basketball guides; do not encode a universal rank threshold. July 1 Yosuke's movie text remains a separate invitation trigger; its optional outing remains on July 16.
-- Current priorities after the phone-invitation audit: invitation triggers/prerequisites, missable reminders/rewards, conditional evening activities, then date-specific walkthrough references. Do not restart July books, shop stock, NPC research, job shifts, optional outings or special day-off invitations.
+- Live main commit: `ca64427297587d06be27d28c07a8838448b66063` (PR #85 merged).
+- Live app: v0.8.24; service-worker cache: `inaba-web-v0824-july-phone-invitations-1`.
+- Main smoke #1370 passed 771/771; GitHub Pages deployment #132 succeeded. No manual browser visual QA is claimed.
 
-## Audit and QA safeguards
+## Open pull requests
 
-- Audit all 31 dates and keep research status, evidence status and personal save completion separate. Empty arrays and guide omissions are not verified absences.
-- Target North American/USA Nintendo Switch Persona 4 Golden. Record source-platform and access limitations. Neoseeker direct page retrieval can return 403; Zoel/KADFC are Vita, TenSquare3 is XBSX-labelled, PlayStationTrophies is PS4, and the Golden calendar is Japanese guidebook-derived. No direct Switch observation is claimed unless actually performed.
-- Maximum seven-day spoiler boundary (seven days ahead). Show current-day names/details; preserve the existing localStorage and personal progress. No save/schema migrations without asking.
-- Preserve JSON backup/restore, all 13 calendar categories and seven classification states. No unrelated features before July's calendar audit is complete.
-- Focused GitHub feature branches and PRs. Verify the exact PR head/tree before merge; after merge independently verify main smoke and GitHub Pages deployment. GitHub Pages only; never Netlify.
+- **PR #86** is open and unmerged. Branch `docs/playthrough-first-june-july-readiness`; exact head `7ee6cb207b519d1abdf852dc5a84b792eb1c82e2`; documentation/test-only; smoke #1375 passed. Do not merge without explicit authorization.
+- **PR #87** is open as a draft. Branch `research/june-july-playthrough-readiness`; exact head `f172bb911acec4c2fb7557f048ab6621287c97e0`; smoke #1384 passed 780/780. It has not been merged or deployed. Review the complete diff and current branch head before making further changes.
+- PR #87 is based on current main, not PR #86. Keep the two PRs separate. The docs in PR #87 must describe its actual candidate state and must not imply that PR #86 is merged.
 
-## User progress and spoiler boundary
+## Product purpose and user progress
 
-- User reports the in-game date is **May 28, 2011**.
-- Keep the seven-day-ahead spoiler boundary. Show current-day names/details and actionable information through June 4.
-- May 29 Witch Detective/book event is already known to the user; do not repeat completed May book research.
-- May 29: Strength outing / Witch Detective remains save-dependent; the user already knows the book event.
-- **June 4 is the current-dungeon rescue deadline** and now appears in the datebook. It is conditional on the save: if Kanji has already been rescued, the deadline no longer applies.
-- June 3 Quest 20 can award **The Punk's Way** after Quest 18; it is not a June 11-only book event. Preserve the Switch guide's rain caveat as a source disagreement and do not use Inaba Trout if it is being saved for Quest 32.
+The user's first Persona 4 Golden playthrough is the primary purpose. The user is a completionist and wants practical daily guidance that prevents missed events, rewards, deadlines, Social Link opportunities, quests, books and activities. The user reports being nearly finished with May and heading into June. The exact in-game date has not been reconfirmed; do not assume the older May 28 checkpoint.
+
+Daily guidance must distinguish actionable today, conditional/save-dependent, preparation, missable reminders/rewards, optional activities and personally completed progress. Source confidence, spoiler safety and save completion are separate.
+
+## June candidate reconciliation
+
+- All 390 June date/category rows are classified: 0 not researched, 30 indexed/unverified, 265 verified no entry, 19 source conflicts, 34 source cross-checked, 39 conditional and 3 save-dependent.
+- The 30 walkthrough-reference rows now identify date-specific Neoseeker June daily sections, named daytime/nighttime candidates and locations where independently supported, plus explicit empty-slot caveats. Twenty-seven remain indexed/unverified because direct Neoseeker retrieval returned 403. June 11/12 phone timing and June 27 fusion forecast remain source conflicts.
+- Keep named route alternatives separate: Kou/Basketball vs Daisuke/Soccer; Ayane/Music vs Yumi/Drama. A candidate is not a guaranteed appearance or rank-up.
+- All 30 June job-shift rows are conditional candidates. Pub Dishwasher's gate/date/pay disagreement is localized to that job; do not let it mark Daycare, Hospital Janitor, Tutor and at-home jobs as disputed.
+- Daycare: Monday/Friday/Saturday afternoons in good weather. Hospital Janitor: Wednesday/Thursday/Friday nights, Diligence Rank 3 / Strong. Tutor: Tuesday/Thursday/Saturday nights, Understanding Rank 5 / Saintly, with rainy-night disagreement. June 25 Tutor is only a candidate if the Rise rescue is deferred.
+- Quest 30 opens June 9 and starts a branching chain. November 16 is the conservative completion target, not a settled expiry. Preserve the RPG Site before-November-17 versus Golden-page-through-November-23 disagreement and the Quest 53 prerequisite dispute; completionist advice is to complete both branches.
+- Correct the June 9 datebook note to say November 16, not November 17, is the conservative target. Add a regression assertion.
+
+## July candidate reconciliation
+
+- July 403-row candidate counts: 64 not researched, 51 indexed/unverified, 184 verified no entry, 43 source conflicts, 46 source cross-checked, 14 conditional and 1 save-dependent.
+- Missables/preparation: July 9 rescue deadline; July 15 room-entry trigger; July 17 conditional Poly-land reward; July 18 Knowledge Rank 4 preparation target; July 25 exam rewards. July 12 Momentary Child and Quest 27 are optional encounter/quest content, not one-day missables.
+- Preserve July 2 Sun trigger / July 3 activity; July 3 Jester Phone1 marker and three separate TenSquare3 call rows; July 15 trigger / July 17 outing; no universal Strength-rank gate; July 26–28 scooter-route disagreements.
+- Still audit July conditional evening activities and remaining date-specific walkthrough references. Do not restart completed books, shop stock, named NPC candidates, job shifts, optional outings, day-off invitations, phone invitations or invitation-trigger research.
+
+## Mandatory repository inspection and workflow
+
+Before project changes, inspect the current relevant branch and read in full: README.md, ROADMAP.md, SOURCES.md, AI_WORKING_README.md and tests/smoke.cjs. Inspect the current tree, app modules, calendar data, coverage classifications, source registry, open PRs and latest checks. Use actual current repository state, not historical snapshots.
+
+Research a complete date/category slice before implementation. Reconcile evidence, provenance, confidence, platform, prerequisites and conditions. Preserve source disagreements. Implement in coherent batches, update the source ledger and relevant docs/tests in the same PR, run the complete smoke suite on the exact PR head, and inspect the user-facing Daily Plan/datebook output.
+
+## Permanent safeguards
+
+- North American/USA Nintendo Switch target. Preserve Vita, XBSX, PS4/PC and Japanese-guidebook caveats; do not claim direct Switch observation without it.
+- Maximum seven-day-ahead spoiler boundary. Show useful names/details inside the window and do not unnecessarily hide missable information.
+- Preserve all 13 calendar categories and seven classification states. Empty arrays and guide omissions are not proof of absence.
+- No save/schema migration without asking. Preserve localStorage, JSON backup/restore, personal progress, encounter confirmation and offline behavior.
+- Never automatically store job acceptance, invitation acceptance or completed shifts.
+- GitHub Pages only. Never use Netlify. Do not merge PR #86 or PR #87 without explicit authorization.
+- Start substantial updates with a plain-English TL;DR. End every substantial Inaba Log update with a fresh, complete, copy-ready continuation prompt.
 
 ## Merged and candidate work
 

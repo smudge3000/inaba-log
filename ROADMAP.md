@@ -2,24 +2,44 @@
 
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
 
-## Authoritative current checkpoint — v0.8.23 live; PR #85 July phone invitation audit in progress (2026-12-02)
+## Authoritative current checkpoint - v0.8.24 live; PR #87 June–July readiness candidate open (2026-12-01)
 
-- **Repository:** `smudge3000/p0gger0n1`; GitHub Pages only. Never use Netlify.
-- **Live release:** v0.8.23 / `inaba-web-v0823-july-day-off-invitations-1`, main commit `5eb388b02192e7a637c84b70b9c478dc04fe099d`. PR #84 merged; exact-candidate smoke #1363 and post-merge main smoke #1364 both passed 769/769; GitHub Pages deployment #131 succeeded. The deployed artifact confirms the visible/accessibility version label and service-worker cache. No manual browser visual QA is claimed.
-- **Current candidate:** PR #85 branch `audit/july-phone-invitations`, proposed v0.8.24 / `inaba-web-v0824-july-phone-invitations-1`. The audit classifies all 31 July phone-invitation dates (July 2 and 15 source conflicts; 29 source-scoped verified no-entry) and all 31 invitation-trigger dates (July 1 conditional text invitation; July 2, 3 and 15 source conflicts; 27 source-scoped verified no-entry). Candidate July totals: 86 not researched, 55 indexed/unverified, 157 verified no entry, 43 source conflicts, 45 source cross-checked, 16 conditional and 1 save-dependent. Wider matrix: 1,478 not researched, 232 indexed/unverified, 494 verified no entry, 156 source conflicts, 87 source cross-checked, 38 conditional and 11 save-dependent.
-- **May 23–31:** all 117 rows are classified: 72 verified no entry, 26 source conflicts, 8 source cross-checked, 5 save-dependent, 2 indexed/unverified, 4 conditional, 0 not researched.
-- **June 1–30:** all 390 rows are classified: 0 not researched, 30 indexed/unverified, 265 verified no entry, 49 source conflicts, 34 source cross-checked, 9 conditional, 3 save-dependent. All 30 June job-shift rows remain source conflicts; 27 walkthrough references remain indexed/unverified and three remain source conflicts.
-- **Historical July 1–31 live main after PR #82 (before PR #83):** 403 rows across all 13 categories — 202 not researched, 56 indexed/unverified, 47 verified no entry, 38 source conflicts, 44 source cross-checked, 15 conditional and 1 save-dependent.
-- **July 1–31 live main after PR #83:** 403 rows — 172 not researched, 56 indexed/unverified, 72 verified no entry, 42 source conflicts, 45 source cross-checked, 15 conditional and 1 save-dependent. The 31 other-optional-outings dates are classified; July 1's Yosuke movie text is a separate invitation trigger.
-- **July 1–31 PR #84 candidate:** 403 rows — 143 not researched, 56 indexed/unverified, 101 verified no entry, 42 source conflicts, 45 source cross-checked, 15 conditional and 1 save-dependent. All 31 day-off invitation dates are classified: July 3 source conflict, July 17 conditional, other 29 source-scoped verified no-entry.
-- **Published July categories:** books and shop stock/TV Shopping (PR #79), named daytime/nighttime NPC candidates (PR #81), and part-time job shifts (PR #82). Do not restart these audits.
-- **Optional outing findings:** July 9 and 12 neighborhood scooter rides; July 16 Yosuke's Dumminator II movie outing; July 26–28 scooter long-ride timing/type disagreements across standard, New Game Plus and Steam guide routes. Keep ride count, Courage, Okina access, route and unlock state conditional. The July 1 room-entry text is the invitation trigger, not the movie outing.
-- **Next July priorities, in order:** phone invitations; invitation triggers and prerequisites; missable reminders/rewards; conditional evening activities; date-specific walkthrough references. Audit all 31 dates, preserve all 13 categories and all seven classification states, and retain source disagreements.
-- **Preserve:** July 2–3 Sun invitation timing; July 3 day-off weekday/date discrepancy; July 15 club-dependent Strength requirements; July 16 study candidate-list disagreement; July 17 conditional group study/invitation.
-- **Current playthrough:** user reports May 28, 2011. Keep the seven-day spoiler boundary. Do not ask the user to inspect inaccessible future dates.
-- **Permanent safeguards:** North American/USA Nintendo Switch target; preserve Vita/XBSX/Japanese-guidebook caveats; never fabricate NPC availability, locations, prerequisites or absences; no save/schema migration without asking; preserve localStorage, JSON backup/restore, personal defaults and encounter confirmation; never auto-store job acceptance, invitations or completed shifts; GitHub Pages only.
+- **Repository:** `smudge3000/p0gger0n1`; default branch `main`; GitHub Pages only. Never use Netlify.
+- **Live main:** v0.8.24, cache `inaba-web-v0824-july-phone-invitations-1`, commit `ca64427297587d06be27d28c07a8838448b66063`. PR #85 is merged. Main smoke #1370 passed 771/771; GitHub Pages deployment #132 succeeded. No manual browser visual QA is claimed.
+- **PR #86:** open and unmerged; branch `docs/playthrough-first-june-july-readiness`; exact head `7ee6cb207b519d1abdf852dc5a84b792eb1c82e2`; documentation/test-only; smoke #1375 passed. Keep it separate and do not merge without explicit authorization.
+- **PR #87:** open draft; branch `research/june-july-playthrough-readiness`; exact head `f172bb911acec4c2fb7557f048ab6621287c97e0`; smoke #1384 passed 780/780. It is not live and has not triggered a deployment. Its current changes are research/data, source-ledger and regression-test updates.
 
-All sections below this point are retained as historical release and implementation notes. The authoritative priority is finish the remaining July categories across all 13 audit categories, then return to unrelated work.
+### June candidate state
+
+- 390/390 rows classified: 0 not researched, 30 indexed/unverified, 265 verified no entry, 19 source conflicts, 34 source cross-checked, 39 conditional and 3 save-dependent.
+- All 30 walkthrough-reference rows now point to the date-specific Neoseeker June section and expose named candidate lists and locations when independently supported. Twenty-seven remain indexed/unverified due to blocked direct retrieval; June 11/12 phone timing and June 27 fusion condition remain conflicts.
+- All 30 job-shift rows are conditional candidates, not blanket source conflicts. Pub Dishwasher gate/date/pay disagreement remains localized. Keep Daycare, Hospital Janitor, Tutor and at-home jobs distinct.
+- Preserve June 1 costume/Dojima conditions; June 3 Quest 20 book reward; June 4 rescue deadline; June 5 bug-net/TV Shopping preparation; June 8–9 scooter, bug-catching, Naoki/Kanji and quest unlocks; June 11/12 Yukiko phone disagreement; June 14 Quest 32; June 17–18 campout choices; June 28 books; June 29 lunch answer; June 30 Quest 33.
+
+### July candidate state
+
+- 403/403 rows across all 13 categories: 64 not researched, 51 indexed/unverified, 184 verified no entry, 43 source conflicts, 46 source cross-checked, 14 conditional and 1 save-dependent.
+- The missable audit separates the July 9 rescue deadline, July 15 Strength invitation trigger, July 17 conditional Poly-land reward, and July 18 Knowledge Rank 4 preparation target. July 12 Momentary Child and Quest 27 are optional encounter/quest content, not one-day missables. July 25 exam rewards are recorded.
+- Keep July 2/3 Sun trigger/activity and Jester Phone1/TenSquare3 phone-call records separate; preserve July 15/17 trigger/activity and route-specific Strength rank disagreements; preserve July scooter-route/date conflicts.
+- Remaining July priorities: conditional evening activities and date-specific walkthrough references. Do not restart books, shop stock, named NPC candidates, job shifts, optional outings, special day-off invitations, phone invitations or invitation-trigger audits.
+
+### Combined coverage and active workflow
+
+- May–June candidate matrix: 507 rows; 0 not researched, 32 indexed/unverified, 337 verified no entry, 45 source conflicts, 42 source cross-checked, 43 conditional and 8 save-dependent.
+- Wider candidate matrix: 2,496 rows; 1,456 not researched, 228 indexed/unverified, 521 verified no entry, 126 source conflicts, 88 source cross-checked, 66 conditional and 11 save-dependent.
+- Research classifications, source confidence, spoiler safety and personal save completion are independent. Empty arrays are not proof of absence; guide candidates are not guaranteed appearances.
+- First-person completionist playthrough guidance is the primary product. Finish practical June/July daily readiness before unrelated feature work. Research a coherent slice, reconcile evidence, implement in a batch, update docs/tests, inspect the user-facing guidance, then run the full smoke suite on the exact PR head.
+- The user's latest progress report is nearly finished May and heading into June; the exact in-game date is not confirmed. Do not assume the historical May 28 checkpoint.
+- After June–July, resume full-game completionist research: remaining calendar months, Social Links, quests/books, 205 Personas, fusion/skill cards, dungeons/combat, collectibles/activities, Golden content, endings and NG+.
+
+### Permanent safeguards
+
+- North American/USA Nintendo Switch is the target. Preserve Vita, XBSX, PS4/PC and Japanese-guidebook caveats.
+- Maximum seven-day-ahead spoiler boundary. Show useful names and details inside the allowed window; do not unnecessarily hide genuinely missable information.
+- Preserve all 13 calendar categories and seven research states. Do not conflate conditional opportunities, source conflicts or personal completion.
+- No save/schema migration without asking. Preserve localStorage, JSON backup/restore, personal progress and offline behavior. Never auto-store job acceptance, invitation acceptance or completed shifts.
+- Focused branches and PRs. Do not merge PR #86 or PR #87 without explicit authorization. After an authorized merge, verify main smoke and GitHub Pages deployment.
+- No manual visual QA claim unless it is actually performed. Every substantial update starts with a plain-English TL;DR and ends with a complete continuation prompt.
 
 ## Historical roadmap snapshot — v0.8.15 / main 6ce905a (2026-11-30; superseded by the authoritative checkpoint above)
 
