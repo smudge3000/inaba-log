@@ -28,7 +28,7 @@ Daily guidance must distinguish actionable today, conditional/save-dependent, pr
 - Keep named route alternatives separate: Kou/Basketball vs Daisuke/Soccer; Ayane/Music vs Yumi/Drama. A candidate is not a guaranteed appearance or rank-up.
 - All 30 June job-shift rows are conditional candidates. Pub Dishwasher's gate/date/pay disagreement is localized to that job; do not let it mark Daycare, Hospital Janitor, Tutor and at-home jobs as disputed.
 - Daycare: Monday/Friday/Saturday afternoons in good weather. Hospital Janitor: Wednesday/Thursday/Friday nights, Diligence Rank 3 / Strong. Tutor: Tuesday/Thursday/Saturday nights, Understanding Rank 5 / Saintly, with rainy-night disagreement. June 25 Tutor is only a candidate if the Rise rescue is deferred.
-- Quest 30 opens June 9 and starts a branching chain. November 16 is the conservative completion target, not a settled expiry. Preserve the RPG Site before-November-17 versus Golden-page-through-November-23 disagreement and the Quest 53 prerequisite dispute; completionist advice is to complete both branches.
+- Quest 30 opens June 9 and starts a branching graph: Quest 30 → Quest 35 → Quest 36 → Quest 52 → Quest 53, plus Quest 30 → Quest 43. Quest 52's prerequisite conflicts: RPG Site says Quest 28; Neoseeker, hXcHector, Zoel and GameFAQs say Quest 36. Keep Quest 36 as the stronger cross-source candidate and preserve the alternative. November 16 is the conservative target for documented November 17 cutoffs; Quest 53 has no separately established expiry.
 - The June 9 datebook note now says November 16, not November 17, is the conservative target; a regression assertion covers it. Preserve the June 5 versus June 7 Quest 25 unlock-date disagreement.
 
 ## July candidate reconciliation
