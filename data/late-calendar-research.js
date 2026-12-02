@@ -351,6 +351,7 @@ lateCalendarResearchDateLabels.forEach(date=>{
   const day=availability.day||[],night=availability.night||[],rides=availability.rides||[],study=availability.study||[],junes=availability.junes||[];
   if(lateCalendarResearchDates[date]) lateCalendarResearchDates[date].socialLinkCandidates={day,night,rides,study,junes};
   const late=typeof laterDay==="function"?laterDay(date):null;
+  const daySlot=late?.[2]||"R";
   const nightSlot=late?.[3]||"R";
   const nightConditional=["C","D","W"].includes(nightSlot);
   lateCalendarResearchSet(date,"eveningHangouts",{
@@ -417,7 +418,6 @@ lateCalendarResearchDateLabels.forEach(date=>{
   });
   const weekday=new Date(date+"T00:00:00Z").getUTCDay();
   const weather=typeof laterWeatherFor==="function"?laterWeatherFor(date):null;
-  const daySlot=late?.[2]||"R";
   const dayUsable=["F","C","D","W"].includes(daySlot);
   const nightUsable=["F","C","D","W"].includes(nightSlot);
   const rainy=weather?.[0]==="Rain"||weather?.[0]==="Rain/Thunder";
