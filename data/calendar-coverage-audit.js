@@ -63,7 +63,11 @@ const calendarCoverageSourceLabels = {
   neoseekerMarch: "Neoseeker Persona 4 Golden March walkthrough (search-indexed excerpt; direct retrieval blocked)",
   zoelGameFAQsPS4: "Zoel/GameFAQs Golden guide listed under PS4; guide body identifies Vita",
   rpgSiteSwitchPort: "RPG Site Persona 4 Golden Switch port review (broad parity only)",
-  slashGearSwitchPort: "SlashGear Persona 4 Golden Switch review (broad parity only)"
+  slashGearSwitchPort: "SlashGear Persona 4 Golden Switch review (broad parity only)",
+  gamefaqsDecemberXbsx: "GameFAQs TenSquare3 Persona 4 Golden December walkthrough (XBSX-labelled shared Golden reference)",
+  gamefaqsJanuaryXbsx: "GameFAQs TenSquare3 Persona 4 Golden January walkthrough (XBSX-labelled shared Golden reference)",
+  gamefaqsSwitchListedVitaGuide: "GameFAQs RagingTasmanian Golden walkthrough listed under Switch; guide body identifies Vita",
+  neoseekerDecember: "Neoseeker Persona 4 Golden December walkthrough (indexed excerpts; direct retrieval blocked)"
 };
 function calendarCoverageSourceDisplay(sourceId) {
   return calendarCoverageSourceLabels[sourceId] || sourceId;
