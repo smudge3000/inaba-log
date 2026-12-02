@@ -327,7 +327,7 @@ The original v0.8.11 batch audited eight route examples on July 3, 4, 5, 13, 15,
 - Social Link rank, club choice and prior-hangout state can affect which person/event is available. The route list is one selected playthrough path; the Steam schedule lists additional candidate dates. This batch does not combine all those schedules into a fabricated exhaustive list.
 - The Megami Tensei Wiki Golden calendar's July availability matrix marks the corresponding Arcana as Night on all eight route dates (July 17 shows Day and Night). Its legend maps evening availability to the Shopping District for Evening Hangouts. The page is based on a Japanese complete guidebook and explicitly warns that date discrepancies may exist; use it as supplementary date-specific corroboration, not direct Switch confirmation. Exact north/south map sub-areas are not confirmed in this batch.
 - The Daisuke/Kou and Ayane/Yumi identities are alternatives determined by club choice. The data displays both alternatives instead of assuming the user's route.
-- The original eight route examples remain source_cross_checked. The December 2 per-link audit adds 11 more candidate dates: July 2 (Naoki), 6 (Chie), 7 (Kanji), 11 (Kanji and Strength), 12 (Yosuke and Ai), 14 (Kanji), 16 (Naoki), 18 (Kanji), 29 (Sun), 30 (Naoki) and 31 (Yukiko and Chie). Nine of these date groups match the Golden calendar matrix; July 12's Ai/Moon candidate and July 29's Sun candidate remain source conflicts. July 28 is a separate conflict: the Golden matrix marks Star and Moon as Night, but TenSquare3 does not list an optional hangout for either. Eleven dates have source-scoped no-entry findings: July 1, 8–10, 19–23 and 26–27. All 31 rows are now classified; none of these findings proves that no ordinary NPC or Social Link activity can occur.
+- The original eight route examples remain source_cross_checked. The December 2 per-link audit adds 11 more candidate dates: July 2 (Naoki), 6 (Chie), 7 (Kanji), 11 (Kanji and Strength), 12 (Yosuke and Ai), 14 (Kanji), 16 (Naoki), 18 (Kanji), 29 (Sun), 30 (Naoki) and 31 (Yukiko and Chie). Seven of these date groups match the Golden calendar matrix; July 11's Daisuke/Kou Strength candidate, July 12's Ai/Moon candidate, July 16's Naoki/Hanged Man candidate and July 29's Sun candidate remain source conflicts. July 28 is a separate conflict: the Golden matrix marks Star and Moon as Night, but TenSquare3 does not list an optional hangout for either. Eleven dates have source-scoped no-entry findings: July 1, 8–10, 19–23 and 26–27. All 31 rows are now classified; none of these findings proves that no ordinary NPC or Social Link activity can occur.
 - Platform limitation: the GameFAQs Social Activities Breakdown URL is under the Xbox Series X listing and the guide identifies itself as XBSX; the Steam source is a PC/community guide; the calendar location reference is Japanese guidebook-derived. No direct North American Nintendo Switch observation is available for these events. Switch-port reviews support broad content parity only, not fact-specific calendar equivalence.
 
 ### December 2, 2026 — expanded 31-date per-link audit
@@ -339,10 +339,10 @@ The TenSquare3 XBSX Optional Events page provides per-link July event dates that
 | July 2 | Naoki (Hanged Man) | Source-cross-checked |
 | July 6 | Chie (Chariot) | Source-cross-checked |
 | July 7 | Kanji (Emperor) | Source-cross-checked; calendar says Varies and Night |
-| July 11 | Kanji (Emperor); Daisuke/Kou (Strength) | Source-cross-checked; club route determines Strength identity |
+| July 11 | Kanji (Emperor); Daisuke/Kou (Strength) | Source conflict: Emperor is corroborated, Strength is not marked Night by the calendar; club route determines Strength identity |
 | July 12 | Yosuke (Magician); Ai (Moon) | Source conflict: calendar supports Magician at night but does not mark Moon as Night |
 | July 14 | Kanji (Emperor) | Source-cross-checked |
-| July 16 | Naoki (Hanged Man) | Source-cross-checked |
+| July 16 | Naoki (Hanged Man) | Source conflict: the calendar does not mark Hanged Man as Night |
 | July 18 | Kanji (Emperor) | Source-cross-checked |
 | July 29 | Ayane/Yumi (Sun) | Source conflict: calendar does not mark Sun as Night |
 | July 30 | Naoki (Hanged Man) | Source-cross-checked |
@@ -351,7 +351,7 @@ The TenSquare3 XBSX Optional Events page provides per-link July event dates that
 
 The remaining 11 source-scoped no-entry dates are July 1, 8, 9, 10, 19, 20, 21, 22, 23, 26 and 27. The no-entry finding applies only to the reviewed optional-evening-event indexes; it is not proof that no regular NPC or Social Link activity is available. Story/exam restrictions explain several dates. Other Night markers are not automatically converted into named special hangout events.
 
-**Final July category totals:** 17 source-cross-checked dates, 3 source-conflict dates, 11 verified source-scoped no-entry dates, 0 not-researched dates. The 31-date audit preserves all seven research states and does not modify the separate day-off invitation, phone invitation, invitation-trigger, optional-outing or job-shift categories.
+**Final July category totals:** 15 source-cross-checked dates, 5 source-conflict dates, 11 verified source-scoped no-entry dates, 0 not-researched dates. The 31-date audit preserves all seven research states and does not modify the separate day-off invitation, phone invitation, invitation-trigger, optional-outing or job-shift categories.
 
 ### July evening-hangout source register
 
