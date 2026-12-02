@@ -7,9 +7,9 @@
 
 ## 1. Audit method and limits
 
-This audit inspected the 14 data modules loaded by `index.html`, the named application modules, the main and lightweight HTML entry points, the smoke-test file, the smoke workflow, and the seven governing research/handoff documents.
+This audit inspected the 14 data modules loaded by `index.html`, all four `app/` modules, the main and lightweight HTML entry points, the smoke-test file, the smoke workflow, and the seven governing research/handoff documents. It then retrieved the recursive Git tree for the audited commit and verified the complete tracked-file inventory.
 
-The connected GitHub interface exposed file retrieval but not a recursive Git tree listing. A direct repository clone was also unavailable in this environment. Accordingly, this is a verified inventory of the application's loaded data modules and known consumers, **not a certified exhaustive listing of every tracked or potentially orphaned file in the repository**. The next local/repository-tree audit should confirm there are no additional unused files under `data/` or `app/`.
+The tree response was not truncated: it contained 42 entries and 37 blobs before the research-only `data/calendar-date-universe.js` file was added. The current branch therefore contains 38 tracked files after that addition. The complete pre-addition file list is recorded below; the new research-only file is listed separately. No additional `data/` or `app/` files were omitted from the tree audit.
 
 Record counts below are structural counts from the checked-in source or the existing application coverage audit. They do not establish factual correctness, complete catalogues, platform verification or playthrough completion.
 
@@ -22,15 +22,30 @@ Record counts below are structural counts from the checked-in source or the exis
 | `data/july-calendar.js` | 31 date-keyed records; weather, events, meetings, missables, forecasts and hangouts | July datebook; preserves route conditions and source conflicts. |
 | `data/august-september-calendar.js` | 31 August + 30 September date records; weather, meetings, events, missables and invitation notes | Two monthly datebooks; not evidence that all activity categories are complete. |
 | `data/october-november-calendar.js` | 31 October + 30 November date records; weather, meetings, events, missables and invitation notes | Two monthly datebooks; not evidence that all activity categories are complete. |
-| `data/late-calendar.js` | 8 later-month schedule records, plus weather, extra schedule and rank-choice metadata | Compact later schedule index; not a date-by-date December–March daybook. |
+| `data/late-calendar.js` | 8 month definitions generating 199 date-keyed schedule entries (August–February plus March 20), plus weather and rank-choice metadata | Compact later schedule index; not a date-by-date December–March daybook. |
 | `data/expansion.js` | 31 July fact rows; 23 Social Link directory rows; 25 third-dungeon Shadow entries; weekday and slot metadata | Mixed legacy expansion data. Contains overlapping calendar, Social Link and enemy reference material. |
-| `data/calendar-coverage-audit.js` | 13 category definitions; 57 calendar source-label keys; extensive date/category audit structures | Canonical owner for calendar evidence classifications and date/category findings. Current matrix covers 192 dates × 13 categories = 2,496 rows. |
+| `data/calendar-coverage-audit.js` | 13 category definitions; 62 calendar source-label keys after this update; extensive date/category audit structures | Canonical owner for calendar evidence classifications and date/category findings. Existing matrix covers 192 dates × 13 categories = 2,496 rows. |
 | `data/daily-life.js` | 69 quest rows; 118 school-answer rows; 5 exam-event rows; 310 date-keyed weather records | Canonical owner for quest, classroom-answer, exam and legacy daily-weather facts. Expected catalogue denominators still require source confirmation. |
 | `data/bathhouse.js` | 10 floor records | Steamy Bathhouse floor, enemy and loot index. Does not constitute full dungeon coverage. |
 | `data/persona-index.js` | 90 full Persona profile records | Detailed profiles for the base-level 1–40 slice; not all 205 full profiles. |
 | `data/persona-fusion.js` | 205 ingredient-index records; 88 normal-fusion result groups; 2 fixed special recipes; Arcana chart and research metadata | Full ingredient-name coverage, but recipe-result coverage is limited to the existing in-range research scope. The previous application audit counted 6,160 normal recipes. |
 | `data/persona-skills.js` | 183 skill definitions; 7 inheritance-rule groups | Natural skill catalogue and inheritance metadata. Skill-card acquisition and complete inherited-skill routing are not represented. |
 | `data/social-progression.js` | 23 detailed answer records; 5 deadline records; 10 stat milestones; 8 level bands; source metadata | Selected Social Link progression reference, not a complete all-character/all-rank database. |
+| `data/calendar-date-universe.js` | 1 canonical universe object; 5 date-range segments; 4 time-jump transitions; 1 out-of-range source record | Research-only date-universe definition; deliberately not loaded by the application. Separates calendar labels, fixed/conditional time jumps, story-only dates and activity-slot applicability. |
+
+
+### Exhaustive tracked-file tree (verified)
+
+The recursive tree contained 37 blobs before the new date-universe file was added; the current branch now contains 38 tracked files. The original 37 files were:
+
+- **Root and publication:** `.gitignore`, `.nojekyll`, `_headers`, `icon-192.png`, `icon-512.png`, `index.html`, `lite.html`, `manifest.webmanifest`, `sw.js`.
+- **Research and project documentation:** `AI_WORKING_README.md`, `FULL_GAME_RESEARCH_DATABASE.md`, `PERSONA_RESEARCH_SPEC.md`, `README.md`, `REPOSITORY_COVERAGE_AUDIT.md`, `ROADMAP.md`, `SOCIAL_LINK_PROGRESSION_RESEARCH.md`, `SOURCES.md`.
+- **Application modules (4):** `app/coverage.js`, `app/social-plan.js`, `app/social-progression.js`, `app/strategist.js`.
+- **Data modules (14 at tree audit):** `data/august-september-calendar.js`, `data/bathhouse.js`, `data/calendar-coverage-audit.js`, `data/daily-life.js`, `data/expansion.js`, `data/july-calendar.js`, `data/june-calendar.js`, `data/late-calendar.js`, `data/may-calendar.js`, `data/october-november-calendar.js`, `data/persona-fusion.js`, `data/persona-index.js`, `data/persona-skills.js`, `data/social-progression.js`.
+- **Tests and workflows:** `.github/workflows/smoke.yml`, `tests/smoke.cjs`.
+- **New research-only data file (added after the tree snapshot):** `data/calendar-date-universe.js`.
+
+The tree contained no other files under `data/` or `app/`. The date-universe file is not referenced by `index.html` and does not alter runtime behavior.
 
 ### Other embedded data in the application
 
@@ -103,6 +118,23 @@ This is an **application-defined provisional envelope**, not yet the verified pl
 - Later schedule metadata extends into 2012, but does not provide complete date/category evidence.
 - The ending, epilogue and postgame date universe has not been formally defined.
 - The 2,496-row matrix must be expanded only after the expected date universe is established; do not pre-fill new rows as researched or unavailable.
+
+
+### Full-game calendar date-universe checkpoint — 2026-12-02
+
+The research-only canonical definition is `data/calendar-date-universe.js`. The supported calendar-label envelope is **April 11, 2011–March 20, 2012 inclusive: 345 calendar labels**. This is not a claim that every date is visited as a separate playable day on every route.
+
+The date model separates:
+
+- February 15, 2012: a story-transition date after Valentine's Day.
+- February 16–March 18, 2012: a 32-day fixed fast-forward interval, not 32 ordinary daily activity opportunities.
+- March 19, 2012: a story-only packing/departure-preparation date.
+- March 20, 2012: the final playable day.
+- March 21, 2012: an out-of-range row in the Japanese-guidebook-derived calendar source; excluded from the playable denominator because the same source and multiple English Golden guides identify March 20 as the final day.
+
+Additional internal time jumps must be represented as transitions, not treated as verified no-entry dates: Magatsu Inaba can fast-forward to December 24 if cleared early; December 26 can fast-forward to December 31; January 3 can fast-forward to January 9; and February 15 fast-forwards to March 19. December's early-clear skip is route-dependent.
+
+The current `coverageDates()` helper returns 311 dates by excluding February 15–March 19. That projection omits the two story-only dates together with the 32-day fixed skip and is **not** the full calendar-label universe. Do not use 311 as the full-game date denominator or infer a 13-category matrix denominator yet. Date-level applicability and route-dependent skip rules must be modeled first. The existing 192-date May 23–November 30 daybook and 2,496 classifications remain unchanged.
 
 ## 5. Canonical ownership map
 
@@ -178,16 +210,16 @@ Inspection of the current branch's test predicates and supporting data shows thr
 The PR advanced six commits from the #1480 tested head `338ea6ff6eb08c3295f3159443c7e047d402c988e` to `2ae3d8c364da6d37dbdf3c5443de6166e58dfb9`; the changed files include June calendar data, smoke assertions and documentation. These changes may alter individual outcomes, but no workflow run is associated with the current PR head in the available lookup. Do not mark any of the three assertions resolved until the exact current head is tested.
 
 - Neither run is an exact-head verification for PR #87's reported head `2ae3d8c364da6d37dbdf3c5443de6166e58dfb9` or this research branch's `1b6682bf5b08a692c0afed431b7026323c044100`.
-- The specifically requested smoke run **#1479** could not be uniquely resolved to a run ID/head SHA using the available Actions lookups in this audit. Do not infer its cause from #1478 or #1480. It remains an explicit CI investigation blocker.
+- Smoke #1479 is now identified as run `46924425422`, tested commit `be18e8cee92250e65c5e64445b22b5a1707749ce`, and failed 2 of 811 assertions (809 passed): the June 25 Tutor conditional-shift wording and the July story-blocked external-shift wording. The exact logs were inspected. PR #87 subsequently advanced; this historical run is not an exact-head verification.
 - Combined status lookup returned no status entries for the new research branch head or PR #87's reported head. The latest exact-head CI state is therefore unverified.
 - The new branch did not trigger a smoke workflow. No tests were run locally in this environment.
 
 ## 10. Next research sequence
 
-1. Resolve the exact run #1479 URL/run ID/head SHA and inspect its failed job and logs.
-2. Confirm the exhaustive Git tree inventory, including unused/orphaned `data/` and `app/` files.
-3. Finalize the complete North American Switch playable date universe and date/category denominator before adding calendar rows.
-4. Expand the 13-category matrix to the verified date universe, retaining all existing 2,496 classifications.
+1. Reconcile the two known #1479 failures and three #1480 failures without weakening tests; exact-current-head CI remains outstanding.
+2. Complete the date-level applicability model for the 345-label calendar envelope, including internal conditional time jumps and the two story-only dates.
+3. Define the 13-category matrix denominator only after date applicability is explicit; retain all existing 2,496 classifications.
+4. Research missing early dates and the remaining December–March datebook records in coherent batches.
 5. Audit the full Social Link system, then books and quests, before starting additional large catalogues.
 6. Complete Persona profiles, fusion, skills and cards while preserving the existing 90-profile foundation.
 7. Research dungeons, enemies, combat, items, equipment, shops, school, jobs, activities, endings and NG+.
