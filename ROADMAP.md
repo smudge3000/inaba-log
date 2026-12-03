@@ -1124,3 +1124,8 @@ Do not change localStorage, save schemas/defaults, or the live site. Do not merg
 - Added a research-only December–February positive-candidate extraction for per-Social-Link evening hangouts. It preserves 12 link/route records, prior-event sequences, relationship/rank gates and the raw Strength `03/01` anomaly.
 - This does not complete the late-calendar hangout audit: negative-date reconciliation and independent source comparison remain open. The 70-date walkthrough candidate reconciliation and full optional-outing trigger/acceptance audit also remain open.
 - Continue by auditing each late-calendar candidate date against the Golden Calendar, Neoseeker date pages and other independent Golden sources; retain all platform/access caveats and do not convert missing source rows into universal no-entry.
+
+
+### Recalculated full-game audit backlog — 2026-12-03
+
+Use the exact 306-date category counts documented in `FULL_GAME_RESEARCH_DATABASE.md` and `REPOSITORY_COVERAGE_AUDIT.md`. The walkthrough category is 51 not researched, 164 indexed/unverified, 3 conflicts and 88 cross-checked; the historical “70-date” shorthand is not the full category denominator. Preserve the 34 partial comparisons and 16 Adachi checks as partial/targeted evidence. Evening hangouts still have 42 not researched and 20 conflicts; optional outings have 111 not researched and 5 conflicts; phone invitations, Day Off Invites and invitation triggers remain heavily incomplete. Continue date-scoped positive/negative reconciliation rather than adding more candidate-only indexes without closing the matrix.
