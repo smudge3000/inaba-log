@@ -1663,7 +1663,7 @@ function calendarCoverageStatusForEntry(value, date, categoryKey) {
   if (/conditional|candidate|not guaranteed|may arrive|if .*accepted|prerequisite/i.test(text)) return "conditional_entry";
   return "indexed_unverified";
 }
-function calendarCoverageForDate(date) {
+function calendarCoverageForDate(date,skipNovemberClassification=false) {
   const record = calendarCoverageDatebookRecord(date);
   const month = date.slice(5,7);
   const sources = record?.verification?.sources || [];
@@ -2022,7 +2022,7 @@ function calendarCoverageForDate(date) {
     row.detail = "The indexed outing depends on accepting the invitation. Exact call timing remains disputed; do not show it as guaranteed.";
     row.sources = ["Existing datebook","Zoel/GameFAQs chronological walkthrough","Megami Tensei Wiki Golden calendar"];
   }
-  if (month === "11" && typeof novemberMonthClosureAudit !== "undefined") {
+  if (month === "11" && !skipNovemberClassification && typeof novemberMonthClosureAudit !== "undefined") {
     for (const row of rows) {
       const classified = novemberMonthClosureAudit.dateCells.find(cell => cell.date === date && cell.category === row.key);
       if (classified) { row.status = classified.status; row.detail = classified.detail; row.sources = classified.sources.map(calendarCoverageSourceDisplay); }
