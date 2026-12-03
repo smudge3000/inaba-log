@@ -336,4 +336,17 @@ The exact final branch head and its matching GitHub Actions smoke run are record
 
 ### Gate decision
 
-**PASS for October's player-facing Daily Plan readiness gate, with the evidence limits above retained.** This is not a claim that the project is an exhaustive linear walkthrough. Exact-head smoke #2056 passed **1,039/1,039** on closure commit `9b595fd3fcabf773c104475ceb33e86da94956f3` ([run #2056]). November is next eligible but has not been started.
+**PASS for October's player-facing Daily Plan readiness gate, with the evidence limits above retained.** This is not a claim that the project is an exhaustive linear walkthrough. Exact-head smoke #2056 passed **1,039/1,039** on closure commit `9b595fd3fcabf773c104475ceb33e86da94956f3` ([run #2056]). November is now the active research month; its separate player-facing readiness gate has not yet been audited or passed.
+## November 2011 preliminary player-facing data-readiness checkpoint — 2026-12-03
+
+**Status: NOT AUDITED / NOT PASSED.** The November date-level source reconciliation is now documented, but no November-specific player-facing readiness review has been performed. The existing data provides a useful starting point, not a complete walkthrough:
+
+- All 30 November datebook records and date-specific Neoseeker day/night candidate lists are indexed, but Neoseeker is PC-labelled/indexed-only and the lists are not exhaustive or direct Switch evidence.
+- Classroom/cooking answer records exist for November 1, 4, 7, 11, 17, 22, 24, 25 and 26; final-exam answers exist for November 28–30. The November 1 classroom answer is reconciled to Geometric shapes; the older Zoel entry is retained as a legacy source-quality caveat.
+- Quest records 54–59 exist, but the reward/prerequisite conflicts and full item-acquisition/hand-in lifecycle are not all player-facing-ready. In particular, Quest 57's current canonical reward label remains Assault Signal while the stronger English-source reading is Fire Signal; this is a research finding only and must not be edited here during Phase 1.
+- Books, Tanaka offers, Fusion Forecast, selected-route job examples and optional-activity metadata exist, but ordinary shop inventory snapshots are incomplete, the November 27 TV offer is not itemized, and selected-route shifts/candidates are not guarantees.
+- Phone calls, room-entry triggers, Day invites, optional visits and evening hangouts remain separate conditional/save-dependent metadata. No optional scene content may be shown.
+- The current daily weather values are not fully cross-checked by the active English source set; the Japanese-guidebook-derived three-period weather is excluded from this pass.
+
+The readiness audit must still inspect the underlying datebook/quest/answer/logistics consumers, classify information as ready, present-but-buried, partial, missing or source-scoped, and check the seven-day spoiler boundary. Do not claim readiness or change UI/canonical data during Phase 1.
+
