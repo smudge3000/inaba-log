@@ -385,3 +385,8 @@ A timestamped PS4 gameplay recording independently shows Yukiko's Hot Springs ou
 ## October optional-event candidate research (Dec 2)
 
 A new research-only index, `data/october-optional-event-candidate-followup.js`, transcribes positive October evening-event candidates from TenSquare3's XBSX-labelled shared Golden reference. It preserves per-link sequence requirements, Strength/Sun route alternatives, and rank/relationship conditions. It does not contain hangout narrative or dialogue. This is not an exhaustive roster or direct Switch observation; ordinary rank-up schedules, calendar availability, invitation stages and save-state conditions remain separate. October is still incomplete, and the coverage ledger is unchanged.
+
+
+## October Social Link schedule-rule cross-check (Dec 2)
+
+The research branch now includes `data/october-rank-up-schedule-rules-followup.js`, a source-scoped transcription of general weekday, weather, investigation and exam-week restrictions for daytime Social Links, plus special schedule handling for night links and Jester. These are filters for candidate research, not guaranteed daily appearances. Story/year exceptions and the Golden calendar's date discrepancies remain in force. The October audit remains incomplete; the coverage ledger is unchanged.
