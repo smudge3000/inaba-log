@@ -572,7 +572,7 @@ const quests=[
   ],
   [],
   "2011-11-16",
-  "Complete by November 16 as the conservative last-safe target. RPG Site and GameRiv say before November 17; the Golden quest page lists availability through November 23. Return to the Older Twin for 5 Dokudami Tea."
+  "Conservative target: complete by November 16. RPG Site and GameRiv say before November 17; the Golden quest page lists availability through November 23. Return to the Older Twin for 5 Dokudami Tea."
  ],
  [
   44,
