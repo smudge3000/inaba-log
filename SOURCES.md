@@ -1996,3 +1996,16 @@ The existing October fusion forecast records are reused rather than duplicated. 
 Added `data/october-quest-and-school-evidence-audit.js`. The October quest comparison now records individual date, prerequisite, reward and source claims for Quests 46–53. Quest 46 is explicitly available September 28 in RPG Site; Neoseeker's October 12 repeat mention is not treated as a second quest. Quests 48–50 retain October 8 versus October 12+ date claims; Quests 51–52 retain October 9 versus October 13+ claims. Quest 47 also retains an October 12/13 date difference and reward-name mismatch. Quest 52's Quest 28 versus Quest 36 prerequisite conflict remains unresolved. Quest 53 is dated October 31, while its additional Quest 43 prerequisite is source-specific.
 
 RPG Site and VGKAMI cross-list the October 4–13 classroom answers and October 14–19 midterm answers. The GameFAQs item list identifies Farewell to Man as a 1,200-yen bookstore acquisition on October 9; that guide explicitly identifies itself as Vita, not direct Switch capture. This audit does not close October or change any of the 3,978 date/category statuses. Hangout content remains excluded.
+
+
+## October Social Link, books and job evidence follow-up — 2026-12-02
+
+| Source ID | Reference | Use and limitation |
+|---|---|---|
+| `megaten-golden-calendar` | [Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) | October daily weather/free-time and Arcana availability matrix, invitation markers and Fortune unlock marker. Japanese guidebook-derived; source explicitly warns dates can be inaccurate and job/dungeon state changes availability. |
+| `hurricanehaon-vita-social-links` | [GameFAQs 100% Guide (Vita), Social Links](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/social-links) | Adachi October candidate dates, Naoto first-day/prerequisites and selected Social Link schedule context. Explicitly Vita-labelled, not Switch capture. |
+| `hurricanehaon-vita-walkthrough` | [GameFAQs 100% Guide (Vita), Walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/walkthrough) | Selected-route October rank progression, book-reading sessions and date-specific checklist references. Not an exhaustive candidate roster; explicitly Vita-labelled. |
+| `megaten-part-time-jobs` | [Megami Tensei Wiki, Part-Time Jobs](https://megatenwiki.com/wiki/Part-Time_Jobs) | General Golden job weekdays, stat prerequisites, weather effects and social-link associations. Not evidence that a specific shift was available in a save. |
+| `questcompendium-part-time-jobs` | [Quest Compendium, Part-Time Jobs](https://questcompendium.com/guides/persona-4-golden/part-time-jobs/) | Secondary job overview; page reports 0/9 facts confirmed at access time, so use only as a low-confidence pointer. |
+
+The detailed date-level classifications and unresolved issues are recorded in `data/october-social-link-books-jobs-evidence-audit.js`. Adachi candidate dates agree between the Vita Social Links guide and RPG Site. The Fortune activation remains Oct 21 (Vita guide) versus Oct 22 (Golden calendar). Farewell to Man remains Oct 9 acquisition versus an ambiguous Oct 12 walkthrough book entry. Job dates are weekday/weather candidates only, not confirmed shifts. No coverage status changed.
