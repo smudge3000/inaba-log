@@ -2261,3 +2261,20 @@ April is not closed. The April special Study category is now source-scoped no-en
 June 2011 is closed for current month-level research purposes. Read `data/june-13-category-month-closure-audit.js` and the June closure section in `SOURCES.md` before any future follow-up. Denominator: 30 dates × 13 categories = 390; zero applicable `not_researched` cells. Existing June matrix totals are preserved exactly: 0 not researched, 29 indexed/unverified, 265 verified no-entry, 19 conflicts, 35 cross-checked, 39 conditional, 3 save-dependent. Do not promote evidence-limited entries to verified.
 
 Next eligible work is **July 1–31, 2011**, and only July. Do not reopen April or May, which remain strictly deferred and unchanged. One complete month per chat: inspect the latest branch and workflow, read all governing docs and existing July data, consolidate the remaining checklist, finish all 13 categories, update the source ledger/docs, run smoke on the exact final commit, and end with a fresh next-month prompt. Do not start August in the July chat. Preserve seven-day spoiler boundary, hangout metadata-only rule, North American Switch target with other platform evidence labelled supplementary, and no save/localStorage/schema changes. Do not modify PR #87, merge or deploy. Never use Netlify.
+
+## Current handoff — August research closed; August player-facing readiness remains open (2026-12-03)
+
+The August 1–31 13-category monthly research closure is complete in data/august-13-category-month-closure-audit.js: 31 dates × 13 categories = 403 cells, zero applicable not-researched cells. Do not repeat or reopen the August category audit. The August category results, source conflicts, item acquisitions, Tanaka windows, Marie triggers and Quest 36/39/40 lifecycle are documented in FULL_GAME_RESEARCH_DATABASE.md, SOURCES.md and PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md.
+
+**Important: September is NOT eligible yet.** The separate August player-facing readiness review is complete but partial and its gate has not passed. The next chat is an August readiness-only follow-up, not a second monthly research audit.
+
+Priority order:
+1. Build and source-check the Void Quest / Shadow Mitsuo preparation record: enemy mechanics, weaknesses/resistances, useful skills, Persona options, fusion/acquisition routes and protagonist-level feasibility. Do not assume the user's roster or inventory.
+2. Complete the August story-choice and Social Link rank-up answer overlay: exact prompts/options/best answers/effects, Arcana Persona assumptions, stat gates, club/route variants and rank prerequisites. Preserve optional hangout/outing metadata-only restrictions.
+3. Reconcile every August-active quest against the canonical quest owner and connect unlock → prerequisite → item source → hand-in → reward → deadline to the daily plan. Quest 36 floor range remains disputed; QuestCompendium's Quest 40 Secret Laboratory/Elegant Turkey route is excluded.
+4. Ensure Marie's first-Velvet-Room-entry poem trigger, outdoor availability, bookstore, shop, Tanaka and Fusion Forecast details are surfaced in the correct daily priority context without creating duplicate catalogues.
+5. Run the full smoke suite on the exact final head and verify the matching Actions result. Keep the seven-day spoiler boundary.
+
+**Protected boundaries:** April and May remain strictly skipped; June and July remain closed and unchanged. PR #87 remains separate/open and untouched. Do not merge or deploy research changes. Do not change localStorage keys, save schema or personal progress defaults. Do not repeat the already-published v0.8.25 UI layer or claim manual visual QA. No Netlify work.
+
+Before any edit, fetch the actual research branch head and matching Actions result, then read README.md, ROADMAP.md, SOURCES.md, AI_WORKING_README.md, FULL_GAME_RESEARCH_DATABASE.md, REPOSITORY_COVERAGE_AUDIT.md, MONTHLY_RESEARCH_WORKFLOW.md, PLAYER_FACING_WALKTHROUGH_STANDARD.md and PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md. Continue only the readiness blockers above; do not start September until the readiness gate passes.
