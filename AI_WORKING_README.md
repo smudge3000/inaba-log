@@ -2186,3 +2186,14 @@ Correction/precision note: the January per-link Optional Events positive-candida
 - All optional hangouts, homework, ski-trip optional activity, Valentine's invitations and farewell activity remain metadata-only. Do not disclose any scene, dialogue, character action, outcome or narrative reveal.
 - No aggregate coverage status or total changed. No application code, localStorage/save schema, PR #87, merge, deployment or Netlify changes. No tests or smoke tests run.
 - Late-calendar month-level reconciliation is complete. Future work should move to a new research priority only after checking the latest repository docs and preserving the existing seven-day spoiler boundary.
+
+
+## 2026-12-03 — Current handoff after late-calendar closure
+
+**Verified branch head before this update:** `a01935c2f91b5f1243122c78b3a6a51d509d8cd7`. The branch was refreshed and the six governing documents were inspected before work. November, December, January, February 1–15 and March 19–20 remain closed.
+
+**New research checkpoint:** `data/april-13-category-research-audit.js` reviews April 11–30 across all 13 categories (260 date/category review cells). This is a first-pass inventory only, not a closure. It reuses existing canonical data and preserves open evidence rather than assigning new central coverage statuses.
+
+**Next task:** complete the April ordinary Social Link candidate overlay using the Golden Calendar matrix, date-specific walkthrough candidate lists and weekday/weather restrictions; keep matrix availability separate from exhaustive rosters. Then reconcile April 24 invitation trigger/receipt/acceptance/availability, cross-check April fusion forecasts against the deduplicated canonical map, and audit April 18–23 shop/book/job unlock versus completion. Proceed to May 1–22 only after April is reconciled.
+
+**Hard constraints:** no optional hangout/outing scene content, dialogue, actions, narrative or emotional outcomes. Metadata only. North American Switch target; Vita/XBSX/Japanese-guidebook sources remain supplementary with labels. Selected walkthroughs are not exhaustive. No aggregate status changes without date-level justification. No tests/smoke tests, merge, deployment, Netlify, PR #87 changes, app implementation or save-schema work in this batch.
