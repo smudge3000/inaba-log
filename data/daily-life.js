@@ -1306,6 +1306,14 @@ const schoolAnswers=[
   "Gakumon no Susume"
  ],
  [
+  "2011-08-26",
+  "Homework",
+  1,
+  2,
+  "No",
+  "Nanako homework: Do you feel happy when you are alone?"
+ ],
+ [
   "2011-08-28",
   "Homework",
   1,
