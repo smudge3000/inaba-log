@@ -37,12 +37,12 @@ const earlyCalendarEveningHangoutDateAudit = [
   {
     date:"2011-04-25", status:"indexed_unverified", dateAuditStatus:"matrix_discrepancy",
     candidates:[
-      {character:"Daisuke",arcana:"Strength",sequence:"A",route:"Football",requiresPreviousEvent:false,calendarAvailability:"not_listed",matrixInterpretation:"not_listed_by_calendar_source"},
-      {character:"Kou",arcana:"Strength",sequence:"A",route:"Basketball",requiresPreviousEvent:false,rankCondition:"Below Rank 4, or Above Rank 6",calendarAvailability:"not_listed",matrixInterpretation:"not_listed_by_calendar_source"}
+      {character:"Daisuke",arcana:"Strength",sequence:"A",route:"Football",requiresPreviousEvent:false,calendarAvailability:"Night",matrixInterpretation:"supports_evening_slot"},
+      {character:"Kou",arcana:"Strength",sequence:"A",route:"Basketball",requiresPreviousEvent:false,rankCondition:"Below Rank 4, or Above Rank 6",calendarAvailability:"Night",matrixInterpretation:"supports_evening_slot"}
     ],
-    walkthroughContext:{source:"samuraiApril",summary:"The selected monthly route lists the Culture/Sun club and lunch preparation, not an optional Strength evening hangout.",daytime:"Culture club / Sun Social Link",evening:"No specific evening hangout described in the selected monthly summary."},
+    walkthroughContext:{source:"neoseekerApril",summary:"The date-specific selected walkthrough lists Kou/Daisuke among Night Meetings; SAMURAI's monthly summary lists the Sun club and lunch preparation but no optional evening hangout.",daytime:"Culture club / Sun Social Link",evening:"Strength is listed as a regular night candidate in the date-specific walkthrough."},
     consolidatedBreakdownMatches:["Daisuke"],
-    detail:"TenSquare3's per-link table and consolidated breakdown include Daisuke, while the Golden Calendar matrix does not list Strength at Night. The source discrepancy remains unresolved; the two Strength routes and Kou's rank gate stay separate."
+    detail:"Correction after re-reading the Golden Calendar availability table: April 25 marks Strength at Night. Neoseeker independently lists Kou/Daisuke among Night Meetings, and TenSquare3 indexes Daisuke and Kou Sequence A candidates (with Kou's rank gate). The time-slot evidence therefore matches; the exact optional scene, sequence and route-specific eligibility remain unverified. The Music/Drama Sun route is separate and mutually exclusive."
   },
   {
     date:"2011-04-29", status:"indexed_unverified", dateAuditStatus:"story_slot_discrepancy",
