@@ -1,5 +1,13 @@
 # CURRENT CONTINUATION CHECKPOINT — 2026-12-03
 
+## Superseding user direction — research queue and UI publication — 2026-12-03
+
+- April and May 2011 are strictly skipped. Do not restart, extend, audit, reconcile or alter their research unless the user explicitly reauthorizes it.
+- June and July 2011 are closed. Retrospective walkthrough-readiness work is presentation-only; do not reopen their 13-category audits or change closure records/aggregates.
+- August 2011 is the next eligible monthly research batch. Do not begin August during a UI-focused task. Existing August reference/forecast material does not mean the full month batch is underway or closed.
+- The user explicitly authorized publishing the remaining daily UI work to GitHub Pages after it is complete. Publish only a narrowly scoped UI change from a branch based on `main`; do not merge the accumulated `research/full-game-database-foundation` branch wholesale. PR #87 remains separate, open and untouched. GitHub Pages only; never Netlify.
+- This current direction supersedes older chronological handoff notes later in this file that mention April, May or July as the next research batch, and older “do not merge/deploy” notes for this specific UI-only publication task.
+
 ## Permanent walkthrough usefulness requirement — 2026-12-03
 
 - Read and follow [PLAYER_FACING_WALKTHROUGH_STANDARD.md](PLAYER_FACING_WALKTHROUGH_STANDARD.md) for all work affecting June 2011 onward.
@@ -8,10 +16,10 @@
 - Required useful detail includes story dialogue choices/best answers, Social Link rank answers, Marie poem and mini-event triggers, quest activation-to-reward lifecycle and item acquisition steps, evidence-backed Persona/skill preparation, and actionable daily activities/logistics.
 - UI priority: critical missables/deadlines → exact answers and actions → preparation → best use of today's time → useful extras → expandable reference.
 - June and July are closed for research. Their retrospective walkthrough-readiness audit is read-only; do not reopen their monthly category audits or change closure records/aggregates just to improve presentation. Record any concrete factual defect separately and seek a targeted, evidence-backed follow-up.
-- August and every later month must satisfy both monthly research closure and player-facing walkthrough readiness. Preserve the seven-day spoiler boundary and metadata-only optional hangouts.
+- August is the next eligible monthly research batch, and it plus every later month must satisfy both monthly research closure and player-facing walkthrough readiness. Do not start August during a UI-only task. Preserve the seven-day spoiler boundary and metadata-only optional hangouts.
 - Keep research and UI implementation separate in commits/notes where practical. Do not assume player inventory, roster, route or completion state.
 
-- **Latest walkthrough UI priority implementation:** `index.html` now surfaces date-specific critical reminders, milestones and accepted/collected quest deadlines within seven days, followed by today's exact school/cooking answers; books and other reference material remain expandable. `PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md` records the initial data/presentation classifications and research backlog. `tests/smoke.cjs` adds June 8 answer and July 15 invitation-priority regression assertions. No localStorage key or save schema change.
+- **Latest walkthrough UI priority implementation:** `index.html` now surfaces date-specific critical reminders, milestones and accepted/collected quest deadlines within seven days, followed by exact school/cooking answers and gated next-rank Social Link answer references for today's listed candidates. It adds contextual preparation shortcuts, daily logistics grouping for books/shop/TV/weather/Fusion Forecast, clearer candidate labels and save-dependent overdue-quest reminders. `PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md` records remaining data gaps. Smoke coverage now includes these behaviors. No localStorage key or save schema change.
 - **Verification discipline:** fetch the live branch head and its matching Actions run before continuing. Do not use a historical checkpoint as the current SHA. No August monthly research closure was started by this UI task.
 - Active research branch: `research/full-game-database-foundation`. Fetch the actual latest branch head and latest GitHub Actions run before writing; the pre-closure parent checkpoint was `c5ae79a44dc0c463f794ea2f6b3c3494fa675ff1`.
 - July 2011 monthly closure is complete: 31 dates × 13 categories = 403 cells; zero applicable `not_researched` cells. Canonical record: `data/july-13-category-month-closure-audit.js`.
