@@ -447,3 +447,8 @@ February 1–15 and March 19–20 have now been reviewed across all 13 research 
 ## Full-game research continuation — 2026-12-03
 
 The late-calendar month-level reconciliation is complete through February 1–15 and March 19–20. The next chronological research block is April 11–30, then May 1–22. The new `data/april-13-category-research-audit.js` is a first-pass 260-cell review only; it does not change the 3,978-cell central evidence ledger or claim April closure. See `FULL_GAME_RESEARCH_DATABASE.md` and `AI_WORKING_README.md` for the current handoff and remaining April tasks.
+
+
+## Latest full-game research checkpoint — April follow-up (2026-12-03)
+
+April's first-pass 260-cell review remains open. A research-only follow-up now reconciles April 18–29 ordinary candidate lists, the April 24 Strength invitation stages, all nine existing April fusion forecasts, April 18–23 shop/book/job milestones and the April 25 Strength evening-slot correction. See `data/april-reconciliation-followup.js`, `FULL_GAME_RESEARCH_DATABASE.md` and `ROADMAP.md`. April must be closed before the research proceeds to May 1–22; no aggregate coverage totals changed.
