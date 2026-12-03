@@ -478,3 +478,15 @@ April's first-pass 260-cell review remains open. A research-only follow-up now r
 Preserved limitations include the June 11/12 phone-trigger disagreement, June 27 Jester/Hunger forecast conflict, June 11/19 Croco Fur timing and prerequisite conflicts, June 26 TV Shopping price/label conflict, and June 6/10 Shiroku Pub item-level uncertainty. The 27 Neoseeker date-specific candidate rosters remain indexed/unverified because direct page retrieval is blocked. All hangout research remains metadata-only. April and May remain strictly deferred and unchanged.
 
 **Next eligible month: July 2011.** July research was not started in the June closure session.
+
+## Latest full-game research checkpoint — August 2011 closure and readiness gate (2026-12-03)
+
+August 1–31 has completed the evidence-based 13-category monthly research closure: **31 dates × 13 categories = 403 cells**, with zero applicable not-researched cells. The dedicated record is data/august-13-category-month-closure-audit.js. Status totals for August are 225 source-scoped no-entry, 73 indexed/unverified, 63 conditional, 35 source-cross-checked, 5 source-conflict and 2 save-dependent.
+
+The research closure is complete with documented evidence limitations. The separate player-facing readiness review is complete but **PARTIAL / NOT PASSED**. Do not start September. The remaining blockers are the complete August story/Social Link answer overlay, an evidence-backed Void Quest / Shadow Mitsuo preparation card, and a full canonical quest-owner-to-daily-plan lifecycle check.
+
+Key August reconciliations include Marie's first-Velvet-Room-entry poem trigger (not two fixed dates), the August 3/7/10/13/14/24/28 Marie daytime availability index, Quest 36/39/40 acquisition-to-hand-in steps, Tanaka offers on August 7–9, 14–16, 22–23 and 28–30, the August 9 vending refill date conflict, the August 21 Divine Way route conflict, and the August 2/6 Fusion Forecast conflicts. Optional hangouts and outings remain metadata-only.
+
+The published Player-Facing Walkthrough Priority Layer v0.8.25 from UI-only PR #88 was not repeated or changed. No manual visual QA was performed. April and May remain skipped; June and July remain closed and unchanged; PR #87 remains separate and untouched. No research merge, deployment, save-schema or localStorage change was made.
+
+**Next chat:** August readiness-only follow-up. Do not repeat the 403-cell category audit and do not begin September until the readiness gate passes. See PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md and AI_WORKING_README.md.
