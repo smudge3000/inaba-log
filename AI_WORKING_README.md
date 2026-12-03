@@ -2066,3 +2066,14 @@ Added `data/october-quest-and-school-evidence-audit.js`. It records Quest 46–5
 - TenSquare3 Books Date Order and Sofa Order both list Farewell to Man on Oct 12 for ¥1,200 (2 chapters), strengthening but not resolving Oct 9/10/12. Catching Bugs is 3 chapters, ¥1,800, available from June 11; October 7 completion marker still lacks complete session trail.
 - Added optional-event metadata only: Oct 2 conditional phone follow-up after accepting earlier invite; Oct 16 phone-call row; sequence-dependent candidate dates Oct 2/7/16/21/23. Oct 12 study roster vs Oct 13 study roster/date conflict preserved. Do not add scene content or conflate trigger, receipt, acceptance and completion.
 - Ordinary weapon/armor/accessory shop and Shiroku Pub stock remain unverified. No coverage changes.
+
+
+## Latest October Social Link and shop follow-up (Dec 3)
+
+- Added `data/october-social-shop-matrix-followup.js`, transcribing the Golden calendar's complete Oct 1–31 availability matrix with literal source markers. Do not interpret blank cells as universal unavailability. Varies/Ride require dungeon clear; Phone1/Phone2 refusal consequences differ; Junes, Study and Special are separate marker types.
+- Automatic route ranks remain distinct from general candidate availability: Fool Rank 8 Oct 6; Star Rank 6 Oct 7, Rank 7 Oct 11, Rank 8 Oct 30 in the Vita selected route. These do not form an exhaustive rank-up roster.
+- Fortune: Vita guide first day Oct 21; calendar unlock marker Oct 22; Courage Heroic + Knowledge Sage + talk to Man in Black then Naoto. Keep the conflict.
+- Calendar special invites: Oct 2 Priestess/Chariot/Emperor/Lovers +10 base points; Oct 16 Magician/Priestess/Chariot/Lovers +10. Phone1 Oct 16, Phone2 Oct 2, conditional phone/ride Oct 23 remain distinct states.
+- Oct 12 study markers Priestess/Emperor vs Oct 13 markers Magician/Chariot; TenSquare3 daily and optional-events rosters differ. Preserve source/date/roster distinctions.
+- Shiroku Store table's last listed unlock is Aug 13 (Antibiotic Gel, Macca Leaf, Balm of Life); no October unlock is listed. Rain discount is 20%. Daidara unlocks are material-sale-dependent, and Pub trades are gem-dependent; neither can be given a universal dated October inventory from this evidence.
+- No coverage totals changed; October remains open.
