@@ -1038,6 +1038,49 @@ check('July 1 Yosuke movie text remains a separate trigger from the July 16 outi
 const julyCoverageAll=julyJobDates.flatMap(d=>a.calendarCoverageForDate(d).categories);
 const julyStatusCounts=Object.fromEntries(['not_researched','indexed_unverified','verified_no_entry','source_conflict','source_cross_checked','conditional_entry','save_dependent'].map(s=>[s,julyCoverageAll.filter(x=>x.status===s).length]));
 check('July 403-row audit totals reflect published job shifts and 31-date day-off invitation classifications',julyCoverageAll.length===403&&julyStatusCounts.not_researched===86&&julyStatusCounts.indexed_unverified===55&&julyStatusCounts.verified_no_entry===157&&julyStatusCounts.source_conflict===43&&julyStatusCounts.source_cross_checked===45&&julyStatusCounts.conditional_entry===16&&julyStatusCounts.save_dependent===1);
+const savedUiDate=b.state.date,savedUiQuest={...(b.state.quest||{})};
+b.state.date='2011-06-08';
+const june8PriorityUi=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-06-08'));
+check('June 8 exact school answer is surfaced before expandable reference material',june8PriorityUi.includes('School and cooking answers')&&june8PriorityUi.includes('Balance beam')&&june8PriorityUi.indexOf('School and cooking answers')<june8PriorityUi.indexOf('<details'));
+check('Daily Plan provides contextual preparation shortcuts without roster assumptions',june8PriorityUi.includes('Preparation and reference shortcuts')&&june8PriorityUi.includes('Preparation planner')&&june8PriorityUi.includes('Personas and fusion')&&june8PriorityUi.includes('Skills')&&june8PriorityUi.includes('Combat and enemy reference'));
+b.state.date='2011-07-03';
+const july3LogisticsUi=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-07-03'));
+check('July 3 Tanaka TV Shopping is discoverable under expandable daily logistics',july3LogisticsUi.includes('Books, shops and daily extras')&&july3LogisticsUi.includes('Shop stock, TV Shopping and exchanges')&&july3LogisticsUi.includes('Tanaka TV Shopping'));
+b.state.date='2011-06-03';
+const june3WeatherUi=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-06-03'));
+check('June 3 weather-dependent outdoor guidance is grouped separately',june3WeatherUi.includes('Weather-dependent opportunities')&&june3WeatherUi.includes('Rain affects'));
+b.state.date='2011-07-12';
+const july12PriorityUi=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-07-12'));
+check('July 15 invitation reminder appears inside the seven-day priority window',july12PriorityUi.includes('Do not miss')&&july12PriorityUi.includes('Phone invitation')&&july12PriorityUi.includes('Enter your bedroom'));
+const pastUi=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-07-11')),upcomingUi=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-07-15'));
+check('Datebook distinguishes past reference-only dates from near-future dates',pastUi.includes('Past date · reference only')&&upcomingUi.includes('Upcoming · within seven days'));
+const availableUiDates=[...Object.keys(b.juneCalendarData),...Object.keys(b.julyCalendarData)].sort();
+const overdueUiPair=availableUiDates.flatMap(date=>b.quests.filter(q=>q[8]&&q[8]<date&&!b.hasUnconfirmedCharacterReference([q[1],q[3],q[4],q[5],q[9]].join(' '))).map(quest=>({date,quest}))).find(x=>x.quest);
+let overdueUiHtml='',completedUiHtml='';
+if(overdueUiPair){b.state.date=overdueUiPair.date;b.state.quest={[overdueUiPair.quest[0]]:'Accepted'};overdueUiHtml=b.spoilerSafeHtml(b.dailyPlanDatebookContent(overdueUiPair.date));b.state.quest={[overdueUiPair.quest[0]]:'Completed'};completedUiHtml=b.spoilerSafeHtml(b.dailyPlanDatebookContent(overdueUiPair.date));}
+check('Past-deadline quest reminders follow saved status and suppress completed quests',!!overdueUiPair&&overdueUiHtml.includes('Past listed deadline')&&overdueUiHtml.includes('Q'+overdueUiPair.quest[0])&&!completedUiHtml.includes('Past listed deadline')&&!completedUiHtml.includes('Q'+overdueUiPair.quest[0]));
+b.state.quest=savedUiQuest;
+const savedUiLinks={...(b.state.links||{})},savedUiClub=b.state.club,savedUiCulture=b.state.culture;
+let dailyUiSocialMatch=null;
+for(const date of [...Array(30)].map((_,i)=>'2011-06-'+String(i+1).padStart(2,'0')).concat([...Array(31)].map((_,i)=>'2011-07-'+String(i+1).padStart(2,'0')))){
+ b.state.date=date;
+ const candidates=[...b.monthlyCandidateRows(date,'day'),...b.monthlyCandidateRows(date,'night')];
+ for(const candidate of candidates){
+  const name=String(candidate[0]||'').toLowerCase();
+  const answer=b.socialProgressionAnswers.find(r=>{const character=String(r.character||'').toLowerCase();return r.kind==='dialogue'&&(name===character||(['kou','daisuke','ayane','yumi'].includes(character)&&name.includes(character)))&&(!r.unlockAfter||date>=r.unlockAfter)});
+  if(!answer)continue;
+  b.state.links=b.state.links||{};b.state.links[answer.arcana]=answer.rankFrom;
+  if(answer.branch==='basketball')b.state.club='Basketball';
+  if(answer.branch==='music')b.state.culture='Music';
+  if(answer.gate)b.state.stats[answer.gate.stat]=answer.gate.rank;
+  const candidateUi=b.spoilerSafeHtml(b.dailyPlanDatebookContent(date));
+  if(candidateUi.includes('Social Link answer references')){dailyUiSocialMatch={date,candidate,answer,html:candidateUi};break;}
+ }
+ if(dailyUiSocialMatch)break;
+}
+check('Social Link answer references require a matching datebook candidate and current next-rank/branch gates',!!dailyUiSocialMatch&&dailyUiSocialMatch.html.includes(dailyUiSocialMatch.answer.prompts[0].text)&&dailyUiSocialMatch.html.includes('Candidate · not guaranteed')&&dailyUiSocialMatch.html.includes('does not guarantee an appearance or rank-up'));
+b.state.links=savedUiLinks;b.state.club=savedUiClub;b.state.culture=savedUiCulture;b.state.date=savedUiDate;
+check('Daily walkthrough retains mobile layout and visible keyboard focus styling',html.includes('@media(max-width:760px)')&&html.includes(':focus-visible'));
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
