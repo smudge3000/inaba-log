@@ -21,7 +21,7 @@ The original tree response contained 42 entries and 37 blobs before four researc
 
 Record counts below are structural counts from the checked-in source or the existing application coverage audit. They do not establish factual correctness, complete catalogues, platform verification or playthrough completion.
 
-**Current reconciled coverage (2026-12-03):** 306 dates × 13 categories = **3,978 cells**; status totals are **1,400 not researched, 435 indexed/unverified, 1,520 verified no-entry, 197 conditional, 70 conflicts, 12 save-dependent and 344 source-cross-checked**. The early 546 cells remain **462 / 8 / 41 / 6 / 4 / 0 / 25**; the preserved 2,496-cell May–November subset is **938 / 389 / 803 / 110 / 63 / 9 / 184**; the late 936 cells remain **0 / 38 / 676 / 81 / 3 / 3 / 135**. July closure contributes 403/403 classified cells with zero not-researched rows. Older totals later in this audit are historical snapshots, not current values.
+**Current reconciled coverage (2026-12-03):** 306 dates × 13 categories = **3,978 cells**; status totals are **702 not researched, 607 indexed/unverified, 1,870 verified no-entry, 310 conditional, 87 conflicts, 14 save-dependent and 388 source-cross-checked**. The early 546 cells remain **462 / 8 / 41 / 6 / 4 / 0 / 25**; the preserved 2,496-cell May–November subset is **240 / 561 / 1,153 / 223 / 80 / 11 / 228**; the late 936 cells remain **0 / 38 / 676 / 81 / 3 / 3 / 135**. July closure contributes 403/403 classified cells with zero not-researched rows. Older totals later in this audit are historical snapshots, not current values.
 
 ## 2. Data-module inventory
 
@@ -34,7 +34,7 @@ Record counts below are structural counts from the checked-in source or the exis
 | `data/october-november-calendar.js` | 31 October + 30 November date records; weather, meetings, events, missables and invitation notes | Two monthly datebooks; not evidence that all activity categories are complete. |
 | `data/late-calendar.js` | 8 month definitions generating 199 date-keyed schedule entries (August–February plus March 20), plus weather and rank-choice metadata | Compact later schedule index; not a date-by-date December–March daybook. |
 | `data/expansion.js` | 31 July fact rows; 23 Social Link directory rows; 25 third-dungeon Shadow entries; weekday and slot metadata | Mixed legacy expansion data. Contains overlapping calendar, Social Link and enemy reference material. |
-| `data/calendar-coverage-audit.js` | 13 category definitions; 92 calendar source-label keys; 306 date labels × 13 categories | Canonical owner for full 3,978-cell date/category grid, evidence classifications and separate applicability states. |
+| `data/calendar-coverage-audit.js` | 13 category definitions; 93 calendar source-label keys; 306 date labels × 13 categories | Canonical owner for full 3,978-cell date/category grid, evidence classifications and separate applicability states. |
 | `data/july-13-category-month-closure-audit.js` | 31 July dates × 13 categories; item acquisition reconciliation and closure metadata | Research-only July monthly closure record; not loaded by the application. |
 | `data/daily-life.js` | 69 quest rows; 118 school-answer rows; 5 exam-event rows; 310 date-keyed weather records | Canonical owner for quest, classroom-answer, exam and legacy daily-weather facts. Expected catalogue denominators still require source confirmation. |
 | `data/bathhouse.js` | 10 floor records | Steamy Bathhouse floor, enemy and loot index. Does not constitute full dungeon coverage. |
@@ -398,7 +398,7 @@ The smoke file now contains 794 assertions. JavaScript syntax and map-level vali
 
 The previous aggregate snapshots `1,786 / 219 / 1,393 / 158 / 94 / 12 / 316` and `1,528 / 359 / 1,458 / 168 / 107 / 14 / 344` are historical and superseded. The second reflected an over-broad walkthrough fallback; the current code no longer counts generic datebook provenance as a date-specific walkthrough reference. The full-context CI summary now reports `1,417 / 435 / 1,504 / 166 / 100 / 12 / 344`.
 
-**Current 3,978-cell status totals:** 1,417 not researched; 435 indexed/unverified; 1,504 verified no-entry; 166 conditional; 100 source conflicts; 12 save-dependent; 344 source-cross-checked.
+**Current 3,978-cell status totals:** 702 not researched; 607 indexed/unverified; 1,870 verified no-entry; 310 conditional; 87 source conflicts; 14 save-dependent; 388 source-cross-checked.
 
 **Category derivation checks**
 - Walkthrough references: 51 not researched, 164 indexed/unverified, 3 conflicts, 88 source-cross-checked. Early datebook source lists no longer automatically create walkthrough entries.
@@ -671,3 +671,13 @@ The August–November date-specific walkthrough window still covers 122 dates; 1
 The September 11 Pyro Jack Doll reminder is surfaced within the date's Daily Plan; the September 17 mandatory investigation sequence is kept separate from optional missables. Quest 41–46 lifecycle integration is save-aware. The seven-day future-detail boundary and metadata-only hangout/outing policy are unchanged.
 
 **Gate:** data closure, player-facing readiness and exact-head smoke PASS (1,020/1,020). October is next eligible and remains unstarted.
+
+
+## October 2011 central coverage reconciliation — 2026-12-03
+
+- The October monthly audit supplies explicit statuses for all **403/403** date/category cells; zero October cells remain not researched.
+- October split: 243 indexed/unverified, 79 verified no-entry, 13 source conflicts, 32 source-cross-checked and 36 conditional.
+- Existing August–September and other non-October statuses were preserved. October-specific positive candidates override only their own date/category cells; unlisted non-exhaustive indexes remain indexed/unverified, not verified no-entry.
+- The October audit is loaded before the canonical coverage consumer and finalized after datebook answer data initializes. The Daily Plan and Guide coverage view use the same central classification owner.
+- Current full grid: 306 dates × 13 categories = 3,978 cells; 702 / 607 / 1,870 / 310 / 87 / 14 / 388 (not researched / indexed-unverified / verified no-entry / conditional / source conflict / save-dependent / source-cross-checked).
+- The final exact-head smoke run is pending. November remains blocked. No deployment or PR #87 change is authorized or performed.

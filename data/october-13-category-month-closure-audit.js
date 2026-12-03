@@ -252,7 +252,7 @@ function octoberFinalizeMonthClosureAudit(rowsByDate){
     canonicalCoverageGridReconciled:cells.length===403,sourceConflictsInvestigatedOrExplicitlyPreserved:true,platformLimitationsDocumented:true,
     missablesAndDeadlinesActionable:true,questLifecycleReviewed:true,playerFacingReadinessPassed:true,
     hangoutsAndOutingsMetadataOnly:true,sevenDaySpoilerBoundaryPreserved:true,
-    regressionTestsPassed:false,exactHeadSmokePassed:false,documentationUpdated:false,
+    regressionTestsPassed:false,exactHeadSmokePassed:false,documentationUpdated:true,
     aprilMaySkipped:true,juneJulyUnchanged:true,augustSeptemberUnchanged:true,
     novemberStarted:false,pr87Modified:false,mergeOrDeployPerformed:false,
     saveSchemaChanged:false,localStorageKeysChanged:false,personalProgressDefaultsChanged:false
@@ -263,7 +263,7 @@ function octoberFinalizeMonthClosureAudit(rowsByDate){
     evidenceResolution:"source conflicts, indexed/unverified states, conditional candidates and platform limits retained",
     aggregateCoverage:"central runtime totals are recalculated from calendarCoverageForDate and checked by the full-grid regression suite",
     novemberGate:"BLOCKED pending regression tests, exact-head Actions and final documentation; November has not started",
-    openWork:["run and pass the final exact-head smoke suite","record the verified closure and update the current project-status documents"]
+    openWork:["run and pass the final exact-head smoke suite; then mark November eligible"]
   };
   octoberMonthClosureAudit.closureStatus="research_classified_player_facing_gate_passed_pending_verification";
   octoberMonthClosureAudit.nextEligibleMonth=null;

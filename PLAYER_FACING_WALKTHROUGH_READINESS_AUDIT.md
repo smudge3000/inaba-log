@@ -309,3 +309,31 @@ The research remains evidence-limited: Neoseeker's August page is indexed but di
 ### Verification and protected boundaries
 
 The exact final branch head and its matching GitHub Actions smoke run are recorded in the current chat's final checkpoint and must be kept synchronized here before any later history edit. The August 403-cell closure file is untouched. April/May remain skipped; June/July remain closed. PR #87 remains untouched. No merge/deployment, save-schema/localStorage-key/personal-progress-default change or v0.8.25 UI redesign was made. September research has not been started in this update; it is now eligible as the next chronological month.
+
+
+## October 2011 player-facing readiness gate — PASS with documented evidence limits (2026-12-03)
+
+**Scope:** October's existing Daily Plan and Guide coverage consumers, datebook data, answer owners, logistics and the 13-category monthly coverage audit. This is a player-facing usability/readiness review, not a claim that every optional activity or route-specific candidate is exhaustively documented.
+
+### Ready for daily use
+
+- All 31 October datebook records are present. The daily view retains the actual free-time slots, weather, fixed schedule restrictions and date-specific candidate lists.
+- October's 403 date/category classifications are reconciled to the central coverage grid. Source-scoped no-entry findings are distinguished from indexed/unverified, conditional and conflicting evidence.
+- Dated classroom, exam and cooking answer records remain in the canonical answer owner and are surfaced separately from optional activity metadata.
+- Date-specific missable reminders, supported quest lifecycle details, books, shop/TV Shopping entries, Fusion Forecast and job candidates are surfaced through existing daily logistics sections with conditional and save-dependent labels.
+- Job schedules remain candidates until the player has accepted the job and the actual stat/weather/free-time requirements are met.
+- Optional phone, day-off, evening and outing records remain metadata-only. No scenes, dialogue, character actions or narrative outcomes are exposed.
+- The actual daytime/evening slot reconciliation is kept separate from weekday/weather rule candidates. Unavailable and home-only slots are not presented as actionable appointments.
+
+### Evidence limits retained in the player-facing view
+
+- Ordinary Social Link candidate rosters are not exhaustive. A missing candidate is not presented as proof of no availability.
+- Social Link dialogue/answer coverage remains partial outside the exact records already indexed.
+- Some invitation trigger dates, book chronology, missable prerequisites and shop broadcast dates remain source conflicts or conditional entries.
+- Daily item-level inventory for some shops is not complete; stock, purchase, delivery and acquisition remain separate states.
+- The sources are guidebook-derived, selected-route or indexed walkthrough evidence. No direct North American Nintendo Switch capture is claimed.
+- These limitations are visible and are not converted into universal negative claims.
+
+### Gate decision
+
+**PASS for October's player-facing Daily Plan readiness gate, with the evidence limits above retained.** This is not a claim that the project is an exhaustive linear walkthrough. The final exact-head smoke verification remains pending before November becomes eligible.

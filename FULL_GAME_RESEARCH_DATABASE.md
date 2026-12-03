@@ -6,7 +6,7 @@
 **Branch lineage:** `research/full-game-database-foundation`; PR #87 remains separate and untouched  
 **Last audited:** 2026-12-03
 
-**Current reconciled baseline (2026-12-03):** 306 dates × 13 categories = **3,978 cells**. Status totals (not researched / indexed-unverified / verified no-entry / conditional / source conflict / save-dependent / source-cross-checked): **1,400 / 435 / 1,520 / 197 / 70 / 12 / 344**. The 42-date early block (546 cells) is **462 / 8 / 41 / 6 / 4 / 0 / 25**; the preserved 192-date May 23–November 30 block (2,496 cells) is **938 / 389 / 803 / 110 / 63 / 9 / 184**; the 72-date late block (936 cells) remains **0 / 38 / 676 / 81 / 3 / 3 / 135**. Earlier aggregate snapshots retained below are historical and superseded by this full-application reconciliation.
+**Current reconciled baseline (2026-12-03):** 306 dates × 13 categories = **3,978 cells**. Status totals (not researched / indexed-unverified / verified no-entry / conditional / source conflict / save-dependent / source-cross-checked): **702 / 607 / 1,870 / 310 / 87 / 14 / 388**. The 42-date early block (546 cells) is **462 / 8 / 41 / 6 / 4 / 0 / 25**; the preserved 192-date May 23–November 30 block (2,496 cells) is **240 / 561 / 1,153 / 223 / 80 / 11 / 228**; the 72-date late block (936 cells) remains **0 / 38 / 676 / 81 / 3 / 3 / 135**. Earlier aggregate snapshots retained below are historical and superseded by this full-application reconciliation.
 
 ## Player-facing walkthrough completeness — permanent requirement (2026-12-03)
 
@@ -254,7 +254,7 @@ The first verified application-loaded data inventory and canonical ownership map
 Key findings:
 
 - Fourteen data modules are loaded by the main application. The audit records their structural counts, current roles, limitations and known overlaps.
-- The existing detailed daybook covers 192 dates from May 23 through November 30, 2011. The 13-category matrix contains 2,496 rows with 1,433 not researched, 211 indexed/unverified, 532 verified no entry, 131 source conflicts, 112 source-cross-checked, 66 conditional and 11 save-dependent classifications.
+- The existing detailed daybook covers 192 dates from May 23 through November 30, 2011. The 13-category matrix contains 2,496 rows with 240 not researched, 561 indexed/unverified, 1,153 verified no entry, 80 source conflicts, 228 source-cross-checked, 223 conditional and 11 save-dependent classifications.
 - The existing application defines a provisional April 11, 2011–March 20, 2012 date envelope, but this is not yet a verified expected playable date universe. Do not use it as a full-game denominator.
 - Existing reusable foundations include 69 quest rows, 118 school-answer rows, 5 exam rows, 310 weather records, 90 full Persona profiles, 205 Persona ingredient entries, 183 skill definitions and 23 Social Link directory rows.
 - Books, jobs and item references still partly live inside `index.html`; the 32-book, 6-job and 10-item structures must be audited before any migration.
@@ -730,7 +730,7 @@ Added `data/october-phone-invitation-state-crosscheck.js` for Oct 2, 16, 23 and 
 Added `data/october-tanaka-date-conflict-followup.js`. The item pair is stable across the references: Ryugu Stone + Diet Food x2 (¥14,000), or Bead Melon + Scapegoat Eggplant (¥9,800). The date is not stable: TenSquare3 and other indexed references list Oct 30, while Game8 and AppMedia list Oct 31. Game8's Tanaka mechanics description says the programme is normally Sunday-only, making its Oct 31 compensatory-holiday date especially important to preserve rather than normalize. This supersedes the earlier single-source note for Oct 30. No coverage cell or aggregate changed.
 
 
-## October 2011 — 13-category month-level reconciliation closed (2026-12-03)
+## October 2011 — initial 403-cell review pass (2026-12-03)
 
 Added `data/october-13-category-month-closure-audit.js`. The audit reviews all 31 October dates across all 13 established calendar-coverage categories (403 date/category cells). It records the existing source-supported schedule, candidate dates, prerequisites, invitation-state distinctions, job/weather/time-slot filters, missables, book sessions, shop inventory limits, quest/costume conflicts and the remaining evidence gaps.
 
@@ -880,4 +880,9 @@ Quest 41–46 lifecycle records now preserve each prerequisite, giver, acquisiti
 
 Shop/date coverage includes Tanaka offers on September 4, 11, 18 and 25 (one set per broadcast), Croco Fur's September 12 Cheer Squad Set, and Yomenaido's September 20 Sensei's Friends. Other daily shop inventories remain indexed/unverified rather than assumed unchanged. All 30 job-shift dates remain conditional on job acceptance, stats, weekday, weather and actual free time.
 
-**Completion state:** September research closure and player-facing integration PASS; exact-head smoke PASS (1,020/1,020). October 2011 is next eligible and has not been started.
+**Current completion state:** October's 403/403 classifications, central coverage reconciliation and player-facing readiness PASS are complete; final exact-head smoke verification is pending. November remains blocked and has not been started.
+
+
+## October 2011 formal closure candidate — 2026-12-03
+
+The 31 × 13 October matrix is fully classified and reconciled to the canonical coverage grid. October's status split is 243 indexed/unverified, 79 verified no-entry, 13 source conflicts, 32 source-cross-checked and 36 conditional, with zero not-researched cells. The player-facing readiness review passes with documented limitations. Full-game totals are 702 / 607 / 1,870 / 310 / 87 / 14 / 388 across 3,978 cells. Final exact-head smoke verification remains pending; November is blocked.

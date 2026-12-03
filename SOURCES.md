@@ -1812,6 +1812,7 @@ The date applicability model is now 345 calendar labels, 39 fixed skipped labels
 | Source ID | Reference | Use and limitations |
 |---|---|---|
 | `goldenCalendar` | [Megami Tensei Wiki — Persona 4 Golden Calendar](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) | Date-by-date weather, activity-slot/Arcana availability, holidays, quest/shop markers, fusion forecast and dated events. Japanese guidebook-derived; the page itself warns that dates and availability may be wrong or route/job/dungeon dependent. Treat as a structured candidate matrix, not direct Switch observation. |
+| `privespaOctober` | [Privespa — Persona 4 Golden October chronology](https://privespa.org/p4g/story/10061120.html) | Supplementary Japanese Golden chronology used for date and free-time-slot corroboration only; not direct North American Switch capture. |
 | `samuraiApril` | [SAMURAI GAMERS — April walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-april-walkthrough/) | English Golden April 11–30 day-by-day summary covering weather, story anchors, selected Social Links, classroom answers, fusion forecasts, quests, lunch preparation and dungeon deadline. Supplementary guide evidence, not direct Switch capture. |
 | `samuraiMay` | [SAMURAI GAMERS — May walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-may-walkthrough/) | May date summaries, exams, selected Social Link and quest events, cooking and forecast. Does not provide an exhaustive date-by-date NPC schedule. |
 | `samuraiAugust` | [SAMURAI GAMERS — August walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-august-walkthrough/) | English Golden-specific August walkthrough with selected daily events and the optional homework decision. It is a supplementary date/event cross-check, not an exhaustive day/night candidate schedule or direct Switch capture. |
@@ -2556,7 +2557,7 @@ Key additions/reconciliations:
 
 ### September closure gate status — 2026-12-03
 
-The September research matrix is complete (390/390; zero not-researched). The Daily Plan readiness gate is PASS, and the central coverage grid reflects the monthly classifications. The exact-head 1,020-check smoke suite passed on the closure commit; October 2011 is next eligible and remains unstarted. The source conflicts and platform limitations listed above remain open as documented evidence differences, not unresolved research cells.
+Historical September closure checkpoint: the September matrix was complete at 390/390. This has been superseded by the October formal closure candidate below; November remains blocked pending the final exact-head smoke verification. The source conflicts and platform limitations listed above remain open as documented evidence differences, not unresolved research cells.
 
 
 ## October 2011 quest lifecycle follow-up — 2026-12-03
@@ -2569,3 +2570,12 @@ Quest 47–53 lifecycle notes in `data/daily-life.js` now distinguish request av
 - Quest 52's date and prerequisite differ across RPG Site, Zoel and the Golden calendar/Quest page. November 16 remains a conservative target for its before-November-17 cutoff. Quest 53's Quest 43 prerequisite and November 23 availability come from the Golden quest page; do not transfer Quest 52's November 16 cutoff to Quest 53.
 
 **Closure remains blocked:** the existing October audit's 403 cells are review notes, not yet a complete explicit row-level classification reconciled to the canonical 3,978-cell coverage grid. Daily Plan readiness and exact-head verification also remain open. Do not begin November.
+
+
+## October 2011 formal closure candidate — December 3, 2026
+
+The October audit now classifies all 31 dates × 13 categories (403/403) and reconciles those rows with the central coverage grid. October's status split is 243 indexed/unverified, 79 verified no-entry, 13 source conflicts, 32 source-cross-checked and 36 conditional; zero October cells remain not researched.
+
+The separate player-facing readiness review is PASS with documented evidence limits. The October source register preserves the remaining date/prerequisite disagreements, non-exhaustive candidate indexes, guidebook-derived source limitations and the absence of direct North American Switch capture. Optional activities remain metadata-only. The free-time slot reconciliation keeps daytime and evening availability distinct from weekday/weather candidate rules.
+
+Current full-grid totals are 702 / 607 / 1,870 / 310 / 87 / 14 / 388 across 3,978 cells. The exact-head smoke run is the final pending closure check. November remains blocked and unstarted.

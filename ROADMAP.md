@@ -22,7 +22,7 @@ June/July remain closed. Perform a retrospective readiness audit without reopeni
 
 ## New full-game research direction (2026-12-02)
 
-The full-game research scope is established and the 306-date × 13-category denominator remains 3,978 cells. Current status totals are **1,400 not researched, 435 indexed/unverified, 1,520 verified no-entry, 197 conditional, 70 conflicts, 12 save-dependent and 344 source-cross-checked**. The early 546-cell block remains 462 / 8 / 41 / 6 / 4 / 0 / 25; the preserved May 23–November 30 subset is now **938 / 389 / 803 / 110 / 63 / 9 / 184** after July closure row-level changes; all 936 late cells remain classified. The remaining research includes the 70-date walkthrough reconciliation, source conflicts and cross-domain completeness. Thirty-four selected-route comparisons remain explicitly partial, with 16 targeted Adachi checks kept separate. Research comes before broad integration. Keep save state separate, preserve the seven-day spoiler boundary, and do not merge or deploy without explicit authorization. See [FULL_GAME_RESEARCH_DATABASE.md](FULL_GAME_RESEARCH_DATABASE.md) and [REPOSITORY_COVERAGE_AUDIT.md](REPOSITORY_COVERAGE_AUDIT.md) for the current baseline and remaining gaps.
+The full-game research scope is established and the 306-date × 13-category denominator remains 3,978 cells. Current status totals are **702 not researched, 607 indexed/unverified, 1,870 verified no-entry, 310 conditional, 87 conflicts, 14 save-dependent and 388 source-cross-checked**. The early 546-cell block remains 462 / 8 / 41 / 6 / 4 / 0 / 25; the preserved May 23–November 30 subset is now **240 / 561 / 1,153 / 223 / 80 / 11 / 228** after July closure row-level changes; all 936 late cells remain classified. The remaining research includes the 70-date walkthrough reconciliation, source conflicts and cross-domain completeness. Thirty-four selected-route comparisons remain explicitly partial, with 16 targeted Adachi checks kept separate. Research comes before broad integration. Keep save state separate, preserve the seven-day spoiler boundary, and do not merge or deploy without explicit authorization. See [FULL_GAME_RESEARCH_DATABASE.md](FULL_GAME_RESEARCH_DATABASE.md) and [REPOSITORY_COVERAGE_AUDIT.md](REPOSITORY_COVERAGE_AUDIT.md) for the current baseline and remaining gaps.
 
 
 - **Repository:** `smudge3000/p0gger0n1`; default branch `main`; GitHub Pages only. Never use Netlify.
@@ -65,7 +65,7 @@ The full-game research scope is established and the 306-date × 13-category deno
 ### Combined coverage and active workflow
 
 - May–June candidate matrix: 507 rows; 0 not researched, 31 indexed/unverified, 337 verified no entry, 45 source conflicts, 43 source cross-checked, 43 conditional and 8 save-dependent.
-- Wider candidate matrix: 2,496 rows; 1,433 not researched, 211 indexed/unverified, 532 verified no entry, 131 source conflicts, 112 source cross-checked, 66 conditional and 11 save-dependent.
+- Wider candidate matrix: 2,496 rows; 240 not researched, 561 indexed/unverified, 1,153 verified no entry, 80 source conflicts, 228 source-cross-checked, 223 conditional and 11 save-dependent.
 - Research classifications, source confidence, spoiler safety and personal save completion are independent. Empty arrays are not proof of absence; guide candidates are not guaranteed appearances.
 - First-person completionist playthrough guidance is the primary product. June and July monthly research closures are complete; August is next. Practical Daily Plan readiness is a separate product-quality task and must not reopen completed month audits. Research a coherent slice, reconcile evidence, update docs/tests, inspect the user-facing guidance, then run the full smoke suite on the exact research-branch head.
 - The user has finished playing April and May; do not research either month unless explicitly asked. The exact current in-game date is not confirmed. Do not assume a historical checkpoint or that the research month equals the save date.
@@ -1227,7 +1227,7 @@ January 14/21 Yukiko Hot Springs completion is now independently observed in tim
 - Added `data/october-quest-and-school-evidence-audit.js` with date-level Quest 46–53 source comparisons, prerequisites, rewards and conflict notes, plus cross-checked classroom and midterm answers.
 - Preserve Quest 46's September 28 availability versus October 12 repeat mention; Quests 48–50 October 8 versus October 12+; Quests 51–52 October 9 versus October 13+; Quest 47's date/reward discrepancy; and Quest 52's Quest 28 versus Quest 36 prerequisite conflict. Quest 53 remains October 31, with a source-specific extra prerequisite.
 - Classroom answers October 4–13 and midterm answers October 14–19 are cross-listed by RPG Site and VGKAMI. Farewell to Man is listed for bookstore acquisition October 9 at 1,200 yen in a guide explicitly labelled Vita.
-- October remains open. Continue remaining 13-category date-level reconciliation before moving to November; do not alter aggregate statuses without date-level evidence.
+- This was the initial review checkpoint only. Formal October classifications, central-grid reconciliation and player-facing readiness are recorded in the current closure checkpoint below.
 
 
 ## October Social Link, books and job evidence follow-up (2026-12-02)
@@ -1299,7 +1299,7 @@ Added `data/october-tanaka-date-conflict-followup.js`. The same two bundles are 
 Added `data/october-movie-book-session-followup.js`. Neoseeker's indexed October 1 entry supports a Kanji movie-text trigger candidate; TenSquare3 Movies & Dolls confirms the October movie and favourite but gives no invitation date. The inspected October 12 optional-activity index entry is Study, not a movie activity, so the apparent date discrepancy is not resolved by treating it as a second movie date. Preserve trigger/receipt/acceptance/availability/completion as separate states. Farewell to Man remains Oct 9/10/12; Catching Bugs has three chapters and an incomplete session trail despite an Oct 7 selected-route completion marker. No aggregate classification changed. October remains open and November/December stay queued.
 
 
-### October 2011 — month-level reconciliation closed (Dec 3)
+### October 2011 — initial 403-cell review pass (Dec 3)
 
 Added `data/october-13-category-month-closure-audit.js`. All 31 October dates have now been reviewed across all 13 established categories (403 date/category cells). The month-level review pass is closed, while residual source disagreements, candidate-only optional events, invitation-state gaps, incomplete Catching Bugs session evidence, inventory limitations and save-dependent job states remain explicit. No central coverage classification or aggregate total changed.
 
@@ -1484,5 +1484,10 @@ The exact final branch head and its matching GitHub Actions smoke run are record
 - Source conflicts, platform limits, conditional invitations, weather, shop stock, TV Shopping, Fusion Forecast and job shifts remain explicit.
 - Optional hangouts/outings remain metadata-only; seven-day future-detail boundary preserved.
 - August 403/403 closure and separate readiness PASS untouched. April/May skipped; June/July/August remain closed.
-- **October 2011 is next eligible and has not been started; September's exact-head 1,020-check smoke suite passed.**
+- **October 2011 has 403/403 classifications and player-facing readiness PASS; final exact-head smoke verification is pending. November remains blocked and has not been started.**
 - PR #87 untouched. No merge or deployment.
+
+
+## October 2011 formal closure candidate — 2026-12-03
+
+October's 403 date/category cells are explicitly classified and reconciled to the central coverage grid. The separate player-facing readiness review is PASS with documented evidence limits. The full-grid status totals are now 702 / 607 / 1,870 / 310 / 87 / 14 / 388 across 3,978 cells. The final exact-head smoke run remains the last closure check; November is still blocked and has not been started.
