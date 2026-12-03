@@ -638,3 +638,8 @@ A directly inspected Japanese Golden item register links the Japanese item name 
 ## November research scope update — 2026-12-03
 
 The active November evidence pass is now restricted to English-language US sources / the North American English release. Do not use Japanese guidebook-derived calendars, Japanese-language playthroughs, or non-US publishers to settle November claims. Verify creator country rather than inferring it from language or hosting. The US-authored PC Gamer classroom-answer reference was directly checked; a US creator's English Vita playthrough is a candidate for further date-level checking, but its November episode mapping is not yet verified. November remains OPEN; this source restriction does not change any formal classifications.
+
+
+### User-used reference note — IGN Persona 4 Golden day pages (2026-12-03)
+
+The user personally uses the [IGN Persona 4 Golden June 9th page](https://www.ign.com/wikis/shin-megami-tensei-persona-4-golden/June_9th) as a reference. It is now recorded in SOURCES.md as a **user-used reference**, separate from sources independently verified for a particular claim. The page could not be directly retrieved in this check because access was blocked; its contents, contributor attribution and platform/build were not independently verified. Do not treat IGN's publication identity or the user's use of the page as proof that this individual wiki page meets the active US-origin evidence filter. Check relevant claims and provenance before relying on it. This note does not change November's research status or evidence classifications.
