@@ -8,7 +8,7 @@
 
 November 2011 remains OPEN; December remains BLOCKED. April/May remain skipped, and June–October remain protected as closed. Optional hangouts/outings remain metadata-only; preserve the seven-day future-detail boundary. PR #87 remains untouched.
 
-**Latest automation result:** the documentation-only push `d2a57e7adf1c36a370f2d1543eca443b0a6b2aa1` triggered Actions [#2067](https://github.com/smudge3000/p0gger0n1/actions/runs/47209827199), which failed **1,038/1,039** on one stale smoke assertion expecting November to be unstarted. No tests were run or repaired manually in this research phase. Carry this single test-expectation correction into the later authorized verification phase.
+**Latest automation result:** exact branch head `ee84ecc61402b7b6b399a5b7d5ed87ed7af3d0d0` triggered Actions [#2074](https://github.com/smudge3000/p0gger0n1/actions/runs/47210615112), which failed **1,038/1,039** on one stale smoke assertion expecting November to be unstarted. The failed assertion is named `README and ROADMAP identify October as formally closed and November as next eligible but unstarted`; November is now active. Do not rerun or repair it during Phase 1. Carry this test-expectation correction into the later explicitly authorized implementation/verification phase.
 
 ## Current user-directed queue and publication boundary — 2026-12-03
 
@@ -27,6 +27,7 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 - Research has been expanded with directly opened Golden classroom-answer and quest guides, the XBSX-labelled TenSquare3 November daybook, book list, optional-event index, Fusion Forecast and Tanaka offer pages, plus additional community quest references.
 - New source notes are recorded in `SOURCES.md`. Key retained discrepancies include the November 1 classroom-answer chronology, Quest 54 earliest availability versus selected-route acceptance, Quest 56 prerequisite (Quest 2 is better supported but RPG Site says Quest 1), Quest 57 reward wording (Fire Signal versus Assault Signal), Quest 58 prerequisite, and the November 27 TV programme listing.
 - This phase is research/documentation only. No application implementation, formal coverage classifications, central coverage changes, smoke tests, UI changes or player-facing readiness decision were made. Keep November OPEN and December BLOCKED until the later technical and closure phase passes.
+- December 3 follow-up: Neoseeker's November candidate-roster excerpts now include additional middle-of-month indexed results; its parent guide identifies as a PC walkthrough and direct retrieval remains blocked. TenSquare3's XBSX November daybook and its itemized Tanaka table were both directly opened. The daybook says the programme was watched on November 27, but the same guide's offer table has no November 27 row; the directly opened Japanese-guidebook-derived Golden Calendar also has no programme marker for that date. Preserve this conflict without inventing an offer pair. Full provenance is in SOURCES.md.
 
 ## Permanent player-facing walkthrough quality requirement — 2026-12-03
 
