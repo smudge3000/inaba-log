@@ -1255,3 +1255,8 @@ Added `data/october-ordinary-rankup-date-overlay.js` with all 31 October dates. 
 ### October exam-date correction and phone invitation state chains (Dec 3)
 
 The date overlay's exam flags were corrected using Privespa's independent Japanese chronology: exam dates are Oct 14, 15 and Oct 17–20; Oct 16 is not an exam day. Oct 20 retains an after-school free-action slot even though the evening is occupied, so only Oct 14, 15 and Oct 17–19 suppress ordinary daytime candidate generation. Added `data/october-phone-invitation-state-crosscheck.js` for Oct 2 conditional phone bonus, Oct 16 Yosuke invitation, Oct 23 Chie/Rise caller and Ride branches, and Oct 31 Yosuke costume invitation. These remain metadata-only and do not prove completion or direct Switch capture. Preserve Oct 20's selected-route candidate list and the unresolved Strength/Sun pre-exam boundary. October remains incomplete; no coverage totals changed.
+
+
+### October Tanaka date conflict update (Dec 3)
+
+Added `data/october-tanaka-date-conflict-followup.js`. The same two bundles are listed for Oct 30 by TenSquare3 and other indexed references, while Game8 and AppMedia place them on Oct 31. Game8's item-list page describes Tanaka as normally Sunday-only, but its item table starts these bundles Oct 31, a compensatory holiday Monday. Preserve both dates as a source conflict; do not create duplicate broadcasts or silently normalize the date. The former Oct 30 single-source classification is superseded. No coverage classifications changed.
