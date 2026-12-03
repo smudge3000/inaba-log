@@ -467,6 +467,20 @@ check('Post-Void Quest omelette answer is surfaced as a conditional trigger, not
 check('Post-Void Quest answer is not presented outside its August rescue window',!b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-08-20')).includes('Asian American, soy flavored'));
 b.setDate('2011-05-23');const farPostVoidAnswer=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-08-01'));
 check('Post-Void Quest answer remains hidden beyond the seven-day future-detail boundary',!farPostVoidAnswer.includes('Asian American, soy flavored'));
+b.setDate('2011-08-02');const aug2ForecastPlan=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-08-02'));
+check('Daily Plan surfaces August 2 Fusion Forecast condition and preserves the Samael effect disagreement',aug2ForecastPlan.includes('Fusion Forecast')&&aug2ForecastPlan.includes('Samael')&&aug2ForecastPlan.includes('stat increase')&&aug2ForecastPlan.includes('source conflict'));
+b.setDate('2011-08-06');const aug6ForecastPlan=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-08-06'));
+check('Daily Plan surfaces August 6 Null Enervate versus Null Exhaust conflict',aug6ForecastPlan.includes('Null Enervate')&&aug6ForecastPlan.includes('Null Exhaust'));
+b.setDate('2011-08-03');const aug3ForecastPlan=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-08-03'));
+check('Daily Plan distinguishes source-scoped no-forecast dates from missing forecast data',aug3ForecastPlan.includes('No August 3 fusion forecast')&&aug3ForecastPlan.includes('verified no entry'));
+b.setDate('2011-08-04');const aug4Plan=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-08-04'));
+check('August bookstore and shop opportunities are visible in Daily Plan without implying purchase',aug4Plan.includes('Changing Careers')&&aug4Plan.includes('Hyperspeed Reading')&&aug4Plan.includes('Shop stock, TV Shopping and exchanges'));
+b.setDate('2011-08-07');const aug7Plan=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-08-07'));
+check('August Tanaka offer is surfaced with one-set choice and continuation window',aug7Plan.includes('Paladin Armor Set')&&aug7Plan.includes('Kitchen Knife Set')&&aug7Plan.includes('only one set'));
+b.setDate('2011-08-01');const aug1Plan=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-08-01'));
+check('August 1 Daily Plan surfaces Marie first-entry poem and Void Quest preparation',aug1Plan.includes('first monthly entry')&&aug1Plan.includes('Void Quest preparation')&&aug1Plan.includes('Shadow Mitsuo'));
+check('August 1 Daily Plan shows conditional job-shift opportunities',aug1Plan.includes('Potential part-time job shifts')&&aug1Plan.includes('not confirmation that a job was accepted'));
+
 b.setDate('2011-08-22');b.state.quest[36]='Accepted';b.state.quest[39]='Collected';const activeQuestPlan=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-08-22'));
 check('Daily Plan shows lifecycle details only for save-accepted August quests',activeQuestPlan.includes('Accepted August quest steps')&&activeQuestPlan.includes('Q36')&&activeQuestPlan.includes('Q39')&&activeQuestPlan.includes('Blind Cupid')&&activeQuestPlan.includes('Amenti Raven'));
 check('Daily Plan does not assume carryover requests are accepted',!activeQuestPlan.includes('Q29 ·')&&!activeQuestPlan.includes('Q32 ·'));\ncheck('Q39 and Q40 lifecycle notes explicitly preserve required items until hand-in and state the return/reward steps',data.includes('Retain it until returning it to the same giver for ¥30,000')&&data.includes('retain 3 Fashionable Dishes')&&data.includes('do not sell the dishes before hand-in'));
