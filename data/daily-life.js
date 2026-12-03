@@ -678,7 +678,7 @@ const quests=[
   ],
   [],
   "",
-  "Requires Quest 24. Obtain Fine Coal from Power Castle in Secret Laboratory; RPG Site lists floors 4–8 while other quest references list 3–7. Return it to the old man in North Shopping District for ¥40,000. Quest 47 also needs a drop from Power Castle; RPG Site says the two requested drops cannot be farmed while Quest 51 is accepted. Finish Quest 47's Power Rocks collection and hand-in before accepting Quest 51."
+  "Requires Quest 24. Obtain Fine Coal from Power Castle in Secret Laboratory; RPG Site lists floors 4–8 while other quest references list 3–7. Return it to the old man in North Shopping District for ¥40,000. Quest 47 also needs a drop from Power Castle; RPG Site says the two requested drops cannot be farmed while Quest 51 is accepted; Quest 51 acceptance blocks Quest 47 Power Rocks. Finish Quest 47's Power Rocks collection and hand-in before accepting Quest 51."
  ],
  [
   52,
@@ -692,7 +692,7 @@ const quests=[
   ],
   [],
   "2011-11-16",
-  "After accepting, obtain a Branch Headband from Elegant Mother in Secret Laboratory B8 and return it to the younger twin at Samegawa Riverbank. Date/prerequisite conflict: RPG Site lists October 9 and Quest 28; Zoel lists October 12; the Golden quest page lists October 13 and Quest 36. RPG Site calls the reward Chain Bead; other records use Bead Chain. RPG Site lists a cutoff before November 17, so November 16 is the conservative last-safe target, not a universal Switch-confirmed expiry."
+  "After accepting, obtain a Branch Headband from Elegant Mother in Secret Laboratory B8 and return it to the younger twin at Samegawa Riverbank. Date/prerequisite conflict: RPG Site lists October 9 and Quest 28; Zoel lists October 12; the Golden quest page lists October 13 and Quest 36. RPG Site calls the reward Chain Bead; other records use Bead Chain. RPG Site lists a cutoff before November 17. Conservative target: complete by November 16; this is a last-safe target, not a universal Switch-confirmed expiry. Preserve the source note that complete both branches before attempting Quest 53 if the in-game board requires it."
  ],
  [
   53,
@@ -706,7 +706,7 @@ const quests=[
   ],
   [],
   "",
-  "After accepting, relay the message between the older twin in Shopping District South and the younger twin at Samegawa Riverbank, following the source-listed return sequence, then report back for 3 Super Sonic. RPG Site lists Quest 52 as the prerequisite; the Golden quest page adds Quest 43. Keep Quest 52 as the tracker prerequisite but check the in-game request board if unavailable. RPG Site gives no separate cutoff; the Golden page lists availability through November 23. The November 16 target belongs to Quest 52's conservative cutoff, not a confirmed Quest 53 deadline."
+  "After accepting, relay the message between the older twin in Shopping District South and the younger twin at Samegawa Riverbank, following the source-listed return sequence, then report back for 3 Super Sonic. RPG Site lists Quest 52 as the prerequisite; the Golden quest page adds Quest 43. Keep Quest 52 as the tracker prerequisite but check the in-game request board if unavailable. RPG Site gives no separate cutoff; the Golden quest page says available through November 23. The November 16 target belongs to Quest 52's conservative cutoff, not a confirmed Quest 53 deadline."
  ],
  [
   54,
