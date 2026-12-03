@@ -1831,6 +1831,7 @@ The October and November Fusion Forecast tables in the [Megami Tensei Wiki Golde
 | `neoseekerJuly` | [Neoseeker: Persona 4 Golden July walkthrough](https://www.neoseeker.com/p4golden/July) | Date-specific July walkthrough excerpts used for special-study absence checks. Indexed page content is useful, but a selected route is not an exhaustive schedule. |
 | `tenSquareJulyXbsx` | [GameFAQs: TenSquare3 July walkthrough](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/july) | XBSX-labelled shared Golden reference used with the per-link optional-event index; not direct Switch-only capture. |
 | `tenSquareMoviesAndDollsXbsx` | [GameFAQs: TenSquare3 Movies & Dolls](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/movies-and-dolls) | XBSX-labelled shared Golden reference for movie and scooter-ride catalogues. A date in the catalogue is an outing candidate, not proof of an invitation trigger or accepted outing. |
+| `ragingTasmanianSwitch` | [GameFAQs: RagingTasmanian Persona 4 Golden walkthrough (Nintendo Switch)](https://gamefaqs.gamespot.com/switch/371758-persona-4-golden/faqs/65652) | Switch-labelled daily walkthrough. Independently lists Yukiko scooter-ride availability on January 14 and 21 and Rise scooter-ride availability on January 31. Confirms date/availability candidates only; it does not establish invitation trigger, receipt, acceptance or completed ride. A selected route's omission is not a negative finding. |
 
 
 ## 2026-12-02 — New source-use notes for optional activities
