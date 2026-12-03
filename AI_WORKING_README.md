@@ -2002,3 +2002,5 @@ New file: `data/september-october-evidence-followup.js`. It adds five date-level
 Important source-quality finding: GameFAQs platform URL labels are not sufficient platform provenance. The RagingTasmanian URL is listed under Switch but its guide body explicitly says VITA; the Zoel URL is listed under PS4 but its guide body says VITA and notes PS2-derived content. Do not describe either as direct Switch/PS4 capture. Neoseeker excerpt pages are indexed-only in this pass; TenSquare3 is XBSX-labelled shared Golden evidence.
 
 No full-grid statuses or aggregate totals were changed. Do not treat this supplemental dataset as a date/category reclassification.
+
+Follow-up refinement: the dataset now also records the October 1 Kanji movie-text versus October 12 TenSquare3 movie-index discrepancy. This is an unresolved date conflict; the October film catalogue does not resolve the outing date. Latest data-file commit: `369b37c152b6f521696cf50d0a1e76aca77e0b4e`.
