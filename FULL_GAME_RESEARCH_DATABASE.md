@@ -681,3 +681,8 @@ Shop crosscheck: the Vita Shiroku Store inventory table lists its latest dated c
 ## October Social Link schedule-rule cross-check (Dec 2)
 
 `data/october-rank-up-schedule-rules-followup.js` records TenSquare3's general weekday, rain, investigation and exam-week rules, alongside special handling for links without fixed schedules and rank-dependent Jester timing. These rules are not date-specific confirmations. They must be intersected with October weather, investigations, exams, calendar markers, dungeon progress and save state. The exact Strength/Sun pre-exam boundary remains unspecified. October's date-level audit remains open; aggregate coverage is unchanged.
+
+
+## October ordinary Social Link date-level overlay (Dec 3)
+
+Added `data/october-ordinary-rankup-date-overlay.js`, covering October 1–31. It intersects TenSquare3's weekly Social Link availability rules with the Golden calendar's weekday/date weather and the existing selected-route daytime/nighttime candidate arrays. It keeps ordinary rank-up candidates separate from evening optional events, invitations, phone states and automatic progression. Rain filtering preserves Fortune's rain availability and Sun's lack of a separate rain restriction. Investigation filtering applies only to the six links explicitly listed by the weekly-rule source. The October 14–20 midterm block suppresses ordinary daytime candidates, while the selected-route Oct 20 daytime list remains as an unresolved conflict. The source does not define the Strength/Sun pre-exam boundary; Oct 7–13 is a provisional working interpretation. This derived layer is not direct Switch evidence and does not change the 3,978-cell status ledger. October remains incomplete; November and December remain queued.
