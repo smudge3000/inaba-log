@@ -168,7 +168,7 @@ The August 1 datebook now carries a preparation checklist and the August 12 date
 - Chapter 7 Killing Hand / summoned Almighty Hand and Ice weakness.
 - Shell break, All-Out Attack, Whisper / Chant / Prayer rebuild and interruption window.
 - Red / White / Blue / Green Wall elemental telegraphs and guarding party weaknesses.
-- Fear cure priority, Yukiko's 6-SP Me Patra and Bravery Vessel.
+- Fear threat sequence (Stagnant Air → Evil Touch/Evil Smile → Ghastly Wail), two-actions-per-turn and Megidola; Yukiko's 6-SP Me Patra, additional ailment cures and Bravery Vessel (1F/6F rare chest or 5 Brave Lumber / ¥18,000 Daidara route).
 - Optional Black Frost special fusion (Jack Frost, Pyro Jack, King Frost, Pixie, Ghoul), level 38 base, Fire/Ice drain, Dark repel, Bufula/Ice Boost and Mind Charge at 40.
 - Alternative source-specific party suggestions: Kanji/Yukiko/Yosuke versus the XBSX route's Teddie/Chie/Yukiko.
 
