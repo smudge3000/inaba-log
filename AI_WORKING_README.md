@@ -2288,7 +2288,7 @@ This follow-up adds an actionable Void Quest preparation checklist to the August
 
 **Readiness is still NOT PASSED. September remains blocked.** The remaining blockers are:
 1. Exhaustive August Social Link rank-up answer coverage (character × rank × club branch), including exact prompts/options/effects, matching-Arcana assumptions, stat gates and prerequisites. Existing `data/social-progression.js` remains a selected subset.
-2. Complete exact story-choice prompt/options coverage. August 23 has answer labels but not the exact prompt/full option set; the post-Void Quest omelette answer remains trigger-based and is not yet surfaced as a save-aware daily-plan prompt.
+2. Complete exact fixed-story prompt/options coverage. August 21 festival-date and August 23 beach-date dialogue must remain metadata-only; do not surface optional outing scenes or answers. The post-Void Quest omelette answer remains trigger-based and is not yet surfaced as a save-aware daily-plan prompt.
 3. Finish reconciling all older active August quests to date-specific daily-plan reminders where applicable. Preserve Q5 expiry, Q30/Q35/Q36 deadline, Q33 floor, Q34 quantity and Q36 floor conflicts.
 
 **Protected boundaries:** April and May strictly skipped; June and July closed and unchanged; PR #87 untouched; no merge or deployment; v0.8.25 UI layer not repeated; no localStorage/save-schema/personal-progress-default changes; optional hangouts/outings metadata-only; seven-day future-detail boundary preserved. Do not start September until the readiness audit explicitly passes and exact-head smoke succeeds.

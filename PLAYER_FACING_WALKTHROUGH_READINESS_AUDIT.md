@@ -180,13 +180,11 @@ The encounter is not presented as having an exploitable weakness. Physical / Alm
 
 New datebook answer notes:
 - August 20: Nanako's festival response and Rise's festival response, with the answer and point effects listed by the XBSX guide.
-- August 21: the festival wish prompt and Knowledge answer.
-- August 23: the two answer labels from SAMURAI GAMERS, explicitly marked incomplete because the exact prompt and full option set were not preserved.
 - August 30: Nanako's story response.
 
 Already-canonical and already-consumed homework answers remain August 26 (No), August 28 (Male) and August 29 (It stopped raining by then). They were not duplicated.
 
-**Still blocking:** `data/social-progression.js` remains a selected subset rather than exhaustive August character × rank × club-branch answer coverage. The datebook's rank-up candidates do not guarantee an actual rank-up. Exact prompts/options/effects, matching-Arcana assumptions, stat gates and route variants are still unavailable for multiple August candidates. The post-Void Quest omelette prompt is trigger-based and is not yet surfaced as a save-aware daily-plan answer. The XBSX guide remains supplementary and cannot establish direct Switch coverage.
+**Still blocking:** `data/social-progression.js` remains a selected subset rather than exhaustive August character × rank × club-branch answer coverage. The datebook's rank-up candidates do not guarantee an actual rank-up. Exact prompts/options/effects, matching-Arcana assumptions, stat gates and route variants are still unavailable for multiple August candidates. August 21 festival-date and August 23 beach-date dialogue remains metadata-only and is not exposed. The post-Void Quest omelette prompt is trigger-based and is not yet surfaced as a save-aware daily-plan answer. The XBSX guide remains supplementary and cannot establish direct Switch coverage.
 
 ### 3. August-active quest lifecycles — improved, not fully closed
 
@@ -206,7 +204,7 @@ The August datebook directly displays Q36/Q39/Q40 acquisition-to-hand-in steps. 
 
 - August 1: encounter preparation, Marie first-entry poem and Monday vending restock are visible.
 - August 12: the Void Quest hard deadline is elevated into critical reminders.
-- August 20/21/23/30: source-attributed story-answer notes are visible in the datebook.
+- August 20 and 30: source-attributed fixed-story answer notes are visible in the datebook. August 21 festival-date and August 23 beach-date opportunities remain metadata-only; no dialogue or outcomes are shown.
 - August 26/28/29: existing homework answer cards remain connected to the canonical answer owner.
 - August 22: Q36/Q39, Tanaka and Croco Fur details remain surfaced.
 - Optional hangouts/outings remain metadata-only.
