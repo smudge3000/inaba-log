@@ -135,6 +135,25 @@ const june2011MonthClosureAudit={
   "The Golden Calendar itself warns that its Japanese guidebook-derived dates may contain errors and that jobs and dungeon-clear state affect availability.",
   "Guide omissions and blank availability cells are source-scoped only; they do not prove universal unavailability."
  ],
+ itemAcquisitionReconciliation:{
+  records:[
+   {date:"2011-06-07_onward",item:"Iron Plate",state:"conditional optional-boss reward: Intolerant Officer becomes available after June 7; defeat it in Steamy Bathhouse and examine the stage. The item is not a one-day missable and requires the dungeon to have been cleared and revisited"},
+   {date:"2011-06-11",item:"Forever Macho, 100 Ghost Stories, Catching Bugs",state:"dated Yomenaido stock; stock availability is not a purchase record"},
+   {date:"2011-06-13",item:"Summer Yaso Outfit, Summer Clothes, Gag Summer Outfit",state:"date-specific summer clothing availability; distinct from Croco Fur stock and not proof of purchase"},
+   {date:"2011-06-19",item:"Cool Trunks, Summer Trunks, Striped Bikini, Trim Bikini, Cleaning Uniform and Agent Set",state:"Croco Fur item/date/gate evidence is platform/source-dependent; retain the June 11/19 discrepancy and job prerequisite for Cleaning Uniform"},
+   {date:"2011-06-21",item:"Kingpin Duster",state:"conditional Fox reward from this date onward after first obtaining the Kung Fu Costume; June 21 is a good-mood Fox date. Later good-mood dates remain usable if not collected"},
+   {date:"2011-06-25",item:"Wall Paprika and Barrier Corn seeds",state:"new seed stock; purchase, planting and harvest are distinct; each seed type has its own grow duration and yield"},
+   {date:"2011-06-28",item:"Short on Cash and Expert Fishing",state:"dated Yomenaido stock; availability does not record purchase or reading completion"}
+  ],
+  itemLevelShopLimits:[
+   {date:"2011-06-06",state:"five Pub exchange weapons are itemized by one source; retain indexed/unverified confidence"},
+   {date:"2011-06-10",state:"Pub restock date is cross-checked but item-level additions are not itemized in the date-specific sources"},
+   {date:"2011-06-11_to_2011-06-19",state:"Agent Set/Agent Suit, Tsukesage, Cleaning Uniform and other Croco Fur date/prerequisite claims remain source/platform conflicts"},
+   {date:"2011-06-26",state:"Tanaka price and salt label remain disputed: ¥3,980 is better supported; Vita list spells the item Purified Salt while other sources say Purifying Salt"}
+  ],
+  status:"dated_item_and_acquisition_opportunities_reconciled_without_inventing_purchase_or_receipt",
+  detail:"Quest rewards and item definitions remain in their existing canonical quest/item owners. This month audit records date, prerequisite and acquisition-state distinctions only; it does not duplicate the full item catalogue or assert that the player acquired anything."
+ },
  nextEligibleMonth:"2011-07",
  julyResearchStarted:false
 };
