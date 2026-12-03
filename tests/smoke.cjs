@@ -3,7 +3,7 @@ const fs=require('node:fs');
 const julyMonthClosureAudit=require('../data/july-13-category-month-closure-audit.js');
 const augustMonthClosureAudit=require('../data/august-13-category-month-closure-audit.js');
 const septemberMonthClosureAudit=require('../data/september-13-category-month-closure-audit.js');
-const novemberMonthClosureAudit=require('../data/november-13-category-month-closure-audit.js');
+const {novemberMonthClosureAudit}=require('../data/november-13-category-month-closure-audit.js');
 
 const octoberClosureAuditSource=fs.readFileSync('data/october-13-category-month-closure-audit.js','utf8');
 const novemberClosureAuditSource=fs.readFileSync('data/november-13-category-month-closure-audit.js','utf8');
