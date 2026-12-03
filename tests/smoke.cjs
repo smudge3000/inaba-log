@@ -2,6 +2,7 @@
 const fs=require('node:fs');
 const julyMonthClosureAudit=require('../data/july-13-category-month-closure-audit.js');
 const augustMonthClosureAudit=require('../data/august-13-category-month-closure-audit.js');
+const septemberMonthClosureAudit=require('../data/september-13-category-month-closure-audit.js');
 const augustSocialLinkReadinessAudit=require('../data/august-social-link-readiness-audit.js');
 const html=fs.readFileSync('index.html','utf8');
 const lite=fs.readFileSync('lite.html','utf8');
@@ -11,6 +12,7 @@ const bathhouse=fs.readFileSync('data/bathhouse.js','utf8');
 const sw=fs.readFileSync('sw.js','utf8');
 const readme=fs.readFileSync('README.md','utf8');
 const roadmap=fs.readFileSync('ROADMAP.md','utf8');
+const readinessAudit=fs.readFileSync('PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md','utf8');
 const sources=fs.readFileSync('SOURCES.md','utf8');
 const aiHandoff=fs.readFileSync('AI_WORKING_README.md','utf8');
 const strategist=fs.readFileSync('app/strategist.js','utf8');
@@ -1429,6 +1431,28 @@ const pastDatebookState=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-07-11
 const upcomingDatebookState=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-07-15'));
 check('Datebook labels past selections as reference-only and near-future selections as upcoming',pastDatebookState.includes('Past date · reference only')&&upcomingDatebookState.includes('Upcoming · within seven days'));
 b.state.date=savedDailyDate;
+
+const septemberClosureDates=Array.from({length:30},(_,i)=>"2011-09-"+String(i+1).padStart(2,"0"));
+const septemberClosureRows=septemberMonthClosureAudit.dateCells;
+const septemberGridRows=septemberClosureDates.flatMap(date=>a.calendarCoverageForDate(date).categories);
+const septemberGridStatusCounts=Object.fromEntries(["not_researched","indexed_unverified","verified_no_entry","source_conflict","source_cross_checked","conditional_entry","save_dependent"].map(s=>[s,septemberGridRows.filter(x=>x.status===s).length]));
+check("September closure classifies all 30 dates across 13 categories (390 cells)",septemberMonthClosureAudit.month==="2011-09"&&septemberMonthClosureAudit.denominator.calendarDates===30&&septemberMonthClosureAudit.denominator.categories===13&&septemberMonthClosureAudit.denominator.applicableCells===390&&septemberClosureRows.length===390&&new Set(septemberClosureRows.map(x=>x.date+"|"+x.category)).size===390);
+check("September closure has zero not-researched cells and status totals reconcile to 390",septemberMonthClosureAudit.denominator.notResearchedCells===0&&septemberMonthClosureAudit.statusTotals.not_researched===0&&Object.values(septemberMonthClosureAudit.statusTotals).reduce((n,x)=>n+x,0)===390&&septemberGridRows.length===390);
+check("September category totals reconcile against all 30 central coverage rows",septemberMonthClosureAudit.categoryOrder.every(key=>{const cells=septemberClosureRows.filter(x=>x.category===key);const grid=septemberClosureDates.map(date=>a.calendarCoverageForDate(date).categories.find(x=>x.key===key));const counts=rows=>rows.reduce((o,x)=>(o[x.status]=(o[x.status]||0)+1,o),{});return cells.length===30&&grid.length===30&&!cells.some(x=>x.status==="not_researched")&&JSON.stringify(Object.fromEntries(Object.entries(counts(cells)).sort()))===JSON.stringify(Object.fromEntries(Object.entries(counts(grid)).sort()));}));
+check("September 11 Pyro Jack Doll deadline is surfaced as a critical Daily Plan reminder",a.septemberCalendarData["2011-09-11"].missables?.some(x=>x.includes("Pyro Jack Doll"))&&a.spoilerSafeHtml(a.dailyPlanDatebookContent("2011-09-11")).includes("Pyro Jack Doll"));
+check("September 12 Cheer Squad Set and September 20 Sensei's Friends stock are date-indexed",a.calendarCoverageForDate("2011-09-12").categories.find(x=>x.key==="shopStock")?.detail.includes("Cheer Squad Set")&&a.calendarCoverageForDate("2011-09-20").categories.find(x=>x.key==="shopStock")?.detail.includes("Sensei's Friends"));
+check("September Tanaka offers are cross-checked on all four broadcast dates",["2011-09-04","2011-09-11","2011-09-18","2011-09-25"].every(date=>a.calendarCoverageForDate(date).categories.find(x=>x.key==="shopStock")?.status==="source_cross_checked"&&a.calendarCoverageForDate(date).categories.find(x=>x.key==="shopStock")?.detail.includes("Tanaka")));
+check("September Fusion Forecast classifies all 30 dates and retains the Sep 21 complete effect",septemberMonthClosureAudit.categories.fusionForecast.cells===30&&septemberMonthClosureAudit.categories.fusionForecast.statusCounts.source_cross_checked===18&&septemberMonthClosureAudit.categories.fusionForecast.statusCounts.verified_no_entry===12&&a.calendarCoverageForDate("2011-09-21").categories.find(x=>x.key==="fusionForecast")?.detail.includes("Tam Lin")&&a.calendarCoverageForDate("2011-09-21").categories.find(x=>x.key==="fusionForecast")?.detail.includes("Stats increase"));
+check("September classroom and cooking coverage preserves the three Secret Laboratory clear gates",septemberMonthClosureAudit.classroomCookingAnswers.length===10&&["2011-09-21","2011-09-26","2011-09-29"].every(date=>a.calendarCoverageForDate(date).categories.find(x=>x.key==="classroomCooking")?.status==="conditional_entry"));
+check("September 25 phone invitation, special trigger and evening hangout remain separate categories",a.calendarCoverageForDate("2011-09-25").categories.find(x=>x.key==="phoneInvitations")?.status==="source_cross_checked"&&a.calendarCoverageForDate("2011-09-25").categories.find(x=>x.key==="invitationTriggers")?.status==="source_conflict"&&a.calendarCoverageForDate("2011-09-25").categories.find(x=>x.key==="eveningHangouts")?.status==="indexed_unverified");
+check("September optional outings remain indexed candidates and metadata-only",septemberMonthClosureAudit.categories.optionalOutings.statusCounts.indexed_unverified===19&&septemberMonthClosureAudit.playerFacingIntegration.spoilers.includes("metadata-only")&&a.calendarCoverageForDate("2011-09-23").categories.find(x=>x.key==="optionalOutings")?.status==="indexed_unverified");
+check("September Quest 41–46 have lifecycle, prerequisites, answer/item and reward details",septemberMonthClosureAudit.questLifecycleReconciliation.length===6&&[41,42,43,44,45,46].every(id=>a.quests.some(q=>q[0]===id))&&a.quests.find(q=>q[0]===41)[9].includes("Film Buff Girl")&&a.quests.find(q=>q[0]===42)[4].includes("Indefinite Articles")&&a.quests.find(q=>q[0]===43)[8]==="2011-11-16"&&a.quests.find(q=>q[0]===44)[9].includes("floor-band")&&a.quests.find(q=>q[0]===45)[4].includes("Judo medalists")&&a.quests.find(q=>q[0]===46)[9].includes("Proof of Passion"));
+check("September Quest 45 and Quest 46 date conflicts remain explicit",septemberMonthClosureAudit.sourceConflicts.some(x=>x.category==="books"&&x.dates.includes("2011-09-27"))&&septemberMonthClosureAudit.sourceConflicts.some(x=>x.category==="walkthroughReferences"&&x.dates.includes("2011-09-28"))&&a.septemberCalendarData["2011-09-26"].verification.dateNotes["2011-09-26"].labels.includes("Guide disagreement"));
+check("September job shifts remain conditional across all 30 dates",septemberMonthClosureAudit.categories.jobShifts.cells===30&&septemberMonthClosureAudit.categories.jobShifts.statusCounts.conditional_entry===30&&septemberGridRows.filter(x=>x.key==="jobShifts").every(x=>x.status==="conditional_entry"));
+check("September source IDs are registered in SOURCES.md",septemberMonthClosureAudit.sourceIds.every(id=>sources.includes("`"+id+"`")));
+check("August's separate player-facing readiness gate remains PASS and its 403-cell closure is not reopened",readinessAudit.includes("August 2011 player-facing readiness gate — PASS")&&readinessAudit.includes("August 403-cell closure file is untouched")&&augustMonthClosureAudit.denominator.applicableCells===403);
+check("September closure preserves protected month, PR, save and publication boundaries",septemberMonthClosureAudit.aprilMayResearchTouched===false&&septemberMonthClosureAudit.juneJulyResearchReopened===false&&septemberMonthClosureAudit.augustResearchReopened===false&&septemberMonthClosureAudit.octoberResearchStarted===false&&septemberMonthClosureAudit.pr87Modified===false&&septemberMonthClosureAudit.mergeOrDeployPerformed===false&&septemberMonthClosureAudit.saveSchemaChanged===false&&septemberMonthClosureAudit.localStorageKeysChanged===false&&septemberMonthClosureAudit.personalProgressDefaultsChanged===false);
+
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
