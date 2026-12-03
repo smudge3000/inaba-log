@@ -463,3 +463,14 @@ No date-category statuses were promoted in the 3,978-cell matrix. The new record
 The detailed TenSquare3 February walkthrough and its consolidated Social Activities Breakdown agree on a two-night split: three final evening choices on February 1 and three on February 2 (six character/date choices total). This is same-guide cross-section corroboration only. Relationship status changes the scene; save/reload is suggested to view the alternate scene. The maxed-link note belongs to the walkthrough's selected route, not a universal prerequisite.
 
 These final group events remain distinct from the ordinary per-Social-Link Optional Events candidates on the same dates. No independent Switch capture or accepted player choice is established. The Strength `03/01` source anomaly remains unresolved. This is a two-date addition to the late-game research, not completion of the 41-date December–February audit.
+
+
+## Early hangout and January outing clarification — 2026-12-03
+
+The 18-date / 39-row early candidate audit remains unchanged. Direct TenSquare3 Optional Events evidence confirms Yosuke April 22/29, the May Yosuke and Yukiko A/B sequences, and the mutually exclusive Ayane/Music versus Yumi/Drama Sun candidates on May 20/27. The Day markers in the Golden Calendar refer to ordinary Social Link schedule availability; they do not negate optional evening scenes. “See Previous Hangout” remains attached only to explicit follow-up rows.
+
+April 22, April 29 and May 1 remain route/source conflicts with different explanations: daytime-only ordinary Yosuke availability and evening reading; story/deadline-occupied evening; and TV exploration consuming the selected route's evening. May 24's selected-route Dojima-only night roster does not establish universal unavailability for the separately indexed Yosuke/Ai optional events.
+
+January 14/21 Yukiko scooter rides are availability-only; January 30 Naoto/Obatar and January 31 Rise Hot Springs are actions performed in a selected TenSquare3 route. The evidence model keeps activity date/availability, inbound trigger, receipt, acceptance and source-route performance distinct. No invitation chain has been established and no trigger was inferred.
+
+The 41-date December–February per-link candidate audit remains separate from the February 1/2 three-character final-hangout groups. The Strength 03/01 raw-date anomaly remains unnormalized. No 3,978-cell totals changed.
