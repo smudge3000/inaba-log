@@ -6,6 +6,10 @@ An unofficial, spoiler-conscious Persona 4 Golden companion and personal playthr
 
 Inaba Log combines a date-based daybook, daily planning, quests, classroom and exam answers, Social Link references, combat preparation, Persona research, fusion tools, and a local journey journal. It is designed to help players make informed choices without turning the experience into a plot-revealing linear walkthrough.
 
+## Daily walkthrough priority layer — v0.8.25
+
+The Daily Plan prioritizes critical reminders, near-term deadlines and exact daily answers before expandable reference material. When today's schedule candidate and the player's tracked rank/branch/identity gates align, it surfaces a next-rank Social Link dialogue reference without implying that the candidate is guaranteed to appear or rank up. Preparation shortcuts lead to existing Persona/fusion, skill and enemy references; book, shop, TV Shopping, weather and Fusion Forecast notes remain expandable. Quest reminders follow the player's saved status, completed quests are not shown as outstanding, and past dates are labelled reference-only. The guide does not infer inventory, roster or activity completion.
+
 ## Current release and next update
 
 - **Last confirmed live version:** v0.8.23 / `inaba-web-v0823-july-day-off-invitations-1`. PR #84 merged as `5eb388b02192e7a637c84b70b9c478dc04fe099d`; exact-candidate smoke #1363 [run 46788567601](https://github.com/smudge3000/p0gger0n1/actions/runs/46788567601) passed 769/769 on a merge checkout whose tree matched the candidate head exactly; post-merge main smoke #1364 [run 46790859309](https://github.com/smudge3000/p0gger0n1/actions/runs/46790859309) passed **769/769**, and GitHub Pages deployment #131 [run 46790857426](https://github.com/smudge3000/p0gger0n1/actions/runs/46790857426) succeeded. The deployed artifact confirms the visible/accessibility version label and service-worker cache. No manual browser visual QA is claimed.
