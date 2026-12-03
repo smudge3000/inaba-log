@@ -11,6 +11,7 @@
 - August and every later month must satisfy both monthly research closure and player-facing walkthrough readiness. Preserve the seven-day spoiler boundary and metadata-only optional hangouts.
 - Keep research and UI implementation separate in commits/notes where practical. Do not assume player inventory, roster, route or completion state.
 
+- **Latest documentation checkpoint:** `6a7cbf763cccea369fd9743732f807826f87a8fb` adds the permanent Player-Facing Walkthrough Completeness Standard across the governing docs; the full 79-entry repository tree is preserved. Documentation-only change; no app, save, schema, PR #87 or deployment changes. No Actions run has yet reported this exact head.
 - Active research branch: `research/full-game-database-foundation`. Fetch the actual latest branch head and latest GitHub Actions run before writing; the pre-closure parent checkpoint was `c5ae79a44dc0c463f794ea2f6b3c3494fa675ff1`.
 - July 2011 monthly closure is complete: 31 dates × 13 categories = 403 cells; zero applicable `not_researched` cells. Canonical record: `data/july-13-category-month-closure-audit.js`.
 - July status totals: 0 not researched, 35 indexed/unverified, 235 verified no-entry, 18 source conflicts, 69 source-cross-checked, 45 conditional and 1 save-dependent.
