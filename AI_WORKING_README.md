@@ -2034,3 +2034,15 @@ Added `data/october-quest-and-school-evidence-audit.js`. It records Quest 46–5
 - Selected-route book reading records: Who Am I? Oct 2–3; Catching Bugs Oct 7; Home Gardening Oct 9–10. Farewell to Man is listed as a ¥1,200 acquisition Oct 9 in the Vita item list; the Oct 12 walkthrough book entry is ambiguous and must not overwrite the acquisition record.
 - Job weekday/weather candidates are not confirmed shifts. Check accepted job, stat prerequisite, exact free-time slot, weather and story restrictions. Quest Compendium currently says 0/9 facts confirmed; keep it low confidence.
 - October remains incomplete; no aggregate statuses changed. Continue date-by-date reconciliation. Hangout content remains metadata-only.
+
+
+
+### October date-level reconciliation follow-up — 2026-12-02
+
+- New file: `data/october-date-level-reconciliation-followup.js`.
+- The October Golden-calendar availability matrix has been transcribed with raw labels and explicit caveats. Day, Night, Varies, Ride, Study, Phone1, Phone2, Junes and Special are separate metadata states; empty cells are not proof of absence. No hangout content is included.
+- Rank metadata remains: Fool 8 automatic Oct 6; Star 6/7/8 automatic Oct 7/11/30; Aeon 9 selected-route Oct 13; Emperor 7 selected-route Oct 20. Fortune activation remains disputed: Oct 21 in Vita guide versus Oct 22 in Golden calendar and TenSquare3 guide. Adachi candidate dates remain Oct 6, 12, 21, 24, 26.
+- Farewell to Man has a three-way date conflict: Oct 9 Vita Item List, Oct 10 Golden item page, Oct 12 TenSquare3 Books/October route. Oct 12 bookstore stock marker is not necessarily first availability. Catching Bugs has a 3-chapter count but only an Oct 7 completion marker in the retrieved selected-route excerpt; the earlier session trail is missing.
+- Job candidates were filtered against October weekday, weather and free-time slots. Daycare: Oct 3, 21, 31 (Oct 31 conditional on not losing the slot to the Junes fair). Hospital: Oct 6, 7, 12, 13, 21, 26, 27. Tutor: Oct 1, 4, 6, 8, 11, 13, 22, 25, 27. Pub dishwasher: candidate evenings listed in the data file; blocked evening slots excluded. All remain unconfirmed until job acceptance and stat gates are known. Quest Compendium remains 0/9 confirmed.
+- Oct 1 Quest 46 Part 2 (Vita) / Part 3 (XBSX guide) wording conflict remains open. Existing Tanaka dates were not duplicated. No aggregate statuses changed.
+- Continue October only. Preserve all hangout spoiler restrictions; no narrative descriptions.
