@@ -2013,3 +2013,8 @@ Added `data/october-full-calendar-evidence-followup.js` and documented the evide
 **Standing spoiler constraint:** do not describe hangout scenes, dialogue, interactions, narrative outcomes or event summaries in chat or research handoffs. Keep hangout research limited to dates, candidate availability, prerequisites, rank/relationship/sequence conditions, invitation states, evidence provenance and unresolved conflicts. This applies to evening hangouts, Day Off Invites, phone invitations, scooter outings and late-game evening groups. The user considers hangout details major spoilers.
 
 October remains incomplete across the 13-category date-level matrix. Books, jobs, shop stock, complete scooter/outing coverage and full Social Link progression remain open. The October 1/12 movie conflict, October quest date disagreements and October 12/13 study rows remain unresolved. No 3,978-cell aggregate status changed. Continue October chronologically before November onward; do not switch to implementation, tests, deployment, merge or PR #87 changes. GitHub Pages only; never Netlify.
+
+
+## October category cross-check — December 2, 2026
+
+Added `data/october-category-crosscheck.js` to supplement the October full-calendar evidence follow-up. It cross-checks Tanaka broadcasts, the October 9 Farewell to Man acquisition, weekday-derived job-shift candidate dates, three guide-listed ride dates and existing fusion forecast date reuse. The October 2 Tanaka item-label disagreement and October 30 single-source stock listing remain unresolved. Job and ride dates are candidates subject to weather, story, stat, job-acceptance and invitation conditions. No aggregate classification changed.
