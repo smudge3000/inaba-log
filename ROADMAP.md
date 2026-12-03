@@ -42,6 +42,16 @@ Additional date-level clarifications:
 
 No canonical data, formal classifications, aggregates, application code, UI, tests or save structures changed. November remains OPEN; December remains BLOCKED.
 
+## November 30-date reconciliation result — 2026-12-03
+
+The current English-source pass has now reviewed the existing day/night candidate entries and dated activity notes for all 30 November dates. The date-by-date table is in SOURCES.md. It preserves the Neoseeker PC/indexed candidate rosters as candidates, not guarantees; TenSquare3 as XBSX selected-route evidence; Zoel as Vita; and RPG Site/SteamSolo as platform-unspecified. There is no direct North American Switch capture.
+
+Key results: Nov1 classroom answer is Geometric shapes; Nov1 boxed-lunch wording differences describe the same simultaneous method; Q54's earliest listed date is Nov1 subject to Okina access and separate acceptance/progress; Q55 remains Q42 vs Q47; Q56 favours Q2; Q57 favours Fire Signal but retains Assault Signal; Q58 favours Q33; Q30/Q35/Q36/Q43/Q52 have a conservative Nov16 last-safe completion target; Nov27 Tanaka viewing is recorded only as one selected route with no itemized offer. The active English-source pass does not use the Japanese-guidebook-derived weather triplets or the Japanese calendar's Nov27 no-programme claim. See SOURCES.md for the full date table and per-category limitations.
+
+This completes the current source-reconciliation pass over the existing English evidence pool. It does **not** close November: explicit 390-row date/category classifications, central coverage reconciliation and the separate player-facing readiness gate are still pending. No canonical data or formal coverage was changed.
+
+**Latest automation:** Actions [#2118](https://github.com/smudge3000/p0gger0n1/actions/runs/47220051622) on exact head 44af3d89074f026a4d180e8a95ef73613f201702 failed **1,038/1,039**. The only failing assertion still expects README/ROADMAP to say November is unstarted. No test was rerun or repaired during research-only work. Carry the stale assertion into the later explicitly authorized implementation/verification phase.
+
 ## Protected phase boundary
 
 Research and documentation only. Do not modify application code, canonical gameplay data, formal coverage classifications, central coverage aggregates, UI, tests or save structures. Do not run smoke tests. Do not merge, deploy or alter unrelated pull requests. Keep November OPEN and December BLOCKED until the existing closure requirements are genuinely satisfied.
@@ -58,7 +68,7 @@ Research and documentation only. Do not modify application code, canonical gamep
 
 November 2011 remains OPEN; December remains BLOCKED. April/May remain skipped, and June–October remain protected as closed. Optional hangouts/outings remain metadata-only; preserve the seven-day future-detail boundary. PR #87 remains untouched.
 
-**Latest automation result:** current research-branch head `55db30113300d4994f02be8102b807c8ff415e9a` triggered Actions [#2114](https://github.com/smudge3000/p0gger0n1/actions/runs/47219541920), which failed **1,038/1,039** on the stale assertion `README and ROADMAP identify October as formally closed and November as next eligible but unstarted`. November is now active, so this is a documentation-expectation mismatch. Do not rerun or repair it during Phase 1. Carry the assertion correction into the later explicitly authorized implementation/verification phase.
+**Latest automation result:** exact head `44af3d89074f026a4d180e8a95ef73613f201702` triggered Actions [#2118](https://github.com/smudge3000/p0gger0n1/actions/runs/47220051622), which failed **1,038/1,039** on the stale assertion `README and ROADMAP identify October as formally closed and November as next eligible but unstarted`. November is now active. Do not rerun or repair it during Phase 1; carry the assertion correction into the later explicitly authorized implementation/verification phase.
 
 ## Current user-directed queue and publication boundary — 2026-12-03
 
