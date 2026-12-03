@@ -1222,3 +1222,15 @@ Added `data/october-shop-book-optional-metadata-followup.js`. Tanaka's five Octo
 ### October Social Link matrix and ordinary shops (Dec 3)
 
 Added `data/october-social-shop-matrix-followup.js`. The complete Golden calendar availability matrix is transcribed for Oct 1–31 with source markers retained verbatim and no empty-cell inference. The file distinguishes automatic Fool/Star rank-up route evidence from general availability, special invite points, phone states, ride markers, study markers and Junes markers. Fortune activation remains Oct 21 Vita first-day vs Oct 22 Golden-calendar unlock, with Courage Heroic and Knowledge Sage gates. The Oct 12/13 study date/roster conflict is preserved. Shop findings: Shiroku Store's listed consumable unlocks end Aug 13; no October unlock is listed. Daidara unlocks depend on selling required materials; Pub weapons depend on gems and the dishwasher job depends on evening availability. No date-stamped Daidara/Pub inventory snapshot found. No aggregate coverage change.
+
+
+## October follow-up — optional-event candidate index (Dec 2)
+
+- [x] Add a positive-only, metadata-only October evening optional-event candidate index from TenSquare3's per-Social-Link tables.
+- [x] Preserve sequence dependencies, relationship/rank conditions, mutually exclusive Strength and Sun routes, and invitation-state separation.
+- [ ] Complete the independent ordinary Social Link rank-up candidate audit for all October dates.
+- [ ] Cross-check every October candidate against the calendar's exact day/night slots and source-specific story/dungeon restrictions.
+- [ ] Finish all 13 October categories date by date before beginning November.
+- [ ] Keep November and December queued chronologically; do not mark them complete based on shared guide availability alone.
+
+No coverage classifications changed in this batch.
