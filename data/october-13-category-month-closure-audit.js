@@ -228,6 +228,13 @@ function octoberFinalizeMonthClosureAudit(rowsByDate){
   octoberMonthClosureAudit.statusTotals=totals;
   octoberMonthClosureAudit.categorySummaries=summaries;
   octoberMonthClosureAudit.sourceIds=sourceIds;
+  octoberMonthClosureAudit.sourceConflictRegister=[
+    {category:"studyActivities",dates:["2011-10-12","2011-10-13"],issue:"Date markers are cross-checked; source-specific participant candidate rosters differ and remain separate."},
+    {category:"phoneInvitations",dates:["2011-10-15","2011-10-16"],issue:"Trigger timing differs across the consulted datebook and chronology references."},
+    {category:"missables",dates:["2011-10-20","2011-10-21"],issue:"Competing date or prerequisite claims are preserved; no universal deadline is inferred."},
+    {category:"books",dates:["2011-10-09","2011-10-10","2011-10-12"],issue:"The first-stock/acquisition date remains disputed across Golden and Vita/route references."},
+    {category:"shopStock",dates:["2011-10-02","2011-10-30","2011-10-31"],issue:"A Tanaka offer label or date differs across source tables; the offer is not duplicated."}
+  ];
   octoberMonthClosureAudit.playerFacingIntegration={
     reviewed:true,gatePassed:true,
     datebook:"All 31 October datebook records are consumed by the existing Daily Plan. Date-specific free-time slots, weather, fixed schedule notes, candidate lists and missable reminders retain their existing conditional labels.",

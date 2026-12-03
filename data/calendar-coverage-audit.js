@@ -2120,8 +2120,9 @@ function applyOctoberMonthlyCoverageClassifications(){
       const current=baseline[date].find(x=>x.key===category);
       if(!current)continue;
       const manual=octoberClosureOverrides[category]?.[date];
-      if(category!=="classroomCooking"&&current.status!=="not_researched")continue;
-      if(category==="classroomCooking"&&!manual)continue;
+      const forceEvidence=["classroomCooking","books","phoneInvitations","missables","shopStock"].includes(category);
+      if(!forceEvidence&&current.status!=="not_researched")continue;
+      if(forceEvidence&&!manual)continue;
       const status=manual?.status||octoberClosureDefaultStatuses[category]||"indexed_unverified";
       octoberMonthlyCategoryEvidenceAudit[date][category]={
         status,
