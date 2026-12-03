@@ -380,3 +380,8 @@ A timestamped PS4 gameplay recording independently shows Yukiko's Hot Springs ou
 
 
 - **October Social Link matrix and ordinary-shop follow-up (Dec 3):** added `data/october-social-shop-matrix-followup.js`. It transcribes all 31 October rows from the Golden calendar's date-specific availability matrix, retaining literal Day/Night/Varies/Ride/Phone1/Phone2/Junes/Study/Special markers and their conditional footnotes. It separately records automatic rank-up evidence, Fortune's Oct 21 Vita first-day vs Oct 22 calendar unlock, Oct 2/16 special invite markers, Oct 23 phone/ride branches and Oct 12/13 study date/roster differences. Shiroku Store's last listed stock unlock is Aug 13, with no October unlock in the Vita inventory table; Daidara stock is material-sale-dependent and Pub trades are gem-dependent, so neither has a fixed October inventory calendar. October remains incomplete and no coverage totals changed.
+
+
+## October optional-event candidate research (Dec 2)
+
+A new research-only index, `data/october-optional-event-candidate-followup.js`, transcribes positive October evening-event candidates from TenSquare3's XBSX-labelled shared Golden reference. It preserves per-link sequence requirements, Strength/Sun route alternatives, and rank/relationship conditions. It does not contain hangout narrative or dialogue. This is not an exhaustive roster or direct Switch observation; ordinary rank-up schedules, calendar availability, invitation stages and save-state conditions remain separate. October is still incomplete, and the coverage ledger is unchanged.
