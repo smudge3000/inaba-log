@@ -78,7 +78,7 @@ const april2011CategoryAudit={
     missables:{
       reviewedDates:aprilAuditDates,
       positiveDates:["2011-04-17","2011-04-25","2011-04-29"],
-      finding:"April 17's Yasogami High Jersey is identified as a story-event acquisition, not a discretionary shop purchase; preserve the source-specific handoff/location wording. April 25 White Miso is available only before Yukiko is rescued; Ginger Pork preparation is conditional on rescuing Yukiko by April 24; April 29 remains the final rescue deadline. These are distinct item acquisition, conditional window and deadline states.",
+      finding:"April 17 item-level acquisition includes the Yasogami High Jersey, Teddie's 3 Revival Beads / 5 Peach Seeds / 5 Soul Drops, and Yosuke's ¥5,000 cash reward. The Jersey is a story-event clothing acquisition, not a discretionary shop purchase; preserve the source-specific handoff/location wording and retain at least one Peach Seed for its later quest. April 25 White Miso is available only before Yukiko is rescued; Ginger Pork preparation is conditional on rescuing Yukiko by April 24; April 29 remains the final rescue deadline. These are distinct item, cash reward, conditional window and deadline states.",
       status:"item_identity_and_conditional_windows_reconciled_source_scope_preserved"
     },
     classroomCooking:{
