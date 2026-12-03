@@ -26,6 +26,7 @@ const octoberTanakaDateConflictFollowup = {
     {
       date:"2011-10-31",
       sources:[
+        {name:"Megami Tensei Wiki — Tanaka table",url:"https://www.megatenwiki.com/wiki/Tanaka%27s_Amazing_Commodities",claim:"The current Golden Tanaka table lists both matching bundles on October 31.",platform:"Persona 4 Golden reference; direct page indexed"},
         {name:"Game8 — Tanaka Amazing Commodities item list",url:"https://game8.jp/p4/787642",claim:"Lists both matching bundles as starting October 31; its mechanics section says the program is available Sundays, which makes this Monday holiday date noteworthy.",platform:"Japanese Golden guide"},
         {name:"Game8 — October schedule",url:"https://game8.jp/p4/784988",claim:"Lists Tanaka TV Shopping on October 31, the compensatory holiday.",platform:"Japanese Golden guide"},
         {name:"AppMedia — October schedule",url:"https://appmedia.jp/p4g/76402300",claim:"Search-indexed October 31 entry lists the matching Tanaka bundles.",platform:"Japanese Golden guide; direct page retrieval unavailable"},
@@ -35,7 +36,7 @@ const octoberTanakaDateConflictFollowup = {
     }
   ],
   reconciliation:{
-    conclusion:"Do not retain the earlier claim that October 30 is single-source. October 30 is listed by TenSquare3 and other indexed reference tables; October 31 is independently listed by Game8 and AppMedia. The two dates may reflect differing date conventions or source transcription, but the reviewed sources do not explain the discrepancy.",
+    conclusion:"Do not retain the earlier claim that October 30 is single-source. October 30 is listed by TenSquare3 and an indexed Fandom table; October 31 is listed by the current Megami Tensei Wiki Golden table, Game8 and AppMedia. The two dates may reflect differing date conventions or source transcription, but the reviewed sources do not explain the discrepancy.",
     recommendation:"Preserve October 30 and October 31 as competing broadcast/offer dates. Do not duplicate the two bundles as separate broadcasts, and do not select one date as settled for Switch.",
     existingRecords:"Supersedes only the prior 'Oct 30 single-source' confidence note in data/october-category-crosscheck.js and data/october-shop-book-optional-metadata-followup.js. It does not alter the item pair or coverage ledger."
   }
