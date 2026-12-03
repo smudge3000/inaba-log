@@ -4,6 +4,14 @@ Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebas
 
 ## Authoritative current checkpoint - v0.8.24 live; July 2011 closure complete on research branch (2026-12-03)
 
+## Permanent player-facing walkthrough quality requirement — 2026-12-03
+
+The project now has a second quality gate: **Player-Facing Walkthrough Completeness**. See [PLAYER_FACING_WALKTHROUGH_STANDARD.md](PLAYER_FACING_WALKTHROUGH_STANDARD.md). Research closure asks whether the date/category evidence has been reviewed; walkthrough readiness asks whether the player can actually use the information. These are not interchangeable.
+
+June onward must support exact story responses and best answers where sourced, Social Link rank answers, Marie poem/mini-event triggers, complete quest lifecycles, evidence-backed Persona/skill preparation, daily logistics, and a priority-ordered daily view. The UI should surface critical missables/deadlines first, then exact answers/actions, preparation, best use of time, useful extras and expandable reference detail.
+
+June/July remain closed. Perform a retrospective readiness audit without reopening their research closure or changing their aggregates. Apply the standard fully during August and all future month research. Data readiness comes before UI polish: identify ready, buried, partial and missing information before deciding what is only a UI task.
+
 ## New full-game research direction (2026-12-02)
 
 The full-game research scope is established and the 306-date × 13-category denominator remains 3,978 cells. Current status totals are **1,400 not researched, 435 indexed/unverified, 1,520 verified no-entry, 197 conditional, 70 conflicts, 12 save-dependent and 344 source-cross-checked**. The early 546-cell block remains 462 / 8 / 41 / 6 / 4 / 0 / 25; the preserved May 23–November 30 subset is now **938 / 389 / 803 / 110 / 63 / 9 / 184** after July closure row-level changes; all 936 late cells remain classified. The remaining research includes the 70-date walkthrough reconciliation, source conflicts and cross-domain completeness. Thirty-four selected-route comparisons remain explicitly partial, with 16 targeted Adachi checks kept separate. Research comes before broad integration. Keep save state separate, preserve the seven-day spoiler boundary, and do not merge or deploy without explicit authorization. See [FULL_GAME_RESEARCH_DATABASE.md](FULL_GAME_RESEARCH_DATABASE.md) and [REPOSITORY_COVERAGE_AUDIT.md](REPOSITORY_COVERAGE_AUDIT.md) for the current baseline and remaining gaps.

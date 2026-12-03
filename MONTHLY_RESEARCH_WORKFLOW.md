@@ -2,6 +2,20 @@
 
 **Authority:** This document governs future month-by-month calendar research and supersedes older handoff instructions that imply reopening April/May or advancing after partial category passes.
 
+## Permanent player-facing walkthrough quality gate — adopted 2026-12-03
+
+The [Player-Facing Walkthrough Completeness Standard](PLAYER_FACING_WALKTHROUGH_STANDARD.md) applies to June 2011 onward and supplements, rather than replaces, the 13-category research closure gate.
+
+A month can be research-closed while still needing better player-facing coverage or presentation. For each month, distinguish:
+- research/data readiness (are the facts, answers, prerequisites, locations, steps, rewards and evidence actually recorded?);
+- presentation readiness (does the UI surface important information at the right time and priority?).
+
+The daily view should prioritize critical missables/deadlines, exact answers and actions, preparation, best use of time, useful extras, then expandable reference detail. Required domains include story dialogue answers, Social Link rank answers, Marie poem/mini-event triggers, full quest lifecycle, evidence-backed Persona/skill recommendations and practical daily logistics.
+
+**Closed-month rule:** June and July remain closed for their original research audits. Conduct a retrospective walkthrough-readiness audit without reopening their month closure records or changing central coverage aggregates. Identify ready, buried, partial and missing information. Any factual correction must be a separate, narrowly scoped, evidence-backed follow-up; do not silently rewrite closure status.
+
+**Future-month rule:** August and every later monthly research batch must satisfy both the existing evidence-based closure gate and a player-facing readiness review. Research gaps must be recorded as gaps, not papered over with UI changes. Preserve the seven-day spoiler boundary and metadata-only optional hangout policy.
+
 ## User's current playthrough boundary
 
 - **April 2011 and May 2011 are strictly deferred.** The user has completed gameplay for both months and does not want research time spent on them right now.

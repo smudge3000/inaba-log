@@ -2,6 +2,10 @@
 
 Inaba Log is an unofficial fan-made Persona 4 Golden companion. Data entries are factual game mechanics, short answer labels, and independently summarized activity descriptions; no guide prose or artwork is imported. External sites may reveal future story events.
 
+## How sources support the player-facing walkthrough standard
+
+Sources must support the actual player action being presented, not merely a date association. For dialogue, retain prompt wording, answer wording and point/effect basis; for quests, distinguish unlock, acceptance, item acquisition, hand-in and reward; for Marie poems/mini-events, verify the trigger rather than copying a calendar date; for Persona recommendations, cite the relevant encounter mechanics and acquisition/fusion feasibility. Keep source platform and confidence visible. The walkthrough quality standard is documented in [PLAYER_FACING_WALKTHROUGH_STANDARD.md](PLAYER_FACING_WALKTHROUGH_STANDARD.md); it does not change the evidence classifications or source provenance rules below.
+
 ## Full-game calendar date-universe research — 2026-12-02
 
 The canonical research-only definition is `data/calendar-date-universe.js`. The calendar-label envelope is April 11, 2011 through March 20, 2012 inclusive (345 labels). This is not equivalent to 345 independent free-time days: story transitions and automatic time jumps can bypass dates, and daily slots vary by story progress, dungeon clear state, route and other prerequisites.

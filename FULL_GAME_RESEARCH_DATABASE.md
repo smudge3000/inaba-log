@@ -8,6 +8,16 @@
 
 **Current reconciled baseline (2026-12-03):** 306 dates × 13 categories = **3,978 cells**. Status totals (not researched / indexed-unverified / verified no-entry / conditional / source conflict / save-dependent / source-cross-checked): **1,400 / 435 / 1,520 / 197 / 70 / 12 / 344**. The 42-date early block (546 cells) is **462 / 8 / 41 / 6 / 4 / 0 / 25**; the preserved 192-date May 23–November 30 block (2,496 cells) is **938 / 389 / 803 / 110 / 63 / 9 / 184**; the 72-date late block (936 cells) remains **0 / 38 / 676 / 81 / 3 / 3 / 135**. Earlier aggregate snapshots retained below are historical and superseded by this full-application reconciliation.
 
+## Player-facing walkthrough completeness — permanent requirement (2026-12-03)
+
+The research foundation must ultimately power a useful daily walkthrough, not just a date/category evidence matrix. The separate [Player-Facing Walkthrough Completeness Standard](PLAYER_FACING_WALKTHROUGH_STANDARD.md) governs this quality layer for June 2011 onward.
+
+Required information includes exact story prompts/responses and optimal answers where supported; comprehensive Social Link rank-answer coverage; Marie poem and mini-event triggers; full quest unlock, prerequisite, NPC/location, item-acquisition, step, hand-in, reward and deadline lifecycle; evidence-backed Persona/skill preparation for mandatory encounters; and practical daily activities, stock, prices, locations, weather and time-slot conditions.
+
+Do not infer that the data is complete because the calendar is populated. First audit canonical owners and classify information as ready, present-but-buried, partial or missing. Only then determine whether the remaining work is research/data or UI presentation. The UI should prioritize critical missables/deadlines, exact answers/actions, preparation, best use of today's time, useful extras and expandable reference details.
+
+June and July monthly research closures remain final; perform a separate retrospective readiness audit without reopening their closure gates or changing their aggregate classifications. August and subsequent months must meet both the existing research closure gate and this player-facing readiness review. Preserve the seven-day spoiler boundary and metadata-only optional hangout policy.
+
 ## April 11–30 reconciliation checkpoint — 2026-12-02
 
 April's 260-cell first-pass category review remains open. The current follow-up:

@@ -1,5 +1,16 @@
 # CURRENT CONTINUATION CHECKPOINT — 2026-12-03
 
+## Permanent walkthrough usefulness requirement — 2026-12-03
+
+- Read and follow [PLAYER_FACING_WALKTHROUGH_STANDARD.md](PLAYER_FACING_WALKTHROUGH_STANDARD.md) for all work affecting June 2011 onward.
+- Do not treat a populated calendar or a passed 13-category month audit as proof that the player-facing walkthrough is complete.
+- Audit the underlying records before assuming the next task is UI-only. Distinguish **ready**, **present but buried**, **partial**, **missing**, and evidence-backed **not applicable/source-scoped no-entry**.
+- Required useful detail includes story dialogue choices/best answers, Social Link rank answers, Marie poem and mini-event triggers, quest activation-to-reward lifecycle and item acquisition steps, evidence-backed Persona/skill preparation, and actionable daily activities/logistics.
+- UI priority: critical missables/deadlines → exact answers and actions → preparation → best use of today's time → useful extras → expandable reference.
+- June and July are closed for research. Their retrospective walkthrough-readiness audit is read-only; do not reopen their monthly category audits or change closure records/aggregates just to improve presentation. Record any concrete factual defect separately and seek a targeted, evidence-backed follow-up.
+- August and every later month must satisfy both monthly research closure and player-facing walkthrough readiness. Preserve the seven-day spoiler boundary and metadata-only optional hangouts.
+- Keep research and UI implementation separate in commits/notes where practical. Do not assume player inventory, roster, route or completion state.
+
 - Active research branch: `research/full-game-database-foundation`. Fetch the actual latest branch head and latest GitHub Actions run before writing; the pre-closure parent checkpoint was `c5ae79a44dc0c463f794ea2f6b3c3494fa675ff1`.
 - July 2011 monthly closure is complete: 31 dates × 13 categories = 403 cells; zero applicable `not_researched` cells. Canonical record: `data/july-13-category-month-closure-audit.js`.
 - July status totals: 0 not researched, 35 indexed/unverified, 235 verified no-entry, 18 source conflicts, 69 source-cross-checked, 45 conditional and 1 save-dependent.

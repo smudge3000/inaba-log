@@ -5,6 +5,14 @@
 **Audited commit at start:** `c5ae79a44dc0c463f794ea2f6b3c3494fa675ff1`  
 **Purpose:** Establish the existing repository's factual-data inventory, canonical ownership, application consumers, measurable coverage and remaining research gaps before expanding the database.
 
+## Separate player-facing walkthrough readiness layer — adopted 2026-12-03
+
+This coverage audit measures research evidence, not how useful the current UI is to a player. A closed month can still have partial or buried walkthrough information. The new [Player-Facing Walkthrough Completeness Standard](PLAYER_FACING_WALKTHROUGH_STANDARD.md) is a separate audit layer and must not be folded into the 3,978-cell evidence denominator.
+
+For June onward, inspect the existing canonical data and UI consumers and classify important walkthrough information as ready, present-but-buried, partial, missing or evidence-backed not-applicable/source-scoped no-entry. Required domains include story dialogue answers, Social Link rank answers, Marie poems/mini-events, complete quest lifecycle, evidence-backed Persona/skill preparation, and practical daily logistics. Report gaps honestly; do not interpret missing UI as missing research or vice versa.
+
+June/July receive a retrospective readiness assessment only; their monthly closure records and central aggregate classifications remain unchanged. August onward must include this second readiness gate. Data readiness precedes UI prioritization and implementation.
+
 ## 1. Audit method and limits
 
 This audit inspected the 14 data modules loaded by `index.html`, all four `app/` modules, the main and lightweight HTML entry points, the smoke-test file, the smoke workflow, and the seven governing research/handoff documents. It then retrieved the recursive Git tree for the audited commit and verified the complete tracked-file inventory.
