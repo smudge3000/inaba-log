@@ -408,3 +408,28 @@ Do not treat these status totals as a percentage-complete claim. Indexed, condit
 Added research-only `data/early-calendar-evening-hangouts.js`. The first positive-candidate extraction covers 18 unique early-calendar dates across eight character/route records: Yosuke, Yukiko, Chie, Daisuke/Football, Kou/Basketball, Ai, Ayane/Music and Yumi/Drama. Sequence-B previous-event requirements and the documented Kou rank / Yumi relationship gates are retained. Every row remains an indexed, conditional candidate and explicitly non-exhaustive.
 
 This is not yet a full early-calendar hangout audit: no-entry dates have not been verified, and the extraction does not alter the 3,978-cell aggregate or replace the existing August–November per-link dataset. The new file is research-only and is not loaded by the app. Add regression checks for the new data's shape, route conditions and provenance; the full smoke suite should run on the research branch after the test update.
+
+
+## Reconciled category status after late-hangout index — 2026-12-02
+
+The full smoke harness reports the same 306-date / 3,978-cell aggregate after the late-game candidate index: **1,417 not researched / 435 indexed-unverified / 1,504 verified no-entry / 166 conditional / 100 source conflict / 12 save-dependent / 344 source-cross-checked**. The new candidate index does not alter the matrix because it is not a date-complete availability audit.
+
+Current full-grid category counts (status order: not researched / indexed-unverified / verified no-entry / conditional / source conflict / save-dependent / source-cross-checked):
+
+| Category | 306-date status counts |
+|---|---|
+| Walkthrough references | 51 / 164 / 0 / 0 / 3 / 0 / 88 |
+| Evening hangouts | 42 / 100 / 103 / 18 / 20 / 0 / 23 |
+| Phone invitations | 148 / 10 / 136 / 3 / 9 / 0 / 0 |
+| Day Off Invites | 155 / 7 / 139 / 3 / 1 / 1 / 0 |
+| Invitation triggers | 147 / 12 / 130 / 6 / 10 / 1 / 0 |
+| Other optional outings | 111 / 54 / 101 / 33 / 5 / 1 / 1 |
+| Study activities | 0 / 0 / 278 / 19 / 2 / 0 / 7 |
+| Classroom/cooking | 95 / 27 / 119 / 3 / 0 / 0 / 62 |
+| Books | 152 / 12 / 133 / 4 / 0 / 1 / 4 |
+| Fusion forecasts | 46 / 1 / 124 / 0 / 5 / 0 / 130 |
+| Missables | 149 / 10 / 118 / 19 / 3 / 6 / 1 |
+| Shop stock | 159 / 24 / 89 / 15 / 4 / 0 / 15 |
+| Job shifts | 162 / 14 / 34 / 43 / 38 / 2 / 13 |
+
+The old shorthand “70-date walkthrough backlog” is not a complete measure of the current category. The recalculated 306-date grid contains 51 not-researched, 164 indexed/unverified and 3 conflict walkthrough rows; 88 are source-cross-checked. Keep the 34 partial date comparisons and 16 targeted Adachi checks as separate evidence sets. Neither partial set promotes an entire date's candidate roster to complete verification. The smoke suite also continues to enforce 75 unique Aug–Nov per-link hangout candidate dates and 46 source-scoped no-entry dates within that 122-date period.
