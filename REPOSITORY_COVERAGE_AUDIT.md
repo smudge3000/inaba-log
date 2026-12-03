@@ -433,3 +433,10 @@ Current full-grid category counts (status order: not researched / indexed-unveri
 | Job shifts | 162 / 14 / 34 / 43 / 38 / 2 / 13 |
 
 The old shorthand “70-date walkthrough backlog” is not a complete measure of the current category. The recalculated 306-date grid contains 51 not-researched, 164 indexed/unverified and 3 conflict walkthrough rows; 88 are source-cross-checked. Keep the 34 partial date comparisons and 16 targeted Adachi checks as separate evidence sets. Neither partial set promotes an entire date's candidate roster to complete verification. The smoke suite also continues to enforce 75 unique Aug–Nov per-link hangout candidate dates and 46 source-scoped no-entry dates within that 122-date period.
+
+
+## Same-guide optional activity cross-check — 2026-12-03
+
+Added `data/social-activities-breakdown-audit.js` as a separate evidence index. Eight April/May hangout date/character pairs overlap the early per-link Optional Events index: April 24 Chie, April 25 Daisuke, May 4 Chie, May 23 Daisuke, May 25 Chie, May 27 Ayane, May 29 Yukiko and May 31 Ai. The corroboration is between two sections of the same TenSquare3 guide and must not be described as independent-source verification or a complete availability roster.
+
+Four late optional-outing candidates are newly indexed from the same consolidated list: Yukiko bike rides on January 14 and 21, Naoto movie outing on January 30 (`Obatar`), and Rise bike ride on January 31. Invitation triggers and acceptance are not separately specified. The entries remain `indexed_unverified`, and no 3,978-cell statuses were changed.
