@@ -127,7 +127,7 @@ const octoberMonthClosureAudit = {
         {date:"2011-10-09",bundles:["Nice Shoes + Wasabi Jelly","Huge Fish + Dry Ice"],prices:["¥28,800","¥19,800"]},
         {date:"2011-10-16",bundles:["Red Battlesuit + Diet Food","Physical Mirror + Magic Mirror"],prices:["¥29,800","¥19,800"]},
         {date:"2011-10-23",bundles:["Pure Assassin + Diet Food","Chest Key + Prize Sticker"],prices:["¥29,800","¥6,800"]},
-        {dates:["2011-10-30","2011-10-31"],bundles:["Ryugu Stone + Diet Food","Bead Melon + Scapegoat Eggplant"],prices:["¥14,000","¥9,800"],conflict:"TenSquare3 and indexed Tanaka tables list Oct 30; Game8 and AppMedia list Oct 31. One pair only; do not duplicate the bundle."}
+        {dates:["2011-10-30","2011-10-31"],bundles:["Ryugu Stone + Diet Food","Bead Melon + Scapegoat Eggplant"],prices:["¥14,000","¥9,800"],conflict:"TenSquare3 and an indexed Fandom table list Oct 30; the current Megami Tensei Wiki Golden table, Game8 and AppMedia list Oct 31. One pair only; do not duplicate the bundle."}
       ],
       disposition:"Shiroku Store's listed consumable unlock schedule has no new October unlock after its Aug 13 additions. Daidara stock depends on materials sold; Shiroku Pub equipment depends on gems/trades. No daily item-level October inventory is inferred from generic catalogues."
     },
