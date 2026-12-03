@@ -628,7 +628,7 @@ const quests=[
    "Okina"
   ],
   "",
-  ""
+  "After accepting, sell 8 Power Rocks to Daidara to unlock and buy Invincible Mini, then show it to the housewife in Okina. RPG Site places Power Castle drops on Secret Laboratory floors 4–7; SteamSolo lists B3–7. Quest 51 needs Fine Coal from the same enemy, and RPG Site warns that accepting Quest 51 blocks Quest 47 Power Rock drops. Complete and hand in Quest 47 before accepting Quest 51. Reward-name conflict: RPG Site says Disco Fan; SteamSolo says Juli Fan. Keep the canonical reward label provisional."
  ],
  [
   48,
@@ -640,7 +640,7 @@ const quests=[
   [],
   [],
   "",
-  ""
+  "After accepting, obtain a Crystal Ball from Constancy Relic in Secret Laboratory 1–2F and return it to Ms. Nakayama in Classroom Building 3F for ¥35,000. No prerequisite or deadline is stated in the consulted quest guide."
  ],
  [
   49,
@@ -652,7 +652,7 @@ const quests=[
   [],
   [],
   "",
-  ""
+  "After accepting, obtain a Training Shell from Wicked Turret in Secret Laboratory 7–8F and return it to the principal in Classroom Building 3F. Reward raises Diligence and Understanding. No prerequisite or deadline is stated in the consulted quest guide."
  ],
  [
   50,
@@ -664,7 +664,7 @@ const quests=[
   [],
   [],
   "",
-  ""
+  "After accepting, obtain a High-Speed Gear from Mach Wheel in Secret Laboratory 5–6F and return it to the female student in Classroom Building 1F for 3 Physical Mirrors. No prerequisite or deadline is stated in the consulted quest guide."
  ],
  [
   51,
@@ -678,7 +678,7 @@ const quests=[
   ],
   [],
   "",
-  ""
+  "Requires Quest 24. Obtain Fine Coal from Power Castle in Secret Laboratory; RPG Site lists floors 4–8 while other quest references list 3–7. Return it to the old man in North Shopping District for ¥40,000. Quest 47 also needs a drop from Power Castle; RPG Site says the two requested drops cannot be farmed while Quest 51 is accepted. Finish Quest 47's Power Rocks collection and hand-in before accepting Quest 51."
  ],
  [
   52,
@@ -692,7 +692,7 @@ const quests=[
   ],
   [],
   "2011-11-16",
-  "Date/prerequisite disagreement: RPG Site lists October 9 and Quest 28; Zoel lists October 12; the Golden quest page lists October 13 and Carbon Copy Part 2 (Quest 36) as its previous quest. The tracker keeps October 9 / Quest 36 as the current candidate, but verify the in-game request. RPG Site lists a November 17 cutoff; November 16 is the conservative target."
+  "After accepting, obtain a Branch Headband from Elegant Mother in Secret Laboratory B8 and return it to the younger twin at Samegawa Riverbank. Date/prerequisite conflict: RPG Site lists October 9 and Quest 28; Zoel lists October 12; the Golden quest page lists October 13 and Quest 36. RPG Site calls the reward Chain Bead; other records use Bead Chain. RPG Site lists a cutoff before November 17, so November 16 is the conservative last-safe target, not a universal Switch-confirmed expiry."
  ],
  [
   53,
@@ -706,7 +706,7 @@ const quests=[
   ],
   [],
   "",
-  "Prerequisite disagreement: the Golden quest page lists both Quest 43 and Quest 52 as previous quests; RPG Site lists Quest 52 only. The tracker keeps Quest 52 as its hard prerequisite to avoid hiding a potentially available request, but complete both branches before attempting Quest 53. The Golden page lists availability through November 23; RPG Site gives no separate cutoff. November 16 remains the conservative chain target."
+  "After accepting, relay the message between the older twin in Shopping District South and the younger twin at Samegawa Riverbank, following the source-listed return sequence, then report back for 3 Super Sonic. RPG Site lists Quest 52 as the prerequisite; the Golden quest page adds Quest 43. Keep Quest 52 as the tracker prerequisite but check the in-game request board if unavailable. RPG Site gives no separate cutoff; the Golden page lists availability through November 23. The November 16 target belongs to Quest 52's conservative cutoff, not a confirmed Quest 53 deadline."
  ],
  [
   54,

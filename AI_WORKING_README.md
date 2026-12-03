@@ -2502,3 +2502,19 @@ If anything remains incomplete, keep November blocked.
 ## 6. Final response
 
 Start with a plain-English TL;DR. Report category totals, important dates/deadlines, answers, quest lifecycle integration, Daily Plan presentation, files changed, regression and exact-head Actions results, final commit, protected boundaries and next-month eligibility. If work remains, provide a fresh copy-ready continuation prompt.
+
+
+## Current handoff — October 2011 research in progress (2026-12-03)
+
+The active branch remains `research/full-game-database-foundation`, exact checkpoint before this targeted update: `363a19304b10f75bbba33ebe521ad0f139d9bff2`; Actions #2028 passed 1,020/1,020 on that exact head. October is the only active month. The existing October 403-cell audit is an initial date-by-date review, **not** a passed monthly closure: its cells are not yet fully classified and reconciled to the canonical coverage grid. November remains blocked.
+
+This update expands the actionable Quest 47–53 lifecycle records and adds regression checks for:
+- Quest 47's 8 Power Rocks → Daidara Invincible Mini unlock/purchase → Okina hand-in; preserve Disco Fan/Juli Fan reward-name conflict and Power Castle floor-band differences.
+- Quest 48 Crystal Ball / Constancy Relic / Ms. Nakayama / ¥35,000.
+- Quest 49 Training Shell / Wicked Turret / Principal / Diligence + Understanding.
+- Quest 50 High-Speed Gear / Mach Wheel / School 1F student / 3 Physical Mirrors.
+- Quest 51 Quest 24 prerequisite, Fine Coal / Power Castle / ¥40,000, and its shared-drop lock with Quest 47.
+- Quest 52 Branch Headband / Elegant Mother / younger twin / before-November-17 conservative cutoff; preserve Quest 28 versus Quest 36 prerequisite and Chain Bead/Bead Chain label conflicts.
+- Quest 53 twin relay, 3 Super Sonic, Quest 52 versus Quest 43+52 prerequisite, and no false November 16 Quest 53 cutoff.
+
+Next: finish the explicit 31 × 13 status matrix and canonical coverage-grid integration; close all date-level source gaps as far as available evidence allows; audit Daily Plan visibility for answers, missables, books, stock, forecasts, jobs, weather and accepted quest steps; add regressions for the 7-day spoiler boundary; then run exact-head Actions. Do not advance to November unless every October gate passes. Protected boundaries remain unchanged: April/May skipped; June/July/August/September closed; PR #87 untouched; no merge/deploy; no localStorage/save-schema/personal-progress-default changes; no repeated v0.8.25 UI work; hangouts/outings metadata-only.

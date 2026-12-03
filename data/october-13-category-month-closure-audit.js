@@ -15,7 +15,7 @@ const octoberMonthClosureAudit = {
     reviewedDates:octoberDates,
     reviewedCategoryKeys:octoberCategoryKeys,
     reviewedDateCategoryCells:403,
-    status:"date_by_date_13_category_reconciliation_pass_complete_with_explicit_residual_evidence_gaps",
+    status:"research_in_progress_403_cells_reviewed_but_monthly_closure_gate_not_passed",
     definition:"All 31 October dates were checked against the 13 established calendar-coverage categories and existing source records. This closes the month-level review pass, not every source disagreement, save-dependent state, or direct-Switch observation.",
     changesCoverageLedger:false,
     aggregateChangeAuthorized:false,
@@ -184,11 +184,12 @@ const octoberMonthClosureAudit = {
     "Quest and costume date/prerequisite disagreements remain preserved, not adjudicated beyond source support."
   ],
   closureDecision:{
-    octoberDateReview:"closed_for_this_reconciliation_pass",
-    thirteenCategoryCoverageReview:"all_31_dates_reviewed_in_all_13_categories",
-    evidenceResolution:"unresolved source conflicts and save-dependent evidence remain explicitly open",
-    aggregateCoverage:"unchanged; no calendar-coverage-audit.js classifications or totals modified",
-    novemberGate:"October month-level review is closed; subsequent work may proceed to November without treating unresolved October claims as settled."
+    octoberDateReview:"initial_403_cell_review_recorded; formal_closure_gate_not_passed",
+    thirteenCategoryCoverageReview:"403 date/category cells have review notes, but explicit row-level classifications and canonical coverage-grid reconciliation are not yet complete",
+    evidenceResolution:"source conflicts and save-dependent states are recorded; several candidate/negative-coverage and player-facing evidence gaps remain open",
+    aggregateCoverage:"unchanged; the initial review did not alter calendar-coverage-audit.js classifications or totals",
+    novemberGate:"BLOCKED. Do not begin November until every October date/category cell has an explicit defensible status, the canonical grid agrees, Daily Plan readiness passes, regression tests pass, and exact-head smoke succeeds.",
+    openWork:["explicitly classify all 403 date/category cells and reconcile the canonical coverage grid","finish date-specific Social Link candidate and route comparisons without treating matrix omissions as absence","complete source-scoped negative findings for invitations, hangouts, outings, books, shops and jobs where possible","resolve or retain source conflicts with competing claims and platform labels","complete actionable quest lifecycle and shared-item sequencing for Quests 47–53","audit actual Daily Plan surfacing for answers, books, shops, forecasts, job candidates, weather, deadlines and accepted quest steps","add October-specific regression coverage and verify exact-head Actions"]
   }
 };
 if(typeof module!=="undefined") module.exports={octoberMonthClosureAudit};

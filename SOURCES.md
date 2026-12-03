@@ -2557,3 +2557,15 @@ Key additions/reconciliations:
 ### September closure gate status — 2026-12-03
 
 The September research matrix is complete (390/390; zero not-researched). The Daily Plan readiness gate is PASS, and the central coverage grid reflects the monthly classifications. The exact-head 1,020-check smoke suite passed on the closure commit; October 2011 is next eligible and remains unstarted. The source conflicts and platform limitations listed above remain open as documented evidence differences, not unresolved research cells.
+
+
+## October 2011 quest lifecycle follow-up — 2026-12-03
+
+Quest 47–53 lifecycle notes in `data/daily-life.js` now distinguish request availability, prerequisite, enemy/item acquisition, material-sale unlock, giver/hand-in and reward. This is a targeted quest-data update, not October month closure.
+
+- [RPG Site — Persona 4 Golden Quest Guide](https://www.rpgsite.net/feature/9890-persona-4-golden-quests-guide-complete-quest-walkthroughs-and-rewards): Quest 47 requires 8 Power Rocks sold to Daidara to unlock Invincible Mini; Quest 48–50 item drops and locations; Quest 51 requires Quest 24 and Fine Coal; Quest 52 lists Quest 28 and a before-November-17 cutoff; Quest 53 lists Quest 52 and 3 Super Sonic.
+- [SteamSolo — Complete Quest Guide](https://steamsolo.com/guide/complete-quest-guide-persona-4-golden/): supplementary quest table agrees on Quest 47–53 dates and most item/reward details but calls Quest 47's reward Juli Fan rather than RPG Site's Disco Fan. Preserve the label conflict.
+- RPG Site states Quest 47's Power Rocks and Quest 51's Fine Coal are mutually exclusive drops from Power Castle while Quest 51 is accepted. Finish the Quest 47 collection and hand-in before accepting Quest 51. Floor bands also differ across guides; retain source-specific ranges.
+- Quest 52's date and prerequisite differ across RPG Site, Zoel and the Golden calendar/Quest page. November 16 remains a conservative target for its before-November-17 cutoff. Quest 53's Quest 43 prerequisite and November 23 availability come from the Golden quest page; do not transfer Quest 52's November 16 cutoff to Quest 53.
+
+**Closure remains blocked:** the existing October audit's 403 cells are review notes, not yet a complete explicit row-level classification reconciled to the canonical 3,978-cell coverage grid. Daily Plan readiness and exact-head verification also remain open. Do not begin November.

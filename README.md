@@ -14,7 +14,7 @@ April and May remain strictly skipped unless the user explicitly reauthorizes th
 
 ## Current user-directed research queue and publication boundary — 2026-12-03
 
-The active queue is April and May **strictly skipped**, June and July **closed**, and August 2011's 13-category research closure **complete**. The separate player-facing readiness gate remains open; September is blocked. The current task is an August readiness-only follow-up, not another monthly audit. Do not follow older historical handoff text below that names April, May or July as the next batch. Existing early-month records are preserved as repository history/reference only; do not extend or reopen them. UI-only v0.8.25 remains published and must not be repeated.
+The active queue is April and May **strictly skipped**, June and July **closed**, August 2011's 13-category research closure and separate readiness gate **complete**, and September 2011 **closed at 390/390 with player-facing readiness PASS**. October 2011 is the current research month; its initial 403-cell review exists, but explicit per-cell classifications, canonical coverage-grid reconciliation and player-facing readiness are still in progress. November is blocked until October passes both gates. Do not follow older historical handoff text below that names April, May or July as the next batch. Existing early-month records are preserved as repository history/reference only; do not extend or reopen them. UI-only v0.8.25 remains published and must not be repeated.
 
 ## Full-game research scope (2026-12-03)
 
