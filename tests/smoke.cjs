@@ -477,7 +477,7 @@ check('Daily Plan distinguishes source-scoped no-forecast dates from missing for
 b.setDate('2011-08-04');const aug4Plan=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-08-04'));
 check('August bookstore and shop opportunities are visible in Daily Plan without implying purchase',aug4Plan.includes('Changing Careers')&&aug4Plan.includes('Hyperspeed Reading')&&aug4Plan.includes('Shop stock, TV Shopping and exchanges'));
 b.setDate('2011-08-07');const aug7Plan=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-08-07'));
-check('August Tanaka offer is surfaced with one-set choice and continuation window',aug7Plan.includes('Paladin Armor Set')&&aug7Plan.includes('Kitchen Knife Set')&&aug7Plan.includes('only one set'));
+check('August Tanaka offer is surfaced with one-set choice and continuation window',aug7Plan.includes('Paladin Armor Set')&&aug7Plan.includes('Kitchen Knife Set')&&/only one set/i.test(aug7Plan)&&aug7Plan.includes('through August 9'));
 b.setDate('2011-08-01');const aug1Plan=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-08-01'));
 check('August 1 Daily Plan surfaces Marie first-entry poem and Void Quest preparation',aug1Plan.includes('first monthly entry')&&aug1Plan.includes('Void Quest preparation')&&aug1Plan.includes('Shadow Mitsuo'));
 check('August 1 Daily Plan shows conditional job-shift opportunities',aug1Plan.includes('Potential part-time job shifts')&&aug1Plan.includes('not confirmation that a job was accepted'));
