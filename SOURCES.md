@@ -2114,3 +2114,19 @@ Added `data/october-tanaka-date-conflict-followup.js`.
 - TenSquare3, Loot/Materials: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/loot-materials — independently lists Ryugu Stone with the Oct 31 price/date inside the same guide; not independent from TenSquare3's Tanaka table.
 
 The two bundles and prices agree; the broadcast/offer date does not. Preserve Oct 30 and Oct 31 as competing claims. This supersedes the prior statement that Oct 30 was single-source. Do not duplicate the bundle pair as two separate broadcasts and do not select a Switch date. No coverage status changed.
+
+
+## October movie invitation and book-session follow-up (Dec 3)
+
+Added `data/october-movie-book-session-followup.js`.
+
+- Neoseeker October walkthrough: https://www.neoseeker.com/p4golden/October — indexed October 1 excerpt lists a Kanji movie-text invitation candidate. Direct page retrieval remains unavailable; platform is unspecified.
+- TenSquare3 Movies & Dolls: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/movies-and-dolls — directly accessible XBSX-labelled shared Golden reference. Lists the October movie and Kanji as its favourite, but only gives monthly availability, not the October 1 trigger date.
+- TenSquare3 Social Links Optional Events: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses — the October 12 row in the inspected index is Study, not a movie outing. Do not reinterpret it as the movie activity.
+- Privespa October chronology: https://privespa.org/p4g/story/10061120.html — October 12 new-release chronology supports a Farewell to Man bookstore date.
+- GameFAQs Vita Item List: https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/item-list — October 9 Farewell to Man acquisition claim; supplementary Vita evidence.
+- Megami Tensei Wiki Farewell to Man: https://www.megatenwiki.com/wiki/Farewell_to_Man — Golden bookstore availability begins October 10.
+- TenSquare3 Books: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/books — both Date Order and Sofa Order list Farewell to Man on October 12; shared Golden guide, not direct Switch capture.
+- TenSquare3 Books and Megami Tensei Wiki Catching Bugs: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/books and https://www.megatenwiki.com/wiki/Catching_Bugs — Catching Bugs has three chapters. The October 7 Vita selected-route completion marker does not establish its full chapter-session chronology; with Hyperspeed Reading, at least two sessions are needed.
+
+The movie trigger remains an October 1 single-route candidate; receipt, acceptance and completion are not established. The apparent October 1 versus October 12 discrepancy is not a conflict between two established movie dates: the inspected October 12 activity-index row is Study, while the movie catalogue is monthly-only. Preserve the distinction and do not invent an October 12 movie outing. Farewell to Man remains disputed Oct 9/10/12; Catching Bugs session chronology remains incomplete. No direct North American Switch capture, coverage-cell reclassification or aggregate change.
