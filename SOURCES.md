@@ -2977,3 +2977,16 @@ The user identified the following page as a reference they personally use:
   - Scope: this note does not assert that the June 9th page is part of November research, does not alter any June closure record, and does not change November's open status.
 
 This distinction is intentional: a source can be useful in the user's personal workflow without automatically becoming independently verified or eligible evidence for every research question.
+
+
+## November US-creator playthrough metadata follow-up — 2026-12-03
+
+**Scope:** source discovery and access/provenance checking only. This does not classify any November date or close the month.
+
+- Re-opened the [Let's Play Index JohneAwesome channel record](https://www.letsplayindex.com/channels/14915-johneawesome/videos/persona-4-golden-2012). The page identifies the creator as **United States / American** and indexes the Persona 4 Golden series. This verifies the creator-origin lead for the current US-only pass; it does not verify the location of every recording or the date shown in a particular episode.
+- Checked the indexed YouTube metadata for series episodes **71–75**: [Part 71](https://www.youtube.com/watch?v=m6varT0PTjQ), [Part 72](https://www.youtube.com/watch?v=tS42NIpcJtI), [Part 73](https://www.youtube.com/watch?v=uzkBLFwZX80), [Part 74](https://www.youtube.com/watch?v=6mgtLYgsfdk), and [Part 75](https://www.youtube.com/watch?v=vRHFNeLmWlQ). The descriptions identify the series as an English, commentated PlayStation Vita walkthrough. The search/index metadata was inspected; the videos themselves were not played or frame-reviewed in this pass.
+- These episode records do **not** expose a verified November in-game date in the inspected metadata. Do not infer a date from upload order, episode number, title, or chronology. No November date-level claim is promoted from this source yet.
+- Platform limitation: Vita, not North American Nintendo Switch. Use only as supplementary US-creator playthrough evidence if a relevant episode can later be tied directly to an on-screen in-game date and the relevant claim can be inspected.
+- The [IGN June 9th page](https://www.ign.com/wikis/shin-megami-tensei-persona-4-golden/June_9th) remains registered as the user's personally used reference. Direct page access remains blocked in this environment; contributor attribution, page contents and platform/build are still unverified. It is not eligible to settle a November claim under the US-only filter until those details are independently established.
+- No new date-level November fact was confirmed in this pass. The US-authored PC Gamer answer reference remains the only currently verified US-authored editorial source in the November register; it is not a playthrough and does not establish daily activity availability.
+- No formal classifications, canonical data, coverage totals, application code, UI, tests or save structures changed. November remains OPEN; December remains BLOCKED.
