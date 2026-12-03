@@ -516,7 +516,7 @@ const quests=[
   [],
   [],
   "",
-  ""
+  "After accepting from the Old Man at Samegawa Flood Plain, obtain an Eternal Lamp from Amenti Raven on Void Quest floors 3F–4F. Retain it until returning it to the same giver for ¥30,000. No quest prerequisite or deadline is listed in the consulted Golden sources."
  ],
  [
   40,
@@ -530,7 +530,7 @@ const quests=[
   ],
   [],
   "",
-  "Keep material"
+  "Requires Quest 34. Accept from the Avid Reader outside Yomenaido in Shopping District South; collect and retain 3 Fashionable Dishes from Sky Balance in Marukyu Striptease 9F–10F, then return all 3 to the same giver for Picross Rules! and ¥10,000. No deadline is listed in the consulted Golden sources; do not sell the dishes before hand-in."
  ],
  [
   41,
