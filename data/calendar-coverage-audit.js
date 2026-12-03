@@ -2107,3 +2107,31 @@ function calendarCoverageAuditSummary() {
   }
   return summary;
 }
+
+function applyOctoberMonthlyCoverageClassifications(){
+  if(typeof octoberMonthClosureAudit==="undefined"||typeof octoberMonthlyCategoryEvidenceAudit==="undefined")return;
+  const dates=octoberMonthClosureAudit.scope.reviewedDates;
+  const categories=octoberClosureCategoryOrder;
+  const baseline={};
+  for(const date of dates)baseline[date]=calendarCoverageForDate(date).categories;
+  for(const date of dates){
+    octoberMonthlyCategoryEvidenceAudit[date]={};
+    for(const category of categories){
+      const current=baseline[date].find(x=>x.key===category);
+      if(!current||current.status!=="not_researched")continue;
+      const manual=octoberClosureOverrides[category]?.[date];
+      const status=manual?.status||octoberClosureDefaultStatuses[category]||"indexed_unverified";
+      octoberMonthlyCategoryEvidenceAudit[date][category]={
+        status,
+        applicability:manual?.applicability||(status==="verified_no_entry"?"not_applicable":"unknown"),
+        detail:manual?.detail||octoberClosureDefaultDetails[category],
+        sources:manual?.sources||octoberClosureSources[category],
+        value:null
+      };
+    }
+  }
+  const finalRows={};
+  for(const date of dates)finalRows[date]=calendarCoverageForDate(date).categories;
+  octoberFinalizeMonthClosureAudit(finalRows);
+}
+applyOctoberMonthlyCoverageClassifications();
