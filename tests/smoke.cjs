@@ -1293,15 +1293,16 @@ check('July 3 TV Shopping details are grouped under discoverable daily logistics
 const june3Weather=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-06-03'));
 check('June 3 weather-dependent outdoor note is separately discoverable',june3Weather.includes('Weather-dependent opportunities')&&june3Weather.includes('Rain affects outdoor activity'));
 const savedDailyDate=b.state.date,savedQuestState={...(b.state.quest||{})};
-const overdueQuest=b.quests.find(q=>q[8]&&q[8]<'2011-07-12'&&!b.hasUnconfirmedCharacterReference([q[1],q[3],q[4],q[5],q[9]].join(' ')));
+const availableDatebookDates=[...Object.keys(b.juneCalendarData),...Object.keys(b.julyCalendarData),...Object.keys(b.augustCalendarData),...Object.keys(b.septemberCalendarData),...Object.keys(b.octoberCalendarData),...Object.keys(b.novemberCalendarData)].sort();
+const overduePair=availableDatebookDates.flatMap(date=>b.quests.filter(q=>q[8]&&q[8]<date&&!b.hasUnconfirmedCharacterReference([q[1],q[3],q[4],q[5],q[9]].join(' '))).map(quest=>({date,quest}))).find(x=>x.quest);
 let overdueQuestHtml='',completedQuestHtml='';
-if(overdueQuest){
- b.state.date='2011-07-12';b.state.quest={[overdueQuest[0]]:'Accepted'};
- overdueQuestHtml=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-07-12'));
+if(overduePair){
+ const overdueQuest=overduePair.quest;b.state.date=overduePair.date;b.state.quest={[overdueQuest[0]]:'Accepted'};
+ overdueQuestHtml=b.spoilerSafeHtml(b.dailyPlanDatebookContent(overduePair.date));
  b.state.quest={[overdueQuest[0]]:'Completed'};
- completedQuestHtml=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-07-12'));
+ completedQuestHtml=b.spoilerSafeHtml(b.dailyPlanDatebookContent(overduePair.date));
 }
-check('Past-deadline quest reminder is save-dependent and completed quests are suppressed',!!overdueQuest&&overdueQuestHtml.includes('Past listed deadline')&&overdueQuestHtml.includes('Q'+overdueQuest[0])&&!completedQuestHtml.includes('Past listed deadline')&&!completedQuestHtml.includes('Q'+overdueQuest[0]));
+check('Past-deadline quest reminder is save-dependent and completed quests are suppressed',!!overduePair&&overdueQuestHtml.includes('Past listed deadline')&&overdueQuestHtml.includes('Q'+overduePair.quest[0])&&!completedQuestHtml.includes('Past listed deadline')&&!completedQuestHtml.includes('Q'+overduePair.quest[0]));
 b.state.quest=savedQuestState;b.state.date=savedDailyDate;
 const savedLinks={...(b.state.links||{})},savedClub=b.state.club,savedCulture=b.state.culture;
 let dailySocialAnswerMatch=null;
