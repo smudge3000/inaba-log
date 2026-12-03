@@ -608,3 +608,8 @@ Invitation trigger, message receipt and acceptance remain unestablished for thes
 The new research-only `data/january-outing-evidence-followup.js` supplements, rather than replaces, the January outing stage audit. January 30 Naoto / Obatar is cross-supported by the TenSquare3 daily route, consolidated activity list and independent Vita checklist, but a separate Steam completionist route places a different movie character/date. January 31 Rise / Hot Springs is supported separately by the TenSquare3 list/route option and Vita checklist. These are not direct Switch observations. Trigger, message receipt and acceptance remain unestablished.
 
 April 22 Yosuke's new video evidence shows the daytime Rank 3 event and evening study, not the optional evening scene. April 29's early-dungeon-clear question remains unresolved. May 27 Yumi is a selected-route action rather than direct gameplay footage; the Yumi condition conflict remains. May 24 direct scene footage remains missing. The 3,978-cell date/category denominator and all status totals are unchanged.
+
+
+## August invitation evidence follow-up (December 2, 2026)
+
+`data/august-invitation-crosscheck.js` records a date-level cross-reference between the August month calendar and TenSquare3's Optional Events index. It distinguishes the August 5 Naoki and August 8 Ai phone invitations; August 10 Kou/Strength and Nanako claims; August 21 romance-dependent phone calls versus the Ai/Sun day-off invite and Divine Way book reward; and the August 23 initial Nanako homework invitation from the August 24–29 homework nights. These source claims do not establish every invitation stage or direct Switch availability. No full-grid status totals changed.
