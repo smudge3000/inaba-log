@@ -540,7 +540,7 @@ This status section is a documentation-only follow-up to the verified code/test 
 ### Fixed story, quests and Daily Plan
 
 - August 20 festival answer notes remain intact. Nanako homework answers remain August 26 (No), August 28 (Male) and August 29 (It stopped raining by then).
-- The omelette answer remains triggered by clearing Void Quest, not a fabricated fixed date. Its conditional Daily Plan card preserves all four options and only the source-supported best-answer relationship result.
+- The omelette answer remains triggered by clearing the current dungeon, not a fabricated fixed date. Its conditional Daily Plan card preserves all four options and only the source-supported best-answer relationship result.
 - August 21 festival-date, August 23 beach-date and August 30 phone-invitation content remains metadata-only. No optional scene, dialogue, choice, action, reaction or outcome is exposed.
 - Q5, Q27 and Q29–Q40 have lifecycle details in the canonical quest owner. The save-aware Daily Plan accordion displays only Accepted/Collected requests, never infers acceptance from unlock dates, and includes giver/return location, acquisition/action, prerequisite, reward, deadline and source notes.
 - Q5's August 31 completion target versus July 26 availability conflict remains explicit. Q30/Q35/Q36 retain November 16 as a conservative target rather than a universal cutoff. Q33 enemy-floor ranges, Q34 five-versus-ten Thick Hides, Q36 Blind Cupid floors, Q37 rare-chest/purchase claims and Q38's Q32 prerequisite remain documented. Q29/Q32 remain possible carryovers.
