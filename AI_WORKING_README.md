@@ -2125,3 +2125,12 @@ New file: `data/october-rank-up-schedule-rules-followup.js`. This is a metadata-
 - Farewell to Man remains Oct 9 (Vita item list), Oct 10 (Golden item page) and Oct 12 (both TenSquare3 book catalogue orderings plus selected chronology). Privespa also lists Oct 12 as a bookstore new-release date. Preserve all three claims.
 - Catching Bugs has three chapters. The Oct 7 selected-route completion marker does not reveal the full session chronology; at least two sessions are required even with Hyperspeed Reading. Do not infer a one-session completion.
 - No optional hangout narrative. No coverage classifications or aggregate totals changed. October remains open; do not advance to November yet.
+
+
+## 2026-12-03 — October 13-category month-level review closed
+
+Added `data/october-13-category-month-closure-audit.js`. It explicitly reviews all 31 October dates across all 13 calendar-coverage categories (403 date/category cells) and records positive candidate dates, story/time-slot restrictions, source-scoped limitations and unresolved evidence. October is closed for this reconciliation pass; it is not a claim that all candidate availability is exhaustive, save-specific invitation states are known, all conflicts are resolved, or Switch capture exists. No `calendar-coverage-audit.js` classifications or aggregate totals changed.
+
+Important clarification: the October 12 Study row belongs to TenSquare3's per-Social-Link Optional Events index, while its separate Social Activities Breakdown / Movies index lists a Kanji movie outing candidate on October 12. Keep this separate from Neoseeker's October 1 Kanji movie-text trigger. Do not merge or discard either record; the trigger-to-outing chain remains unproven.
+
+Tanaka October 30/31 is now a two-date source conflict for the same bundle pair: TenSquare3/indexed tables list Oct 30; Game8 and AppMedia list Oct 31. Do not duplicate the pair. Farewell to Man remains Oct 9/10/12; Catching Bugs session chronology remains incomplete. October can now be followed by November research while all residual claims stay visibly unresolved.
