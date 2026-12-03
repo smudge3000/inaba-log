@@ -698,3 +698,14 @@ Added `data/october-phone-invitation-state-crosscheck.js` for Oct 2, 16, 23 and 
 ## October Tanaka broadcast-date conflict update (Dec 3)
 
 Added `data/october-tanaka-date-conflict-followup.js`. The item pair is stable across the references: Ryugu Stone + Diet Food x2 (¥14,000), or Bead Melon + Scapegoat Eggplant (¥9,800). The date is not stable: TenSquare3 and other indexed references list Oct 30, while Game8 and AppMedia list Oct 31. Game8's Tanaka mechanics description says the programme is normally Sunday-only, making its Oct 31 compensatory-holiday date especially important to preserve rather than normalize. This supersedes the earlier single-source note for Oct 30. No coverage cell or aggregate changed.
+
+
+## October 2011 — 13-category month-level reconciliation closed (2026-12-03)
+
+Added `data/october-13-category-month-closure-audit.js`. The audit reviews all 31 October dates across all 13 established calendar-coverage categories (403 date/category cells). It records the existing source-supported schedule, candidate dates, prerequisites, invitation-state distinctions, job/weather/time-slot filters, missables, book sessions, shop inventory limits, quest/costume conflicts and the remaining evidence gaps.
+
+**October is closed for the month-level reconciliation pass.** This does not mean all 403 cells are direct Switch observations, every candidate list is exhaustive, or every conditional event can be guaranteed without save state. The central `calendar-coverage-audit.js` classifications and 3,978-cell aggregate remain unchanged.
+
+Important source clarifications: TenSquare3's per-Social-Link Optional Events index has an October 12 Study row, while its separate Social Activities Breakdown / Movies index has a Kanji movie-outing candidate on October 12. Neoseeker's indexed October 1 entry has a Kanji movie-text trigger candidate. Keep the three records source-specific; no complete invitation chain is established. Tanaka's matching October 30/31 bundle pair remains a two-date conflict (TenSquare3/indexed Tanaka tables versus Game8/AppMedia); do not duplicate the pair.
+
+Continue chronologically with November 1–30, reusing existing November datebook and category research. Do not reopen completed June–September work or silently settle October conflicts.
