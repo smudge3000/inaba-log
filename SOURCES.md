@@ -18,6 +18,8 @@ The canonical research-only definition is `data/calendar-date-universe.js`. The 
 | `fandomShirokuGolden` | [Megami Tensei Wiki Fandom Shiroku Store / Pub](https://megamitensei.fandom.com/wiki/Shiroku_Store) | Supplementary Pub/jewel-exchange timing claim; says April 20 is the earliest date to obtain a jewel and visit for the Pub's exchange function. hXcHector's April 19 entry is a bug trade, not contrary evidence. Treat the April 20 claim as secondary and not independently verified here. |
 | `megatenShirokuGolden` | [Megami Tensei Wiki Shiroku Store / Pub](https://megatenwiki.com/wiki/Shiroku_Pub) | Golden-specific Shiroku Store inventory, prices, Pub exchange items, jewel requirements and stock dates. Japanese-guidebook-derived community reference; use with source caveats. |
 | `megatenYomenaidoGolden` | [Megami Tensei Wiki Yomenaido Bookstore](https://megatenwiki.com/wiki/Yomenaido_Bookstore) | Golden-specific book stock dates, prices and the rule that previously listed Golden books remain available after later additions. Japanese-guidebook-derived community reference; use with source caveats. |
+| `megatenDaidaraGolden` | [Megami Tensei Wiki Daidara Metalworks](https://megatenwiki.com/wiki/Daidara_Metalworks) | Golden-specific weapon/armor stock and material-sale unlock rules. Inventory changes when materials are sold; do not treat equipment unlocks as fixed calendar-date stock changes. |
+| `megatenCrocoFur` | [Megami Tensei Wiki Croco Fur](https://megatenwiki.com/wiki/Croco_Fur) | Golden-specific clothing-shop item additions, prices and dated stock updates, including the August 22 Festival Set and August 24 clothing items. Japanese-guidebook-derived community reference; use with source caveats. |
 | `neoseeker-february` | [Neoseeker February walkthrough](https://www.neoseeker.com/p4golden/February) | Search-indexed Golden walkthrough excerpt identifies February 15 story transition and jump to March 19. Direct page retrieval was unavailable during this audit; treat as indexed evidence. |
 | `neoseeker-march` | [Neoseeker March walkthrough](https://www.neoseeker.com/p4golden/March) | Search-indexed Golden walkthrough excerpt identifies March 19 packing and March 20 final farewell day. Direct page retrieval was unavailable during this audit; treat as indexed evidence. |
 | `zoel-gamefaqs-ps4` | [Zoel's GameFAQs Golden guide](https://gamefaqs.gamespot.com/ps4/370927-persona-4-golden/faqs/64387) | Page is listed under PS4, but the guide body explicitly labels itself a VITA guide (version 0.83, updated 2013). It documents February 15 fast-forward to March 19 and other December/January automatic skips. Supplementary chronology only; preserve its platform label and age. |
@@ -2403,3 +2405,16 @@ Quest 27 (July 12), Quest 34 (July 3), Quest 35 (July 13), Quest 37 (July 16) an
 Neoseeker's direct July page remains blocked; its indexed daily sections are not direct Switch evidence. LUDO covers July 1–16. XBSX, PC, Vita, PS4 and Japanese-guidebook sources remain supplementary. No direct North American Switch capture is claimed.
 
 April and May were not touched or marked complete; June was not reopened. August research has not started. PR #87 remains separate and unmodified; no merge, deployment, application implementation or save-schema change was made.
+
+
+## August 2011 monthly research closure — 2026-12-03
+
+Added `data/august-13-category-month-closure-audit.js` and completed the August 1–31 review across all 13 canonical categories: 31 dates × 13 categories = **403 reviewed cells**, with **0 applicable not-researched cells**. The month is closed with evidence limitations; closure does not mean every candidate is guaranteed or every source disagreement is resolved.
+
+- Category status totals: 225 source-scoped no-entry, 74 indexed/unverified, 64 conditional, 34 source-cross-checked, 4 source-conflict and 2 save-dependent.
+- The August 2 and August 6 Fusion Forecast disagreements remain visible. The August 21 The Divine Way route remains disputed in both the Books and Missables categories.
+- The Tanaka offers are recorded for August 7–9, 14–16, 22–24 and 28–30. The August 21 Sunday offer first becomes accessible on Monday August 22 because the TV cannot be used on Sunday.
+- Yomenaido, Shiroku Store and Croco Fur additions are itemized separately from Tanaka offers and from player purchase/ownership state.
+- Job shifts remain conditional on weekday, weather, job acceptance, stat gates and the actual free-time slot. Optional hangouts and outings remain metadata-only.
+- All 31 date-specific Neoseeker walkthrough references remain indexed/unverified at the candidate-roster level; direct Switch capture is not claimed. TenSquare3 remains XBSX-labelled and selected-route evidence; the Golden Calendar is Japanese-guidebook-derived.
+- April and May remain skipped; June and July remain closed and unchanged. September is the next eligible month.
