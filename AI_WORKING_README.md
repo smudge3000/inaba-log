@@ -1901,7 +1901,7 @@ Added `data/late-calendar-evening-hangouts.js` after re-fetching the research br
 The test suite was extended with three regression assertions for route coverage, sequence/relationship gates and the malformed-date boundary. The latest code/data commit must be checked against GitHub Actions before claiming a passing result. PR #87 remains separate and untouched; no merge or deployment is authorized.
 
 
-## Current research branch checkpoint — 2026-12-03
+## Historical research branch checkpoint — 2026-12-03 (late-hangout index)
 
 - Branch `research/full-game-database-foundation` exact head: `3932bbc39d34b2ec172b14839d06b2c24fa5ce55`.
 - Full GitHub Actions smoke run #1526 [47005929886](https://github.com/smudge3000/p0gger0n1/actions/runs/47005929886) passed **896/896** on that exact head.
@@ -1935,7 +1935,7 @@ Current full-grid category counts (status order: not researched / indexed-unveri
 The old shorthand “70-date walkthrough backlog” is not a complete measure of the current category. The recalculated 306-date grid contains 51 not-researched, 164 indexed/unverified and 3 conflict walkthrough rows; 88 are source-cross-checked. Keep the 34 partial date comparisons and 16 targeted Adachi checks as separate evidence sets. Neither partial set promotes an entire date's candidate roster to complete verification. The smoke suite also continues to enforce 75 unique Aug–Nov per-link hangout candidate dates and 46 source-scoped no-entry dates within that 122-date period.
 
 
-## Final handoff checkpoint — 2026-12-03
+## Historical handoff checkpoint — 2026-12-03 (pre-July closure)
 
 - Research branch: `research/full-game-database-foundation`.
 - Latest tested code/data commit: `64245b5d62238f85a9c32b7c23b0f580fe1ce33d`.
