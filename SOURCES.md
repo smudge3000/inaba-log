@@ -2050,3 +2050,16 @@ Added `data/october-shop-book-optional-metadata-followup.js` with source section
 - TenSquare3 October: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/october — Oct 2 lines 211–227; Oct 12 lines 442–465; Oct 13 lines 476–515.
 
 Preserve Oct 2 Tanaka bundle label discrepancy (Bread Crumbs in both TenSquare3 tables versus Bait in the Megami Tensei Wiki table). Oct 30 Tanaka offers remain single-source. Farewell to Man's Oct 12 date is repeated in both TenSquare3 Books table orderings but does not resolve Oct 9 Vita or Oct 10 Golden item-page claims. The Oct 12 versus Oct 13 study date/roster conflict is preserved. No ordinary shop inventory snapshot or direct North American Switch observation was found in this batch.
+
+
+## October Social Link matrix and ordinary-shop follow-up (Dec 3)
+
+Added `data/october-social-shop-matrix-followup.js`.
+
+- Megami Tensei Wiki, Calendar in Persona 4 Golden: https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden — October schedule lines 746–796; availability matrix lines 797–830; points/stats lines 831–851. The page warns that its Japanese guidebook-derived dates may be inaccurate and availability depends on accepted jobs and dungeon clear.
+- Hurricanehaon, Persona 4 Golden 100% Guide (Vita), Social Links: https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/social-links — Fortune activation and schedule lines 1791–1829; first day Oct 21, Courage Heroic and Knowledge Sage prerequisites.
+- Hurricanehaon, Persona 4 Golden 100% Guide (Vita), Activities: https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/activities — Books lines 461–500; Tanaka lines 655–677; Daidara catalogue lines 678–922; Shiroku Store/Pub lines 922–975; jobs lines 1055–1100. The listed Shiroku Store unlock dates end Aug 13. Daidara stock is material-sale-dependent; Pub trades are gem-dependent.
+- TenSquare3, October walkthrough: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/october — Oct 8–13 daily evidence lines 358–515; XBSX-labelled shared Golden guide.
+- TenSquare3, Social Links Rank Up Events: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses — weekday, weather and story restrictions; shared Golden reference.
+
+Preserve Oct 21/22 Fortune activation discrepancy, Oct 12/13 study marker/roster differences, and conditional phone/ride footnotes. No direct North American Switch capture is established by these sources.
