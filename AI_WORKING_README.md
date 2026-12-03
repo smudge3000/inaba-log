@@ -1914,3 +1914,13 @@ The old shorthand “70-date walkthrough backlog” is not a complete measure of
 - PR #87 remains open, draft, unmerged and untouched on its separate branch at `2ae3d8c364da6d37dbdf3c5443de6166e58dfb9b`. No merge, deployment, live-site change, app integration, localStorage change or save-schema change occurred. GitHub Pages only; never Netlify.
 
 Next work: finish the full date-by-date evening-hangout negative/positive audit, then reconcile the 306-date walkthrough candidate roster (day/night separately), then finish full-game phone invitation / Day Off Invite / movie / scooter / accepted-outing triggers and acceptance. Continue remaining classroom, book, job, shop, fusion, quest, missable and reward gaps. Do not treat candidate-only indexes or selected walkthrough routes as exhaustive.
+
+
+## Latest research checkpoint — 2026-12-03
+
+- Re-fetched the branch and PR before changes. Branch began at `1377597cc52a8f626a50ce0817db5fd8a650a239`; PR #87 remained open/draft/unmerged and untouched.
+- Latest Actions run at start: #1540 passed on that exact branch commit.
+- Added `data/social-activities-breakdown-audit.js`: eight same-guide early hangout cross-section matches and four January movie/bike outing candidates. This is selected-route same-guide corroboration, not independent-source or acceptance verification.
+- Added three regression assertions. Research-only; no application loading or save changes.
+- Full-game date matrix remains unchanged pending date-complete audits. Existing 3,978-cell status totals are preserved.
+- Next: use the consolidated activity list to target unresolved early and late outing cells, then audit the invitation trigger/receipt/acceptance chain separately. Continue the date-by-date hangout and walkthrough reconciliations; do not promote candidate-only rows to verified coverage.
