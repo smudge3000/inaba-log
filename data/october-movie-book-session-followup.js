@@ -28,7 +28,7 @@ const octoberMovieBookSessionFollowup = {
     activityIndexComparison:{
       source:"TenSquare3 — Social Links: Optional Events",
       url:"https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses",
-      claim:"The October 12 entry in the inspected optional-activity index is a Study row, not a movie invitation or movie outing row.",
+      claim:"The October 12 entry in the per-Social-Link Optional Events index is a Study row. Separately, TenSquare3 Social Activities Breakdown / Movies indexes a Kanji movie outing candidate on October 12. These are distinct source tables and activity records; preserve the October 12 movie candidate without asserting that the October 1 text trigger led to it.",
       interpretation:"Do not relabel the October 12 Study marker as the October movie activity. The checked movie catalogue does not establish an October 12 outing date."
     },
     state:{
