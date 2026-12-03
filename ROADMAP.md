@@ -1534,3 +1534,10 @@ November remains OPEN. December remains BLOCKED. No implementation, tests, cover
 - New direct hXcHector Golden-guide inspection strengthens Quest 55's Quest 42 prerequisite (now favoured over Quest 47, while preserving RPG Site/SteamSolo disagreement), Quest 56's Quest 2 prerequisite (RPG Site's Quest 1 remains a conflict), and Quest 57's Fire Signal reward label (Assault Signal wording remains in other references).
 - Full source provenance, access methods and platform labels are recorded in the newest dated SOURCES.md supplement.
 - November remains OPEN. Formal 390-row date/category classifications, central coverage reconciliation and player-facing readiness remain pending. December remains BLOCKED.
+
+## November evidence checkpoint — 2026-12-03 quest follow-up
+
+- Directly inspected GameRiv's Golden quest guide and ArcanaFuse's missables reference. The November 17 cutoff for Quests 30/35/36/43/52 is now supported by several English Golden/community references; Privespa's November 23 deadline remains a conflicting Japanese Golden claim. Quest 53's October 31 first-availability date has stronger support than November 1; a November 7 walkthrough mention is not first-availability proof.
+- Quest 55's Quest 42/Quest 47 prerequisite remains unresolved. Quest 56 now strongly favours Quest 2; Quest 57 strongly favours Fire Signal over the alternate Assault Signal label.
+- Detailed provenance, source access and platform limits are in the newest dated SOURCES.md follow-up. No canonical data, formal classifications, coverage aggregates, UI, tests or save structures changed.
+- November remains OPEN; December remains BLOCKED.
