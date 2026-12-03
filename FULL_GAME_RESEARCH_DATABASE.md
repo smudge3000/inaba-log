@@ -559,7 +559,7 @@ The walkthrough says the scenes differ according to relationship status and reco
 Keep these six final evening choices separate from the per-Social-Link Optional Events table. That table also lists ordinary sequence candidates on February 1/2 for other characters and some overlapping characters; those rows are not automatically the same event. The malformed Strength `03/01` date remains an unresolved source anomaly and has not been normalized. The 41-date late-game per-link audit remains incomplete.
 
 
-## Follow-up: separate ordinary calendar availability from optional hangout sequences — 2026-12-03
+## Follow-up: separate ordinary calendar availability from optional hangout sequences — 2026-12-02
 
 A direct read of TenSquare3's XBSX-labelled per-link Optional Events page confirms Yosuke's April 22/29 entries, the May 20/24/27/31 Yosuke A/B sequence dates, Yukiko's May 20/27 A/B dates, and Ayane/Yumi's May 20/27 Sun-route evening entries. "See Previous Hangout" is applied only to the B sequence rows where the source prints it. Yumi's explicit relationship condition remains separate from a previous-event requirement.
 
@@ -576,7 +576,7 @@ January outing records now explicitly distinguish the date's activity availabili
 No early candidate rows or 3,978-cell statuses were added, removed or promoted by this clarification. The 18 audited dates and 39 per-link candidate rows remain intact; the separate 41-date late-game audit and February 1/2 final group audit remain separate.
 
 
-## Walkthrough-reference coverage recalculation — 2026-12-03
+## Walkthrough-reference coverage recalculation — 2026-12-02
 
 Recalculated the dedicated `walkthroughReferences` category against the current 306-date universe: **51 not researched, 164 indexed/unverified, 3 source conflicts, and 88 source-cross-checked** (306 total). There are no verified-no-entry, conditional-entry or save-dependent rows in this category at this checkpoint. This is date-level category coverage only; it does not mean every other category on those dates has been researched or that a selected walkthrough is exhaustive.
 
