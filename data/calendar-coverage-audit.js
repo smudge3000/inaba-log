@@ -1663,7 +1663,23 @@ function calendarCoverageStatusForEntry(value, date, categoryKey) {
   if (/conditional|candidate|not guaranteed|may arrive|if .*accepted|prerequisite/i.test(text)) return "conditional_entry";
   return "indexed_unverified";
 }
+let novemberCoverageReconciled = false;
 function calendarCoverageForDate(date,skipNovemberClassification=false) {
+  if (!skipNovemberClassification && !novemberCoverageReconciled && typeof novemberMonthClosureAudit !== "undefined") {
+    novemberCoverageReconciled = true;
+    for (const cell of novemberMonthClosureAudit.dateCells) {
+      const baseRow = calendarCoverageForDate(cell.date,true).categories.find(row => row.key === cell.category);
+      if (baseRow && baseRow.status !== "not_researched") {
+        cell.status = baseRow.status;
+        cell.applicability = baseRow.applicability || cell.applicability;
+        cell.detail = baseRow.detail || cell.detail;
+      }
+    }
+    const order = novemberMonthClosureAudit.statusOrder;
+    novemberMonthClosureAudit.statusTotals = Object.fromEntries(order.map(status => [status,novemberMonthClosureAudit.dateCells.filter(cell=>cell.status===status).length]));
+    novemberMonthClosureAudit.categorySummaries = Object.fromEntries(novemberMonthClosureAudit.categoryOrder.map(key => [key,{cells:30,statusCounts:Object.fromEntries(order.map(status=>[status,novemberMonthClosureAudit.dateCells.filter(cell=>cell.category===key&&cell.status===status).length]).filter(([,count])=>count))}]));
+    novemberMonthClosureAudit.closureGate.canonicalCoverageGridReconciled = novemberMonthClosureAudit.dateCells.length === 390;
+  }
   const record = calendarCoverageDatebookRecord(date);
   const month = date.slice(5,7);
   const sources = record?.verification?.sources || [];
@@ -2030,20 +2046,6 @@ function calendarCoverageForDate(date,skipNovemberClassification=false) {
   }
 
   return {date,month,weekday:record?.weekday || "",categories:rows,sourceNote:dateNote.note || record?.availabilityNotes || calendarCoverageDateApplicabilityNote(date),monthSources:earlyCalendarResearchDates[date] ? sources.map(calendarCoverageSourceDisplay) : month === "06" ? sources.map(calendarCoverageSourceDisplay) : sources};
-}
-if (typeof novemberMonthClosureAudit !== "undefined") {
-  for (const cell of novemberMonthClosureAudit.dateCells) {
-    const baseRow = calendarCoverageForDate(cell.date,true).categories.find(row => row.key === cell.category);
-    if (baseRow && baseRow.status !== "not_researched") {
-      cell.status = baseRow.status;
-      cell.applicability = baseRow.applicability || cell.applicability;
-      cell.detail = baseRow.detail || cell.detail;
-    }
-  }
-  const order = novemberMonthClosureAudit.statusOrder;
-  novemberMonthClosureAudit.statusTotals = Object.fromEntries(order.map(status => [status,novemberMonthClosureAudit.dateCells.filter(cell=>cell.status===status).length]));
-  novemberMonthClosureAudit.categorySummaries = Object.fromEntries(novemberMonthClosureAudit.categoryOrder.map(key => [key,{cells:30,statusCounts:Object.fromEntries(order.map(status=>[status,novemberMonthClosureAudit.dateCells.filter(cell=>cell.category===key&&cell.status===status).length]).filter(([,count])=>count))}]));
-  novemberMonthClosureAudit.closureGate.canonicalCoverageGridReconciled = novemberMonthClosureAudit.dateCells.length === 390;
 }
 function calendarCoverageDateApplicability(date,key) {
   const socialTimeCategories=["studyActivities","eveningHangouts","phoneInvitations","dayOffInvites","invitationTriggers","optionalOutings","jobShifts","books","shopStock"];
