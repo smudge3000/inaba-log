@@ -343,3 +343,8 @@ The research-only calendar audit now indexes all 122 August–November date-spec
 ### Full-game research update — December–February evening hangout candidates (2026-12-02)
 
 Added a research-only candidate index for TenSquare3's December 2011–February 2012 optional evening hangouts across 12 Social Link/route records. Sequence, previous-event, rank, romance and club-route conditions are preserved. The index is not a completed availability audit: unlisted dates remain unknown, and the Strength table's raw 03/01 date remains an unresolved source anomaly. No application integration, merge or deployment occurred.
+
+
+### Full-game research update — late hangout candidates and recalculated gaps (2026-12-03)
+
+The research branch now has a separate December 2011–February 2012 optional evening-hangout candidate index: 41 unique dates across 12 link/route records. The raw Strength 03/01 source entry remains an unresolved anomaly. The full 306-date / 3,978-cell status totals remain 1,417 / 435 / 1,504 / 166 / 100 / 12 / 344. The walkthrough category has 51 not researched, 164 indexed/unverified, three conflicts and 88 source-cross-checked rows; this replaces the obsolete shorthand 70-date backlog as the full-category measure. Full category breakdowns and the separate 34 partial comparisons / 16 Adachi checks are documented in FULL_GAME_RESEARCH_DATABASE.md and REPOSITORY_COVERAGE_AUDIT.md. No app integration, merge or deployment occurred.
