@@ -2659,3 +2659,14 @@ This is a research-only source supplement. It does not assign formal date/catego
 - No direct North American Nintendo Switch capture or player-save observation was made.
 
 These findings improve the research evidence base only. The 390 formal date/category classifications, central coverage reconciliation and separate player-facing readiness review remain pending for the later technical/closure phase.
+
+
+## November source-access follow-up — Neoseeker datebook index (2026-12-03)
+
+A further search-index check was made against the [Neoseeker Persona 4 Golden November walkthrough](https://www.neoseeker.com/p4golden/November). Its indexed excerpts expose date-level day/night candidate-roster headings for November 1, 2, 7 and 8, as well as selected-route activity examples. The page remains inaccessible to direct opening in this research environment, so this is **indexed-only evidence**, not a full-page inspection. Do not treat the indexed snippets as an exhaustive month roster or infer no-entry from dates not returned in search.
+
+The indexed November 1 excerpt independently agrees with the Golden-specific answer-guide consensus of **Geometric shapes** and repeats the November 1 bookstore/lunch metadata already documented above. This adds corroboration to the Golden-specific chronology without resolving the older Vita-labelled Zoel and Fandom chronology disagreement; preserve that discrepancy and do not change canonical answers during the research phase.
+
+For the optional day/night candidate lists, record only the existence and scope of the datebook index, candidate dates, time-of-day grouping, and access limitation. Do not copy or summarize optional hangout scenes, dialogue, choices, actions, reactions or outcomes. Keep Neoseeker candidate rosters separate from TenSquare3's XBSX selected-route examples, the per-link Optional Events index, and the Japanese-guidebook-derived Golden Calendar. None is direct North American Switch capture.
+
+**Access result:** direct open attempted again on December 3 and failed; search-index excerpts remain available. This updates the access status from the earlier indexed-only note but does not promote the source to directly reviewed or change any formal date/category classification.
