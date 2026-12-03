@@ -93,6 +93,20 @@ Current task: [state the current task and scope].
 
 ---
 
+
+
+## Superseding user direction — November source policy and research scope (2026-12-03)
+
+This instruction supersedes the older November US-origin-only source filter and any earlier proposal to use creator playthroughs to fill evidence gaps.
+
+- **Do not discover or add sources.** The existing English-language guide websites and references already recorded in `SOURCES.md` are sufficient for this pass. Reuse them and stop searching for additional websites, creators, guides or references.
+- **IGN is accepted as a practical reference.** The user personally uses IGN's Persona 4 Golden day pages, including the June 9 page. Do not reopen whether IGN belongs in the source pool. Inspect the relevant existing page when accessible and record actual claim-level evidence and limitations; do not assume every IGN page proves Switch capture.
+- Use existing Switch-specific references where applicable. Preserve each source's actual platform/build label and limitations. Keep Vita, Xbox/XBSX, PC, platform-unspecified, shared Golden and Switch evidence distinguishable. Never label a source as Switch capture unless that is established by the source itself.
+- **No video evidence:** do not use YouTube/video guides, creator playthroughs, episode metadata, video descriptions, or video-derived claims. Do not continue JohneAwesome research. Historical notes about the abandoned video lead may remain for provenance, but it is excluded from the active source pool and must not be investigated further.
+- Use existing English-language websites as the research evidence pool. The prior US-only publisher/creator-origin restriction is withdrawn; do not continue applying it. This does not make Japanese-language or video sources eligible, and it does not erase their historical provenance notes.
+- Preserve source disagreements and distinguish guide-route examples from guaranteed availability. Do not claim direct North American Switch verification where none exists.
+- Continue November only. Keep November OPEN and December BLOCKED until its existing formal date-level classification, central coverage reconciliation and separate player-facing readiness requirements are genuinely met.
+
 # CURRENT CONTINUATION CHECKPOINT — 2026-12-03
 
 ## Active November research checkpoint — 2026-12-03 (supersedes older month-queue notes below)
@@ -101,7 +115,7 @@ Current task: [state the current task and scope].
 - November 2011 is the active month. Do not reopen April–October or begin December.
 - The existing `data/november-13-category-month-closure-audit.js` is a useful 30-date, 13-category source-scope review, but it explicitly leaves `coverageLedgerChanged:false` and `aggregateCoverage` unchanged. Its “closed” wording describes that limited review only. It is **not** proof that all 390 date/category rows have explicit classifications, that the central tracker is reconciled, or that the separate player-facing readiness gate has passed.
 - Keep November OPEN until date-level classifications, central coverage reconciliation, source/provenance review, and player-facing readiness all pass under `MONTHLY_RESEARCH_WORKFLOW.md` and `PLAYER_FACING_WALKTHROUGH_STANDARD.md`.
-- Reuse the existing November datebook, category review, source comparisons and canonical data. Do not restart completed source checks. The December 3 follow-up directly opened RPG Site and SteamSolo for several outstanding source disagreements; see the new November follow-up section in SOURCES.md and sourceFollowups in the month audit. Distinguish datebook candidates from guaranteed availability and preserve all source/platform disagreements.
+- Reuse the existing November datebook, category review, source comparisons and canonical data. Do not restart completed source checks. The existing English-language website references and source comparisons in SOURCES.md are the evidence pool. Do not discover new sources or use video-derived evidence. IGN is an accepted practical reference; preserve platform labels and source disagreements. Distinguish datebook candidates from guaranteed availability.
 - The existing November review already identifies important evidence limitations: indexed-only daily candidate rosters, selected-route examples, no direct North American Switch capture, incomplete item-level shop snapshots, save-dependent invitation/job states, and a non-itemized final TV offer. Keep those limits explicit.
 - The 30-date month has 390 potential category rows. Applicability remains separate from evidence status. Do not manufacture negative coverage from missing rows or empty arrays.
 - Research-first boundary reaffirmed: continue evidence collection and documentation only. Do not edit code, canonical data, formal classifications, UI or tests; do not run smoke tests until the user explicitly authorizes the implementation phase.
