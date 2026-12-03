@@ -1971,3 +1971,19 @@ Read `data/early-hangout-discrepancy-followup.js` alongside the original early h
 - May 24 Yosuke A/B and Ai A remain separate; Yosuke B explicitly requires the previous hangout.
 
 No invitation trigger/receipt/acceptance has been established. No 3,978-cell aggregate counts changed. Prioritize remaining evidence gaps and then continue chronologically through the full year. Defer routine smoke tests until a sensible checkpoint; do not merge/deploy or modify PR #87.
+
+
+## Current research checkpoint — January outing and early discrepancy follow-up (2026-12-02)
+
+Branch: `research/full-game-database-foundation`. Latest known prior checkpoint was `719e0b0913bc7ba84d5265873c4519f4934b73c5`; the January evidence supplement was added in commit `ea92dcfa49750098205726244a107afb07d3cedc`.
+
+Read `data/january-outing-evidence-followup.js` alongside `data/early-hangout-and-january-outing-date-audit.js`:
+- January 30 Naoto / Obatar: supported by TenSquare3 daily and consolidated references plus an independent Vita checklist; a Steam completionist route puts a different movie character/date, so preserve the route conflict.
+- January 31 Rise / Hot Springs: supported by TenSquare3 activity list/route option and Vita checklist. Do not merge this with the movie activity.
+- January invitation trigger, message receipt and acceptance remain not established; no direct Switch capture.
+- April 22: new 6HourGaming video documents Yosuke's daytime Rank 3 and evening study, not the optional evening scene.
+- April 29: early dungeon-clear effect remains unknown.
+- May 27: Yumi is in a selected route, not direct gameplay footage; rank-condition conflict remains.
+- May 24: direct scene evidence still missing; preserve Yosuke B's explicit `See Previous Hangout` condition.
+
+Do not change the 3,978-cell aggregate. Continue chronologically across all remaining categories, reusing June/July work. Defer routine smoke tests; no merge/deploy; leave PR #87 untouched.
