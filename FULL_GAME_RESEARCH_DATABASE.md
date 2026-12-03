@@ -18,7 +18,7 @@ April's 260-cell first-pass category review remains open. The current follow-up:
 - Itemizes six April 18 Shiroku Pub exchanges and jewel requirements, distinguishing stock date, the disputed April 19 versus April 20 first jewel-and-Pub visit, inventory sufficiency, exchange action and acquisition.
 - Retains unresolved April 24 route-specific phone rows and April 20/22/25/29 optional-evening discrepancies.
 
-This does not close April or change the 3,978-cell aggregate. Before May 1–22, finish source-scoped closure checks for ordinary candidates, optional outings, missables, classroom/cooking, bookstore acquisition, Shiroku Store inventory, job shifts and walkthrough references. Do not promote selected-route omissions to absence or claim direct North American Switch verification.
+This does not close April or change the 3,978-cell aggregate. Before May 1–22, finish source-scoped closure checks for ordinary candidates, optional outings, missables, classroom/cooking, job shifts and walkthrough references. Bookstore stock/prices and Golden Shiroku Store stock/prices are now itemized; purchase, exchange and reading remain separate player actions. Do not promote selected-route omissions to absence or claim direct North American Switch verification.
 
 ## 1. Purpose and scope authority
 
