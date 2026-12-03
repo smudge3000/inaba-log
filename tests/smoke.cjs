@@ -1327,6 +1327,11 @@ for(const date of [...Array(30)].map((_,i)=>'2011-06-'+String(i+1).padStart(2,'0
 }
 check('Daily Plan surfaces only matching, branch-gated next-rank Social Link dialogue references for an eligible datebook candidate',!!dailySocialAnswerMatch&&dailySocialAnswerMatch.html.includes(dailySocialAnswerMatch.answer.prompts[0].text)&&dailySocialAnswerMatch.html.includes('Candidate · not guaranteed')&&dailySocialAnswerMatch.html.includes('does not guarantee an appearance or rank-up'));
 b.state.links=savedLinks;b.state.club=savedClub;b.state.culture=savedCulture;b.state.date=savedDailyDate;
+b.state.date='2011-07-12';
+const pastDatebookState=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-07-11'));
+const upcomingDatebookState=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-07-15'));
+check('Datebook labels past selections as reference-only and near-future selections as upcoming',pastDatebookState.includes('Past date · reference only')&&upcomingDatebookState.includes('Upcoming · within seven days'));
+b.state.date=savedDailyDate;
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
