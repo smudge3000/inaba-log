@@ -1924,3 +1924,17 @@ Next work: finish the full date-by-date evening-hangout negative/positive audit,
 - Added three regression assertions. Research-only; no application loading or save changes.
 - Full-game date matrix remains unchanged pending date-complete audits. Existing 3,978-cell status totals are preserved.
 - Next: use the consolidated activity list to target unresolved early and late outing cells, then audit the invitation trigger/receipt/acceptance chain separately. Continue the date-by-date hangout and walkthrough reconciliations; do not promote candidate-only rows to verified coverage.
+
+
+## Early hangout and January outing audit checkpoint — 2026-12-03
+
+- Added `data/early-hangout-and-january-outing-date-audit.js`.
+- Audited all 18 early April/May per-link candidate dates (39 candidate rows) against the separate Golden Calendar night-availability matrix and the April/May SAMURAI GAMERS daily summaries.
+- Matrix comparison: six dates support all candidate evening slots; May 29 is conditional; May 20 and May 27 have mixed evidence; nine dates retain matrix omission/daytime/story-slot discrepancies. Do not call these exact optional scenes verified. The Golden Calendar is Japanese-guidebook-derived and warns of date/availability inaccuracies and conditions.
+- The eight consolidated TenSquare3 cross-section matches remain same-guide evidence, not independent confirmation.
+- January 14/21 Yukiko and January 31 Rise scooter-ride availability are independently cross-listed by the Nintendo Switch-labelled RagingTasmanian walkthrough. January 30 Naoto / Obatar remains same-guide-only. All four invitation trigger/receipt/acceptance chains remain unknown.
+- The documentation-only Actions run associated with the supplied `960f2ae...` commit failed 901/902 because the README overview repeated two unconfirmed character names. README wording has been neutralized; verify the next smoke run before calling the branch green.
+- The 3,978-cell status matrix remains unchanged: 1,417 / 435 / 1,504 / 166 / 100 / 12 / 344. The new audit is research-only and not app-loaded.
+- No PR #87 change, merge, deployment, live-site change, app integration, localStorage change or save-schema change occurred.
+
+Next: verify the fresh Actions run; continue resolving the nine early matrix discrepancies without converting omissions into negative findings; research the January 30 movie invitation chain; then continue December–February hangout reconciliation and the 306-date walkthrough/category backlog.
