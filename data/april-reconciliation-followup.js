@@ -131,13 +131,9 @@ const aprilMissableItemAudit = {
 
 const aprilShirokuExchangeAudit = {
   stockUnlockDate:"2011-04-18",
-  pubAvailability:"The Pub is available at night from April 17; the hostess initially declines service until the protagonist has acquired a jewel.",
-  visitTimingEvidence:[
-    {date:"2011-04-19",source:"hxchectorApril",claim:"If a jewel was obtained from a TV World battle on April 18, the April 19 walkthrough directs the player to visit the Pub that night."},
-    {date:"2011-04-20",source:"fandomShirokuGolden",claim:"The Fandom Shiroku article states that April 20 is the earliest date the protagonist can obtain a jewel and visit the Pub."}
-  ],
-  visitTimingStatus:"source_conflict_2011_04_19_vs_2011_04_20",
-  distinction:"April 18 is the listed stock-addition date, not automatic acquisition. Pub access, first jewel acquisition, sufficient inventory, and each separate exchange action are distinct. The April 19 versus April 20 earliest jewel-and-visit claim remains unresolved; do not select one date as definitive.",
+  pubVisitEvidence:{date:"2011-04-19",source:"hxchectorApril",claim:"The selected walkthrough visits the Pub to exchange a Tatsuhime Ladybug for Bread Crumbs and a Fishhook after obtaining a Gem from TV World on April 18. This establishes a Pub visit/bug trade route example, not a jewel-for-equipment exchange."},
+  jewelExchangeTiming:{status:"unresolved",secondaryClaim:{date:"2011-04-20",source:"fandomShirokuGolden",claim:"The Fandom Shiroku article says April 20 is the earliest date to obtain a jewel and visit the Pub for its jewel-exchange function."},limitation:"The April 19 hXcHector Pub visit is for the fishing-side-quest bug trade and does not contradict or confirm the first jewel-based equipment exchange date. No independently verified earliest jewel-exchange date is established in this pass."},
+  distinction:"April 18 is the listed stock-addition date, not automatic acquisition. Pub visit, bug-for-fishing-items trade, jewel acquisition, sufficient jewel inventory, equipment exchange action and actual item acquisition are distinct states.",
   exchanges:[
     {item:"Spring Boots",requirements:{"Magatsu Xandrite":8,"Kaiou Stone":1}},
     {item:"Inline Skates",requirements:{"Blue Quartz":5}},
@@ -148,7 +144,7 @@ const aprilShirokuExchangeAudit = {
   ],
   acquisitionRule:"Each exchange requires the listed jewel inventory and a separate player exchange action. Stock availability, jewel drops/other jewel acquisition, sufficient inventory, purchase/exchange and actual acquisition are distinct states.",
   sources:["megatenShirokuGolden","hxchectorApril","fandomShirokuGolden"],
-  status:"six_item_requirements_cross_checked_visit_timing_conflict_preserved",
+  status:"six_item_requirements_cross_checked_first_jewel_exchange_timing_unresolved",
   limitation:"The Golden-specific Pub table is the primary item/requirement reference; do not infer that all six exchanges can be completed on April 20 or that the player automatically owns any listed item."
 };
 
