@@ -52,6 +52,8 @@ const calendarCoverageSourceLabels = {
   gameRivAnswers: "GameRiv Persona 4 Golden classroom answers",
   gamefaqsVitaAnswers: "GameFAQs Persona 4 Golden School Questions guide (Vita)",
   gamefaqsActivitiesVita: "GameFAQs Persona 4 Golden Activities guide (Vita)",
+  megatenShirokuGolden: "Megami Tensei Wiki Shiroku Store / Pub Golden-specific stock and exchange tables",
+  megatenYomenaidoGolden: "Megami Tensei Wiki Yomenaido Bookstore Golden-specific book stock table",
   tenSquare3LunchXbsx: "TenSquare3 GameFAQs boxed-lunch guide (XBSX heading)",
   megatenCooking: "Megami Tensei Wiki Persona 4 Golden Cooking list",
   ludoJuly: "Ludo.guide Persona 4 Golden July walkthrough (community-verified; July 1–16)",
