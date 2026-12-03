@@ -350,3 +350,17 @@ The exact final branch head and its matching GitHub Actions smoke run are record
 
 The readiness audit must still inspect the underlying datebook/quest/answer/logistics consumers, classify information as ready, present-but-buried, partial, missing or source-scoped, and check the seven-day spoiler boundary. Do not claim readiness or change UI/canonical data during Phase 1.
 
+
+
+## November 2011 Phase 2 player-facing readiness review — in progress (2026-12-03)
+
+**Status: IN PROGRESS / NOT PASSED.** Phase 2 has added explicit classifications for all 390 November date/category cells and connected them to the central coverage function. The classifications remain conservative: non-exhaustive candidate indexes are not treated as proof of absence, and platform-specific sources are not presented as Switch capture.
+
+- **Answers:** canonical classroom/cooking entries cover Nov1, 4, 7, 11, 17, 22, 24, 25 and 26; exam answers cover Nov28–30. Nov1 classroom answer is Geometric shapes. The older Zoel wording remains a provenance caveat.
+- **Quest lifecycle:** Q54's player-facing objective now names the three-Steak-Skewer repeated-feeding sequence. Q55 retains Quest47 only as a provisional tracker value because Quest42 versus Quest47 remains unresolved. Q56 uses Quest2 as the stronger supported prerequisite; Q58 uses Quest33. Q57 retains Assault Signal x3, supported by the latest registered English Steam Community quest table, while contrary Fire Signal wording remains visible. Do not assert item-name equivalence.
+- **Deadlines:** keep the conservative Nov16 final-safe date for the time-limited quest group and the Nov20 Heaven rescue deadline prominent. Request appearance, acceptance, progress and completion remain distinct.
+- **Books, shopping and jobs:** book acquisition/ownership/reading remain distinct; Tanaka's itemized offers are Nov6/13/20, while Nov27 is programme-viewing only with no item pair. Job examples remain conditional, not accepted/completed shifts.
+- **Optional activities:** phone calls, invitation triggers, Day Invites, Nanako visits, rides and evening hangouts remain metadata-only and save/route dependent. No event content is exposed.
+- **Weather and walkthrough rosters:** current three-period weather is not fully corroborated by the active English source set; Neoseeker remains PC-labelled/indexed-only, TenSquare3 XBSX-labelled selected-route, Zoel Vita, and RPG Site/Steam Community platform-unspecified. None is direct Switch capture.
+
+Remaining gate work: confirm live-grid equality in Actions, inspect Daily Plan and quest consumers for all November-critical data, verify the seven-day reveal boundary and conditional-state labels, update aggregate coverage documentation from the runtime totals, then pass exact-head Actions smoke verification. Do not unblock December before all gates pass.

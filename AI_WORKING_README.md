@@ -2648,3 +2648,8 @@ Next: finish the explicit 31 × 13 status matrix and canonical coverage-grid int
 
 - When the user says they personally use a source, record it in the source register as a **user-used reference**. Preserve that practical role separately from independent evidence quality, author/publisher country, platform/build, and direct-access status.
 - Do not infer that a user-used reference qualifies for a restricted geographic/source-origin evidence pass. Verify the relevant page, attribution and platform before using its claims to adjudicate facts. If access is blocked, record the supplied URL and the access limitation without claiming to have inspected its contents.
+
+
+## Current continuation checkpoint — November Phase 2 authorized (2026-12-03)
+
+The user explicitly authorized Phase 2 to finish November, followed by December Phase 1. November remains OPEN until the formal 390-cell classifications reconcile to the central coverage grid, the separate player-facing readiness gate passes, regression tests pass, and exact-head GitHub Actions smoke verification succeeds. December remains BLOCKED until then. Reuse existing November English-language sources and the IGN tie-breaker policy; do not discover new sources or use videos. Preserve optional-event metadata-only handling, the seven-day spoiler boundary and platform labels. Always finish substantial updates with a fresh continuation prompt.
