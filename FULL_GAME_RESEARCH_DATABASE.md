@@ -501,3 +501,28 @@ This is a candidate index, not a complete early-calendar availability audit. Dat
 Added `data/late-calendar-evening-hangouts.js` as a research-only positive-candidate extraction from TenSquare3's per-Social-Link Optional Events index. It covers December 2011, January 2012 and February 2012 candidates across 12 Social Link/route records (Magician, Priestess, Chariot, Emperor, Lovers, Fortune, Strength/Football, Strength/Basketball, Hanged Man, Moon, Sun/Music and Sun/Drama). It retains sequence and previous-event requirements, rank and relationship gates, and the two Strength/Sun route distinctions. Ordinary nighttime rank-up candidates, phone calls, accepted outings and day-off invitations remain separate.
 
 The dataset is deliberately candidate-only: every positive row is `indexed_unverified`, conditional and non-exhaustive. It does not create negative findings for unlisted dates or change the 3,978-cell aggregate. The Strength tables contain a raw `03/01` entry embedded in the February list; the index preserves it as an unresolved source anomaly and does not normalize it to a playable date. TenSquare3 is XBSX-labelled shared Golden evidence, not direct North American Switch capture. Full negative/positive reconciliation and independent candidate comparisons remain outstanding.
+
+
+## Reconciled category status after late-hangout index — 2026-12-02
+
+The full smoke harness reports the same 306-date / 3,978-cell aggregate after the late-game candidate index: **1,417 not researched / 435 indexed-unverified / 1,504 verified no-entry / 166 conditional / 100 source conflict / 12 save-dependent / 344 source-cross-checked**. The new candidate index does not alter the matrix because it is not a date-complete availability audit.
+
+Current full-grid category counts (status order: not researched / indexed-unverified / verified no-entry / conditional / source conflict / save-dependent / source-cross-checked):
+
+| Category | 306-date status counts |
+|---|---|
+| Walkthrough references | 51 / 164 / 0 / 0 / 3 / 0 / 88 |
+| Evening hangouts | 42 / 100 / 103 / 18 / 20 / 0 / 23 |
+| Phone invitations | 148 / 10 / 136 / 3 / 9 / 0 / 0 |
+| Day Off Invites | 155 / 7 / 139 / 3 / 1 / 1 / 0 |
+| Invitation triggers | 147 / 12 / 130 / 6 / 10 / 1 / 0 |
+| Other optional outings | 111 / 54 / 101 / 33 / 5 / 1 / 1 |
+| Study activities | 0 / 0 / 278 / 19 / 2 / 0 / 7 |
+| Classroom/cooking | 95 / 27 / 119 / 3 / 0 / 0 / 62 |
+| Books | 152 / 12 / 133 / 4 / 0 / 1 / 4 |
+| Fusion forecasts | 46 / 1 / 124 / 0 / 5 / 0 / 130 |
+| Missables | 149 / 10 / 118 / 19 / 3 / 6 / 1 |
+| Shop stock | 159 / 24 / 89 / 15 / 4 / 0 / 15 |
+| Job shifts | 162 / 14 / 34 / 43 / 38 / 2 / 13 |
+
+The old shorthand “70-date walkthrough backlog” is not a complete measure of the current category. The recalculated 306-date grid contains 51 not-researched, 164 indexed/unverified and 3 conflict walkthrough rows; 88 are source-cross-checked. Keep the 34 partial date comparisons and 16 targeted Adachi checks as separate evidence sets. Neither partial set promotes an entire date's candidate roster to complete verification. The smoke suite also continues to enforce 75 unique Aug–Nov per-link hangout candidate dates and 46 source-scoped no-entry dates within that 122-date period.
