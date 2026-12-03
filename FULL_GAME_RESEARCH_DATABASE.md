@@ -3,10 +3,10 @@
 **Status:** Research foundation / architecture audit  
 **Scope adopted:** Persona 4 Golden full playable game calendar and reference systems  
 **Target build:** North American Nintendo Switch version; other platforms are supplementary evidence only  
-**Branch lineage:** Successor research branch based on the current PR #87 candidate  
-**Last audited:** 2026-12-02
+**Branch lineage:** `research/full-game-database-foundation`; PR #87 remains separate and untouched  
+**Last audited:** 2026-12-03
 
-**Current reconciled baseline (2026-12-02):** 306 dates × 13 categories = **3,978 cells**. Status totals (not researched / indexed-unverified / verified no-entry / conditional / source conflict / save-dependent / source-cross-checked): **1,417 / 435 / 1,504 / 166 / 100 / 12 / 344**. The 42-date early block (546 cells) is **462 / 8 / 41 / 6 / 4 / 0 / 25**; the preserved 192-date May 23–November 30 block (2,496 cells) is **955 / 389 / 787 / 79 / 93 / 9 / 184**; the 72-date late block (936 cells) is **0 / 38 / 676 / 81 / 3 / 3 / 135**. Earlier aggregate snapshots retained below are historical and superseded by this full-application reconciliation.
+**Current reconciled baseline (2026-12-03):** 306 dates × 13 categories = **3,978 cells**. Status totals (not researched / indexed-unverified / verified no-entry / conditional / source conflict / save-dependent / source-cross-checked): **1,400 / 435 / 1,520 / 197 / 70 / 12 / 344**. The 42-date early block (546 cells) is **462 / 8 / 41 / 6 / 4 / 0 / 25**; the preserved 192-date May 23–November 30 block (2,496 cells) is **938 / 389 / 803 / 110 / 63 / 9 / 184**; the 72-date late block (936 cells) remains **0 / 38 / 676 / 81 / 3 / 3 / 135**. Earlier aggregate snapshots retained below are historical and superseded by this full-application reconciliation.
 
 ## April 11–30 reconciliation checkpoint — 2026-12-02
 
@@ -19,6 +19,14 @@ April's 260-cell first-pass category review remains open. The current follow-up:
 - Retains unresolved April 24 route-specific phone rows and April 20/22/25/29 optional-evening discrepancies.
 
 This does not close April or change the 3,978-cell aggregate. Before May 1–22, finish source-scoped closure checks for ordinary candidates, optional outings, missables, classroom/cooking, job shifts and walkthrough references. Bookstore stock/prices and Golden Shiroku Store stock/prices are now itemized; purchase, exchange and reading remain separate player actions. Do not promote selected-route omissions to absence or claim direct North American Switch verification.
+
+## Current monthly closure status — 2026-12-03
+
+- April and May remain strictly deferred by the user; neither is marked complete by omission.
+- June 2011 is closed at 390/390 date/category cells with zero applicable not-researched cells. Do not reopen it.
+- July 2011 is closed at 403/403 date/category cells with zero applicable not-researched cells. See `data/july-13-category-month-closure-audit.js` for the 13-category breakdown, 18 source-conflict cells, source limitations and item/acquisition reconciliation.
+- August 2011 is the next eligible monthly research batch. Keep the one-entire-month-per-chat rule.
+- No application implementation, player save, localStorage/save schema, PR #87, merge or deployment was changed.
 
 ## 1. Purpose and scope authority
 
@@ -54,7 +62,7 @@ The repository is currently a compact static application with factual datasets i
 - The full route-inclusive date/category grid now covers 306 dates × 13 categories = 3,978 potential cells.
 - The original May 23–November 30 block retains 192 dates / 2,496 classifications. April 11–May 22 adds 42 dates / 546 cells. The December–March block has 72 dates / 936 cells, all explicitly classified with separate applicability and source-scope notes.
 - Previously reported full-grid snapshot (before the latest study/social-activity work): **1,786 / 219 / 1,393 / 158 / 94 / 12 / 316** in the standard status order. The preserved May–November baseline was previously reported as **1,324 / 134 / 717 / 71 / 85 / 9 / 156**. These snapshots are now in reconciliation: the current runtime summary differs, so neither should be treated as the final aggregate until category status derivation and regression assertions are reconciled.
-- The May–June and July audits, named candidate work, books, shop-stock, job-shift, invitation, outing and optional-evening audits already documented in PR #87 must not be restarted or discarded.
+- The existing May–June and July audits, named candidate work, books, shop-stock, job-shift, invitation, outing and optional-evening research must be reused rather than restarted. PR #87 remains a separate open draft and is not modified by this research branch.
 - The existing detailed daybook runs May 23–November 30. Later schedule/slot references exist separately, including an August 2011–March 2012 compact schedule index; those are not equivalent to complete date-by-date event research.
 - The existing Persona Index makes all 205 canonical names searchable, but detailed profiles currently cover a 90-profile base-level 1–40 slice; the other 115 are summary-only. Existing normal-fusion and fixed-special recipe research also focuses on in-range results.
 - The current skill catalogue represents natural skill definitions/progression for the existing Persona slice. Skill-card acquisition, full inheritance edge cases and recipe-specific inherited-skill routes remain incomplete or deferred.

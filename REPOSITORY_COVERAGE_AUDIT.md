@@ -1,19 +1,19 @@
 # Inaba Log — Repository Coverage Audit
 
-**Audit date:** 2026-12-02  
+**Audit date:** 2026-12-03  
 **Audited ref:** `research/full-game-database-foundation`  
-**Audited commit at start:** `1b6682bf5b08a692c0afed431b7026323c044100`  
+**Audited commit at start:** `c5ae79a44dc0c463f794ea2f6b3c3494fa675ff1`  
 **Purpose:** Establish the existing repository's factual-data inventory, canonical ownership, application consumers, measurable coverage and remaining research gaps before expanding the database.
 
 ## 1. Audit method and limits
 
 This audit inspected the 14 data modules loaded by `index.html`, all four `app/` modules, the main and lightweight HTML entry points, the smoke-test file, the smoke workflow, and the seven governing research/handoff documents. It then retrieved the recursive Git tree for the audited commit and verified the complete tracked-file inventory.
 
-The original tree response contained 42 entries and 37 blobs before the three research-only files `data/calendar-date-universe.js`, `data/early-calendar-research.js` and `data/late-calendar-research.js` were added. The current branch contains 40 tracked files (40 blobs plus the five tree entries). The original 37-blob inventory is augmented by three research-only files: `data/calendar-date-universe.js`, `data/early-calendar-research.js` and `data/late-calendar-research.js`. No additional `data/` or `app/` files were omitted from the tree audit.
+The original tree response contained 42 entries and 37 blobs before the three research-only files `data/calendar-date-universe.js`, `data/early-calendar-research.js` and `data/late-calendar-research.js` were added. The current branch contains 41 tracked files (41 blobs plus the five tree entries). The original 37-blob inventory is augmented by four research-only files: `data/calendar-date-universe.js`, `data/early-calendar-research.js`, `data/late-calendar-research.js` and `data/july-13-category-month-closure-audit.js`. No additional `data/` or `app/` files were omitted from the tree audit.
 
 Record counts below are structural counts from the checked-in source or the existing application coverage audit. They do not establish factual correctness, complete catalogues, platform verification or playthrough completion.
 
-**Current reconciled coverage (2026-12-02):** 306 dates × 13 categories = **3,978 cells**; status totals are **1,417 not researched, 435 indexed/unverified, 1,504 verified no-entry, 166 conditional, 100 conflicts, 12 save-dependent and 344 source-cross-checked**. The early 546 cells are **462 / 8 / 41 / 6 / 4 / 0 / 25**; the preserved 2,496-cell May–November subset is **955 / 389 / 787 / 79 / 93 / 9 / 184**; the late 936 cells are **0 / 38 / 676 / 81 / 3 / 3 / 135**. Older totals later in this audit are historical snapshots, not current values.
+**Current reconciled coverage (2026-12-03):** 306 dates × 13 categories = **3,978 cells**; status totals are **1,400 not researched, 435 indexed/unverified, 1,520 verified no-entry, 197 conditional, 70 conflicts, 12 save-dependent and 344 source-cross-checked**. The early 546 cells remain **462 / 8 / 41 / 6 / 4 / 0 / 25**; the preserved 2,496-cell May–November subset is **938 / 389 / 803 / 110 / 63 / 9 / 184**; the late 936 cells remain **0 / 38 / 676 / 81 / 3 / 3 / 135**. July closure contributes 403/403 classified cells with zero not-researched rows. Older totals later in this audit are historical snapshots, not current values.
 
 ## 2. Data-module inventory
 
@@ -26,7 +26,8 @@ Record counts below are structural counts from the checked-in source or the exis
 | `data/october-november-calendar.js` | 31 October + 30 November date records; weather, meetings, events, missables and invitation notes | Two monthly datebooks; not evidence that all activity categories are complete. |
 | `data/late-calendar.js` | 8 month definitions generating 199 date-keyed schedule entries (August–February plus March 20), plus weather and rank-choice metadata | Compact later schedule index; not a date-by-date December–March daybook. |
 | `data/expansion.js` | 31 July fact rows; 23 Social Link directory rows; 25 third-dungeon Shadow entries; weekday and slot metadata | Mixed legacy expansion data. Contains overlapping calendar, Social Link and enemy reference material. |
-| `data/calendar-coverage-audit.js` | 13 category definitions; 91 calendar source-label keys; 306 date labels × 13 categories | Canonical owner for full 3,978-cell date/category grid, evidence classifications and separate applicability states. |
+| `data/calendar-coverage-audit.js` | 13 category definitions; 92 calendar source-label keys; 306 date labels × 13 categories | Canonical owner for full 3,978-cell date/category grid, evidence classifications and separate applicability states. |
+| `data/july-13-category-month-closure-audit.js` | 31 July dates × 13 categories; item acquisition reconciliation and closure metadata | Research-only July monthly closure record; not loaded by the application. |
 | `data/daily-life.js` | 69 quest rows; 118 school-answer rows; 5 exam-event rows; 310 date-keyed weather records | Canonical owner for quest, classroom-answer, exam and legacy daily-weather facts. Expected catalogue denominators still require source confirmation. |
 | `data/bathhouse.js` | 10 floor records | Steamy Bathhouse floor, enemy and loot index. Does not constitute full dungeon coverage. |
 | `data/persona-index.js` | 90 full Persona profile records | Detailed profiles for the base-level 1–40 slice; not all 205 full profiles. |
@@ -47,7 +48,7 @@ The original recursive tree contained 37 blobs; the current branch contains 40 t
 - **Application modules (4):** `app/coverage.js`, `app/social-plan.js`, `app/social-progression.js`, `app/strategist.js`.
 - **Data modules (14 at tree audit):** `data/august-september-calendar.js`, `data/bathhouse.js`, `data/calendar-coverage-audit.js`, `data/daily-life.js`, `data/expansion.js`, `data/july-calendar.js`, `data/june-calendar.js`, `data/late-calendar.js`, `data/may-calendar.js`, `data/october-november-calendar.js`, `data/persona-fusion.js`, `data/persona-index.js`, `data/persona-skills.js`, `data/social-progression.js`.
 - **Tests and workflows:** `.github/workflows/smoke.yml`, `tests/smoke.cjs`.
-- **New research-only data files (added after the tree snapshot):** `data/calendar-date-universe.js`, `data/early-calendar-research.js`, `data/late-calendar-research.js`.
+- **New research-only data files (added after the tree snapshot):** `data/calendar-date-universe.js`, `data/early-calendar-research.js`, `data/late-calendar-research.js`, `data/july-13-category-month-closure-audit.js`.
 
 The tree contained no other files under `data/` or `app/`. The date-universe file is not referenced by `index.html` and does not alter runtime behavior.
 
@@ -604,3 +605,12 @@ Added `data/april-reconciliation-followup.js` as a research-only supplement to t
 Corrected the April 25 optional-evening matrix comparison: Strength is marked Night in the Golden Calendar and Kou/Daisuke appear in Neoseeker's night candidate list. This supports the slot, not proof of the optional event itself. April 20, April 22 and April 29 remain qualified conflicts/candidates.
 
 The April block remains a 260-cell first-pass review over the existing 3,978-cell grid. Aggregate totals and classifications are unchanged. Follow-up evidence now source-scopes special Study as no-entry in TenSquare3's per-link index; identifies the April 17 Jersey, Teddie's three item grants and Yosuke's ¥5,000 cash reward; itemizes conditional missables; records six Pub exchange requirements, eight Shiroku Store stock items/prices and three April 20 bookstore items/prices. Preserve the Daisuke 04/25 weekday conflict and unresolved first jewel-based equipment exchange date (hXcHector's April 19 visit is a fishing-side-quest bug trade; the Fandom source claims April 20 for jewel exchange). Remaining April gaps include optional-outing scope, April 24 route-specific phone ambiguity, April 29 early-clear availability, classroom/cooking, job shifts, ordinary candidate/route reconciliation and walkthrough-reference evidence. Research-only follow-up files are not loaded by the application and do not affect saves or runtime behavior.
+
+
+## July 2011 monthly closure — 2026-12-03
+
+The new research-only file `data/july-13-category-month-closure-audit.js` records the complete 31-date × 13-category denominator (403 cells), all category classifications, item/acquisition distinctions and remaining source limitations. July status totals are **0 not researched / 35 indexed-unverified / 235 verified no-entry / 18 source conflicts / 69 source-cross-checked / 45 conditional / 1 save-dependent**.
+
+The 17 formerly unresearched cells were all Fusion Forecast dates and now have source-scoped no-forecast findings. The 31 job-shift rows are conditional candidates; the Pub Dishwasher gate/pay disagreement is localized within the job detail. July 26 Jack Frost Doll rotation/permanent-missable semantics remain a source conflict. The 15 July 17–31 walkthrough rows remain indexed/unverified because Neoseeker direct retrieval is blocked and independent sources are not exhaustive candidate rosters. The 18 shop-stock rows remain indexed/unverified for the same non-exhaustive inventory reason.
+
+April and May were not touched or marked complete; June was not reopened. August is the next eligible month. PR #87 remains separate and unmodified. No application implementation, player save, localStorage/save schema, merge or deployment was changed.

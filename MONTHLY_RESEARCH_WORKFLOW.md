@@ -7,7 +7,14 @@
 - **April 2011 and May 2011 are strictly deferred.** The user has completed gameplay for both months and does not want research time spent on them right now.
 - Do not reopen, audit, reconcile, expand, or otherwise work on April or May unless the user explicitly asks.
 - Preserve every existing April/May research record, conflict, source note, status and aggregate. "Skip" means no new work, not delete or mark the research complete.
-- Resume chronological research at **June 2011**.
+- June and July 2011 have passed their monthly closure gates. Resume chronological research at **August 2011**. April and May remain strictly deferred.
+
+## Current monthly position — 2026-12-03
+
+- April and May are strictly skipped by user request; do not research or alter them.
+- June closure passed at 390/390 cells; do not reopen.
+- July closure passed at 403/403 cells with zero applicable `not_researched` cells; see `data/july-13-category-month-closure-audit.js`.
+- August is the next eligible month. Do not begin August in a July closure chat.
 
 ## One-month-per-chat completion rule
 
@@ -37,12 +44,12 @@ Use a practical stopping rule: exhaust reasonable independent sources and direct
 1. Re-fetch the branch head and latest Actions run. Confirm the correct research branch.
 2. Read `README.md`, `ROADMAP.md`, `SOURCES.md`, `AI_WORKING_README.md`, `FULL_GAME_RESEARCH_DATABASE.md`, `REPOSITORY_COVERAGE_AUDIT.md`, this workflow, and the current month’s data/audit files.
 3. Respect the skip boundary: April and May are out of scope unless explicitly reauthorized.
-4. Work on the earliest not-yet-closed month, currently June 2011. Inspect all 13 categories and all applicable dates, not just the category that prompted the last handoff.
+4. Work on the earliest not-yet-closed month, currently August 2011. June and July are closed; do not reopen them. Inspect all 13 categories and all applicable dates, not just the category that prompted the last handoff.
 5. Reconcile the entire month's outstanding list in one consolidated pass. Keep gameplay spoilers out of hangout descriptions; hangout research is metadata-only.
 6. Update canonical data and source ledger without duplicating existing facts. Preserve target platform as North American Nintendo Switch; label Vita/XBSX/PS4/PC/guidebook material as supplementary.
 7. Update the month audit, closure record, README/roadmap/working handoff as appropriate. Do not inflate or alter aggregate counts without row-level support.
 8. Run or await the smoke workflow, then verify it passed on the exact final commit. Report the exact SHA and run URL.
-9. Only after the closure gate passes, identify the next month. Current sequence: **June → July → August → September → October → November**. December 2011–March 2012 remain closed unless new evidence justifies reopening.
+9. Only after the closure gate passes, identify the next month. Current sequence: **August → September → October → November**. June and July are closed; December 2011–March 2012 remain closed unless new evidence justifies reopening.
 10. End the chat with a fresh copy-ready continuation prompt that starts with the next eligible month and explicitly carries forward the April/May skip and one-month closure rule.
 
 ## Scope and safety constraints
