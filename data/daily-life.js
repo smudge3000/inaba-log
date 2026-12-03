@@ -537,84 +537,84 @@ const quests=[
   "What Was That in the Movie?",
   "2011-09-02",
   "Okina · film fan",
-  "Speak with Ms. Sofue at school 2F",
+  "Ask Ms. Sofue on Classroom Building 2F, then return to the Film Buff Girl",
   "Mystical Scarab",
   [],
   [
    "Okina"
   ],
   "",
-  ""
+  "Unlock Okina City through scooter progression. Accept from the Film Buff Girl outside 30 Frame, ask Ms. Sofue, then return to the giver for the Mystical Scarab. No deadline is listed."
  ],
  [
   42,
   "Riddle Senpai Returns!",
   "2011-09-02",
   "School 3F · Funky Student",
-  "Quiz options 1, 2, 2, 2",
+  "Answers: Group A; Human Motion; Group B; Indefinite Articles",
   "Snuff Soul",
   [
    1
   ],
   [],
   "",
-  ""
+  "Requires Quest 1. Speak to the Funky Student on Classroom Building 3F and give the four answers in order for a Snuff Soul. No deadline is listed."
  ],
  [
   43,
   "Experiments in Telepathy",
   "2011-09-05",
   "South shopping street · older twin",
-  "Relay messages to younger twin at riverbank",
+  "Relay the message to the Younger Twin at Samegawa Riverbank, then return to the Older Twin",
   "5 Dokudami Tea",
   [
    30
   ],
   [],
   "2011-11-16",
-  "Conservative target: complete by November 16. RPG Site lists a cutoff before November 17; the Golden quest page lists availability through November 23."
+  "Complete by November 16 as the conservative last-safe target. RPG Site and GameRiv say before November 17; the Golden quest page lists availability through November 23. Return to the Older Twin for 5 Dokudami Tea."
  ],
  [
   44,
   "Extracurricular Activities Part 2",
   "2011-09-20",
   "School 2F · Ms. Sofue",
-  "Culurium: Steel Machine, dungeon 4, 8–9F",
+  "Culurium from Steel Machine in Void Quest (8–9F; some sources list 9–10F)",
   "2 Mystical Scarab",
   [
    17
   ],
   [],
   "",
-  ""
+  "Requires Quest 17. Accept from Ms. Sofue on Classroom Building 2F; return Culurium for 2 Mystical Scarab. The item is a rare drop, not Steel Machine's ordinary Tungsten; floor-band references differ."
  ],
  [
   45,
   "A Test of Literary Memory",
   "2011-09-26",
   "South shopping street · reader",
-  "Quiz options 3, 2, 2, 2",
+  "Answers: Judo medalists' names; How one should live as a punk; 2 pages per pest; Me",
   "Who Am I?",
   [
    40
   ],
   [],
   "",
-  ""
+  "Requires Quest 40. Complete all four answers in order to receive Who Am I? RPG Site and the Books catalogue date the quest to September 26; the Golden Calendar/selected route lists September 27. No deadline is listed."
  ],
  [
   46,
   "Desk Refurbishing Part 3",
   "2011-09-28",
   "Practice building 2F · student",
-  "Furious Gigas, dungeon 5, 3–4F; retain 3 Proof of Passion",
+  "Retain 3 Proof of Passion from Furious Gigas in Secret Laboratory (3–4F; floor detail varies by source)",
   "Bead",
   [
    28
   ],
   [],
   "",
-  "Keep material"
+  "Requires Quest 28. Return all 3 Proof of Passion to the Homely Student in Practice Building 2F for a Bead; these are materials, so do not sell them before hand-in. The canonical quest owner uses September 28; the Megami Tensei Wiki lists September 29. No deadline is listed."
  ],
  [
   47,
