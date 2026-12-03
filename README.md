@@ -411,3 +411,12 @@ Added `data/october-tanaka-date-conflict-followup.js`. The October 30 bundle pai
 
 
 - **October 13-category review closed (Dec 3):** added `data/october-13-category-month-closure-audit.js`. All 31 October dates were reviewed across all 13 categories (403 date/category cells). October is closed for this reconciliation pass, with source conflicts and save-dependent states preserved. The 3,978-cell coverage ledger and aggregate totals are unchanged. Continue to November without treating unresolved October claims as settled. Note: the Oct 12 Study marker and separate Oct 12 Kanji movie-outing candidate come from different TenSquare3 indexes; Oct 1 remains a separate Kanji movie-text trigger candidate. Tanaka Oct 30/31 remains one bundle pair with competing dates, not two broadcasts.
+
+
+### November 2011 month-level review closed — 2026-12-03
+
+Added `data/november-13-category-month-closure-audit.js`. All 30 dates were reviewed across all 13 categories (390 date/category cells). The audit reconciles Adachi's Nov1 checkpoint, quest-date/prerequisite/reward conflicts, Nov16/17 cutoff, Nanako visit candidates Nov22–27, invitation-state distinctions, optional hangout metadata, books, fusion forecasts, Tanaka offers, costumes and job examples. Conflicts and save-dependent states remain explicit; no coverage-ledger totals changed.
+
+### December 2011 month-level review closed — 2026-12-03
+
+Added `data/december-13-category-month-closure-audit.js`. All 31 calendar labels were reviewed across all 13 categories (403 cells). Dec27–30 are fixed skipped labels (52 cells not applicable), leaving 27 route-inclusive dates / 351 applicable cells. The audit separates Dec1–7 story/exam restrictions, Dec8 access, Dec9–23 Magatsu-clear-dependent free time, Dec22/23/24 distinct deadlines, Dec25/26 story restrictions and Dec31 event. The early-clear destination conflict Dec23/24 remains open. No coverage-ledger classifications or aggregate totals changed.
