@@ -2990,3 +2990,36 @@ This distinction is intentional: a source can be useful in the user's personal w
 - The [IGN June 9th page](https://www.ign.com/wikis/shin-megami-tensei-persona-4-golden/June_9th) remains registered as the user's personally used reference. Direct page access remains blocked in this environment; contributor attribution, page contents and platform/build are still unverified. It is not eligible to settle a November claim under the US-only filter until those details are independently established.
 - No new date-level November fact was confirmed in this pass. The US-authored PC Gamer answer reference remains the only currently verified US-authored editorial source in the November register; it is not a playthrough and does not establish daily activity availability.
 - No formal classifications, canonical data, coverage totals, application code, UI, tests or save structures changed. November remains OPEN; December remains BLOCKED.
+
+
+## Active November source-policy correction — 2026-12-03 (supersedes earlier US-only/video lead)
+
+The user's latest direction narrows the workflow to **reuse, not source discovery**. This section is the active rule for the November research pass and supersedes the earlier US-only origin filter and the creator-playthrough lead recorded below for historical provenance.
+
+### Accepted active evidence pool
+
+- Use the existing English-language guide websites and references already registered in this file. Do not search for or add new websites, creators, guides or sources.
+- **IGN is an accepted practical reference.** The user personally uses IGN's Persona 4 Golden day pages, including the registered June 9 page. Do not reopen whether IGN belongs in the source pool. When a relevant page is accessible, inspect the claim being used and record what the page actually establishes. User use of IGN establishes its practical relevance, not a platform/build claim for every page.
+- Use the existing Switch-specific references where applicable. Preserve the source's actual platform label and limitations. Keep Vita, Xbox/XBSX, PC, platform-unspecified, shared Golden and Switch evidence distinguishable. A source is not direct Switch capture unless the source itself establishes that.
+- The previous US-only publisher/creator-origin filter is withdrawn. Do not apply it to the active November research. Existing English-language sources from the registered pool may be used with their documented provenance and platform caveats.
+
+### Explicit exclusions
+
+- No video guides, YouTube walkthroughs, creator playthroughs, episode metadata, descriptions, transcripts or video-derived evidence.
+- Stop all JohneAwesome research. The earlier creator-origin and episode-metadata notes are retained solely as historical provenance and are not an active research lead or admissible evidence for the current pass.
+- Japanese-language/Japanese-guidebook material is not part of the active English-language source pass. Existing historical notes remain in the record but must not be used to expand the active source pool.
+
+### November progress and remaining evidence boundaries
+
+The existing source register and dated follow-ups already contain the November source comparisons. Reuse those findings rather than repeating settled checks. The current research task is date-level reconciliation across the existing 30-date review, not bibliography growth. In particular:
+
+- Preserve the currently documented Quest 53 earliest-date disagreement (October 31 versus November 1) and distinguish first availability from a later walkthrough mention.
+- Preserve Quest 54's November 1 earliest listed date alongside later route/daybook mentions and its Okina access condition; do not conflate availability, access, acceptance and progress.
+- Keep Quest 55's Quest 42 versus Quest 47 prerequisite conflict unresolved. Existing English references support both sides and guide ancestry is not fully established.
+- Keep Quest 56's Quest 1 versus Quest 2 conflict visible.
+- Quest 57's English reward identity currently favours **Assault Signal x3** based on the directly inspected Japanese Golden item register's Quest 57 mapping together with the English Steam Community quest table; retain Fire Signal as contrary source wording rather than erasing it.
+- Keep Quest 58's Quest 33 versus Quest 19 prerequisite discrepancy visible.
+- Keep November 27 Tanaka programme viewing separate from purchase availability. Existing sources do not establish a November 27 item pair; do not invent one or treat a missing item-table row as proof that no programme could be viewed.
+- Daily candidate rosters, selected-route job examples, shop inventory, and invitation receipt/acceptance/completion remain subject to their documented indexing, route, platform and save-state limitations. Do not promote a selected route to universal availability.
+
+No new source was added by this policy correction. No formal date/category classifications, central coverage totals, canonical gameplay data, application code, UI, tests or save structures were changed. November remains OPEN; December remains BLOCKED.
