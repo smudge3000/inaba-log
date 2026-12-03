@@ -1854,3 +1854,11 @@ The source registry already contains the TenSquare3 Social Activities Breakdown,
 - Thirty-four sample walkthrough comparisons retain separate daytime and nighttime candidate pools. They compare specific selected-route actions against candidate lists but do not certify an entire date's candidate set. The sixteen Adachi checks remain a separate targeted audit.
 
 The July 17–31 independent event-anchor audit does not change any of the fifteen row classifications.
+
+
+## Early-calendar optional evening hangout candidates — 2026-12-02
+
+- `tenSquareOptionalEvents`: [GameFAQs — TenSquare3, Social Links - Optional Events: Base Values and Responses](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses) (version 2.8.7, updated 2025-12-18; accessed 2026-12-02). The per-Social-Link tables explicitly distinguish Evening Hangout rows from Phone Call, Day, Study, Story Event, Class and Boxed Lunch rows, and mark follow-up sequences with “See Previous Hangout.” The source lists separate Football/Basketball Strength routes and Music/Drama Sun routes. It is XBSX-labelled shared Golden evidence, not direct North American Switch capture.
+
+The first early-calendar extraction is recorded in `data/early-calendar-evening-hangouts.js`: 18 unique positive candidate dates across eight character/route records. It preserves sequence and known rank/relationship gates. This is positive-candidate indexing only; absence from the extracted set is not a negative finding, and the records are not guaranteed appearances. Keep these events separate from ordinary evening rank-up candidates and from phone/day-off/movie/scooter invitation systems.
+
