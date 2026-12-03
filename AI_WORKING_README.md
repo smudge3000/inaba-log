@@ -2082,3 +2082,8 @@ Added `data/october-quest-and-school-evidence-audit.js`. It records Quest 46–5
 ## Dec 2 research continuation — October optional-event candidates
 
 Latest branch update adds `data/october-optional-event-candidate-followup.js`. Treat it as a positive-only index of TenSquare3 XBSX-labelled optional evening event rows. Preserve sequence A/B requirements, route alternatives, rank/relationship conditions, and the distinction between optional evening events and ordinary rank-up availability. Phone-call bonus rows conditioned on an accepted invite do not establish the trigger, receipt, acceptance or completion. No hangout narrative may be added. Missing rows are unknown, not unavailable. Do not change the coverage ledger from this index. Finish October's remaining categories before moving to November; December remains later in chronological order.
+
+
+## Dec 2 follow-up — October weekly Social Link rules
+
+New file: `data/october-rank-up-schedule-rules-followup.js`. This is a metadata-only transcription of TenSquare3's general Social Link availability table. Use weekday/weather/investigation/exam restrictions as filters, not as guaranteed candidates. Preserve story/year exceptions, rank-dependent Jester time slots, links without fixed weekly schedules, and the separate Golden calendar matrix. Do not infer exact dates for the Strength/Sun pre-exam restriction; the source does not define its boundary. Do not convert blank calendar cells or source omissions into negative findings. October remains the only active month until its 13-category audit is sufficiently reconciled.
