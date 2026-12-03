@@ -63,6 +63,7 @@ const calendarCoverageSourceLabels = {
   kadfcVita: "KADFC Persona 4 Golden walkthrough (Vita guide)",
   playstationTrophiesPs4: "PlayStationTrophies Persona 4 Golden trophy guide (PS4 reference)",
   gamefaqsSwitchListedVitaGuide: "GameFAQs guide listed under Switch; guide body identifies Vita",
+  ps4GameplayJan2026: "SegaJAM Persona 4 Golden PS4 gameplay recording (January 14 and 21 Yukiko Hot Springs scenes; timestamped observation)",
   steamBooks: "Steam Community All Equipment + Books guide",
   hXcHectorBooks: "hXcHector Persona 4 Golden Books guide",
   rpgSiteQuestGuide: "RPG Site Persona 4 Golden Quests guide",
