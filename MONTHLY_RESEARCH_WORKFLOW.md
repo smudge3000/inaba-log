@@ -21,13 +21,13 @@ The daily view should prioritize critical missables/deadlines, exact answers and
 - **April 2011 and May 2011 are strictly deferred.** The user has completed gameplay for both months and does not want research time spent on them right now.
 - Do not reopen, audit, reconcile, expand, or otherwise work on April or May unless the user explicitly asks.
 - Preserve every existing April/May research record, conflict, source note, status and aggregate. "Skip" means no new work, not delete or mark the research complete.
-- June and July 2011 have passed their monthly closure gates; August's closure and separate readiness gate are complete; September is closed at 390/390 with readiness PASS; October is formally closed at 403/403 with central coverage reconciliation and readiness PASS. November 2011 is the active Phase 2 implementation/verification month and remains OPEN; December is BLOCKED until all November gates pass. April and May remain strictly deferred.
+- June and July 2011 have passed their monthly closure gates; August's closure and separate readiness gate are complete; September is closed at 390/390 with readiness PASS; October is formally closed at 403/403 with central coverage reconciliation and readiness PASS. November 2011 is the active Phase 2 implementation/verification month. Its 390 date/category classifications now reconcile to the central grid; the separate player-facing readiness gate and exact-head passing smoke run remain open. December is BLOCKED until all November gates pass. April and May remain strictly deferred.
 
 ## Current monthly position — 2026-12-03
 
 - April and May are strictly skipped by user request; do not research or alter them.
 - June and July remain closed; August's research closure and separate player-facing readiness gate are complete; September is closed at 390/390 with readiness PASS; October is formally closed at 403/403 with central coverage reconciliation and readiness PASS.
-- November 2011 is the active Phase 2 implementation/verification month and remains OPEN. December is BLOCKED until all November gates pass.
+- November 2011 is the active Phase 2 implementation/verification month. Its 390 date/category classifications now reconcile to the central grid; the separate player-facing readiness gate and exact-head passing smoke run remain open. December is BLOCKED until all November gates pass.
 - The November source-scope review and subsequent source follow-ups are evidence inputs only. Formal 390-row date/category classification, central coverage reconciliation and the separate player-facing readiness gate remain pending.
 - The active work phase is research/documentation only. Do not begin implementation or smoke testing until the user explicitly authorizes the transition.
 
