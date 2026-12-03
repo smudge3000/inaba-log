@@ -590,3 +590,8 @@ A research-only audit now reviews 17 late-calendar labels × 13 categories = 221
 February 1–5 distinguish ordinary/conditional activity slots, the February 4 homework continuation and restricted evening, the February 5 Tanaka broadcast, and dated optional-event candidates. February 6–10 are exam-restricted; February 10 is the final exam day. February 11–12 are ski-trip story dates. February 13 is conditional Marie/Hollow Forest access after the Aeon Rank 10 and January 2 Margaret prerequisites; source wording is retained. February 14 is exam-results/Valentine's event date. The Valentine's invitation trigger conflict remains February 13 (Neoseeker) versus February 14 (TenSquare3 and Zoel Vita guide). February 15 is a story transition, not a free-time date.
 
 March 19 is packing/departure preparation after the 32-day February 16–March 18 skip. March 20 is the final playable day. Farewell activity remains metadata-only. March 21 remains a source outlier. No direct North American Switch capture is claimed. No aggregate coverage totals changed; no tests were run.
+
+
+## 2026-12-03 — April first-pass research audit inventory
+
+Added research-only `data/april-13-category-research-audit.js`. It records 20 April date labels × 13 categories = 260 first-pass review cells. The file is not loaded by the application and does not change the central coverage grid, any category status, denominator or aggregate totals. It is a source-reconciliation/triage record, not a month-closure dataset. The early-calendar foundation still requires April and May category-level work before the earliest-calendar block can be considered reconciled.
