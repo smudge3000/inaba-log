@@ -442,3 +442,8 @@ January's separate per-link Optional Events index has positive evening-hangout c
 ## Late-calendar month-level closure — February and March (2026-12-03)
 
 February 1–15 and March 19–20 have now been reviewed across all 13 research categories in `data/february-march-13-category-month-closure-audit.js`: 17 date labels and 221 date/category review cells. February's 15 dates account for 195 cells; March 19–20 account for 26. February 16–March 18 remain a fixed 32-day story skip, not additional free-time dates. February 15 is a story transition, March 19 is packing/departure preparation, and March 20 is the final playable day. The February 13/14 Valentine's invitation trigger conflict remains unresolved. Marie/Aeon and January 2 Margaret prerequisites retain source-specific wording. Optional hangouts, homework, ski-trip activity, Valentine's invitations and farewell activity remain metadata-only. This closes the late-calendar month-level reconciliation; it does not change the 3,978-cell aggregate or claim direct Switch capture.
+
+
+## Full-game research continuation — 2026-12-03
+
+The late-calendar month-level reconciliation is complete through February 1–15 and March 19–20. The next chronological research block is April 11–30, then May 1–22. The new `data/april-13-category-research-audit.js` is a first-pass 260-cell review only; it does not change the 3,978-cell central evidence ledger or claim April closure. See `FULL_GAME_RESEARCH_DATABASE.md` and `AI_WORKING_README.md` for the current handoff and remaining April tasks.
