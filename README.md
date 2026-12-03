@@ -359,3 +359,7 @@ The research branch gained a research-only cross-check index for TenSquare3's co
 
 Three January ride dates are cross-listed by a Nintendo Switch-labelled walkthrough. An independent PS Vita walkthrough also lists the January movie outing and the January 31 hot-spring outing; the exact invitation mechanics remain unresolved. The full 3,978-cell aggregate has not been changed.
 The late-game research also records the two-night final evening-hangout split in early February: three choices on each of two dates, corroborated across the detailed daily route and consolidated index within the same guide. Relationship variants are noted, but the exact selected choice and independent confirmation remain unresolved. This does not complete the broader December–February hangout audit.
+
+### January outing evidence follow-up — 2026-12-02
+
+A timestamped PS4 gameplay recording independently shows Yukiko's Hot Springs outing completed on January 14 and January 21. The research records this separately from the Switch-indexed/Vita-body availability guide. Invitation trigger, receipt and acceptance remain unestablished; no full-grid classification changed.
