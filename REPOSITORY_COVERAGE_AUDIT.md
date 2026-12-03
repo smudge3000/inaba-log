@@ -465,7 +465,7 @@ The detailed TenSquare3 February walkthrough and its consolidated Social Activit
 These final group events remain distinct from the ordinary per-Social-Link Optional Events candidates on the same dates. No independent Switch capture or accepted player choice is established. The Strength `03/01` source anomaly remains unresolved. This is a two-date addition to the late-game research, not completion of the 41-date December–February audit.
 
 
-## Early hangout and January outing clarification — 2026-12-03
+## Early hangout and January outing clarification — 2026-12-02
 
 The 18-date / 39-row early candidate audit remains unchanged. Direct TenSquare3 Optional Events evidence confirms Yosuke April 22/29, the May Yosuke and Yukiko A/B sequences, and the mutually exclusive Ayane/Music versus Yumi/Drama Sun candidates on May 20/27. The Day markers in the Golden Calendar refer to ordinary Social Link schedule availability; they do not negate optional evening scenes. “See Previous Hangout” remains attached only to explicit follow-up rows.
 
@@ -476,6 +476,6 @@ January 14/21 Yukiko scooter rides are availability-only; January 30 Naoto/Obata
 The 41-date December–February per-link candidate audit remains separate from the February 1/2 three-character final-hangout groups. The Strength 03/01 raw-date anomaly remains unnormalized. No 3,978-cell totals changed.
 
 
-## Full-game walkthrough-reference coverage recalculation — 2026-12-03
+## Full-game walkthrough-reference coverage recalculation — 2026-12-02
 
 The dedicated 306-date `walkthroughReferences` category currently totals **51 not researched / 164 indexed-unverified / 3 source conflicts / 88 source-cross-checked**. These four states sum to all 306 date rows. The 34 selected-route comparisons and 16 targeted Adachi checks remain separate partial/targeted evidence and are not counted as full-date verification. Search-indexed Neoseeker excerpts remain indexed/unverified where direct date-specific evidence is unavailable. This does not alter the 3,978-cell aggregate (1,417 / 435 / 1,504 / 166 / 100 / 12 / 344).
