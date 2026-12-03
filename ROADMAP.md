@@ -4,13 +4,19 @@
 
 - April and May 2011 are strictly skipped unless the user explicitly reauthorizes either month. Do not restart, extend or reopen their research.
 - June and July 2011 remain closed. Retrospective walkthrough-readiness work is presentation-only and must not alter their 13-category closure records or aggregate classifications.
-- August 1–31 research closure and separate player-facing readiness gate are complete. September 1–30 is closed at 390/390 with player-facing readiness PASS. October 1–31 is the only active research month: the existing 403-cell review is not yet a formal closure because explicit per-cell classifications, canonical coverage-grid reconciliation and player-facing readiness remain open. November is blocked.
+- August 1–31 research closure and separate player-facing readiness gate are complete. September 1–30 is closed at 390/390 with player-facing readiness PASS. October 1–31 is formally closed: 403/403 classifications, central coverage reconciliation and player-facing readiness PASS; exact-head smoke #2056 passed 1,039/1,039 on `9b595fd3fcabf773c104475ceb33e86da94956f3`. November 1–30 is the active research month and remains OPEN. The source-scope review and December 3 source follow-ups are useful evidence, but formal 390-row classifications, central coverage reconciliation and player-facing readiness are still pending. December is blocked.
 - The daily walkthrough priority layer is published to GitHub Pages through UI-only PR #88 (merge `cb882a6d789aaec9bcb0e4b55504f15826ddf06e`; live main SHA `e884562e3ed4f23d74eaf7c94283e095faf6cafb`; Pages deployment #135 succeeded). The accumulated research branch was not merged wholesale. PR #87 remains separate, open and untouched.
 
 
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
 
 ## Authoritative current checkpoint - v0.8.25 live; October closed; November research in progress (2026-12-03)
+
+### November research phase update — 2026-12-03
+
+- Research has been expanded with directly opened Golden classroom-answer and quest guides, the XBSX-labelled TenSquare3 November daybook, book list, optional-event index, Fusion Forecast and Tanaka offer pages, plus additional community quest references.
+- New source notes are recorded in `SOURCES.md`. Key retained discrepancies include the November 1 classroom-answer chronology, Quest 54 earliest availability versus selected-route acceptance, Quest 56 prerequisite (Quest 2 is better supported but RPG Site says Quest 1), Quest 57 reward wording (Fire Signal versus Assault Signal), Quest 58 prerequisite, and the November 27 TV programme listing.
+- This phase is research/documentation only. No application implementation, formal coverage classifications, central coverage changes, smoke tests, UI changes or player-facing readiness decision were made. Keep November OPEN and December BLOCKED until the later technical and closure phase passes.
 
 ## Permanent player-facing walkthrough quality requirement — 2026-12-03
 
