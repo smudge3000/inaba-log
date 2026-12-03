@@ -46,7 +46,7 @@ If repository documents disagree, identify the conflict and use the newest expli
 ## 5. GitHub workflow and change boundaries
 
 - Work in the user-specified repository and branch. Verify the current branch state before writing; never assume an old SHA is still current.
-- Respect the requested task type. Research-only means research and documentation only: no application implementation, tests, commits or pushes unless the user separately authorizes them.
+- Respect the requested task type and the user's phased workflow. During the research phase, do evidence gathering, source reconciliation and documentation only. Do not edit application code, canonical datebook/gameplay data, formal coverage classifications, UI, tests or save/localStorage structures, and do not run smoke tests. Documentation edits and documentation-only commits/pushes are allowed when the user asks to update the repository or has authorized those updates. A push may automatically trigger GitHub Actions; report that result accurately, but do not rerun or repair tests during the research phase. Keep research and implementation changes in separate commits where practical. Do not begin implementation or smoke testing until the research phase is complete enough to hand off and the user explicitly authorizes the transition.
 - Change only files necessary for the explicitly requested task. Do not restart completed work or overwrite evidence without checking its provenance.
 - Never merge, close, retarget or otherwise alter a pull request, publish a release, deploy, or change the live site without explicit user authorization.
 - Do not change save/localStorage schemas, personal progress defaults or stored user data without explicit authorization.
@@ -54,7 +54,15 @@ If repository documents disagree, identify the conflict and use the newest expli
 - GitHub Pages is the hosting target. Never use Netlify.
 - When the user asks for a repository change and authorizes a commit, make the change directly in GitHub and report the exact file, branch and resulting commit. Do not make the user download files to apply routine repository updates.
 
-## 6. Unfinished work, conflicts and handoffs
+## 6. Research-first phased workflow
+
+- **Phase 1: research and evidence reconciliation.** Work from existing research; identify the remaining evidence gaps; inspect and compare relevant sources; preserve platform, date, route, access and confidence limitations; and update `SOURCES.md`, `README.md`, `ROADMAP.md` and relevant research notes so the repository remembers what was learned. Do not repeat completed checks without new material evidence.
+- During Phase 1, do not edit application code, canonical datebook/gameplay records, formal date/category coverage classifications, central coverage aggregates, UI, tests, save/localStorage schemas or personal progress. Do not run smoke tests. Research may span more than one chat; continue the same month from the latest evidence rather than forcing premature closure in one session.
+- Documentation-only commits and pushes are permitted when the user asks for repository updates or has authorized them. Keep them clearly labelled as documentation/research commits. GitHub Actions may run automatically after a push; record its exact result and failure reason, but do not rerun tests or make test/code fixes during Phase 1.
+- **Phase 2: implementation and verification.** Only after the research work has been reconciled and the user explicitly authorizes the transition may implementation begin. At that point, update the canonical data/coverage owners and player-facing UI as appropriate, update regression tests, run the required smoke checks, and verify the exact final branch head and matching Actions result. Do not assume authorization to implement merely because research looks complete.
+- Keep November OPEN and December BLOCKED until both formal monthly research closure and the separate player-facing walkthrough-readiness gate genuinely pass. A research summary or documentation update alone cannot close the month.
+
+## 7. Unfinished work, conflicts and handoffs
 
 - Keep unfinished work explicitly open or blocked. Do not mark a month, category, evidence item or readiness gate complete merely because time has passed or a field is empty.
 - Preserve unresolved source conflicts and explain what evidence would resolve them. Do not silently promote uncertain findings.
@@ -64,7 +72,7 @@ If repository documents disagree, identify the conflict and use the newest expli
 - Continuation prompts should normally contain only the repository URL, branch, instruction to read the four governing files, current high-level task, and essential change restrictions. Do not repeat permanent rules already stored here. Never include game/plot details or gameplay spoilers in the prompt.
 - Do not update this instruction file for ordinary research progress. Change it only when a permanent instruction or user preference changes.
 
-## 7. Minimal continuation prompt
+## 8. Minimal continuation prompt
 
 Use this pattern when the user wants to continue work in a new chat:
 
@@ -96,6 +104,8 @@ Current task: [state the current task and scope].
 - Reuse the existing November datebook, category review, source comparisons and canonical data. Do not restart completed source checks. The December 3 follow-up directly opened RPG Site and SteamSolo for several outstanding source disagreements; see the new November follow-up section in SOURCES.md and sourceFollowups in the month audit. Distinguish datebook candidates from guaranteed availability and preserve all source/platform disagreements.
 - The existing November review already identifies important evidence limitations: indexed-only daily candidate rosters, selected-route examples, no direct North American Switch capture, incomplete item-level shop snapshots, save-dependent invitation/job states, and a non-itemized final TV offer. Keep those limits explicit.
 - The 30-date month has 390 potential category rows. Applicability remains separate from evidence status. Do not manufacture negative coverage from missing rows or empty arrays.
+- Research-first boundary reaffirmed: continue evidence collection and documentation only. Do not edit code, canonical data, formal classifications, UI or tests; do not run smoke tests until the user explicitly authorizes the implementation phase.
+- The push-triggered Actions run #2067 on `d2a57e7adf1c36a370f2d1543eca443b0a6b2aa1` failed 1,038/1,039. The sole failure is a stale smoke assertion expecting November research to be unstarted; November is now active. This is recorded for the later implementation/verification phase. Do not rerun or change tests during research-only work.
 - The player-facing readiness review is a separate gate. Audit the existing renderer and data consumers; do not redesign the UI or change save/localStorage behavior as a substitute for missing research.
 - PR #87 remains open, draft and untouched. No merge or deployment. Preserve the seven-day spoiler boundary and metadata-only optional activities.
 
