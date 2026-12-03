@@ -4,7 +4,8 @@
 const novemberDates=Array.from({length:30},(_,i)=>`2011-11-${String(i+1).padStart(2,"0")}`);
 const novemberCategoryKeys=["studyActivities","eveningHangouts","phoneInvitations","dayOffInvites","invitationTriggers","optionalOutings","missables","classroomCooking","books","fusionForecast","walkthroughReferences","shopStock","jobShifts"];
 const novemberDateCategoryReview=novemberDates.map(date=>({date,reviewedCategories:novemberCategoryKeys,reviewedCellCount:13,reviewState:"reviewed_source_scope_not_direct_switch_capture"}));
-// The source-scope review below is complete, but it is not the formal 390-row closure matrix. Do not infer date-specific statuses from category summaries.\nconst novemberMonthClosureAudit={
+// The source-scope review below is complete, but it is not the formal 390-row closure matrix. Do not infer date-specific statuses from category summaries.
+const novemberMonthClosureAudit={
  scope:{month:"2011-11",targetPlatform:"North American Nintendo Switch",reviewedDates:novemberDates,reviewedCategoryKeys:novemberCategoryKeys,reviewedDateCategoryCells:390,status:"open_pending_formal_date_level_reconciliation",coverageLedgerChanged:false,aggregateChangeAuthorized:false,spoilerBoundary:"Optional evening hangouts, invitations, phone calls, Nanako visits and other outings are metadata-only; no scene, dialogue, action, narrative development or outcome is recorded."},
  dateCategoryReview:novemberDateCategoryReview,
  categories:{
