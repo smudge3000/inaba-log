@@ -673,11 +673,11 @@ The September 11 Pyro Jack Doll reminder is surfaced within the date's Daily Pla
 **Gate:** data closure, player-facing readiness and exact-head smoke PASS (1,020/1,020). October is next eligible and remains unstarted.
 
 
-## October 2011 central coverage reconciliation — 2026-12-03
+## October 2011 formal central coverage closure — 2026-12-03
 
 - The October monthly audit supplies explicit statuses for all **403/403** date/category cells; zero October cells remain not researched.
 - October split: 243 indexed/unverified, 79 verified no-entry, 13 source conflicts, 32 source-cross-checked and 36 conditional.
 - Existing August–September and other non-October statuses were preserved. October-specific positive candidates override only their own date/category cells; unlisted non-exhaustive indexes remain indexed/unverified, not verified no-entry.
 - The October audit is loaded before the canonical coverage consumer and finalized after datebook answer data initializes. The Daily Plan and Guide coverage view use the same central classification owner.
 - Current full grid: 306 dates × 13 categories = 3,978 cells; 702 / 607 / 1,870 / 310 / 87 / 14 / 388 (not researched / indexed-unverified / verified no-entry / conditional / source conflict / save-dependent / source-cross-checked).
-- The final exact-head smoke run is pending. November remains blocked. No deployment or PR #87 change is authorized or performed.
+- Exact-head smoke #2056 passed **1,039/1,039** on closure commit `9b595fd3fcabf773c104475ceb33e86da94956f3` ([run #2056](https://github.com/smudge3000/p0gger0n1/actions/runs/47205757087)). November is next eligible but has not been started. No deployment or PR #87 change was performed.

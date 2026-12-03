@@ -336,4 +336,4 @@ The exact final branch head and its matching GitHub Actions smoke run are record
 
 ### Gate decision
 
-**PASS for October's player-facing Daily Plan readiness gate, with the evidence limits above retained.** This is not a claim that the project is an exhaustive linear walkthrough. The final exact-head smoke verification remains pending before November becomes eligible.
+**PASS for October's player-facing Daily Plan readiness gate, with the evidence limits above retained.** This is not a claim that the project is an exhaustive linear walkthrough. Exact-head smoke #2056 passed **1,039/1,039** on closure commit `9b595fd3fcabf773c104475ceb33e86da94956f3` ([run #2056]). November is next eligible but has not been started.

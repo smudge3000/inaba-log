@@ -1488,6 +1488,9 @@ The exact final branch head and its matching GitHub Actions smoke run are record
 - PR #87 untouched. No merge or deployment.
 
 
-## October 2011 formal closure candidate — 2026-12-03
+## October 2011 formal closure — 2026-12-03
 
-October's 403 date/category cells are explicitly classified and reconciled to the central coverage grid. The separate player-facing readiness review is PASS with documented evidence limits. The full-grid status totals are now 702 / 607 / 1,870 / 310 / 87 / 14 / 388 across 3,978 cells. The final exact-head smoke run remains the last closure check; November is still blocked and has not been started.
+October's 403 date/category cells are explicitly classified and reconciled to the central coverage grid. The separate player-facing readiness review is PASS with documented evidence limits. The full-grid status totals are now 702 / 607 / 1,870 / 310 / 87 / 14 / 388 across 3,978 cells. Exact-head smoke #2056 passed **1,039/1,039** on closure commit `9b595fd3fcabf773c104475ceb33e86da94956f3` ([run #2056](https://github.com/smudge3000/p0gger0n1/actions/runs/47205757087)). November is next eligible and has not been started.
+
+
+Final gate: all October closure checks passed, including the exact-head 1,039/1,039 smoke run. November is next eligible, but no November research has begun.

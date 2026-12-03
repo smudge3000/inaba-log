@@ -880,9 +880,9 @@ Quest 41–46 lifecycle records now preserve each prerequisite, giver, acquisiti
 
 Shop/date coverage includes Tanaka offers on September 4, 11, 18 and 25 (one set per broadcast), Croco Fur's September 12 Cheer Squad Set, and Yomenaido's September 20 Sensei's Friends. Other daily shop inventories remain indexed/unverified rather than assumed unchanged. All 30 job-shift dates remain conditional on job acceptance, stats, weekday, weather and actual free time.
 
-**Current completion state:** October's 403/403 classifications, central coverage reconciliation and player-facing readiness PASS are complete; final exact-head smoke verification is pending. November remains blocked and has not been started.
+**Current completion state:** October's 403/403 classifications, central coverage reconciliation and player-facing readiness PASS are complete; exact-head smoke #2056 passed 1,039/1,039 on closure commit `9b595fd3fcabf773c104475ceb33e86da94956f3` ([run #2056](https://github.com/smudge3000/p0gger0n1/actions/runs/47205757087)). November is next eligible and has not been started.
 
 
-## October 2011 formal closure candidate — 2026-12-03
+## October 2011 formal closure — 2026-12-03
 
-The 31 × 13 October matrix is fully classified and reconciled to the canonical coverage grid. October's status split is 243 indexed/unverified, 79 verified no-entry, 13 source conflicts, 32 source-cross-checked and 36 conditional, with zero not-researched cells. The player-facing readiness review passes with documented limitations. Full-game totals are 702 / 607 / 1,870 / 310 / 87 / 14 / 388 across 3,978 cells. Final exact-head smoke verification remains pending; November is blocked.
+The 31 × 13 October matrix is fully classified and reconciled to the canonical coverage grid. October's status split is 243 indexed/unverified, 79 verified no-entry, 13 source conflicts, 32 source-cross-checked and 36 conditional, with zero not-researched cells. The player-facing readiness review passes with documented limitations. Full-game totals are 702 / 607 / 1,870 / 310 / 87 / 14 / 388 across 3,978 cells. Exact-head smoke #2056 passed 1,039/1,039 on closure commit `9b595fd3fcabf773c104475ceb33e86da94956f3` ([run #2056](https://github.com/smudge3000/p0gger0n1/actions/runs/47205757087)). November is next eligible and has not been started.

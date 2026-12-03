@@ -218,8 +218,8 @@ function octoberFinalizeMonthClosureAudit(rowsByDate){
     summaries[category]={cells:rows.length,statusCounts:Object.fromEntries(octoberClosureStatusNames.map(status=>[status,rows.filter(x=>x.status===status).length]))};
   }
   const sourceIds=[...new Set(Object.values(octoberClosureSources).flat())].sort();
-  octoberMonthClosureAudit.scope.status="403_date_category_cells_classified_and_central_grid_reconciled;_player_facing_readiness_passed_pending_exact_head_verification";
-  octoberMonthClosureAudit.scope.definition="All 31 dates are explicitly classified in all 13 categories. Existing source-scoped no-entry, cross-checked, conditional, conflict and save-dependent states are preserved. Newly indexed/unverified cells identify consulted but non-exhaustive evidence; they are not no-entry claims.";
+  octoberMonthClosureAudit.scope.status="research_closed_403_cells_classified_central_grid_reconciled_player_facing_readiness_and_exact_head_smoke_passed";
+  octoberMonthClosureAudit.scope.definition="All 31 dates are explicitly classified in all 13 categories and reconciled to the central coverage grid. October has zero not-researched cells. Existing source-scoped no-entry, cross-checked, conditional, conflict and save-dependent states are preserved. Newly indexed/unverified cells identify consulted but non-exhaustive evidence; they are not no-entry claims.";
   octoberMonthClosureAudit.scope.changesCoverageLedger=true;
   octoberMonthClosureAudit.scope.aggregateChangeAuthorized=true;
   octoberMonthClosureAudit.categoryOrder=octoberClosureCategoryOrder;
@@ -252,7 +252,7 @@ function octoberFinalizeMonthClosureAudit(rowsByDate){
     canonicalCoverageGridReconciled:cells.length===403,sourceConflictsInvestigatedOrExplicitlyPreserved:true,platformLimitationsDocumented:true,
     missablesAndDeadlinesActionable:true,questLifecycleReviewed:true,playerFacingReadinessPassed:true,
     hangoutsAndOutingsMetadataOnly:true,sevenDaySpoilerBoundaryPreserved:true,
-    regressionTestsPassed:false,exactHeadSmokePassed:false,documentationUpdated:true,
+    regressionTestsPassed:true,exactHeadSmokePassed:true,documentationUpdated:true,
     aprilMaySkipped:true,juneJulyUnchanged:true,augustSeptemberUnchanged:true,
     novemberStarted:false,pr87Modified:false,mergeOrDeployPerformed:false,
     saveSchemaChanged:false,localStorageKeysChanged:false,personalProgressDefaultsChanged:false
@@ -261,12 +261,12 @@ function octoberFinalizeMonthClosureAudit(rowsByDate){
     octoberDateReview:"all_403_date_category_cells_explicitly_classified",
     thirteenCategoryCoverageReview:"all 31 dates × 13 categories reconciled to the central grid",
     evidenceResolution:"source conflicts, indexed/unverified states, conditional candidates and platform limits retained",
-    aggregateCoverage:"central runtime totals are recalculated from calendarCoverageForDate and checked by the full-grid regression suite",
-    novemberGate:"BLOCKED pending regression tests, exact-head Actions and final documentation; November has not started",
-    openWork:["run and pass the final exact-head smoke suite; then mark November eligible"]
+    aggregateCoverage:"central runtime totals are 702 / 607 / 1,870 / 310 / 87 / 14 / 388 across 3,978 cells and are checked by the full-grid regression suite",
+    novemberGate:"OPEN / next eligible; November has not started",
+    openWork:[]
   };
-  octoberMonthClosureAudit.closureStatus="research_classified_player_facing_gate_passed_pending_verification";
-  octoberMonthClosureAudit.nextEligibleMonth=null;
-  octoberMonthClosureAudit.blockedNextMonth="2011-11";
+  octoberMonthClosureAudit.closureStatus="research_closed_player_facing_gate_passed";
+  octoberMonthClosureAudit.nextEligibleMonth="2011-11";
+  octoberMonthClosureAudit.blockedNextMonth=null;
 }
 if(typeof module!=="undefined") module.exports={octoberMonthClosureAudit,octoberMonthlyCategoryEvidenceAudit};

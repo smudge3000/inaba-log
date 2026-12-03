@@ -2557,7 +2557,7 @@ Key additions/reconciliations:
 
 ### September closure gate status — 2026-12-03
 
-Historical September closure checkpoint: the September matrix was complete at 390/390. This has been superseded by the October formal closure candidate below; November remains blocked pending the final exact-head smoke verification. The source conflicts and platform limitations listed above remain open as documented evidence differences, not unresolved research cells.
+Historical September closure checkpoint: the September matrix was complete at 390/390. This has been superseded by the October formal closure below; November is next eligible and remains unstarted. The source conflicts and platform limitations listed above remain open as documented evidence differences, not unresolved research cells.
 
 
 ## October 2011 quest lifecycle follow-up — 2026-12-03
@@ -2572,10 +2572,10 @@ Quest 47–53 lifecycle notes in `data/daily-life.js` now distinguish request av
 **Closure remains blocked:** the existing October audit's 403 cells are review notes, not yet a complete explicit row-level classification reconciled to the canonical 3,978-cell coverage grid. Daily Plan readiness and exact-head verification also remain open. Do not begin November.
 
 
-## October 2011 formal closure candidate — December 3, 2026
+## October 2011 formal closure — December 3, 2026
 
 The October audit now classifies all 31 dates × 13 categories (403/403) and reconciles those rows with the central coverage grid. October's status split is 243 indexed/unverified, 79 verified no-entry, 13 source conflicts, 32 source-cross-checked and 36 conditional; zero October cells remain not researched.
 
 The separate player-facing readiness review is PASS with documented evidence limits. The October source register preserves the remaining date/prerequisite disagreements, non-exhaustive candidate indexes, guidebook-derived source limitations and the absence of direct North American Switch capture. Optional activities remain metadata-only. The free-time slot reconciliation keeps daytime and evening availability distinct from weekday/weather candidate rules.
 
-Current full-grid totals are 702 / 607 / 1,870 / 310 / 87 / 14 / 388 across 3,978 cells. The exact-head smoke run is the final pending closure check. November remains blocked and unstarted.
+Current full-grid totals are 702 / 607 / 1,870 / 310 / 87 / 14 / 388 across 3,978 cells. Exact-head smoke #2056 passed **1,039/1,039** on closure commit `9b595fd3fcabf773c104475ceb33e86da94956f3` ([run #2056](https://github.com/smudge3000/p0gger0n1/actions/runs/47205757087)). November is next eligible and remains unstarted.
