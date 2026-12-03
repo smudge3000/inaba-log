@@ -12,6 +12,7 @@
 - Continue the existing November date-level evidence reconciliation only. Reuse settled findings; preserve unresolved disagreements and route/availability conditions.
 - Keep optional hangouts, invitations, outings and similar events metadata-only. Preserve the seven-day future spoiler boundary.
 - Research/documentation only: do not change application code, canonical gameplay data, formal coverage classifications, central coverage aggregates, UI, tests or save structures. Do not run smoke tests.
+- Keep English-source disagreements unresolved when the current English references do not settle them. In particular, do not use Japanese-language evidence to settle the Quest 57 English reward-label disagreement.
 - November remains OPEN until the existing formal date-level, central coverage and player-facing readiness gates pass. December remains BLOCKED.
 
 ---
