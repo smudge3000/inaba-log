@@ -1,3 +1,31 @@
+# Current research direction — November 2011 (2026-12-03)
+
+**TL;DR:** Finish November using only the English-language guide websites already in `SOURCES.md`. Do not expand the bibliography. IGN is accepted as a practical reference. No video/creator-playthrough evidence. November stays OPEN; December stays BLOCKED.
+
+## Active source and scope rules
+
+- No source discovery or bibliography expansion. Reuse the existing English-language website references and completed research in `SOURCES.md`.
+- IGN Persona 4 Golden day pages are accepted practical references used by the user. Do not reopen whether IGN belongs in the source pool. Record only what is actually accessible and verified from each relevant page.
+- Use existing Switch-specific references where applicable. Keep Switch, Vita, Xbox/XBSX, PC, platform-unspecified and shared Golden evidence separately labelled. Do not promote a guide to direct Switch capture without proof.
+- No videos, YouTube guides, creator playthroughs, episode metadata or video-derived claims. Stop JohneAwesome research.
+- The former US-only source-origin restriction is withdrawn. Use the existing English-language website pool without continuing that filter. Japanese-language and video sources are not part of the active evidence pass.
+
+## November work state
+
+- Reuse the completed 30-date, 13-category source-scope review and every dated source follow-up. Do not restart settled checks.
+- The existing source-scope review is not the formal 390-row date/category classification. Formal date-level classification, central coverage reconciliation and the separate player-facing readiness gate remain incomplete.
+- Continue reconciling the existing datebook candidates and activity details across the 30 November dates using the registered websites. Preserve source-specific dates, platform labels, selected-route assumptions, conditions and unresolved conflicts.
+- Current notable unresolved comparisons include Quest 53's October 31 versus November 1 earliest-date claim; Quest 54's November 1 versus later route/daybook mentions and Okina access condition; Quest 55's Quest 42 versus Quest 47 prerequisite; Quest 56's Quest 1 versus Quest 2 prerequisite; Quest 57's Fire Signal versus Assault Signal label; Quest 58's Quest 33 versus Quest 19 prerequisite; and November 27 Tanaka programme viewing versus itemized-offer/calendar evidence. See the latest SOURCES.md follow-ups for provenance and assessments. Do not settle these by source count alone.
+- Preserve the already-supported distinctions: Quest 57's English reward identity currently favours Assault Signal based on the Japanese Golden item register plus the English Steam Community quest table, while Fire Signal remains contrary wording; Quest 55's prerequisite remains unresolved; the November 27 offer is not itemized and must not be invented.
+- The date-specific daily candidate rosters remain indexed/selected-route evidence rather than exhaustive guaranteed availability. Shop inventory snapshots, job acceptance/completion, invitation receipt/acceptance and some optional activity states remain limited or save-dependent.
+- Optional hangouts, invitations, outings and similar events remain metadata-only. Preserve the seven-day future spoiler boundary.
+
+## Protected phase boundary
+
+Research and documentation only. Do not modify application code, canonical gameplay data, formal coverage classifications, central coverage aggregates, UI, tests or save structures. Do not run smoke tests. Do not merge, deploy or alter unrelated pull requests. Keep November OPEN and December BLOCKED until the existing closure requirements are genuinely satisfied.
+
+---
+
 # Inaba Log — development roadmap
 
 ## Current phase and working agreement — 2026-12-03
