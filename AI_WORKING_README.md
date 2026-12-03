@@ -2292,3 +2292,12 @@ This follow-up adds an actionable Void Quest preparation checklist to the August
 3. Finish reconciling older active August quests to date-specific daily-plan reminders where applicable. Q29/Q32 may remain open carryovers; Q32 gates Q38. Preserve Q5 expiry, Q30/Q35/Q36 deadline, Q33 floor, Q34 quantity and Q36 floor conflicts.
 
 **Protected boundaries:** April and May strictly skipped; June and July closed and unchanged; PR #87 untouched; no merge or deployment; v0.8.25 UI layer not repeated; no localStorage/save-schema/personal-progress-default changes; optional hangouts/outings metadata-only; seven-day future-detail boundary preserved. Do not start September until the readiness audit explicitly passes and exact-head smoke succeeds.
+
+
+## Latest continuation checkpoint — August readiness integration update (2026-12-03)
+
+The August 403-cell research closure remains complete and untouched. The post-Void Quest omelette answer is now stored as a trigger-based record in `socialProgressionTriggeredAnswers`, with its actual trigger (Void Quest clear) distinguished from the August 1–12 rescue window. The Daily Plan surfaces it as a conditional answer reference, not a fixed-date event. The best option is Asian American, soy flavored (+2 base / +3 with a matching Justice Persona); other options retain relative effects only because exact points are not established.
+
+The Daily Plan also has a save-aware accepted/collected quest lifecycle accordion for Q5, Q27 and Q29–Q40. It displays canonical quest-owner details without assuming acceptance, and preserves Q29/Q32 as possible carryovers and Q32 as the prerequisite for Q38. No save-schema/localStorage changes were made.
+
+**Still blocked:** exhaustive August Social Link rank-up answer coverage; reconciliation of all August fixed-story prompts/options/effects while keeping August 21 festival-date, August 23 beach-date and August 30 phone-invitation dialogue metadata-only; final quest-source conflict and Daily Plan presentation review; full smoke and exact-head Actions verification. September remains blocked. Do not repeat the 403-cell audit, start September, merge/deploy, touch PR #87, or repeat v0.8.25 UI work. April/May remain skipped; June/July remain closed.

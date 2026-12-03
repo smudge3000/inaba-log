@@ -101,7 +101,28 @@ const socialProgressionAnswers=[
  {id:'hermit-2-3',arcana:'Hermit',character:'Fox',rankFrom:2,rankTo:3,kind:'quest',status:'quest',note:'Quest-based progression through shrine requests. Use the accepted-quest tracker; reporting a completed request consumes a time slot. No dialogue-answer list is applicable.'},
  {id:'aeon-4-5',arcana:'Aeon',character:'Marie',rankFrom:4,rankTo:5,kind:'locked',status:'story-gated',unlockAfter:'2011-07-24',note:'This rank is gated behind later story progress. Its scene choices are story responses, not point-optimization answers; prompt details are intentionally not indexed here.'}
 ];
+
+const socialProgressionTriggeredAnswers=[
+ {id:'nanako-post-void-quest-omelette',character:'Nanako',arcana:'Justice',kind:'triggered-story',
+  trigger:{type:'dungeon-clear',dungeon:'Void Quest',windowStart:'2011-08-01',windowEnd:'2011-08-12',description:'Appears after the player clears Void Quest; this is a game-state trigger, not a fixed calendar-date event.'},
+  prompt:'What kind of omelette should you make?',
+  choices:[
+   {text:'Orthodox, ketchup flavored',effect:'Average relationship increase',best:false},
+   {text:'Asian American, soy flavored',effect:'Most relationship points: +2 base; +3 with a matching Justice Persona',basePoints:2,matchingArcanaPoints:3,best:true},
+   {text:'Herb filled, Provence style',effect:'Average relationship increase',best:false},
+   {text:'Aromatic, Mediterranean style',effect:'Least relationship increase',best:false}
+  ],
+  bestAnswer:'Asian American, soy flavored',
+  matchingPersona:{arcana:'Justice',multiplierAssumption:'The matching-Arcana bonus applies when a Justice Persona is in stock.'},
+  confidence:'Cross-source answer; target-platform capture unavailable.',
+  sourceIds:['zoelWalkthrough','neoseekerVoidQuest','nanakoWiki'],
+  note:'The four relative outcome labels are from the Neoseeker Golden walkthrough. Zoel and the Nanako Social Link reference support +2 base / +3 with a matching Justice Persona for the best option. Exact point values for the other three options are not asserted.'
+ }
+];
 const socialPlanSources={
+ zoelWalkthrough:{label:'GameFAQs · Zoel Persona 4 Golden walkthrough',url:'https://gamefaqs.gamespot.com/ps4/370927-persona-4-golden/faqs/64387'},
+ neoseekerVoidQuest:{label:'Neoseeker · Void Quest walkthrough',url:'https://www.neoseeker.com/p4golden/Void_Quest'},
+ nanakoWiki:{label:'Megami Tensei Wiki · Nanako Social Link',url:'https://megamitensei.fandom.com/wiki/Social_Link/Nanako_Dojima'},
  adachi:{label:'Megami Tensei Wiki · Adachi Social Link',url:'https://www.megatenwiki.com/wiki/Gameplay%3ATohru_Adachi'},
  keyDates:{label:'PlayStation Trophies · Golden key dates',url:'https://www.playstationtrophies.org/game/persona-4-golden-ps4/guide/persona-4-golden-key-dates-list'},
  marie:{label:'Evergamer · Marie Social Link guide',url:'https://persona4revival.evergamer.com/marie-social-link'},

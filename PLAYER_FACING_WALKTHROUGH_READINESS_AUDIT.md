@@ -223,3 +223,12 @@ The August datebook directly displays Q36/Q39/Q40 acquisition-to-hand-in steps. 
 | Full smoke suite | Pending exact-head CI |
 
 **August player-facing readiness remains NOT PASSED. September remains blocked.** Do not relabel this as complete until the remaining answer overlay and quest-to-daily-plan integration gaps are resolved. The monthly 403-cell research closure and aggregate classifications are not changed by this follow-up.
+
+
+## August readiness follow-up — conditional answer and active-quest presentation (2026-12-03)
+
+The post-Void Quest omelette answer is now owned by `socialProgressionTriggeredAnswers` in `data/social-progression.js`. Its trigger is the actual Void Quest clear, not a fixed calendar date. The Daily Plan presents it as a conditional reference during the August 1–12 rescue window and explicitly instructs the player to use it only when the game presents the prompt. The four answer labels and relative outcomes are recorded; the best answer is Asian American, soy flavored (+2 base / +3 with a matching Justice Persona). The other options' exact point values are not inferred. Platform evidence remains supplementary rather than direct North American Switch capture.
+
+The Daily Plan now includes a save-aware accordion for accepted/collected August-active quests Q5, Q27 and Q29–Q40, displaying giver/return location, acquisition/action, prerequisites, reward, deadline and source notes. Q29/Q32 remain carryover requests whose state is read from the player's save; Q32 remains a prerequisite for Q38. This does not assume a request was accepted or completed from its availability date.
+
+**Gate remains NOT PASSED.** The Social Link answer owner is still a selected subset, the fixed August story-answer overlay is not exhaustive, and the remaining active-quest/source reconciliation and full readiness regression still need review. No September work is authorized.

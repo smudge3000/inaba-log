@@ -1391,3 +1391,10 @@ Completed in this batch:
 **Player-facing readiness: PARTIAL / NOT PASSED.** The review identifies remaining August work: a complete story-choice/Social Link rank-up answer overlay; an evidence-backed Void Quest / Shadow Mitsuo preparation card; and a full August-active quest-owner-to-daily-plan lifecycle check. The date-specific walkthrough roster, optional candidates, some shop stock and route-specific sources remain explicitly qualified.
 
 **Do not start September.** The next task is an August readiness-only follow-up, not another 13-category audit. Resolve the readiness blockers and pass the readiness gate before September becomes eligible. April and May remain skipped; June and July remain closed. PR #87 remains untouched. No research merge or deployment is authorized.
+
+
+## August readiness-only integration update — 2026-12-03
+
+The post-Void Quest omelette answer now has a trigger-aware data owner and Daily Plan consumer. Its trigger is clearing Void Quest, not a fixed date; it is shown as a conditional reference within the August 1–12 rescue window. The best answer is sourced as +2 base / +3 with a matching Justice Persona; other choices retain source-relative effects only. The Daily Plan also exposes accepted/collected August quest lifecycles Q5, Q27 and Q29–Q40 from the canonical quest owner, including source notes and prerequisites, without inferring acceptance.
+
+This is a narrow readiness integration, not a repeat of v0.8.25 UI work. The gate remains open because August Social Link answer coverage and fixed-story answer reconciliation are still partial. September remains blocked. No research merge or deployment is authorized.

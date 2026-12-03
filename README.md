@@ -490,3 +490,8 @@ Key August reconciliations include the first-Velvet-Room-entry monthly poem trig
 The published Player-Facing Walkthrough Priority Layer v0.8.25 from UI-only PR #88 was not repeated or changed. No manual visual QA was performed. April and May remain skipped; June and July remain closed and unchanged; PR #87 remains separate and untouched. No research merge, deployment, save-schema or localStorage change was made.
 
 **Next chat:** August readiness-only follow-up. Do not repeat the 403-cell category audit and do not begin September until the readiness gate passes. See PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md and AI_WORKING_README.md.
+
+
+## August readiness follow-up — 2026-12-03
+
+The August 403-cell research closure remains complete. A trigger-based post-Void Quest omelette answer is now surfaced in the Daily Plan without assigning it a fixed date, and accepted/collected August-active quest lifecycle details are now surfaced from the canonical quest owner. The separate player-facing readiness gate remains open: Social Link answer coverage and fixed-story answer reconciliation are still incomplete. September remains blocked.
