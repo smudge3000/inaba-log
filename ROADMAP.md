@@ -1541,3 +1541,12 @@ November remains OPEN. December remains BLOCKED. No implementation, tests, cover
 - Quest 55's Quest 42/Quest 47 prerequisite remains unresolved. Quest 56 now strongly favours Quest 2; Quest 57 strongly favours Fire Signal over the alternate Assault Signal label.
 - Detailed provenance, source access and platform limits are in the newest dated SOURCES.md follow-up. No canonical data, formal classifications, coverage aggregates, UI, tests or save structures changed.
 - November remains OPEN; December remains BLOCKED.
+
+
+## November research follow-up — Tanaka late-November source comparison (2026-12-03)
+
+- Directly inspected the Megami Tensei Wiki Tanaka mechanics and Golden offer table. The itemized Golden table lists November 6, 13 and 20, then resumes January; it has no November 27 offer pair.
+- The shared Persona 4 / Persona 4 Golden mechanics summary says purchase availability changes during the November fog period, distinguishing programme viewing from the ability to place an order. This is a plausible explanation for the existing selected-route/calendar disagreement, not proof of the November 27 broadcast state.
+- Preserve November 27 as a source conflict. Do not infer an item pair or treat the missing table row as proof that the programme could not be viewed.
+- Full provenance, platform caveat and access details are recorded in SOURCES.md. No code, canonical data, formal classifications, coverage aggregates, UI, tests or save structures changed.
+- November remains OPEN; December remains BLOCKED.
