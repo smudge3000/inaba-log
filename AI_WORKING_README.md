@@ -1992,3 +1992,13 @@ Do not change the 3,978-cell aggregate. Continue chronologically across all rema
 ## Additional August source reconciliation — December 2, 2026
 
 Added `data/august-invitation-crosscheck.js` and documented it in SOURCES.md / ROADMAP.md. It compares the Persona 4 Wiki August month calendar with TenSquare3's XBSX-labelled Optional Events table for August 5 Naoki, August 8 Ai, August 10 Kou and Nanako, August 21's distinct phone/day-off invite systems, and the August 23–29 Nanako homework sequence. Treat the August 23 homework invite as the initial decision; the subsequent dated homework nights are separate events. The source page's platform is unspecified, so do not call it Switch verification. No aggregate totals changed.
+
+## Latest research checkpoint — September/October outing and invitation follow-up (2026-12-02)
+
+Latest branch commit for this checkpoint: `920fbda64323503d1d6e13f75cd43ea40d418446` (research-only dataset addition; documentation updates follow in subsequent commits).
+
+New file: `data/september-october-evidence-followup.js`. It adds five date-level records: September 23 Kanji scooter candidate, September 24 Yukiko scooter candidate, September 25 Ai invitation, October 1 Chie call trigger, and October 2 conditional Chie outing follow-up. It preserves the distinction between the original call and TenSquare3's separate October 2 phone-call/point-award row.
+
+Important source-quality finding: GameFAQs platform URL labels are not sufficient platform provenance. The RagingTasmanian URL is listed under Switch but its guide body explicitly says VITA; the Zoel URL is listed under PS4 but its guide body says VITA and notes PS2-derived content. Do not describe either as direct Switch/PS4 capture. Neoseeker excerpt pages are indexed-only in this pass; TenSquare3 is XBSX-labelled shared Golden evidence.
+
+No full-grid statuses or aggregate totals were changed. Do not treat this supplemental dataset as a date/category reclassification.
