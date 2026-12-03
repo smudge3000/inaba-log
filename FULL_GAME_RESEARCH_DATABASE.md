@@ -748,3 +748,14 @@ January classroom/cooking answers remain in the canonical `data/daily-life.js`; 
 Unresolved: January 8/10 Tanaka date; January 30 movie route conflict; incomplete outing invitation stages; no direct North American Switch date-by-date capture; no exhaustive January reading-session schedule; incomplete ordinary shop inventory. Selected walkthrough omissions are not proof of absence. Continue next with February 1–15 and March 19–20.
 
 The per-link optional evening-hangout extraction has a January positive-candidate union of **21 dates**: January 10–21 except January 22, and January 23–31. This is a union of source rows, not a nightly group guarantee. Character/route-specific sequences, previous-event requirements, rank gates and relationship variants remain in `data/late-calendar-evening-hangouts.js`; the Golden Calendar's Arcana availability matrix is a separate source and is not a per-link roster.
+
+
+## 2026-12-03 — February and March month-level reconciliation closure
+
+The research-only `data/february-march-13-category-month-closure-audit.js` records 15 February labels × 13 categories (195 cells) and March 19–20 × 13 categories (26 cells). It reuses `late-calendar-research.js`, the optional-event indexes, date universe, datebook schedule, canonical daily-life answers and embedded book/job references rather than creating duplicate domain payloads.
+
+February 1–5 are individually distinguished as ordinary or conditional free-time dates. February 4 Nanako homework continuation remains acceptance-dependent and its restricted evening is not a normal open slot. February 6–10 are exam-restricted, with February 10 the final exam day. February 11–12 are ski-trip story dates, not ordinary town free time. February 13 is conditional Marie/Hollow Forest access; retain Marie's Aeon Rank 10 and January 2 Margaret search prerequisites using each source's own wording. February 14 carries exam results and the Valentine's event. February 15 is a story transition, followed by the fixed February 16–March 18 skip.
+
+The Valentine's invitation trigger remains unresolved: Neoseeker places the relationship text on February 13, while TenSquare3 and the Vita-authored Zoel guide place invitations on February 14. Trigger, receipt, eligibility, acceptance, event availability and completion are separate states. The February 1–5 per-link evening candidates and the February 1–2 final evening-hangout groups are separate indexes. Study events, homework, ski-trip optional activity, Valentine's invitations and farewell activity remain metadata-only.
+
+March 19 is a packing/departure-preparation story date; March 20 is the final playable day. The final-day farewell index is metadata-only and save-dependent on maxed Social Links. March 21 remains a Japanese-guidebook-derived source outlier, not a playable date. No direct North American Switch date-by-date capture is claimed. No aggregate coverage classifications or totals were changed.

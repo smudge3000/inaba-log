@@ -1304,3 +1304,15 @@ The November and December closure datasets were corrected to retain these expand
 The audit is research-only. Its 403 review cells do not alter the 3,978-cell central coverage classifications or aggregate status totals. January 30 movie-route disagreement, outing invitation-stage gaps, January 8/10 Tanaka date conflict, ordinary shop inventory gaps and direct Switch capture limitations remain explicit.
 
 January per-link evening-hangout candidate union: 21 dates (Jan 10–21 except Jan 22, plus Jan 23–31). Keep this separate from the Golden Calendar's Arcana availability matrix and preserve each source row's sequence/rank/relationship conditions.
+
+
+### February 1–15 and March 19–20 closure (2026-12-03)
+
+- [x] Review February 1–15 across all 13 categories (195 date/category cells).
+- [x] Review March 19–20 across all 13 categories (26 date/category cells).
+- [x] Preserve February 1–5 conditional free-time, February 4 homework continuation, February 6–10 exam restrictions, February 11–12 ski-trip story dates, February 13 conditional Marie/Hollow Forest access, February 14 exam results/Valentine's event and February 15 story transition.
+- [x] Preserve February 13 versus February 14 Valentine's invitation trigger conflict; invitation trigger, receipt, eligibility, acceptance, event availability and completion remain separate.
+- [x] Keep March 19 packing/departure story date distinct from March 20 final playable day. Farewell activity remains metadata-only.
+- [ ] Direct North American Switch capture, exhaustive daily shop inventory and exhaustive February job-shift availability remain open research gaps.
+
+The dedicated audit is `data/february-march-13-category-month-closure-audit.js`. This closes the late-calendar month-level reconciliation. No aggregate coverage classifications or totals were changed; the 221 review cells are a month-level evidence reconciliation, not a new addition to the 3,978-cell denominator.

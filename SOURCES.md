@@ -2209,3 +2209,18 @@ Key January source distinctions:
 The complete 32-book index lists no new January book acquisition; this does not mean reading owned books is unavailable. January selected-route reading sessions are not treated as an exhaustive Switch schedule. Ordinary daily shop inventory is not established by Tanaka-only data. No central coverage status or aggregate total changed.
 
 The TenSquare3 per-link Optional Events table's January positive evening-hangout union contains 21 dates: January 10–21 except January 22, and January 23–31. The per-character/route rows, previous-event sequencing, rank gates and relationship variants remain in `data/late-calendar-evening-hangouts.js`. This union is not an exhaustive availability roster and is distinct from the Japanese-guidebook-derived Golden Calendar's Arcana night-availability matrix.
+
+
+## February and March month-level closure evidence — 2026-12-03
+
+The February 1–15 / March 19–20 closure reuses the month-scoped sources above and preserves these additional references and limitations:
+
+- [Neoseeker February](https://www.neoseeker.com/p4golden/February): indexed Golden walkthrough. Places the Valentine's relationship text on February 13, describes the February 11–12 ski trip, February 13 conditional Hollow Forest access and February 15 transition to March 19. Direct Switch capture is not established.
+- [TenSquare3 February](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/february): XBSX-labelled shared Golden walkthrough. Places Valentine's date invitations in the early morning of February 14, with exam results the same day; includes dated optional-event and job examples. Not direct Switch capture.
+- [Zoel / GameFAQs Golden guide](https://gamefaqs.gamespot.com/ps4/370927-persona-4-golden/faqs/64387): page is listed under PS4, but the guide body identifies itself as Vita-authored. It places Valentine's invitations on February 14 and records the January 2 Velvet Room prerequisite for the optional Hollow Forest route.
+- [Quest Compendium — Marie](https://questcompendium.com/guides/persona-4-golden/marie/): cross-platform reference for Aeon Rank 10 and the January 2 Margaret interaction. Its wording says Rank 10 before the December dungeon/boss; retain that source-specific wording rather than translating it into a new February deadline.
+- [ArcanaFuse — Missables](https://arcanafuse.com/p4-golden/guides/missables/): cross-platform summary of Marie's Aeon prerequisite and Valentine's eligibility/selection rules; not Switch capture.
+- [Neoseeker March](https://www.neoseeker.com/p4golden/March): indexed Golden walkthrough identifying March 19 packing and March 20 farewell day.
+- [ibunroku Game Calendar](https://www.ibunroku.com/p4g/calendar): cross-platform date schedule, including the February 11–15 and March 19–20 date sequence.
+
+The February 13/14 Valentine's invitation timing remains a source conflict. Do not conflate trigger, receipt, relationship eligibility, acceptance, event availability or completion. The Japanese-guidebook-derived Golden Calendar warns that dates/availability may be incorrect or conditional; TenSquare3 is XBSX-labelled; Zoel is Vita-authored despite the PS4 listing; Neoseeker entries are indexed excerpts. No direct North American Switch date-by-date capture is claimed.

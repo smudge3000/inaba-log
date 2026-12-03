@@ -2173,3 +2173,16 @@ The audit reviews 31 labels × 13 categories = 403 cells: 28 route-inclusive dat
 Do not change the 3,978-cell central coverage classifications or aggregate totals. November and December remain closed; proceed next to February 1–15, then March 19–20. Preserve all spoiler boundaries, source/platform caveats and the February 13/14 invitation-trigger conflict.
 
 Correction/precision note: the January per-link Optional Events positive-candidate union is 21 dates (Jan 10–21 except Jan 22, plus Jan 23–31), not just the smaller set of dates with Golden Calendar Night availability in the late-calendar cell. Consult `data/late-calendar-evening-hangouts.js` for individual character/route candidates and gates. Never conflate this with the separate Arcana availability matrix.
+
+
+## Latest handoff — February and March late-calendar closure (2026-12-03)
+
+- Verified branch head before edits: `9fba139bce6ec5a77efebbeae748fb34ea0cd62e`.
+- Closed February 1–15 across 13 categories (195 review cells) and March 19–20 across 13 categories (26 review cells) in `data/february-march-13-category-month-closure-audit.js`.
+- February 1–5 retain ordinary versus conditional free-time distinctions; February 4 homework continuation and restricted evening remain separate. February 6–10 exams, February 10 final exam day, February 11–12 ski-trip story restriction, February 13 conditional Marie/Hollow Forest access, February 14 exam results/Valentine's date and February 15 transition are explicitly recorded.
+- Valentine's invitation timing remains disputed: Neoseeker February 13 versus TenSquare3 / Zoel February 14. Keep trigger, receipt, eligibility, acceptance, event availability and completion as separate states.
+- Marie prerequisite wording remains source-specific: Aeon Rank 10 before the December dungeon/boss and the January 2 Margaret Velvet Room search interaction; do not invent a February 5 hard deadline.
+- March 19 is packing/departure preparation; March 20 is final playable day. Farewell activity remains metadata-only. March 21 remains a source outlier, not playable denominator.
+- All optional hangouts, homework, ski-trip optional activity, Valentine's invitations and farewell activity remain metadata-only. Do not disclose any scene, dialogue, character action, outcome or narrative reveal.
+- No aggregate coverage status or total changed. No application code, localStorage/save schema, PR #87, merge, deployment or Netlify changes. No tests or smoke tests run.
+- Late-calendar month-level reconciliation is complete. Future work should move to a new research priority only after checking the latest repository docs and preserving the existing seven-day spoiler boundary.
