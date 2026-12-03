@@ -2063,3 +2063,10 @@ Added `data/october-social-shop-matrix-followup.js`.
 - TenSquare3, Social Links Rank Up Events: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses — weekday, weather and story restrictions; shared Golden reference.
 
 Preserve Oct 21/22 Fortune activation discrepancy, Oct 12/13 study marker/roster differences, and conditional phone/ride footnotes. No direct North American Switch capture is established by these sources.
+
+
+## October per-Social-Link optional-event candidate follow-up (Dec 2)
+
+Added `data/october-optional-event-candidate-followup.js` as a research-only positive-candidate index from TenSquare3's XBSX-labelled shared Golden reference. Source: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses. October table ranges: Magician 318–340; Priestess 512–538; Emperor 680–698; Lovers 851–876; Chariot 1049–1069; Fortune 1187–1192; Strength/Football 1330–1340; Strength/Basketball 1447–1457; Hanged Man 1543–1555; Moon 1646–1655; Sun/Music 1758–1770; Sun/Drama 1870–1880.
+
+The file records date candidates, sequence A/B dependencies, route alternatives and explicit rank/relationship conditions only. It does not reproduce response text, scenes or character actions. The optional-event index is positive-only and non-exhaustive; missing rows are unknown, not negative evidence. These evening events are not ordinary daytime rank-up candidates. Phone-call bonus rows conditioned on accepting an invitation are not the original trigger, receipt, acceptance itself or proof of completion. Preserve the separate October calendar markers and the October 12/13 study discrepancy. No coverage-ledger status or aggregate total changed; October remains open. No direct North American Switch capture is established.
