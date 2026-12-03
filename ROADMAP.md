@@ -15,10 +15,32 @@
 - Reuse the completed 30-date, 13-category source-scope review and every dated source follow-up. Do not restart settled checks.
 - The existing source-scope review is not the formal 390-row date/category classification. Formal date-level classification, central coverage reconciliation and the separate player-facing readiness gate remain incomplete.
 - Continue reconciling the existing datebook candidates and activity details across the 30 November dates using the registered websites. Preserve source-specific dates, platform labels, selected-route assumptions, conditions and unresolved conflicts.
-- Current notable unresolved comparisons include Quest 53's October 31 versus November 1 earliest-date claim; Quest 54's November 1 versus later route/daybook mentions and Okina access condition; Quest 55's Quest 42 versus Quest 47 prerequisite; Quest 56's Quest 1 versus Quest 2 prerequisite; Quest 57's Fire Signal versus Assault Signal label; Quest 58's Quest 33 versus Quest 19 prerequisite; and November 27 Tanaka programme viewing versus itemized-offer/calendar evidence. See the latest SOURCES.md follow-ups for provenance and assessments. Do not settle these by source count alone.
-- Preserve the source disagreement without importing excluded evidence: the existing English references disagree between Assault Signal and Fire Signal for Quest 57, so keep the English reward label unresolved in this pass; do not use Japanese-language evidence to settle it. Quest 55's prerequisite remains unresolved; the November 27 offer is not itemized and must not be invented.
+- Current notable unresolved comparisons include Quest 53's October 31 versus November 1 earliest-date claim; Quest 54's November 1 first listing versus later selected-route mentions and its Okina access condition; Quest 55's Quest 42 versus Quest 47 prerequisite; Quest 56's Quest 1 versus Quest 2 prerequisite; Quest 57's Fire Signal versus Assault Signal reward label; Quest 58's Quest 33 versus Quest 19 prerequisite; and the November 27 Tanaka programme note, which does not establish an itemized offer. See the latest SOURCES.md follow-up for the direct English-source comparison and platform/access limitations. Do not settle disagreements by source count alone.
+- Current English evidence more strongly supports Quest 2 for Quest 56 and Fire Signal for Quest 57, but retain the contrary RPG Site/SteamSolo/Neoseeker claims as appropriate and do not claim item-name equivalence. Quest 55 remains unresolved because the existing English guides split between Quest 42 and Quest 47. Quest 58's English Golden guides support Quest 33 while Vita-labelled guides say Quest 19. Do not use Japanese-language evidence to settle any active English-source conflict. The November 27 XBSX route entry is not an itemized offer and must not be invented.
 - The date-specific daily candidate rosters remain indexed/selected-route evidence rather than exhaustive guaranteed availability. Shop inventory snapshots, job acceptance/completion, invitation receipt/acceptance and some optional activity states remain limited or save-dependent.
 - Optional hangouts, invitations, outings and similar events remain metadata-only. Preserve the seven-day future spoiler boundary.
+
+## Latest November English-source reconciliation — 2026-12-03
+
+This session re-opened only the already-registered RPG Site quest guide and Steam Community Volmer quest guide. No source was added. RPG Site is Golden-specific but platform-unspecified; the Steam-hosted community guide is also platform-unspecified and must not be called PC capture merely because it is hosted on Steam.
+
+| Quest | RPG Site | Steam Community guide | Current evidence position |
+|---|---|---|---|
+| 53 | Oct 31; Quest 52 prerequisite | Nov 1; Quests 43 and 52 prerequisites | Oct 31 is strengthened by existing GameRiv; retain Nov 1 as a genuine discrepancy. Nov 7 Neoseeker is a later indexed route mention, not first availability. No confirmed expiry. |
+| 54 | Nov 1; Okina request; scooter access | Nov 1; Okina request | Nov 1 is the strongest earliest listed date. Separate eligibility, Okina unlock/access, acceptance and repeated dog-feeding progress. |
+| 55 | Quest 47 | Quest 42 | Unresolved; GameRiv supports Quest 47, hXcHector and Vita-labelled references support Quest 42. Do not decide by source count. |
+| 56 | Quest 1 | Quest 2 | Quest 2 is substantially better supported by existing GameRiv, hXcHector and Vita-labelled references; retain RPG Site's Quest 1 outlier. |
+| 57 | Fire Signal x3 | Assault Signal x3 | Existing GameRiv, hXcHector and XBSX-labelled TenSquare3 support Fire Signal; Neoseeker and SteamSolo use Assault Signal. Keep both labels visible. |
+| 58 | Quest 33 | Quest 33 | English Golden guides support Quest 33; Vita-labelled Activities/Zoel sources say Quest 19. Retain the platform/source conflict. |
+
+Additional date-level clarifications:
+
+- Existing English quest references support completing Quests 30, 35, 36, 43 and 52 before November 17. November 16 is the conservative last-safe date. Quest 53 is not established as part of this cutoff.
+- Quest 54's Nov 1 availability listing does not mean every save can accept it that day: scooter/Okina access, request appearance, acceptance, successive dog interactions and final return are separate states.
+- The Nov 27 TenSquare3 entry is XBSX-labelled and selected-route evidence for viewing Tanaka's programme, but it gives no item pair. The conflicting no-programme note is from the Japanese-guidebook-derived Golden Calendar and is excluded from the active English-language pass. Do not claim an itemized offer or universal purchase availability.
+- Neoseeker's November daily roster is PC-labelled and indexed/retrieval-limited; TenSquare3 is XBSX-labelled and selected-route; Zoel is Vita-labelled. The November weather triplets in the datebook derive from the Japanese-guidebook-derived Golden Calendar and are not active English-source verification. None of these references is direct North American Switch capture.
+
+No canonical data, formal classifications, aggregates, application code, UI, tests or save structures changed. November remains OPEN; December remains BLOCKED.
 
 ## Protected phase boundary
 
@@ -36,7 +58,7 @@ Research and documentation only. Do not modify application code, canonical gamep
 
 November 2011 remains OPEN; December remains BLOCKED. April/May remain skipped, and June–October remain protected as closed. Optional hangouts/outings remain metadata-only; preserve the seven-day future-detail boundary. PR #87 remains untouched.
 
-**Latest automation result:** exact branch head `ee84ecc61402b7b6b399a5b7d5ed87ed7af3d0d0` triggered Actions [#2074](https://github.com/smudge3000/p0gger0n1/actions/runs/47210615112), which failed **1,038/1,039** on one stale smoke assertion expecting November to be unstarted. The failed assertion is named `README and ROADMAP identify October as formally closed and November as next eligible but unstarted`; November is now active. Do not rerun or repair it during Phase 1. Carry this test-expectation correction into the later explicitly authorized implementation/verification phase.
+**Latest automation result:** current research-branch head `55db30113300d4994f02be8102b807c8ff415e9a` triggered Actions [#2114](https://github.com/smudge3000/p0gger0n1/actions/runs/47219541920), which failed **1,038/1,039** on the stale assertion `README and ROADMAP identify October as formally closed and November as next eligible but unstarted`. November is now active, so this is a documentation-expectation mismatch. Do not rerun or repair it during Phase 1. Carry the assertion correction into the later explicitly authorized implementation/verification phase.
 
 ## Current user-directed queue and publication boundary — 2026-12-03
 
