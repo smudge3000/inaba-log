@@ -50,7 +50,7 @@ const calendarCoverageSourceLabels = {
   rpgSiteQuests: "RPG Site Persona 4 Golden Quests guide",
   megatenTanakaGolden: "Megami Tensei Wiki Tanaka's Amazing Commodities Golden offers",
   megatenCrocoFur: "Megami Tensei Wiki Croco Fur Golden costume stock",
-  megaten-part-time-jobs: "Megami Tensei Wiki Persona 4 Golden part-time jobs",
+  "megaten-part-time-jobs": "Megami Tensei Wiki Persona 4 Golden part-time jobs",
 
   pushSquareAnswers: "Push Square Persona 4 Golden school and exam answers",
   pcGamerAnswers: "PC Gamer Persona 4 Golden classroom answers",
