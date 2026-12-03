@@ -497,3 +497,8 @@ The structural inventory above is a dated snapshot and predates the latest resea
 ## October daily walkthrough and quest/reward follow-up (2026-12-02)
 
 Added `data/october-walkthrough-date-audit-followup.js` as a research-only supplement. It adds full-month daily-source coverage references, platform/access caveats, quest 46–53 date/reward conflicts, costume and exam-reward conditions, Fox good-mood dates, and a selected-route Tutor-job acceptance record. It does not replace the canonical October datebook or alter any coverage cell. The 3,978-cell baseline is unchanged. October remains open; no application/runtime files were changed.
+
+
+## October Tanaka, books and optional-activity metadata follow-up (2026-12-02)
+
+Added `data/october-shop-book-optional-metadata-followup.js`. This is a research-only item-level supplement for Tanaka's five October broadcasts, book availability/session evidence, and metadata-only optional phone/evening/study candidate rows. It preserves Oct 2 Tanaka Bait/Bread Crumbs label conflict, Oct 30 single-source status, Farewell to Man Oct 9/10/12 acquisition conflict, Catching Bugs incomplete three-chapter session trail, and Oct 12/13 study date/roster disagreement. It does not establish ordinary shop stock or close October; no coverage cell or 3,978-cell aggregate changed.
