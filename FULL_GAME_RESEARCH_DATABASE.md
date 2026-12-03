@@ -816,3 +816,47 @@ April remains **open**. Special Study is source-scoped no-entry in the reviewed 
 ## June 2011 monthly closure — 2026-12-03
 
 June has a dedicated 13-category closure record at `data/june-13-category-month-closure-audit.js`. Scope: June 1–30, all 30 dates route-inclusive, 13 categories per date, 390 reviewed date/category cells, zero applicable `not_researched` cells. Existing candidate-matrix status totals remain unchanged (0 / 29 / 265 / 19 / 35 / 39 / 3 in the standard status order). The audit classifies all 13 categories and records source limitations, conflicts, job conditions, date-specific walkthrough access limits and route alternatives. June is closed with documented evidence limitations; it is not direct Switch verification. July is next; no July research was started.
+
+## August 2011 monthly research closure — 2026-12-03
+
+August 1–31 has passed the 13-category evidence-based research closure: 31 calendar dates × 13 categories = **403 date/category cells**, zero applicable not-researched cells. The research-only audit is data/august-13-category-month-closure-audit.js. The central date-level coverage function now assigns an explicit status and applicability for every August cell; the 3,978-cell full-game denominator is unchanged.
+
+| Canonical category | August status counts |
+|---|---|
+| Study activities | 19 verified no-entry; 12 conditional |
+| Optional evening hangouts | 13 verified no-entry; 18 indexed/unverified |
+| Phone invitations | 24 verified no-entry; 7 conditional |
+| Special day-off invitations | 26 verified no-entry; 4 indexed/unverified; 1 conditional |
+| Invitation triggers | 22 verified no-entry; 1 indexed/unverified; 6 source-cross-checked; 2 conditional |
+| Optional outings | 28 verified no-entry; 3 indexed/unverified |
+| Missables | 26 verified no-entry; 2 conditional; 2 save-dependent; 1 source conflict |
+| Classroom and cooking answers | 28 verified no-entry; 3 source-cross-checked |
+| Books | 26 verified no-entry; 2 source-cross-checked; 2 conditional; 1 source conflict |
+| Fusion Forecast | 13 verified no-entry; 16 source-cross-checked; 2 source conflicts |
+| Walkthrough/source references | 31 indexed/unverified |
+| Shop stock and TV Shopping | 16 indexed/unverified; 8 source-cross-checked; 6 conditional; 1 source conflict |
+| Part-time job shifts | 31 conditional |
+
+August category status totals: **225 verified no-entry / 73 indexed-unverified / 63 conditional / 35 source-cross-checked / 5 source-conflict / 2 save-dependent / 0 not-researched**. No source-scoped absence is generalized beyond the cited index or schedule.
+
+### Reconciled August evidence
+
+- **Fusion Forecast:** August 2 retains the Samael effect disagreement (SAMURAI adds a stat increase); August 6 retains Null Enervate versus Null Exhaust.
+- **Vending machines:** August 1 is cross-checked against the Monday restock rule. August 9 remains a conflict because an XBSX-labelled daily guide lists a refill on Tuesday while the Golden-specific stock table says Mondays.
+- **Tanaka:** offers are August 7–9 (Paladin Armor / Kitchen Knife), August 14–16 (Wooden Bat / Segaki Rice), August 22–23 (Genji Beetle / Soul Tomato) and August 28–30 (Thief Dagger / Hell Magatama). One set only per offer. The August 21 Sunday offer is first accessible Monday August 22 because the TV cannot be used Sunday; August 24 is not a continuation day.
+- **Shops/books:** Yomenaido adds Changing Careers and Hyperspeed Reading on August 4, Man-God and Food Fight! on August 24; Shiroku Store adds Antibiotic Gel, Macca Leaf and Balm of Life on August 13; Croco Fur adds Festival Set on August 22 and Dangerous Briefs/Sailor Trunks on August 24.
+- **Books/missables:** O-Cha Way is a conditional August 10 invitation reward. The Divine Way route remains disputed on August 21. Summer homework completes on August 29 even if left unfinished.
+- **Marie:** the poem is triggered on the first Velvet Room entry in August, not on two separate fixed dates; guide examples vary between August 1 and 8. Daytime Marie availability is August 3, 7, 10, 13, 14, 24 and 28. The Velvet Room Speak to dwellers interaction is distinct from outdoor Aeon candidates.
+- **Quests:** Quest 40 (August 9) requires Quest 34 and three Fashionable Dishes from Sky Balance in Marukyu Striptease 9F–10F; turn in to the Avid Reader for Picross Rules! and ¥10,000. Quest 36 (August 22) requires Quest 35 and a Leaf Pochette from Blind Cupid in Void Quest; turn in to the Younger Twin for 3 Macca Leaf, before November 17. Its exact floor band differs by source. Quest 39 requires an Eternal Lamp from Amenti Raven in Void Quest 3F–4F; turn in to the Old Man for ¥30,000.
+- **Homework:** August 26 answer No, August 28 Male, August 29 It stopped raining by then. The August 26 answer is now in the canonical answer owner.
+- **Jobs:** all 31 dates remain conditional on weekday, weather, job acceptance, stat gates and actual time-slot availability. No shift is guaranteed.
+
+### Platform and evidence limits
+
+North American Switch remains the target, but no direct Switch date-by-date capture is claimed. TenSquare3 is XBSX-labelled and selected-route; Neoseeker's 31 August daily references remain indexed/unverified at full candidate-roster level; the Golden Calendar is Japanese-guidebook-derived. Optional hangouts/outings remain metadata-only. QuestCompendium's Quest 40 Secret Laboratory/Elegant Turkey route is excluded because it conflicts with Golden-specific sources.
+
+### Player-facing readiness review
+
+The August review is complete but **PARTIAL / NOT PASSED**. The 13-category research closure is not a walkthrough-ready certification. Remaining blockers: exhaustive August story-choice/Social Link rank-up answer overlay; an evidence-backed Void Quest / Shadow Mitsuo preparation card linking mechanics, Persona/skill options and feasible acquisition/fusion routes; and a complete August-active quest-owner-to-daily-plan check. The published v0.8.25 UI layer was not repeated or changed. No manual visual QA was performed.
+
+**September is not eligible yet.** Continue with an August readiness-only follow-up; do not repeat the 403-cell category audit and do not start September until the readiness gate passes.
