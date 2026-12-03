@@ -2425,3 +2425,52 @@ Added `data/august-13-category-month-closure-audit.js` and completed the August 
 - Job shifts remain conditional on weekday, weather, job acceptance, stat gates and the actual free-time slot. Optional hangouts and outings remain metadata-only. Marie's poem is a first-Velvet-Room-entry monthly trigger, not two fixed poems on August 1 and August 8; Marie's outdoor availability is August 3, 7, 10, 13, 14, 24 and 28. Quests 36, 39 and 40 have acquisition-to-hand-in steps; Quest 36's exact Void Quest floor range remains disputed.
 - All 31 date-specific Neoseeker walkthrough references remain indexed/unverified at the candidate-roster level; direct Switch capture is not claimed. TenSquare3 remains XBSX-labelled and selected-route evidence; the Golden Calendar is Japanese-guidebook-derived.
 - April and May remain skipped; June and July remain closed and unchanged. September is blocked until the August player-facing readiness gate passes.
+
+
+## August player-facing readiness follow-up — Void Quest, story answers and active quests (2026-12-03)
+
+The August monthly 403-cell research closure is unchanged. This follow-up adds encounter preparation and reconciles already-active quest lifecycles; it does not reopen the 13-category audit.
+
+| Source ID | Reference | Use and limitation |
+|---|---|---|
+| `neoseekerVoidQuest` | [Neoseeker — Void Quest walkthrough](https://www.neoseeker.com/p4golden/Void_Quest) | Golden dungeon and boss mechanics: shell break/rebuild, elemental Wall telegraphs, Fear and party roles. Platform is not specified; supplementary, not direct Switch capture. |
+| `mtwildwoodShadowMitsuo` | [Persona 4 Golden Wiki — Shadow Mitsuo](https://persona.mtwildwood.net/p4g/shadows/shadow-mitsuo/) | Boss shell, two-actions-per-turn pattern, Fear → Ghastly Wail danger, rebuilding stages and a Black Frost / Power Charge strategy. Community wiki summarizing older guide evidence; cross-check mechanics with Neoseeker. |
+| `tenSquareAugustBoss` | [GameFAQs — TenSquare3 August walkthrough](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/august) | Dated August story choices, level/party recommendations, quest references and a detailed boss route. Explicitly XBSX-labelled; not direct North American Switch capture. |
+| `arcanafuseBlackFrost` | [ArcanaFuse — Black Frost profile and fusion](https://arcanafuse.com/p4-golden/personas/black-frost) | Black Frost base level, special-fusion ingredients, affinities and learnset; cross-check with existing canonical Persona data. |
+| `mtwildwoodBraveryVessel` | [Persona 4 Golden Wiki — Bravery Vessel](https://persona.mtwildwood.net/p4g/items/bravery-vessel/) | Fear-reduction accessory, price, Brave Lumber crafting requirement and Void Quest rare-chest floors. |
+| `mtwildwoodMePatra` | [Persona 4 Golden Wiki — Me Patra](https://persona.mtwildwood.net/p4g/skills/me-patra/) | Party-wide Fear/Panic/Rage cure, 6 SP; cross-checked with Yukiko's skill list. |
+| `rpgsiteQuestGuideGolden` | [RPG Site — Persona 4 Golden quest guide](https://www.rpgsite.net/feature/9890-persona-4-golden-quests-guide-complete-quest-walkthroughs-and-rewards) | Quest giver, requested item, source location, reward and deadline cross-checks. Guide platform is not stated. |
+| `megatenQuest31` | [Megami Tensei Wiki — The Cleaning Club's Passion](https://www.megatenwiki.com/wiki/The_Cleaning_Club%27s_Passion) | Quest 31 Cleaning Mop / Cleaning Uniform lifecycle and hand-in. Community reference; compare with RPG Site and GameFAQs. |
+| `megatenQuest38` | [Megami Tensei Wiki — Harvest Two Types of Corn](https://www.megatenwiki.com/wiki/Harvest_Two_Types_of_Corn) | Quest 38 prerequisite, seed source, garden process and Daidara hand-in. Community reference. |
+| `hxcQuest5` | [hXcHector — Persona 4 Golden quests](https://www.hxchector.com/persona-4-golden-walkthrough/quests/) | Quest 5's before-August-31 deadline and Quest 34 item-quantity route. Preserve disagreements with other Golden quest sources. |
+
+### Encounter preparation findings
+
+- Void Quest has ten chapters; Chapter 7's Killing Hand can summon Almighty Hand, which may heal it. Defeat Killing Hand first; use Ice against Almighty Hand when it appears.
+- Shadow Mitsuo's outer shell must be broken before the core can be damaged. Breaking it grants an All-Out Attack. Whisper, Chant and Prayer rebuild it; sufficient damage during the rebuild can interrupt progress.
+- Red / White / Blue / Green Wall signals Fire / Ice / Electricity / Wind respectively. Guard party members weak to the signalled element. The boss has no established exploitable weakness; sources differ on some Physical and Almighty affinity details.
+- Fear is the highest-priority status: Yukiko's Me Patra removes Fear from the whole party for 6 SP. Bring additional cures and consider Bravery Vessel. Ghastly Wail can instantly kill a Feared target.
+- Black Frost is an optional level-38 special fusion of Jack Frost, Pyro Jack, King Frost, Pixie and Ghoul. Its Fire/Ice drain and Dark repel profile, innate Bufula/Ice Boost and level-40 Mind Charge make it a possible protagonist option. It does not null Fear and is not mandatory.
+- Level guidance varies: one source recommends entering around 38–40 and reaching about 45 for the boss; the XBSX route recommends a party around 47–50. Keep this advisory and difficulty-dependent. Party suggestions also differ (Kanji/Yukiko/Yosuke versus the XBSX route's Teddie/Chie/Yukiko).
+
+### Active quest lifecycle reconciliation
+
+The canonical `quests` owner now records the following August-active chains and conditions without creating a second quest catalogue:
+
+- Q5: Demon Statue, Magical Magus in Yukiko's Castle; expiry source disagreement (July 26 availability vs before August 31 completion).
+- Q27: Charmed Veil, after Q26; Liberating Idol in Marukyu Striptease; 5 Chest Keys.
+- Q30: find the younger twin at the Samegawa gazebo, return to the older twin; conservative November 16 target.
+- Q31: Iai Katana → artisan apprentice / Cleaning Mop; Hospital Janitor job and Okina access for Cleaning Uniform; return both to the original student for Bamboo Broom.
+- Q33: Silver Lump from Silver Dice in Marukyu Striptease; Q6 prerequisite; floor range disagreement retained.
+- Q34: Hard Boots from 5 Thick Hides via Daidara; 5-versus-10 hide disagreement retained.
+- Q35: Flower Brooch from Soul Dancer; Q30 prerequisite; November cutoff disagreement retained.
+- Q36: Leaf Pochette from Blind Cupid; Q35 prerequisite; 2F–4F versus 3F–4F disagreement retained.
+- Q37: Gentleman's Tux from a rare Yukiko's Castle chest; show it in Okina for 3 Royal Jelly.
+- Q38: Q32 prerequisite; grow Barrier Corn and deliver Tetracorn + Makaracorn to Daidara for Grilled Corn.
+- Q39 and Q40: existing August lifecycle records preserved.
+
+The daily-plan datebook now surfaces the Void Quest preparation checklist, the August 12 deadline and source-attributed August 20/21/23/30 story-answer notes. These are still source-scoped candidate records, not direct Switch observations.
+
+### Remaining answer-coverage limitations
+
+The canonical Social Link answer owner still contains only a selected subset of character/rank/branch records. August's dated candidates do not establish that a particular rank-up will occur, and the XBSX walkthrough does not provide exact prompt/options/effects for every August rank-up. The August 23 story-choice source gives two answer labels but not the exact prompt or complete option set. The post-Void Quest omelette choice remains trigger-based rather than a fixed date; its research answer is not yet surfaced as a save-aware daily-plan prompt. Do not mark the August player-facing gate passed on the basis of the additions above.

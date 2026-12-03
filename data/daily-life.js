@@ -58,7 +58,7 @@ const quests=[
   [],
   [],
   "2011-08-31",
-  ""
+  "Expiry evidence conflicts: hXcHector says complete before August 31, while the Megami Tensei Wiki request page lists the request as available only through July 26. If already accepted, August 31 is the later source's last-safe completion date; if not accepted, check the in-game request board rather than assuming it can still be started."
  ],
  [
   6,
@@ -347,14 +347,14 @@ const quests=[
   "Acquire a Charmed Veil",
   "2011-07-12",
   "Class 2-2 · timid girl",
-  "Charmed Veil: Liberating Idol, dungeon 3, 5–10F",
+  "Charmed Veil: Liberating Idol, Marukyu Striptease 5–10F",
   "5 Chest Keys",
   [
    26
   ],
   [],
   "",
-  ""
+  "Complete Quest 26 first. After accepting, obtain the Charmed Veil from Liberating Idols in Marukyu Striptease and return it to the timid student in Classroom 2-2. No August deadline is listed in the consulted Golden quest sources."
  ],
  [
   28,
@@ -387,26 +387,26 @@ const quests=[
   "Please Find My Younger Twin",
   "2011-06-09",
   "South shopping street · older twin",
-  "Talk to younger twin at floodplain gazebo",
+  "Speak to the younger twin at the Samegawa Flood Plain gazebo, then return to the older twin in Shopping District South",
   "5 Goho-M",
   [],
   [],
   "2011-11-16",
-  "Conservative target: complete by November 16 because RPG Site lists a cutoff before November 17, while the Golden quest page says available through November 23. This is a safe target, not a settled in-game expiry."
+  "Quest 35 depends on this request. RPG Site lists a cutoff before November 17 while the Golden quest page says available through November 23; November 16 is the conservative last-safe target, not a settled universal expiry. Complete the riverbank conversation and report back to the original giver."
  ],
  [
   31,
   "The Cleaning Club's Passion",
   "2011-06-11",
   "School 3F · graduating student",
-  "Trade Iai Katana to apprentice; obtain Cleaning Uniform in Okina",
+  "Buy Iai Katana from Daidara; trade it to the Practice Building 2F artisan apprentice for Cleaning Mop; buy Cleaning Uniform at Croco Fur in Okina; show both to the Classroom Building 3F student",
   "Bamboo Broom",
   [],
   [
    "Okina"
   ],
   "",
-  ""
+  "Requires scooter access to Okina and acceptance of the Hospital Janitor job before the Cleaning Uniform can be purchased. The Iai Katana is unlocked by selling Golden Cloth from Phantom Mage in Yukiko's Castle; the apprentice trades it for a Cleaning Mop. Return to the original student with both items. Sources disagree in some older guides about when the costume becomes purchasable; use the in-game shop requirement."
  ],
  [
   32,
@@ -425,28 +425,28 @@ const quests=[
   "Acquire a Silver Lump",
   "2011-06-30",
   "Practice building 1F · boy",
-  "Silver Dice, dungeon 3, 5–8F; retain 1 Silver Lump",
+  "Silver Dice, dungeon 3, 6–8F (Neoseeker/hXcHector); GameFAQs lists 7–10F; retain 1 Silver Lump",
   "2 Uplifting Radio",
   [
    6
   ],
   [],
   "",
-  "Keep material"
+  "Requires Quest 6. Defeat Silver Dice in Marukyu Striptease and retain one Silver Lump for the Practice Building 1F student. Floor ranges conflict: Neoseeker/hXcHector list 6–8F, while a GameFAQs quest table lists 7–10F. Do not treat one range as directly Switch-verified."
  ],
  [
   34,
   "Acquire Hard Boots",
   "2011-07-03",
   "South shopping street · reader",
-  "Sell 5 Thick Hides from Dancing Hand, Bathhouse 5–8F; buy Hard Boots",
+  "Sell 5 Thick Hides from Dancing Hand, Steamy Bathhouse 5–8F to unlock Hard Boots at Daidara; buy and return them to the Avid Reader",
   "Guide to Pests + ¥5,000",
   [
    20
   ],
   [],
   "",
-  ""
+  "Requires Quest 20. Neoseeker and RPG Site list five Thick Hides; hXcHector lists ten, so the quantity remains a source conflict. After unlocking and purchasing Hard Boots from Daidara, hand them to the Avid Reader outside Yomenaido. The reward is Guide to Pests and ¥5,000."
  ],
  [
   35,
@@ -460,7 +460,7 @@ const quests=[
   ],
   [],
   "2011-11-16",
-  "Conservative target: complete by November 16. RPG Site lists a cutoff before November 17; the Golden quest page lists availability through November 23."
+  "Requires Quest 30. Obtain the Flower Brooch from Soul Dancer in Marukyu Striptease 1–3F and return it to the younger twin at Samegawa Riverbank. RPG Site lists a cutoff before November 17 while the Golden quest page lists availability through November 23; November 16 is the conservative target, not a confirmed universal expiry."
  ],
  [
   36,
@@ -474,35 +474,37 @@ const quests=[
   ],
   [],
   "2011-11-16",
-  "Conservative target: complete by November 16. RPG Site lists a cutoff before November 17; the Golden quest page lists availability through November 23."
+  "Requires Quest 35. Obtain a Leaf Pochette from Blind Cupid in Void Quest and return it to the younger twin at Samegawa Riverbank. Floor range remains disputed: GameFAQs/SteamSolo list 2F–4F, while hXcHector lists 3F–4F; the canonical 3F–4F value is not promoted to a settled fact. November 16 is the conservative target; sources differ on the cutoff."
  ],
  [
   37,
   "Pining For Stylish Formalwear",
   "2011-07-16",
   "Okina · woman",
-  "Gentleman's Tux: rare Castle chest",
+  "Gentleman's Tux: rare Golden chest in Yukiko's Castle; show it to the woman outside Croco Fur in Okina",
   "3 Royal Jelly",
   [],
   [
    "Okina"
   ],
   "",
-  ""
+  "No quest prerequisite or deadline is listed. Obtain the Gentleman's Tux from a rare Golden chest in Yukiko's Castle, then return to the woman with heavy makeup outside Croco Fur. Some secondary guides also mention a Daidara purchase route; the chest route is the better-supported route retained here."
  ],
  [
   38,
   "Harvest Two Types of Corn",
   "2011-07-25",
   "Daidara",
-  "Harvest Tetracorn and Makaracorn",
+  "Grow Barrier Corn Seedling at Dojima Residence; harvest 1 Tetracorn and 1 Makaracorn; deliver both to Daidara",
   "Grilled Corn",
-  [],
+  [
+   32
+  ],
   [
    "Garden"
   ],
   "",
-  ""
+  "Requires Quest 32 (Acquire Inaba Trout). Buy Barrier Corn Seedlings from the Junes housewife, plant them in the garden and harvest both Tetracorn and Makaracorn; the seedling takes about eight days, or seven with Home Gardening read. Return both items to Daidara. No August deadline is listed."
  ],
  [
   39,

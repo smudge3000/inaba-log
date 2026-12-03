@@ -2278,3 +2278,17 @@ Priority order:
 **Protected boundaries:** April and May remain strictly skipped; June and July remain closed and unchanged. PR #87 remains separate/open and untouched. Do not merge or deploy research changes. Do not change localStorage keys, save schema or personal progress defaults. Do not repeat the already-published v0.8.25 UI layer or claim manual visual QA. No Netlify work.
 
 Before any edit, fetch the actual research branch head and matching Actions result, then read README.md, ROADMAP.md, SOURCES.md, AI_WORKING_README.md, FULL_GAME_RESEARCH_DATABASE.md, REPOSITORY_COVERAGE_AUDIT.md, MONTHLY_RESEARCH_WORKFLOW.md, PLAYER_FACING_WALKTHROUGH_STANDARD.md and PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md. Continue only the readiness blockers above; do not start September until the readiness gate passes.
+
+
+## Current handoff — August readiness follow-up improved; gate still open (2026-12-03)
+
+Research branch checkpoint before this follow-up: `6c3f115cce1c7e446f0827fae0f1812e50f065fa`. The August 403-cell, 13-category research closure remains complete and unchanged. Do not repeat it.
+
+This follow-up adds an actionable Void Quest preparation checklist to the August 1 Daily Plan, raises the August 12 deadline as a critical reminder, expands the existing quest-owner lifecycle notes for Q5, Q27, Q30, Q31 and Q33–Q38, and adds source-attributed story-answer notes for August 20, 21, 23 and 30. The August 26/28/29 homework answer owner and consumers are preserved. Sources and platform limitations are recorded in SOURCES.md.
+
+**Readiness is still NOT PASSED. September remains blocked.** The remaining blockers are:
+1. Exhaustive August Social Link rank-up answer coverage (character × rank × club branch), including exact prompts/options/effects, matching-Arcana assumptions, stat gates and prerequisites. Existing `data/social-progression.js` remains a selected subset.
+2. Complete exact story-choice prompt/options coverage. August 23 has answer labels but not the exact prompt/full option set; the post-Void Quest omelette answer remains trigger-based and is not yet surfaced as a save-aware daily-plan prompt.
+3. Finish reconciling all older active August quests to date-specific daily-plan reminders where applicable. Preserve Q5 expiry, Q30/Q35/Q36 deadline, Q33 floor, Q34 quantity and Q36 floor conflicts.
+
+**Protected boundaries:** April and May strictly skipped; June and July closed and unchanged; PR #87 untouched; no merge or deployment; v0.8.25 UI layer not repeated; no localStorage/save-schema/personal-progress-default changes; optional hangouts/outings metadata-only; seven-day future-detail boundary preserved. Do not start September until the readiness audit explicitly passes and exact-head smoke succeeds.

@@ -154,3 +154,75 @@ The next chat must be a narrowly scoped **August readiness-only follow-up**, not
 5. Re-run the full smoke suite and the seven-day spoiler/save-state regressions. Do not start September unless the readiness gate passes.
 
 April and May remain strictly skipped; June and July remain closed and unchanged. PR #87 remains separate and untouched. No merge, deployment, save-schema or localStorage changes were made.
+
+
+## August 2011 readiness-only follow-up — 2026-12-03
+
+**Status: IMPROVED, BUT GATE NOT PASSED.** The 403-cell monthly closure remains untouched. This follow-up resolves the encounter-preparation gap to an actionable, source-labelled level and improves the active-quest and story-choice records. It does not authorize September.
+
+### 1. Void Quest preparation — actionable, evidence-limited
+
+The August 1 datebook now carries a preparation checklist and the August 12 datebook carries the hard rescue deadline. The checklist covers:
+
+- Entry / boss level guidance (38–40 entry; approximately 45 for the boss; an XBSX route recommends 47–50).
+- Chapter 7 Killing Hand / summoned Almighty Hand and Ice weakness.
+- Shell break, All-Out Attack, Whisper / Chant / Prayer rebuild and interruption window.
+- Red / White / Blue / Green Wall elemental telegraphs and guarding party weaknesses.
+- Fear cure priority, Yukiko's 6-SP Me Patra and Bravery Vessel.
+- Optional Black Frost special fusion (Jack Frost, Pyro Jack, King Frost, Pixie, Ghoul), level 38 base, Fire/Ice drain, Dark repel, Bufula/Ice Boost and Mind Charge at 40.
+- Alternative source-specific party suggestions: Kanji/Yukiko/Yosuke versus the XBSX route's Teddie/Chie/Yukiko.
+
+The encounter is not presented as having an exploitable weakness. Physical / Almighty affinity and exact recommended level vary between sources. Black Frost is optional and does not solve Fear. No player roster, inventory, party level or equipment is assumed.
+
+**Classification:** actionable reference is now present in the Daily Plan; target-platform confidence remains supplementary because no direct North American Switch capture was available.
+
+### 2. August story choices and Social Link answers — partial
+
+New datebook answer notes:
+- August 20: Nanako's festival response and Rise's festival response, with the answer and point effects listed by the XBSX guide.
+- August 21: the festival wish prompt and Knowledge answer.
+- August 23: the two answer labels from SAMURAI GAMERS, explicitly marked incomplete because the exact prompt and full option set were not preserved.
+- August 30: Nanako's story response.
+
+Already-canonical and already-consumed homework answers remain August 26 (No), August 28 (Male) and August 29 (It stopped raining by then). They were not duplicated.
+
+**Still blocking:** `data/social-progression.js` remains a selected subset rather than exhaustive August character × rank × club-branch answer coverage. The datebook's rank-up candidates do not guarantee an actual rank-up. Exact prompts/options/effects, matching-Arcana assumptions, stat gates and route variants are still unavailable for multiple August candidates. The post-Void Quest omelette prompt is trigger-based and is not yet surfaced as a save-aware daily-plan answer. The XBSX guide remains supplementary and cannot establish direct Switch coverage.
+
+### 3. August-active quest lifecycles — improved, not fully closed
+
+The existing `data/daily-life.js` quest owner now has expanded lifecycle details for Q5, Q27, Q30, Q31 and Q33–Q38. Existing Q36/Q39/Q40 records remain. Important disagreements are explicit:
+
+- Q5: July 26 availability versus before-August-31 completion.
+- Q30/Q35/Q36: November cutoff dates differ; November 16 remains a conservative target, not a universal confirmed cutoff.
+- Q33: Silver Dice floor bands differ.
+- Q34: five versus ten Thick Hides.
+- Q36: Blind Cupid floor bands differ.
+- Q37: rare-chest route is retained; secondary purchase claims are not treated as confirmed.
+- Q38: Q32 prerequisite and garden growth sequence are now explicit.
+
+The August datebook directly displays Q36/Q39/Q40 acquisition-to-hand-in steps. Older active requests are available through the canonical quest journal and now have clearer source/condition notes, but not every older request has a date-specific Daily Plan reminder on every August date. The quest owner does not claim a universal last-safe date where sources do not supply one.
+
+### 4. Daily-plan presentation
+
+- August 1: encounter preparation, Marie first-entry poem and Monday vending restock are visible.
+- August 12: the Void Quest hard deadline is elevated into critical reminders.
+- August 20/21/23/30: source-attributed story-answer notes are visible in the datebook.
+- August 26/28/29: existing homework answer cards remain connected to the canonical answer owner.
+- August 22: Q36/Q39, Tanaka and Croco Fur details remain surfaced.
+- Optional hangouts/outings remain metadata-only.
+- The existing datebook consumer continues to enforce the seven-day future-detail boundary. No new save fields or UI redesign were added.
+
+### Gate decision
+
+| Gate | Result |
+|---|---|
+| Evidence-backed Void Quest preparation | Actionable, source-limited |
+| August story-choice coverage | Partial |
+| August Social Link rank-up answers | Partial |
+| Active quest lifecycle reconciliation | Improved, residual source/date gaps |
+| Daily-plan priority and source labels | Improved |
+| Seven-day spoiler boundary | Preserved |
+| Optional hangout/outing metadata-only rule | Preserved |
+| Full smoke suite | Pending exact-head CI |
+
+**August player-facing readiness remains NOT PASSED. September remains blocked.** Do not relabel this as complete until the remaining answer overlay and quest-to-daily-plan integration gaps are resolved. The monthly 403-cell research closure and aggregate classifications are not changed by this follow-up.

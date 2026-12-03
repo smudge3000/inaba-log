@@ -4,13 +4,13 @@
 
 - April and May 2011 are strictly skipped unless the user explicitly reauthorizes either month. Do not restart, extend or reopen their research.
 - June and July 2011 remain closed. Retrospective walkthrough-readiness work is presentation-only and must not alter their 13-category closure records or aggregate classifications.
-- August 2011 is the next eligible monthly research batch. Do not begin it during UI-focused tasks; the existing August reference/forecast material is not a substitute for a full monthly batch.
+- August 1–31 research closure is complete (403/403 cells classified; zero applicable not-researched cells). The separate player-facing readiness gate remains open; continue only the August readiness blockers. September is not eligible.
 - The daily walkthrough priority layer is published to GitHub Pages through UI-only PR #88 (merge `cb882a6d789aaec9bcb0e4b55504f15826ddf06e`; live main SHA `e884562e3ed4f23d74eaf7c94283e095faf6cafb`; Pages deployment #135 succeeded). The accumulated research branch was not merged wholesale. PR #87 remains separate, open and untouched.
 
 
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
 
-## Authoritative current checkpoint - v0.8.25 live; July 2011 closure complete on research branch (2026-12-03)
+## Authoritative current checkpoint - v0.8.25 live; August research closed, readiness gate open (2026-12-03)
 
 ## Permanent player-facing walkthrough quality requirement — 2026-12-03
 
