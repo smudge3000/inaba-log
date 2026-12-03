@@ -1196,3 +1196,8 @@ January 14/21 Yukiko Hot Springs completion is now independently observed in tim
 - Preserve Quest 46's September 28 availability versus October 12 repeat mention; Quests 48–50 October 8 versus October 12+; Quests 51–52 October 9 versus October 13+; Quest 47's date/reward discrepancy; and Quest 52's Quest 28 versus Quest 36 prerequisite conflict. Quest 53 remains October 31, with a source-specific extra prerequisite.
 - Classroom answers October 4–13 and midterm answers October 14–19 are cross-listed by RPG Site and VGKAMI. Farewell to Man is listed for bookstore acquisition October 9 at 1,200 yen in a guide explicitly labelled Vita.
 - October remains open. Continue remaining 13-category date-level reconciliation before moving to November; do not alter aggregate statuses without date-level evidence.
+
+
+## October Social Link, books and job evidence follow-up (2026-12-02)
+
+Added `data/october-social-link-books-jobs-evidence-audit.js` as a research-only supplement. It records cross-source Adachi candidate dates (Oct 6, 12, 21, 24, 26); selected/automatic rank markers; Naoto/Fortune activation evidence (Oct 21 guide first-day versus Oct 22 Golden calendar unlock marker); selected-route reading sessions; the Oct 9 Farewell to Man acquisition and ambiguous Oct 12 walkthrough book entry; and weekday/weather-derived job candidates with explicit prerequisites and story-slot caveats. These are candidate/evidence records, not guaranteed player-save availability. October remains open across the 13-category date-level audit. No aggregate status changed.
