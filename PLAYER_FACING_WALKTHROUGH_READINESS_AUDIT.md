@@ -3,16 +3,16 @@
 **Audit date:** 2026-12-03  
 **Branch:** `research/full-game-database-foundation`  
 **Baseline reviewed:** `39a91c3e80ef5d2daf5c213450153d5183245fc5`  
-**UI implementation reviewed:** daily walkthrough priority update in this branch  
+**UI implementation reviewed:** initial daily priority update plus contextual Social Link, preparation, logistics and state-clarity layer in this branch  
 **Scope:** Existing June-onward data owners and current player-facing consumers. This is a walkthrough-readiness assessment, not a reopening of monthly research closure audits.
 
 ## Executive finding
 
 The repository already contains meaningful walkthrough material, but it is not yet a complete, fully actionable day-by-day walkthrough. The largest issue is a mixture of partial underlying research and information that was technically present but buried in the daily view.
 
-The daily view previously placed exact school/cooking answers, accepted quest deadlines, and date-specific milestones inside one collapsed “Answers, books, quests and deadlines” section. Missables were also collapsed. The UI update now surfaces critical reminders and accepted quest deadlines within the next seven days, followed by today's exact school/cooking answers, before the event and optional-reference sections. Books, study opportunities, invitations, jobs, fusion forecast, source confidence and coverage details remain available in expandable sections.
+The daily view now prioritizes visible critical reminders, accepted/collected quest deadlines within seven days, and today's exact school/cooking answers. Where the datebook schedule and save-confirmed branch/rank data align, it also offers expandable next-rank Social Link dialogue references for today's listed candidates. Preparation shortcuts connect to existing Persona/fusion, skill, preparation and combat/enemy references without inventing encounter builds. Book opportunities, shop stock, TV Shopping, exchanges, weather-dependent notes and Fusion Forecast are grouped under expandable daily logistics. Candidate, conditional, save-dependent and past-deadline states are labelled more clearly; completed quests are not presented as outstanding.
 
-This improves presentation; it does not resolve the data gaps below.
+These changes improve discoverability and state clarity. They do not complete missing research or imply that schedule candidates are guaranteed.
 
 ## Readiness classifications
 
@@ -46,16 +46,24 @@ Reuse these owners. Do not create duplicate catalogues to make a UI panel easier
 |---|---|---|
 | Critical missables and deadlines | Date-specific suggested checks were visible, but missables and deadline details were mostly collapsed or elsewhere in the app. | Datebook missables are visible as critical reminders. Milestones within the next seven in-game days and accepted/collected quest deadlines within that window are surfaced in a “Do not miss” section. |
 | Today's exact answers/actions | School/cooking answers were nested inside a collapsed combined reference section, despite existing answer records. | Today's exact school/cooking answer cards are visible in the datebook before expandable reference sections. Existing fixed event notes and one-time action details remain visible. |
-| Preparation | Existing Preparation, Persona, Skills and enemy references are separate destinations; daily actionable preparation remains incomplete. | No unsupported encounter recommendations were invented. Continue to improve contextual links only when source-backed data is available. |
-| Best use of today's time | Afternoon/evening planning panels and candidate lists already existed. | Preserved. Candidate status remains conditional and save-dependent. |
-| Useful extras | Invitations, study, jobs, books and Fusion Forecast were largely expandable. | Preserved as expandable material; books are explicitly grouped as a useful extra. |
+| Preparation | Existing Preparation, Persona, Skills and enemy references are separate destinations; daily actionable preparation remains incomplete. | The Daily Plan now links directly to Preparation, Personas/fusion, Skills and Combat/enemy references. No encounter-specific build or acquisition route is inferred from the date alone. |
+| Best use of today's time | Afternoon/evening planning panels and candidate lists already existed. | Preserved. Candidate labels now distinguish conditional/source-conflict/save-dependent states where the indexed status supports it; otherwise they remain explicitly unguaranteed schedule candidates. |
+| Useful extras | Invitations, study, jobs, books and Fusion Forecast were largely expandable. | Books, shop stock, TV Shopping, exchanges, weather-dependent notes and Fusion Forecast are grouped under expandable daily logistics. Study, jobs, invitations and outings remain separate expandable sections. |
 | Expandable reference | Source confidence and coverage details already existed. | Preserved. Full quest, Persona, enemy, inventory and source references remain in their existing pages. |
+
+## Additional daily priority implementation — 2026-12-03
+
+- **Social Link answer references:** the Daily Plan compares today's daytime/evening schedule candidates with the existing `data/social-progression.js` records. It only surfaces dialogue records that match the candidate character, the tracked next-rank window, the selected Basketball/Music branch where applicable, current encounter/identity confirmation and any indexed story-unlock date. The existing answer renderer preserves stat gates, point values, matching-Arcana context, confidence and source links. Every reference is explicitly labelled as a candidate, not a guaranteed appearance or rank-up. Missing character/rank records remain unknown.
+- **Preparation navigation:** the datebook now links to Preparation, Personas/fusion, Skills and Combat/enemy references. These are navigation shortcuts, not new encounter-specific recommendations. The player's roster, level, equipment, inventory and encounter completion remain save-dependent.
+- **Daily logistics:** book acquisition opportunities, shop/TV Shopping/exchange notes, weather-dependent opportunities and Fusion Forecast are grouped under an expandable logistics section. Books and stock are not treated as purchased, owned or completed.
+- **Quest state:** accepted/collected quests due within seven days are shown from the save. A separate past-listed-deadline reminder appears only for an uncompleted quest with a saved Accepted/Collected/Expired state. Completed quests are suppressed. The reminder tells the player to check in-game status rather than asserting recoverability.
+- **Candidate state:** schedule rows are no longer presented as guaranteed “Guide candidate” actions. The label distinguishes conditional, source-conflict and save-dependent states when the indexed record supports those labels; otherwise it says the appearance is not guaranteed.
 
 ## Safeguards
 
 - The seven-day future-detail boundary remains based on the tracked save date. Upcoming critical reminders are filtered through the same boundary.
-- The daily view does not mark a quest accepted, a book owned, a job accepted, an outing available, or an activity completed.
-- Quest deadline reminders are personalized only to quests marked Accepted or Collected in the user's save.
+- The daily view does not mark a quest accepted, a book owned/purchased/read, a job accepted, an outing available, or an activity completed. Overdue quest reminders use the tracked save and suppress completed quests.
+- Upcoming quest deadline reminders are personalized only to quests marked Accepted or Collected in the user's save. Past-listed-deadline reminders are also save-dependent and exclude completed quests; recoverability is not inferred.
 - Optional hangouts and outings remain metadata-only. No dialogue, scene descriptions, character reactions, actions or narrative outcomes are surfaced.
 - Character-specific identity and encounter gates continue to use the existing confirmation safeguards.
 - The localStorage key and save schema are unchanged.
@@ -77,4 +85,4 @@ Reuse these owners. Do not create duplicate catalogues to make a UI panel easier
 
 ## Verification note
 
-The implementation is accompanied by smoke assertions for the June 8 exact classroom answer appearing before expandable reference sections and the July 15 invitation reminder appearing within the seven-day critical window. Final verification must be reported against the exact final commit and its matching GitHub Actions run.
+The implementation is accompanied by smoke assertions for June 8 exact answers, the July 15 invitation window, contextual preparation links, July 3 TV Shopping/logistics, June 3 weather-dependent notes, save-dependent overdue/completed quest behavior, and candidate-matched Social Link answer references. Final verification must be reported against the exact final commit and its matching GitHub Actions run; manual browser visual QA must be stated separately.
