@@ -20,7 +20,7 @@ const lateCalendarEveningHangoutGroups = [
     {sequence:"A",dates:["01/12","01/16","01/19","01/23","01/26","01/30"]},
     {sequence:"B",dates:["01/16","01/19","01/23","01/26","01/30"],requiresPreviousEvent:true},
     {sequence:"A",dates:["02/01","02/03"],relationshipCondition:"Below Rank 4, or Rank 10 (Romance)"},
-    {sequence:"B",dates:["02/01","02/03"],relationshipCondition:"Rank 8/9/10 (Romance)",requiresPreviousEvent:true}
+    {sequence:"B",dates:["02/01","02/03"],relationshipCondition:"Rank 8/9/10 (Romance)"}
   ]},
   {character:"Chie",arcana:"Chariot",groups:[
     {sequence:"A",dates:["12/10","12/14","12/21"]},
