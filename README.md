@@ -352,4 +352,4 @@ The research branch now has a separate December 2011–February 2012 optional ev
 
 ## Full-game research checkpoint — 2026-12-03
 
-The research branch gained a research-only cross-check index for TenSquare3's consolidated Social Activities Breakdown. It records eight early hangout date/character matches against the per-link optional-event table and four January optional outing dates (two Yukiko bike rides, one Naoto movie outing, one Rise bike ride). These are same-guide, selected-route candidates; they do not establish independent source confirmation, invitation acceptance or exhaustive availability. The 3,978-cell status matrix remains unchanged.
+The research branch gained a research-only cross-check index for TenSquare3's consolidated Social Activities Breakdown. It records eight early hangout date/character matches against the per-link optional-event table and four January selected-route outing dates (three rides and one movie). These are same-guide, selected-route candidates; they do not establish independent source confirmation, invitation acceptance or exhaustive availability. The 3,978-cell status matrix remains unchanged.
