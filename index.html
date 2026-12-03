@@ -134,7 +134,7 @@ function dailyPlanDetailText(value,date){
 function dailyPlanCandidateRows(items,emptyText='No candidates indexed for this time slot.',date=state.date){
  const rows=Array.isArray(items)?items:[],visible=rows.filter(x=>identityCandidateVisible(x,date));
  if(!visible.length)return '<p class="small">'+(rows.length?'Candidate details are hidden beyond the seven-day future-detail boundary.':emptyText)+'</p>';
- return visible.map(x=>'<article class="daily-plan-entry"><div class="row"><b>'+dailyPlanReferenceText(x[0],date)+'</b><span class="pill">'+esc(dailyPlanCandidateStatusLabel(x))+'</span></div>'+(x[1]?'<p class="small"><b>Location / timing:</b> '+dailyPlanReferenceText(x[1],date)+'</p>':'')+(x[2]?'<p><b>Conditions / guide note:</b> '+dailyPlanDetailText(x[2],date)+'</p>':'')+'</article>').join('');
+ return visible.map(x=>'<article class="daily-plan-entry"><div class="row"><b>'+dailyPlanReferenceText(x[0],date)+'</b><span class="pill">'+esc(dailyPlanCandidateStatusLabel(x,date))+'</span></div>'+(x[1]?'<p class="small"><b>Location / timing:</b> '+dailyPlanReferenceText(x[1],date)+'</p>':'')+(x[2]?'<p><b>Conditions / guide note:</b> '+dailyPlanDetailText(x[2],date)+'</p>':'')+'</article>').join('');
 }
 function dailyPlanEventRows(items,date=state.date){
  const rows=Array.isArray(items)?items:[],visible=rows.filter(x=>identityCandidateVisible(x,date));
@@ -156,7 +156,8 @@ function dailyPlanSlotEditor(d,slot,record){
  const candidateHtml=futureHidden?spoilerNotice('Date-specific activity candidates remain hidden beyond the seven-day future-detail boundary.'):'<details class="daily-plan-accordion daily-plan-candidate-accordion"><summary>Activity candidates'+(visibleCount?' · '+visibleCount:'')+'</summary><div class="daily-plan-candidates">'+dailyPlanCandidateRows(candidates,record?'No date-specific candidates indexed.':'Exact date-specific candidates are not indexed; check the general schedule.',d)+'</div></details>';
  return '<section class="daily-plan-slot"><div class="daily-plan-slot-head"><div><h3>'+slot+'</h3><p class="small">'+(isDay?'After school · daytime activities':'Evening · nighttime activities')+'</p></div><span class="pill">'+esc(status)+'</span></div>'+candidateHtml+'<label class="check daily-plan-done"><input type="checkbox" data-field="'+field+'.done" '+(saved.done?'checked':'')+'>Mark this time slot complete</label><label class="small" for="plan-'+(isDay?'afternoon':'evening')+'">My plan / notes</label><input id="plan-'+(isDay?'afternoon':'evening')+'" class="plan-input" aria-label="'+slot+' plan" data-field="'+field+'.task" placeholder="Add your activity, goal or reminder…" value="'+esc(saved.task||'')+'"></section>';
 }
-function dailyPlanCandidateStatusLabel(item){
+function dailyPlanCandidateStatusLabel(item,date){
+ if(date&&date<state.date)return 'Past date · reference only';
  const status=String(item?.[2]||'');
  if(/source conflict|disputed/i.test(status))return 'Source conflict';
  if(/save-dependent/i.test(status))return 'Save-dependent';
@@ -195,6 +196,7 @@ function dailyPlanDatebookContent(d){
   const freeTime=r?'Afternoon '+(slotLabels[r[2]]||'Unverified')+' · Evening '+(slotLabels[r[3]]||'Unverified'):'Exact time-slot restrictions are not indexed.';
   return '<section class="daily-plan-section daily-plan-daybook"><div class="daily-plan-section-heading"><h3>Things happening today</h3><span class="pill">Partial daybook</span></div><div class="notice"><b>Date-specific information not indexed</b><p>A full daybook entry is not indexed for this date. Missing information is not evidence that nothing is happening.</p></div><p><b>Weather:</b> '+weather.map(esc).join(' · ')+'</p><p><b>General time availability:</b> '+esc(freeTime)+'</p><p class="small">The afternoon and evening panels above show any safe, confirmed general schedule candidates. Exact-date events, invitations, shopping stock and job shifts may be incomplete.</p></section>';
  }
+ const dateContextLabel=d<state.date?'Past date · reference only':d>state.date?'Upcoming · within seven days':'Today';
  const audit=record.verification||{},dateNote=audit.dateNotes?.[d]||{},events=Array.isArray(record.interactions)?record.interactions:[],coverageAudit=calendarCoverageForDate(d);
  const studyVisible=Array.isArray(record.studyActivities)?record.studyActivities.filter(x=>identityCandidateVisible(x,d)):[];
  const studyHtml=studyVisible.length?'<details class="daily-plan-accordion"><summary>Study opportunities · '+studyVisible.length+'</summary><div class="daily-plan-subsection">'+dailyPlanCandidateRows(record.studyActivities,'No study opportunities indexed for this date.',d)+'</div></details>':'';
@@ -240,7 +242,7 @@ function dailyPlanDatebookContent(d){
  const coverageHtml='<details class="daily-plan-accordion"><summary>Calendar coverage audit <span class="small">· '+coverageAudit.categories.length+' categories</span></summary><p class="small">An empty or missing field is not proof that nothing happens. The statuses below describe research and indexing, not your personal completion.</p>'+coverageRows+'<p class="small">Accepted quest deadlines remain personalized to quests marked Accepted or Collected in your save; they are not guide defaults.</p></details>';
  const fox=record.fox&&identityIsConfirmed({name:'Fox',type:'social',arcana:'Hermit'})?'<p><b>Shrine availability:</b> '+esc(record.fox)+'</p>':'';
  const eventHtml=otherEvents.length?dailyPlanEventRows(otherEvents,d):'<p class="small">No other fixed events or one-time interactions indexed for this date.</p>';
- return '<section class="daily-plan-section daily-plan-daybook"><div class="daily-plan-section-heading"><div><span class="eyebrow">Selected date</span><h3>What is happening</h3></div><span class="pill">Date-specific entry</span></div>'+missables+priorityToday+answerHtml+socialAnswerHtml+preparationHtml+'<h4>Events and one-time interactions</h4>'+eventHtml+fox+studyHtml+extrasHtml+jobShiftHtml+usefulToday+coverageHtml+sourceStatus+'</section>';
+ return '<section class="daily-plan-section daily-plan-daybook"><div class="daily-plan-section-heading"><div><span class="eyebrow">Selected date</span><h3>What is happening</h3></div><span class="pill">'+esc(dateContextLabel)+'</span></div>'+missables+priorityToday+answerHtml+socialAnswerHtml+preparationHtml+'<h4>Events and one-time interactions</h4>'+eventHtml+fox+studyHtml+extrasHtml+jobShiftHtml+usefulToday+coverageHtml+sourceStatus+'</section>';
 }
 function dailyPlanProgressContent(d,day){
  const slots=['Afternoon','Evening'];
