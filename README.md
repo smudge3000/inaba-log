@@ -363,3 +363,5 @@ The late-game research also records the two-night final evening-hangout split in
 ### January outing evidence follow-up — 2026-12-02
 
 A timestamped PS4 gameplay recording independently shows Yukiko's Hot Springs outing completed on January 14 and January 21. The research records this separately from the Switch-indexed/Vita-body availability guide. Invitation trigger, receipt and acceptance remain unestablished; no full-grid classification changed.
+
+- **Early hangout evidence follow-up (Dec 2):** six April/May discrepancy records now have a separate research-only evidence supplement. May 1 Chie's evening scene is independently shown in gameplay; April 29 Yosuke remains disputed; Sun route and Yosuke sequence conditions are preserved. January Yukiko gameplay timestamps are mapped separately to Jan 14 (00:37:33) and Jan 21 (01:53:49). See SOURCES.md and FULL_GAME_RESEARCH_DATABASE.md.
