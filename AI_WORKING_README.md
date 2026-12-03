@@ -1852,3 +1852,11 @@ Continue research-first. Do not broadly integrate into Daily Plans until the evi
 - Source is XBSX-labelled shared Golden reference; no direct North American Switch capture. The source table distinguishes optional Evening Hangout rows from other optional event types.
 - Next: continue extracting the remaining per-link early/late candidate groups; then reconcile the full candidate dates against the calendar's evening-slot restrictions and independent date-specific sources. Continue the 70-date walkthrough backlog and the separate invitation/outings audits. Do not restart completed data, integrate broadly, change save/localStorage behavior, modify PR #87, merge, deploy or use Netlify.
 
+
+
+## Verification follow-up — 2026-12-02 / 2026-12-03 UTC
+
+- The full smoke suite ran on research commit `d3cbad50a6e96147af95383a5782ce21ad892d38`: **893/893 passed**, zero failures (GitHub Actions run #1516, ID `47005272328`). The output also confirmed the unchanged full-grid totals: 1,417 / 435 / 1,504 / 166 / 100 / 12 / 344 (3,978 total).
+- The three new early-hangout regression checks passed, covering 18 unique candidate dates / eight character-route groups, sequence and route gates, evening-slot and source provenance, and candidate-only semantics.
+- Branch head at verification: `d3cbad50a6e96147af95383a5782ce21ad892d38`. PR #87 re-fetched: still open, draft, unmerged on separate branch `research/june-july-playthrough-readiness`, head `2ae3d8c364da6d37dbdf3c5443de6166e58dfb9b`. No PR modification, merge, deployment or live-site change.
+- This is a partial research milestone only. Early-game hangout negative findings, December–February and remaining per-link groups, the 70-date walkthrough reconciliation, full-game optional outing audit and remaining calendar-system gaps are still open. Do not call the full-game audit complete.
