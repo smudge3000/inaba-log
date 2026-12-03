@@ -6,7 +6,7 @@
 **Branch lineage:** `research/full-game-database-foundation`; PR #87 remains separate and untouched  
 **Last audited:** 2026-12-03
 
-**Current reconciled baseline (2026-12-03):** 306 dates × 13 categories = **3,978 cells**. Status totals (not researched / indexed-unverified / verified no-entry / conditional / source conflict / save-dependent / source-cross-checked): **702 / 607 / 1,870 / 310 / 87 / 14 / 388**. The 42-date early block (546 cells) is **462 / 8 / 41 / 6 / 4 / 0 / 25**; the preserved 192-date May 23–November 30 block (2,496 cells) is **240 / 561 / 1,153 / 223 / 80 / 11 / 228**; the 72-date late block (936 cells) remains **0 / 38 / 676 / 81 / 3 / 3 / 135**. Earlier aggregate snapshots retained below are historical and superseded by this full-application reconciliation.
+**Current reconciled baseline (2026-12-03):** 306 dates × 13 categories = **3,978 cells**. Status totals (not researched / indexed-unverified / verified no-entry / conditional / source conflict / save-dependent / source-cross-checked): **471 / 799 / 1,888 / 325 / 89 / 18 / 388**. The 42-date early block (546 cells) is **462 / 8 / 41 / 6 / 4 / 0 / 25**; the 192-date May 23–November 30 block (2,496 cells) is now **9 / 753 / 1,171 / 238 / 82 / 15 / 228** after the November Phase 2 classifications; the 72-date late block (936 cells) remains **0 / 38 / 676 / 81 / 3 / 3 / 135**. Earlier aggregate snapshots retained below are historical and superseded by this full-application reconciliation.
 
 ## Player-facing walkthrough completeness — permanent requirement (2026-12-03)
 

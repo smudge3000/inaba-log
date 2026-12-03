@@ -1,4 +1,4 @@
-> **Current calendar gate (2026-12-03):** November 2011 is in Phase 2 implementation and remains OPEN until its 390 date/category classifications reconcile to the live coverage grid, the player-facing readiness audit passes, and exact-head Actions smoke verification passes. December remains BLOCKED until November closes.
+> **Current calendar gate (2026-12-03):** November 2011 now has 390 explicit date/category classifications reconciled to the live coverage grid. Its separate player-facing readiness audit and exact-head Actions verification remain pending, so November remains OPEN. December remains BLOCKED until November closes. Current full-grid totals: **471 not researched, 799 indexed/unverified, 1,888 verified no-entry, 325 conditional, 89 source conflicts, 18 save-dependent and 388 source-cross-checked**.
 
 # Current research direction — November 2011 (2026-12-03)
 
