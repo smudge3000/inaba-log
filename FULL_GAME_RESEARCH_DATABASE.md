@@ -574,3 +574,12 @@ Specific early conflicts remain scoped:
 January outing records now explicitly distinguish the date's activity availability or source-route action from inbound trigger, message receipt, player acceptance and actual source-route performance. January 14/21 Yukiko scooter entries are availability-only. January 30 Naoto/Obatar and January 31 Rise Hot Springs are actions performed by the selected TenSquare3 route, with independent Vita date/character corroboration. None establishes an inbound invitation chain. The research remains guide-based, with no direct North American Switch capture for these selected route actions.
 
 No early candidate rows or 3,978-cell statuses were added, removed or promoted by this clarification. The 18 audited dates and 39 per-link candidate rows remain intact; the separate 41-date late-game audit and February 1/2 final group audit remain separate.
+
+
+## Walkthrough-reference coverage recalculation — 2026-12-03
+
+Recalculated the dedicated `walkthroughReferences` category against the current 306-date universe: **51 not researched, 164 indexed/unverified, 3 source conflicts, and 88 source-cross-checked** (306 total). There are no verified-no-entry, conditional-entry or save-dependent rows in this category at this checkpoint. This is date-level category coverage only; it does not mean every other category on those dates has been researched or that a selected walkthrough is exhaustive.
+
+Keep the 34 selected-route walkthrough comparisons and 16 targeted Adachi checks in their own partial/targeted evidence sets. They are not substitutes for the 306 date-specific walkthrough-reference cells and must not be added to the 88 cross-checked dates. Neoseeker pages with search-indexed excerpts remain indexed/unverified unless direct date-specific source evidence supports a stronger classification; partial month/page retrieval is not full-date verification.
+
+The 3,978-cell baseline remains 1,417 / 435 / 1,504 / 166 / 100 / 12 / 344. No aggregate statuses were changed by this recalculation.
