@@ -26,6 +26,7 @@ const april2011CategoryAudit={
     spoilerBoundary:"Optional evening hangouts, invitations and outings are metadata-only. Do not add scene, dialogue, character-action, narrative or emotional-outcome descriptions."
   },
   dateCategoryReview:aprilDateCategoryReview,
+  followup:{file:"data/april-reconciliation-followup.js",status:"partial_reconciliation_not_month_closure",covers:["ordinarySocialLinkCandidates","april24StrengthInvitationStages","fusionForecastCrossCheck","shopBookJobMilestones","optionalEveningDiscrepancies"]},
   dateStateAnchors:[
     {dates:["2011-04-11","2011-04-12","2011-04-13","2011-04-14","2011-04-15"],state:"opening_story_restricted",detail:"Opening/story progression; do not present ordinary daily activity candidates."},
     {dates:["2011-04-16","2011-04-17"],state:"story_occupied",detail:"Fixed Social Link/story progression and investigation activity; no ordinary free-time assumption."},
@@ -47,12 +48,12 @@ const april2011CategoryAudit={
       canonicalOwner:"data/early-calendar-evening-hangouts.js",
       crosscheckOwner:"data/early-hangout-and-january-outing-date-audit.js",
       discrepancyFollowup:"data/early-hangout-discrepancy-followup.js",
-      finding:"TenSquare3's per-link optional-event table supplies the candidate index. The Golden Calendar matrix and date-specific walkthroughs produce both matches and date/slot discrepancies, notably April 20, April 22, April 25 and April 29. The April 29 story/deadline conflict remains unresolved.",
+      finding:"TenSquare3's per-link optional-event table supplies the candidate index. The follow-up supports April 25 Strength at Night (Golden Calendar matrix plus Neoseeker night candidate); April 20 Chie remains a matrix mismatch, April 22 Yosuke remains candidate-only despite free-evening evidence, and April 29 remains story/deadline-conflicted. See data/april-reconciliation-followup.js. All optional-event data remains metadata-only.",
       status:"candidate_index_and_conflicts_preserved_metadata_only"
     },
     phoneInvitations:{
       reviewedDates:aprilAuditDates,
-      finding:"April 24 has a Strength-related phone/invitation marker in the date-specific evidence. Keep the call/trigger, receipt, acceptance and separate daytime special-invite event distinct; the existing early calendar and invitation evidence need a dedicated state-chain reconciliation.",
+      finding:"April 24 Strength is now separated into Phone1 trigger, route/rank-conditioned receipt, selected-route acceptance and conditional daytime availability. The Special Social Link Invite marker is retained as its own indexed activity state; see data/april-reconciliation-followup.js. Route-specific call details remain partially ambiguous.",
       status:"partial_candidate_open"
     },
     dayOffInvites:{
@@ -64,7 +65,7 @@ const april2011CategoryAudit={
     invitationTriggers:{
       reviewedDates:aprilAuditDates,
       positiveDates:["2011-04-24"],
-      finding:"The April 24 Strength invitation trigger/call is a candidate in the daily walkthrough evidence. Exact trigger and receipt states are not fully reconciled in this batch.",
+      finding:"April 24 trigger and receipt are source-supported, with a Kou rank condition in TenSquare3 that is not stated by Neoseeker; preserve this source-scope difference and do not treat the rank gate as direct Switch verification.",
       status:"partial_candidate_open"
     },
     optionalOutings:{
@@ -94,7 +95,7 @@ const april2011CategoryAudit={
     fusionForecast:{
       reviewedDates:aprilAuditDates,
       positiveDates:["2011-04-18","2011-04-19","2011-04-21","2011-04-23","2011-04-24","2011-04-25","2011-04-27","2011-04-28","2011-04-29"],
-      finding:"SAMURAI April lists forecast conditions/effects on these dates. Preserve the exact Persona/material/skill/stat condition from the existing forecast owner; this audit does not create duplicate forecast records. The positive-date set still needs a complete cross-check against the Golden Calendar and the deduplicated forecast map.",
+      finding:"All nine positive dates and Golden-specific conditions/effects are cross-checked against the Golden Calendar, TenSquare3 and SAMURAI GAMERS. The existing early-calendar datebook remains the owner; no duplicate forecast records were created. Vita-labelled 'or' ingredient wording conflicts for April 23/25 remain platform-specific.",
       status:"positive_dates_indexed_crosscheck_incomplete"
     },
     walkthroughReferences:{
@@ -106,13 +107,13 @@ const april2011CategoryAudit={
     shopStock:{
       reviewedDates:aprilAuditDates,
       positiveDates:["2011-04-18","2011-04-20","2011-04-28"],
-      finding:"April 18 Shiroku Store/Pub products and April 20 Yomenaido new stock are dated changes. April 28 Daidara discount availability is a shop-hours/discount note, not a new inventory record. No exhaustive daily ordinary stock snapshot is established.",
+      finding:"April 18 Shiroku Store and Pub exchange additions are itemized in the follow-up; April 20 Golden bookstore stock is Expert Study Methods, Beginner Fishing and The Lovely Man; April 28 Daidara is a rainy-weather discount opportunity, not new inventory. Availability does not imply purchase or sufficient exchange materials.",
       status:"dated_updates_indexed_inventory_open"
     },
     jobShifts:{
       reviewedDates:aprilAuditDates,
       positiveDates:["2011-04-23"],
-      finding:"Part-time job applications/listings begin April 23. Daycare Assistant is a potential shift route; applying, accepting, meeting conditions, completing shifts and activating Temperance are separate states. At-home jobs are not interchangeable with external shifts.",
+      finding:"Job listings and at-home work unlock April 23. Daycare Assistant can be accepted/worked on eligible good-weather Mon/Fri/Sat; Temperance starts on the second successful daycare shift. Application, acceptance, shift completion and Social Link activation remain distinct. Vita-only Pub Dishwasher April 23 evidence is not imported into Golden's May 25 job schedule.",
       status:"job_board_unlock_indexed_shift_roster_open"
     }
   },
