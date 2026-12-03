@@ -106,11 +106,11 @@ const aprilOptionalOutingAudit = {
   scope:{dates:Array.from({length:20},(_,i)=>"2011-04-"+String(i+11).padStart(2,"0")),eventTypes:["day-off invitations","movies","scooter/bike outings","other indexed optional outings"]},
   source:"tenSquareOptionalEvents",
   candidates:[
-    {rawDate:"2011-04-25",rawWeekday:"Sunday",candidate:"Daisuke day-off invitation",status:"source_conflict",detail:"The Social Activities Breakdown index lists Daisuke on 04/25 as a Sunday, but April 25, 2011 is Monday. The Golden Calendar independently marks April 24 as the Strength Special Social Link Invite; the per-link Optional Events table separately lists an April 24 Kou Phone Call and April 25 Strength Evening Hangout. Do not silently move the day-off row to April 24 or merge it with the phone call/evening hangout."}
+    {category:"dayOffInvites",rawDate:"2011-04-25",rawWeekday:"Sunday",candidate:"Daisuke day-off invitation",status:"source_conflict",detail:"The Social Activities Breakdown index lists Daisuke on 04/25 as a Sunday, but April 25, 2011 is Monday. The Golden Calendar independently marks April 24 as the Strength Special Social Link Invite; the per-link Optional Events table separately lists an April 24 Kou Phone Call and April 25 Strength Evening Hangout. Do not silently move the day-off row to April 24 or merge it with the phone call/evening hangout."}
   ],
-  otherIndexedTypes:"The reviewed TenSquare3 Social Activities Breakdown has no April movie or scooter/bike outing rows. This is source-scoped only; it is not proof that no other route-specific optional outing exists.",
+  outings:{indexedMovieRows:[],indexedScooterOrBikeRows:[],finding:"No April movie or scooter/bike outing rows appear in the reviewed TenSquare3 Social Activities Breakdown. This is source-scoped only; it is not proof that every possible route-specific outing is absent."},
   status:"candidate_and_date_conflict_retained_not_closed",
-  limitation:"TenSquare3 is XBSX-labelled shared Golden evidence, not direct North American Switch capture. The index is useful for candidate discovery, not proof of a guaranteed outing."
+  limitation:"TenSquare3 is XBSX-labelled shared Golden evidence, not direct North American Switch capture. The Daisuke row belongs to dayOffInvites, not optionalOutings; the index is useful for candidate discovery, not proof of a guaranteed event."
 };
 
 const aprilMissableItemAudit = {
