@@ -30,7 +30,7 @@ The project now uses two explicit phases. **Research first:** gather and reconci
 
 November 2011 remains OPEN and December remains BLOCKED. The current task is still evidence collection and documentation, not implementation or formal closure. Optional hangouts/outings remain metadata-only, and the seven-day future-detail boundary remains in force.
 
-**Latest automation note (2026-12-03):** exact head `44af3d89074f026a4d180e8a95ef73613f201702` triggered Actions [#2118](https://github.com/smudge3000/p0gger0n1/actions/runs/47220051622), which failed **1,038/1,039** on the stale assertion `README and ROADMAP identify October as formally closed and November as next eligible but unstarted`. November is now active. No test was rerun or repaired manually; the assertion correction is reserved for the later explicitly authorized implementation/verification phase.
+**Earlier exact-head automation result (before the current reconciliation commits):** Actions [#2118](https://github.com/smudge3000/p0gger0n1/actions/runs/47220051622) on `44af3d89074f026a4d180e8a95ef73613f201702` failed **1,038/1,039** on the stale assertion `README and ROADMAP identify October as formally closed and November as next eligible but unstarted`. Later documentation-only pushes triggered separate automatic runs; consult the current branch head for their status. No test was rerun or repaired manually; the assertion correction is reserved for the later explicitly authorized implementation/verification phase.
 
 
 ## Latest November evidence reconciliation — 2026-12-03
