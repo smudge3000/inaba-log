@@ -2672,3 +2672,35 @@ The date-level day/night rosters are a useful new evidence stream for the remain
 Keep this source separate from TenSquare3's XBSX selected-route examples, the per-link Optional Events index, and the Japanese-guidebook-derived Golden Calendar. None is direct North American Switch capture.
 
 **Access result:** direct open attempted again on December 3 and failed; substantial search-index excerpts remain available. This improves the available indexed evidence for the candidate-roster comparison but does not promote the source to directly reviewed or change any formal date/category classification.
+
+## November source follow-up — Neoseeker platform clarification and November 27 TV-shopping conflict (2026-12-03)
+
+This is a research/documentation supplement only. It does not assign formal date/category classifications, alter canonical data or coverage totals, or complete either November closure gate. Optional activity information remains metadata-only.
+
+### Ordinary datebook candidate references
+
+A further search-index pass returned Neoseeker's November datebook roster excerpts for the previously thin middle-of-month range as well as the already indexed early- and late-month sections. The returned excerpts include date-level daytime/evening candidate lists and some explicit source-page “N/A” labels. The page still cannot be opened directly in this environment. Its parent walkthrough describes itself as a **PC walkthrough** and says it was adapted from an earlier guide; therefore label this source as a PC-guide/indexed-only reference rather than platform-unspecified or Switch evidence. These excerpts may support positive candidate records for the dates actually returned, but they are not a complete, exhaustive roster and do not support universal no-entry findings for omitted dates or categories.
+
+The Neoseeker candidate lists remain distinct from TenSquare3's XBSX-labelled selected-route actions and the Japanese-guidebook-derived Golden Calendar's availability matrix. Do not merge candidate availability with selected-route activity or guaranteed rank-ups. The search result's date-level content is useful for further ordinary Social Link candidate reconciliation only; no optional-event scene content is used.
+
+Source: [Neoseeker Persona 4 Golden November walkthrough](https://www.neoseeker.com/p4golden/November) (PC walkthrough; search-indexed excerpts; direct page open attempted and unavailable on December 3).
+
+### November 27 TV-shopping discrepancy
+
+The full [TenSquare3 November daily walkthrough](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/november) was directly opened. GameFAQs labels it **Persona 4 Golden — Guide and Walkthrough (XBSX)**, version 2.8.7, updated December 18, 2025. Its selected-route November 27 entry says the TV-shopping programme was watched.
+
+The same guide's separately linked [Tanaka's Amazing Commodities item table](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/tanakas-amazing-commodities) was also directly opened. Its November offer table itemizes November 6, 13 and 20, but has no November 27 row. This does not establish what items, if any, were offered on November 27.
+
+The [Japanese-guidebook-derived Golden Calendar](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) was directly opened and its November 27 schedule row contains no TV-shopping marker. Its page warns that it is based on the Japanese Persona 4 Golden complete guidebook and that date/availability discrepancies may occur. The evidence therefore remains a genuine source conflict:
+- XBSX-labelled TenSquare3 selected-route daily entry: programme watched on November 27.
+- The same guide's itemized offer table: no November 27 offer row.
+- Japanese-guidebook-derived Golden Calendar: no November 27 shopping-programme marker.
+
+Do not infer an offer pair, change the date, or treat the calendar omission as universal proof that the programme cannot occur. Keep the date unresolved and source-scoped. None of these references is direct North American Nintendo Switch capture.
+
+### Research impact and limitations
+
+- The Neoseeker index provides more middle-of-month candidate-roster evidence, but remains indexed-only and non-exhaustive.
+- The November 27 TV-shopping conflict is now based on direct access to both TenSquare3 pages and the Golden Calendar, rather than only the earlier indexed excerpt.
+- No formal November date/category status, central coverage total, canonical data, player save state or player-facing readiness result changed.
+- No North American Switch observation was made.
