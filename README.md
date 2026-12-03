@@ -485,7 +485,7 @@ August 1–31 has completed the evidence-based 13-category monthly research clos
 
 The research closure is complete with documented evidence limitations. The separate player-facing readiness review is complete but **PARTIAL / NOT PASSED**. Do not start September. The remaining blockers are the complete August story/Social Link answer overlay, an evidence-backed Void Quest boss preparation card, and a full canonical quest-owner-to-daily-plan lifecycle check.
 
-Key August reconciliations include Marie's first-Velvet-Room-entry poem trigger (not two fixed dates), the August 3/7/10/13/14/24/28 Marie daytime availability index, Quest 36/39/40 acquisition-to-hand-in steps, Tanaka offers on August 7–9, 14–16, 22–23 and 28–30, the August 9 vending refill date conflict, the August 21 Divine Way route conflict, and the August 2/6 Fusion Forecast conflicts. Optional hangouts and outings remain metadata-only.
+Key August reconciliations include the first-Velvet-Room-entry monthly poem trigger (not two fixed dates), date-indexed daytime Social Link availability, Quest 36/39/40 acquisition-to-hand-in steps, TV Shopping offer windows on August 7–9, 14–16, 22–23 and 28–30, the August 9 vending refill date conflict, the August 21 Divine Way route conflict, and the August 2/6 Fusion Forecast conflicts. Optional hangouts and outings remain metadata-only.
 
 The published Player-Facing Walkthrough Priority Layer v0.8.25 from UI-only PR #88 was not repeated or changed. No manual visual QA was performed. April and May remain skipped; June and July remain closed and unchanged; PR #87 remains separate and untouched. No research merge, deployment, save-schema or localStorage change was made.
 
