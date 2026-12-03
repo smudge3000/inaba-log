@@ -1170,3 +1170,13 @@ January 14/21 Yukiko Hot Springs completion is now independently observed in tim
 - Continue October date/category reconciliation next, then November and December, followed by January–March. Prioritize remaining 13-category date evidence, not implementation. Preserve invitation stages, route conditions and source omissions as separate states.
 
 - October-specific unresolved conflict added: Neoseeker's October 1 Kanji movie text says “today”; TenSquare3's consolidated activity index dates Kanji / Dachiko Story to October 12. Preserve as a trigger/outing-date conflict. The October movie catalogue confirms the film, not the date.
+
+
+### October full-calendar evidence follow-up — December 2, 2026
+
+- Added `data/october-full-calendar-evidence-followup.js` as a research-only source reconciliation supplement. It extends the existing September–October follow-up without replacing the canonical October/November datebook or coverage audit.
+- Cross-checked October special/day-off invitations, phone-trigger/follow-up sequencing, study rows, exam-result tiers, festival/holiday slot restrictions, quest date conflicts and the October 31 quest/progression reminders.
+- Reviewed the October per-link optional-event index as metadata only. The supplement retains candidate dates and conditions but intentionally omits all hangout scene/dialogue/outcome content to respect the user's spoiler boundary.
+- October remains an in-progress 13-category audit. In particular, books, job shifts, shop stock, complete optional outings/scooter opportunities and complete Social Link progression have not been declared complete. No date/category status totals changed.
+- Preserve the October 1/12 movie-date conflict; October 8/12 and October 9/13 quest-date disagreements; and the October 12/13 study-row distinction. Do not treat selected walkthrough actions or source omissions as exhaustive.
+- Continue through the remaining October gaps, then November, December, January, February and March chronologically. Keep the 41 December–February hangout candidate dates, February 1/2 final evening groups, Strength `03/01` anomaly, January 30 movie-route conflict and January 31 separate ride record intact. Hangout research in future updates must remain metadata-only and spoiler-safe.
