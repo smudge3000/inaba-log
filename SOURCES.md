@@ -2022,3 +2022,17 @@ The detailed date-level classifications and unresolved issues are recorded in `d
 | `megaten-part-time-jobs` | [Part-Time Jobs](https://megatenwiki.com/wiki/Part-Time_Jobs) | Golden job weekday schedules, prerequisites, weather conditions and pub stat bonus mechanics. General schedule evidence only. |
 
 The detailed transcription and reconciliation are in `data/october-date-level-reconciliation-followup.js`. Farewell to Man now has three competing sale dates: Oct 9 (Vita Item List), Oct 10 (Golden item page), and Oct 12 (TenSquare3 Books / October guide). The Golden calendar's Oct 12 bookstore stock update is not proof of first sale. Catching Bugs' selected-route completion marker on Oct 7 lacks the earlier reading session needed to account for all three chapters under the two-chapters-per-session limit. The October Social Link matrix is a candidate index only; empty cells are not proof of absence. Job dates remain conditional candidates. No coverage status changed.
+
+
+## October daily walkthrough and quest/reward follow-up (Dec 2)
+
+`data/october-walkthrough-date-audit-followup.js` adds source section references and limitations for:
+
+- Zoel's GameFAQs Golden guide, PM7 October daily chronology (lines 4677–5049). Although its page is PS4-listed, its body identifies it as a Vita guide and says much content derives from a PS2 guide.
+- Hurricanehaon's GameFAQs 100% Guide (Vita), October route (lines 5740–6393). This is explicitly Vita-labelled and records a selected route, not an exhaustive event roster.
+- Megami Tensei Wiki Golden calendar, October schedule, availability, points/stats and fusion forecast tables (lines 746–872); the page warns that its Japanese guidebook-derived dates and availability can be wrong or conditional.
+- RPG Site Quest guide, Quests 46–53 (lines 235–283); TenSquare3 XBSX-labelled costume table; Vita costume checklist; RPG Site costume guide.
+
+The added quest date conflicts are Q48–50: RPG Site Oct 8 versus Zoel/Hurricanehaon route and Golden calendar Oct 12; Q51–52: RPG Site Oct 9 versus Zoel/Hurricanehaon route and Golden calendar Oct 13. Quest 46's Part 2/Part 3 label/date chain remains unresolved. Q53 is listed for Oct 31, requires Q52 and rewards 3 Super Sonic. RPG Site also identifies a mutually exclusive Power Castle item-drop condition between Q47 (Power Rocks) and Q51 (Fine Coal). Preserve this as an acquisition-state constraint.
+
+Additional conflicts: Fortune's Oct 21 flag/prerequisites versus Oct 22 Golden-calendar unlock and selected-route Rank 1; male Gekkou Uniform Oct 20 (TenSquare3) versus Oct 24 (Zoel/Vita checklist). Exam rewards are conditional on actual placement and NPC interaction. No direct North American Switch capture is established by these sources.
