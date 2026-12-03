@@ -109,7 +109,7 @@ const april2011CategoryAudit={
     shopStock:{
       reviewedDates:aprilAuditDates,
       positiveDates:["2011-04-18","2011-04-20","2011-04-28"],
-      finding:"April 18 Golden Shiroku Store stock is itemized as eight items with prices; six Shiroku Pub exchanges have separate jewel requirements and a retained April 19/20 first-visit conflict; April 20 bookstore stock is itemized as three books with prices and Golden's non-expiring stock rule; April 28 Daidara is a rainy-weather discount opportunity, not new inventory. Stock, price, purchase/exchange and acquisition remain separate.",
+      finding:"April 18 Golden Shiroku Store stock is itemized as eight items with prices; six Shiroku Pub exchanges have separate jewel requirements; the earliest jewel-based equipment exchange date remains unresolved (hXcHector's April 19 Pub visit is a bug trade, while Fandom claims April 20 for jewel exchange); April 20 bookstore stock is itemized as three books with prices and Golden's non-expiring stock rule; April 28 Daidara is a rainy-weather discount opportunity, not new inventory. Stock, price, purchase/exchange and acquisition remain separate.",
       status:"golden_stock_items_prices_and_exchange_prerequisites_reconciled_source_conflicts_preserved"
     },
     jobShifts:{
