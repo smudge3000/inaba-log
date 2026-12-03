@@ -2087,3 +2087,14 @@ Latest branch update adds `data/october-optional-event-candidate-followup.js`. T
 ## Dec 2 follow-up — October weekly Social Link rules
 
 New file: `data/october-rank-up-schedule-rules-followup.js`. This is a metadata-only transcription of TenSquare3's general Social Link availability table. Use weekday/weather/investigation/exam restrictions as filters, not as guaranteed candidates. Preserve story/year exceptions, rank-dependent Jester time slots, links without fixed weekly schedules, and the separate Golden calendar matrix. Do not infer exact dates for the Strength/Sun pre-exam restriction; the source does not define its boundary. Do not convert blank calendar cells or source omissions into negative findings. October remains the only active month until its 13-category audit is sufficiently reconciled.
+
+
+## Dec 3 — October ordinary rank-up date overlay
+
+- Added `data/october-ordinary-rankup-date-overlay.js` with 31 date rows intersecting weekday rules, daytime weather, investigation/exam restrictions and selected-route day/night candidate arrays.
+- Preserve the separation between ordinary daytime rank-up candidates, selected walkthrough candidates, night candidates, optional evening events, invitation states and automatic progression.
+- Rain rule: Fortune remains eligible; Sun has no separate rain restriction in the TenSquare3 table. Other listed daytime links are filtered on rain.
+- Investigation rule is applied only to Magician, Priestess, Emperor, Lovers, Chariot and Fortune, as explicitly listed in the source. Do not extend it to Hanged Man, Moon or Sun.
+- Midterms are Oct 14–20; normal daytime candidates are suppressed in the derived overlay. Oct 20's selected-route daytime list conflicts and must remain visible.
+- Strength/Sun are provisionally filtered for Oct 7–13 under the pre-exam rule, but the source does not define the exact boundary. Keep it unresolved.
+- No hangout narrative. No coverage totals changed. October remains the only active month; do not advance to November until its 13-category audit is sufficiently reconciled.
