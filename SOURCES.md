@@ -2130,3 +2130,21 @@ Added `data/october-movie-book-session-followup.js`.
 - TenSquare3 Books and Megami Tensei Wiki Catching Bugs: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/books and https://www.megatenwiki.com/wiki/Catching_Bugs — Catching Bugs has three chapters. The October 7 Vita selected-route completion marker does not establish its full chapter-session chronology; with Hyperspeed Reading, at least two sessions are needed.
 
 The movie trigger remains an October 1 single-route candidate; receipt, acceptance and completion are not established. The apparent October 1 versus October 12 discrepancy is not a conflict between two established movie dates: the inspected October 12 activity-index row is Study, while the movie catalogue is monthly-only. Preserve the distinction and do not invent an October 12 movie outing. Farewell to Man remains disputed Oct 9/10/12; Catching Bugs session chronology remains incomplete. No direct North American Switch capture, coverage-cell reclassification or aggregate change.
+
+
+## October 13-category month closure audit — 2026-12-03
+
+Added `data/october-13-category-month-closure-audit.js`. It records a date-by-date review of all 31 October dates across all 13 established calendar-coverage categories (403 reviewed date/category cells). This closes the October month-level reconciliation pass; it does not mean every conditional candidate is guaranteed, every source conflict is resolved, or direct North American Switch capture exists. No coverage-ledger classifications or aggregate totals changed.
+
+Additional evidence used:
+- Privespa, October 6–November 20 chronology: https://privespa.org/p4g/story/10061120.html — Japanese Golden chronology. Relevant October 1–2, 16, 23 and 31 invitation timing; Oct 12/13 book/quest/costume/stock markers; midterm dates; Oct 20 after-school slot; Oct 24–29 fridge window; Oct 29–30 festival restrictions and Oct 31 costume branch. Supplementary guide, not direct Switch capture.
+- Quest Compendium, Part-Time Jobs: https://questcompendium.com/guides/persona-4-golden/part-time-jobs/ — weekday and slot summaries; page states its facts are not yet source-confirmed, so use only as secondary schedule context.
+- RPG Site, Part-Time Jobs: https://www.rpgsite.net/feature/9822-persona-4-golden-part-time-jobs-every-job-requirements-rewards — weekday patterns, weather restrictions and job stat gates; cross-checks existing schedule candidates.
+- RPG Site, Books: https://www.rpgsite.net/feature/9851-persona-4-golden-books-how-to-get-every-book-for-the-compulsive-reader-achievement — Farewell to Man Golden availability is listed October 12; reinforces one side of the preserved Oct 9/10/12 conflict.
+- GameFAQs Costume Guide (Vita): https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/65828/month-by-month-checklist — costume checklist dates including Junes Coveralls/Neo Featherman Oct 12, Male Gekkou Uniform Oct 24–Nov 7 (or Dec 8–24), festival costume/towel Oct 30 and Halloween costume Oct 31. Earliest-date checklist is supplementary Vita evidence, not direct Switch capture.
+- Game8 Tanaka list: https://game8.jp/p4/787642 and October schedule: https://game8.jp/p4/784988 — Japanese Golden sources list the same Tanaka bundle pair on Oct 31.
+- AppMedia October schedule: https://appmedia.jp/p4g/76402300 — indexed Oct 31 Tanaka bundle listing; direct retrieval was unavailable in the reviewed session.
+
+Correction/clarification to the earlier movie discrepancy summary: TenSquare3's **per-Social-Link Optional Events** index labels an Oct 12 Study row; its separate **Social Activities Breakdown / Movies** index lists a Kanji movie outing candidate on Oct 12. Neoseeker's indexed Oct 1 section lists a Kanji movie-text trigger candidate. These are separate source tables and potentially separate trigger/activity states; retain both dates and source claims without asserting a confirmed chain or deleting the Oct 12 movie candidate.
+
+Correction to the earlier Tanaka confidence note: Oct 30 is not merely single-source. TenSquare3 and other indexed Tanaka tables list Oct 30; Game8 and AppMedia list the matching pair on Oct 31. Preserve Oct 30/31 as competing broadcast/offer dates for one bundle pair; never duplicate the bundles.
