@@ -401,3 +401,10 @@ The previous aggregate snapshots `1,786 / 219 / 1,393 / 158 / 94 / 12 / 316` and
 **Walkthrough work remaining:** 34 partial daytime/nighttime candidate comparisons are now recorded; these are partial route comparisons, not blanket validation. The 16 Adachi checks remain targeted only. The broader 70-date reconciliation remains open.
 
 Do not treat these status totals as a percentage-complete claim. Indexed, conditional, source-scoped no-entry, and source-cross-checked are different evidence states.
+
+
+## 2026-12-02 — Early-calendar evening hangout candidate extraction
+
+Added research-only `data/early-calendar-evening-hangouts.js`. The first positive-candidate extraction covers 18 unique early-calendar dates across eight character/route records: Yosuke, Yukiko, Chie, Daisuke/Football, Kou/Basketball, Ai, Ayane/Music and Yumi/Drama. Sequence-B previous-event requirements and the documented Kou rank / Yumi relationship gates are retained. Every row remains an indexed, conditional candidate and explicitly non-exhaustive.
+
+This is not yet a full early-calendar hangout audit: no-entry dates have not been verified, and the extraction does not alter the 3,978-cell aggregate or replace the existing August–November per-link dataset. The new file is research-only and is not loaded by the app. Add regression checks for the new data's shape, route conditions and provenance; the full smoke suite should run on the research branch after the test update.
