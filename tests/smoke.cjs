@@ -1434,11 +1434,6 @@ b.state.date=savedDailyDate;
 
 const septemberClosureDates=Array.from({length:30},(_,i)=>"2011-09-"+String(i+1).padStart(2,"0"));
 const septemberClosureRows=septemberMonthClosureAudit.dateCells;
-console.log("SEPTEMBER_AUDIT_TOTALS",JSON.stringify(septemberMonthClosureAudit.statusTotals));
-console.log("SEPTEMBER_AUDIT_BY_CATEGORY",JSON.stringify(septemberMonthClosureAudit.categories));
-console.log("SEPTEMBER_GRID_BY_CATEGORY",JSON.stringify(Object.fromEntries(septemberMonthClosureAudit.categoryOrder.map(k=>[k,septemberClosureDates.map(date=>a.calendarCoverageForDate(date).categories.find(x=>x.key===k)).reduce((o,x)=>(o[x.status]=(o[x.status]||0)+1,o),{})]))));
-console.log("SEPTEMBER_FUSION_SAMPLE",JSON.stringify(a.calendarCoverageForDate("2011-09-21").categories.find(x=>x.key==="fusionForecast")));
-console.log("SEPTEMBER_CLASS_SAMPLE",JSON.stringify(a.calendarCoverageForDate("2011-09-21").categories.find(x=>x.key==="classroomCooking")));
 
 const septemberGridRows=septemberClosureDates.flatMap(date=>a.calendarCoverageForDate(date).categories);
 const septemberGridStatusCounts=Object.fromEntries(["not_researched","indexed_unverified","verified_no_entry","source_conflict","source_cross_checked","conditional_entry","save_dependent"].map(s=>[s,septemberGridRows.filter(x=>x.status===s).length]));
