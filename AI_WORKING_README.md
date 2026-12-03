@@ -2318,3 +2318,8 @@ Actions #1967 (commit `6b8cbd9e4476fb38eba0543a28952bac89c71652`) exposed a runt
 ## August candidate-roster checkpoint — 2026-12-03
 
 A first-pass candidate list from TenSquare3's XBSX GameFAQs Social Activities Breakdown identifies August rank-up transitions: Temperance 6→7 (Aug 1), Star 3→4 (Aug 2), Magician 4→5 (Aug 4), Lovers 1→2 (Aug 7), Lovers 2→3 (Aug 9), Justice 6→7 (Aug 11), Lovers 3→4 (Aug 13), Death 1→2 (Aug 14), Magician 5→6 (Aug 22), Emperor 3→4 (Aug 24), Lovers 4→5 (Aug 26), Lovers 5→6 (Aug 28). Only the two Magician transitions currently have answer-owner records. Treat all other entries as research candidates, not guarantees. Next: classify each transition (dialogue / story / quest / stat- or route-gated), then source exact choices and CP effects where applicable. No invented answers. Gate remains open.
+
+
+## August answer-owner expansion checkpoint — 2026-12-03
+
+Added answer records for Rise/Lovers 1→2 through 5→6, Kanji/Emperor 3→4, Nanako/Justice 6→7, Hisano/Death 1→2 and Eri/Temperance 6→7. Teddie/Star 3→4 is an automatic dungeon-clear story record, not dialogue. The 12 transitions listed in the XBSX sample-route schedule now map to owner records, including the two Magician records already present. Matching-Arcana multiplier remains 1.51x over base CP. August 9 Lovers 2→3 is explicitly conditional because the source schedule conflicts with its own weekly availability table. North American Switch verification and the full August candidate/alternate club-route audit remain outstanding. Do not pass the gate or start September.

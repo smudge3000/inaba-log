@@ -249,3 +249,10 @@ Actions run #1967 on the prior readiness commit failed in the newly added post-V
 The route-specific XBSX Social Activities Breakdown provides these August rank-up candidates: Temperance 6→7 (Aug 1), Star 3→4 (Aug 2), Magician 4→5 (Aug 4), Lovers 1→2 (Aug 7), Lovers 2→3 (Aug 9), Justice 6→7 (Aug 11), Lovers 3→4 (Aug 13), Death 1→2 (Aug 14), Magician 5→6 (Aug 22), Emperor 3→4 (Aug 24), Lovers 4→5 (Aug 26), and Lovers 5→6 (Aug 28). This is a candidate route schedule, not guaranteed daily availability or Switch capture.
 
 Current answer-owner coverage matches Magician 4→5 and 5→6. The other transitions are not yet represented by corresponding selectable-answer records. Their progression type and prerequisites need individual verification before answers can be added. **Social Link answer coverage remains NOT COMPLETE.**
+
+
+## August rank-up answer expansion — 2026-12-03
+
+The TenSquare3 XBSX sample-route roster's missing selectable-answer candidates have now been added to the canonical owner: five Rise/Lovers transitions, Kanji/Emperor 3→4, Nanako/Justice 6→7, Hisano/Death 1→2 and Eri/Temperance 6→7. Teddie/Star 3→4 is classified separately as automatic dungeon-clear progression, not an optional hangout or answer-optimization event. Base CP and the 1.51x matching-Arcana multiplier are kept distinct.
+
+The candidate schedule and answer guide are both XBSX sources, not direct North American Switch captures. The source's August 9 Lovers 2→3 date conflicts with its own stated Fri/Sat/Sun Lovers availability and is explicitly marked conditional. The route-specific 12-date roster now has corresponding owner records, but the full datebook candidate roster and alternate club-route reconciliation are still open.

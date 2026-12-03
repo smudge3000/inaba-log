@@ -2496,3 +2496,12 @@ A first-pass comparison was made against TenSquare3's GameFAQs *Social Activitie
 The current `socialProgressionAnswers` owner contains matching records for Magician 4→5 and 5→6, but does not contain corresponding rank-up answer records for the other listed August transitions. Some are story- or quest-gated, and route / stat / rank prerequisites must be checked before deciding whether a selectable-answer record is applicable. Do not infer that every scheduled rank-up has dialogue-answer optimization: story-only, quest-based and automatic progression must remain classified separately.
 
 **Answer coverage conclusion: NOT COMPLETE.** The roster is now concrete enough to drive targeted research, but missing answer sets must be sourced individually. No guessed dialogue has been added. This is a readiness audit only; the 403-cell August closure remains unchanged.
+
+
+## August Social Link rank-up answer expansion — 2026-12-03
+
+The canonical `socialProgressionAnswers` owner now includes the missing route-schedule candidate transitions: Rise/Lovers 1→2, 2→3, 3→4, 4→5 and 5→6; Kanji/Emperor 3→4; Nanako/Justice 6→7; Hisano/Death 1→2; and Eri/Temperance 6→7. Teddie/Star 3→4 is separately classified as automatic progression on clearing dungeon 4, with no selectable CP-answer sequence. The entries preserve complete prompts/options and source base CP values; matching-Arcana Persona is recorded as the guide's 1.51x multiplier rather than pre-rounded answer points.
+
+The candidate dates are from TenSquare3's XBSX Social Activities Breakdown, while answer values are from its XBSX rank-up answer guide. They are supplementary platform evidence, not direct North American Switch capture. One internal source inconsistency is explicitly preserved: the breakdown assigns Lovers 2→3 to August 9, while its own weekly availability table says Lovers is normally available Friday/Saturday/Sunday. That date remains a conditional candidate, not a guaranteed appointment.
+
+The 12-date sample route roster now has matching canonical answer/story records for all listed transitions (the two Magician records were already present). This does **not** certify every possible August daily candidate or both alternate club routes; the wider candidate-roster and route audit remains open.

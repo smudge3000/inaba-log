@@ -1391,6 +1391,11 @@ for(const date of [...Array(30)].map((_,i)=>'2011-06-'+String(i+1).padStart(2,'0
  if(dailySocialAnswerMatch)break;
 }
 check('Daily Plan surfaces only matching, branch-gated next-rank Social Link dialogue references for an eligible datebook candidate',!!dailySocialAnswerMatch&&dailySocialAnswerMatch.html.includes(dailySocialAnswerMatch.answer.prompts[0].text)&&dailySocialAnswerMatch.html.includes('Candidate · not guaranteed')&&dailySocialAnswerMatch.html.includes('does not guarantee an appearance or rank-up'));
+const augustAnswerIds=['lovers-1-2','lovers-2-3','lovers-3-4','lovers-4-5','lovers-5-6','emperor-3-4','justice-6-7','death-1-2','temperance-6-7'];
+check('August route-schedule rank-up answer candidates have complete prompt and option records',augustAnswerIds.every(id=>{const r=b.socialProgressionAnswers.find(x=>x.id===id);return !!r&&r.kind==='dialogue'&&r.prompts?.length>0&&r.prompts.every(p=>p.text&&p.choices?.length>0&&p.choices.every(c=>Number.isFinite(c.points)))}));
+check('August Star rank 4 is classified as automatic dungeon-clear story progression, not optional dialogue',(()=>{const r=b.socialProgressionAnswers.find(x=>x.id==='star-3-4');return !!r&&r.kind==='story'&&r.status==='automatic-dungeon-clear'&&r.trigger?.type==='dungeon-clear'&&!r.prompts})());
+check('August Lovers 2-to-3 schedule conflict is explicitly marked conditional',b.socialProgressionAnswers.find(x=>x.id==='lovers-2-3')?.availabilityConflict===true);
+
 b.state.links=savedLinks;b.state.club=savedClub;b.state.culture=savedCulture;b.state.date=savedDailyDate;
 b.state.date='2011-07-12';
 const pastDatebookState=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-07-11'));
