@@ -240,6 +240,93 @@ const august2011MonthClosureAudit = {
     "The summer-school versus temporary Junes work branch depends on first-semester exam results. The two outcomes must not be merged.",
     "The August 23–29 Nanako homework branch depends on accepting the initial invitation. The August 29 summer homework task is automatically completed if left unfinished; the optional homework sequence is separate."
   ],
+
+  mariePoemAndMiniEvent: {
+    poem: {
+      month: "2011-08",
+      trigger: "First Velvet Room entry during the month, not a fixed calendar date.",
+      indexedDates: ["2011-08-01","2011-08-08"],
+      reconciliation: "The GameFAQs XBSX-labelled walkthrough lists August 1; Neoseeker lists August 8; a separate guide explains that the poem triggers on the first Velvet Room entry of each month and can appear earlier/later than a guide's chosen route date. Treat the first monthly entry as the trigger, not both dates as separate poems.",
+      recoverability: "A later first entry during August can still trigger the monthly poem; do not classify it as permanently missable.",
+      sceneContent: "Not recorded."
+    },
+    outdoorMarieAvailability: {
+      dates: ["2011-08-03","2011-08-07","2011-08-10","2011-08-13","2011-08-14","2011-08-24","2011-08-28"],
+      trigger: "Daytime Social Link candidate availability from the Gameplay:Marie date table. If Marie is inside the Velvet Room, select Speak to dwellers and talk to her to bring her outside; availability is not proof of a rank-up.",
+      sceneContent: "Not recorded."
+    }
+  },
+  questLifecycleReconciliation: [
+    {
+      quest: 40,
+      title: "Acquire Some Fashionable Dishes",
+      unlock: "August 9, after completing Quest 34.",
+      giver: "Avid Reader outside Yomenaido, Central Shopping District South.",
+      requestedItem: "3 Fashionable Dishes.",
+      acquisition: "Accept the quest first, then obtain Fashionable Dishes from Sky Balance in Marukyu Striptease floors 9F–10F.",
+      handIn: "Return all 3 Fashionable Dishes to the Avid Reader.",
+      reward: "Picross Rules! and ¥10,000.",
+      preparation: "Fashionable Dishes are ordinary materials, not key items; do not sell them to Daidara before hand-in.",
+      sourceReconciliation: "Megami Tensei Wiki, Neoseeker, GameFAQs Activities and RPG Site agree on Sky Balance in Marukyu Striptease. QuestCompendium's current Quest 40 entry instead lists Fashionable Trays from Elegant Turkeys in Secret Laboratory; that is inconsistent with the Golden-specific sources and is excluded from the canonical route."
+    },
+    {
+      quest: 36,
+      title: "Carbon Copy, Part 2",
+      unlock: "August 22, after completing Quest 35.",
+      giver: "Younger Twin at Samegawa Flood Plain / Riverbank.",
+      requestedItem: "Leaf Pochette.",
+      acquisition: "Accept the quest, then obtain the Leaf Pochette from Blind Cupid in Void Quest. Sources differ on the floor band (2F–4F versus 3F–4F); retain the range conflict.",
+      handIn: "Return the Leaf Pochette to the Younger Twin.",
+      reward: "3 Macca Leaf.",
+      deadline: "Complete before November 17.",
+      sourceReconciliation: "GameFAQs XBSX/Vita and RPG Site agree on Blind Cupid in Void Quest; the exact floor range differs by source."
+    },
+    {
+      quest: 39,
+      title: "Acquire an Eternal Lamp",
+      unlock: "August 22.",
+      giver: "Refreshed Old Man at Samegawa Flood Plain.",
+      requestedItem: "Eternal Lamp.",
+      acquisition: "Accept the quest, then obtain an Eternal Lamp from Amenti Raven in Void Quest floors 3F–4F.",
+      handIn: "Return the Eternal Lamp to the Old Man.",
+      reward: "¥30,000.",
+      deadline: "No August-specific last-safe date is established by the consulted sources; retain the game's normal quest availability and do not invent a deadline."
+    }
+  ],
+  playerFacingReadiness: {
+    reviewCompleted: true,
+    status: "partial",
+    gatePassed: false,
+    nextMonthBlocked: "2011-09",
+    ready: [
+      "The 31-day datebook, weather/time-slot distinctions and seven-day spoiler boundary remain available.",
+      "The August 26/28/29 Nanako homework answers are canonical and source-cross-checked.",
+      "Quest 36, 39 and 40 now have acquisition-to-hand-in steps, locations, drops, rewards and known deadlines/prerequisites.",
+      "Marie August poem first-entry trigger and outdoor availability dates are documented without scene content.",
+      "August books, shop additions, Tanaka offers, Fusion Forecast and conditional job schedules are classified.",
+      "Optional hangouts and outings remain metadata-only."
+    ],
+    presentButBuried: [
+      "Bookstore, Shiroku Store, Croco Fur and Tanaka details are in datebook/coverage event records but are not yet consistently surfaced in a single prioritized Today action list.",
+      "Marie poem and outdoor availability details are in the August datebook/source audit; the UI does not yet distinguish the monthly poem trigger from ordinary Aeon candidate availability in a dedicated priority card."
+    ],
+    partial: [
+      "Social Link rank-up answers are not yet mapped exhaustively to every August date-specific candidate/rank/route. The existing answer bank is not an exhaustive August answer matrix.",
+      "Some story-choice prompts and effects are indexed, but the August daily view does not yet surface every supported prompt, option, optimal answer and effect.",
+      "The August 21 festival book route and several invitation stages remain source/route-dependent.",
+      "Quest 36's exact Void Quest floor band remains disputed (2F–4F versus 3F–4F).",
+      "Seventeen shop-stock date cells remain indexed/unverified; the August 9 vending refill date conflicts with the Monday-only stock table."
+    ],
+    missing: [
+      "An August-specific, evidence-backed Void Quest / Shadow Mitsuo preparation card connecting enemy mechanics, useful Persona/skills, acquisition/fusion routes and the player's level constraints is not yet complete.",
+      "A complete August story-choice and Social Link rank-up answer overlay, including all known answer options/effects and route/stat gates, is not yet complete.",
+      "A consolidated quest lifecycle/turn-in view for every August-active quest has not yet been checked against the full quest owner and player-facing UI."
+    ],
+    presentation: "The Player-Facing Walkthrough Priority Layer was already published as v0.8.25 through UI-only PR #88. This research batch does not repeat or alter that UI work. The current UI can display datebook events, answers, candidates, job shifts and source notes, but the August research details above are not yet uniformly prioritized in the Today view.",
+    manualVisualQA: "Not performed in this research batch. Automated smoke tests only.",
+    spoilerSafeguards: "Seven-day future-detail boundary preserved. Optional hangouts and outings remain metadata-only; no scene/dialogue/action/reaction/outcome content is added.",
+    readinessGateReason: "The review is complete, but the missing preparation card and incomplete date-specific story/Social Link answer overlay mean August is not yet walkthrough-ready. Do not start September until these August readiness blockers are resolved."
+  },
   sourceIds: [
     "goldenCalendar",
     "samuraiAugust",
@@ -256,6 +343,11 @@ const august2011MonthClosureAudit = {
     "megatenCentralShoppingDistrict",
     "megatenTanakaGolden",
     "questCompendiumJobs",
+    "questCompendiumQuests",
+    "megatenQuest40",
+    "rpgSiteQuests",
+    "megatenGameplayMarie",
+    "steamMariePoems",
     "megaten-part-time-jobs",
     "questCompendiumBikeRides",
     "gamefaqsVitaAnswers",
@@ -263,6 +355,8 @@ const august2011MonthClosureAudit = {
   ],
   closureGate: {
     all13CategoriesReviewed: true,
+    playerFacingReadinessReviewed: true,
+    playerFacingReadinessPassed: false,
     all403CellsClassified: true,
     applicableNotResearchedCells: 0,
     dateSpecificWalkthroughReferencesInvestigated: 31,
@@ -277,8 +371,9 @@ const august2011MonthClosureAudit = {
     juneJulyNotReopened: true,
     septemberResearchNotStarted: true
   },
-  closureStatus: "closed_with_evidence_limitations",
-  nextEligibleMonth: "2011-09",
+  closureStatus: "research_closed_readiness_gate_open",
+  nextEligibleMonth: null,
+  blockedNextMonth: "2011-09",
   aprilMayResearchTouched: false,
   juneJulyResearchReopened: false,
   augustResearchStarted: true,
