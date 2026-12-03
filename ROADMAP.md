@@ -1234,3 +1234,14 @@ Added `data/october-social-shop-matrix-followup.js`. The complete Golden calenda
 - [ ] Keep November and December queued chronologically; do not mark them complete based on shared guide availability alone.
 
 No coverage classifications changed in this batch.
+
+
+## October Social Link schedule-rule follow-up (Dec 2)
+
+- [x] Transcribe the TenSquare3 weekly availability, weather, investigation and exam-week rules into a research-only dataset.
+- [x] Keep Jester's rank-dependent time slot, no-fixed-schedule night links, and automatic progression distinct.
+- [ ] Intersect rules with each October date's weather, investigation, exam and calendar matrix without treating omissions as proof of absence.
+- [ ] Reconcile ordinary rank-up candidates against daily walkthroughs and selected-route limits.
+- [ ] Close all 13 October categories before advancing to November.
+
+The pre-exam restriction's exact boundary is not defined in the source table and must not be guessed. No coverage classifications changed.
