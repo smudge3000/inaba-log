@@ -1,6 +1,7 @@
 // Source-backed reference data only. Never seed these values into player save state.
 const socialProgressionSources={
  gamefaqs:{label:'GameFAQs · TenSquare3 · Social Links: Rank Up Events',url:'https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses',pointBasis:'Base CP before the matching-Arcana Persona multiplier.'},
+ activityBreakdown:{label:'GameFAQs · TenSquare3 · Social Activities Breakdown',url:'https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-activities-breakdown',platform:'XBSX route-specific schedule; candidate dates only.'},
  rpgsite:{label:'RPG Site · Dojima Social Link guide',url:'https://www.rpgsite.net/feature/9839-persona-4-golden-dojima-hierophant-social-link-choices-unlock-guide',pointBasis:'Cross-check for the Expression requirement and dialogue wording.'},
  arcanafuse:{label:'ArcanaFuse · Nanako Social Link guide',url:'https://arcanafuse.com/p4-golden/social-links/nanako-dojima/',pointBasis:'Cross-check for Nanako rank labels, choices and the Expression gate.'}
 };
@@ -100,6 +101,52 @@ const socialProgressionAnswers=[
  ]},
  {id:'hermit-2-3',arcana:'Hermit',character:'Fox',rankFrom:2,rankTo:3,kind:'quest',status:'quest',note:'Quest-based progression through shrine requests. Use the accepted-quest tracker; reporting a completed request consumes a time slot. No dialogue-answer list is applicable.'},
  {id:'aeon-4-5',arcana:'Aeon',character:'Marie',rankFrom:4,rankTo:5,kind:'locked',status:'story-gated',unlockAfter:'2011-07-24',note:'This rank is gated behind later story progress. Its scene choices are story responses, not point-optimization answers; prompt details are intentionally not indexed here.'}
+
+ ,
+ {id:'lovers-1-2',arcana:'Lovers',character:'Rise',rankFrom:1,rankTo:2,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',candidateDate:'2011-08-07',nextRankPoints:10,matchingArcanaMultiplier:1.51,prompts:[
+  {text:"But it's a little embarrassing to show up alone, you know?",choices:[{text:'Why?',points:5},{text:"So you don't eat out?",points:5},{text:'Just order a takeout',points:10}]}
+ ],note:'August 7 is the route-specific candidate date in the XBSX Social Activities Breakdown; daytime Lovers availability is Fri/Sat/Sun and is not rainy-day or investigation-proof.'},
+ {id:'lovers-2-3',arcana:'Lovers',character:'Rise',rankFrom:2,rankTo:3,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',candidateDate:'2011-08-09',nextRankPoints:20,matchingArcanaMultiplier:1.51,availabilityConflict:true,prompts:[
+  {text:"It'll take time to get back, so let's walk around quick!",choices:[{text:'You come here often?',points:10},{text:"Can't you shop in Inaba...?",points:5},{text:"What are you looking for?",points:15}]}
+ ],note:'The XBSX Social Activities Breakdown lists August 9, but the same guide says Lovers is normally available Friday/Saturday/Sunday. Treat the date as a schedule conflict/candidate, not guaranteed availability; verify in-game.'},
+ {id:'lovers-3-4',arcana:'Lovers',character:'Rise',rankFrom:3,rankTo:4,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',candidateDate:'2011-08-13',nextRankPoints:30,matchingArcanaMultiplier:1.51,prompts:[
+  {text:'Rise is worried...',choices:[{text:'Yell',points:0},{text:'Call the Police',points:5},{text:'Grab her hand and run',points:15}]},
+  {text:'Rise is desperate...',choices:[{text:'Go along with her',points:15},{text:'Deny it',points:0}]},
+  {text:"I'm sorry... Lying about marrying you and all...",choices:[{text:"I don't mind",points:15},{text:'Lying is wrong',points:0},{text:'It... it was a lie?',points:10}]}
+ ],note:'Base CP values; matching Lovers Persona multiplier is 1.51x per source guide.'},
+ {id:'lovers-4-5',arcana:'Lovers',character:'Rise',rankFrom:4,rankTo:5,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',candidateDate:'2011-08-26',nextRankPoints:30,matchingArcanaMultiplier:1.51,prompts:[
+  {text:"Senpai, have you ever thought that you're pushing yourself too far, or that you were just acting...?",choices:[{text:'All the time',points:15},{text:'Sometimes...',points:5},{text:'Not really',points:5}]},
+  {text:"You're with me right now because I am Risette, yeah?",choices:[{text:"That's right",points:0},{text:'No',points:5},{text:"I don't know",points:15}]}
+ ]},
+ {id:'lovers-5-6',arcana:'Lovers',character:'Rise',rankFrom:5,rankTo:6,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',candidateDate:'2011-08-28',nextRankPoints:30,matchingArcanaMultiplier:1.51,prompts:[
+  {text:'A fan letter came, you see...',choices:[{text:'Give it to her yourself',points:0},{text:'Does she even need them',points:0},{text:'Why so interested in her?',points:0}]},
+  {text:'To think I trusted him... I feel betrayed!',choices:[{text:"That's not nice",points:0},{text:"He's worried about you",points:0},{text:"You're really quitting",points:0}]},
+  {text:"I gave up on being Risette. I can't meet her expectations...",choices:[{text:'Having second thoughts?',points:5},{text:'This was your decision',points:0},{text:"She'll understand",points:5,requires:{stat:'Understanding',rank:5}}]},
+  {text:"Doesn't that sound fun? H-How about it? Haha...ha...",choices:[{text:'Sounds great',points:5},{text:"If you're serious...",points:15},{text:"I can't decide that now",points:0}]}
+ ],note:'The rank-up answer list is the same regardless of the later relationship route; route-specific choices begin in later ranks.'},
+ {id:'emperor-3-4',arcana:'Emperor',character:'Kanji',rankFrom:3,rankTo:4,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',candidateDate:'2011-08-24',nextRankPoints:20,matchingArcanaMultiplier:1.51,prompts:[
+  {text:'Uhh... When you met Ma at the Hospital... She say anything about me?',choices:[{text:'Plenty',points:10},{text:'Nothing in particular',points:5},{text:'I forgot',points:0}]},
+  {text:"Oh, uhh... I'm gonna go now.",choices:[{text:"Violence isn't the answer",points:5},{text:"I'll go with you",points:15}]},
+  {text:"Oh... Anyways, sorry 'bout dragging you into this...",choices:[{text:"Too bad that you didn't find it",points:0},{text:'That was boring',points:0},{text:"You're giving him a new one?",points:5}]}
+ ]},
+ {id:'justice-6-7',arcana:'Justice',character:'Nanako',rankFrom:6,rankTo:7,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',candidateDate:'2011-08-11',nextRankPoints:25,matchingArcanaMultiplier:1.51,prompts:[
+  {text:"What's gotten into her...?",choices:[{text:"Let's go look for her",points:0,sideEffect:'Hierophant +10 CP'},{text:"Let's leave her alone",points:0}]},
+  {text:"She'll listen to you...",choices:[{text:"That's not true",points:0},{text:'Why',points:0},{text:'Okay',points:0}]},
+  {text:'Big bro...',choices:[{text:"Why'd you come here?",points:0},{text:"Let's go home",points:15},{text:"Your dad's worried",points:0}]},
+  {text:"Is he going to throw me away, too...?",choices:[{text:"He hasn't forgotten you",points:0},{text:"He won't abandon you",points:0},{text:"Don't worry",points:0}]}
+ ],note:'Candidate date is from the XBSX Social Activities Breakdown. The rank-up prompt contains a side reward to Hierophant on the first response; that is not a Justice CP value.'},
+ {id:'death-1-2',arcana:'Death',character:'Hisano',rankFrom:1,rankTo:2,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',candidateDate:'2011-08-14',nextRankPoints:0,matchingArcanaMultiplier:1.51,prerequisites:['Devil rank 4'],prompts:[
+  {text:'Haha, he was a handsome man.',choices:[{text:'Who are you talking about?',points:15},{text:"So he didn't look like me?",points:15},{text:'Stop staring at me',points:15}]},
+  {text:'Do I look like Death to you?',choices:[{text:'Yes, you do',points:0},{text:"No, you don't",points:0},{text:'This is stupid',points:0}]}
+ ],note:'Death link unlock requires Devil rank 4. The guide lists Death as Sunday availability, with Mon–Sat holiday availability; August 14 is a Sunday.'},
+ {id:'temperance-6-7',arcana:'Temperance',character:'Eri',rankFrom:6,rankTo:7,kind:'dialogue',source:'gamefaqs',confidence:'single_source',pointUnit:'CP',candidateDate:'2011-08-01',nextRankPoints:30,matchingArcanaMultiplier:1.51,prompts:[
+  {text:'You told her I liked Phoenix Ranger Featherman R, huh?',choices:[{text:'I might have',points:0},{text:"I didn't",points:0},{text:'Tell who?',points:0}]},
+  {text:'I-In return for her gift!?',choices:[{text:'Anything would',points:0},{text:'Just be a good boy',points:0},{text:'Think of it yourself',points:0}]},
+  {text:"I wonder if he's afraid of me.",choices:[{text:'Maybe',points:0},{text:"He's not afraid of you",points:5},{text:"You're both afraid",points:10}]},
+  {text:'He must hate the fact I\'m here.',choices:[{text:"You can't help it.",points:0},{text:"That's not true",points:10}]}
+ ],note:'Temperance unlock requires accepting the Daycare Job and working three separate occasions. The candidate date comes from the XBSX route schedule.'},
+ {id:'star-3-4',arcana:'Star',character:'Teddie',rankFrom:3,rankTo:4,kind:'story',status:'automatic-dungeon-clear',candidateDate:'2011-08-02',trigger:{type:'dungeon-clear',dungeon:'Void Quest'},note:'Automatic story progression on clearing dungeon 4; no selectable CP-answer sequence applies. Do not treat this as optional hangout dialogue.'}
+
 ];
 
 const socialProgressionTriggeredAnswers=[
