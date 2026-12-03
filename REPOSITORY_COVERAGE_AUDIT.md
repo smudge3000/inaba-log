@@ -488,3 +488,7 @@ The January 14 and January 21 Yukiko scooter-ride records now include a separate
 ## Early optional hangout evidence supplement — 2026-12-02
 
 Added `data/early-hangout-discrepancy-followup.js` as a research-only supplement for six early discrepancy records (April 22, April 29, May 1, May 20, May 24 and May 27). The original early hangout audit remains 18 dates / 39 candidate rows; this supplement does not replace or delete any candidates. May 1 Chie's evening scene now has independent gameplay footage, while April 29 Yosuke remains a source conflict. May 20/27 preserve the mutually exclusive Sun routes and the Yumi condition disagreement. Invitation stages remain unestablished. No full-grid counts or application files changed.
+
+## Post-audit research-only additions (2026-12-02)
+
+The structural inventory above is a dated snapshot and predates the latest research-only follow-ups. Subsequent additions now include `data/january-outing-evidence-followup.js`, `data/august-invitation-crosscheck.js`, and `data/september-october-evidence-followup.js`, alongside the earlier early-calendar/hangout research files. These additions are not loaded by the application and do not change runtime behavior or the 3,978-cell status totals. Recount the tracked tree before using the historical file-count statements as current inventory.
