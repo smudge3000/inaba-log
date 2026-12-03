@@ -92,6 +92,58 @@ const aprilOptionalEveningDiscrepancyResolution = [
   {date:"2011-04-29",character:"Yosuke",finding:"unresolved_deadline_story_slot_conflict",detail:"TenSquare3 indexes Yosuke Sequence A, while the Golden Calendar, Neoseeker and other daily schedules place the evening in deadline/story context. Whether clearing the dungeon early changes this candidate is not established. Retain the candidate and conflict without declaring it impossible or confirmed."}
 ];
 
+
+const aprilSpecialStudyAudit = {
+  scope:{dates:Array.from({length:20},(_,i)=>"2011-04-"+String(i+11).padStart(2,"0")),eventType:"special Social Link/group Study events only"},
+  source:"tenSquareOptionalEvents",
+  finding:"The reviewed per-Social-Link Optional Events index contains Study event rows later in the calendar but no April 11–30 Study rows. This supports a source-scoped no-entry classification for this index only; it does not mean ordinary solo studying is unavailable, and it is not direct North American Switch observation.",
+  ordinarySoloStudy:"Separate from this category. Solo studying remains an ordinary free-time activity when the date/time slot is available.",
+  status:"source_scoped_no_entry_in_reviewed_per_link_index",
+  limitation:"The source is an XBSX-labelled shared Golden reference. Selected walkthrough omissions and this index's silence do not establish universal absence."
+};
+
+const aprilOptionalOutingAudit = {
+  scope:{dates:Array.from({length:20},(_,i)=>"2011-04-"+String(i+11).padStart(2,"0")),eventTypes:["day-off invitations","movies","scooter/bike outings","other indexed optional outings"]},
+  source:"tenSquareOptionalEvents",
+  candidates:[
+    {rawDate:"2011-04-25",rawWeekday:"Sunday",candidate:"Daisuke day-off invitation",status:"source_conflict",detail:"The Social Activities Breakdown index lists Daisuke on 04/25 as a Sunday, but April 25, 2011 is Monday. The Golden Calendar independently marks April 24 as the Strength Special Social Link Invite; the per-link Optional Events table separately lists an April 24 Kou Phone Call and April 25 Strength Evening Hangout. Do not silently move the day-off row to April 24 or merge it with the phone call/evening hangout."}
+  ],
+  otherIndexedTypes:"The reviewed TenSquare3 Social Activities Breakdown has no April movie or scooter/bike outing rows. This is source-scoped only; it is not proof that no other route-specific optional outing exists.",
+  status:"candidate_and_date_conflict_retained_not_closed",
+  limitation:"TenSquare3 is XBSX-labelled shared Golden evidence, not direct North American Switch capture. The index is useful for candidate discovery, not proof of a guaranteed outing."
+};
+
+const aprilMissableItemAudit = {
+  date:"2011-04-17",
+  item:{name:"Yasogami High Jersey",category:"clothing/costume",acquisition:"Golden Calendar identifies it as an event acquisition after the Morooka handoff; the April walkthrough describes receiving new clothes after the evening permission-to-leave-home sequence and visiting the Central Shopping District gas station.",status:"story_event_acquisition_not_optional_shop_purchase"},
+  reconciliation:"The item-level identity is supported by the Golden Calendar. Preserve the source wording difference about the immediate handoff/location; do not represent it as a player-selected purchase or claim a separately missable shop window.",
+  conditionalWindows:[
+    {date:"2011-04-25",item:"White Miso",condition:"Only available before Yukiko is rescued."},
+    {date:"2011-04-25",item:"Ginger Pork boxed-lunch preparation",condition:"Only available if Yukiko was rescued by April 24."},
+    {date:"2011-04-29",item:"Yukiko's Castle rescue deadline",condition:"Final deadline; failure to rescue by this date triggers the game-over condition."}
+  ],
+  status:"item_identity_and_conditional_windows_reconciled_source_scope_preserved",
+  sources:["goldenCalendar","neoseekerApril","samuraiApril"]
+};
+
+const aprilShirokuExchangeAudit = {
+  stockUnlockDate:"2011-04-18",
+  earliestSupportedVisitWithJewel:"2011-04-20",
+  distinction:"April 18 is the listed stock-addition date. It does not mean the player can already afford or acquire an exchange item. The Pub is available in the evening; the earliest supported jewel-and-visit sequence is April 20.",
+  exchanges:[
+    {item:"Spring Boots",requirements:{"Magatsu Xandrite":8,"Kaiou Stone":1}},
+    {item:"Inline Skates",requirements:{"Blue Quartz":5}},
+    {item:"Loose Socks",requirements:{"Blue Quartz":5,"Kingyou Stone":1}},
+    {item:"Foot-Maces",requirements:{"Blue Quartz":5,"Takou Stone":2}},
+    {item:"Steel Slippers",requirements:{"Milky Quartz":5,"Ryugu Stone":1}},
+    {item:"Red-Leaf Gusoku",requirements:{"Angelite":5,"Ryugu Stone":1}}
+  ],
+  acquisitionRule:"Each exchange requires the listed jewel inventory and a separate player exchange action. Stock availability, jewel drops/other jewel acquisition, sufficient inventory, purchase/exchange and actual acquisition are distinct states.",
+  sources:["megatenShirokuGolden"],
+  status:"six_item_requirements_cross_checked_stock_vs_acquisition_separated",
+  limitation:"The Golden-specific Pub table is the primary item/requirement reference; do not infer that all six exchanges can be completed on April 20 or that the player automatically owns any listed item."
+};
+
 const aprilReconciliationFollowup = {
   scope:"April 18–29 candidate and acquisition reconciliation; April 11–17 and April 30 story dates remain as documented in the first-pass audit.",
   targetPlatform:"North American Nintendo Switch",
@@ -101,12 +153,18 @@ const aprilReconciliationFollowup = {
   forecasts:aprilFusionForecastCrossCheck,
   acquisitions:april18to23AcquisitionAndJobReconciliation,
   optionalEvenings:aprilOptionalEveningDiscrepancyResolution,
+  specialStudy:aprilSpecialStudyAudit,
+  optionalOutings:aprilOptionalOutingAudit,
+  missables:aprilMissableItemAudit,
+  shirokuExchanges:aprilShirokuExchangeAudit,
   remainingGaps:[
     "The ordinary candidate overlay is a source comparison, not a complete or guaranteed roster; direct North American Switch date-by-date capture remains unavailable.",
     "April 24 route-specific call details remain partially ambiguous between the per-link optional-event table and the calendar Phone1/Special Invite markers.",
     "April 29 early-dungeon-clear effect on the indexed Yosuke optional evening candidate remains unresolved.",
-    "April special Study, optional-outing and full missable-category evidence remains open; absence from selected walkthroughs is not proof of absence.",
-    "April 17 item-level missable notes and the full Shiroku Pub exchange requirements still need any remaining source cross-check before month closure."
+    "Special Study is source-scoped no-entry in TenSquare3's reviewed per-link index only; ordinary solo studying remains separate and Switch-wide absence is not claimed.",
+    "The Daisuke day-off index row dated April 25 is retained as a date/weekday conflict; no April movie or scooter outing is listed in that index, but the broader optional-outing category is not universally closed.",
+    "April 17 Yasogami High Jersey is identified as a story-event acquisition rather than a discretionary purchase; preserve the source-specific handoff/location wording.",
+    "Six April 18 Shiroku Pub exchange requirements are itemized; April 18 stock unlock, earliest supported April 20 jewel visit, sufficient inventory, exchange action and acquisition remain distinct."
   ],
   sources:["goldenCalendar","neoseekerApril","samuraiApril","tenSquareOptionalEvents","tenSquareFusionForecast","gamefaqsActivitiesVita","megatenShirokuGolden","megatenYomenaidoGolden","questCompendiumJobs"],
   lastChecked:"2026-12-03"
@@ -118,5 +176,9 @@ if(typeof module!=="undefined") module.exports={
   aprilFusionForecastCrossCheck,
   april18to23AcquisitionAndJobReconciliation,
   aprilOptionalEveningDiscrepancyResolution,
+  aprilSpecialStudyAudit,
+  aprilOptionalOutingAudit,
+  aprilMissableItemAudit,
+  aprilShirokuExchangeAudit,
   aprilReconciliationFollowup
 };
