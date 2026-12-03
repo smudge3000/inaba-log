@@ -2786,3 +2786,28 @@ GameRiv's directly opened quest table independently supports the Quest 47 prereq
 ### Research impact
 
 The November 17 cutoff is better corroborated, while the November 23 Privespa claim remains unresolved. October 31 is strengthened as Quest 53's first-availability date; November 1 remains a competing source claim, and November 7 is not promoted to first availability. Quest 55 remains conflicted; Quest 56 and Quest 57 have stronger leading candidates. November remains OPEN pending formal date/category classifications, central coverage reconciliation and player-facing readiness.
+
+
+## November source follow-up — Tanaka late-November broadcast and purchase-state distinction (2026-12-03)
+
+Research/documentation only. This adds a source comparison; it does not assign formal date/category classifications, change canonical data or central coverage totals, or complete November's readiness review.
+
+### November 27 Tanaka discrepancy
+
+A direct inspection of [Megami Tensei Wiki — Tanaka's Amazing Commodities](https://megatenwiki.com/wiki/Tanaka%27s_Amazing_Commodities) adds a useful distinction between **watching a programme** and **being able to place an order**. Its Persona 4 Golden item table lists November 6, 13 and 20 offers, then resumes January 10; it contains no November 27 item pair (directly opened December 3, lines 68–102). The same page's shared Persona 4 / Persona 4 Golden mechanics summary says that during the November fog period the programme changes to emergency-supply sets priced at ¥29,800 that sell out immediately, leaving the player unable to purchase from the programme (lines 40–42 and the linked Golden schedule context at lines 68–70). The wording is not sufficiently version-specific to treat it as direct Golden or Switch proof, and it does not establish whether the television broadcast itself remains viewable on November 27.
+
+This gives a plausible, but unconfirmed, explanation for the existing disagreement:
+- TenSquare3's XBSX-labelled November daily walkthrough records watching Tanaka's programme on November 27 (selected-route example; no offer pair stated).
+- The Japanese-guidebook-derived Golden Calendar's November 27 row has no shopping-programme marker.
+- The itemized Golden offer table has no November 27 set and stops after November 20 before resuming January 10.
+- The general P4/P4G mechanics summary distinguishes programme availability from purchase availability during the November fog period.
+
+**Assessment:** retain November 27 as a source conflict. Do not add an offer, infer an item pair, or convert the item-table omission into proof that the programme cannot be viewed. Record the distinction as a research lead only; direct North American Switch capture remains unavailable.
+
+### Source access and platform
+
+- Megami Tensei Wiki, [Tanaka's Amazing Commodities](https://megatenwiki.com/wiki/Tanaka%27s_Amazing_Commodities): directly opened December 3; Golden item table and shared P4/P4G mechanics text inspected. Japanese-guidebook/community-wiki-derived secondary reference; no console build specified and not direct Switch capture.
+- TenSquare3, [November daily walkthrough](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/november): XBSX-labelled shared Golden guide; its November 27 entry is a selected-route example.
+- Megami Tensei Wiki, [Calendar in Persona 4 Golden](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden): Japanese-guidebook-derived Golden calendar; its November 27 row omits a shopping marker. The page's own date/availability caveat remains applicable.
+
+No item-level offer, order or delivery on November 27 is verified. No direct North American Switch observation or player-save state was used. November remains OPEN; December remains BLOCKED.
