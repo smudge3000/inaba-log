@@ -43,6 +43,20 @@ const septemberOctoberEvidenceFollowup = [
   },
   {
     date:"2011-10-01",
+    category:"movie_invitation_trigger_and_outing_date_conflict",
+    character:"Kanji",
+    finding:"trigger_and_candidate_outing_dates_conflict",
+    evidence:[
+      {source:"Neoseeker October walkthrough",url:"https://www.neoseeker.com/p4golden/October",claim:"The October 1 daily section says Kanji texts about watching a movie with him today.",sourceAccess:"search_indexed_excerpt"},
+      {source:"TenSquare3 Social Activities Breakdown",url:"https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-activities-breakdown",claim:"The movie index lists Kanji / Dachiko Story on October 12.",sourceAccess:"search_indexed_index",platform:"XBSX-labelled shared Golden guide"},
+      {source:"TenSquare3 Movies & Dolls",url:"https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/movies-and-dolls",claim:"Identifies Dachiko Story as the October movie and Kanji's favourite.",sourceAccess:"search_indexed_catalogue",platform:"XBSX-labelled shared Golden guide"}
+    ],
+    conclusion:"Neoseeker's October 1 text says Kanji asks about watching a movie 'today', while TenSquare3's consolidated Social Activities Breakdown places Kanji / Dachiko Story on October 12. The movie catalogue confirms the film is October's title but does not resolve the date. Preserve this as a trigger/outing-date conflict; do not silently move the invitation to October 12 or infer acceptance/completion.",
+    invitationStages:{activityAvailability:"source_conflict_on_candidate_date",trigger:"2011_10_01_text_listed_by_neoseeker",messageReceipt:"text_listed_in_walkthrough",acceptance:"not_established",completedOuting:"not_established"},
+    platformCaveat:"Neoseeker excerpt is platform-unspecified; TenSquare is XBSX-labelled shared Golden evidence. No direct North American Switch capture."
+  },
+  {
+    date:"2011-10-01",
     category:"phone_invitation_trigger",
     character:"Chie",
     finding:"next_day_invitation_trigger_cross_referenced",
