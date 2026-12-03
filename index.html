@@ -134,7 +134,7 @@ function dailyPlanDetailText(value,date){
 function dailyPlanCandidateRows(items,emptyText='No candidates indexed for this time slot.',date=state.date){
  const rows=Array.isArray(items)?items:[],visible=rows.filter(x=>identityCandidateVisible(x,date));
  if(!visible.length)return '<p class="small">'+(rows.length?'Candidate details are hidden beyond the seven-day future-detail boundary.':emptyText)+'</p>';
- return visible.map(x=>'<article class="daily-plan-entry"><div class="row"><b>'+dailyPlanReferenceText(x[0],date)+'</b><span class="pill">Guide candidate</span></div>'+(x[1]?'<p class="small"><b>Location / timing:</b> '+dailyPlanReferenceText(x[1],date)+'</p>':'')+(x[2]?'<p><b>Conditions / guide note:</b> '+dailyPlanDetailText(x[2],date)+'</p>':'')+'</article>').join('');
+ return visible.map(x=>'<article class="daily-plan-entry"><div class="row"><b>'+dailyPlanReferenceText(x[0],date)+'</b><span class="pill">'+esc(dailyPlanCandidateStatusLabel(x))+'</span></div>'+(x[1]?'<p class="small"><b>Location / timing:</b> '+dailyPlanReferenceText(x[1],date)+'</p>':'')+(x[2]?'<p><b>Conditions / guide note:</b> '+dailyPlanDetailText(x[2],date)+'</p>':'')+'</article>').join('');
 }
 function dailyPlanEventRows(items,date=state.date){
  const rows=Array.isArray(items)?items:[],visible=rows.filter(x=>identityCandidateVisible(x,date));
@@ -155,6 +155,35 @@ function dailyPlanSlotEditor(d,slot,record){
  const status=dailyPlanSlotStatus(d,slot,record),visibleCount=futureHidden?0:candidates.filter(x=>identityCandidateVisible(x,d)).length;
  const candidateHtml=futureHidden?spoilerNotice('Date-specific activity candidates remain hidden beyond the seven-day future-detail boundary.'):'<details class="daily-plan-accordion daily-plan-candidate-accordion"><summary>Activity candidates'+(visibleCount?' · '+visibleCount:'')+'</summary><div class="daily-plan-candidates">'+dailyPlanCandidateRows(candidates,record?'No date-specific candidates indexed.':'Exact date-specific candidates are not indexed; check the general schedule.',d)+'</div></details>';
  return '<section class="daily-plan-slot"><div class="daily-plan-slot-head"><div><h3>'+slot+'</h3><p class="small">'+(isDay?'After school · daytime activities':'Evening · nighttime activities')+'</p></div><span class="pill">'+esc(status)+'</span></div>'+candidateHtml+'<label class="check daily-plan-done"><input type="checkbox" data-field="'+field+'.done" '+(saved.done?'checked':'')+'>Mark this time slot complete</label><label class="small" for="plan-'+(isDay?'afternoon':'evening')+'">My plan / notes</label><input id="plan-'+(isDay?'afternoon':'evening')+'" class="plan-input" aria-label="'+slot+' plan" data-field="'+field+'.task" placeholder="Add your activity, goal or reminder…" value="'+esc(saved.task||'')+'"></section>';
+}
+function dailyPlanCandidateStatusLabel(item){
+ const status=String(item?.[2]||'');
+ if(/source conflict|disputed/i.test(status))return 'Source conflict';
+ if(/save-dependent/i.test(status))return 'Save-dependent';
+ if(/conditional|only if|requires|rank gate|weather-dependent/i.test(status))return 'Conditional candidate';
+ return 'Schedule candidate · not guaranteed';
+}
+function dailyPlanSocialAnswerReferences(date){
+ if(spoilerFar(date)||typeof monthlyCandidateRows!=='function'||typeof socialProgressionAnswers==='undefined')return [];
+ const candidates=[
+  ...monthlyCandidateRows(date,'day').map(row=>({slot:'Afternoon',row})),
+  ...monthlyCandidateRows(date,'night').map(row=>({slot:'Evening',row}))
+ ];
+ const seen=new Set(),matches=[];
+ for(const candidate of candidates){
+  const row=candidate.row,name=String(row?.[0]||'');
+  if(!name||!identityCandidateVisible(row,date))continue;
+  for(const answer of socialProgressionAnswers){
+   if(answer.kind!=='dialogue'||!socialProgressionIdentityVisible(answer)||!socialProgressionRankAvailable(answer))continue;
+   if(answer.unlockAfter&&(date<answer.unlockAfter||spoilerFar(answer.unlockAfter)))continue;
+   const character=String(answer.character||'').toLowerCase(),candidateName=name.toLowerCase();
+   const matchesName=candidateName===character||(['kou','daisuke','ayane','yumi'].includes(character)&&candidateName.includes(character));
+   if(!matchesName||seen.has(answer.id))continue;
+   seen.add(answer.id);
+   matches.push({slot:candidate.slot,name,place:row[1]||'',status:row[2]||'',answer});
+  }
+ }
+ return matches;
 }
 function dailyPlanDatebookContent(d){
  const record=dailyPlanRecord(d);
@@ -182,16 +211,27 @@ function dailyPlanDatebookContent(d){
  const jobShiftHtml=jobShiftRows.length?'<details class="daily-plan-accordion"><summary>Potential part-time job shifts · '+jobShiftRows.length+'</summary>'+dailyPlanCandidateRows(jobShiftRows,'No potential job shifts indexed for this date.',d)+'<p class="small">These are possible schedule slots, not confirmation that a job was accepted or worked. Check the job requirement, Dojima\'s night permission and story-time restrictions.</p></details>':'';
  const booksToday=books.filter(b=>b[0]===d);
  const questDeadlines=quests.filter(q=>q[8]&&q[8]>=d&&days(d,q[8])<=7&&['Accepted','Collected'].includes(questStatus(q[0]))&&questIdentityVisible(q));
+ const pastDueQuests=quests.filter(q=>q[8]&&q[8]<d&&['Accepted','Collected','Expired'].includes(questStatus(q[0]))&&!questComplete(q[0])&&questIdentityVisible(q));
  const nearMilestones=milestones.filter(x=>x[0]>=d&&days(d,x[0])<=7&&!spoilerFar(x[0])&&!(state.rescued&&x[0]==='2011-06-04'));
  const answers=answerRows(d);
- const booksHtml=booksToday.length?'<div class="daily-plan-subsection"><h4>Books available today</h4>'+booksToday.map(b=>'<article class="daily-plan-entry"><b>'+esc(b[1])+'</b><p class="small">'+esc(b[2])+' · '+b[3]+' chapters'+(b[4]?' · ¥'+Number(b[4]).toLocaleString('en-US'):' · Quest / event reward')+'</p>'+(b[5]?'<p>'+dailyPlanReferenceText(b[5],d)+'</p>':'')+'</article>').join('')+'</div>':'';
- const questsHtml=questDeadlines.length?'<div class="daily-plan-subsection"><h4>Accepted quests · due within seven days</h4>'+questDeadlines.map(q=>'<article class="daily-plan-entry"><div class="row"><b>Q'+q[0]+' · '+dailyPlanReferenceText(q[1],d)+'</b><span class="pill">'+(q[8]===d?'Due today':'Due '+esc(dateLabel(q[8])))+'</span></div><p><b>Where:</b> '+dailyPlanReferenceText(q[3],d)+'</p><p><b>Do:</b> '+dailyPlanReferenceText(q[4],d)+'</p><p><b>Reward:</b> '+dailyPlanReferenceText(q[5],d)+'</p></article>').join('')+'<button data-go="Quests">Open quest journal →</button></div>':'';
+ const booksHtml=booksToday.length?'<div class="daily-plan-subsection"><h4>Book opportunities today</h4>'+booksToday.map(b=>'<article class="daily-plan-entry"><b>'+esc(b[1])+'</b><p class="small">'+esc(b[2])+' · '+b[3]+' chapters'+(b[4]?' · ¥'+Number(b[4]).toLocaleString('en-US'):' · Quest / event reward')+'</p>'+(b[5]?'<p>'+dailyPlanReferenceText(b[5],d)+'</p>':'')+'</article>').join('')+'<p class="small">This is an acquisition opportunity, not a record that the book is owned, purchased or read.</p></div>':'';
+ const questsHtml=questDeadlines.length?'<div class="daily-plan-subsection"><h4>Accepted / collected quests · due within seven days</h4>'+questDeadlines.map(q=>'<article class="daily-plan-entry"><div class="row"><b>Q'+q[0]+' · '+dailyPlanReferenceText(q[1],d)+'</b><span class="pill">'+(q[8]===d?'Due today':'Due '+esc(dateLabel(q[8])))+' · '+esc(questStatus(q[0]))+'</span></div><p><b>Where:</b> '+dailyPlanReferenceText(q[3],d)+'</p><p><b>Do:</b> '+dailyPlanReferenceText(q[4],d)+'</p><p><b>Reward:</b> '+dailyPlanReferenceText(q[5],d)+'</p></article>').join('')+'<p class="small">Shown only for quests marked Accepted or Collected in your save. Completed quests are not treated as outstanding.</p><button data-go="Quests">Open quest journal →</button></div>':'';
+ const pastDueQuestHtml=pastDueQuests.length?'<div class="daily-plan-subsection"><h4>Past listed deadline · check in-game status</h4>'+pastDueQuests.map(q=>'<article class="daily-plan-entry"><div class="row"><b>Q'+q[0]+' · '+dailyPlanReferenceText(q[1],d)+'</b><span class="pill">Past deadline · '+esc(questStatus(q[0]))+'</span></div><p><b>Listed deadline:</b> '+esc(dateLabel(q[8]))+'</p><p>'+dailyPlanReferenceText(q[4],d)+'</p></article>').join('')+'<p class="small">This reminder is based on your saved quest state. Check the in-game journal; the guide does not assume an overdue request is recoverable.</p><button data-go="Quests">Open quest journal →</button></div>':'';
  const milestoneHtml=nearMilestones.length?'<div class="daily-plan-subsection"><h4>Deadlines and one-time milestones · next seven days</h4>'+nearMilestones.map(x=>'<article class="daily-plan-entry"><div class="row"><b>'+esc(dateLabel(x[0]))+' · '+dailyPlanReferenceText(x[1],x[0])+'</b><span class="pill">'+(x[0]===d?'Today':days(d,x[0])+'d')+'</span></div><p>'+dailyPlanReferenceText(x[2],x[0])+'</p>'+(x[3]?'<p class="small">'+dailyPlanReferenceText(x[3],x[0])+'</p>':'')+'</article>').join('')+'</div>':'';
  const answerHtml=answers.length?'<div class="daily-plan-subsection"><h4>School and cooking answers</h4>'+answerCards(answers)+'<button data-go="Answers">Open answer finder →</button></div>':'';
- const forecast=record.fusionForecast?'<details class="daily-plan-accordion"><summary>Fusion forecast</summary><p>'+dailyPlanReferenceText(record.fusionForecast,d)+'</p></details>':'';
- const missables=Array.isArray(record.missables)&&record.missables.length?'<section class="daily-plan-critical"><h4>Critical reminders</h4>'+dailyPlanTextRows(record.missables,'No missable reminders indexed for this date.',d)+'</section>':'';
- const priorityToday=(questsHtml||milestoneHtml)?'<section class="daily-plan-priority-block"><h4>Do not miss</h4>'+questsHtml+milestoneHtml+'</section>':'';
- const usefulToday=booksHtml?'<details class="daily-plan-accordion"><summary>Books available today · '+booksToday.length+'</summary>'+booksHtml+'</details>':'';
+ const socialAnswerRefs=dailyPlanSocialAnswerReferences(d);
+ const socialAnswerHtml=socialAnswerRefs.length?'<section class="daily-plan-priority-block"><h4>Social Link answer references</h4><p class="small">These next-rank dialogue records match a character listed as a schedule candidate today. The schedule is conditional: it does not guarantee an appearance or rank-up.</p>'+socialAnswerRefs.map(x=>'<article class="daily-plan-entry"><div class="row"><b>'+esc(x.name)+' · '+esc(x.slot)+'</b><span class="pill">Candidate · not guaranteed</span></div>'+(x.place?'<p class="small">Location / timing: '+dailyPlanReferenceText(x.place,d)+'</p>':'')+socialProgressionRecordHtml(x.answer)+'</article>').join('')+'</section>':'';
+ const forecastAudit=coverageAudit.categories.find(x=>x.key==='fusionForecast');
+ const forecast=record.fusionForecast?'<details class="daily-plan-accordion"><summary>Fusion Forecast'+(forecastAudit?' · '+esc(forecastAudit.status.replaceAll('_',' ')):'')+'</summary><p>'+dailyPlanReferenceText(record.fusionForecast,d)+'</p><p class="small">Forecast notes describe the listed daily effect; source disagreements and unverified entries remain labelled in Calendar coverage.</p><button data-go="Personas">Open Persona and fusion references →</button></details>':'';
+ const missables=Array.isArray(record.missables)&&record.missables.length?'<section class="daily-plan-critical"><h4>Critical reminders · check against your save</h4>'+dailyPlanTextRows(record.missables,'No missable reminders indexed for this date.',d)+'</section>':'';
+ const priorityToday=(questsHtml||pastDueQuestHtml||milestoneHtml)?'<section class="daily-plan-priority-block"><h4>Do not miss</h4>'+questsHtml+pastDueQuestHtml+milestoneHtml+'</section>':'';
+ const logisticsEvents=events.filter(x=>/(bookstore|book stock|shop|stock|restock|tv shopping|tanaka|exchange|vending|shiroku|pub|metalworks|store)/i.test(x.join(' ')));
+ const weatherEvents=events.filter(x=>!logisticsEvents.includes(x)&&/(weather|rain|rainy|clear day|cloudy|storm|thunder|fishing|bug catching|bug net|garden|harvest)/i.test(x.join(' ')));
+ const otherEvents=events.filter(x=>!logisticsEvents.includes(x)&&!weatherEvents.includes(x));
+ const logisticsHtml=logisticsEvents.length?'<div class="daily-plan-subsection"><h4>Shop stock, TV Shopping and exchanges</h4>'+dailyPlanEventRows(logisticsEvents,d)+'<p class="small">Treat these as dated guide opportunities. Check in-game stock, prices and prerequisites before spending; nothing here marks an item as purchased or owned.</p></div>':'';
+ const weatherOpportunityHtml=weatherEvents.length?'<details class="daily-plan-accordion"><summary>Weather-dependent opportunities · '+weatherEvents.length+'</summary>'+dailyPlanEventRows(weatherEvents,d)+'<p class="small">Check the actual in-game weather and the activity conditions before planning around these notes.</p></details>':'';
+ const preparationHtml='<details class="daily-plan-accordion"><summary>Preparation and reference shortcuts</summary><p class="small">Use these references to check your own roster, skills and encounter information. The date alone does not establish a required Persona, enemy, level or acquisition route.</p><div class="bar"><button data-go="Preparation">Preparation planner</button><button data-go="Personas">Personas and fusion</button><button data-go="Skills">Skills</button><button data-go="Combat">Combat and enemy reference</button></div></details>';
+ const usefulToday=(booksHtml||logisticsHtml||weatherOpportunityHtml||forecast)?'<details class="daily-plan-accordion"><summary>Books, shops and daily extras</summary>'+booksHtml+logisticsHtml+weatherOpportunityHtml+forecast+'</details>':'';
 
  const sourceStatus='<details class="daily-plan-accordion"><summary>Sources and confidence</summary><p><b>Weather:</b> '+esc(safeIdentityText(audit.weather||'Not independently verified'))+'</p><p><b>Fixed events:</b> '+esc(safeIdentityText(audit.dailyEvents||'Not independently verified'))+'</p><p><b>Social Link schedules:</b> '+esc(safeIdentityText(audit.socialLinks||'Not independently verified'))+'</p><p><b>Date-specific walkthrough:</b> '+esc(safeIdentityText(record.availabilitySource||'Not attached to this date'))+'</p>'+(record.availabilityNotes?'<p>'+esc(safeIdentityText(record.availabilityNotes))+'</p>':'')+(dateNote.labels?.length?'<p><b>Guide comparison:</b> '+esc(safeIdentitySegments(dateNote.labels.join(' · ')))+'</p>':'<p><b>Guide comparison:</b> No date-specific comparison note recorded.</p>')+(dateNote.note?'<p>'+esc(safeIdentityText(dateNote.note))+'</p>':'')+(audit.guidePolicy?'<p class="small">'+esc(safeIdentityText(audit.guidePolicy))+'</p>':'')+(audit.note?'<p class="small">'+esc(safeIdentityText(audit.note))+'</p>':'')+'</details>';
  const coverageStatusLabels={not_researched:'Not researched / not indexed',indexed_unverified:'Indexed but unverified',verified_no_entry:'Verified no entry',conditional_entry:'Conditional entry',source_conflict:'Source conflict / alternate candidate',save_dependent:'Save-dependent information',source_cross_checked:'Cross-checked in multiple sources'};
@@ -199,8 +239,8 @@ function dailyPlanDatebookContent(d){
  const coverageCounts=coverageAudit.categories.reduce((out,x)=>(out[x.status]=(out[x.status]||0)+1,out),{});
  const coverageHtml='<details class="daily-plan-accordion"><summary>Calendar coverage audit <span class="small">· '+coverageAudit.categories.length+' categories</span></summary><p class="small">An empty or missing field is not proof that nothing happens. The statuses below describe research and indexing, not your personal completion.</p>'+coverageRows+'<p class="small">Accepted quest deadlines remain personalized to quests marked Accepted or Collected in your save; they are not guide defaults.</p></details>';
  const fox=record.fox&&identityIsConfirmed({name:'Fox',type:'social',arcana:'Hermit'})?'<p><b>Shrine availability:</b> '+esc(record.fox)+'</p>':'';
- const eventHtml=events.length?dailyPlanEventRows(events,d):'<p class="small">No fixed events or one-time interactions indexed for this date.</p>';
- return '<section class="daily-plan-section daily-plan-daybook"><div class="daily-plan-section-heading"><div><span class="eyebrow">Selected date</span><h3>What is happening</h3></div><span class="pill">Date-specific entry</span></div>'+missables+priorityToday+answerHtml+'<h4>Events and one-time interactions</h4>'+eventHtml+fox+studyHtml+extrasHtml+jobShiftHtml+usefulToday+forecast+coverageHtml+sourceStatus+'</section>';
+ const eventHtml=otherEvents.length?dailyPlanEventRows(otherEvents,d):'<p class="small">No other fixed events or one-time interactions indexed for this date.</p>';
+ return '<section class="daily-plan-section daily-plan-daybook"><div class="daily-plan-section-heading"><div><span class="eyebrow">Selected date</span><h3>What is happening</h3></div><span class="pill">Date-specific entry</span></div>'+missables+priorityToday+answerHtml+socialAnswerHtml+preparationHtml+'<h4>Events and one-time interactions</h4>'+eventHtml+fox+studyHtml+extrasHtml+jobShiftHtml+usefulToday+coverageHtml+sourceStatus+'</section>';
 }
 function dailyPlanProgressContent(d,day){
  const slots=['Afternoon','Evening'];
