@@ -495,3 +495,9 @@ Added `data/early-calendar-evening-hangouts.js` as a research-only extension for
 
 This is a candidate index, not a complete early-calendar availability audit. Dates absent from the extracted positive candidate list are not classified as verified no-entry. Each positive record is `indexed_unverified`, evening-slot constrained, and explicitly non-exhaustive. The data is not loaded by the application and does not alter the 3,978-cell aggregate. Ordinary nighttime Social Link rank-up candidates remain separate. Evidence is TenSquare3's XBSX-labelled shared Golden reference; it is not direct North American Switch capture.
 
+
+## December–February evening-hangout candidate extraction — 2026-12-02
+
+Added `data/late-calendar-evening-hangouts.js` as a research-only positive-candidate extraction from TenSquare3's per-Social-Link Optional Events index. It covers December 2011, January 2012 and February 2012 candidates across 12 Social Link/route records (Magician, Priestess, Chariot, Emperor, Lovers, Fortune, Strength/Football, Strength/Basketball, Hanged Man, Moon, Sun/Music and Sun/Drama). It retains sequence and previous-event requirements, rank and relationship gates, and the two Strength/Sun route distinctions. Ordinary nighttime rank-up candidates, phone calls, accepted outings and day-off invitations remain separate.
+
+The dataset is deliberately candidate-only: every positive row is `indexed_unverified`, conditional and non-exhaustive. It does not create negative findings for unlisted dates or change the 3,978-cell aggregate. The Strength tables contain a raw `03/01` entry embedded in the February list; the index preserves it as an unresolved source anomaly and does not normalize it to a playable date. TenSquare3 is XBSX-labelled shared Golden evidence, not direct North American Switch capture. Full negative/positive reconciliation and independent candidate comparisons remain outstanding.
