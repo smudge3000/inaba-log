@@ -613,3 +613,8 @@ A targeted independent quest-source follow-up now favours Quest 42 as the prereq
 ### November research update — quest dates and cutoff
 
 A further direct source comparison strengthens the November 17 cutoff for the established expiring quest group and October 31 as the best-supported first-availability date for the final October quest in that chain. A Japanese Golden source still gives a later November 23 cutoff, and other date/prerequisite conflicts remain documented. See the newest dated SOURCES.md entry. November remains OPEN; December remains BLOCKED.
+
+
+### November research update — late-November TV-shopping evidence (2026-12-03)
+
+A directly reviewed Tanaka mechanics and offer reference adds a distinction between watching the programme and being able to order from it during the November fog period. Its Golden item table lists November 6, 13 and 20 offers, then resumes in January; it does not itemize November 27. This may explain why a selected-route walkthrough records watching the programme while the Japanese-guidebook-derived calendar has no shopping marker, but the source is a shared P4/P4G mechanics summary and does not prove the November 27 broadcast state. Keep the date unresolved and do not invent an offer. Full source limits are in SOURCES.md. November remains OPEN; December remains BLOCKED.
