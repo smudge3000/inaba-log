@@ -1582,3 +1582,11 @@ November remains OPEN. December remains BLOCKED. No implementation, tests, cover
 **Source filter:** continue November using only English-language US sources or sources demonstrably covering the North American English release. Exclude Japanese-language/Japanese-guidebook sources and non-US publishers from new adjudication. Do not assume an author is American because a guide is in English or hosted on a US site. See the dated US-only evidence note in SOURCES.md.
 
 **Progress:** the US-authored PC Gamer classroom-answer reference was directly checked and corroborates the existing November answer dates. A US creator's full English Vita playthrough is identified, but its November episode/date mapping is not yet directly verified. No direct North American Switch recording has been established. This is not enough to close the November date-level evidence review. Keep November OPEN and December BLOCKED.
+
+
+## User-used reference added — IGN Persona 4 Golden day page (2026-12-03)
+
+- The user personally uses the [IGN June 9th day page](https://www.ign.com/wikis/shin-megami-tensei-persona-4-golden/June_9th). Track it as a practical, user-used reference in SOURCES.md, not as automatically verified evidence.
+- Direct retrieval was blocked during this check. Page contents, individual contributor attribution and platform/build remain unverified.
+- Keep the current November US-origin source restriction intact. Do not infer that the page qualifies for US-only adjudication from the IGN name, user familiarity or URL alone. If the page becomes relevant to an active research date, inspect accessible claims and establish provenance before assigning evidentiary weight.
+- No month status, formal classification, canonical data, coverage aggregate, UI or test changed.
