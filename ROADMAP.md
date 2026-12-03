@@ -1245,3 +1245,8 @@ No coverage classifications changed in this batch.
 - [ ] Close all 13 October categories before advancing to November.
 
 The pre-exam restriction's exact boundary is not defined in the source table and must not be guessed. No coverage classifications changed.
+
+
+### October ordinary rank-up date overlay (Dec 3)
+
+Added `data/october-ordinary-rankup-date-overlay.js` with all 31 October dates. Each row records weekday, daytime weather, weekday-rule candidates, weather-filtered candidates, investigation/pre-exam/exam flags, rule-filtered candidates and separate Neoseeker day/night candidate arrays. Rain filtering retains Fortune and Sun as exceptions per the source table. Investigation filtering is limited to Magician, Priestess, Emperor, Lovers, Chariot and Fortune, the links explicitly restricted by the schedule source. October 14–20 is treated as the midterm exam block for ordinary daytime appointments. The source does not define the exact Strength/Sun pre-exam boundary; Oct 7–13 remains provisional. Oct 20's selected-route daytime candidate list conflicts with the exam restriction and is preserved. This is a derived candidate overlay, not a guaranteed availability roster or Switch capture. October remains open; no coverage classifications changed.
