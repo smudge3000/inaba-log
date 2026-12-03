@@ -1129,3 +1129,7 @@ Do not change localStorage, save schemas/defaults, or the live site. Do not merg
 ### Recalculated full-game audit backlog — 2026-12-03
 
 Use the exact 306-date category counts documented in `FULL_GAME_RESEARCH_DATABASE.md` and `REPOSITORY_COVERAGE_AUDIT.md`. The walkthrough category is 51 not researched, 164 indexed/unverified, 3 conflicts and 88 cross-checked; the historical “70-date” shorthand is not the full category denominator. Preserve the 34 partial comparisons and 16 Adachi checks as partial/targeted evidence. Evening hangouts still have 42 not researched and 20 conflicts; optional outings have 111 not researched and 5 conflicts; phone invitations, Day Off Invites and invitation triggers remain heavily incomplete. Continue date-scoped positive/negative reconciliation rather than adding more candidate-only indexes without closing the matrix.
+
+### January outing evidence follow-up
+
+January 14/21 Yukiko Hot Springs completion is now independently observed in timestamped PS4 gameplay, separately from the Switch-indexed/Vita-body availability guide. This strengthens activity-date evidence only; it does not establish invitation trigger, receipt, acceptance or Switch-specific capture. Preserve the four invitation-state dimensions and do not change the 3,978-cell aggregate.
