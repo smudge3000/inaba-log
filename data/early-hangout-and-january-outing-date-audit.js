@@ -198,7 +198,6 @@ const januaryOutingInvitationEvidenceAudit = [
     consolidatedSource:"tenSquareSocialActivities", independentSource:"gamefaqsSwitchListedVitaGuide",
     gamefaqsGuideStatement:"Yukiko is available for a scooter ride today.",
     activityAvailability:"gamefaqs_vita_guide_availability_only", availabilityDateConfirmed:true, invitationTrigger:"not_established", invitationReceipt:"not_established", acceptanceAction:"not_established", acceptedOuting:"not_established", completedOuting:"not_established",
-    independentGameplayEvidence:{source:"ps4GameplayJan2026",platform:"PS4",timestamp:"01:53:49",url:"https://www.youtube.com/watch?v=EhEDew96pXU",observation:"Yukiko hot-springs outing shown as completed in a separate gameplay recording."},
     independentGameplayEvidence:{source:"ps4GameplayJan2026",platform:"PS4",timestamp:"00:37:33",url:"https://www.youtube.com/watch?v=EhEDew96pXU",observation:"Yukiko hot-springs outing shown as completed in a separate gameplay recording."},
     detail:"TenSquare3's consolidated list calls this a Yukiko Bike Ride. A GameFAQs walkthrough page indexed under Nintendo Switch, whose guide body identifies itself as Vita, lists Yukiko as available for a scooter ride on January 14. This cross-checks the outing date/availability, not an invitation trigger, received message, acceptance action or completed ride."
   },
@@ -208,6 +207,7 @@ const januaryOutingInvitationEvidenceAudit = [
     consolidatedSource:"tenSquareSocialActivities", independentSource:"gamefaqsSwitchListedVitaGuide",
     gamefaqsGuideStatement:"Yukiko is available for a scooter ride today.",
     activityAvailability:"gamefaqs_vita_guide_availability_only", availabilityDateConfirmed:true, invitationTrigger:"not_established", invitationReceipt:"not_established", acceptanceAction:"not_established", acceptedOuting:"not_established", completedOuting:"not_established",
+    independentGameplayEvidence:{source:"ps4GameplayJan2026",platform:"PS4",timestamp:"01:53:49",url:"https://www.youtube.com/watch?v=EhEDew96pXU",observation:"Yukiko hot-springs outing shown as completed in a separate gameplay recording."},
     detail:"TenSquare3's consolidated list and the GameFAQs walkthrough page indexed under Nintendo Switch (its body identifies itself as Vita) both identify a Yukiko ride on January 21. The walkthrough confirms availability, not that the player received or accepted an invitation or completed the ride."
   },
   {
