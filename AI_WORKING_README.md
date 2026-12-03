@@ -2302,7 +2302,7 @@ Important December distinctions:
 - No December book acquisition or Tanaka offer is listed in the consulted complete indexes; this is not proof ordinary shops are empty.
 - December 11 positive fusion forecast rows cross-checked. December costume checklist is supplementary Vita evidence.
 
-November and December are closed for this month-level reconciliation pass. Do not reopen October or earlier months without new evidence. No tests, merge, deployment or PR#87 operations were performed.
+The earlier November and December entries document a month-level source-scope review only. November's formal closure remains OPEN because explicit date-level classifications, central coverage reconciliation and player-facing readiness are still pending. December remains blocked until November closes. Do not reopen October or earlier months without new evidence. No tests, merge, deployment or PR#87 operations were performed.
 
 
 ## January month closure checkpoint — 2026-12-03
