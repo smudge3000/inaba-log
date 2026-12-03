@@ -2340,3 +2340,44 @@ The trigger-aware post-dungeon omelette card and save-aware accepted/collected q
 August's 403-cell research closure remains untouched. April/May remain skipped; June/July remain closed. September has not been started. PR #87 remains open and untouched. No merge, deployment, localStorage key, save-schema or personal-progress-default change was made. The v0.8.25 UI layer was not repeated. No manual visual QA was performed.
 
 This status section is a documentation-only follow-up to the verified code/test commit above. The new documentation commit still requires its own exact-head Actions check before the final report.
+
+
+## August 2011 player-facing readiness gate — PASS with documented evidence limits (2026-12-03)
+
+**The separate August walkthrough-readiness gate is passed. September is now the next eligible month.** This is a player-facing readiness decision, not a reopening or alteration of August's 403-cell monthly research closure.
+
+### Social Link candidates and answers
+
+- Reconciled the 31-date August Neoseeker Arcana-only candidate index against TenSquare3's XBSX-labelled Social Activities Breakdown route schedule.
+- The route schedule lists 12 August progression transitions: 11 selectable rank-up dialogue events and Teddie's Star 3→4 automatic Void Quest-clear progression.
+- All 11 selectable transitions have complete answer records in `data/social-progression.js`; the automatic Star transition is classified separately and has no invented dialogue answers.
+- `data/august-social-link-readiness-audit.js` records the full 17-Arcana datebook candidate union, the 11 other candidate-only Arcana with no August rank-up in the consulted route, each supported rank-up date/slot, prerequisites/stat gates, matching-Arcana assumption and source/platform caveat.
+- Strength remains two distinct routes (Kou/Basketball and Daisuke/Football); Sun remains Ayane/Music versus Yumi/Drama. The XBSX guide says each pair shares availability but has different rank-up answer scripts. Neither branch has a dated August rank-up in the consulted sample route, so no August branch-specific answer set is invented.
+- August 9 Rise/Lovers 2→3 remains explicitly conditional because the route breakdown's Tuesday date conflicts with the same guide's Friday/Saturday/Sunday weekly availability.
+- The answer owner keeps base CP separate from the guide's 1.51x matching-Arcana multiplier. Rise 5→6's Understanding rank 5 condition remains attached to the relevant answer option.
+
+### Fixed story, quests and Daily Plan
+
+- August 20 festival answer notes remain intact. Nanako homework answers remain August 26 (No), August 28 (Male) and August 29 (It stopped raining by then).
+- Nanako's omelette answer remains triggered by clearing Void Quest, not a fabricated fixed date. Its conditional Daily Plan card preserves all four options and only the source-supported best-answer relationship result.
+- August 21 festival-date, August 23 beach-date and August 30 phone-invitation content remains metadata-only. No optional scene, dialogue, choice, action, reaction or outcome is exposed.
+- Q5, Q27 and Q29–Q40 have lifecycle details in the canonical quest owner. The save-aware Daily Plan accordion displays only Accepted/Collected requests, never infers acceptance from unlock dates, and includes giver/return location, acquisition/action, prerequisite, reward, deadline and source notes.
+- Q5's August 31 completion target versus July 26 availability conflict remains explicit. Q30/Q35/Q36 retain November 16 as a conservative target rather than a universal cutoff. Q33 Silver Dice floors, Q34 five-versus-ten Thick Hides, Q36 Blind Cupid floors, Q37 rare-chest/purchase claims and Q38's Q32 prerequisite remain documented. Q29/Q32 remain possible carryovers.
+- Q39 and Q40 now explicitly state item retention, return-to-giver and reward steps.
+- The Daily Plan surfaces August 12's rescue deadline and preparation, Marie's first Velvet Room entry poem trigger, fixed story/homework answers, accepted quest steps, books/shop stock, Tanaka windows, Fusion Forecast detail/status/source conflicts, conditional job shifts, weather notes, invitations and missables. Fusion Forecast content is read from the date-specific calendar coverage audit rather than being silently absent when the datebook record lacks a direct forecast field.
+- August 2's Samael effect disagreement and August 6's Null Enervate/Null Exhaust disagreement remain visible. Thirteen source-scoped no-forecast dates are labelled as such rather than inferred from missing data.
+
+### Presentation/accessibility and evidence limitations
+
+A manual source-level UI/accessibility review confirmed that the additions use native `details/summary` disclosure, visible text labels, existing focus-visible styles for keyboard-operable controls, responsive mobile breakpoints, and the existing compact Daily Plan layout. Regression coverage checks the actual generated Daily Plan markup for the key August reminders and the seven-day spoiler boundary. No separate rendered-device screenshot or live-browser visual QA was captured because the research branch was not deployed; no deployment was authorized.
+
+The research remains evidence-limited: Neoseeker's August page is indexed but direct retrieval is blocked; the Social Activities Breakdown and rank-up answer table are XBSX-labelled shared Golden sources; the Golden Calendar is Japanese guidebook-derived; and no direct North American Switch capture was available. These limitations are explicit and do not get promoted to direct platform verification.
+
+### Verification and protected boundaries
+
+The exact final branch head and its matching GitHub Actions smoke run are recorded in the current chat's final checkpoint and must be kept synchronized here before any later history edit. The August 403-cell closure file is untouched. April/May remain skipped; June/July remain closed. PR #87 remains untouched. No merge/deployment, save-schema/localStorage-key/personal-progress-default change or v0.8.25 UI redesign was made. September research has not been started in this update; it is now eligible as the next chronological month.
+
+
+## Next continuation — September 2011
+
+August's 403-cell closure and separate player-facing readiness gate are complete. Begin September 2011 only. Follow `MONTHLY_RESEARCH_WORKFLOW.md`: one month per chat, inspect governing docs and current branch first, do not reopen April/May or June/July, preserve the seven-day spoiler boundary, keep optional hangouts/outings metadata-only, and do not merge/deploy or touch PR #87 without explicit instruction. Finish the entire September checklist and update the documentation before ending the chat.
