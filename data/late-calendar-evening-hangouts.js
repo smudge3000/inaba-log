@@ -12,7 +12,7 @@ const lateCalendarEveningHangoutGroups = [
     {sequence:"B",dates:["01/17","01/24","01/27","01/31"],requiresPreviousEvent:true},
     {sequence:"C",dates:["01/24","01/27","01/31"],requiresPreviousEvent:true,requiresPreviousSequence:"B"},
     {sequence:"A",dates:["02/01","02/03"]},
-    {sequence:"B",dates:["02/01","02/03"],relationshipCondition:"Rank 8/9/10 (Romance)",requiresPreviousEvent:true}
+    {sequence:"B",dates:["02/01","02/03"],relationshipCondition:"Rank 8/9/10 (Romance)"}
   ]},
   {character:"Yukiko",arcana:"Priestess",groups:[
     {sequence:"A",dates:["12/12","12/15","12/19","12/22"]},
@@ -24,12 +24,13 @@ const lateCalendarEveningHangoutGroups = [
   ]},
   {character:"Chie",arcana:"Chariot",groups:[
     {sequence:"A",dates:["12/10","12/14","12/21"]},
-    {sequence:"B",dates:["12/17","12/21"],requiresPreviousEvent:true},
-    {sequence:"C",dates:["12/17","12/21"],relationshipCondition:"Rank 9/10 (Romance)",requiresPreviousEvent:true},
+    {sequence:"B",dates:["12/17","12/21"]},
+    {sequence:"C",dates:["12/17","12/21"],relationshipCondition:"Rank 9/10 (Romance)"},
     {sequence:"A",dates:["01/13","01/15","01/18","01/27","01/29"]},
     {sequence:"B",dates:["01/15","01/18","01/29"],requiresPreviousEvent:true},
+    {sequence:"C",dates:["01/25","01/29"]},
     {sequence:"A",dates:["02/01","02/05"]},
-    {sequence:"B",dates:["02/01","02/05"],relationshipCondition:"Rank 9/10 (Romance)",requiresPreviousEvent:true}
+    {sequence:"B",dates:["02/01","02/05"],relationshipCondition:"Rank 9/10 (Romance)"}
   ]},
   {character:"Kanji",arcana:"Emperor",groups:[
     {sequence:"A",dates:["12/08","12/12","12/15","12/19","12/22"]},
@@ -41,20 +42,20 @@ const lateCalendarEveningHangoutGroups = [
   {character:"Rise",arcana:"Lovers",groups:[
     {sequence:"A",dates:["12/08","12/12","12/15","12/22"],rankCondition:"Knowledge Rank 4"},
     {sequence:"B",dates:["12/12","12/15","12/22"],requiresPreviousEvent:true},
-    {sequence:"C",dates:["12/12","12/15","12/22"],relationshipCondition:"Rank 8/9/10 (Romance)",requiresPreviousEvent:true},
+    {sequence:"C",dates:["12/12","12/15","12/22"],relationshipCondition:"Rank 8/9/10 (Romance)"},
     {sequence:"A",dates:["01/12","01/16","01/19","01/23","01/26","01/30"]},
     {sequence:"B",dates:["01/16","01/19","01/23","01/26","01/30"],requiresPreviousEvent:true},
     {sequence:"A",dates:["02/02","02/03"]},
-    {sequence:"B",dates:["02/02","02/03"],relationshipCondition:"Rank 8/9/10 (Romance)",requiresPreviousEvent:true}
+    {sequence:"B",dates:["02/02","02/03"],relationshipCondition:"Rank 8/9/10 (Romance)"}
   ]},
   {character:"Naoto",arcana:"Fortune",groups:[
     {sequence:"A",dates:["12/10","12/14","12/21"]},
     {sequence:"B",dates:["12/17","12/21"],requiresPreviousEvent:true},
-    {sequence:"C",dates:["12/17","12/21"],relationshipCondition:"Rank 9/10 (Romance)",requiresPreviousEvent:true},
+    {sequence:"C",dates:["12/17","12/21"],relationshipCondition:"Rank 9/10 (Romance)"},
     {sequence:"A",dates:["01/11","01/14","01/18","01/21","01/25","01/28"]},
     {sequence:"B",dates:["01/14","01/18","01/21","01/25","01/28"],requiresPreviousEvent:true},
     {sequence:"A",dates:["02/01","02/05"]},
-    {sequence:"B",dates:["02/01","02/05"],relationshipCondition:"Rank 9/10 (Romance)",requiresPreviousEvent:true}
+    {sequence:"B",dates:["02/01","02/05"],relationshipCondition:"Rank 9/10 (Romance)"}
   ]},
   {character:"Daisuke",arcana:"Strength",route:"Football",groups:[
     {sequence:"A",dates:["12/12","12/19"],rankCondition:"Below Rank 7, or Rank 10"},
@@ -79,19 +80,21 @@ const lateCalendarEveningHangoutGroups = [
     {sequence:"C",dates:["12/20"],relationshipCondition:"Rank 10 (Romance)",requiresPreviousEvent:true},
     {sequence:"A",dates:["01/10","01/17","01/24","01/31"]},
     {sequence:"A",dates:["02/01","02/03","02/04"]},
-    {sequence:"B",dates:["02/01","02/03","02/04"],relationshipCondition:"Rank 10 (Romance)",requiresPreviousEvent:true}
+    {sequence:"B",dates:["02/01","02/03","02/04"],relationshipCondition:"Rank 10 (Romance)"}
   ]},
   {character:"Ayane",arcana:"Sun",route:"Music",groups:[
     {sequence:"A",dates:["12/09","12/16"]},
     {sequence:"A",dates:["01/13","01/20","01/27"]},
     {sequence:"A",dates:["02/02","02/03","02/04"]},
-    {sequence:"B",dates:["02/02","02/03","02/04"],relationshipCondition:"Rank 9/10 (Romance)",requiresPreviousEvent:true}
+    {sequence:"B",dates:["02/02","02/03","02/04"],relationshipCondition:"Rank 9/10 (Romance)"}
   ]},
   {character:"Yumi",arcana:"Sun",route:"Drama",groups:[
-    {sequence:"A",dates:["12/09","12/16"],relationshipCondition:"Below Rank 4, or Rank 10 (Romance)"},
+    {sequence:"A",dates:["12/09"],relationshipCondition:"Below Rank 4, or Rank 10 (Romance)"},
+    {sequence:"A",dates:["12/16"],relationshipCondition:"Below Rank 4, or Rank 10 (Platonic)"},
+    {sequence:"B",dates:["12/16"],relationshipCondition:"Rank 10 (Romance)"},
     {sequence:"A",dates:["01/13","01/20","01/27"],relationshipCondition:"Below Rank 4, or Rank 10 (Romance)"},
     {sequence:"A",dates:["02/02","02/03","02/04"],relationshipCondition:"Below Rank 4, or Rank 10 (Platonic)"},
-    {sequence:"B",dates:["02/02","02/03","02/04"],relationshipCondition:"Rank 10 (Romance)",requiresPreviousEvent:true}
+    {sequence:"B",dates:["02/02","02/03","02/04"],relationshipCondition:"Rank 10 (Romance)"}
   ]}
 ];
 
