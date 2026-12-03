@@ -2115,3 +2115,13 @@ New file: `data/october-rank-up-schedule-rules-followup.js`. This is a metadata-
 - Game8 describes Tanaka as normally Sunday-only, while Oct 31 is a compensatory Monday holiday. Preserve the date discrepancy.
 - Supersedes prior "Oct 30 single-source" wording. Do not create duplicate bundle records or select a Switch date.
 - No coverage totals changed. October remains active.
+
+
+## Dec 3 — October movie invitation and book-session follow-up
+
+- Added `data/october-movie-book-session-followup.js`.
+- Neoseeker's indexed Oct 1 walkthrough excerpt lists a Kanji movie-text trigger candidate. TenSquare3 Movies & Dolls only establishes the October movie/month and favourite, not the trigger date.
+- The inspected TenSquare3 optional-activity index labels Oct 12 as Study, not a movie outing. Keep Oct 1 as a trigger candidate; do not reinterpret Oct 12 Study as a second movie date. Receipt, acceptance, availability and completion remain separate.
+- Farewell to Man remains Oct 9 (Vita item list), Oct 10 (Golden item page) and Oct 12 (both TenSquare3 book catalogue orderings plus selected chronology). Privespa also lists Oct 12 as a bookstore new-release date. Preserve all three claims.
+- Catching Bugs has three chapters. The Oct 7 selected-route completion marker does not reveal the full session chronology; at least two sessions are required even with Hyperspeed Reading. Do not infer a one-session completion.
+- No optional hangout narrative. No coverage classifications or aggregate totals changed. October remains open; do not advance to November yet.
