@@ -1590,3 +1590,12 @@ November remains OPEN. December remains BLOCKED. No implementation, tests, cover
 - Direct retrieval was blocked during this check. Page contents, individual contributor attribution and platform/build remain unverified.
 - Keep the current November US-origin source restriction intact. Do not infer that the page qualifies for US-only adjudication from the IGN name, user familiarity or URL alone. If the page becomes relevant to an active research date, inspect accessible claims and establish provenance before assigning evidentiary weight.
 - No month status, formal classification, canonical data, coverage aggregate, UI or test changed.
+
+
+## November US-creator source-access follow-up — 2026-12-03
+
+- Rechecked the US creator lead and indexed metadata for five consecutive JohneAwesome episodes. Let's Play Index identifies the creator as American; the episode descriptions identify an English-commentated Vita series.
+- The inspected metadata does not show a verified November in-game date. The videos were not played or frame-reviewed, so episode order is not used to infer date coverage.
+- IGN's user-used June 9th page remains inaccessible; contributor and platform/build remain unverified. It is retained as a user-used reference, not accepted as US-origin evidence.
+- No new date-level November claim or formal classification was established. Continue seeking directly inspectable US-origin English evidence and keep the date audit open.
+- Research/documentation only. No application code, canonical data, classifications, aggregates, UI, tests or save structures changed. November remains OPEN; December remains BLOCKED.
