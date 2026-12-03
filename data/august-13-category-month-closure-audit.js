@@ -85,8 +85,8 @@ const august2011MonthClosureAudit = {
     },
     shopStock: {
       cells: 31,
-      statusCounts: { indexed_unverified: 17, source_cross_checked: 7, conditional_entry: 7 },
-      finding: "Seven dates have cross-checked stock/access updates, seven dates are conditional continuations of Tanaka offer windows, and seventeen remain indexed/unverified because the daily references do not itemize every shop's complete inventory. No omitted stock is promoted to verified absence. The four Tanaka offer windows are August 7–9, 14–16, 22–24 and 28–30."
+      statusCounts: { indexed_unverified: 16, source_cross_checked: 8, conditional_entry: 6, source_conflict: 1 },
+      finding: "Eight dates have cross-checked stock/access updates, six dates are conditional continuations of Tanaka offer windows, one vending-machine refill date remains in source conflict, and sixteen remain indexed/unverified because the daily references do not itemize every shop's complete inventory. No omitted stock is promoted to verified absence. The four Tanaka offer windows are August 7–9, 14–16, 22–23 and 28–30."
     },
     jobShifts: {
       cells: 31,
@@ -105,11 +105,11 @@ const august2011MonthClosureAudit = {
   ],
   statusTotals: {
     not_researched: 0,
-    indexed_unverified: 74,
+    indexed_unverified: 73,
     verified_no_entry: 225,
-    source_conflict: 4,
-    source_cross_checked: 34,
-    conditional_entry: 64,
+    source_conflict: 5,
+    source_cross_checked: 35,
+    conditional_entry: 63,
     save_dependent: 2
   },
   sourceConflicts: [
@@ -122,6 +122,11 @@ const august2011MonthClosureAudit = {
       category: "fusionForecast",
       dates: ["2011-08-06"],
       disposition: "Golden Calendar and TenSquare3 list Null Enervate; SAMURAI GAMERS lists Null Exhaust. Preserve the skill-name conflict."
+    },
+    {
+      category: "shopStock",
+      dates: ["2011-08-09"],
+      disposition: "The XBSX-labelled daily guide says the vending machines refill on August 9; the Golden-specific Central Shopping District stock table says they restock on Mondays, while August 9 is Tuesday. Keep the date conflict; August 1 is the Monday refill cross-check."
     },
     {
       category: "books",
@@ -168,7 +173,7 @@ const august2011MonthClosureAudit = {
     {
       date: "2011-08-24",
       item: "Man-God; Food Fight!; Dangerous Briefs; Sailor Trunks",
-      state: "Yomenaido adds Man-God (¥1,200) and Food Fight! (¥4,200). Croco Fur adds Dangerous Briefs and Sailor Trunks at ¥17,500 each. The August 22 Tanaka offer is on its final continuation day."
+      state: "Yomenaido adds Man-God (¥1,200) and Food Fight! (¥4,200). Croco Fur adds Dangerous Briefs and Sailor Trunks at ¥17,500 each. No Tanaka offer continuation is listed for Wednesday August 24; the Monday August 22 offer window runs through Tuesday August 23."
     },
     {
       date: "2011-08-26",
@@ -198,9 +203,9 @@ const august2011MonthClosureAudit = {
       rule: "Choose one set only; August 15–16 are continuations."
     },
     {
-      dates: "2011-08-22 to 2011-08-24",
+      dates: "2011-08-22 to 2011-08-23",
       sets: ["Genji Beetle ×3 + Longevity Pill ×2 (¥9,800)", "Tiny Soul Tomato ×12 + Hiranya Cabbage ×5 (¥4,800)"],
-      rule: "The offer is dated for Sunday August 21 but TV cannot be used that Sunday; Monday August 22 is the first accessible date. Only one set; August 23–24 are continuations."
+      rule: "The offer is dated for Sunday August 21 but TV cannot be used that Sunday; Monday August 22 is the first accessible date. Only one set; August 23 is the following Tuesday continuation. No Tanaka offer is listed on Wednesday August 24."
     },
     {
       dates: "2011-08-28 to 2011-08-30",
@@ -248,6 +253,8 @@ const august2011MonthClosureAudit = {
     "megatenYomenaidoGolden",
     "megatenCrocoFur",
     "megatenDaidaraGolden",
+    "megatenCentralShoppingDistrict",
+    "megatenTanakaGolden",
     "questCompendiumJobs",
     "megaten-part-time-jobs",
     "questCompendiumBikeRides",
