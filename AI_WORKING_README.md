@@ -2004,3 +2004,12 @@ Important source-quality finding: GameFAQs platform URL labels are not sufficien
 No full-grid statuses or aggregate totals were changed. Do not treat this supplemental dataset as a date/category reclassification.
 
 Follow-up refinement: the dataset now also records the October 1 Kanji movie-text versus October 12 TenSquare3 movie-index discrepancy. This is an unresolved date conflict; the October film catalogue does not resolve the outing date. Latest data-file commit: `369b37c152b6f521696cf50d0a1e76aca77e0b4e`.
+
+
+## October full-calendar evidence follow-up — December 2, 2026
+
+Added `data/october-full-calendar-evidence-followup.js` and documented the evidence in SOURCES.md / ROADMAP.md. It cross-references October invitations and their separate trigger/follow-up stages, study rows, exam-result tiers, fixed festival/holiday restrictions, quest date disagreements and the October 31 quest/progression reminders. The TenSquare3 October per-link optional-event index was reviewed as metadata only.
+
+**Standing spoiler constraint:** do not describe hangout scenes, dialogue, interactions, narrative outcomes or event summaries in chat or research handoffs. Keep hangout research limited to dates, candidate availability, prerequisites, rank/relationship/sequence conditions, invitation states, evidence provenance and unresolved conflicts. This applies to evening hangouts, Day Off Invites, phone invitations, scooter outings and late-game evening groups. The user considers hangout details major spoilers.
+
+October remains incomplete across the 13-category date-level matrix. Books, jobs, shop stock, complete scooter/outing coverage and full Social Link progression remain open. The October 1/12 movie conflict, October quest date disagreements and October 12/13 study rows remain unresolved. No 3,978-cell aggregate status changed. Continue October chronologically before November onward; do not switch to implementation, tests, deployment, merge or PR #87 changes. GitHub Pages only; never Netlify.
