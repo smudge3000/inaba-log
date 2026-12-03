@@ -1,5 +1,3 @@
-> **Current calendar gate (2026-12-03):** November 2011 is in Phase 2 implementation and remains OPEN until its 390 date/category classifications reconcile to the live coverage grid, the player-facing readiness audit passes, and exact-head Actions smoke verification passes. December remains BLOCKED until November closes.
-
 # Inaba Log
 
 # Active November research direction — 2026-12-03

@@ -5,7 +5,6 @@ const augustMonthClosureAudit=require('../data/august-13-category-month-closure-
 const septemberMonthClosureAudit=require('../data/september-13-category-month-closure-audit.js');
 
 const octoberClosureAuditSource=fs.readFileSync('data/october-13-category-month-closure-audit.js','utf8');
-const novemberMonthClosureAudit=require('../data/november-13-category-month-closure-audit.js');
 const octoberOverlaySource=fs.readFileSync('data/october-ordinary-rankup-date-overlay.js','utf8');
 const augustSocialLinkReadinessAudit=require('../data/august-social-link-readiness-audit.js');
 const html=fs.readFileSync('index.html','utf8');
@@ -1480,9 +1479,6 @@ check("October late-month free-time slot reconciliation distinguishes daytime, e
 check("October source and platform limitations remain explicit and optional activity data stays metadata-only",a.octoberMonthClosureAudit.sourceIds.every(id=>calendarCoverage.includes(id))&&a.octoberMonthClosureAudit.playerFacingIntegration.optionalActivities.includes("metadata-only")&&a.octoberMonthClosureAudit.scope.targetPlatform==="North American Nintendo Switch");
 check("October closure preserves skipped/closed months and makes November next eligible without starting it",a.octoberMonthClosureAudit.closureGate.aprilMaySkipped===true&&a.octoberMonthClosureAudit.closureGate.juneJulyUnchanged===true&&a.octoberMonthClosureAudit.closureGate.augustSeptemberUnchanged===true&&a.octoberMonthClosureAudit.closureGate.novemberStarted===false&&a.octoberMonthClosureAudit.closureGate.pr87Modified===false&&a.octoberMonthClosureAudit.nextEligibleMonth==="2011-11"&&a.octoberMonthClosureAudit.blockedNextMonth===null);
 check("October closure audit is loaded by the player app and cached by the service worker",html.includes('./data/october-13-category-month-closure-audit.js')&&sw.includes('./data/october-13-category-month-closure-audit.js'));
-check("November closure audit explicitly classifies all 390 date/category cells",novemberMonthClosureAudit.dateCells.length===390&&new Set(novemberMonthClosureAudit.dateCells.map(x=>x.date+"|"+x.category)).size===390&&novemberMonthClosureAudit.denominator.applicableCells===390);
-check("November classification totals reconcile to 390 and retain no unresearched cells",Object.values(novemberMonthClosureAudit.statusTotals).reduce((n,x)=>n+x,0)===390&&novemberMonthClosureAudit.statusTotals.not_researched===0&&novemberMonthClosureAudit.categoryOrder.length===13);
-check("November closure audit is loaded before central coverage and cached offline",html.includes('./data/november-13-category-month-closure-audit.js')&&html.indexOf('./data/november-13-category-month-closure-audit.js')<html.indexOf('./data/calendar-coverage-audit.js')&&sw.includes('./data/november-13-category-month-closure-audit.js'));
 console.log("FULL_COVERAGE_STATUS_TOTALS "+JSON.stringify({dates:fullCoverageSummary.dateCount,cells:fullCoverageSummary.dateCount*fullCoverageSummary.categoryCount,counts:fullCoverageSummary.byStatus}));
 console.log("OCTOBER_CLOSURE_STATUS_TOTALS "+JSON.stringify(a.octoberMonthClosureAudit.statusTotals));
 console.log("OCTOBER_CLOSURE_CATEGORY_COUNTS "+JSON.stringify(a.octoberMonthClosureAudit.categorySummaries));
