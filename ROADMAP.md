@@ -1559,3 +1559,11 @@ November remains OPEN. December remains BLOCKED. No implementation, tests, cover
 - **November 27 programme:** a directly opened Vita walkthrough now also records the programme as viewable but says there is nothing useful for sale. This corroborates the XBSX selected-route viewing entry, but the Japanese-guidebook-derived calendar still omits the marker and the itemized Golden offer table has no November 27 pair. Do not invent an offer or claim the disagreement is fully resolved.
 - Full URLs, source dates, platform labels, access methods and exact source sections are recorded in the newest SOURCES.md supplement.
 - Research/documentation only. No code, canonical gameplay data, formal coverage classifications, central aggregates, UI, tests or save structures changed. November remains OPEN; December remains BLOCKED.
+
+
+## November research follow-up — supplementary quest comparison (2026-12-03)
+
+- Directly opened Sharbit Guide's Golden-specific Quest 51–59 table (platform unspecified). It adds a November 1 Quest 54 date claim, supports Quest 42 as Quest 55's prerequisite against competing Quest 47 claims, and uses Assault Signal x3 where other English guides use Fire Signal x3.
+- Sharbit agrees with Quest 36 as the prerequisite and Bead Chain as the English reward identity for the preceding linked request. The Japanese Privespa reward string was cross-checked against an indexed bilingual item reference; that item page itself was not directly accessible.
+- Sharbit's October 12 date for Quest 51 adds a further October 9/13 conflict. Preserve it as a cross-month source claim only; October remains closed and is not reopened.
+- No formal November classifications, canonical data, central aggregates, UI, tests or save structures changed. November remains OPEN; December remains BLOCKED.
