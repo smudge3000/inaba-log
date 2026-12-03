@@ -38,9 +38,9 @@ const april2011CategoryAudit={
   categories:{
     studyActivities:{
       reviewedDates:aprilAuditDates,
-      finding:"No positive April special Social Link/group Study event is established in the inspected April walkthrough and per-link optional-event material. This first pass does not convert that into a verified-no-entry classification.",
-      distinction:"Ordinary solo studying is not the special Study category.",
-      status:"source_scope_reviewed_open"
+      finding:"The reviewed TenSquare3 per-Social-Link Optional Events index has no April 11–30 special Study rows, although it indexes such events later in the calendar. This is source-scoped no-entry only; ordinary solo studying remains separate and available when free time permits.",
+      distinction:"Ordinary solo studying is not the special Study category. TenSquare3 is XBSX-labelled shared Golden evidence, not direct North American Switch capture.",
+      status:"source_scoped_no_entry_in_reviewed_per_link_index"
     },
     eveningHangouts:{
       reviewedDates:aprilAuditDates,
@@ -70,14 +70,14 @@ const april2011CategoryAudit={
     },
     optionalOutings:{
       reviewedDates:aprilAuditDates,
-      finding:"No distinct April optional-outing chain is established by the sources inspected for this first pass. This is not a verified absence; retain any newly found invitation/outing state as a separate record.",
-      status:"not_closed"
+      finding:"TenSquare3's Social Activities Breakdown indexes a Daisuke day-off invitation as 04/25 Sunday, but April 25, 2011 is Monday. The Golden Calendar marks the Strength Special Social Link Invite on April 24; per-link data separately lists the April 24 phone call and April 25 Strength evening candidate. Retain the outing candidate/date conflict without merging stages or treating selected-route omissions as absence. The reviewed index has no April movie or scooter/bike outing rows; this is source-scoped, not universal absence.",
+      status:"candidate_and_date_conflict_retained_not_closed"
     },
     missables:{
       reviewedDates:aprilAuditDates,
       positiveDates:["2011-04-17","2011-04-25","2011-04-29"],
-      finding:"Preserve the April 29 Yukiko's Castle deadline; April 25 White Miso is conditional on not having rescued Yukiko; Ginger Pork preparation is conditional on rescue timing. April 17 clothing/equipment acquisition notes need item-level verification before being treated as missables.",
-      status:"known_deadline_and_conditional_items_open"
+      finding:"April 17's Yasogami High Jersey is identified as a story-event acquisition, not a discretionary shop purchase; preserve the source-specific handoff/location wording. April 25 White Miso is available only before Yukiko is rescued; Ginger Pork preparation is conditional on rescuing Yukiko by April 24; April 29 remains the final rescue deadline. These are distinct item acquisition, conditional window and deadline states.",
+      status:"item_identity_and_conditional_windows_reconciled_source_scope_preserved"
     },
     classroomCooking:{
       reviewedDates:aprilAuditDates,
@@ -123,14 +123,17 @@ const april2011CategoryAudit={
     "Neoseeker April daily sections were available as indexed search content but direct page retrieval failed during this pass.",
     "April 20, April 22, April 25 and April 29 optional evening candidates have matrix/route discrepancies in the existing date audit; do not settle them from selected-route omissions.",
     "April 29 deadline/story restriction and the indexed Yosuke optional evening candidate remain a conflict; early dungeon-clear effects on that optional candidate are not established.",
-    "April 24 invitation trigger, phone receipt, special-invite availability and acceptance remain separate states."
+    "April 24 invitation trigger, phone receipt, special-invite availability and acceptance remain separate states.",
+    "TenSquare3's day-off index has an April 25 Daisuke row labelled Sunday, conflicting with the actual weekday and the April 24 Golden Calendar Strength invite marker."
   ],
   nextResearch:[
     "Complete the April ordinary Social Link candidate overlay by intersecting weekday/rain rules, the Golden Calendar matrix and date-specific walkthrough candidates without turning the matrix into an exhaustive roster.",
     "Reconcile April 24 invitation trigger/receipt/acceptance/availability states using source-specific claims.",
     "Cross-check April fusion forecasts against the deduplicated canonical forecast owner.",
     "Audit April 18–23 shop/book/job acquisition details and distinguish unlock dates from selected-route completion.",
-    "Then continue chronologically into May 1–22; do not claim April closed until the remaining category-level gaps are resolved."
+    "Reconcile the April 25 Daisuke day-off index row against any stronger date-specific source; retain the April 24/25 conflict if unresolved.",
+    "Confirm remaining category owners and source scope for April classroom/cooking, bookstore acquisition, Shiroku Store inventory, job shifts, and walkthrough candidate references before any month-closure claim.",
+    "Then continue chronologically into May 1–22 only after every April category has a defensible source-scoped classification."
   ],
   provenance:{
     sourceIds:["samuraiApril","neoseekerApril","goldenCalendar","tenSquareOptionalEvents"],
