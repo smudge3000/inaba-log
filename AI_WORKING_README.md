@@ -2627,3 +2627,9 @@ This update expands the actionable Quest 47–53 lifecycle records and adds regr
 - Quest 53 twin relay, 3 Super Sonic, Quest 52 versus Quest 43+52 prerequisite, and no false November 16 Quest 53 cutoff.
 
 Next: finish the explicit 31 × 13 status matrix and canonical coverage-grid integration; close all date-level source gaps as far as available evidence allows; audit Daily Plan visibility for answers, missables, books, stock, forecasts, jobs, weather and accepted quest steps; add regressions for the 7-day spoiler boundary; then run exact-head Actions. Do not advance to November unless every October gate passes. Protected boundaries remain unchanged: April/May skipped; June/July/August/September closed; PR #87 untouched; no merge/deploy; no localStorage/save-schema/personal-progress-default changes; no repeated v0.8.25 UI work; hangouts/outings metadata-only.
+
+
+## User-identified reference sources
+
+- When the user says they personally use a source, record it in the source register as a **user-used reference**. Preserve that practical role separately from independent evidence quality, author/publisher country, platform/build, and direct-access status.
+- Do not infer that a user-used reference qualifies for a restricted geographic/source-origin evidence pass. Verify the relevant page, attribution and platform before using its claims to adjudicate facts. If access is blocked, record the supplied URL and the access limitation without claiming to have inspected its contents.
