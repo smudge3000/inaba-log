@@ -390,3 +390,8 @@ A new research-only index, `data/october-optional-event-candidate-followup.js`, 
 ## October Social Link schedule-rule cross-check (Dec 2)
 
 The research branch now includes `data/october-rank-up-schedule-rules-followup.js`, a source-scoped transcription of general weekday, weather, investigation and exam-week restrictions for daytime Social Links, plus special schedule handling for night links and Jester. These are filters for candidate research, not guaranteed daily appearances. Story/year exceptions and the Golden calendar's date discrepancies remain in force. The October audit remains incomplete; the coverage ledger is unchanged.
+
+
+## October ordinary Social Link date overlay (Dec 3)
+
+Added `data/october-ordinary-rankup-date-overlay.js`, a 31-date intersection of TenSquare3's general weekday/weather/investigation/exam rules with the October calendar's daytime weather and the existing selected-route day/night arrays. It keeps ordinary daytime rank-up candidates separate from optional evening events, special invites, phone states and automatic progression. Rain handling preserves Fortune's rain availability and Sun's lack of a separate rain restriction in the source table. October 6–12 investigation restrictions are applied only to the six links explicitly named by the schedule source. October 14–20 suppresses ordinary daytime candidates for the exam block. The Strength/Sun pre-exam boundary is still source-undefined; Oct 7–13 is labelled a provisional working interpretation. The Oct 20 selected-route daytime list conflicts with the exam-block restriction and remains visible as a source conflict. October remains open; no coverage totals changed.
