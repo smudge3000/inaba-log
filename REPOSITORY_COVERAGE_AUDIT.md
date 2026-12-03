@@ -532,3 +532,10 @@ Corrected `data/october-ordinary-rankup-date-overlay.js` using an independent Ja
 ## October Tanaka broadcast-date conflict — 2026-12-03
 
 Added `data/october-tanaka-date-conflict-followup.js`. The same bundle pair is listed on Oct 30 by TenSquare3 and other indexed references, and on Oct 31 by Game8 and AppMedia. The Oct 31 claim is not resolved by the Sunday-only broadcast mechanic stated on Game8's Tanaka page. Preserve both dates; this supersedes the prior Oct 30 single-source note. Research-only supplement; no 3,978-cell status changed. October remains open.
+
+
+## October movie invitation and book-session evidence — 2026-12-03
+
+Added `data/october-movie-book-session-followup.js` as a research-only metadata supplement. Neoseeker's indexed October 1 entry supports a Kanji movie-text trigger candidate, while TenSquare3's Movies & Dolls resource confirms only the monthly October movie and favourite, not the trigger date. The inspected October 12 TenSquare3 optional-activity index row is a Study entry, not a movie outing. Therefore the apparent October 1 / October 12 discrepancy is not established as two dates for one movie event: retain October 1 as a selected-walkthrough trigger candidate and keep the October 12 Study activity separate. Receipt, acceptance, outing availability and completion remain unverified.
+
+Farewell to Man remains disputed across October 9 (Vita Item List), October 10 (Golden item page), and October 12 (both TenSquare3 book catalogue orderings, selected walkthrough evidence and Privespa's October 12 bookstore chronology). Catching Bugs is a three-chapter book; the October 7 selected-route completion marker does not provide the complete reading-session trail, and two sessions are required even with Hyperspeed Reading. No date/category status or 3,978-cell aggregate changed. October remains open; no runtime files changed.
