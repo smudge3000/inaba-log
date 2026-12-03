@@ -1987,3 +1987,8 @@ Read `data/january-outing-evidence-followup.js` alongside `data/early-hangout-an
 - May 24: direct scene evidence still missing; preserve Yosuke B's explicit `See Previous Hangout` condition.
 
 Do not change the 3,978-cell aggregate. Continue chronologically across all remaining categories, reusing June/July work. Defer routine smoke tests; no merge/deploy; leave PR #87 untouched.
+
+
+## Additional August source reconciliation — December 2, 2026
+
+Added `data/august-invitation-crosscheck.js` and documented it in SOURCES.md / ROADMAP.md. It compares the Persona 4 Wiki August month calendar with TenSquare3's XBSX-labelled Optional Events table for August 5 Naoki, August 8 Ai, August 10 Kou and Nanako, August 21's distinct phone/day-off invite systems, and the August 23–29 Nanako homework sequence. Treat the August 23 homework invite as the initial decision; the subsequent dated homework nights are separate events. The source page's platform is unspecified, so do not call it Switch verification. No aggregate totals changed.
