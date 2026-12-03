@@ -527,3 +527,8 @@ Added `data/october-ordinary-rankup-date-overlay.js` as a research-only 31-date 
 ## October exam and phone invitation state correction — 2026-12-03
 
 Corrected `data/october-ordinary-rankup-date-overlay.js` using an independent Japanese chronology: Oct 16 is not an exam date; Oct 20 is the final exam date but retains an after-school free-action slot. Ordinary daytime candidates are suppressed only on Oct 14, 15 and Oct 17–19. Added `data/october-phone-invitation-state-crosscheck.js` for metadata-only invitation records on Oct 2, 16, 23 and 31. These are research-only supplements and do not reclassify any of the 3,978 evidence cells. October remains open; no application/runtime files changed.
+
+
+## October Tanaka broadcast-date conflict — 2026-12-03
+
+Added `data/october-tanaka-date-conflict-followup.js`. The same bundle pair is listed on Oct 30 by TenSquare3 and other indexed references, and on Oct 31 by Game8 and AppMedia. The Oct 31 claim is not resolved by the Sunday-only broadcast mechanic stated on Game8's Tanaka page. Preserve both dates; this supersedes the prior Oct 30 single-source note. Research-only supplement; no 3,978-cell status changed. October remains open.
