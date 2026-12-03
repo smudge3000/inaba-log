@@ -2207,3 +2207,5 @@ Key January source distinctions:
 - Quest Compendium job data remains unchecked. Dated job shifts are conditional candidates, not confirmed availability.
 
 The complete 32-book index lists no new January book acquisition; this does not mean reading owned books is unavailable. January selected-route reading sessions are not treated as an exhaustive Switch schedule. Ordinary daily shop inventory is not established by Tanaka-only data. No central coverage status or aggregate total changed.
+
+The TenSquare3 per-link Optional Events table's January positive evening-hangout union contains 21 dates: January 10–21 except January 22, and January 23–31. The per-character/route rows, previous-event sequencing, rank gates and relationship variants remain in `data/late-calendar-evening-hangouts.js`. This union is not an exhaustive availability roster and is distinct from the Japanese-guidebook-derived Golden Calendar's Arcana night-availability matrix.

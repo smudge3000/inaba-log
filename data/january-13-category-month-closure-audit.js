@@ -61,6 +61,7 @@ const januaryMonthClosureAudit = {
   statusCounts:januaryMonthClosureStatusCounts,
   applicabilityCounts:januaryMonthClosureApplicabilityCounts,
   categoryStatusCounts:januaryMonthClosureCategorySummary,
+  perLinkEveningHangoutDateUnion:["2012-01-10","2012-01-11","2012-01-12","2012-01-13","2012-01-14","2012-01-15","2012-01-16","2012-01-17","2012-01-18","2012-01-19","2012-01-20","2012-01-21","2012-01-23","2012-01-24","2012-01-25","2012-01-26","2012-01-27","2012-01-28","2012-01-29","2012-01-30","2012-01-31"],
   keyFindings:{
     newYear:{
       jan1:"Relationship-dependent New Year's date invitation trigger and shrine/date event; the trigger, receipt/eligibility and outing are distinct states.",
@@ -79,7 +80,7 @@ const januaryMonthClosureAudit = {
     classroomCooking:"Canonical daily-life answer rows cover January classroom/cooking prompts on January 10, 11, 14, 16, 19, 23, 25, 26 and 30. Do not copy answer payloads into this audit.",
     fusionForecast:"The two date-indexed forecast tables agree on January 11, 13, 14, 16, 17, 18, 21, 24, 27, 28 and 31. Forecast conditions remain conditional; no-entry dates mean neither complete table lists a forecast.",
     jobs:"Job-shift candidates are derived from weekday schedules, day/evening slot restrictions, weather and selected walkthrough examples. They remain conditional on accepted-job state, stat gates, story availability and weather; examples are not exhaustive.",
-    hangouts:"The positive per-link evening candidate index contains January 10, 13, 15, 17, 24, 27, 29 and 31. Preserve each link's sequence, route, rank and relationship gates; the Golden Calendar availability matrix is a separate candidate source. Do not interpret a missing per-link date as proof of unavailability."
+    hangouts:"The TenSquare3 per-link Optional Events index has positive evening-hangout candidate rows on January 10–21 except January 22, and January 23–31 (21 distinct dates). Preserve each character/route row's sequence, rank and relationship gates in data/late-calendar-evening-hangouts.js; the Golden Calendar Arcana availability matrix is a separate candidate source and is not a per-link hangout roster. Do not interpret a missing per-link date as proof of unavailability."
   },
   unresolved:{
     tanakaJanuary8vs10:"Same bundle pair, competing date claims; January 8 is fixed skip, January 10 is the accessible-day walkthrough claim.",

@@ -1302,3 +1302,5 @@ The November and December closure datasets were corrected to retain these expand
 - [ ] Continue with February 1–15 and March 19–20 only after this January closure; preserve the February Valentine's trigger conflict, exam restrictions, Marie/Hollow Forest route, February 15 transition and March 19/20 distinction.
 
 The audit is research-only. Its 403 review cells do not alter the 3,978-cell central coverage classifications or aggregate status totals. January 30 movie-route disagreement, outing invitation-stage gaps, January 8/10 Tanaka date conflict, ordinary shop inventory gaps and direct Switch capture limitations remain explicit.
+
+January per-link evening-hangout candidate union: 21 dates (Jan 10–21 except Jan 22, plus Jan 23–31). Keep this separate from the Golden Calendar's Arcana availability matrix and preserve each source row's sequence/rank/relationship conditions.

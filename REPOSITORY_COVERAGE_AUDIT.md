@@ -579,3 +579,5 @@ The November and December closure datasets were corrected to retain these expand
 ## January 2012 month closure — 2026-12-03
 
 The new `data/january-13-category-month-closure-audit.js` reviews all 31 January labels across all 13 categories (403 date/category cells). It distinguishes 28 route-inclusive dates (364 cells) from January 5, 7 and 8 fixed skips (39 cells). It reuses the existing late-calendar category records and adds no new central coverage classifications. The 3,978-cell denominator and aggregate status counts are unchanged. January source conflicts and gaps are documented in `FULL_GAME_RESEARCH_DATABASE.md`, `SOURCES.md` and `AI_WORKING_README.md`. January is closed for this month-level reconciliation pass; next chronological scope is February 1–15, then March 19–20.
+
+January per-link Optional Events candidate union: 21 dates (January 10–21 except January 22, plus January 23–31). The positive rows and their character/route sequence and relationship/rank conditions remain in `data/late-calendar-evening-hangouts.js`; this is distinct from the Golden Calendar Arcana availability matrix and is not exhaustive.
