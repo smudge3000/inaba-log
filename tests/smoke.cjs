@@ -1054,7 +1054,7 @@ const july12PriorityUi=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-07-12'
 check('July 15 invitation reminder appears inside the seven-day priority window',july12PriorityUi.includes('Do not miss')&&july12PriorityUi.includes('Phone invitation')&&july12PriorityUi.includes('Enter your bedroom'));
 const pastUi=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-07-11')),upcomingUi=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-07-15'));
 check('Datebook distinguishes past reference-only dates from near-future dates',pastUi.includes('Past date · reference only')&&upcomingUi.includes('Upcoming · within seven days'));
-const availableUiDates=[...Object.keys(b.juneCalendarData),...Object.keys(b.julyCalendarData)].sort();
+const availableUiDates=[...Object.keys(b.juneCalendarData),...Object.keys(b.julyCalendarData),...Object.keys(b.augustCalendarData),...Object.keys(b.septemberCalendarData),...Object.keys(b.octoberCalendarData),...Object.keys(b.novemberCalendarData)].sort();
 const overdueUiPair=availableUiDates.flatMap(date=>b.quests.filter(q=>q[8]&&q[8]<date&&!b.hasUnconfirmedCharacterReference([q[1],q[3],q[4],q[5],q[9]].join(' '))).map(quest=>({date,quest}))).find(x=>x.quest);
 let overdueUiHtml='',completedUiHtml='';
 if(overdueUiPair){b.state.date=overdueUiPair.date;b.state.quest={[overdueUiPair.quest[0]]:'Accepted'};overdueUiHtml=b.spoilerSafeHtml(b.dailyPlanDatebookContent(overdueUiPair.date));b.state.quest={[overdueUiPair.quest[0]]:'Completed'};completedUiHtml=b.spoilerSafeHtml(b.dailyPlanDatebookContent(overdueUiPair.date));}
