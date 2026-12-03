@@ -522,3 +522,8 @@ Added `data/october-rank-up-schedule-rules-followup.js` to preserve general Soci
 ## October ordinary rank-up date overlay — 2026-12-03
 
 Added `data/october-ordinary-rankup-date-overlay.js` as a research-only 31-date rules intersection. It records weekday/weather candidate sets, investigation and exam gates, the provisional Strength/Sun pre-exam boundary, and separate selected-route day/night candidate arrays. The Oct 20 selected-route daytime list conflicts with the exam-block restriction and remains unresolved. This is a new evidence layer, not a coverage-ledger reclassification; no 3,978-cell status or aggregate changed. October remains open and no application/runtime files were modified.
+
+
+## October exam and phone invitation state correction — 2026-12-03
+
+Corrected `data/october-ordinary-rankup-date-overlay.js` using an independent Japanese chronology: Oct 16 is not an exam date; Oct 20 is the final exam date but retains an after-school free-action slot. Ordinary daytime candidates are suppressed only on Oct 14, 15 and Oct 17–19. Added `data/october-phone-invitation-state-crosscheck.js` for metadata-only invitation records on Oct 2, 16, 23 and 31. These are research-only supplements and do not reclassify any of the 3,978 evidence cells. October remains open; no application/runtime files changed.
