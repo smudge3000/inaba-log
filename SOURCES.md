@@ -2579,3 +2579,14 @@ The October audit now classifies all 31 dates × 13 categories (403/403) and rec
 The separate player-facing readiness review is PASS with documented evidence limits. The October source register preserves the remaining date/prerequisite disagreements, non-exhaustive candidate indexes, guidebook-derived source limitations and the absence of direct North American Switch capture. Optional activities remain metadata-only. The free-time slot reconciliation keeps daytime and evening availability distinct from weekday/weather candidate rules.
 
 Current full-grid totals are 702 / 607 / 1,870 / 310 / 87 / 14 / 388 across 3,978 cells. Exact-head smoke #2056 passed **1,039/1,039** on closure commit `9b595fd3fcabf773c104475ceb33e86da94956f3` ([run #2056](https://github.com/smudge3000/p0gger0n1/actions/runs/47205757087)). November is next eligible and remains unstarted.
+
+
+## November 2011 formal-closure clarification — 2026-12-03
+
+The existing `data/november-13-category-month-closure-audit.js` is retained as a 30-date, 13-category source-scope review. It records category-level findings, candidate dates, source limitations and unresolved conflicts. Its own scope explicitly says `coverageLedgerChanged:false` and that aggregate coverage is unchanged. Therefore its historical `closed_for_month_level_13_category_reconciliation` label must not be interpreted as completion of the current formal monthly closure workflow.
+
+**Current status: November OPEN.** The remaining work is to assign defensible date-specific classifications across all 390 potential rows, keep applicability separate, reconcile only supported changes into `data/calendar-coverage-audit.js`, preserve all protected months and the 3,978-row denominator, and complete the separate player-facing readiness review against the existing Daily Plan renderer. Do not begin December until both gates pass.
+
+The existing evidence review must be reused rather than repeated. Preserve its documented limitations: Neoseeker date rosters are indexed-only where direct retrieval is blocked; TenSquare3 is an XBSX-labelled selected-route source; the Golden Calendar is Japanese-guidebook-derived; no direct North American Switch capture is established; some invitation and job states depend on the save; ordinary shop inventory is not fully itemized; and one listed TV offer lacks an item-level bundle in the consulted offer table. Missing entries are not proof of absence. Optional activities remain metadata-only.
+
+No new source claims are introduced by this clarification. It corrects the interpretation of the existing review status and establishes the active research gate.
