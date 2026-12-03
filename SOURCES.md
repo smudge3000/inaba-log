@@ -10,6 +10,8 @@ The canonical research-only definition is `data/calendar-date-universe.js`. The 
 |---|---|---|
 | `megaten-golden-calendar` | [Calendar in Persona 4 Golden](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) | Broad date schedule and availability matrix, based on the Japanese “Persona 4 The Golden: The Complete Guide” (2012), pp. 93–126. The page explicitly says it needs research and warns that guidebook dates/availability can be wrong or conditional. Use as a baseline, not sole proof. |
 | `samurai-gamers-april` | [SAMURAI GAMERS April walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-april-walkthrough/) | English Golden-specific April 11–30 day summary and early story/dungeon anchors. Supplementary walkthrough evidence, not a Switch capture. |
+| `hxchectorApril` | [hXcHector April walkthrough](https://www.hxchector.com/persona-4-golden-walkthrough/finding-yukiko/) | Supplementary Golden walkthrough; supports the April 17 clothing handoff sequence and describes an April 19 Shiroku Pub visit if a jewel was obtained from the TV World the prior day. Not direct Switch capture. |
+| `fandomShirokuGolden` | [Megami Tensei Wiki Fandom Shiroku Store / Pub](https://megamitensei.fandom.com/wiki/Shiroku_Store) | Supplementary Pub-access timing claim; says the earliest jewel-and-visit date is April 20, conflicting with hXcHector's April 19 route example. Use only to preserve the conflict, not as sole proof. |
 | `neoseeker-february` | [Neoseeker February walkthrough](https://www.neoseeker.com/p4golden/February) | Search-indexed Golden walkthrough excerpt identifies February 15 story transition and jump to March 19. Direct page retrieval was unavailable during this audit; treat as indexed evidence. |
 | `neoseeker-march` | [Neoseeker March walkthrough](https://www.neoseeker.com/p4golden/March) | Search-indexed Golden walkthrough excerpt identifies March 19 packing and March 20 final farewell day. Direct page retrieval was unavailable during this audit; treat as indexed evidence. |
 | `zoel-gamefaqs-ps4` | [Zoel's GameFAQs Golden guide](https://gamefaqs.gamespot.com/ps4/370927-persona-4-golden/faqs/64387) | Page is listed under PS4, but the guide body explicitly labels itself a VITA guide (version 0.83, updated 2013). It documents February 15 fast-forward to March 19 and other December/January automatic skips. Supplementary chronology only; preserve its platform label and age. |
@@ -59,7 +61,7 @@ The Golden-specific [Shiroku Pub stock and exchange table](https://megatenwiki.c
 | Steel Slippers | 5 Milky Quartz + 1 Ryugu Stone |
 | Red-Leaf Gusoku | 5 Angelite + 1 Ryugu Stone |
 
-The April 18 date is the stock-addition date, not automatic acquisition. The Pub page notes the earliest supported jewel-and-visit sequence is April 20. For every exchange, keep stock availability, jewel acquisition, sufficient inventory, the player's exchange action and actual item acquisition as separate states. Do not imply that all six exchanges can be afforded or completed on April 20.
+The April 18 date is the stock-addition date, not automatic acquisition. Pub access begins at night on April 17, but the hostess initially declines service until the protagonist has a jewel. The earliest jewel-and-visit timing is disputed: hXcHector describes a visit on April 19 after a jewel drop on April 18, while the Fandom Shiroku article states April 20. Preserve the April 19 / April 20 conflict. For every exchange, keep stock availability, jewel acquisition, sufficient inventory, the player's exchange action and actual item acquisition as separate states. Do not imply that all six exchanges can be afforded or completed on either date.
 
 ### April 24 Strength invitation chain
 
@@ -70,7 +72,8 @@ Retain the existing stage split: calendar Phone1 marker / route-specific call re
 - [Megami Tensei Wiki Golden calendar](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) is Japanese-guidebook-derived and explicitly warns that dates and availability may be inaccurate or conditional.
 - [TenSquare3 Optional Events](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses) and [Social Activities Breakdown](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-activities-breakdown) are XBSX-labelled shared Golden references.
 - [Neoseeker April walkthrough](https://www.neoseeker.com/p4golden/April) remains indexed/searchable but direct page retrieval is blocked; treat its daily candidate rows as indexed evidence.
-- [hXcHector April walkthrough](https://www.hxchector.com/persona-4-golden-walkthrough/finding-yukiko/) is supplementary walkthrough evidence for the April 17 item handoff, not direct Switch capture.
+- [hXcHector April walkthrough](https://www.hxchector.com/persona-4-golden-walkthrough/finding-yukiko/) is supplementary walkthrough evidence for the April 17 item handoff and an April 19 Pub visit after an April 18 jewel drop, not direct Switch capture.
+- [Megami Tensei Wiki Fandom Shiroku Store / Pub](https://megamitensei.fandom.com/wiki/Shiroku_Store) says the earliest jewel-and-Pub visit is April 20; this conflicts with hXcHector's April 19 route example and is retained as a source disagreement.
 
 ## June 25 conditional job-shift display correction — 2026-12-02
 
