@@ -91,6 +91,7 @@ const calendarCoverageSourceLabels = {
   tenSquareFusionForecast: "GameFAQs TenSquare3 Daily Fusion Forecast (XBSX-labelled shared Golden reference)",
   tenSquareBooks: "GameFAQs TenSquare3 Books catalogue (XBSX-labelled shared Golden reference)",
   tenSquareTanaka: "GameFAQs TenSquare3 Tanaka's Amazing Commodities dated stock list (XBSX-labelled shared Golden reference)",
+  tenSquareAprilXbsx: "GameFAQs TenSquare3 April day-by-day walkthrough (XBSX-labelled shared Golden route example)",
   tenSquareOptionalEvents: "GameFAQs TenSquare3 Social Links Optional Events index (XBSX-labelled shared Golden reference)",
   rpgSiteAdachi: "RPG Site Persona 4 Golden Adachi Social Link availability guide",
   megatenAdachi: "Megami Tensei Wiki Adachi gameplay and date-specific availability reference",
