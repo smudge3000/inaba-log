@@ -1117,3 +1117,10 @@ Current priority order:
 4. Keep the 890/890 smoke suite passing; consider broader Daily Plan integration only after research reconciliation is complete and explicitly authorized.
 
 Do not change localStorage, save schemas/defaults, or the live site. Do not merge or deploy. GitHub Pages only; never Netlify. Do not modify PR #87.
+
+
+### Full-game research continuation — 2026-12-02
+
+- Added a research-only December–February positive-candidate extraction for per-Social-Link evening hangouts. It preserves 12 link/route records, prior-event sequences, relationship/rank gates and the raw Strength `03/01` anomaly.
+- This does not complete the late-calendar hangout audit: negative-date reconciliation and independent source comparison remain open. The 70-date walkthrough candidate reconciliation and full optional-outing trigger/acceptance audit also remain open.
+- Continue by auditing each late-calendar candidate date against the Golden Calendar, Neoseeker date pages and other independent Golden sources; retain all platform/access caveats and do not convert missing source rows into universal no-entry.
