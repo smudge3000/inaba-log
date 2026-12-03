@@ -1995,9 +1995,9 @@ Added `data/august-invitation-crosscheck.js` and documented it in SOURCES.md / R
 
 ## Latest research checkpoint — September/October outing and invitation follow-up (2026-12-02)
 
-Latest branch commit for this checkpoint: `920fbda64323503d1d6e13f75cd43ea40d418446` (research-only dataset addition; documentation updates follow in subsequent commits).
+The research-only dataset was first added at `920fbda64323503d1d6e13f75cd43ea40d418446` and expanded with the October movie-date conflict at `369b37c152b6f521696cf50d0a1e76aca77e0b4e`. The documentation updates in this sequence were committed through `3bc2f20b33038f3ddcd5339a154507296dad7aeb`; refresh the branch head before the next write.
 
-New file: `data/september-october-evidence-followup.js`. It adds five date-level records: September 23 Kanji scooter candidate, September 24 Yukiko scooter candidate, September 25 Ai invitation, October 1 Chie call trigger, and October 2 conditional Chie outing follow-up. It preserves the distinction between the original call and TenSquare3's separate October 2 phone-call/point-award row.
+New file: `data/september-october-evidence-followup.js`. It adds six date-level records: September 23 Kanji scooter candidate, September 24 Yukiko scooter candidate, September 25 Ai invitation, October 1 Kanji movie-date conflict, October 1 Chie call trigger, and October 2 conditional Chie outing follow-up. It preserves the distinction between the original call and TenSquare3's separate October 2 phone-call/point-award row.
 
 Important source-quality finding: GameFAQs platform URL labels are not sufficient platform provenance. The RagingTasmanian URL is listed under Switch but its guide body explicitly says VITA; the Zoel URL is listed under PS4 but its guide body says VITA and notes PS2-derived content. Do not describe either as direct Switch/PS4 capture. Neoseeker excerpt pages are indexed-only in this pass; TenSquare3 is XBSX-labelled shared Golden evidence.
 
