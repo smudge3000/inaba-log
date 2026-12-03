@@ -2960,3 +2960,20 @@ The directly opened article lists the following November classroom answers:
 | 11/26 | Mochi |
 
 It also lists the November 28–30 final-exam sequence: 11/28 **Italian Food / Geometric shapes**; 11/29 **Khufu / Atlas**; 11/30 **Bridal / A cuckoo**. These are reference answers, not observations from a playthrough or a direct capture. The PC Gamer byline and author profile identify Tyler Wilde as Editor-in-Chief, US.
+
+
+## User-used reference register — IGN Persona 4 Golden day pages (2026-12-03)
+
+The user identified the following page as a reference they personally use:
+
+- **IGN — Persona 4 Golden, June 9th**: https://www.ign.com/wikis/shin-megami-tensei-persona-4-golden/June_9th
+  - Role: user-used practical reference. Record this because it is part of the user's established research workflow.
+  - Access on 2026-12-03: direct page retrieval was blocked by the web access layer (robots restriction). The page contents were therefore **not** independently inspected in this check.
+  - Page contributor/byline: not verified.
+  - Platform/build: not verified.
+  - Claim-level evidence: none newly extracted or adjudicated from this page in this update.
+  - Geographic/source-origin status: not established for this individual wiki page or its contributor. Do not infer US authorship or US-only eligibility solely from the IGN brand, the URL, or the user's personal use of the page.
+  - Research handling: retain it as a user-used reference and a candidate source to consult when relevant date pages are accessible. Before using a specific claim, inspect the page, record its contributor/source provenance where available, identify platform/build limitations, and corroborate important claims. During the current November US-only pass, do not use it to resolve a claim unless its relevant evidence and eligibility under that pass are independently established.
+  - Scope: this note does not assert that the June 9th page is part of November research, does not alter any June closure record, and does not change November's open status.
+
+This distinction is intentional: a source can be useful in the user's personal workflow without automatically becoming independently verified or eligible evidence for every research question.
