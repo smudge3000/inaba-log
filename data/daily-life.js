@@ -713,7 +713,7 @@ const quests=[
   "Find My Pet",
   "2011-11-01",
   "Okina · worried woman",
-  "Approach unfamiliar dog over 3 days; give Steak Skewer",
+  "Buy 3 Steak Skewers; feed the Okina dog on successive days, then wait for it to return before final report",
   "Haikara Shirt",
   [],
   [
