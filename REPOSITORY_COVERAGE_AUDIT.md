@@ -622,3 +622,28 @@ The new research-only file `data/july-13-category-month-closure-audit.js` record
 The 17 formerly unresearched cells were all Fusion Forecast dates and now have source-scoped no-forecast findings. The 31 job-shift rows are conditional candidates; the Pub Dishwasher gate/pay disagreement is localized within the job detail. July 26 Jack Frost Doll rotation/permanent-missable semantics remain a source conflict. The 15 July 17–31 walkthrough rows remain indexed/unverified because Neoseeker direct retrieval is blocked and independent sources are not exhaustive candidate rosters. The 18 shop-stock rows remain indexed/unverified for the same non-exhaustive inventory reason.
 
 April and May were not touched or marked complete; June was not reopened. August is the next eligible month. PR #87 remains separate and unmodified. No application implementation, player save, localStorage/save schema, merge or deployment was changed.
+
+## August 2011 central coverage update — 2026-12-03
+
+August 1–31 is now classified in the existing 3,978-cell grid across all 13 canonical categories (403 August cells). This is a status update to the existing denominator, not a new set of rows.
+
+**August-only status totals:** 225 verified no-entry (source-scoped), 73 indexed/unverified, 63 conditional, 35 source-cross-checked, 5 source-conflict, 2 save-dependent and 0 not-researched.
+
+**Full-grid status totals after the August update:**
+
+| Status | Cells |
+|---|---:|
+| Not researched | 1,152 |
+| Indexed/unverified | 433 |
+| Verified no-entry | 1,700 |
+| Conditional | 243 |
+| Source conflict | 73 |
+| Save-dependent | 14 |
+| Source-cross-checked | 363 |
+| **Total** | **3,978** |
+
+The 306-date × 13-category denominator remains 3,978. The aggregate now reflects the August date-level classifications; it does not promote indexed candidates or conditional shifts to verified facts.
+
+August's per-category counts are recorded in data/august-13-category-month-closure-audit.js. The central coverage function's August overrides distinguish source-scoped no-entry, indexed/unverified candidate rosters, route/acceptance-dependent invitations, save-dependent deadlines, shop-stock conflicts and conditional job shifts. August 9's vending refill is a source conflict; August 21 The Divine Way is a source conflict in both Books and Missables.
+
+The full smoke suite after the final August data/test update must be recorded against the exact final research-branch head. The current research branch must not be merged or deployed. June/July closure records and April/May skip boundaries remain protected. September remains blocked by the separate August player-facing readiness gate.
