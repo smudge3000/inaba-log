@@ -2106,3 +2106,12 @@ New file: `data/october-rank-up-schedule-rules-followup.js`. This is a metadata-
 - Added `data/october-phone-invitation-state-crosscheck.js` for Oct 2 conditional phone bonus, Oct 16 Yosuke invitation, Oct 23 conditional Chie/Rise caller and Ride branches, and Oct 31 Yosuke costume invitation.
 - Do not conflate Oct 2 phone-call bonus with the Special Invite marker or the original invitation trigger. Oct 23's Rise Phone1/Phone2 type remains unknown.
 - Invitation trigger, receipt, acceptance, availability and completion remain separate. No optional hangout narrative. No coverage totals changed. October remains active; November/December stay queued.
+
+
+## Dec 3 — October Tanaka date conflict
+
+- Added `data/october-tanaka-date-conflict-followup.js`.
+- Same two bundles/prices are listed on Oct 30 by TenSquare3 and other indexed references, but Game8 and AppMedia place them on Oct 31.
+- Game8 describes Tanaka as normally Sunday-only, while Oct 31 is a compensatory Monday holiday. Preserve the date discrepancy.
+- Supersedes prior "Oct 30 single-source" wording. Do not create duplicate bundle records or select a Switch date.
+- No coverage totals changed. October remains active.
