@@ -1161,3 +1161,10 @@ January 14/21 Yukiko Hot Springs completion is now independently observed in tim
 - Added `data/august-invitation-crosscheck.js` to compare August 5 Naoki, August 8 Ai, August 10 Kou/Strength and Nanako, August 21 romance/day-off invitation claims, and the August 23–29 homework sequence against the month calendar.
 - The key sequencing distinction is August 23's initial Nanako homework invitation decision versus the later dated homework nights; preserve the character-specific awards and separate phone/day-off invitation categories.
 - No aggregate date/category status changed. Continue September onward in calendar order, using existing forecast/classroom records rather than repeating completed research.
+
+## Full-game research continuation — September into October (2026-12-02)
+
+- September's existing fusion-forecast and classroom/cooking audits remain intact; do not restart them.
+- Added `data/september-october-evidence-followup.js` with the September 23 Kanji / September 24 Yukiko scooter candidates, September 25 Ai invitation and route alternative, and October 1 Chie trigger → October 2 accepted-invite follow-up.
+- Platform caveats are explicit: GameFAQs pages labelled Switch/PS4 contain guide bodies that identify themselves as Vita (and, for Zoel, PS2-derived). They are not direct platform capture.
+- Continue October date/category reconciliation next, then November and December, followed by January–March. Prioritize remaining 13-category date evidence, not implementation. Preserve invitation stages, route conditions and source omissions as separate states.
