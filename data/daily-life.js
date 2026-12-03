@@ -1,0 +1,1912 @@
+// INABA LOG — factual game reference data; see SOURCES.md.
+const quests=[
+ [
+  1,
+  "Who's the Riddle Master!?",
+  "2011-04-18",
+  "School 3F · Funky Student",
+  "Quiz: Group A; Top 6 Flag Colors",
+  "3 Chest Keys",
+  [],
+  [],
+  "",
+  ""
+ ],
+ [
+  2,
+  "The Girl on the Rooftop",
+  "2011-04-25",
+  "Class 2-2 · boy",
+  "Ask rooftop girl about hobbies on 3 separate days",
+  "Goho-M",
+  [],
+  [],
+  "",
+  ""
+ ],
+ [
+  3,
+  "Acquire Mori Ranmaru Shochu",
+  "2011-05-01",
+  "Floodplain · man",
+  "Inspect table at former liquor store in TV World",
+  "¥4,000",
+  [],
+  [],
+  "",
+  ""
+ ],
+ [
+  4,
+  "Acquire an Angel Statue",
+  "2011-05-02",
+  "Class 2-2 · timid girl",
+  "Angel Statue: Avenger Knight, Castle 5–7F",
+  "3 Chest Keys",
+  [],
+  [],
+  "",
+  ""
+ ],
+ [
+  5,
+  "Acquire a Demon Statue",
+  "2011-05-02",
+  "School 2F · shady boy",
+  "Demon Statue: Magical Magus, Castle 5–7F",
+  "3 Dokudami Tea",
+  [],
+  [],
+  "2011-08-31",
+  "Expiry evidence conflicts: hXcHector says complete before August 31, while the Megami Tensei Wiki request page lists the request as available only through July 26. If already accepted, August 31 is the later source's last-safe completion date; if not accepted, check the in-game request board rather than assuming it can still be started."
+ ],
+ [
+  6,
+  "Acquire a Ritz Wire",
+  "2011-05-02",
+  "Practice building 1F · boy",
+  "Ritz Wire: Heat Balance, Castle 5–7F",
+  "Olympic Tape",
+  [],
+  [],
+  "",
+  ""
+ ],
+ [
+  7,
+  "I Wish for Love",
+  "2011-05-06",
+  "Shrine → school 1F",
+  "Read letter; speak to girl on three days; say you read it",
+  "Hermit rank up",
+  [],
+  [],
+  "",
+  "Fox"
+ ],
+ [
+  8,
+  "I Wish I Didn't Crave Snacks",
+  "2011-05-06",
+  "Shrine → south shopping street",
+  "Get Meat Gum from Chie; give to woman; report to Fox",
+  "Hermit rank up",
+  [
+   7
+  ],
+  [],
+  "",
+  "Fox"
+ ],
+ [
+  9,
+  "We Wish Our Dog Would Return",
+  "2011-05-06",
+  "Shrine → riverbank",
+  "Approach lost dog on separate days, then give Steak Skewer",
+  "Hermit rank up",
+  [
+   8
+  ],
+  [],
+  "",
+  "Fox"
+ ],
+ [
+  10,
+  "I Wish I Had Friends",
+  "2011-05-06",
+  "Shrine → floodplain",
+  "Give boy shopping-program sticker; ask Nanako for another",
+  "Hermit rank up",
+  [
+   9
+  ],
+  [],
+  "",
+  "Fox"
+ ],
+ [
+  11,
+  "I Wish My Life Had Meaning Again",
+  "2011-05-06",
+  "Shrine → north shopping street",
+  "Build man's model at home across 3 evenings",
+  "Hermit rank up",
+  [
+   10
+  ],
+  [],
+  "",
+  "Fox"
+ ],
+ [
+  12,
+  "I Wish I Was Better at Speaking",
+  "2011-05-06",
+  "Shrine → school roof",
+  "Three conversations; Understanding, Expression and Courage rank 3 needed",
+  "Hermit rank up",
+  [
+   11
+  ],
+  [],
+  "",
+  "Fox"
+ ],
+ [
+  13,
+  "I Wish I Didn't Fear Cats",
+  "2011-05-06",
+  "Shrine → floodplain",
+  "Introduce man to house cat; bring Red Goldfish",
+  "Hermit rank up",
+  [
+   12
+  ],
+  [],
+  "",
+  "Fox"
+ ],
+ [
+  14,
+  "I Wish My Wallet Would Return",
+  "2011-05-06",
+  "Shrine → floodplain",
+  "Search bushes near river stairs and near shrine; return wallet",
+  "Hermit rank up",
+  [
+   13
+  ],
+  [],
+  "",
+  "Fox"
+ ],
+ [
+  15,
+  "The Shichiri Beach Guardian",
+  "2011-05-06",
+  "Shrine → riverbank old man",
+  "Catch river Guardian; obtain sea rod; catch Sea Guardian",
+  "Hermit rank up",
+  [
+   14
+  ],
+  [
+   "Beach"
+  ],
+  "",
+  "Fox"
+ ],
+ [
+  16,
+  "Desk Refurbishing",
+  "2011-05-18",
+  "Practice building 2F · student",
+  "Fitting Board: Laughing Table, Castle 5–7F",
+  "5 Royal Jelly",
+  [],
+  [],
+  "",
+  ""
+ ],
+ [
+  17,
+  "Extracurricular Activities",
+  "2011-05-18",
+  "School 2F · Ms. Sofue",
+  "Suspicious Pole: Trance Twins, Castle 3–5F",
+  "2 Pulsating Stone",
+  [],
+  [],
+  "",
+  ""
+ ],
+ [
+  18,
+  "Book Exchange",
+  "2011-05-23",
+  "South shopping street · reader",
+  "Give Peach Seed (dungeon chest)",
+  "The Gentle Way",
+  [],
+  [],
+  "",
+  ""
+ ],
+ [
+  19,
+  "Tissue Distribution Agent",
+  "2011-06-11",
+  "Okina · cinema worker",
+  "Distribute tissues around plaza",
+  "¥5,000",
+  [],
+  [
+   "Okina"
+  ],
+  "",
+  ""
+ ],
+ [
+  20,
+  "Please Feed the Cat",
+  "2011-06-03",
+  "South shopping street · reader",
+  "Feed floodplain cat a fish; return to reader",
+  "The Punk's Way",
+  [
+   18
+  ],
+  [],
+  "",
+  ""
+ ],
+ [
+  21,
+  "Feed the Cat",
+  "2011-06-03",
+  "Floodplain · cat",
+  "Feed cat fish until satisfied",
+  "Antibiotic Gel",
+  [
+   20
+  ],
+  [],
+  "",
+  ""
+ ],
+ [
+  22,
+  "Cat Needs Food Badly",
+  "2011-06-03",
+  "Floodplain · cat",
+  "Feed cat repeatedly; larger fish may help",
+  "Soma",
+  [
+   21
+  ],
+  [],
+  "",
+  ""
+ ],
+ [
+  23,
+  "Acquire an Old Key",
+  "2011-06-05",
+  "Floodplain · old woman",
+  "Old Key: Bribed Fuzz, Bathhouse 1–2F",
+  "Knowledge + Courage",
+  [],
+  [],
+  "",
+  ""
+ ],
+ [
+  24,
+  "Acquire Coal",
+  "2011-06-05",
+  "North shopping street · old man",
+  "Coal: Selfish Basalt, Bathhouse 5–6F",
+  "¥15,000",
+  [],
+  [],
+  "",
+  ""
+ ],
+ [
+  25,
+  "100% Inaba-Grown Cabbage",
+  "2011-06-05",
+  "Junes · housewife",
+  "Grow and deliver 3 Hiranya Cabbages",
+  "Sharp Shovel",
+  [],
+  [
+   "Garden"
+  ],
+  "",
+  "Date conflict: Neoseeker, the Golden calendar, GameFAQs Activities (Vita), hXcHector and other walkthroughs list June 5; RPG Site lists June 7 and says Gardening must have been started. June 5 is the current candidate based on the larger source set; check the quest giver and preserve June 7 as the alternative."
+ ],
+ [
+  26,
+  "Acquire a Crooked Cross",
+  "2011-06-07",
+  "Class 2-2 · timid girl",
+  "Crooked Cross: Tranquil Idol, Bathhouse 7–8F",
+  "3 Ointment",
+  [
+   4
+  ],
+  [],
+  "",
+  ""
+ ],
+ [
+  27,
+  "Acquire a Charmed Veil",
+  "2011-07-12",
+  "Class 2-2 · timid girl",
+  "Charmed Veil: Liberating Idol, Marukyu Striptease 5–10F",
+  "5 Chest Keys",
+  [
+   26
+  ],
+  [],
+  "",
+  "Complete Quest 26 first. After accepting, obtain the Charmed Veil from Liberating Idols in Marukyu Striptease and return it to the timid student in Classroom 2-2. No August deadline is listed in the consulted Golden quest sources."
+ ],
+ [
+  28,
+  "Desk Refurbishing Part 2",
+  "2011-06-08",
+  "Practice building 2F · student",
+  "Reflecting Board: Crying Table, Bathhouse 9–10F",
+  "2 Snuff Soul",
+  [
+   16
+  ],
+  [],
+  "",
+  ""
+ ],
+ [
+  29,
+  "Acquire a Horn",
+  "2011-06-09",
+  "South shopping street · housewife",
+  "Grand Horn: Grave Beetle, Steamy Bathhouse 9–10F; return to the Housewife in Shopping District South",
+  "¥18,000",
+  [],
+  [],
+  "",
+  "No prerequisite or deadline is listed in the consulted Golden quest sources. After accepting, defeat Grave Beetles in Steamy Bathhouse 9–10F for a Grand Horn and return it to the Housewife in Shopping District South for ¥18,000. Keep the request marked Accepted/Collected until the hand-in is complete."
+ ],
+ [
+  30,
+  "Please Find My Younger Twin",
+  "2011-06-09",
+  "South shopping street · older twin",
+  "Speak to the younger twin at the Samegawa Flood Plain gazebo, then return to the older twin in Shopping District South",
+  "5 Goho-M",
+  [],
+  [],
+  "2011-11-16",
+  "Quest 35 depends on this request. RPG Site lists a cutoff before November 17 while the Golden quest page says available through November 23; November 16 is the conservative last-safe target, not a settled universal expiry. Complete the riverbank conversation and report back to the original giver."
+ ],
+ [
+  31,
+  "The Cleaning Club's Passion",
+  "2011-06-11",
+  "School 3F · graduating student",
+  "Buy Iai Katana from Daidara; trade it to the Practice Building 2F artisan apprentice for Cleaning Mop; buy Cleaning Uniform at Croco Fur in Okina; show both to the Classroom Building 3F student",
+  "Bamboo Broom",
+  [],
+  [
+   "Okina"
+  ],
+  "",
+  "Requires scooter access to Okina and acceptance of the Hospital Janitor job before the Cleaning Uniform can be purchased. The Iai Katana is unlocked by selling six Golden Cloth dropped by Phantom Mage in Yukiko's Castle 5–7F; the apprentice trades it for a Cleaning Mop. Return to the original student with both items. Sources disagree in some older guides about when the costume becomes purchasable; use the in-game shop requirement."
+ ],
+ [
+  32,
+  "Acquire Inaba Trout",
+  "2011-06-14",
+  "Daidara",
+  "Catch an Inaba Trout at the river or obtain one from Tanaka's Amazing Commodities (listed offers: June 5 or September 11); deliver it to Daidara",
+  "Inaba Trout weapon",
+  [],
+  [],
+  "",
+  "No prerequisite or deadline is listed. The dated TV Shopping sources list Inaba Trout on June 5 and September 11; August has no listed Tanaka offer for it, so fishing is the current in-month acquisition route unless the fish is already in inventory. Completing this request is required for Q38 (Harvest Two Types of Corn)."
+ ],
+ [
+  33,
+  "Acquire a Silver Lump",
+  "2011-06-30",
+  "Practice building 1F · boy",
+  "Silver Dice, dungeon 3, 6–8F (Neoseeker/hXcHector); GameFAQs lists 7–10F; retain 1 Silver Lump",
+  "2 Uplifting Radio",
+  [
+   6
+  ],
+  [],
+  "",
+  "Requires Quest 6. Defeat Silver Dice in Marukyu Striptease and retain one Silver Lump for the Practice Building 1F student. Floor ranges conflict: Neoseeker/hXcHector list 6–8F, while a GameFAQs quest table lists 7–10F. Do not treat one range as directly Switch-verified."
+ ],
+ [
+  34,
+  "Acquire Hard Boots",
+  "2011-07-03",
+  "South shopping street · reader",
+  "Sell 5 Thick Hides from Dancing Hand, Steamy Bathhouse 5–8F to unlock Hard Boots at Daidara; buy and return them to the Avid Reader",
+  "Guide to Pests + ¥5,000",
+  [
+   20
+  ],
+  [],
+  "",
+  "Requires Quest 20. Neoseeker and RPG Site list five Thick Hides; hXcHector lists ten, so the quantity remains a source conflict. After unlocking and purchasing Hard Boots from Daidara, hand them to the Avid Reader outside Yomenaido. The reward is Guide to Pests and ¥5,000."
+ ],
+ [
+  35,
+  "Carbon Copy",
+  "2011-07-13",
+  "Riverbank · younger twin",
+  "Flower Brooch: Soul Dancer, dungeon 3, 1–3F",
+  "3 Value Medicine",
+  [
+   30
+  ],
+  [],
+  "2011-11-16",
+  "Requires Quest 30. Obtain the Flower Brooch from Soul Dancer in Marukyu Striptease 1–3F and return it to the younger twin at Samegawa Riverbank. RPG Site lists a cutoff before November 17 while the Golden quest page lists availability through November 23; November 16 is the conservative target, not a confirmed universal expiry."
+ ],
+ [
+  36,
+  "Carbon Copy Part 2",
+  "2011-08-22",
+  "Riverbank · younger twin",
+  "Leaf Pochette: Blind Cupid, dungeon 4, 3–4F",
+  "3 Macca Leaf",
+  [
+   35
+  ],
+  [],
+  "2011-11-16",
+  "Requires Quest 35. Obtain a Leaf Pochette from Blind Cupid in Void Quest and return it to the younger twin at Samegawa Riverbank. Floor range remains disputed: GameFAQs/SteamSolo list 2F–4F, while hXcHector lists 3F–4F; the canonical 3F–4F value is not promoted to a settled fact. November 16 is the conservative target; sources differ on the cutoff."
+ ],
+ [
+  37,
+  "Pining For Stylish Formalwear",
+  "2011-07-16",
+  "Okina · woman",
+  "Gentleman's Tux: rare Golden chest in Yukiko's Castle; show it to the woman outside Croco Fur in Okina",
+  "3 Royal Jelly",
+  [],
+  [
+   "Okina"
+  ],
+  "",
+  "No quest prerequisite or deadline is listed. Obtain the Gentleman's Tux from a rare Golden chest in Yukiko's Castle, then return to the woman with heavy makeup outside Croco Fur. Some secondary guides also mention a Daidara purchase route; the chest route is the better-supported route retained here."
+ ],
+ [
+  38,
+  "Harvest Two Types of Corn",
+  "2011-07-25",
+  "Daidara",
+  "Grow Barrier Corn Seedling at Dojima Residence; harvest 1 Tetracorn and 1 Makaracorn; deliver both to Daidara",
+  "Grilled Corn",
+  [
+   32
+  ],
+  [
+   "Garden"
+  ],
+  "",
+  "Requires Quest 32 (Acquire Inaba Trout). Buy Barrier Corn Seedlings from the Junes housewife, plant them in the garden and harvest both Tetracorn and Makaracorn; the seedling takes about eight days, or seven with Home Gardening read. Return both items to Daidara. No August deadline is listed."
+ ],
+ [
+  39,
+  "Acquire an Eternal Lamp",
+  "2011-08-22",
+  "Floodplain · old man",
+  "Eternal Lamp: Amenti Raven, dungeon 4, 3–4F",
+  "¥30,000",
+  [],
+  [],
+  "",
+  ""
+ ],
+ [
+  40,
+  "Acquire Some Fashionable Dishes",
+  "2011-08-09",
+  "South shopping street · reader",
+  "Sky Balance, dungeon 3, 9–10F; retain 3 Fashionable Dishes",
+  "Picross Rules! + ¥10,000",
+  [
+   34
+  ],
+  [],
+  "",
+  "Keep material"
+ ],
+ [
+  41,
+  "What Was That in the Movie?",
+  "2011-09-02",
+  "Okina · film fan",
+  "Speak with Ms. Sofue at school 2F",
+  "Mystical Scarab",
+  [],
+  [
+   "Okina"
+  ],
+  "",
+  ""
+ ],
+ [
+  42,
+  "Riddle Senpai Returns!",
+  "2011-09-02",
+  "School 3F · Funky Student",
+  "Quiz options 1, 2, 2, 2",
+  "Snuff Soul",
+  [
+   1
+  ],
+  [],
+  "",
+  ""
+ ],
+ [
+  43,
+  "Experiments in Telepathy",
+  "2011-09-05",
+  "South shopping street · older twin",
+  "Relay messages to younger twin at riverbank",
+  "5 Dokudami Tea",
+  [
+   30
+  ],
+  [],
+  "2011-11-16",
+  "Conservative target: complete by November 16. RPG Site lists a cutoff before November 17; the Golden quest page lists availability through November 23."
+ ],
+ [
+  44,
+  "Extracurricular Activities Part 2",
+  "2011-09-20",
+  "School 2F · Ms. Sofue",
+  "Culurium: Steel Machine, dungeon 4, 8–9F",
+  "2 Mystical Scarab",
+  [
+   17
+  ],
+  [],
+  "",
+  ""
+ ],
+ [
+  45,
+  "A Test of Literary Memory",
+  "2011-09-26",
+  "South shopping street · reader",
+  "Quiz options 3, 2, 2, 2",
+  "Who Am I?",
+  [
+   40
+  ],
+  [],
+  "",
+  ""
+ ],
+ [
+  46,
+  "Desk Refurbishing Part 3",
+  "2011-09-28",
+  "Practice building 2F · student",
+  "Furious Gigas, dungeon 5, 3–4F; retain 3 Proof of Passion",
+  "Bead",
+  [
+   28
+  ],
+  [],
+  "",
+  "Keep material"
+ ],
+ [
+  47,
+  "Find Me Something to Wear",
+  "2011-10-12",
+  "Okina · housewife",
+  "Sell 8 Power Rocks from Power Castle, dungeon 5; show Invincible Mini",
+  "Disco Fan",
+  [],
+  [
+   "Okina"
+  ],
+  "",
+  ""
+ ],
+ [
+  48,
+  "Acquire a Crystal Ball",
+  "2011-10-08",
+  "School 3F · Ms. Nakayama",
+  "Crystal Ball: Constancy Relic, dungeon 5, 1–2F",
+  "¥35,000",
+  [],
+  [],
+  "",
+  ""
+ ],
+ [
+  49,
+  "Acquire a Training Shell",
+  "2011-10-08",
+  "School 3F · principal",
+  "Training Shell: Wicked Turret, dungeon 5, 7–8F",
+  "Diligence + Understanding",
+  [],
+  [],
+  "",
+  ""
+ ],
+ [
+  50,
+  "Acquire a High-Speed Gear",
+  "2011-10-08",
+  "School 1F · girl",
+  "High-Speed Gear: Mach Wheel, dungeon 5, 5–6F",
+  "3 Physical Mirrors",
+  [],
+  [],
+  "",
+  ""
+ ],
+ [
+  51,
+  "Acquire Fine Coal",
+  "2011-10-09",
+  "North shopping street · old man",
+  "Fine Coal: Power Castle, dungeon 5, 3–7F",
+  "¥40,000",
+  [
+   24
+  ],
+  [],
+  "",
+  ""
+ ],
+ [
+  52,
+  "A Twin's Independence",
+  "2011-10-09",
+  "Riverbank · younger twin",
+  "Branch Headband: Elegant Mother, dungeon 5, 7–8F",
+  "Bead Chain",
+  [
+   36
+  ],
+  [],
+  "2011-11-16",
+  "Date/prerequisite disagreement: RPG Site lists October 9 and Quest 28; Zoel lists October 12; the Golden quest page lists October 13 and Carbon Copy Part 2 (Quest 36) as its previous quest. The tracker keeps October 9 / Quest 36 as the current candidate, but verify the in-game request. RPG Site lists a November 17 cutoff; November 16 is the conservative target."
+ ],
+ [
+  53,
+  "Experiments in Telepathy Part 2",
+  "2011-10-31",
+  "South shopping street · older twin",
+  "Talk to both twins to relay messages",
+  "3 Super Sonic",
+  [
+   52
+  ],
+  [],
+  "",
+  "Prerequisite disagreement: the Golden quest page lists both Quest 43 and Quest 52 as previous quests; RPG Site lists Quest 52 only. The tracker keeps Quest 52 as its hard prerequisite to avoid hiding a potentially available request, but complete both branches before attempting Quest 53. The Golden page lists availability through November 23; RPG Site gives no separate cutoff. November 16 remains the conservative chain target."
+ ],
+ [
+  54,
+  "Find My Pet",
+  "2011-11-01",
+  "Okina · worried woman",
+  "Approach unfamiliar dog over 3 days; give Steak Skewer",
+  "Haikara Shirt",
+  [],
+  [
+   "Okina"
+  ],
+  "",
+  "Zoel, the Golden calendar and RPG Site list November 1; Neoseeker lists November 3, while GameFAQs Activities marks November 6? as uncertain. November 1 remains the strongest earliest-date cross-check."
+ ],
+ [
+  55,
+  "Revenge of Riddle Senpai!",
+  "2011-11-12",
+  "School 3F · Funky Student",
+  "Quiz options 2, 3, 3, 2",
+  "Chewing Soul",
+  [
+   47
+  ],
+  [],
+  "",
+  "Prerequisite disagreement: Zoel and one older quest guide list Quest 42; RPG Site, GameFAQs Activities and GameRiv list Quest 47. The tracker uses Quest 47 as the stronger cross-check; check the in-game request if it does not appear."
+ ],
+ [
+  56,
+  "The Girl on the Rooftop Part 2",
+  "2011-11-22",
+  "Class 2-2 · boy",
+  "Animal Guide: Prime Magus, dungeon 6, 1–2F",
+  "Mokoi Doll",
+  [
+   2
+  ],
+  [],
+  "",
+  "Prerequisite disagreement: Zoel, GameFAQs Activities, GameRiv and the Golden quest reference list Quest 2; RPG Site lists Quest 1. The tracker uses Quest 2 as the stronger cross-check."
+ ],
+ [
+  57,
+  "Desk Refurbishing Part 4",
+  "2011-11-22",
+  "Practice building 2F · student",
+  "Classy Lumber: Angry Table, dungeon 6, 5–6F",
+  "3 Assault Signal", 
+  [
+   46
+  ],
+  [],
+  "",
+  ""
+ ],
+ [
+  58,
+  "Acquire an Old Ore",
+  "2011-11-22",
+  "Practice building 1F · boy",
+  "Old Ore: Revelation Pesce, dungeon 6, 6–7F",
+  "Spirit Radio",
+  [
+   33
+  ],
+  [],
+  "",
+  "Prerequisite disagreement: RPG Site, GameFAQs Activities, GameRiv and the Golden quest reference list Quest 33; Zoel lists Quest 19. The tracker uses Quest 33 as the stronger cross-check."
+ ],
+ [
+  59,
+  "Acquire a Modest Lamp",
+  "2011-11-22",
+  "Floodplain · old man",
+  "Modest Lamp: Phantom Lord, dungeon 6, 3–6F",
+  "¥45,000",
+  [
+   39
+  ],
+  [],
+  "",
+  ""
+ ],
+ [
+  60,
+  "Acquire Samegawa's Guardian",
+  "2012-01-10",
+  "Daidara",
+  "Deliver river Guardian",
+  "Guardian weapon",
+  [],
+  [
+   "Winter"
+  ],
+  "",
+  ""
+ ],
+ [
+  61,
+  "Find My Pet Part 2",
+  "2012-01-10",
+  "Okina · worried woman",
+  "Feed riverbank cat 5 different fish across 5 days",
+  "Haikara Shirt",
+  [
+   54
+  ],
+  [
+   "Winter",
+   "Okina"
+  ],
+  "",
+  ""
+ ],
+ [
+  62,
+  "Extracurricular Activities Part 3",
+  "2012-01-10",
+  "School 2F · Ms. Sofue",
+  "Solemn Machine, dungeon 7, 6F; retain 1 Orichalcum",
+  "Silver Tray",
+  [
+   44
+  ],
+  [
+   "Winter"
+  ],
+  "",
+  "Keep material"
+ ],
+ [
+  63,
+  "Acquire Golden Chains",
+  "2012-01-10",
+  "School 3F · Ms. Nakayama",
+  "Minotaur II, dungeon 7, 6F; retain 3 Golden Chains",
+  "¥65,000",
+  [
+   48
+  ],
+  [
+   "Winter"
+  ],
+  "",
+  "Keep material"
+ ],
+ [
+  64,
+  "The Riddle Senpai's Encore!",
+  "2012-01-10",
+  "School 3F · Funky Student",
+  "Quiz: Uruguay",
+  "3 Soul Food",
+  [
+   55
+  ],
+  [
+   "Winter"
+  ],
+  "",
+  ""
+ ],
+ [
+  65,
+  "Kashiwagi's Special Lesson",
+  "2012-01-16",
+  "School 1F · teacher",
+  "Quiz: Deoxyribonucleic acid; Rabbit",
+  "Coronet Armor + Gekkou Uniform",
+  [],
+  [
+   "Winter"
+  ],
+  "",
+  ""
+ ],
+ [
+  66,
+  "Show Me Some Cute Slippers",
+  "2012-01-17",
+  "School 1F · teacher",
+  "8 Bloody Hides → Vidar's Boots → apprentice trade for Animal Slippers",
+  "Fighter Armor",
+  [
+   65
+  ],
+  [
+   "Winter"
+  ],
+  "",
+  ""
+ ],
+ [
+  67,
+  "Dazzle Me With Animal Paw Gloves",
+  "2012-01-18",
+  "School 1F · teacher",
+  "Trade Guardian for Mondo Stone; exchange with 8 Magatsu Xandrite at pub",
+  "Magical Armor + Animal Paw",
+  [
+   66
+  ],
+  [
+   "Winter"
+  ],
+  "",
+  ""
+ ],
+ [
+  68,
+  "Kashiwagi's Special Lesson Part 2",
+  "2012-01-19",
+  "School 1F · teacher",
+  "Quiz: Raster; Latin; Rome",
+  "School Swimsuit",
+  [
+   67
+  ],
+  [
+   "Winter"
+  ],
+  "",
+  ""
+ ],
+ [
+  69,
+  "A Student Should Study",
+  "2012-01-23",
+  "School 3F · principal",
+  "Quiz: Wind; Upper, middle and lower; 7; Mameluke",
+  "Victory Fan",
+  [],
+  [
+   "Winter"
+  ],
+  "",
+  ""
+ ]
+];
+const cal={};function add(m,rows){rows.forEach((r,i)=>cal[`2011-${m}-${String(i+(m==='05'?23:1)).padStart(2,'0')}`]=r)}
+add('05',[
+['Cloudy','Q18: exchange a Peach Seed; fridge: ham.','Yosuke, Eri, Adachi*; Chie/Yukiko conditional','Nanako'],['Clear','Sweet and Sour Pork: Potato starch (after rescue).','Yukiko, Strength, Sun','Dojima conditional'],['Clear','Night jobs posted; lunch if prepared.','Yukiko, Marie, Ai*','Nanako'],['Cloudy','Class: Attendance logs. Hospital/tutor unlock.','Yosuke, Yukiko, Chie, Strength, Sun, Ai*, Adachi*','Dojima, hospital, tutor'],['Cloudy','Check Adachi; daycare.','Eri, Ai*','Nanako, hospital, Adachi*'],['Clear','King Frost fusion bonus: Growth 1.','Yosuke, Strength, Eri, Marie','Tutor, Dojima conditional'],['Cloudy','Sports invite (rescue required): Sure → Thanks for Witch Detective. TV shopping.','Sports invite, Yosuke, Marie','Dojima conditional'],['Cloudy','Expired milk: Courage +5, uses evening.','Yukiko, Chie, Eri, Adachi*','Nanako, Adachi*'],['Cloudy','Yakiniku: Use soy sauce (after rescue).','Sun; Chie/Yukiko conditional','Tutor, Dojima conditional']]);
+add('06',[
+['Cloudy','Do not miss optional shopping with Dojima if available.','Yukiko, Marie, Strength, Ai*','Hospital, shopping'],['Rain','Report completed Fox request; study or Aiya.','Fox, Sun','Nanako, hospital, tutor'],['Rain','Q20; bookstore reader.','Fox','Hospital'],['Rain','Rescue deadline.','Fox / dungeon','Home only'],['Clear','Q23–25; TV shopping. Death unlock condition: Devil 4.','Yosuke, Marie, Adachi*, Death*','Nanako'],['Clear','Pub stock update.','No free afternoon','Dojima'],['Cloudy','Follow scheduled event.','No free afternoon','Nanako, tutor'],['Rain','Q26,28. Class: Balance Beam. Optional Bathhouse boss unlocks.','Fox / dungeon','Unavailable'],['Clear','Scooter, bugs, Emperor unlock; Q29–30.','Yukiko, Chie, Kanji, Strength, Sun, Ai*','Hospital, tutor'],['Rain','Pub stock update.','Fox, Adachi*','Nanako, hospital'],['Cloudy','Q19,31; books: Forever Macho, 100 Ghost Stories, Catching Bugs.','Yosuke, Chie, Kanji, Strength, Eri, Marie, Adachi*','Nanako, tutor'],['Cloudy','Yukiko invitation. Potato salad: Smash while still hot. TV shopping.','Yukiko invite, Marie','Dojima'],['Cloudy','Class: Anaerobics. Frozen banana in fridge.','Yosuke, Yukiko, Chie, Eri','Dojima'],['Rain','Q32.','Fox, Sun','Unavailable'],['Clear','Class: Cheerfulness in a group.','No free afternoon','Nanako, hospital, Adachi* (night)'],['Cloudy','Scheduled event.','No free afternoon','Dojima, hospital, tutor'],['Cloudy','Optional Courage 4 response: Eat it.','Unavailable','Unavailable'],['Clear','Scheduled event.','Unavailable','Home only'],['Cloudy','TV shopping; clothing update.','Yosuke, Kanji, Marie, Death*','Unavailable'],['Cloudy','Class: Meiji. Hanged Man unlocks; wasabi in fridge.','Yosuke, Yukiko, Chie, Eri, Hanged Man*','Check family'],['Rain','Follow game instructions.','Fox, Sun','Home only'],['Cloudy','Scheduled event.','Unavailable','Unavailable'],['Cloudy','Follow game instructions.','Unavailable','Home only'],['Clear','Follow investigation instructions.','Conditional school links','Nanako, hospital'],['Thunder','Next dungeon may be accessible.','Dungeon / Fox','Check home'],['Cloudy','TV shopping.','Yosuke, Marie, Death*, Adachi*','Nanako'],['Clear','Class: Individuality.','Yukiko, Eri, Hanged Man*','Dojima'],['Cloudy','Books: Short on Cash, Expert Fishing.','Adachi*, Chie, Strength, Sun, Hanged Man*','Nanako, tutor'],['Cloudy','Hamburger: Cut a hole and look for juice.','Yukiko, Marie, Strength, Ai*, Hanged Man*','Hospital'],['Cloudy','Class: Pis Pis River; Q33 if Q6 complete.','School links','Hospital, tutor']]);
+
+const schoolAnswers=[
+ [
+  "2011-04-14",
+  "Classroom",
+  1,
+  2,
+  "1 BC",
+  "Year before AD 1"
+ ],
+ [
+  "2011-04-18",
+  "Classroom",
+  1,
+  3,
+  "Beta",
+  "Alphabet roots"
+ ],
+ [
+  "2011-04-20",
+  "Classroom",
+  1,
+  2,
+  "Three",
+  "Help Yosuke"
+ ],
+ [
+  "2011-04-23",
+  "Classroom",
+  1,
+  4,
+  "Tulip mania",
+  "Economic bubble"
+ ],
+ [
+  "2011-04-25",
+  "Classroom",
+  1,
+  2,
+  "Overcompensation",
+  "Muscle growth"
+ ],
+ [
+  "2011-04-25",
+  "Cooking",
+  1,
+  2,
+  "Score with a knife",
+  "Ginger pork"
+ ],
+ [
+  "2011-04-26",
+  "Classroom",
+  1,
+  3,
+  "Marriage numbers",
+  "Help Chie"
+ ],
+ [
+  "2011-04-30",
+  "Classroom",
+  1,
+  2,
+  "Valles Marineris",
+  "Solar system canyon"
+ ],
+ [
+  "2011-05-07",
+  "Classroom",
+  1,
+  4,
+  "The moon is beautiful, isn't it?",
+  "Natsume translation"
+ ],
+ [
+  "2011-05-09",
+  "Exam",
+  1,
+  2,
+  "Overcompensation",
+  "Muscle growth"
+ ],
+ [
+  "2011-05-09",
+  "Exam",
+  2,
+  3,
+  "1 BC",
+  "Year before AD 1"
+ ],
+ [
+  "2011-05-10",
+  "Exam",
+  1,
+  3,
+  "Marriage numbers",
+  "Number classification"
+ ],
+ [
+  "2011-05-10",
+  "Exam",
+  2,
+  1,
+  "Soseki Natsume",
+  "Moon translation"
+ ],
+ [
+  "2011-05-11",
+  "Exam",
+  1,
+  4,
+  "Pythagoras",
+  "Laws and freedom quote"
+ ],
+ [
+  "2011-05-11",
+  "Exam",
+  2,
+  4,
+  "Olympus Mons",
+  "Solar system mountain"
+ ],
+ [
+  "2011-05-12",
+  "Cooking",
+  1,
+  3,
+  "Simmer with a drop lid",
+  "Meat stew"
+ ],
+ [
+  "2011-05-24",
+  "Cooking",
+  1,
+  1,
+  "Potato starch",
+  "Sweet and sour pork"
+ ],
+ [
+  "2011-05-26",
+  "Classroom",
+  1,
+  3,
+  "Attendance logs",
+  "Pyramid workers"
+ ],
+ [
+  "2011-05-31",
+  "Cooking",
+  1,
+  2,
+  "Use soy sauce",
+  "Yakiniku"
+ ],
+ [
+  "2011-06-08",
+  "Classroom",
+  1,
+  1,
+  "Balance beam",
+  "Gymnastics term"
+ ],
+ [
+  "2011-06-12",
+  "Cooking",
+  1,
+  3,
+  "Mash while hot",
+  "Potato salad"
+ ],
+ [
+  "2011-06-13",
+  "Classroom",
+  1,
+  1,
+  "Anaerobics",
+  "Sprint exercise"
+ ],
+ [
+  "2011-06-15",
+  "Classroom",
+  1,
+  3,
+  "Cheerfulness of a group",
+  "Morale"
+ ],
+ [
+  "2011-06-20",
+  "Classroom",
+  1,
+  2,
+  "Meiji",
+  "Japanese bonus pay"
+ ],
+ [
+  "2011-06-27",
+  "Classroom",
+  1,
+  3,
+  "Individuality",
+  "Identity"
+ ],
+ [
+  "2011-06-29",
+  "Cooking",
+  1,
+  3,
+  "Cut a hole and check the juice",
+  "Hamburgers"
+ ],
+ [
+  "2011-06-30",
+  "Classroom",
+  1,
+  2,
+  "Pis Pis River",
+  "River name"
+ ],
+ [
+  "2011-07-04",
+  "Classroom",
+  1,
+  1,
+  "Pascal",
+  "Thinking reed"
+ ],
+ [
+  "2011-07-06",
+  "Cooking",
+  1,
+  2,
+  "Deep fry them",
+  "Daigaku-imo"
+ ],
+ [
+  "2011-07-07",
+  "Classroom",
+  1,
+  3,
+  "The U.S. Declaration of Independence",
+  "Gakumon no Susume"
+ ],
+ [
+  "2011-07-12",
+  "Cooking",
+  1,
+  3,
+  "Vanilla extract",
+  "Pudding"
+ ],
+ [
+  "2011-07-13",
+  "Classroom",
+  1,
+  3,
+  "Sphenopalatine ganglioneuralgia",
+  "Brain freeze"
+ ],
+ [
+  "2011-07-14",
+  "Classroom",
+  1,
+  1,
+  "Kuukai",
+  "Monk's kanji mistake"
+ ],
+ [
+  "2011-07-14",
+  "Cooking",
+  1,
+  3,
+  "Potato starch",
+  "Fried chicken"
+ ],
+ [
+  "2011-07-15",
+  "Classroom",
+  1,
+  1,
+  "The equator",
+  "Typhoon boundary"
+ ],
+ [
+  "2011-07-16",
+  "Classroom",
+  1,
+  1,
+  "He has no mustache",
+  "King of hearts"
+ ],
+ [
+  "2011-07-19",
+  "Exam",
+  1,
+  3,
+  "Cheerfulness in a group",
+  "Morale"
+ ],
+ [
+  "2011-07-19",
+  "Exam",
+  2,
+  1,
+  "Balance beam",
+  "Gymnastics"
+ ],
+ [
+  "2011-07-20",
+  "Exam",
+  1,
+  1,
+  "First option (top)",
+  "Kobo's kanji mistake"
+ ],
+ [
+  "2011-07-20",
+  "Exam",
+  2,
+  2,
+  "Meiji",
+  "Bonus pay"
+ ],
+ [
+  "2011-07-21",
+  "Exam",
+  1,
+  3,
+  "King of Hearts",
+  "Missing mustache"
+ ],
+ [
+  "2011-07-21",
+  "Exam",
+  2,
+  1,
+  "Pascal",
+  "Thinking reed"
+ ],
+ [
+  "2011-07-22",
+  "Exam",
+  1,
+  3,
+  "Pis Pis River",
+  "River name"
+ ],
+ [
+  "2011-07-22",
+  "Exam",
+  2,
+  3,
+  "The U.S. Declaration of Independence",
+  "Gakumon no Susume"
+ ],
+ [
+  "2011-08-26",
+  "Homework",
+  1,
+  2,
+  "No",
+  "Nanako homework: Do you feel happy when you are alone?"
+ ],
+ [
+  "2011-08-28",
+  "Homework",
+  1,
+  1,
+  "Male",
+  "Platypus venom"
+ ],
+ [
+  "2011-08-29",
+  "Homework",
+  1,
+  2,
+  "It stopped raining by then",
+  "Art homework weather"
+ ],
+ [
+  "2011-09-01",
+  "Classroom",
+  1,
+  4,
+  "All of the above",
+  "Venison"
+ ],
+ [
+  "2011-09-04",
+  "Cooking",
+  1,
+  3,
+  "Add soy sauce and mirin",
+  "Kinpira"
+ ],
+ [
+  "2011-09-05",
+  "Classroom",
+  1,
+  1,
+  "Brisk",
+  "Autumn kigo"
+ ],
+ [
+  "2011-09-11",
+  "Cooking",
+  1,
+  2,
+  "Thinned eggs",
+  "Chakin sushi"
+ ],
+ [
+  "2011-09-17",
+  "Classroom",
+  1,
+  1,
+  "40 minutes",
+  "Shortest war"
+ ],
+ [
+  "2011-09-20",
+  "Classroom",
+  1,
+  3,
+  "A nonagenarian",
+  "Age 90–99"
+ ],
+ [
+  "2011-09-21",
+  "Cooking",
+  1,
+  2,
+  "Add lots of milk",
+  "Vichyssoise"
+ ],
+ [
+  "2011-09-26",
+  "Cooking",
+  1,
+  1,
+  "Strain it",
+  "Marinated spinach"
+ ],
+ [
+  "2011-09-28",
+  "Classroom",
+  1,
+  3,
+  "Throat",
+  "Adam's apple"
+ ],
+ [
+  "2011-09-29",
+  "Cooking",
+  1,
+  3,
+  "Flour, egg, then panko",
+  "Tonkatsu"
+ ],
+ [
+  "2011-10-02",
+  "Cooking",
+  1,
+  1,
+  "Mirin, sugar and sake",
+  "Kakuni"
+ ],
+ [
+  "2011-10-04",
+  "Classroom",
+  1,
+  1,
+  "Tug-of-war",
+  "Sport with an anchor"
+ ],
+ [
+  "2011-10-05",
+  "Classroom",
+  1,
+  2,
+  "The right edge",
+  "Japan on a map"
+ ],
+ [
+  "2011-10-08",
+  "Classroom",
+  1,
+  3,
+  "Chicken",
+  "Bird and cowardice"
+ ],
+ [
+  "2011-10-11",
+  "Classroom",
+  1,
+  2,
+  "Glass jars",
+  "Napoleon's invention"
+ ],
+ [
+  "2011-10-12",
+  "Classroom",
+  1,
+  1,
+  "Turnips",
+  "Early jack-o'-lanterns"
+ ],
+ [
+  "2011-10-12",
+  "Cooking",
+  1,
+  3,
+  "High heat",
+  "Croquettes"
+ ],
+ [
+  "2011-10-13",
+  "Classroom",
+  1,
+  1,
+  "Ojisan",
+  "Fish name"
+ ],
+ [
+  "2011-10-14",
+  "Exam",
+  1,
+  3,
+  "Throat",
+  "Adam's apple"
+ ],
+ [
+  "2011-10-14",
+  "Exam",
+  2,
+  2,
+  "The right edge",
+  "Japan on map"
+ ],
+ [
+  "2011-10-15",
+  "Exam",
+  1,
+  1,
+  "40 minutes",
+  "Shortest war"
+ ],
+ [
+  "2011-10-15",
+  "Exam",
+  2,
+  4,
+  "All of the above",
+  "Venison"
+ ],
+ [
+  "2011-10-17",
+  "Exam",
+  1,
+  1,
+  "Black and white bears",
+  "Panda name"
+ ],
+ [
+  "2011-10-17",
+  "Exam",
+  2,
+  3,
+  "Ostrich",
+  "Head in sand"
+ ],
+ [
+  "2011-10-18",
+  "Exam",
+  1,
+  3,
+  "Math Girl",
+  "Edo math textbook"
+ ],
+ [
+  "2011-10-18",
+  "Exam",
+  2,
+  2,
+  "Glass jars",
+  "Napoleon"
+ ],
+ [
+  "2011-10-19",
+  "Exam",
+  1,
+  3,
+  "Fall",
+  "Brisk kigo"
+ ],
+ [
+  "2011-10-19",
+  "Exam",
+  2,
+  1,
+  "Plant resin",
+  "Dragon's blood"
+ ],
+ [
+  "2011-10-25",
+  "Cooking",
+  1,
+  1,
+  "Strong heat from far away",
+  "Grilled fish"
+ ],
+ [
+  "2011-11-01",
+  "Classroom",
+  1,
+  1,
+  "Geometric shapes",
+  "Figure skating"
+ ],
+ [
+  "2011-11-01",
+  "Cooking",
+  1,
+  1,
+  "Mix and cook simultaneously",
+  "California rolls"
+ ],
+ [
+  "2011-11-04",
+  "Classroom",
+  1,
+  1,
+  "A cuckoo",
+  "Kanko-dori bird"
+ ],
+ [
+  "2011-11-07",
+  "Classroom",
+  1,
+  4,
+  "No country",
+  "South Pole"
+ ],
+ [
+  "2011-11-11",
+  "Classroom",
+  1,
+  3,
+  "Namib",
+  "Welwitschia habitat"
+ ],
+ [
+  "2011-11-17",
+  "Classroom",
+  1,
+  3,
+  "Bride ale",
+  "Origin of bridal"
+ ],
+ [
+  "2011-11-22",
+  "Classroom",
+  1,
+  3,
+  "A book of maps",
+  "Atlas"
+ ],
+ [
+  "2011-11-24",
+  "Classroom",
+  1,
+  1,
+  "Fibonacci sequence",
+  "Number sequence"
+ ],
+ [
+  "2011-11-25",
+  "Classroom",
+  1,
+  2,
+  "Khufu",
+  "Largest Egyptian pyramid"
+ ],
+ [
+  "2011-11-26",
+  "Classroom",
+  1,
+  4,
+  "Mochi",
+  "Rice cake"
+ ],
+ [
+  "2011-11-28",
+  "Exam",
+  1,
+  2,
+  "Italian food",
+  "French cuisine origins"
+ ],
+ [
+  "2011-11-28",
+  "Exam",
+  2,
+  1,
+  "Geometric shapes",
+  "Figure skating"
+ ],
+ [
+  "2011-11-29",
+  "Exam",
+  1,
+  2,
+  "Khufu",
+  "Pyramid"
+ ],
+ [
+  "2011-11-29",
+  "Exam",
+  2,
+  2,
+  "Atlas",
+  "Maps"
+ ],
+ [
+  "2011-11-30",
+  "Exam",
+  1,
+  1,
+  "Bridal",
+  "Bride ale"
+ ],
+ [
+  "2011-11-30",
+  "Exam",
+  2,
+  1,
+  "A cuckoo",
+  "Kanko-dori"
+ ],
+ [
+  "2011-12-01",
+  "Exam",
+  1,
+  4,
+  "No country",
+  "South Pole"
+ ],
+ [
+  "2011-12-01",
+  "Exam",
+  2,
+  1,
+  "The Fibonacci sequence",
+  "Number sequence"
+ ],
+ [
+  "2011-12-02",
+  "Exam",
+  1,
+  3,
+  "Namib",
+  "Welwitschia"
+ ],
+ [
+  "2011-12-02",
+  "Exam",
+  2,
+  4,
+  "Mochi",
+  "Rice cake"
+ ],
+ [
+  "2011-12-09",
+  "Classroom",
+  1,
+  1,
+  "Transparent",
+  "Polar bear fur"
+ ],
+ [
+  "2011-12-10",
+  "Classroom",
+  1,
+  2,
+  "The cross-section",
+  "Hair texture"
+ ],
+ [
+  "2011-12-17",
+  "Classroom",
+  1,
+  3,
+  "Compassion makes you look better",
+  "Classmate asks for help"
+ ],
+ [
+  "2011-12-21",
+  "Classroom",
+  1,
+  3,
+  "VII",
+  "Classmate asks for help"
+ ],
+ [
+  "2012-01-10",
+  "Classroom",
+  1,
+  1,
+  "An orange",
+  "Kagami mochi topping"
+ ],
+ [
+  "2012-01-11",
+  "Cooking",
+  1,
+  3,
+  "Olive oil",
+  "Gyoza"
+ ],
+ [
+  "2012-01-14",
+  "Classroom",
+  1,
+  2,
+  "Bury the demons",
+  "Toso meaning"
+ ],
+ [
+  "2012-01-16",
+  "Cooking",
+  1,
+  1,
+  "Mayonnaise",
+  "Mentaiko pasta"
+ ],
+ [
+  "2012-01-19",
+  "Classroom",
+  1,
+  3,
+  "Cat",
+  "Thai and Vietnamese zodiac"
+ ],
+ [
+  "2012-01-23",
+  "Cooking",
+  1,
+  3,
+  "Low heat; do not boil",
+  "Oden"
+ ],
+ [
+  "2012-01-25",
+  "Classroom",
+  1,
+  1,
+  "Red",
+  "European spring snow"
+ ],
+ [
+  "2012-01-26",
+  "Cooking",
+  1,
+  2,
+  "Add all the cold milk",
+  "Cream stew"
+ ],
+ [
+  "2012-01-30",
+  "Classroom",
+  1,
+  3,
+  "Petabyte",
+  "After terabyte"
+ ],
+ [
+  "2012-02-01",
+  "Classroom",
+  1,
+  2,
+  "White",
+  "Original pyramid color"
+ ],
+ [
+  "2012-02-01",
+  "Cooking",
+  1,
+  3,
+  "Wrap it tightly",
+  "Broiled fish"
+ ],
+ [
+  "2012-02-06",
+  "Exam",
+  1,
+  2,
+  "Beta",
+  "Alphabet"
+ ],
+ [
+  "2012-02-06",
+  "Exam",
+  2,
+  1,
+  "Attendance logs",
+  "Pyramid workers"
+ ],
+ [
+  "2012-02-07",
+  "Exam",
+  1,
+  4,
+  "Toso",
+  "New Year's drink"
+ ],
+ [
+  "2012-02-07",
+  "Exam",
+  2,
+  3,
+  "Sphenopalatine ganglioneuralgia",
+  "Brain freeze"
+ ],
+ [
+  "2012-02-08",
+  "Exam",
+  1,
+  2,
+  "Rabbit",
+  "Zodiac"
+ ],
+ [
+  "2012-02-08",
+  "Exam",
+  2,
+  1,
+  "Turnips",
+  "Jack-o'-lanterns"
+ ],
+ [
+  "2012-02-09",
+  "Exam",
+  1,
+  2,
+  "White",
+  "Pyramid color"
+ ],
+ [
+  "2012-02-09",
+  "Exam",
+  2,
+  2,
+  "The Sahara Desert sand",
+  "Red snow"
+ ]
+];
+const examEvents=[["2011-05-12",4,"2011-05-19"],["2011-07-23",4,"2011-07-25"],["2011-10-20",4,"2011-10-24"],["2011-12-03",5,"2011-12-08"],["2012-02-10",5,"2012-02-14"]];
+const dailyWeather={"2011-04-11":["Cloudy","Rain"],"2011-04-12":["Cloudy","Cloudy"],"2011-04-13":["Cloudy","Rain"],"2011-04-14":["Rain","Rain"],"2011-04-15":["Rain","Rain"],"2011-04-16":["Rain","Rain"],"2011-04-17":["Clear","Clear"],"2011-04-18":["Clear","Clear"],"2011-04-19":["Cloudy","Cloudy"],"2011-04-20":["Cloudy","Cloudy"],"2011-04-21":["Cloudy","Cloudy"],"2011-04-22":["Cloudy","Cloudy"],"2011-04-23":["Cloudy","Cloudy"],"2011-04-24":["Clear","Clear"],"2011-04-25":["Cloudy","Cloudy"],"2011-04-26":["Cloudy","Rain"],"2011-04-27":["Rain","Rain"],"2011-04-28":["Rain","Rain"],"2011-04-29":["Rain","Rain"],"2011-04-30":["Clear","Clear"],"2011-05-01":["Cloudy","Cloudy"],"2011-05-02":["Rain","Cloudy"],"2011-05-03":["Clear","Clear"],"2011-05-04":["Clear","Clear"],"2011-05-05":["Clear","Clear"],"2011-05-06":["Cloudy","Cloudy"],"2011-05-07":["Thunder","Clear"],"2011-05-08":["Cloudy","Cloudy"],"2011-05-09":["Not indexed (exam)","Not indexed (exam)"],"2011-05-10":["Not indexed (exam)","Not indexed (exam)"],"2011-05-11":["Not indexed (exam)","Not indexed (exam)"],"2011-05-12":["Cloudy","Cloudy"],"2011-05-13":["Cloudy","Cloudy"],"2011-05-14":["Rain","Rain"],"2011-05-15":["Cloudy","Rain"],"2011-05-16":["Cloudy","Cloudy"],"2011-05-17":["Cloudy","Rain"],"2011-05-18":["Clear","Clear"],"2011-05-19":["Clear","Clear"],"2011-05-20":["Clear","Clear"],"2011-05-21":["Cloudy","Cloudy"],"2011-05-22":["Cloudy","Cloudy"],"2011-05-23":["Cloudy","Cloudy"],"2011-05-24":["Clear","Clear"],"2011-05-25":["Clear","Clear"],"2011-05-26":["Cloudy","Cloudy"],"2011-05-27":["Cloudy","Cloudy"],"2011-05-28":["Clear","Clear"],"2011-05-29":["Cloudy","Cloudy"],"2011-05-30":["Cloudy","Cloudy"],"2011-05-31":["Cloudy","Cloudy"],"2011-06-01":["Cloudy","Cloudy"],"2011-06-02":["Rain","Rain"],"2011-06-03":["Rain","Rain"],"2011-06-04":["Rain","Rain"],"2011-06-05":["Clear","Clear"],"2011-06-06":["Clear","Clear"],"2011-06-07":["Cloudy","Cloudy"],"2011-06-08":["Rain","Cloudy"],"2011-06-09":["Clear","Cloudy"],"2011-06-10":["Rain","Cloudy"],"2011-06-11":["Cloudy","Cloudy"],"2011-06-12":["Cloudy","Cloudy"],"2011-06-13":["Cloudy","Cloudy"],"2011-06-14":["Rain","Rain"],"2011-06-15":["Clear","Clear"],"2011-06-16":["Cloudy","Cloudy"],"2011-06-17":["Cloudy","Cloudy"],"2011-06-18":["Clear","Clear"],"2011-06-19":["Cloudy","Cloudy"],"2011-06-20":["Cloudy","Cloudy"],"2011-06-21":["Rain","Rain"],"2011-06-22":["Cloudy","Rain"],"2011-06-23":["Cloudy","Rain"],"2011-06-24":["Clear","Clear"],"2011-06-25":["Thunder","Thunder"],"2011-06-26":["Cloudy","Cloudy"],"2011-06-27":["Clear","Clear"],"2011-06-28":["Cloudy","Cloudy"],"2011-06-29":["Cloudy","Cloudy"],"2011-06-30":["Cloudy","Cloudy"],"2011-07-01":["Rain","Rain"],"2011-07-02":["Cloudy","Cloudy"],"2011-07-03":["Cloudy","Cloudy"],"2011-07-04":["Clear","Clear"],"2011-07-05":["Cloudy","Cloudy"],"2011-07-06":["Cloudy","Cloudy"],"2011-07-07":["Cloudy","Cloudy"],"2011-07-08":["Rain","Rain"],"2011-07-09":["Rain","Rain"],"2011-07-10":["Clear","Clear"],"2011-07-11":["Cloudy","Cloudy"],"2011-07-12":["Thunder","Cloudy"],"2011-07-13":["Cloudy","Cloudy"],"2011-07-14":["Clear","Clear"],"2011-07-15":["Clear","Clear"],"2011-07-16":["Rain","Cloudy"],"2011-07-17":["Cloudy","Cloudy"],"2011-07-18":["Clear","Clear"],"2011-07-19":["Not indexed (exam)","Not indexed (exam)"],"2011-07-20":["Not indexed (exam)","Not indexed (exam)"],"2011-07-21":["Not indexed (exam)","Not indexed (exam)"],"2011-07-22":["Not indexed (exam)","Not indexed (exam)"],"2011-07-23":["Cloudy","Cloudy"],"2011-07-24":["Cloudy","Cloudy"],"2011-07-25":["Cloudy","Cloudy"],"2011-07-26":["Rain","Rain"],"2011-07-27":["Cloudy","Cloudy"],"2011-07-28":["Cloudy","Cloudy"],"2011-07-29":["Cloudy","Cloudy"],"2011-07-30":["Clear","Clear"],"2011-07-31":["Clear","Clear"],"2011-08-01":["Cloudy","Cloudy"],"2011-08-02":["Clear","Clear"],"2011-08-03":["Clear","Clear"],"2011-08-04":["Clear","Clear"],"2011-08-05":["Clear","Clear"],"2011-08-06":["Thunder","Thunder"],"2011-08-07":["Clear","Clear"],"2011-08-08":["Clear","Clear"],"2011-08-09":["Clear","Clear"],"2011-08-10":["Clear","Clear"],"2011-08-11":["Rain","Rain"],"2011-08-12":["Rain","Rain"],"2011-08-13":["Cloudy","Cloudy"],"2011-08-14":["Rain","Rain"],"2011-08-15":["Cloudy","Cloudy"],"2011-08-16":["Cloudy","Cloudy"],"2011-08-17":["Cloudy","Cloudy"],"2011-08-18":["Cloudy","Cloudy"],"2011-08-19":["Clear","Clear"],"2011-08-20":["Clear","Clear"],"2011-08-21":["Clear","Clear"],"2011-08-22":["Clear","Clear"],"2011-08-23":["Clear","Clear"],"2011-08-24":["Clear","Clear"],"2011-08-25":["Rain","Cloudy"],"2011-08-26":["Clear","Clear"],"2011-08-27":["Rain","Cloudy"],"2011-08-28":["Cloudy","Cloudy"],"2011-08-29":["Rain","Cloudy"],"2011-08-30":["Clear","Clear"],"2011-08-31":["Clear","Clear"],"2011-09-01":["Clear","Clear"],"2011-09-02":["Thunder","Cloudy"],"2011-09-03":["Clear","Clear"],"2011-09-04":["Clear","Clear"],"2011-09-05":["Rain","Cloudy"],"2011-09-06":["Clear","Clear"],"2011-09-07":["Clear","Clear"],"2011-09-08":["Cloudy","Cloudy"],"2011-09-09":["Cloudy","Cloudy"],"2011-09-10":["Cloudy","Cloudy"],"2011-09-11":["Cloudy","Cloudy"],"2011-09-12":["Cloudy","Cloudy"],"2011-09-13":["Clear","Clear"],"2011-09-14":["Rain","Rain"],"2011-09-15":["Rain","Rain"],"2011-09-16":["Clear","Clear"],"2011-09-17":["Clear","Clear"],"2011-09-18":["Clear","Clear"],"2011-09-19":["Cloudy","Cloudy"],"2011-09-20":["Clear","Clear"],"2011-09-21":["Cloudy","Cloudy"],"2011-09-22":["Cloudy","Cloudy"],"2011-09-23":["Cloudy","Cloudy"],"2011-09-24":["Cloudy","Cloudy"],"2011-09-25":["Cloudy","Cloudy"],"2011-09-26":["Thunder","Thunder"],"2011-09-27":["Clear","Clear"],"2011-09-28":["Cloudy","Cloudy"],"2011-09-29":["Cloudy","Cloudy"],"2011-09-30":["Cloudy","Cloudy"],"2011-10-01":["Rain","Rain"],"2011-10-02":["Cloudy","Cloudy"],"2011-10-03":["Clear","Cloudy"],"2011-10-04":["Cloudy","Cloudy"],"2011-10-05":["Rain","Rain"],"2011-10-06":["Cloudy","Cloudy"],"2011-10-07":["Cloudy","Cloudy"],"2011-10-08":["Cloudy","Clear"],"2011-10-09":["Cloudy","Cloudy"],"2011-10-10":["Clear","Clear"],"2011-10-11":["Cloudy","Clear"],"2011-10-12":["Rain","Cloudy"],"2011-10-13":["Cloudy","Cloudy"],"2011-10-14":["Not indexed (exam)","Not indexed (exam)"],"2011-10-15":["Not indexed (exam)","Not indexed (exam)"],"2011-10-16":["Clear","Clear"],"2011-10-17":["Not indexed (exam)","Not indexed (exam)"],"2011-10-18":["Not indexed (exam)","Not indexed (exam)"],"2011-10-19":["Not indexed (exam)","Not indexed (exam)"],"2011-10-20":["Cloudy","Cloudy"],"2011-10-21":["Clear","Clear"],"2011-10-22":["Rain","Clear"],"2011-10-23":["Clear","Clear"],"2011-10-24":["Cloudy","Clear"],"2011-10-25":["Thunder","Clear"],"2011-10-26":["Clear","Clear"],"2011-10-27":["Cloudy","Cloudy"],"2011-10-28":["Cloudy","Cloudy"],"2011-10-29":["Clear","Clear"],"2011-10-30":["Clear","Clear"],"2011-10-31":["Clear","Clear"],"2011-11-01":["Cloudy","Cloudy"],"2011-11-02":["Cloudy","Cloudy"],"2011-11-03":["Rain","Cloudy"],"2011-11-04":["Rain","Rain"],"2011-11-05":["Rain","Rain"],"2011-11-06":["Cloudy","Cloudy"],"2011-11-07":["Clear","Clear"],"2011-11-08":["Clear","Clear"],"2011-11-09":["Clear","Clear"],"2011-11-10":["Cloudy","Cloudy"],"2011-11-11":["Thunder","Rain"],"2011-11-12":["Clear","Clear"],"2011-11-13":["Clear","Clear"],"2011-11-14":["Clear","Clear"],"2011-11-15":["Clear","Clear"],"2011-11-16":["Cloudy","Cloudy"],"2011-11-17":["Cloudy","Cloudy"],"2011-11-18":["Rain","Rain"],"2011-11-19":["Rain","Rain"],"2011-11-20":["Rain","Rain"],"2011-11-21":["Cloudy","Cloudy"],"2011-11-22":["Cloudy","Cloudy"],"2011-11-23":["Cloudy","Cloudy"],"2011-11-24":["Cloudy","Cloudy"],"2011-11-25":["Cloudy","Cloudy"],"2011-11-26":["Cloudy","Cloudy"],"2011-11-27":["Cloudy","Cloudy"],"2011-11-28":["Not indexed (exam)","Not indexed (exam)"],"2011-11-29":["Not indexed (exam)","Not indexed (exam)"],"2011-11-30":["Not indexed (exam)","Not indexed (exam)"],"2011-12-01":["Not indexed (exam)","Not indexed (exam)"],"2011-12-02":["Not indexed (exam)","Not indexed (exam)"],"2011-12-03":["Cloudy","Cloudy"],"2011-12-04":["Cloudy","Cloudy"],"2011-12-05":["Cloudy","Cloudy"],"2011-12-06":["Cloudy","Cloudy"],"2011-12-07":["Cloudy","Cloudy"],"2011-12-08":["Cloudy","Cloudy"],"2011-12-09":["Cloudy","Cloudy"],"2011-12-10":["Cloudy","Cloudy"],"2011-12-11":["Cloudy","Cloudy"],"2011-12-12":["Cloudy","Cloudy"],"2011-12-13":["Cloudy","Cloudy"],"2011-12-14":["Cloudy","Cloudy"],"2011-12-15":["Cloudy","Cloudy"],"2011-12-16":["Cloudy","Cloudy"],"2011-12-17":["Cloudy","Cloudy"],"2011-12-18":["Cloudy","Cloudy"],"2011-12-19":["Cloudy","Cloudy"],"2011-12-20":["Cloudy","Cloudy"],"2011-12-21":["Cloudy","Cloudy"],"2011-12-22":["Cloudy","Cloudy"],"2011-12-23":["Cloudy","Cloudy"],"2011-12-24":["Cloudy","Cloudy"],"2011-12-25":["Cloudy","Rain"],"2011-12-26":["Cloudy","Cloudy"],"2011-12-27":["Cloudy","Cloudy"],"2011-12-28":["Cloudy","Cloudy"],"2011-12-29":["Cloudy","Cloudy"],"2011-12-30":["Cloudy","Cloudy"],"2011-12-31":["Cloudy","Cloudy"],"2012-01-01":["Snow","Snow"],"2012-01-02":["Snow","Snow"],"2012-01-03":["Snow","Snow"],"2012-01-04":["Snow","Snow"],"2012-01-05":["Snow","Snow"],"2012-01-06":["Snow","Snow"],"2012-01-07":["Snow","Snow"],"2012-01-08":["Snow","Snow"],"2012-01-09":["Snow","Snow"],"2012-01-10":["Snow","Snow"],"2012-01-11":["Cloudy","Cloudy"],"2012-01-12":["Cloudy","Cloudy"],"2012-01-13":["Snow","Snow"],"2012-01-14":["Cloudy","Cloudy"],"2012-01-15":["Cloudy","Cloudy"],"2012-01-16":["Snow","Snow"],"2012-01-17":["Snow","Snow"],"2012-01-18":["Snow","Snow"],"2012-01-19":["Cloudy","Cloudy"],"2012-01-20":["Snow","Snow"],"2012-01-21":["Cloudy","Cloudy"],"2012-01-22":["Snow","Snow"],"2012-01-23":["Cloudy","Cloudy"],"2012-01-24":["Cloudy","Cloudy"],"2012-01-25":["Cloudy","Cloudy"],"2012-01-26":["Snow","Snow"],"2012-01-27":["Snow","Snow"],"2012-01-28":["Cloudy","Cloudy"],"2012-01-29":["Cloudy","Cloudy"],"2012-01-30":["Cloudy","Cloudy"],"2012-01-31":["Snow","Snow"],"2012-02-01":["Snow","Snow"],"2012-02-02":["Cloudy","Cloudy"],"2012-02-03":["Snow","Snow"],"2012-02-04":["Cloudy","Cloudy"],"2012-02-05":["Snow","Snow"],"2012-02-06":["Cloudy","Cloudy"],"2012-02-07":["Cloudy","Cloudy"],"2012-02-08":["Cloudy","Cloudy"],"2012-02-09":["Cloudy","Cloudy"],"2012-02-10":["Snow","Snow"],"2012-02-11":["Snow","Snow"],"2012-02-12":["Snow","Snow"],"2012-02-13":["Snow","Snow"],"2012-02-14":["Clear","Clear"]};
