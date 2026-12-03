@@ -583,3 +583,7 @@ Recalculated the dedicated `walkthroughReferences` category against the current 
 Keep the 34 selected-route walkthrough comparisons and 16 targeted Adachi checks in their own partial/targeted evidence sets. They are not substitutes for the 306 date-specific walkthrough-reference cells and must not be added to the 88 cross-checked dates. Neoseeker pages with search-indexed excerpts remain indexed/unverified unless direct date-specific source evidence supports a stronger classification; partial month/page retrieval is not full-date verification.
 
 The 3,978-cell baseline remains 1,417 / 435 / 1,504 / 166 / 100 / 12 / 344. No aggregate statuses were changed by this recalculation.
+
+## January Yukiko outing independent gameplay observation — 2026-12-02
+
+A separate PS4 gameplay recording independently shows the Yukiko Hot Springs outing completed on January 14 (00:37:33) and January 21 (01:53:49). The two records now carry a separate `independentGameplayEvidence` object with platform and timestamp. This does not convert the Switch-indexed/Vita-body walkthrough into Switch verification, and it does not establish an inbound invitation trigger, receipt or acceptance. Existing activity-date and selected-route completion fields remain distinct.
