@@ -430,7 +430,7 @@ Added `data/december-13-category-month-closure-audit.js`. All 31 calendar labels
 
 A second pass through the full TenSquare3 per-link Optional Events index expanded the candidate union. November optional evening-hangout candidates are now recorded on Nov1,2,3,7,8,9,10,12,13,14,15,16,17,21,22,23,24,25,26,27. December per-link candidates are recorded on Dec8–23. These are date unions across different Social Link sections, not a claim that every link has an event on every date. Prior-event, rank and romance conditions remain attached in the source index; no hangout content is copied.
 
-November 22 phone-call evidence includes separate Yosuke and Strength invite branches. The Yosuke call requires room entry to receive it and acceptance of the Yosuke invite; the Strength row has its own acceptance condition. Keep both separate from the Golden Calendar's room-entry special-invite marker and the Nov22/23/24 daytime Yosuke/Chie/Rise invite entries.
+November 22 phone-call evidence includes separate Yosuke and Strength invite branches. The Yosuke call requires room entry to receive it and acceptance of the Yosuke invite; the Strength row has its own acceptance condition. Keep both separate from the Golden Calendar's room-entry special-invite marker and the Nov22/23/24 daytime invite entries.
 
 The November and December closure datasets were corrected to retain these expanded per-link date unions. No central coverage classifications or aggregate totals changed.
 
