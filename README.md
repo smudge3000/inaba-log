@@ -357,4 +357,4 @@ The research branch gained a research-only cross-check index for TenSquare3's co
 
 ### Early hangout and January outing research — 2026-12-03
 
-Three January ride dates are cross-listed by a Nintendo Switch-labelled walkthrough. The January movie outing is also explicitly performed in a detailed daily route and listed in the consolidated index, but its invitation chain remains unresolved. The full 3,978-cell aggregate has not been changed.
+The research branch compares all 18 early April/May optional-hangout candidate dates with the availability matrix and daily walkthroughs. The Neoseeker daily rosters include the candidate character(s) in the evening/night pool on 14 dates; two selected routes omit candidates from their night list and two dates are story/dungeon restricted. These are not confirmations of the optional scenes or invitations. Three January ride dates are cross-listed by a Nintendo Switch-labelled walkthrough. The January movie outing is explicitly performed in a detailed daily route and listed in the consolidated index, but its invitation chain remains unresolved. The full 3,978-cell aggregate has not been changed.
