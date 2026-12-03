@@ -1575,3 +1575,10 @@ November remains OPEN. December remains BLOCKED. No implementation, tests, cover
 - The directly opened Steam Community guide also lists Quest 42 as Quest 55's prerequisite, adding support to Privespa, Sharbit and hXcHector. RPG Site, GameRiv and SteamSolo continue to list Quest 47. Keep the prerequisite conflict open because guide independence/source ancestry is not fully established.
 - Full provenance, page sections, access methods and platform limits are recorded in the newest SOURCES.md supplement. No code, canonical data, formal classifications, central aggregates, UI, tests or save structures changed.
 - November remains OPEN; December remains BLOCKED.
+
+
+## Current November research note — 2026-12-03
+
+**Source filter:** continue November using only English-language US sources or sources demonstrably covering the North American English release. Exclude Japanese-language/Japanese-guidebook sources and non-US publishers from new adjudication. Do not assume an author is American because a guide is in English or hosted on a US site. See the dated US-only evidence note in SOURCES.md.
+
+**Progress:** the US-authored PC Gamer classroom-answer reference was directly checked and corroborates the existing November answer dates. A US creator's full English Vita playthrough is identified, but its November episode/date mapping is not yet directly verified. No direct North American Switch recording has been established. This is not enough to close the November date-level evidence review. Keep November OPEN and December BLOCKED.

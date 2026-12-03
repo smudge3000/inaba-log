@@ -2905,3 +2905,39 @@ The same directly opened Steam Community guide lists Quest 42 as the prerequisit
 - The Steam Community guide is community-authored and platform-unspecified. Its presence on Steam does not establish that it was captured from the PC build or from a Switch build.
 - The bilingual item crosswalk was search-indexed only. The directly opened Japanese item register plus English quest table provide a second route to the same mapping, but keep the retrieval limitation visible.
 - No direct North American Switch observation, player-save state, formal date/category classification, central aggregate, canonical gameplay record, UI or test was changed. November remains OPEN; December remains BLOCKED.
+
+
+## November 2011 — US-English source-only follow-up (2026-12-03)
+
+**Scope correction:** the current November research pass is restricted to English-language sources that can be tied to the United States or the North American English release. Do not use Japanese guidebook-derived calendars, Japanese-language playthroughs, or guides/playthroughs published by organizations based outside the United States to establish or resolve November claims. Older citations remain in the historical record for provenance, but they are not eligible evidence for this US-only pass unless the source is independently shown to be US-based. Do not infer a creator's nationality from an English video, US-hosted website, or platform label.
+
+### Directly checked US source
+
+- **PC Gamer — “Persona 4 Golden classroom answers”**: https://www.pcgamer.com/persona-4-golden-classroom-quiz-answers/
+  - Access: directly opened 2026-12-03; English article.
+  - Author: Tyler Wilde; the article's author profile identifies him as PC Gamer Editor-in-Chief, US.
+  - Platform/build: the article does not specify a console build or direct Switch capture. Treat it as US editorial reference for the English-language Golden answer set, not as Switch gameplay evidence.
+  - Exact November coverage: classroom questions on 11/1, 11/4, 11/7, 11/11, 11/17, 11/22, 11/24, 11/25 and 11/26; the November 28–30 final-exam answer sequence.
+  - Research use: independently corroborates the existing November classroom-answer dates and answer set. It does not establish availability of activities, route-specific schedules, job acceptance, quest completion or optional invitation state.
+  - Limitations: static answer reference; no daily playthrough, save state or capture provenance.
+
+### US creator playthrough lead — not yet date-verified
+
+- **JohneAwesome — Persona 4 Golden full commentated playthrough**: https://www.youtube.com/channel/UCeZodk5zRQFCR5zj5T1MO4Q
+  - Country: Let's Play Index identifies the creator as United States / American; checked 2026-12-03.
+  - Language/format: English, commentated multi-part playthrough.
+  - Platform: creator's video descriptions identify the series as PlayStation Vita. This is not a Switch recording.
+  - Research use: eligible US creator lead for date-level visual/audio verification where a November episode can be identified.
+  - Current access limitation: the channel's November in-game-date-to-episode mapping has not yet been established from directly reviewed episode content. Do not classify any November date from this series until the relevant episode and in-game date are directly confirmed.
+  - Supporting index: https://www.letsplayindex.com/channels/14915-johneawesome/videos/persona-4-golden-2012 (identifies the creator's country and lists the series); platform description example: https://www.youtube.com/watch?v=OBGqTRe68gk (Part 1, Vita, commentated walkthrough).
+
+### Excluded from this US-only pass
+
+- **RPG Site quest guide**: https://www.rpgsite.net/feature/9890-persona-4-golden-quests-guide-complete-quest-walkthroughs-and-rewards — English, but RPG Site's own About page states its parent/operator companies are based in the United Kingdom. Exclude it from US-only adjudication; do not use it to resolve quest dates or prerequisites in this pass.
+- **hXcHector walkthrough**: https://www.hxchector.com/persona-4-golden-walkthrough/case-reopened/ — English and directly accessible, but the author's/site country was not verified in this check. Exclude pending proof of US origin.
+- **GameFAQs contributor guides**: GameFAQs is a US-hosted platform, but the individual guide authors' country is not established by the guide listing. A US host alone does not prove US authorship. Keep any such guide as an unqualified English reference only; do not count it as a confirmed US creator playthrough.
+- **Japanese guidebook-derived calendars and Japanese-language sources**: not used in this pass. Existing historical source notes are retained rather than silently erased, but they cannot settle November classifications under the narrowed scope.
+
+### Current conclusion
+
+The US-authored PC Gamer reference verifies the November classroom-answer set, but it is not a playthrough. A US creator's full Vita playthrough has been identified, but its November episode/date mapping remains unverified. Therefore this pass has **not** completed the November date-level playthrough audit and does not close November. No source has been treated as direct North American Switch capture.

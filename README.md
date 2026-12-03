@@ -633,3 +633,8 @@ A directly opened, Golden-specific but platform-unspecified Sharbit quest guide 
 ### November research update — Japanese item and quest cross-check (2026-12-03)
 
 A directly inspected Japanese Golden item register links the Japanese item name for Quest 57 to that quest's reward, while a directly inspected Steam Community quest guide gives the English name **Assault Signal x3**. This makes Assault Signal the best-supported English identity; Fire Signal remains recorded as contrary wording in several other guides. The Steam Community guide also supports Quest 42 as the prerequisite for Quest 55, while RPG Site, GameRiv and SteamSolo continue to list Quest 47. The prerequisite conflict remains open because source independence is not fully established. See the newest SOURCES.md supplement for access and platform limits. No formal classifications, canonical data, central aggregates, UI, tests or save structures changed. November remains OPEN; December remains BLOCKED.
+
+
+## November research scope update — 2026-12-03
+
+The active November evidence pass is now restricted to English-language US sources / the North American English release. Do not use Japanese guidebook-derived calendars, Japanese-language playthroughs, or non-US publishers to settle November claims. Verify creator country rather than inferring it from language or hosting. The US-authored PC Gamer classroom-answer reference was directly checked; a US creator's English Vita playthrough is a candidate for further date-level checking, but its November episode mapping is not yet verified. November remains OPEN; this source restriction does not change any formal classifications.
