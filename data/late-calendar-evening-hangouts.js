@@ -120,9 +120,13 @@ const lateCalendarEveningHangoutCandidates = (() => {
 // The malformed 03/01 date is retained as a source anomaly, not a playable-date assertion.
 const lateCalendarEveningHangoutSourceAnomalies = [{
   character:"Daisuke / Kou",arcana:"Strength",route:"Football / Basketball",
-  rawDate:"03/01",sourceContext:"Appears in the February date group after 02/02 and before 02/04",
+  rawDate:"03/01",sourceContext:"Appears in both February Strength route tables before the 02/02 and 02/04 entries",
+  sourceRows:[
+    {character:"Daisuke",route:"Football",rawDates:["03/01","02/02","02/04"],rankCondition:"Below Rank 7, or Rank 10",previousEventRequirement:"not_listed"},
+    {character:"Kou",route:"Basketball",rawDates:["03/01","02/02","02/04"],rankCondition:"Below Rank 4, or Above Rank 9",previousEventRequirement:"not_listed"}
+  ],
   status:"source_conflict",normalizedDate:null,
-  detail:"Do not normalize to March 1 or silently replace with February 1 without an independent source."
+  detail:"The TenSquare3 page prints 03/01 in both the Daisuke/Football and Kou/Basketball Strength tables, immediately before 02/02 and 02/04, but supplies no correction or independent date resolution. The two rows have distinct rank gates and neither prints a previous-hangout requirement. Do not normalize to March 1 or silently replace with February 1 without independent evidence."
 }];
 
 const lateCalendarEveningHangoutAudit = Object.fromEntries(
