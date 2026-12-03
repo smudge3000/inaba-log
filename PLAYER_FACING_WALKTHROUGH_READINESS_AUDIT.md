@@ -85,7 +85,7 @@ These presentation improvements do not promote any underlying data classificatio
 - April and May are outside this audit and remain untouched.
 - June and July closure records and aggregate research classifications remain unchanged. This audit does not reopen either month.
 - August research has not been started or closed by this UI task. Existing later-month datebook data is not a substitute for the monthly closure workflow.
-- PR #87 remains separate and untouched. No merge or deployment was performed.
+- PR #87 remains separate, open as a draft and untouched. The UI-only changes were published through PR #88, merged as `cb882a6d789aaec9bcb0e4b55504f15826ddf06e`; the final Pages deployment #135 [run 47150526210](https://github.com/smudge3000/p0gger0n1/actions/runs/47150526210) deployed main SHA `e884562e3ed4f23d74eaf7c94283e095faf6cafb` successfully. The accumulated research branch was not merged wholesale.
 
 ## Remaining research backlog
 
@@ -100,4 +100,4 @@ These presentation improvements do not promote any underlying data classificatio
 
 ## Verification note
 
-The implementation is accompanied by smoke assertions for June 8 exact answers, the July 15 invitation window, contextual preparation links, July 3 TV Shopping/logistics, June 3 weather-dependent notes, save-dependent overdue/completed quest behavior, and candidate-matched Social Link answer references. Final verification must be reported against the exact final commit and its matching GitHub Actions run; manual browser visual QA must be stated separately.
+The implementation is accompanied by smoke assertions for June 8 exact answers, the July 15 invitation window, contextual preparation links, July 3 TV Shopping/logistics, June 3 weather-dependent notes, save-dependent overdue/completed quest behavior, and candidate-matched Social Link answer references. Research branch code checkpoint `0498c3b16bd7f3642433598496294ba3d977e0b7` passed smoke #1915 [run 47148509038](https://github.com/smudge3000/p0gger0n1/actions/runs/47148509038), 947/947. The isolated publication PR #88 passed #1918, 780/780; final main SHA `e884562e3ed4f23d74eaf7c94283e095faf6cafb` passed #1921, 780/780, and Pages deployment #135 succeeded. Static responsive/focus assertions passed, but no manual browser/device visual QA was performed.
