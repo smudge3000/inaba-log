@@ -314,8 +314,8 @@ const september2011MonthClosureAudit = (() => {
       sourceConflictsInvestigatedOrExplicitlyPreserved:true,platformLimitationsDocumented:true,
       missablesAndDeadlinesActionable:true,questLifecycleReviewed:true,playerFacingIntegrationReviewed:true,
       playerFacingReadinessPassed:true,hangoutsAndOutingsMetadataOnly:true,
-      sevenDaySpoilerBoundaryPreserved:true,regressionTestsPassed:null,exactHeadSmokePassed:null,
-      documentationUpdated:false,augustUntouched:true,aprilMaySkipped:true,juneJulyUnchanged:true,
+      sevenDaySpoilerBoundaryPreserved:true,regressionTestsPassed:false,exactHeadSmokePassed:false,
+      documentationUpdated:true,augustUntouched:true,aprilMaySkipped:true,juneJulyUnchanged:true,
       octoberResearchStarted:false,pr87Modified:false,mergeOrDeployPerformed:false,
       saveSchemaChanged:false,localStorageKeysChanged:false,personalProgressDefaultsChanged:false
     },
