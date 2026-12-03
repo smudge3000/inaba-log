@@ -605,3 +605,7 @@ The final exact-head verification is bound to the current branch head; fetch the
 - The separate October player-facing readiness review is **PASS with documented evidence limits**. Ordinary Social Link candidate rosters, some invitation and book chronology, and item-level shop inventory remain non-exhaustive; those limits are labelled rather than treated as absences.
 - Actual October daytime/evening free-time slots are reconciled separately from weekday/weather rule candidates. Optional activities remain metadata-only.
 - Exact-head smoke #2056 passed **1,039/1,039** on closure commit `9b595fd3fcabf773c104475ceb33e86da94956f3` ([run #2056](https://github.com/smudge3000/p0gger0n1/actions/runs/47205757087)). November is now active; the existing source-scope review is being reconciled into explicit date-level classifications and the separate readiness gate. November remains OPEN. No PR #87 changes, merge or deployment were made.
+
+### November research update — 2026-12-03
+
+A targeted independent quest-source follow-up now favours Quest 42 as the prerequisite for Quest 55, Quest 2 for Quest 56, and Fire Signal as the Quest 57 reward label. Competing source claims remain documented rather than erased. See the newest dated entry in SOURCES.md. This is research evidence only: November's formal date/category classifications, central coverage reconciliation and player-facing readiness review are still pending. November remains OPEN; December remains BLOCKED.
