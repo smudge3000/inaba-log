@@ -26,15 +26,38 @@ The daily view should prioritize critical missables/deadlines, exact answers and
 ## Current monthly position — 2026-12-03
 
 - April and May are strictly skipped by user request; do not research or alter them.
-- June closure passed at 390/390 cells; do not reopen.
-- July closure passed at 403/403 cells with zero applicable `not_researched` cells; see `data/july-13-category-month-closure-audit.js`.
-- August is the next eligible month. Do not begin August in a July closure chat.
+- June and July remain closed; August's research closure and separate player-facing readiness gate are complete; September is closed at 390/390 with readiness PASS; October is formally closed at 403/403 with central coverage reconciliation and readiness PASS.
+- November 2011 is the active research month and remains OPEN. December is BLOCKED.
+- The November source-scope review and subsequent source follow-ups are evidence inputs only. Formal 390-row date/category classification, central coverage reconciliation and the separate player-facing readiness gate remain pending.
+- The active work phase is research/documentation only. Do not begin implementation or smoke testing until the user explicitly authorizes the transition.
+
+## Research-first phase separation — current user direction (2026-12-03)
+
+The user's current workflow supersedes the older instruction below that expected a month to be fully closed in one chat and bundled research, implementation and testing together.
+
+### Phase 1: research and evidence reconciliation
+
+- Continue one month at a time, using existing records and completed checks. Research may span multiple chats; do not force premature closure just to finish within one conversation.
+- Build and work through a consolidated evidence-gap list. Compare independent sources, inspect datebook/candidate rosters, resolve or explicitly preserve conflicts, and record source platform, version, date, access limitations, route assumptions and confidence.
+- Update documentation and source registers as findings accumulate. Documentation-only commits and pushes are allowed when the user asks for repository updates or has authorized them.
+- Do **not** edit application code, canonical datebook/gameplay records, formal coverage classifications, central coverage aggregates, UI, tests, or save/localStorage structures during this phase.
+- Do **not** run smoke tests during this phase. A documentation push can trigger Actions automatically; report any resulting run accurately, but do not rerun or repair tests until the implementation phase.
+- End a research session with the remaining evidence gaps, unresolved conflicts, what is now sufficiently researched, and a concise continuation prompt. Keep the month open unless the formal closure requirements later pass.
+
+### Phase 2: implementation and verification
+
+- Begin only after the research phase has been reconciled and the user explicitly authorizes the transition.
+- Then update canonical data owners and date/category classifications only where evidence supports the change; reconcile the central coverage grid; complete the player-facing readiness audit and any approved UI work; update regression tests; and run the required smoke checks.
+- Keep research/documentation commits distinct from implementation/test commits where practical.
+- Verify the exact final branch head and its matching Actions result before reporting a technical or monthly closure.
+
+A completed source review or a documentation checkpoint is not itself a formal month closure. November remains OPEN and December remains BLOCKED until both the monthly research gate and player-facing readiness gate pass.
 
 ## One-month-per-chat completion rule
 
-A research chat is expected to close one month, not merely make incremental progress and hand the same month back repeatedly. Before starting, inspect the current branch, all governing docs, existing month data, audits, sources and prior work. Build one consolidated remaining-gap checklist, then work through the whole checklist in the same chat.
+Work on one month at a time, but do not require research, implementation and closure to happen in one chat. The research phase may continue across multiple sessions. At each handoff, preserve the consolidated remaining-gap checklist and continue from the latest evidence.
 
-Do not move to a later month until the current month meets the closure gate below. Do not spend a later chat redoing already completed categories; make targeted follow-ups only if new material evidence or a concrete defect is discovered.
+Do not move to a later month until the current month meets the closure gate below. Do not repeat completed source checks; make targeted follow-ups only when new material evidence or a concrete defect is discovered. Keep research/documentation separate from implementation and testing as described above.
 
 ## Monthly closure gate
 
@@ -55,16 +78,15 @@ Use a practical stopping rule: exhaust reasonable independent sources and direct
 
 ## Required session sequence
 
-1. Re-fetch the branch head and latest Actions run. Confirm the correct research branch.
-2. Read `README.md`, `ROADMAP.md`, `SOURCES.md`, `AI_WORKING_README.md`, `FULL_GAME_RESEARCH_DATABASE.md`, `REPOSITORY_COVERAGE_AUDIT.md`, this workflow, and the current month’s data/audit files.
-3. Respect the skip boundary: April and May are out of scope unless explicitly reauthorized.
-4. Work on the earliest not-yet-closed month, currently August 2011. June and July are closed; do not reopen them. Inspect all 13 categories and all applicable dates, not just the category that prompted the last handoff.
-5. Reconcile the entire month's outstanding list in one consolidated pass. Keep gameplay spoilers out of hangout descriptions; hangout research is metadata-only.
-6. Update canonical data and source ledger without duplicating existing facts. Preserve target platform as North American Nintendo Switch; label Vita/XBSX/PS4/PC/guidebook material as supplementary.
-7. Update the month audit, closure record, README/roadmap/working handoff as appropriate. Do not inflate or alter aggregate counts without row-level support.
-8. Run or await the smoke workflow, then verify it passed on the exact final commit. Report the exact SHA and run URL.
-9. Only after the closure gate passes, identify the next month. Current sequence: **August → September → October → November**. June and July are closed; December 2011–March 2012 remain closed unless new evidence justifies reopening.
-10. End the chat with a fresh copy-ready continuation prompt that starts with the next eligible month and explicitly carries forward the April/May skip and one-month closure rule.
+1. Fetch the actual current branch head and latest Actions result. If the latest run failed, inspect the failure and record it accurately. Do not rerun it during the research phase.
+2. Read the four required files in the order defined by `AI_WORKING_README.md`, then read any additional governing standards and current-month audit/data files.
+3. Respect all protected month boundaries. For the current checkpoint, November is active; April/May remain skipped and June–October remain closed.
+4. Continue evidence gathering and source reconciliation for November only. Reuse completed checks and keep optional activities metadata-only.
+5. Update source provenance and project-status documentation as findings change. Do not edit canonical gameplay data or coverage classifications during Phase 1.
+6. Keep November OPEN and December BLOCKED. At handoff, list remaining evidence gaps and unresolved source conflicts.
+7. Only after the user explicitly authorizes Phase 2 may canonical data, formal classifications, central coverage, UI, tests or save structures be changed as appropriate.
+8. During Phase 2, complete the formal monthly gate and separate player-facing readiness gate, update regression coverage, run smoke tests and verify the exact final head's Actions result.
+9. End every substantial update with a fresh, concise continuation prompt that carries forward the current phase and essential restrictions.
 
 ## Scope and safety constraints
 
