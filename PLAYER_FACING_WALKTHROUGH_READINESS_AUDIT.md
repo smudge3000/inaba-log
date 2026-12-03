@@ -57,7 +57,22 @@ Reuse these owners. Do not create duplicate catalogues to make a UI panel easier
 - **Preparation navigation:** the datebook now links to Preparation, Personas/fusion, Skills and Combat/enemy references. These are navigation shortcuts, not new encounter-specific recommendations. The player's roster, level, equipment, inventory and encounter completion remain save-dependent.
 - **Daily logistics:** book acquisition opportunities, shop/TV Shopping/exchange notes, weather-dependent opportunities and Fusion Forecast are grouped under an expandable logistics section. Books and stock are not treated as purchased, owned or completed.
 - **Quest state:** accepted/collected quests due within seven days are shown from the save. A separate past-listed-deadline reminder appears only for an uncompleted quest with a saved Accepted/Collected/Expired state. Completed quests are suppressed. The reminder tells the player to check in-game status rather than asserting recoverability.
-- **Candidate state:** schedule rows are no longer presented as guaranteed “Guide candidate” actions. The label distinguishes conditional, source-conflict and save-dependent states when the indexed record supports those labels; otherwise it says the appearance is not guaranteed.
+- **Candidate/date state:** schedule rows are no longer presented as guaranteed “Guide candidate” actions. The label distinguishes conditional, source-conflict and save-dependent states when the indexed record supports those labels; otherwise it says the appearance is not guaranteed. Browsed dates earlier than the tracked save date are labelled past/reference-only, while dates inside the seven-day future window are labelled upcoming.
+
+## Updated readiness classifications — data versus presentation
+
+| Information type | Underlying data readiness | Player-facing presentation readiness after this update |
+|---|---|---|
+| Story conversations and exact choices | **Partial** | **Partial** — existing dated notes remain visible, but there is still no complete prompt/options/effects catalogue. |
+| Social Link rank-up answers | **Partial** | **Ready for indexed matches** — candidate-linked next-rank dialogue references are surfaced when identity, rank, branch and date gates align; missing ranks remain unknown. |
+| Marie poems and dated mini-events | **Partial** | **Partial** — datebook notes remain visible, but the trigger-stage/recoverability model is incomplete. Optional hangout details remain metadata-only. |
+| Quest lifecycle | **Partial** | **Partial** — save-dependent upcoming/past-deadline reminders are clearer, but acquisition-to-hand-in steps remain incomplete. |
+| Persona/skill preparation | **Partial** | **Partial** — contextual navigation is available, but no unsupported encounter-specific recommendation or acquisition route is supplied. |
+| Daily logistics | **Partial** | **Ready for indexed records** — existing book, shop, TV Shopping, exchange, weather and forecast notes are grouped and discoverable; missing stock/details remain research gaps. |
+| Jobs, invitations and outings | **Partial** | **Partial** — existing candidate sections remain expandable and explicitly conditional; invitation receipt/acceptance and availability gaps remain. |
+| Missables and deadlines | **Partial** | **Partial** — critical reminders and save-dependent quest deadlines are prioritized, but the full-game missable sweep is not proven exhaustive. |
+
+These presentation improvements do not promote any underlying data classification to verified or complete. The full research backlog remains open where listed above.
 
 ## Safeguards
 
