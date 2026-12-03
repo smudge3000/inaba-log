@@ -33,8 +33,8 @@ const april24StrengthInvitationStageReconciliation = {
   },
   acceptance:{
     status:"selected_route_acceptance_documented",
-    detail:"Neoseeker's selected route accepts Kou's invitation. Its date roster marks the Strength daytime meeting as available only if the call is taken. The Golden Calendar legend says a Phone1 recipient who refuses cannot do Social Link activity with that character that day.",
-    sources:["neoseekerApril","goldenCalendar"]
+    detail:"Neoseeker's selected route accepts Kou's invitation, and TenSquare3's XBSX-labelled April route also records accepting Kou's day-off invitation on April 24. These are selected-route acceptance examples, not proof that every save receives the same caller. The Golden Calendar legend says a Phone1 recipient who refuses cannot do Social Link activity with that character that day.",
+    sources:["neoseekerApril","tenSquareAprilXbsx","goldenCalendar"]
   },
   availability:{
     status:"conditional_daytime_strength_candidate_supported",
@@ -106,11 +106,13 @@ const aprilSpecialStudyAudit = {
 const aprilOptionalOutingAudit = {
   scope:{dates:Array.from({length:20},(_,i)=>"2011-04-"+String(i+11).padStart(2,"0")),eventTypes:["day-off invitations","movies","scooter/bike outings","other indexed optional outings"]},
   source:"tenSquareOptionalEvents",
+  dayOffInviteCrossCheck:{date:"2011-04-24",character:"Kou",source:"tenSquareAprilXbsx",status:"selected_route_acceptance_documented",detail:"The XBSX-labelled April walkthrough records accepting Kou's day-off invitation on Sunday April 24. Keep this accepted-route example separate from the TenSquare3 Social Activities Breakdown's Daisuke 04/25 Sunday index row."},
   candidates:[
     {category:"dayOffInvites",rawDate:"2011-04-25",rawWeekday:"Sunday",candidate:"Daisuke day-off invitation",status:"source_conflict",detail:"The Social Activities Breakdown index lists Daisuke on 04/25 as a Sunday, but April 25, 2011 is Monday. The Golden Calendar independently marks April 24 as the Strength Special Social Link Invite; the per-link Optional Events table separately lists an April 24 Kou Phone Call and April 25 Strength Evening Hangout. Do not silently move the day-off row to April 24 or merge it with the phone call/evening hangout."}
   ],
   outings:{indexedMovieRows:[],indexedScooterOrBikeRows:[],finding:"No April movie or scooter/bike outing rows appear in the reviewed TenSquare3 Social Activities Breakdown. This is source-scoped only; it is not proof that every possible route-specific outing is absent."},
   status:"candidate_and_date_conflict_retained_not_closed",
+  sources:["tenSquareAprilXbsx","tenSquareSocialActivities","tenSquareOptionalEvents","goldenCalendar"],
   limitation:"TenSquare3 is XBSX-labelled shared Golden evidence, not direct North American Switch capture. The Daisuke row belongs to dayOffInvites, not optionalOutings; the index is useful for candidate discovery, not proof of a guaranteed event."
 };
 
