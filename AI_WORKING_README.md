@@ -1842,3 +1842,13 @@ Important evidence distinctions:
 The August–November hangout index contains 267 per-link sequence candidates across 12 Social Links and 75 unique dates; the separate 21-date one-route schedule is preserved. The Neoseeker scooter audit contains 46 party-member ride candidates; five match the TenSquare3 route example. Four movie invitation triggers and seven movie outing route dates are indexed. Thirty-four walkthrough sample comparisons are partial only; the 16 Adachi checks remain targeted only. The 70-date walkthrough reconciliation is not complete.
 
 Continue research-first. Do not broadly integrate into Daily Plans until the evidence foundation and smoke suite are reconciled. No localStorage/save-schema/default changes, no merge/deploy/live-site change, GitHub Pages only, never Netlify, and do not modify PR #87. Always finish substantial Inaba Log work with a fresh continuation prompt.
+
+
+## 2026-12-02 — Early-calendar evening hangout candidate extraction
+
+- Re-fetched `research/full-game-database-foundation`: current branch head at start of this pass was `a3a3b9e7eb3355f2db9e79f2a101a50a782722b6`. PR #87 was re-fetched and remains open, draft, unmerged, and on its separate `research/june-july-playthrough-readiness` branch at `2ae3d8c364da6d37dbdf3c5443de6166e58dfb9b`. Do not modify PR #87.
+- Added research-only `data/early-calendar-evening-hangouts.js` with 18 unique early-calendar candidate dates across eight character/route records from TenSquare3's per-Social-Link Optional Events table. Sequence prerequisites, Kou's rank condition, Yumi's relationship condition and evening slot are retained.
+- This does not complete the early hangout audit: no negative findings are inferred for dates without candidates, and no full-game per-link coverage is claimed. The dataset is not application-loaded and does not alter 3,978-cell totals.
+- Source is XBSX-labelled shared Golden reference; no direct North American Switch capture. The source table distinguishes optional Evening Hangout rows from other optional event types.
+- Next: continue extracting the remaining per-link early/late candidate groups; then reconcile the full candidate dates against the calendar's evening-slot restrictions and independent date-specific sources. Continue the 70-date walkthrough backlog and the separate invitation/outings audits. Do not restart completed data, integrate broadly, change save/localStorage behavior, modify PR #87, merge, deploy or use Netlify.
+
