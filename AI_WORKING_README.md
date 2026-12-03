@@ -1938,3 +1938,5 @@ Next work: finish the full date-by-date evening-hangout negative/positive audit,
 - No PR #87 change, merge, deployment, live-site change, app integration, localStorage change or save-schema change occurred.
 
 Next: verify the fresh Actions run; continue resolving the nine early matrix discrepancies without converting omissions into negative findings; research the January 30 movie invitation chain; then continue December–February hangout reconciliation and the 306-date walkthrough/category backlog.
+- Added `data/february-final-evening-hangouts-audit.js`: February 1/2 final evening choices are split into two groups of three in TenSquare3's detailed daily walkthrough and consolidated breakdown. Same-guide cross-section only; relationship variants and save/reload note preserved; not merged with ordinary per-link Optional Events candidates.
+- The Strength `03/01` source anomaly remains unresolved. The 41-date late-game per-link audit is not complete; continue reconciling each December–February candidate date against daily walkthroughs and independent evidence.
