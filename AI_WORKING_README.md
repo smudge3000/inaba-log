@@ -1,4 +1,4 @@
-# CURRENT CONTINUATION CHECKPOINT — 2026-12-03
+# CURRENT CONTINUATION CHECKPOINT — 2026-12-02
 
 - Active research branch: `research/full-game-database-foundation`.
 - Re-fetch the current branch head and the latest push-triggered smoke run before continuing; do not rely on a handoff SHA.
