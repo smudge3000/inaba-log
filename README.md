@@ -408,3 +408,6 @@ Added `data/october-tanaka-date-conflict-followup.js`. The October 30 bundle pai
 
 
 - **October movie and book follow-up (Dec 3):** added `data/october-movie-book-session-followup.js`. The October 1 Kanji movie-text trigger remains a Neoseeker indexed candidate; TenSquare3's movie catalogue confirms only monthly October availability. The October 12 optional-activity index row is Study, not a movie outing, so do not merge those dates. Farewell to Man remains disputed Oct 9/10/12, and Catching Bugs' three-chapter reading-session chronology remains incomplete. No coverage totals changed; October remains open.
+
+
+- **October 13-category review closed (Dec 3):** added `data/october-13-category-month-closure-audit.js`. All 31 October dates were reviewed across all 13 categories (403 date/category cells). October is closed for this reconciliation pass, with source conflicts and save-dependent states preserved. The 3,978-cell coverage ledger and aggregate totals are unchanged. Continue to November without treating unresolved October claims as settled. Note: the Oct 12 Study marker and separate Oct 12 Kanji movie-outing candidate come from different TenSquare3 indexes; Oct 1 remains a separate Kanji movie-text trigger candidate. Tanaka Oct 30/31 remains one bundle pair with competing dates, not two broadcasts.
