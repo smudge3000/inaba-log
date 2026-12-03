@@ -2,10 +2,7 @@
 const socialProgressionSources={
  gamefaqs:{label:'GameFAQs · TenSquare3 · Social Links: Rank Up Events',url:'https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses',pointBasis:'Base CP before the matching-Arcana Persona multiplier.'},
  rpgsite:{label:'RPG Site · Dojima Social Link guide',url:'https://www.rpgsite.net/feature/9839-persona-4-golden-dojima-hierophant-social-link-choices-unlock-guide',pointBasis:'Cross-check for the Expression requirement and dialogue wording.'},
- arcanafuse:{label:'ArcanaFuse · Nanako Social Link guide',url:'https://arcanafuse.com/p4-golden/social-links/nanako-dojima/',pointBasis:'Cross-check for Nanako rank labels, choices and the Expression gate.'},
- zoelWalkthrough:{label:'GameFAQs · Zoel Persona 4 Golden walkthrough',url:'https://gamefaqs.gamespot.com/ps4/370927-persona-4-golden/faqs/64387'},
- neoseekerVoidQuest:{label:'Neoseeker · Void Quest walkthrough',url:'https://www.neoseeker.com/p4golden/Void_Quest'},
- nanakoWiki:{label:'Megami Tensei Wiki · Nanako Social Link',url:'https://megamitensei.fandom.com/wiki/Social_Link/Nanako_Dojima'}
+ arcanafuse:{label:'ArcanaFuse · Nanako Social Link guide',url:'https://arcanafuse.com/p4-golden/social-links/nanako-dojima/',pointBasis:'Cross-check for Nanako rank labels, choices and the Expression gate.'}
 };
 const socialProgressionAnswers=[
  {id:'priestess-3-4',arcana:'Priestess',character:'Yukiko',rankFrom:3,rankTo:4,kind:'dialogue',source:'gamefaqs',pointUnit:'CP',prompts:[

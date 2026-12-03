@@ -1398,3 +1398,8 @@ Completed in this batch:
 The post-Void Quest omelette answer now has a trigger-aware data owner and Daily Plan consumer. Its trigger is clearing Void Quest, not a fixed date; it is shown as a conditional reference within the August 1–12 rescue window. The best answer is sourced as +2 base / +3 with a matching Justice Persona; other choices retain source-relative effects only. The Daily Plan also exposes accepted/collected August quest lifecycles Q5, Q27 and Q29–Q40 from the canonical quest owner, including source notes and prerequisites, without inferring acceptance.
 
 This is a narrow readiness integration, not a repeat of v0.8.25 UI work. The gate remains open because August Social Link answer coverage and fixed-story answer reconciliation are still partial. September remains blocked. No research merge or deployment is authorized.
+
+
+### Exact-head test status — 2026-12-03
+
+Current readiness branch head: `61164cfabcb579e3d732f7563eb01941bbf59e00`. The new smoke assertions are committed but have not yet been executed on this head. Actions #1964 (978/978) belongs to the parent commit `909297771ba261ac33ab8255249fb3df702fe9ab`; do not carry that result forward as verification of the new changes. Readiness remains blocked pending exact-head smoke and the outstanding answer-coverage work.

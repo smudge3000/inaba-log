@@ -2301,3 +2301,10 @@ The August 403-cell research closure remains complete and untouched. The post-Vo
 The Daily Plan also has a save-aware accepted/collected quest lifecycle accordion for Q5, Q27 and Q29–Q40. It displays canonical quest-owner details without assuming acceptance, and preserves Q29/Q32 as possible carryovers and Q32 as the prerequisite for Q38. No save-schema/localStorage changes were made.
 
 **Still blocked:** exhaustive August Social Link rank-up answer coverage; reconciliation of all August fixed-story prompts/options/effects while keeping August 21 festival-date, August 23 beach-date and August 30 phone-invitation dialogue metadata-only; final quest-source conflict and Daily Plan presentation review; full smoke and exact-head Actions verification. September remains blocked. Do not repeat the 403-cell audit, start September, merge/deploy, touch PR #87, or repeat v0.8.25 UI work. April/May remain skipped; June/July remain closed.
+
+
+## Exact-head verification note — 2026-12-03
+
+Current research branch head after the August readiness integration and source-map correction: `61164cfabcb579e3d732f7563eb01941bbf59e00`. The added smoke assertions cover the post-clear omelette consumer, its August rescue-window boundary, the seven-day spoiler boundary, and save-aware display of Q36/Q39 without assuming Q29/Q32 acceptance.
+
+**Verification is pending on this exact head.** The latest matching Actions run available before these commits is #1964, successful at 978/978 on parent `909297771ba261ac33ab8255249fb3df702fe9ab`. No Actions run or status check has been returned for `61164cfabcb579e3d732f7563eb01941bbf59e00`; do not claim the new assertions or full smoke suite passed. The GitHub connection used for this update does not expose a workflow-dispatch action. Run `node tests/smoke.cjs` on this exact head through a normal push/CI session before considering readiness.

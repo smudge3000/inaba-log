@@ -495,3 +495,6 @@ The published Player-Facing Walkthrough Priority Layer v0.8.25 from UI-only PR #
 ## August readiness follow-up — 2026-12-03
 
 The August 403-cell research closure remains complete. A trigger-based post-Void Quest omelette answer is now surfaced in the Daily Plan without assigning it a fixed date, and accepted/collected August-active quest lifecycle details are now surfaced from the canonical quest owner. The separate player-facing readiness gate remains open: Social Link answer coverage and fixed-story answer reconciliation are still incomplete. September remains blocked.
+
+
+**Verification note:** the latest readiness integration is committed on `research/full-game-database-foundation`; its new smoke assertions are pending an exact-head run. The previous successful Actions #1964 belongs to the parent commit, not the current head.

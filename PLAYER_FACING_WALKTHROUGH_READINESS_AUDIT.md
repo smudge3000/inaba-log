@@ -232,3 +232,8 @@ The post-Void Quest omelette answer is now owned by `socialProgressionTriggeredA
 The Daily Plan now includes a save-aware accordion for accepted/collected August-active quests Q5, Q27 and Q29–Q40, displaying giver/return location, acquisition/action, prerequisites, reward, deadline and source notes. Q29/Q32 remain carryover requests whose state is read from the player's save; Q32 remains a prerequisite for Q38. This does not assume a request was accepted or completed from its availability date.
 
 **Gate remains NOT PASSED.** The Social Link answer owner is still a selected subset, the fixed August story-answer overlay is not exhaustive, and the remaining active-quest/source reconciliation and full readiness regression still need review. No September work is authorized.
+
+
+### Exact-head verification status — 2026-12-03
+
+The latest branch head is `61164cfabcb579e3d732f7563eb01941bbf59e00`. New regression assertions were added for the trigger-aware answer, the August window, the seven-day boundary and accepted/collected quest rendering. No exact-head Actions run is currently available. The last confirmed run is #1964 (978/978) on parent `909297771ba261ac33ab8255249fb3df702fe9ab`; it does not verify these latest changes. Full smoke verification remains pending, so the readiness gate cannot pass yet.
