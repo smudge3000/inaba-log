@@ -2941,3 +2941,22 @@ The same directly opened Steam Community guide lists Quest 42 as the prerequisit
 ### Current conclusion
 
 The US-authored PC Gamer reference verifies the November classroom-answer set, but it is not a playthrough. A US creator's full Vita playthrough has been identified, but its November episode/date mapping remains unverified. Therefore this pass has **not** completed the November date-level playthrough audit and does not close November. No source has been treated as direct North American Switch capture.
+
+
+### Exact answer claims checked in the US-authored PC Gamer reference
+
+The directly opened article lists the following November classroom answers:
+
+| Date | Answer |
+|---|---|
+| 11/1 | Geometric shapes |
+| 11/4 | A cuckoo |
+| 11/7 | No country |
+| 11/11 | Namib |
+| 11/17 | Bride ale |
+| 11/22 | A book of maps |
+| 11/24 | Fibonacci sequence |
+| 11/25 | Khufu |
+| 11/26 | Mochi |
+
+It also lists the November 28–30 final-exam sequence: 11/28 **Italian Food / Geometric shapes**; 11/29 **Khufu / Atlas**; 11/30 **Bridal / A cuckoo**. These are reference answers, not observations from a playthrough or a direct capture. The PC Gamer byline and author profile identify Tyler Wilde as Editor-in-Chief, US.
