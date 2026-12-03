@@ -429,3 +429,8 @@ A second pass through the full TenSquare3 per-link Optional Events index expande
 November 22 phone-call evidence includes separate Yosuke and Strength invite branches. The Yosuke call requires room entry to receive it and acceptance of the Yosuke invite; the Strength row has its own acceptance condition. Keep both separate from the Golden Calendar's room-entry special-invite marker and the Nov22/23/24 daytime Yosuke/Chie/Rise invite entries.
 
 The November and December closure datasets were corrected to retain these expanded per-link date unions. No central coverage classifications or aggregate totals changed.
+
+
+## January 2012 research closure — 2026-12-03
+
+January 1–31 is now closed for its month-level 13-category reconciliation. The dedicated research-only audit reviews all 31 calendar labels (403 date/category cells): 28 route-inclusive dates and 3 fixed skipped labels (January 5, 7 and 8; 39 fixed-skip cells). The fixed skips are not ordinary no-entry days or free-time opportunities. January 1–2 New Year restrictions, January 3–6 story transitions, January 9 return date and January 10 ordinary-schedule resumption are kept distinct. Preserve the January 8/10 Tanaka offer-date conflict for one bundle pair; do not duplicate it. January 28–29 Nanako homework is metadata-only and acceptance-dependent. January outing invitation stages remain partly unestablished, and no direct North American Switch date-by-date capture is claimed. See `data/january-13-category-month-closure-audit.js` and the updated full-game research/source documents. No 3,978-cell aggregate status was changed.

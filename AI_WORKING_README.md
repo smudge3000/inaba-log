@@ -2162,3 +2162,12 @@ Important December distinctions:
 - December 11 positive fusion forecast rows cross-checked. December costume checklist is supplementary Vita evidence.
 
 November and December are closed for this month-level reconciliation pass. Do not reopen October or earlier months without new evidence. No tests, merge, deployment or PR#87 operations were performed.
+
+
+## January month closure checkpoint — 2026-12-03
+
+January 1–31 is closed for this 13-category reconciliation pass. Read `data/january-13-category-month-closure-audit.js` alongside `data/late-calendar-research.js`, `data/late-calendar-evening-hangouts.js`, `data/early-hangout-and-january-outing-date-audit.js`, `data/january-outing-evidence-followup.js`, `data/daily-life.js` and `data/calendar-date-universe.js`.
+
+The audit reviews 31 labels × 13 categories = 403 cells: 28 route-inclusive dates (364 cells) and fixed skips Jan 5, 7, 8 (39 cells). Preserve Jan 1 relationship-dependent date invitation; Jan 2 restricted movement; Jan 3–4 and Jan 6 story-occupied dates; Jan 9 return/story date; Jan 10 ordinary schedule. Preserve the same Tanaka bundle pair as a Jan 8 resource-table claim versus Jan 10 accessible-day walkthrough claim. Do not duplicate or normalize it. Jan 28 is the initial Nanako homework decision; Jan 29 is acceptance-dependent continuation with restricted evening activity; keep all event information metadata-only. The Jan 30 movie character/date disagreement, incomplete outing invitation stages, incomplete ordinary shop inventory and absence of direct Switch date capture remain unresolved.
+
+Do not change the 3,978-cell central coverage classifications or aggregate totals. November and December remain closed; proceed next to February 1–15, then March 19–20. Preserve all spoiler boundaries, source/platform caveats and the February 13/14 invitation-trigger conflict.

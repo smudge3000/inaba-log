@@ -2193,3 +2193,17 @@ Evidence used and limits:
 - Costume checklist evidence includes Girls' Yaso Outfit Dec24, Christmas outfit Dec25, Midwinter outfit Dec31 and Male Gekkou Uniform Dec8–24 window; the checklist is Vita-labelled supplementary evidence.
 
 No direct North American Switch date-by-date capture is claimed. No central coverage classifications or aggregate totals changed.
+
+
+## January 2012 month closure — 2026-12-03
+
+Added `data/january-13-category-month-closure-audit.js`, reusing the existing late-calendar date/category index and the January optional-event and outing supplements. All 31 labels are reviewed across 13 categories (403 cells): 28 route-inclusive dates (364 cells) plus 3 fixed skipped labels (39 cells). January 5, 7 and 8 are not treated as ordinary no-entry dates. The audit reuses existing source IDs; no duplicate source registry entries were introduced.
+
+Key January source distinctions:
+- The [Megami Tensei Wiki Golden Calendar](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) says January 2 allows movement during New Year greetings but restricts actions; January 9 is the last winter-break day; ordinary schedule and dated markers resume January 10. Its page explicitly warns that its Japanese guidebook-derived dates/availability may be inaccurate or conditional.
+- [TenSquare3's January walkthrough](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/january) is XBSX-labelled shared Golden evidence. It places the accessible Tanaka programme on January 10; the separate [Tanaka resource table](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/tanakas-amazing-commodities) lists the same pair on January 8, a fixed skipped label. Keep one bundle pair and two competing date claims.
+- The [TenSquare3 optional-event table](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses) preserves per-link January evening sequences, rank/relationship conditions and the January 28–29 Nanako homework states. It is not an exhaustive Switch roster.
+- January 14/21 Yukiko outing completion is separately timestamped in PS4 gameplay; January 30 Naoto/Obatar and January 31 Rise outing records retain selected-route/Vita corroboration and unresolved invitation stages. A separate Steam route disagrees on the January 30 movie character/date.
+- Quest Compendium job data remains unchecked. Dated job shifts are conditional candidates, not confirmed availability.
+
+The complete 32-book index lists no new January book acquisition; this does not mean reading owned books is unavailable. January selected-route reading sessions are not treated as an exhaustive Switch schedule. Ordinary daily shop inventory is not established by Tanaka-only data. No central coverage status or aggregate total changed.

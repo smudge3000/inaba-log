@@ -1290,3 +1290,15 @@ A second pass through the full TenSquare3 per-link Optional Events index expande
 November 22 phone-call evidence includes separate Yosuke and Strength invite branches. The Yosuke call requires room entry to receive it and acceptance of the Yosuke invite; the Strength row has its own acceptance condition. Keep both separate from the Golden Calendar's room-entry special-invite marker and the Nov22/23/24 daytime Yosuke/Chie/Rise invite entries.
 
 The November and December closure datasets were corrected to retain these expanded per-link date unions. No central coverage classifications or aggregate totals changed.
+
+
+## January 2012 month-level closure — 2026-12-03
+
+- [x] Review all January 1–31 calendar labels across the 13-category scope (403 date/category cells).
+- [x] Preserve January 5, 7 and 8 as fixed skipped labels (39 fixed-skip cells); 28 dates remain route-inclusive (364 cells).
+- [x] Reconcile New Year restrictions, January 3–6 story dates, January 9 return transition and January 10 ordinary schedule resumption.
+- [x] Retain the January 8/10 Tanaka conflict for one bundle pair; do not duplicate the offer.
+- [x] Audit per-link evening candidates, New Year invitation, January outings, homework invitation states, classroom/cooking, books, fusion forecasts, dated stock and conditional job candidates.
+- [ ] Continue with February 1–15 and March 19–20 only after this January closure; preserve the February Valentine's trigger conflict, exam restrictions, Marie/Hollow Forest route, February 15 transition and March 19/20 distinction.
+
+The audit is research-only. Its 403 review cells do not alter the 3,978-cell central coverage classifications or aggregate status totals. January 30 movie-route disagreement, outing invitation-stage gaps, January 8/10 Tanaka date conflict, ordinary shop inventory gaps and direct Switch capture limitations remain explicit.

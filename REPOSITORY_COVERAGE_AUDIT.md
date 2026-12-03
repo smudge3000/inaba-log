@@ -574,3 +574,8 @@ A second pass through the full TenSquare3 per-link Optional Events index expande
 November 22 phone-call evidence includes separate Yosuke and Strength invite branches. The Yosuke call requires room entry to receive it and acceptance of the Yosuke invite; the Strength row has its own acceptance condition. Keep both separate from the Golden Calendar's room-entry special-invite marker and the Nov22/23/24 daytime Yosuke/Chie/Rise invite entries.
 
 The November and December closure datasets were corrected to retain these expanded per-link date unions. No central coverage classifications or aggregate totals changed.
+
+
+## January 2012 month closure — 2026-12-03
+
+The new `data/january-13-category-month-closure-audit.js` reviews all 31 January labels across all 13 categories (403 date/category cells). It distinguishes 28 route-inclusive dates (364 cells) from January 5, 7 and 8 fixed skips (39 cells). It reuses the existing late-calendar category records and adds no new central coverage classifications. The 3,978-cell denominator and aggregate status counts are unchanged. January source conflicts and gaps are documented in `FULL_GAME_RESEARCH_DATABASE.md`, `SOURCES.md` and `AI_WORKING_README.md`. January is closed for this month-level reconciliation pass; next chronological scope is February 1–15, then March 19–20.
