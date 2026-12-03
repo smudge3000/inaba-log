@@ -1418,3 +1418,20 @@ A route-specific XBSX walkthrough lists 12 August Social Link rank-up transition
 ### August rank-up answer owner expansion — 2026-12-03
 
 Added the missing route-schedule answer records for Lovers ranks 1→2 through 5→6, Emperor 3→4, Justice 6→7, Death 1→2 and Temperance 6→7. Star 3→4 is recorded as automatic dungeon-clear story progression. The sample-route roster's 12 August transitions now map to answer/story records, with matching-Arcana multiplier stored separately from base CP. The XBSX guide's August 9 Lovers date conflicts with its weekly availability table and remains conditional. Full datebook candidate and alternate club-route reconciliation is still required.
+
+
+## Current August readiness checkpoint — 2026-12-03
+
+**Readiness gate: NOT PASSED. September remains blocked.**
+
+The current answer-owner expansion is committed at `175d3944faa5e9faf850ec0312c6b7421033ed8d`. Exact-head GitHub Actions run **#1973** passed **986/986** on that commit: https://github.com/smudge3000/p0gger0n1/actions/runs/47177602213.
+
+The XBSX route-schedule sample's 12 August rank-up/story transitions now have matching canonical records: the two existing Magician records plus Rise/Lovers 1→2 through 5→6, Kanji/Emperor 3→4, Nanako/Justice 6→7, Hisano/Death 1→2, Eri/Temperance 6→7, and Teddie/Star 3→4 as automatic dungeon-clear progression. The August 9 Lovers 2→3 schedule/weekly-availability disagreement remains explicitly conditional. This is not proof that every datebook candidate or alternate club route has been reconciled, and the source guide is XBSX rather than direct North American Switch capture.
+
+The trigger-aware post-dungeon omelette card and save-aware accepted/collected quest lifecycle accordion are integrated. The smoke suite verifies the trigger window, seven-day boundary, answer rendering under identity-confirmed test state, and accepted/collected quest rendering. Existing August regression checks also cover the Void Quest deadline/preparation, Marie's first-entry poem, fixed August 20 note, homework answers, quest-owner records, books/shop stock, Fusion Forecast, jobs, weather, optional-outing metadata-only safeguards and the seven-day boundary.
+
+**Remaining blockers:** exhaustive reconciliation of the full August datebook Social Link candidate roster and alternate club/cultural routes; complete evidence/platform cross-check for all newly added rank-up records; final quest-by-quest acquisition/retention/hand-in and journal presentation review across Q5, Q27 and Q29–Q40; and manual visual/accessibility review of the Daily Plan. The quest lifecycle UI currently only expands requests whose save status is Accepted or Collected; it does not infer acceptance from unlock dates.
+
+August's 403-cell research closure remains untouched. April/May remain skipped; June/July remain closed. September has not been started. PR #87 remains open and untouched. No merge, deployment, localStorage key, save-schema or personal-progress-default change was made. The v0.8.25 UI layer was not repeated. No manual visual QA was performed.
+
+This status section is a documentation-only follow-up to the verified code/test commit above. The new documentation commit still requires its own exact-head Actions check before the final report.
