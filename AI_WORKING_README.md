@@ -1,4 +1,15 @@
-# CURRENT CONTINUATION CHECKPOINT — 2026-12-02
+# CURRENT CONTINUATION CHECKPOINT — 2026-12-03
+
+- Active research branch: `research/full-game-database-foundation`. Fetch the actual latest branch head and latest GitHub Actions run before writing; the pre-closure parent checkpoint was `c5ae79a44dc0c463f794ea2f6b3c3494fa675ff1`.
+- July 2011 monthly closure is complete: 31 dates × 13 categories = 403 cells; zero applicable `not_researched` cells. Canonical record: `data/july-13-category-month-closure-audit.js`.
+- July status totals: 0 not researched, 35 indexed/unverified, 235 verified no-entry, 18 source conflicts, 69 source-cross-checked, 45 conditional and 1 save-dependent.
+- The 17 former unresearched cells were Fusion Forecast dates and now have source-scoped no-forecast findings. The Pub Dishwasher gate/pay disagreement is localized; all 31 July job-shift rows are conditional candidates. July 26 Jack Frost Doll rotation/permanent-missable semantics remain a source conflict.
+- All 31 July date-specific walkthrough references were investigated. July 1–16 are cross-checked against LUDO; July 17–31 remain indexed/unverified because Neoseeker direct retrieval is blocked and selected-route sources are not exhaustive. Eighteen shop-stock dates remain indexed/unverified for the same inventory-completeness limitation.
+- June 2011 is closed at 390/390; do not reopen. April and May are strictly skipped and must not be researched or marked complete by omission. August 2011 is next; do not begin it until a new one-month-per-chat session.
+- Optional hangout research remains metadata-only. Preserve the seven-day future spoiler boundary, invitation stage separation, and route-specific alternatives.
+- PR #87 remains separate, open and unmodified. No merge, deployment, app implementation, player save or save-schema changes.
+
+## Historical continuation checkpoint — 2026-12-02
 
 - Active research branch: `research/full-game-database-foundation`.
 - Re-fetch the current branch head and the latest push-triggered smoke run before continuing; do not rely on a handoff SHA.
@@ -6,7 +17,7 @@
 - New early-hangout clarifications preserve 18 dates and 39 candidate rows while explicitly distinguishing ordinary Social Link calendar availability from per-link optional evening sequences. The Sun Day markers on May 20/27 do not negate Ayane/Yumi optional evening rows. April 22, April 29, May 1 and May 24 remain route/source conflicts, not universal no-entry findings.
 - January outing records now separate activity availability / selected-route action, inbound trigger, invitation receipt, player acceptance and source-route performance. Jan 14/21 Yukiko are availability-only in a GameFAQs page indexed under Switch whose guide body identifies itself as Vita; Jan 30 Naoto/Obatar and Jan 31 Rise Hot Springs are selected-route actions. No invitation chain or phone/text trigger is established.
 - The 41-date December–February per-link audit and separate February 1/2 final evening-hangout audit remain distinct. Strength `03/01` remains an unresolved raw-date anomaly. Early per-link candidate rows do not establish invitation trigger, receipt or player acceptance.
-- Full-game grid unchanged: 306 dates × 13 categories = 3,978; totals remain 1,417 / 435 / 1,504 / 166 / 100 / 12 / 344. Dedicated 306-date walkthrough-reference coverage recalculates to 51 not researched, 164 indexed/unverified, 3 source conflicts and 88 source-cross-checked. Keep the 34 selected-route comparisons and 16 targeted Adachi checks separate from full-date verification. No date-category statuses were promoted by this recalculation.
+- Full-game grid at this historical checkpoint: 306 dates × 13 categories = 3,978; totals were 1,417 / 435 / 1,504 / 166 / 100 / 12 / 344 before the July closure row-level changes. Dedicated 306-date walkthrough-reference coverage recalculates to 51 not researched, 164 indexed/unverified, 3 source conflicts and 88 source-cross-checked. Keep the 34 selected-route comparisons and 16 targeted Adachi checks separate from full-date verification. No date-category statuses were promoted by this recalculation.
 - Actions runs #1590 onward were triggered by successive research commits; re-fetch Actions and verify the run on the final exact head before reporting test status. No merge, deployment or live-site changes.
 - PR #87 remains separate, open and unmerged. Never modify it.
 
@@ -20,7 +31,7 @@
 - Remaining April closure work: full optional-outing reconciliation; any stronger evidence for the Daisuke 04/25 index anomaly; verify ordinary Social Link candidate scope, classroom/cooking, bookstore item acquisition, Shiroku Store stock, job-shift conditions and date-specific walkthrough references. Close only if all 13 categories have defensible source-scoped statuses.
 - No app code, localStorage/save schema, PR #87, merge or deployment changes. No aggregate totals changed. Smoke suite deferred until a coherent checkpoint; verify exact-head Actions before claiming a pass.
 
-# CURRENT HANDOFF - v0.8.24 live; PR #87 June–July readiness candidate open (2026-12-02)
+## Historical handoff - v0.8.24 live; PR #87 June–July readiness candidate open (2026-12-02)
 
 ## Repository and publication
 
@@ -37,7 +48,7 @@
 - **PR #87** is open as a draft on `research/june-july-playthrough-readiness`. The current exact branch head and latest smoke result are tracked on the pull request. It has not been merged or deployed. Recheck the branch head and latest workflow before making further changes.
 - PR #87 is based on current main, not PR #86. Keep the two PRs separate. The docs in PR #87 must describe its actual candidate state and must not imply that PR #86 is merged.
 
-## Current research branch checkpoint (2026-12-02)
+## Historical research branch checkpoint (2026-12-02)
 
 - Active research branch: `research/full-game-database-foundation`; latest verified branch commit `ca9d5bd2508e9b6a0b789a7e6bc56d7527c56124`. Latest full smoke run [46991534071](https://github.com/smudge3000/p0gger0n1/actions/runs/46991534071) passed 890/890 on this exact commit.
 - PR #87 remains separate on `research/june-july-playthrough-readiness`, actual head `2ae3d8c364da6d37dbdf3c5443de6166e58dfb9`, based on main `ca64427297587d06be27d28c07a8838448b66063`; open, draft and unmerged. Do not merge or deploy.
