@@ -1325,3 +1325,12 @@ The branch has moved beyond the verified late-calendar closure checkpoint. Novem
 The next chronological unfinished block is **April 11–30**, followed by May 1–22. Added `data/april-13-category-research-audit.js`, a first-pass review of all 13 categories across 20 April dates (260 review cells). It is not a month-closure claim and does not change the central 3,978-cell evidence ledger or aggregate totals.
 
 April's next specific work: ordinary Social Link candidate overlay; April 24 invitation-stage reconciliation; April fusion forecast cross-check against the deduplicated forecast owner; dated shop/book/job unlock versus completion checks. Preserve April 20/22/25/29 optional evening candidate discrepancies and the April 29 deadline/story restriction. Once April is fully reconciled, continue into May 1–22. Retain source/platform caveats and the metadata-only spoiler boundary.
+
+
+## April 2011 research follow-up — 2026-12-03
+
+The April 18–29 ordinary candidate overlay, April 24 Strength invitation-stage reconciliation, nine positive fusion forecast cross-checks and April 18–23 shop/book/job review are recorded in `data/april-reconciliation-followup.js`. The earlier first-pass 260-cell review remains open, not closed.
+
+A correction to the April 25 optional-evening date audit now recognizes that the Golden Calendar matrix marks Strength at Night and Neoseeker lists Kou/Daisuke among night candidates. This supports the time slot only; the optional-event sequence remains metadata-only. April 20, April 22 and April 29 retain their distinct conflicts/uncertainties.
+
+**Next priority:** close the remaining April category gaps (special Study, optional outings, missables, April 17 item-level evidence, Shiroku Pub exchange requirements and April 29 early-clear question). Only after an evidence-backed April closure should work proceed chronologically to May 1–22. Do not reopen November–March or change aggregate coverage totals without date-level justification.
