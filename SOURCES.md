@@ -2178,7 +2178,7 @@ Evidence used and limits:
 - Quests 30, 35, 36, 43 and 52 should be completed by the end of Nov16; Nov17 is the cutoff boundary in some sources. Quest53's inclusion is speculative.
 - Quest55 prerequisite Q42 versus Q47; Quest56 Q1 versus Q2; Quest58 Q19 versus Q33; Quest57 Assault Signal versus Fire Signal.
 - November 22 has separate records for a room-entry trigger, a Strength phone call and a Yosuke Day invite. November 23 and 24 have separate Chie and Rise Day invite rows. The Nanako visit series has further candidates Nov25–27.
-- The optional-events index has evening-hangout candidates on Nov1,2,8,9,12,13,15,16,22,23,25,26,27. Previous-event, rank and romance conditions remain source-attached; no scene content is recorded.
+- The optional-events index has evening-hangout candidates on Nov1,2,3,7,8,9,10,12,13,14,15,16,17,21,22,23,24,25,26,27. Previous-event, rank and romance conditions remain source-attached; no scene content is recorded.
 - November's 15 fusion forecast rows match between the Golden Calendar and TenSquare3; the same 15 other dates are omitted from both tables. Nov13 and Nov20 have shared weekday-label errors in those tables (both are Sundays).
 
 ### December reconciliation findings
@@ -2186,7 +2186,7 @@ Evidence used and limits:
 - Dec1–3 are the fourth-term exam sequence; Dec3 is also a consequential save/route checkpoint. Dec5–7 are investigation/story-occupied; Dec8 is the results day and earliest Magatsu Inaba access.
 - Dec9–23 ordinary free-time slots are conditional on not having cleared Magatsu Inaba. Clearing early skips a variable remainder of those dates.
 - Keep the Dec22 conservative Christmas-event cutoff, Dec23 optional-route requirement deadline, and Dec24 absolute dungeon deadline distinct. The early-clear destination is source-disputed Dec23 versus Dec24.
-- The optional-events index has per-link evening-hangout candidates on Dec9,10,11,13,14,16,17,18,20,21,23. Previous-event and rank/relationship gates remain metadata-only.
+- The optional-events index has per-link evening-hangout candidates on Dec8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23. Previous-event and rank/relationship gates remain metadata-only.
 - Dec23 seasonal date invitations are not phone calls or ordinary Day Off Invites. Dec24/25 seasonal events, Dec26 story transition, Dec27–30 fixed skip and Dec31 New Year's event are not ordinary free-time slots.
 - December has 11 shared positive fusion forecast dates. The remaining route-inclusive December dates are source-scoped no-entry rows.
 - The 32-book index has no December acquisition; no Tanaka offer is listed for December in the complete consulted table. This does not mean ordinary shop inventory is empty.
