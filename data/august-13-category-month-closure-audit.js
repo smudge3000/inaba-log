@@ -233,7 +233,7 @@ const august2011MonthClosureAudit = {
     "The Golden Calendar is based on a Japanese guidebook and explicitly warns that dates/availability can be inaccurate or affected by job and dungeon-clear state.",
     "The 18 evening-hangout dates are optional per-link candidates only. No dialogue, scenes, actions, reactions or narrative outcomes are reproduced.",
     "The three optional-outing dates are guide-indexed candidates; accepted invitation/outing state is not confirmed. Scooter unlock and character appearance are conditional.",
-    "Seventeen shop-stock date cells remain indexed/unverified because daily sources do not itemize every shop's complete inventory. Daidara's item unlocks also depend on parts sold, not fixed dates.",
+    "Sixteen shop-stock date cells remain indexed/unverified because daily sources do not itemize every shop's complete inventory. Daidara's item unlocks also depend on parts sold, not fixed dates.",
     "All 31 job-shift cells remain conditional on job acceptance, stat gates, weekday, weather and the actual free-time slot. No shift is guaranteed.",
     "August 21 The Divine Way route remains disputed.",
     "August 2 and August 6 Fusion Forecast effect/skill disagreements remain unresolved.",
@@ -315,7 +315,7 @@ const august2011MonthClosureAudit = {
       "Some story-choice prompts and effects are indexed, but the August daily view does not yet surface every supported prompt, option, optimal answer and effect.",
       "The August 21 festival book route and several invitation stages remain source/route-dependent.",
       "Quest 36's exact Void Quest floor band remains disputed (2F–4F versus 3F–4F).",
-      "Seventeen shop-stock date cells remain indexed/unverified; the August 9 vending refill date conflicts with the Monday-only stock table."
+      "Sixteen shop-stock date cells remain indexed/unverified; the August 9 vending refill date conflicts with the Monday-only stock table."
     ],
     missing: [
       "An August-specific, evidence-backed Void Quest / Shadow Mitsuo preparation card connecting enemy mechanics, useful Persona/skills, acquisition/fusion routes and the player's level constraints is not yet complete.",
