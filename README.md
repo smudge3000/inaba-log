@@ -430,7 +430,7 @@ Added `data/october-tanaka-date-conflict-followup.js`. The October 30 bundle pai
 - **October 13-category review closed (Dec 3):** added `data/october-13-category-month-closure-audit.js`. All 31 October dates were reviewed across all 13 categories (403 date/category cells). October is closed for this reconciliation pass, with source conflicts and save-dependent states preserved. The 3,978-cell coverage ledger and aggregate totals are unchanged. Continue to November without treating unresolved October claims as settled. Note: the Oct 12 Study marker and separate Oct 12 Kanji movie-outing candidate come from different TenSquare3 indexes; Oct 1 remains a separate Kanji movie-text trigger candidate. Tanaka Oct 30/31 remains one bundle pair with competing dates, not two broadcasts.
 
 
-### November 2011 month-level review closed — 2026-12-03
+### November 2011 source-scope review — formal closure still open (2026-12-03)
 
 Added `data/november-13-category-month-closure-audit.js`. All 30 dates were reviewed across all 13 categories (390 date/category cells). The audit reconciles Adachi's Nov1 checkpoint, quest-date/prerequisite/reward conflicts, Nov16/17 cutoff, Nanako visit candidates Nov22–27, invitation-state distinctions, optional hangout metadata, books, fusion forecasts, Tanaka offers, costumes and job examples. Conflicts and save-dependent states remain explicit; no coverage-ledger totals changed.
 
@@ -583,7 +583,7 @@ The existing Daily Plan renderer is reused. The central coverage grid, datebook 
 
 **Protected boundaries:** August's 403/403 monthly closure and separate PASS readiness audit remain untouched; April/May remain skipped; June/July remain closed; October has not been started; PR #87 is untouched; no merge or deployment was performed.
 
-**Current gate:** October 2011 is formally closed at 403/403 classifications; central coverage and player-facing readiness PASS. Exact-head smoke #2056 passed **1,039/1,039** ([run #2056](https://github.com/smudge3000/p0gger0n1/actions/runs/47205757087)). November is next eligible and has not been started.
+**Current gate:** October 2011 is formally closed at 403/403 classifications; central coverage and player-facing readiness PASS. Exact-head smoke #2056 passed **1,039/1,039** ([run #2056](https://github.com/smudge3000/p0gger0n1/actions/runs/47205757087)). November is now active. Its earlier month-level source review did not update the central coverage ledger or complete the separate player-facing readiness gate; November remains OPEN.
 
 
 The final exact-head verification is bound to the current branch head; fetch the latest successful Actions run before continuing work.
@@ -596,4 +596,4 @@ The final exact-head verification is bound to the current branch head; fetch the
 - Full 306-date / 3,978-cell totals: **702 / 607 / 1,870 / 310 / 87 / 14 / 388** (not researched / indexed-unverified / verified no-entry / conditional / source conflict / save-dependent / source-cross-checked).
 - The separate October player-facing readiness review is **PASS with documented evidence limits**. Ordinary Social Link candidate rosters, some invitation and book chronology, and item-level shop inventory remain non-exhaustive; those limits are labelled rather than treated as absences.
 - Actual October daytime/evening free-time slots are reconciled separately from weekday/weather rule candidates. Optional activities remain metadata-only.
-- Exact-head smoke #2056 passed **1,039/1,039** on closure commit `9b595fd3fcabf773c104475ceb33e86da94956f3` ([run #2056](https://github.com/smudge3000/p0gger0n1/actions/runs/47205757087)). November is now next eligible but has not been started. No PR #87 changes, merge or deployment were made.
+- Exact-head smoke #2056 passed **1,039/1,039** on closure commit `9b595fd3fcabf773c104475ceb33e86da94956f3` ([run #2056](https://github.com/smudge3000/p0gger0n1/actions/runs/47205757087)). November is now active; the existing source-scope review is being reconciled into explicit date-level classifications and the separate readiness gate. November remains OPEN. No PR #87 changes, merge or deployment were made.
