@@ -1154,3 +1154,10 @@ January 14/21 Yukiko Hot Springs completion is now independently observed in tim
 - April 22's new video reference confirms the daytime Yosuke Rank 3 event and evening study, not the optional evening scene. April 29 remains unresolved; early dungeon-clear effect is not established.
 - May 27 Yumi remains a selected-route action, not direct gameplay footage. The Yumi rank-condition disagreement and May 24 direct-scene gap remain open.
 - Continue the chronological all-category calendar audit. June/July research must be reconciled rather than restarted; do not change the 3,978-cell totals without date-level evidence.
+
+
+### August invitation cross-reference — December 2, 2026
+
+- Added `data/august-invitation-crosscheck.js` to compare August 5 Naoki, August 8 Ai, August 10 Kou/Strength and Nanako, August 21 romance/day-off invitation claims, and the August 23–29 homework sequence against the month calendar.
+- The key sequencing distinction is August 23's initial Nanako homework invitation decision versus the later dated homework nights; preserve the character-specific awards and separate phone/day-off invitation categories.
+- No aggregate date/category status changed. Continue September onward in calendar order, using existing forecast/classroom records rather than repeating completed research.
