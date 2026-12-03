@@ -420,3 +420,12 @@ Added `data/november-13-category-month-closure-audit.js`. All 30 dates were revi
 ### December 2011 month-level review closed — 2026-12-03
 
 Added `data/december-13-category-month-closure-audit.js`. All 31 calendar labels were reviewed across all 13 categories (403 cells). Dec27–30 are fixed skipped labels (52 cells not applicable), leaving 27 route-inclusive dates / 351 applicable cells. The audit separates Dec1–7 story/exam restrictions, Dec8 access, Dec9–23 Magatsu-clear-dependent free time, Dec22/23/24 distinct deadlines, Dec25/26 story restrictions and Dec31 event. The early-clear destination conflict Dec23/24 remains open. No coverage-ledger classifications or aggregate totals changed.
+
+
+### Optional-event index reconciliation addendum — 2026-12-03
+
+A second pass through the full TenSquare3 per-link Optional Events index expanded the candidate union. November optional evening-hangout candidates are now recorded on Nov1,2,3,7,8,9,10,12,13,14,15,16,17,21,22,23,24,25,26,27. December per-link candidates are recorded on Dec8–23. These are date unions across different Social Link sections, not a claim that every link has an event on every date. Prior-event, rank and romance conditions remain attached in the source index; no hangout content is copied.
+
+November 22 phone-call evidence includes separate Yosuke and Strength invite branches. The Yosuke call requires room entry to receive it and acceptance of the Yosuke invite; the Strength row has its own acceptance condition. Keep both separate from the Golden Calendar's room-entry special-invite marker and the Nov22/23/24 daytime Yosuke/Chie/Rise invite entries.
+
+The November and December closure datasets were corrected to retain these expanded per-link date unions. No central coverage classifications or aggregate totals changed.
