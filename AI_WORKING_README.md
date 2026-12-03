@@ -2197,3 +2197,18 @@ Correction/precision note: the January per-link Optional Events positive-candida
 **Next task:** complete the April ordinary Social Link candidate overlay using the Golden Calendar matrix, date-specific walkthrough candidate lists and weekday/weather restrictions; keep matrix availability separate from exhaustive rosters. Then reconcile April 24 invitation trigger/receipt/acceptance/availability, cross-check April fusion forecasts against the deduplicated canonical map, and audit April 18–23 shop/book/job unlock versus completion. Proceed to May 1–22 only after April is reconciled.
 
 **Hard constraints:** no optional hangout/outing scene content, dialogue, actions, narrative or emotional outcomes. Metadata only. North American Switch target; Vita/XBSX/Japanese-guidebook sources remain supplementary with labels. Selected walkthroughs are not exhaustive. No aggregate status changes without date-level justification. No tests/smoke tests, merge, deployment, Netlify, PR #87 changes, app implementation or save-schema work in this batch.
+
+
+## 2026-12-03 — April candidate and acquisition follow-up
+
+Latest research branch follow-up: `data/april-reconciliation-followup.js` (research-only). It supplements, rather than replaces, `data/april-13-category-research-audit.js`, `data/early-calendar-research.js`, `data/early-calendar-evening-hangouts.js` and the existing early hangout discrepancy audit.
+
+Completed this pass:
+- April 18–29 ordinary Social Link candidate overlay comparing Neoseeker's date-specific selected-route rosters with the Golden Calendar's weekday/weather/time-slot matrix. Lists are not exhaustive or guaranteed.
+- April 24 Strength phone invitation recorded as trigger, receipt, acceptance and resulting daytime availability, with the Kou/Daisuke route ambiguity preserved.
+- All nine existing April forecast dates cross-checked against Golden Calendar, TenSquare3 and SAMURAI; no duplicate forecast rows created. Vita wording conflicts on April 23/25 remain platform-labelled.
+- April 18 Shiroku Store/Pub stock, April 20 Golden bookstore stock and April 28 Daidara weather discount distinguished from purchase/completion.
+- April 23 job-board unlock and Daycare route separated from accepted job and completed shifts; Temperance starts on the second successful daycare shift.
+- April 25 Strength evening candidate corrected to matrix/time-slot support. April 20, 22 and 29 remain unresolved or candidate-only.
+
+April is not closed. Continue with the remaining April special Study, optional-outing, missable, April 17 item-level, Shiroku Pub exchange and April 29 early-clear gaps. Then close April only if category evidence is sufficient; otherwise keep each category explicitly open. May 1–22 follows April closure, not before. Keep all optional hangout/invitation/outings metadata-only. No app integration, localStorage/save-schema work, Netlify, merge, deployment, PR #87 changes or smoke tests.
