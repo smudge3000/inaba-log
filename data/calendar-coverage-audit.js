@@ -2134,4 +2134,3 @@ function applyOctoberMonthlyCoverageClassifications(){
   for(const date of dates)finalRows[date]=calendarCoverageForDate(date).categories;
   octoberFinalizeMonthClosureAudit(finalRows);
 }
-applyOctoberMonthlyCoverageClassifications();
