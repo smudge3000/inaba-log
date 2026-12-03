@@ -195,7 +195,7 @@ const januaryOutingInvitationEvidenceAudit = [
     status:"source_cross_checked", dateEvidence:"independent_switch_walkthrough",
     consolidatedSource:"tenSquareSocialActivities", independentSource:"ragingTasmanianSwitch",
     switchWalkthroughStatement:"Yukiko is available for a scooter ride today.",
-    invitationTrigger:"not_established", invitationReceipt:"not_established", acceptanceAction:"not_established", acceptedOuting:"not_established",
+    activityAvailability:"switch_walkthrough_availability_only", availabilityDateConfirmed:true, invitationTrigger:"not_established", invitationReceipt:"not_established", acceptanceAction:"not_established", acceptedOuting:"not_established", completedOuting:"not_established",
     detail:"TenSquare3's consolidated list and the Nintendo Switch-labelled walkthrough both identify a Yukiko ride on January 21. The walkthrough confirms availability, not that the player received or accepted an invitation or completed the ride."
   },
   {
@@ -215,7 +215,7 @@ const januaryOutingInvitationEvidenceAudit = [
     switchWalkthroughStatement:"Rise is available for a scooter ride today.",
     vitaWalkthroughStatement:"The independent PS Vita speedrun guide lists Hot Spring: Rise on January 31.",
     dailyRouteStatement:"The detailed TenSquare3 January route offers taking Rise to the Hot Springs as one of two daytime options on January 31.",
-    invitationTrigger:"not_established", invitationReceipt:"not_established", acceptanceAction:"not_established", acceptedOuting:"selected_route_walkthrough_action",
+    activityAvailability:"selected_route_action_performed_in_walkthrough", availabilityDateConfirmed:true, invitationTrigger:"not_established", invitationReceipt:"not_established", acceptanceAction:"not_established", acceptedOuting:"selected_route_walkthrough_action", completedOuting:"selected_route_action_in_source_walkthrough",
     detail:"TenSquare3's consolidated list calls this a Rise Bike Ride. The Nintendo Switch-labelled walkthrough independently lists Rise as available for a scooter ride on January 31, the PS Vita speedrun guide lists Hot Spring: Rise, and the detailed TenSquare3 route offers the Rise Hot Springs activity. The Vita guide's route action cross-checks the outing date/character, but the inbound invitation trigger, receipt and acceptance mechanics remain unestablished."
   }
 ];
