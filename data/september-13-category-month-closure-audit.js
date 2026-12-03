@@ -176,7 +176,9 @@ const september2011MonthClosureAudit = (() => {
     const statusCounts=rows.reduce((out,x)=>(out[x.status]=(out[x.status]||0)+1,out),{});
     return [key,{cells:rows.length,statusCounts,finding:cfg[key].finding}];
   }));
-  const statusTotals=dateCells.reduce((out,x)=>(out[x.status]=(out[x.status]||0)+1,out),{});
+  const statusOrder=["not_researched","indexed_unverified","verified_no_entry","source_conflict","source_cross_checked","conditional_entry","save_dependent"];
+  const statusTotals=Object.fromEntries(statusOrder.map(status=>[status,0]));
+  dateCells.forEach(cell=>{statusTotals[cell.status]=(statusTotals[cell.status]||0)+1;});
   return {
     id:"september-2011-month-closure-2026-12-03",
     month:"2011-09",
