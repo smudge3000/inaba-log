@@ -61,7 +61,7 @@ const april2011CategoryAudit={
       positiveDates:["2011-04-24","2011-04-25"],
       candidateDates:["2011-04-24","2011-04-25"],
       sourceConflictDates:["2011-04-25"],
-      finding:"The Golden Calendar marks the Strength Special Social Link Invite on April 24. TenSquare3's separate Day Off Invites index lists Daisuke on 04/25 but labels the date Sunday; April 25, 2011 is Monday. Keep the April 25 row as an indexed date/weekday conflict and do not merge it with the April 24 Phone1 trigger or April 25 evening-hangout candidate.",
+      finding:"The Golden Calendar marks the Strength Special Social Link Invite on April 24, and both Neoseeker and TenSquare3's XBSX-labelled selected April route examples accept Kou's day-off invitation on that date. TenSquare3's separate Day Off Invites index instead lists Daisuke on 04/25 but labels the date Sunday; April 25, 2011 is Monday. Keep the April 25 row as an indexed date/weekday conflict and do not merge it with the April 24 Phone1 trigger, accepted Kou invite, or April 25 evening-hangout candidate.",
       status:"april24_marker_plus_april25_dayoff_index_conflict"
     },
     invitationTriggers:{
