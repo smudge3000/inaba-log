@@ -2755,3 +2755,34 @@ hXcHector directly lists the reward as **3 Fire Signals**. This agrees with RPG 
 ### Research impact
 
 This follow-up strengthens the Quest 42 interpretation for Quest 55, Quest 2 for Quest 56, and Fire Signal for Quest 57. It does not resolve all conflicts, prove player-specific quest acceptance/completion, or complete November's 390 formal date/category classifications, central coverage reconciliation or separate player-facing readiness review. November remains OPEN; December remains BLOCKED.
+
+## November source follow-up — quest-chain cutoff and date comparison (2026-12-03)
+
+Research/documentation only. These checks do not assign formal November date/category statuses or alter canonical data and coverage totals.
+
+### Quest 52 cutoff
+
+The directly opened [GameRiv Persona 4 Golden side-quest guide](https://gameriv.com/persona-4-golden-all-side-quests/) explicitly lists the Quest 52 chain's cutoff as before November 17. Its Quest 30, 35, 36, 43 and 52 rows consistently use the same cutoff. This agrees with RPG Site, the Vita-labelled GameFAQs Activities reference, the PS4-labelled Zoel quest guide, and the Steam Community All Quests Guide. The Japanese Golden Privespa page instead gives November 23 as the linked series' final deadline.
+
+The November 17 cutoff is now supported by several English Golden/community references and is the stronger conservative deadline. Preserve Privespa's November 23 claim as a genuine discrepancy; do not reinterpret it as a confirmed grace period. ArcanaFuse's missables guide (directly opened December 3) independently warns that the chain is time-limited in mid-November but explicitly says the exact day is reported by only one source, so it is broad corroboration, not an independent exact-date confirmation.
+
+### Quest 53 first-availability date
+
+The directly opened GameRiv quest table lists October 31 and Quest 52 completion as the prerequisite. This agrees with RPG Site, the Vita-labelled GameFAQs Activities reference, the Japanese-guidebook-derived Golden Calendar, and the Fandom-derived request table. Privespa and the PS4-labelled Zoel quest guide list November 1; Neoseeker's indexed November 7 day entry is a later selected-route mention, not evidence of first availability.
+
+Assessment: **October 31 remains the best-supported first-availability date**, with November 1 retained as a platform/source disagreement and November 7 retained as a selected-route/indexed chronology observation. ArcanaFuse speculates that Quest 53 may share the mid-November cutoff, but its own wording is uncertain and the reviewed quest tables do not consistently establish a separate Quest 53 expiry. Do not classify Quest 53 as confirmed to expire on November 17.
+
+### Quest 55–57 comparison update
+
+GameRiv's directly opened quest table independently supports the Quest 47 prerequisite for Quest 55, the Quest 2 prerequisite for Quest 56, and Fire Signal x3 for Quest 57. This reinforces the already recorded split on Quest 55 (Quest 42 versus Quest 47), strongly reinforces Quest 2 for Quest 56 against RPG Site's Quest 1 and the Fandom-derived Quest 3 listing, and adds another direct Golden-specific reference for Fire Signal against the Assault Signal label used by Neoseeker/Fandom-derived references. The hXcHector follow-up above continues to support Quest 42, Quest 2 and Fire Signal. Keep the Quest 55 prerequisite unresolved because source counts alone do not establish independence; Quest 56 and Quest 57 currently favour Quest 2 and Fire Signal respectively.
+
+### Access and platform
+
+- GameRiv: [Persona 4 Golden: All Side Quests](https://gameriv.com/persona-4-golden-all-side-quests/), directly opened December 3; published January 26, 2023, updated November 23, 2023; Golden-specific, console/platform unspecified. Relevant rows are Quest 30–59 (page lines 189–270).
+- ArcanaFuse: [Persona 4 Golden Missables](https://arcanafuse.com/p4-golden/guides/missables/), directly opened December 3; updated August 9, 2026; platform unspecified. Relevant November notes are lines 125–143.
+- Existing RPG Site, Privespa, GameFAQs Vita/PS4, Steam Community, SteamSolo, TenSquare3 and Neoseeker platform/access labels remain unchanged.
+- No direct North American Nintendo Switch capture or player-save observation was made.
+
+### Research impact
+
+The November 17 cutoff is better corroborated, while the November 23 Privespa claim remains unresolved. October 31 is strengthened as Quest 53's first-availability date; November 1 remains a competing source claim, and November 7 is not promoted to first availability. Quest 55 remains conflicted; Quest 56 and Quest 57 have stronger leading candidates. November remains OPEN pending formal date/category classifications, central coverage reconciliation and player-facing readiness.
