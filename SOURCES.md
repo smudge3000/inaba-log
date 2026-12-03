@@ -2009,3 +2009,16 @@ RPG Site and VGKAMI cross-list the October 4–13 classroom answers and October 
 | `questcompendium-part-time-jobs` | [Quest Compendium, Part-Time Jobs](https://questcompendium.com/guides/persona-4-golden/part-time-jobs/) | Secondary job overview; page reports 0/9 facts confirmed at access time, so use only as a low-confidence pointer. |
 
 The detailed date-level classifications and unresolved issues are recorded in `data/october-social-link-books-jobs-evidence-audit.js`. Adachi candidate dates agree between the Vita Social Links guide and RPG Site. The Fortune activation remains Oct 21 (Vita guide) versus Oct 22 (Golden calendar). Farewell to Man remains Oct 9 acquisition versus an ambiguous Oct 12 walkthrough book entry. Job dates are weekday/weather candidates only, not confirmed shifts. No coverage status changed.
+
+
+
+## October date-level reconciliation follow-up — December 2, 2026
+
+| Source ID | Reference | Use and limitation |
+|---|---|---|
+| `tenSquare3-october-xbsx` | [TenSquare3 October walkthrough](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/october) | Date-specific October route, rank markers, shop broadcasts, book purchase/checklist and quest references. XBSX-labelled shared Golden guide; selected route, not exhaustive or direct Switch capture. |
+| `tenSquare3-books-xbsx` | [TenSquare3 Books](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/books) | Book chapter counts, acquisition dates and prerequisites. XBSX-labelled shared Golden guide. |
+| `megaten-farewell-to-man` | [Farewell to Man item page](https://www.megatenwiki.com/wiki/Farewell_to_Man) | Golden item page lists two chapters, ¥1,200 and Yomenaido availability from October 10; distinct from the Persona 4 October 9 row. |
+| `megaten-part-time-jobs` | [Part-Time Jobs](https://megatenwiki.com/wiki/Part-Time_Jobs) | Golden job weekday schedules, prerequisites, weather conditions and pub stat bonus mechanics. General schedule evidence only. |
+
+The detailed transcription and reconciliation are in `data/october-date-level-reconciliation-followup.js`. Farewell to Man now has three competing sale dates: Oct 9 (Vita Item List), Oct 10 (Golden item page), and Oct 12 (TenSquare3 Books / October guide). The Golden calendar's Oct 12 bookstore stock update is not proof of first sale. Catching Bugs' selected-route completion marker on Oct 7 lacks the earlier reading session needed to account for all three chapters under the two-chapters-per-session limit. The October Social Link matrix is a candidate index only; empty cells are not proof of absence. Job dates remain conditional candidates. No coverage status changed.
