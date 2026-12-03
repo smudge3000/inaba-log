@@ -1626,9 +1626,9 @@ const septemberMonthlyCategoryEvidenceAudit = (() => {
       invitationTriggers:triggerDates[date]||noTrigger,
       optionalOutings:augustNovemberOptionalOutingEvidenceAudit[date]||noOuting,
       missables:missableDates[date]||noMissable,
-      classroomCooking:septemberClassroomCookingAudit[date],
+      classroomCooking:(()=>{const cell=septemberClassroomCookingAudit[date];return {...cell,applicability:cell.applicability||(cell.status==="conditional_entry"?"conditional":cell.status==="source_cross_checked"?"available":"not_applicable")};})(),
       books:bookDates[date]||noBook,
-      fusionForecast:septemberFusionForecastAudit[date],
+      fusionForecast:(()=>{const cell=septemberFusionForecastAudit[date];return {...cell,applicability:cell.applicability||(cell.status==="source_cross_checked"?"available":"not_applicable")};})(),
       walkthroughReferences:walkthroughConflictDates[date]||augustNovemberWalkthroughReferenceAudit[date],
       shopStock:shopDates[date]||noShop,
       jobShifts:make("conditional_entry","Potential shifts: "+shifts.map(x=>x[0]+" ("+x[1]+")").join(", ")+". Eligibility depends on weekday, job acceptance, stat gates, weather for Daycare and an actually available free-time slot; story-occupied/home-only periods are not workable shifts.",["questCompendiumJobs","questCompendiumJobs","megaten-part-time-jobs","goldenCalendar"],shifts)
