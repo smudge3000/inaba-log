@@ -2023,3 +2023,14 @@ Added `data/october-category-crosscheck.js` to supplement the October full-calen
 ## October quest and school evidence audit — December 2, 2026
 
 Added `data/october-quest-and-school-evidence-audit.js`. It records Quest 46–53 date/prerequisite/reward comparisons, October classroom answers and midterm answers, and the October 9 Farewell to Man acquisition. Key unresolved quest conflicts: Quest 46 September 28 versus October 12 repeat mention; Quests 48–50 October 8 versus October 12+; Quests 51–52 October 9 versus October 13+; Quest 47's date and reward label; Quest 52's Quest 28 versus Quest 36 prerequisite. Quest 53 is dated October 31, with an additional Quest 43 gate in one source. RPG Site and VGKAMI cross-list classroom/midterm answers. The Farewell to Man source is explicitly a Vita guide. October is still incomplete; no grid status changed. Hangout research remains metadata-only and must never include scene details.
+
+
+### October Social Link / books / jobs follow-up — 2026-12-02
+
+- New file: `data/october-social-link-books-jobs-evidence-audit.js`.
+- Adachi October candidates cross-check on Oct 6, 12, 21, 24 and 26 (Vita GameFAQs Social Links guide + RPG Site); candidate availability is not a guaranteed rank-up.
+- Automatic/selected-route rank metadata: Fool Oct 6; Star Oct 7, Oct 11 and Oct 30; Aeon selected-route Oct 13; Emperor selected-route Oct 20. Do not add narrative details.
+- Fortune activation discrepancy remains: GameFAQs Vita guide first day Oct 21 with Courage Heroic + Knowledge Sage and Man in Black prerequisite; Golden calendar says unlock Oct 22.
+- Selected-route book reading records: Who Am I? Oct 2–3; Catching Bugs Oct 7; Home Gardening Oct 9–10. Farewell to Man is listed as a ¥1,200 acquisition Oct 9 in the Vita item list; the Oct 12 walkthrough book entry is ambiguous and must not overwrite the acquisition record.
+- Job weekday/weather candidates are not confirmed shifts. Check accepted job, stat prerequisite, exact free-time slot, weather and story restrictions. Quest Compendium currently says 0/9 facts confirmed; keep it low confidence.
+- October remains incomplete; no aggregate statuses changed. Continue date-by-date reconciliation. Hangout content remains metadata-only.
