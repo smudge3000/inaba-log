@@ -492,3 +492,8 @@ Added `data/early-hangout-discrepancy-followup.js` as a research-only supplement
 ## Post-audit research-only additions (2026-12-02)
 
 The structural inventory above is a dated snapshot and predates the latest research-only follow-ups. Subsequent additions now include `data/january-outing-evidence-followup.js`, `data/august-invitation-crosscheck.js`, and `data/september-october-evidence-followup.js`, alongside the earlier early-calendar/hangout research files. These additions are not loaded by the application and do not change runtime behavior or the 3,978-cell status totals. Recount the tracked tree before using the historical file-count statements as current inventory.
+
+
+## October daily walkthrough and quest/reward follow-up (2026-12-02)
+
+Added `data/october-walkthrough-date-audit-followup.js` as a research-only supplement. It adds full-month daily-source coverage references, platform/access caveats, quest 46–53 date/reward conflicts, costume and exam-reward conditions, Fox good-mood dates, and a selected-route Tutor-job acceptance record. It does not replace the canonical October datebook or alter any coverage cell. The 3,978-cell baseline is unchanged. October remains open; no application/runtime files were changed.
