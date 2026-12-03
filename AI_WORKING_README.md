@@ -10,6 +10,16 @@
 - Actions runs #1590 onward were triggered by successive research commits; re-fetch Actions and verify the run on the final exact head before reporting test status. No merge, deployment or live-site changes.
 - PR #87 remains separate, open and unmerged. Never modify it.
 
+## April 11–30 latest research update — 2026-12-02
+
+- Branch checkpoint supplied for this session: `2c1d8f9f9f58294aaa07bd440ecd4d601f64bf8c`. Re-fetch the branch head before the next write; do not rely on this handoff SHA.
+- April remains OPEN. The 260-cell first-pass review is preserved; no May 1–22 work and no aggregate status changes.
+- New follow-up records: source-scoped April special Study no-entry in TenSquare3's per-link index (ordinary solo study separate); Daisuke day-off index 04/25 Sunday versus actual Monday conflict; April 17 Yasogami High Jersey story-event acquisition with source handoff wording preserved; April 25 White Miso / Ginger Pork conditions and April 29 rescue deadline; six April 18 Shiroku Pub exchanges with jewel requirements.
+- Preserve April 24 Strength trigger / receipt / acceptance / availability stages and the Kou/Daisuke route-specific call ambiguity. Do not invent a second caller or invitation.
+- April 20 Chie, April 22 Yosuke, April 25 Strength and April 29 Yosuke optional evening candidate findings remain as documented; April 29 early-dungeon-clear effect remains unresolved.
+- Remaining April closure work: full optional-outing reconciliation; any stronger evidence for the Daisuke 04/25 index anomaly; verify ordinary Social Link candidate scope, classroom/cooking, bookstore item acquisition, Shiroku Store stock, job-shift conditions and date-specific walkthrough references. Close only if all 13 categories have defensible source-scoped statuses.
+- No app code, localStorage/save schema, PR #87, merge or deployment changes. No aggregate totals changed. Smoke suite deferred until a coherent checkpoint; verify exact-head Actions before claiming a pass.
+
 # CURRENT HANDOFF - v0.8.24 live; PR #87 June–July readiness candidate open (2026-12-02)
 
 ## Repository and publication
