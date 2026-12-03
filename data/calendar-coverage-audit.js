@@ -47,6 +47,11 @@ const calendarCoverageSourceLabels = {
   personaEnglishName: "Persona 4 Golden English Persona-name reference",
   switchPortParity: "SlashGear Persona 4 Golden Switch port comparison (broad parity only)",
   rpgSiteAnswers: "RPG Site Persona 4 Golden school and exam answers",
+  rpgSiteQuests: "RPG Site Persona 4 Golden Quests guide",
+  megatenTanakaGolden: "Megami Tensei Wiki Tanaka's Amazing Commodities Golden offers",
+  megatenCrocoFur: "Megami Tensei Wiki Croco Fur Golden costume stock",
+  megaten-part-time-jobs: "Megami Tensei Wiki Persona 4 Golden part-time jobs",
+
   pushSquareAnswers: "Push Square Persona 4 Golden school and exam answers",
   pcGamerAnswers: "PC Gamer Persona 4 Golden classroom answers",
   gameRivAnswers: "GameRiv Persona 4 Golden classroom answers",
