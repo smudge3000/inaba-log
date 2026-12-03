@@ -181,6 +181,16 @@ earlyCalendarEveningHangoutDateAudit.forEach(row => row.candidates.forEach(candi
   candidate.candidateScope="optional_evening_hangout_sequence";
 }));
 
+// The per-link availability table does not document an inbound invitation chain.
+earlyCalendarEveningHangoutDateAudit.forEach(row => {
+  row.invitationEvidence={
+    trigger:"not_separately_documented",
+    receipt:"not_separately_documented",
+    playerAcceptance:"not_separately_documented",
+    evidenceScope:"per_link_optional_event_index_only"
+  };
+});
+
 const januaryOutingInvitationEvidenceAudit = [
   {
     date:"2012-01-14", type:"scooter_ride", sourceTerm:"Bike Ride", character:"Yukiko",
