@@ -1862,3 +1862,8 @@ The July 17–31 independent event-anchor audit does not change any of the fifte
 
 The first early-calendar extraction is recorded in `data/early-calendar-evening-hangouts.js`: 18 unique positive candidate dates across eight character/route records. It preserves sequence and known rank/relationship gates. This is positive-candidate indexing only; absence from the extracted set is not a negative finding, and the records are not guaranteed appearances. Keep these events separate from ordinary evening rank-up candidates and from phone/day-off/movie/scooter invitation systems.
 
+
+
+## December–February optional evening-hangout extraction — 2026-12-02
+
+The research-only `data/late-calendar-evening-hangouts.js` transcribes positive candidate rows from the existing [TenSquare3 Social Links — Optional Events index](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses), version 2.8.7 (updated 2025-12-18; guide heading explicitly XBSX). The per-link tables distinguish evening hangouts from Phone Call, Day, Study, Story Event, Class and Boxed Lunch records and provide follow-up, rank and romance conditions. The extraction covers 12 route records in December 2011–February 2012. It is a positive-candidate index only; do not infer no-entry from absent rows, nor assume the guide's chosen route is exhaustive. The source's Strength section prints `03/01` among February candidates; this remains an unresolved raw-date anomaly because March 1 is outside the reachable calendar after the February 15 transition. No direct North American Switch observation is claimed.
