@@ -1769,15 +1769,15 @@ function calendarCoverageForDate(date) {
     }
     const septemberClassroomApplicability = key === "classroomCooking" && month === "09" && septemberClassroomCookingAudit[date] ? (septemberClassroomCookingAudit[date].status === "conditional_entry" ? "conditional" : septemberClassroomCookingAudit[date].status === "verified_no_entry" ? "not_applicable" : "available") : null;
     let finalApplicability = septemberClassroomApplicability || (lateCanonicalClassroom ? (answers.length ? "available" : "not_applicable") : lateCanonicalBooks ? (datedBooks.length ? "available" : "not_applicable") : evidenceCell?.applicability || record?.categoryApplicability?.[key] || calendarCoverageDateApplicability(date,key));
-    const augustCell = month === "08" ? augustMonthlyCategoryEvidenceAudit[date]?.[key] : null;
-    if (augustCell) {
-      finalStatus = augustCell.status;
-      finalApplicability = augustCell.applicability;
-      finalDetail = augustCell.detail;
-      finalValue = augustCell.value == null ? finalValue : augustCell.value;
-      sourceLabels = augustCell.sources || sourceLabels;
+    const monthlyCell = month === "08" ? augustMonthlyCategoryEvidenceAudit[date]?.[key] : month === "09" ? septemberMonthlyCategoryEvidenceAudit[date]?.[key] : null;
+    if (monthlyCell) {
+      finalStatus = monthlyCell.status;
+      finalApplicability = monthlyCell.applicability;
+      finalDetail = monthlyCell.detail;
+      finalValue = monthlyCell.value == null ? finalValue : monthlyCell.value;
+      sourceLabels = monthlyCell.sources || sourceLabels;
     }
-    rows.push({key,label,status:finalStatus,applicability:finalApplicability,detail:finalDetail,sources:(augustCell?.sources || evidenceCell?.sources || earlyCell?.sources || lateCell?.sources || sourceLabels).map(calendarCoverageSourceDisplay),value:finalValue});
+    rows.push({key,label,status:finalStatus,applicability:finalApplicability,detail:finalDetail,sources:(monthlyCell?.sources || evidenceCell?.sources || earlyCell?.sources || lateCell?.sources || sourceLabels).map(calendarCoverageSourceDisplay),value:finalValue});
   };
   for (const [key,label,field] of calendarCoverageCategoryDefinitions) {
     let value = record ? record[field] : null;
