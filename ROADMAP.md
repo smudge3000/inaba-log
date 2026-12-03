@@ -14,7 +14,7 @@ The full-game research scope is now established and the 306-date × 13-category 
 - **PR #86:** open and unmerged; branch `docs/playthrough-first-june-july-readiness`; exact head `7ee6cb207b519d1abdf852dc5a84b792eb1c82e2`; documentation/test-only; smoke #1375 passed. Keep it separate and do not merge without explicit authorization.
 - **PR #87:** open draft on `research/june-july-playthrough-readiness`. The current exact branch head and latest smoke result are tracked on the pull request. It is not live and has not triggered a deployment. Its changes are research/data, source-ledger, documentation and regression-test updates.
 
-## April 11–30 category reconciliation — 2026-12-02
+## April 11–30 category reconciliation — historical checkpoint, deferred by user (2026-12-03)
 
 - The 260-cell first-pass review is preserved; April remains open.
 - Special Study: source-scoped no-entry in TenSquare3's per-link optional-event index for April 11–30. Ordinary solo studying is explicitly separate; this is not direct Switch proof.
