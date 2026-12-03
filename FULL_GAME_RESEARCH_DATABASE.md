@@ -621,3 +621,10 @@ Added research-only `data/september-october-evidence-followup.js`. It preserves 
 Platform metadata was audited rather than copied from GameFAQs URL slugs: the RagingTasmanian page is Switch-listed but its embedded guide says VITA; the Zoel page is PS4-listed but its guide body says VITA and describes PS2-derived content. TenSquare3 remains XBSX-labelled shared Golden evidence. These records do not establish direct North American Switch gameplay, nor do they prove an individual player's receipt, acceptance or completion except where the guide explicitly narrates its own selected route. No aggregate cell status was changed.
 
 A further October conflict is now explicit in the follow-up dataset: Neoseeker says Kanji texts about watching a movie “today” on October 1, whereas TenSquare3's consolidated activity index dates Kanji / Dachiko Story to October 12. The movie catalogue confirms the film/month pairing, not the exact outing date. Keep the two source claims visible and unresolved.
+
+
+## October 2011 evidence follow-up — December 2, 2026
+
+Two research-only supplements now extend the October work: `data/october-full-calendar-evidence-followup.js` and `data/october-category-crosscheck.js`. They reconcile date-specific invitation stages, study rows, exam-result tiers, festival/holiday restrictions, quest-date conflicts, Tanaka broadcast offers, the October 9 book acquisition, job-shift schedule candidates, scooter candidate dates and existing fusion forecast rows. Hangout research is intentionally restricted to date/candidate/condition metadata; no scene, dialogue or narrative outcome descriptions are included.
+
+October is not complete. Books, job shifts, shop stock, outing coverage and Social Link progression still require date-level closure and appropriate source-scoped no-entry evidence. Preserve the October 1/12 movie-date conflict; quest-date disagreements; October 12/13 study distinction; October 2 Bait/Bread Crumbs label conflict; and October 30 single-source Tanaka entry. These supplements do not change the 3,978-cell denominator or status totals.
