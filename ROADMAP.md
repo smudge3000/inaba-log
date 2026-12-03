@@ -1272,3 +1272,12 @@ Added `data/october-movie-book-session-followup.js`. Neoseeker's indexed October
 Added `data/october-13-category-month-closure-audit.js`. All 31 October dates have now been reviewed across all 13 established categories (403 date/category cells). The month-level review pass is closed, while residual source disagreements, candidate-only optional events, invitation-state gaps, incomplete Catching Bugs session evidence, inventory limitations and save-dependent job states remain explicit. No central coverage classification or aggregate total changed.
 
 Keep the separate TenSquare3 Oct 12 Study and Oct 12 Kanji movie-outing index records distinct from Neoseeker's Oct 1 Kanji movie-text trigger candidate. Preserve Tanaka Oct 30/31 as a conflict over one matching bundle pair. Proceed chronologically to November 1–30, reusing existing November research.
+
+
+### November 2011 — 13-category month-level review closed (Dec 3)
+
+Added `data/november-13-category-month-closure-audit.js`. All 30 dates reviewed across 13 categories (390 date/category cells). Key unresolved quest-date/prerequisite/reward conflicts, Nov16/17 cutoff wording, Nov22–24 invitation-state distinctions, Nanako visit dates through Nov27, source-scoped Tanaka and shop stock, selected-route jobs and metadata-only evening hangouts are preserved. No coverage ledger classifications or aggregate totals changed.
+
+### December 2011 — 13-category month-level review closed (Dec 3)
+
+Added `data/december-13-category-month-closure-audit.js`. All 31 calendar labels reviewed across 13 categories (403 cells). Dec27–30 are fixed skipped labels (52 not-applicable cells); the route-inclusive subset is 27 dates / 351 cells. December explicitly separates ordinary free-time availability from exam restrictions, story-occupied dates, conditional Magatsu-clear-dependent dates, the Dec22 recommended Christmas cutoff, Dec23 optional-route deadline, Dec24 absolute dungeon deadline and Dec27–30 time skip. The Dec23/24 early-clear destination conflict remains open. No coverage classifications or aggregates changed.
