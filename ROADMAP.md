@@ -1,5 +1,15 @@
 # Inaba Log — development roadmap
 
+## Current phase and working agreement — 2026-12-03
+
+**Phase 1 is active: November evidence research and documentation only.** Continue from the existing month audit and source notes. Do not repeat completed checks. Reconcile remaining datebook/candidate evidence, source conflicts, platform caveats and gaps; update documentation as evidence changes. Do not edit application code, canonical gameplay data, formal coverage classifications, central coverage aggregates, UI, tests or save structures. Do not run smoke tests.
+
+**Phase 2 is not authorized yet.** Only after the research is reconciled and the user explicitly says to proceed may implementation begin, followed by formal coverage reconciliation, player-facing readiness work, regression-test updates and smoke verification. Keep research/documentation and implementation/test commits separate where practical. Research can span multiple chats; the handoff must preserve the current gap list rather than forcing closure in one session.
+
+November 2011 remains OPEN; December remains BLOCKED. April/May remain skipped, and June–October remain protected as closed. Optional hangouts/outings remain metadata-only; preserve the seven-day future-detail boundary. PR #87 remains untouched.
+
+**Latest automation result:** the documentation-only push `d2a57e7adf1c36a370f2d1543eca443b0a6b2aa1` triggered Actions [#2067](https://github.com/smudge3000/p0gger0n1/actions/runs/47209827199), which failed **1,038/1,039** on one stale smoke assertion expecting November to be unstarted. No tests were run or repaired manually in this research phase. Carry this single test-expectation correction into the later authorized verification phase.
+
 ## Current user-directed queue and publication boundary — 2026-12-03
 
 - April and May 2011 are strictly skipped unless the user explicitly reauthorizes either month. Do not restart, extend or reopen their research.
