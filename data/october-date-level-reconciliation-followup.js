@@ -190,7 +190,7 @@ const octoberDateLevelReconciliationFollowup = {
   shopStockCrossCheck:{
     existingAudit:"data/october-category-crosscheck.js",
     dates:["2011-10-02","2011-10-09","2011-10-16","2011-10-23","2011-10-30"],
-    finding:"TenSquare3 lists all five October broadcasts; Megami Tensei Wiki independently lists Oct 2/9/16/23 but not Oct 30 in its current table. Preserve Oct 30 as single-source. Oct 2 second-item label differs (Bread Crumbs in Neoseeker indexed text versus Bait in Tanaka tables).",
+    finding:"TenSquare3 lists all five October broadcasts; Megami Tensei Wiki independently lists Oct 2/9/16/23 but not Oct 30 in its current table. Preserve Oct 30 as single-source. Oct 2 second-item label differs: TenSquare3 Tanaka resource/daily tables and Neoseeker indexed text list Bread Crumbs; Megami Tensei Wiki Tanaka table lists Bait.",
     noDuplicateRecords:true
   },
   unresolved:[
