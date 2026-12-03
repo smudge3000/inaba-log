@@ -357,4 +357,4 @@ The research branch gained a research-only cross-check index for TenSquare3's co
 
 ### Early hangout and January outing research — 2026-12-03
 
-The research branch now compares all 18 early April/May optional-hangout candidate dates with a separate date-availability matrix and daily walkthrough summaries. Six dates have matching evening-slot evidence, one is conditional, two have mixed evidence and nine retain source discrepancies. These are not confirmations of the optional scenes or invitations. Three January ride dates are cross-listed by a Nintendo Switch-labelled walkthrough; one January movie candidate remains same-guide-only. Invitation receipt and acceptance are still unresolved. The full 3,978-cell aggregate has not been changed.
+Three January ride dates are cross-listed by a Nintendo Switch-labelled walkthrough. The January movie outing is also explicitly performed in a detailed daily route and listed in the consolidated index, but its invitation chain remains unresolved. The full 3,978-cell aggregate has not been changed.
