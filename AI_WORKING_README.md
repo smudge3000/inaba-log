@@ -2018,3 +2018,8 @@ October remains incomplete across the 13-category date-level matrix. Books, jobs
 ## October category cross-check — December 2, 2026
 
 Added `data/october-category-crosscheck.js` to supplement the October full-calendar evidence follow-up. It cross-checks Tanaka broadcasts, the October 9 Farewell to Man acquisition, weekday-derived job-shift candidate dates, three guide-listed ride dates and existing fusion forecast date reuse. The October 2 Tanaka item-label disagreement and October 30 single-source stock listing remain unresolved. Job and ride dates are candidates subject to weather, story, stat, job-acceptance and invitation conditions. No aggregate classification changed.
+
+
+## October quest and school evidence audit — December 2, 2026
+
+Added `data/october-quest-and-school-evidence-audit.js`. It records Quest 46–53 date/prerequisite/reward comparisons, October classroom answers and midterm answers, and the October 9 Farewell to Man acquisition. Key unresolved quest conflicts: Quest 46 September 28 versus October 12 repeat mention; Quests 48–50 October 8 versus October 12+; Quests 51–52 October 9 versus October 13+; Quest 47's date and reward label; Quest 52's Quest 28 versus Quest 36 prerequisite. Quest 53 is dated October 31, with an additional Quest 43 gate in one source. RPG Site and VGKAMI cross-list classroom/midterm answers. The Farewell to Man source is explicitly a Vita guide. October is still incomplete; no grid status changed. Hangout research remains metadata-only and must never include scene details.
