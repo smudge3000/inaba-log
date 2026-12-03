@@ -507,3 +507,8 @@ Added `data/october-shop-book-optional-metadata-followup.js`. This is a research
 ## October Social Link matrix and shop inventory follow-up (2026-12-03)
 
 Added `data/october-social-shop-matrix-followup.js`. The Golden calendar availability matrix is recorded for all 31 October dates, including literal conditional markers and footnotes. This is a source-layer crosscheck only, not proof of exhaustive availability. Fortune Oct 21/22, Oct 12/13 study candidates, and conditional Oct 2/16/23 phone/ride states remain separate. The Vita Shiroku Store table lists no new October consumable unlock after its Aug 13 additions. Daidara and Pub stock remain material/gem-dependent without dated October inventories. The full 13-category October reconciliation remains incomplete. No coverage-cell classifications or 3,978-cell aggregate changed.
+
+
+## Dec 2 October optional-event follow-up
+
+Added `data/october-optional-event-candidate-followup.js` as a research-only positive candidate index for optional evening events. This improves source indexing for October but does not justify changing any of the 3,978-cell evidence classifications: candidate presence is conditional, and source omissions are not proof of absence. Ordinary rank-up availability, invitation stages, date-slot restrictions and direct Switch confirmation remain separate work. October is not closed; November and December have not been advanced in this batch.
