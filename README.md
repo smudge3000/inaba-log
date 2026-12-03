@@ -483,7 +483,7 @@ Preserved limitations include the June 11/12 phone-trigger disagreement, June 27
 
 August 1–31 has completed the evidence-based 13-category monthly research closure: **31 dates × 13 categories = 403 cells**, with zero applicable not-researched cells. The dedicated record is data/august-13-category-month-closure-audit.js. Status totals for August are 225 source-scoped no-entry, 73 indexed/unverified, 63 conditional, 35 source-cross-checked, 5 source-conflict and 2 save-dependent.
 
-The research closure is complete with documented evidence limitations. The separate player-facing readiness review is complete but **PARTIAL / NOT PASSED**. Do not start September. The remaining blockers are the complete August story/Social Link answer overlay, an evidence-backed Void Quest boss preparation card, and a full canonical quest-owner-to-daily-plan lifecycle check.
+The research closure is complete with documented evidence limitations. The separate player-facing readiness review is complete but **PARTIAL / NOT PASSED**. Do not start September. The remaining blockers are the complete August story/Social Link answer overlay, an evidence-backed upcoming dungeon boss preparation card, and a full canonical quest-owner-to-daily-plan lifecycle check.
 
 Key August reconciliations include the first-Velvet-Room-entry monthly poem trigger (not two fixed dates), date-indexed daytime Social Link availability, Quest 36/39/40 acquisition-to-hand-in steps, TV Shopping offer windows on August 7–9, 14–16, 22–23 and 28–30, the August 9 vending refill date conflict, the August 21 Divine Way route conflict, and the August 2/6 Fusion Forecast conflicts. Optional hangouts and outings remain metadata-only.
 
