@@ -53,6 +53,8 @@ const calendarCoverageSourceLabels = {
   gamefaqsVitaAnswers: "GameFAQs Persona 4 Golden School Questions guide (Vita)",
   gamefaqsActivitiesVita: "GameFAQs Persona 4 Golden Activities guide (Vita)",
   megatenShirokuGolden: "Megami Tensei Wiki Shiroku Store / Pub Golden-specific stock and exchange tables",
+  hxchectorApril: "hXcHector Persona 4 Golden April walkthrough (supplementary walkthrough; item handoff and April 19 Shiroku sequence)",
+  fandomShirokuGolden: "Megami Tensei Wiki Fandom Shiroku Store article (supplementary Pub access and earliest-jewel timing claim)",
   megatenYomenaidoGolden: "Megami Tensei Wiki Yomenaido Bookstore Golden-specific book stock table",
   tenSquare3LunchXbsx: "TenSquare3 GameFAQs boxed-lunch guide (XBSX heading)",
   megatenCooking: "Megami Tensei Wiki Persona 4 Golden Cooking list",
