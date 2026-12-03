@@ -1915,3 +1915,9 @@ The January outing dataset now records activity availability / route action sepa
 ## Strength 03/01 anomaly: route-specific source transcription — 2026-12-02
 
 A direct read of the TenSquare3 per-link Optional Events page shows the raw `03/01` token in both Strength tables: Daisuke (Football), with the condition “Below Rank 7, or Rank 10”, and Kou (Basketball), with “Below Rank 4, or Above Rank 9”. Both rows also list 02/02 and 02/04. Neither prints “See Previous Hangout”. This confirms the anomaly is present in both mutually exclusive club routes, with different rank gates; it does not reveal the intended corrected date. Keep the raw token and `normalizedDate: null`. Do not convert it to February 1 or March 1 without independent evidence. Source: [TenSquare3 — Social Links: Optional Events](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses).
+
+## January 14/21 Yukiko Hot Springs gameplay corroboration — 2026-12-02
+
+- A separate PS4 gameplay recording visibly performs the Yukiko Hot Springs outing on January 14 at 00:37:33 and again on January 21 at 01:53:49. This is independent gameplay evidence that the dated outing can be completed in a PS4 playthrough; it does not establish North American Switch-specific behavior or the inbound invitation trigger, message receipt or acceptance mechanism.
+- The existing GameFAQs page indexed under Nintendo Switch but identifying its guide body as Vita remains availability-guide evidence only. Keep its platform caveat. Do not overwrite `completedOuting` for the selected walkthrough record; the new `independentGameplayEvidence` field records a distinct observed playthrough.
+- Source: [SegaJAM, Persona 4 Golden — January 10 to January 22 (PS4 gameplay)](https://www.youtube.com/watch?v=EhEDew96pXU), January 14 00:37:33 and January 21 01:53:49.
