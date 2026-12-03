@@ -1567,3 +1567,11 @@ November remains OPEN. December remains BLOCKED. No implementation, tests, cover
 - Sharbit agrees with Quest 36 as the prerequisite and Bead Chain as the English reward identity for the preceding linked request. The Japanese Privespa reward string was cross-checked against an indexed bilingual item reference; that item page itself was not directly accessible.
 - Sharbit's October 12 date for Quest 51 adds a further October 9/13 conflict. Preserve it as a cross-month source claim only; October remains closed and is not reopened.
 - No formal November classifications, canonical data, central aggregates, UI, tests or save structures changed. November remains OPEN; December remains BLOCKED.
+
+
+## November research follow-up — Quest 57 item identity and Quest 55 prerequisite (2026-12-03)
+
+- Directly inspected the Japanese Golden item register: the item 強襲の狼煙 is listed as a Quest 57 reward. Privespa independently lists the same Japanese item for Quest 57, and the Steam Community quest guide labels its Quest 57 reward **Assault Signal x3**. The bilingual item crosswalk also maps 強襲の狼煙 to Assault Signal, but that crosswalk was search-indexed only. Assault Signal is now the best-supported English item identity; retain Fire Signal source wording as a documented discrepancy rather than treating both labels as equally supported.
+- The directly opened Steam Community guide also lists Quest 42 as Quest 55's prerequisite, adding support to Privespa, Sharbit and hXcHector. RPG Site, GameRiv and SteamSolo continue to list Quest 47. Keep the prerequisite conflict open because guide independence/source ancestry is not fully established.
+- Full provenance, page sections, access methods and platform limits are recorded in the newest SOURCES.md supplement. No code, canonical data, formal classifications, central aggregates, UI, tests or save structures changed.
+- November remains OPEN; December remains BLOCKED.
