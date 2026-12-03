@@ -2858,3 +2858,25 @@ A further direct source now supports the distinction between programme viewing a
 - November 27 programme viewing has an additional Vita walkthrough reference, but the exact offer remains unverified and the Golden Calendar still disagrees.
 - No formal November date/category status, central coverage total, canonical data, UI, test, player-save state or readiness result changed.
 - No North American Switch capture was made. November remains OPEN; December remains BLOCKED.
+
+
+## November source follow-up — independent quest-table comparison (2026-12-03)
+
+Research/documentation only. This follow-up adds a directly opened supplementary Golden quest reference and an indexed bilingual item-name cross-check. It does not assign formal November date/category classifications, change canonical data or coverage aggregates, complete player-facing readiness, or establish direct North American Nintendo Switch behaviour.
+
+### Sharbit Guide comparison
+
+- Source: [Sharbit Guide — P4G Quest #51–#60 Guide](https://jusgameguide.wordpress.com/2018/04/25/quest-51-60-guide/), directly opened December 3, 2026; page shows original publication April 25, 2018 and an update marker December 7, 2024. Golden-specific; console/platform not stated. Relevant sections: Quest 51–59, page lines 16–170.
+- Its date/prerequisite table gives Quest 51 as October 12 with Quest 24 complete; Quest 52 as October 12 with Quest 36 complete; Quest 53 as October 31 with Quest 52 complete; Quest 54 as November 1; Quest 55 as November 12 with Quest 42 complete; Quest 56 with Quest 2 complete; Quest 57 with Quest 46 complete and the reward label Assault Signal x3; Quest 58 with Quest 33 complete; and Quest 59 with Quest 39 complete.
+- The November 1 Quest 54 date independently agrees with the RPG Site and Vita Uruhara earliest-date claims. It does not remove the Okina access and actual acceptance conditions recorded in the earlier follow-up.
+- Quest 55 adds another directly accessed Golden-specific reference for Quest 42, agreeing with hXcHector, the Vita-labelled chronological/Activities material and the Japanese Golden Privespa page. RPG Site, GameRiv and SteamSolo instead list Quest 47. The prerequisite remains a genuine conflict; do not decide by raw source count because some guides may share source ancestry.
+- Quest 57 adds a directly accessed Golden-specific source for the Assault Signal x3 label. RPG Site, GameRiv, hXcHector and SteamSolo use Fire Signal x3. Preserve the item-name disagreement; the current evidence does not establish whether the names are equivalent localizations, an older label, or an error.
+- Quest 51's October 12 date is an additional conflict against existing October 9 and October 13 claims. This is a cross-month source note only; do not reopen October. Keep the date claim visible for later targeted reconciliation if it affects November lifecycle assumptions.
+
+### Quest 52 reward-name cross-check
+
+Privespa's Japanese Quest 52 entry gives 宝玉輪. The bilingual Bead Chain item reference returned by search maps 宝玉輪 to the English item name **Bead Chain**; Sharbit independently labels the Quest 52 reward Bead Chain. This supports the English reward identity and removes the need to treat the Japanese string itself as an unresolved different reward. The item-reference page was search-indexed rather than directly opened, so retain that access limitation. Privespa remains directly opened Japanese Golden evidence; Sharbit is directly opened Golden-specific evidence with platform unspecified. No Switch capture was made.
+
+### Research impact
+
+The added source strengthens the Quest 42 side of the Quest 55 prerequisite disagreement, while leaving the Quest 47 side intact. It adds an Assault Signal label reference against the better-supported Fire Signal wording in other English sources. It supports Quest 52's Bead Chain reward translation and adds an October 12 date claim for Quest 51. No formal November classifications, central coverage totals, canonical gameplay data, UI, tests or save structures changed. November remains OPEN; December remains BLOCKED.
