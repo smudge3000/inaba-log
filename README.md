@@ -10,7 +10,7 @@ Inaba Log combines a date-based daybook, daily planning, quests, classroom and e
 
 June 2011 onward must meet the permanent [Player-Facing Walkthrough Completeness Standard](PLAYER_FACING_WALKTHROUGH_STANDARD.md). Inaba Log should tell the player what is happening today, what to do or choose, where to go, what to bring, what can be missed and how to prepare. This is separate from the 13-category research-coverage audit: first verify the underlying data, then prioritize and surface the important information in the UI.
 
-June and July remain closed for their existing research gates. They receive a retrospective, read-only walkthrough-readiness audit; do not reopen their month audits just to improve presentation. August and every later month must meet both the research closure gate and the player-facing readiness review. Do not assume all details already exist or that UI work alone is sufficient.
+June and July remain closed for their existing research gates. They receive a retrospective, read-only walkthrough-readiness audit; do not reopen their month audits just to improve presentation. August and every later month must meet both the research closure gate and the player-facing readiness review. Do not assume all details already exist or that UI work alone is sufficient. The initial readiness findings and remaining research backlog are recorded in [PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md](PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md). The Daily Plan surfaces critical reminders, accepted quest deadlines within seven days, and today's exact school/cooking answers ahead of expandable reference material.
 
 ## Full-game research scope (2026-12-03)
 
