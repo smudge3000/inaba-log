@@ -2590,3 +2590,17 @@ The existing `data/november-13-category-month-closure-audit.js` is retained as a
 The existing evidence review must be reused rather than repeated. Preserve its documented limitations: Neoseeker date rosters are indexed-only where direct retrieval is blocked; TenSquare3 is an XBSX-labelled selected-route source; the Golden Calendar is Japanese-guidebook-derived; no direct North American Switch capture is established; some invitation and job states depend on the save; ordinary shop inventory is not fully itemized; and one listed TV offer lacks an item-level bundle in the consulted offer table. Missing entries are not proof of absence. Optional activities remain metadata-only.
 
 No new source claims are introduced by this clarification. It corrects the interpretation of the existing review status and establishes the active research gate.
+
+
+## November source follow-up — quest references and late-month TV listing (2026-12-03)
+
+The November review was extended by directly opening the RPG Site quest guide and SteamSolo's complete quest guide. These are Golden-specific / platform-unspecified and community-guide sources respectively; neither is direct North American Switch capture. The directly accessed pages corroborate several lifecycle details, but their disagreements with older sources remain visible in `data/november-13-category-month-closure-audit.js`.
+
+- RPG Site's guide lists the earliest dated availability claim for the first November quest on November 1; the Neoseeker November 3 excerpt says it is available on November 3, while SteamSolo leaves the date unspecified. This remains a date conflict.
+- RPG Site and SteamSolo both list Quest 47 as the prerequisite for the next riddle request. The previously reviewed Vita-labelled GameFAQs Activities source says Quest 42. Quest 47 is better supported by the two directly accessed references, but the Vita-source conflict is retained.
+- The prerequisite for the November 22 rooftop request remains disputed: RPG Site lists Quest 1 and SteamSolo lists Quest 2.
+- RPG Site and SteamSolo both label the November 22 reward as Fire Signal; the earlier Neoseeker reference uses Assault Signal. Keep the reward-label discrepancy.
+- RPG Site and SteamSolo both list Quest 33 as the prerequisite for the November 22 old-ore request; the previously reviewed Vita-labelled Activities source says Quest 19. Quest 33 is better supported, but retain the platform/source conflict.
+- For November 27 TV Shopping, the XBSX-labelled TenSquare3 daily walkthrough records a selected-route programme visit but does not identify the offer pair in the retrieved excerpt. The Japanese-guidebook-derived Golden Calendar says there is no shopping programme that day. Keep the conflict; do not invent the offer items.
+
+**Access limitations:** RPG Site and SteamSolo were directly opened for this follow-up. Neoseeker's November walkthrough remains search-indexed with direct retrieval blocked. TenSquare3's November daily page was available as a search-indexed excerpt for the cited late-month entry; the XBSX label remains explicit. The Golden Calendar page was available as a search-indexed excerpt but direct retrieval was unavailable. These findings improve source reconciliation only; they do not create date/category classifications or close November.
