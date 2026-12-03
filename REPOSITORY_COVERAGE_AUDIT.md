@@ -440,3 +440,21 @@ The old shorthand “70-date walkthrough backlog” is not a complete measure of
 Added `data/social-activities-breakdown-audit.js` as a separate evidence index. Eight April/May hangout date/character pairs overlap the early per-link Optional Events index: April 24 Chie, April 25 Daisuke, May 4 Chie, May 23 Daisuke, May 25 Chie, May 27 Ayane, May 29 Yukiko and May 31 Ai. The corroboration is between two sections of the same TenSquare3 guide and must not be described as independent-source verification or a complete availability roster.
 
 Four late optional-outing candidates are newly indexed from the same consolidated list: Yukiko bike rides on January 14 and 21, Naoto movie outing on January 30 (`Obatar`), and Rise bike ride on January 31. Invitation triggers and acceptance are not separately specified. The entries remain `indexed_unverified`, and no 3,978-cell statuses were changed.
+
+
+## Early hangout date and January outing audit — 2026-12-03
+
+The new research-only `data/early-hangout-and-january-outing-date-audit.js` compares all 18 early April/May per-link hangout candidate dates (39 candidate rows) with the Golden Calendar's separate evening-availability matrix and the April/May SAMURAI GAMERS selected daily summaries.
+
+| Matrix comparison | Dates |
+|---|---|
+| Evening slot listed for all candidate(s) | 6: Apr 19, Apr 24, May 3, May 24, May 25, May 31 |
+| Conditional matrix availability | 1: May 29 |
+| Mixed evidence within the date | 2: May 20, May 27 |
+| Matrix omission/daytime-only/story-slot discrepancy | 9: Apr 20, Apr 22, Apr 25, Apr 29, May 1, May 2, May 4, May 23, May 30 |
+
+These comparisons concern the availability matrix's time-slot column, not confirmation of the optional scene, sequence, invitation or acceptance. The Golden Calendar source is based on a Japanese guidebook and warns that dates and availability may be inaccurate or conditional. SAMURAI GAMERS gives useful date-level daytime/story context but not a complete evening roster. The eight consolidated breakdown overlaps remain same-guide cross-section evidence only.
+
+For January, Switch-labelled RagingTasmanian walkthrough entries independently corroborate scooter-ride availability for Yukiko on January 14/21 and Rise on January 31. The Naoto / `Obatar` movie outing on January 30 remains same-guide-only; the Switch walkthrough's selected route does not list it, which is not proof of absence. None of the four invitation trigger/receipt/acceptance chains is established.
+
+No date-category statuses were promoted in the 3,978-cell matrix. The new records preserve candidate-only evidence and source discrepancies; the aggregate remains 1,417 / 435 / 1,504 / 166 / 100 / 12 / 344.
