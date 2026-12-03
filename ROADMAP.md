@@ -18,7 +18,8 @@ The full-game research scope is now established and the 306-date × 13-category 
 
 - The 260-cell first-pass review is preserved; April remains open.
 - Special Study: source-scoped no-entry in TenSquare3's per-link optional-event index for April 11–30. Ordinary solo studying is explicitly separate; this is not direct Switch proof.
-- Optional outings: preserve the TenSquare3 Daisuke day-off row as a date/weekday conflict (04/25 labelled Sunday although April 25, 2011 is Monday). Do not merge it with the April 24 Strength phone trigger or April 25 Strength evening-hangout candidate. No April movie or scooter/bike row appears in that index, which is not universal proof of absence.
+- Day-off invitations: preserve the TenSquare3 Daisuke 04/25 Sunday row as a date/weekday conflict (April 25, 2011 is Monday). Do not merge it with the April 24 Strength phone trigger or April 25 Strength evening-hangout candidate.
+- Optional outings: the reviewed index has no April movie or scooter/bike rows. This is source-scoped only and does not close the broader outing category.
 - Missables: identify the April 17 Yasogami High Jersey as a story-event acquisition; retain the source-specific handoff/location wording. Keep April 25 White Miso, Ginger Pork's April 24 rescue condition, and the April 29 rescue deadline distinct.
 - Shiroku Pub: all six April 18 exchange items now have item-level jewel requirements. Stock unlock (April 18), the disputed first jewel-and-Pub visit (April 19 per hXcHector versus April 20 per Fandom), sufficient inventory, exchange action and acquisition remain separate.
 - April 24 Strength trigger, receipt, acceptance and resulting availability remain separate; Kou/Daisuke route-specific call rows are unresolved.
