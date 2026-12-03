@@ -348,3 +348,8 @@ Added a research-only candidate index for TenSquare3's December 2011–February 
 ### Full-game research update — late hangout candidates and recalculated gaps (2026-12-03)
 
 The research branch now has a separate December 2011–February 2012 optional evening-hangout candidate index: 41 unique dates across 12 link/route records. The raw Strength 03/01 source entry remains an unresolved anomaly. The full 306-date / 3,978-cell status totals remain 1,417 / 435 / 1,504 / 166 / 100 / 12 / 344. The walkthrough category has 51 not researched, 164 indexed/unverified, three conflicts and 88 source-cross-checked rows; this replaces the obsolete shorthand 70-date backlog as the full-category measure. Full category breakdowns and the separate 34 partial comparisons / 16 Adachi checks are documented in FULL_GAME_RESEARCH_DATABASE.md and REPOSITORY_COVERAGE_AUDIT.md. No app integration, merge or deployment occurred.
+
+
+## Full-game research checkpoint — 2026-12-03
+
+The research branch gained a research-only cross-check index for TenSquare3's consolidated Social Activities Breakdown. It records eight early hangout date/character matches against the per-link optional-event table and four January optional outing dates (two Yukiko bike rides, one Naoto movie outing, one Rise bike ride). These are same-guide, selected-route candidates; they do not establish independent source confirmation, invitation acceptance or exhaustive availability. The 3,978-cell status matrix remains unchanged.
