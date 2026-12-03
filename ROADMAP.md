@@ -1143,3 +1143,14 @@ January 14/21 Yukiko Hot Springs completion is now independently observed in tim
 - May 20/27 preserve Ayane/Yumi as mutually exclusive Sun routes and retain the Yumi rank-condition disagreement.
 - May 24 preserves Yosuke Sequence B's explicit previous-hangout requirement and Ai's separate candidate.
 - No full-grid aggregates changed; invitation chains remain unestablished. Continue early discrepancy research, then proceed chronologically through the remaining full-year calendar.
+
+
+### January outings and early-hangout evidence follow-up — December 2, 2026
+
+- Added `data/january-outing-evidence-followup.js` without replacing the original January outing records or altering the full-grid denominator.
+- January 30 Naoto / Obatar is supported by the TenSquare3 daily route, its consolidated activity index and an independent Vita checklist. A separate Steam completionist route places a different movie character/date; preserve that route conflict.
+- January 31 Rise / Hot Springs is supported by the TenSquare3 activity list and route option plus a Vita guide checklist. Keep it separate from the Naoto movie date question.
+- Activity availability and selected-route action are better supported; invitation trigger, message receipt and acceptance remain unestablished. No direct Switch capture is claimed.
+- April 22's new video reference confirms the daytime Yosuke Rank 3 event and evening study, not the optional evening scene. April 29 remains unresolved; early dungeon-clear effect is not established.
+- May 27 Yumi remains a selected-route action, not direct gameplay footage. The Yumi rank-condition disagreement and May 24 direct-scene gap remain open.
+- Continue the chronological all-category calendar audit. June/July research must be reconciled rather than restarted; do not change the 3,978-cell totals without date-level evidence.
