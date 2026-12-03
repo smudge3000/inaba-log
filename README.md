@@ -30,7 +30,16 @@ The project now uses two explicit phases. **Research first:** gather and reconci
 
 November 2011 remains OPEN and December remains BLOCKED. The current task is still evidence collection and documentation, not implementation or formal closure. Optional hangouts/outings remain metadata-only, and the seven-day future-detail boundary remains in force.
 
-**Automation note:** the latest documentation-only branch head `ee84ecc61402b7b6b399a5b7d5ed87ed7af3d0d0` triggered Actions run [#2074](https://github.com/smudge3000/p0gger0n1/actions/runs/47210615112). It failed **1,038/1,039** on the same stale smoke assertion that expects November research to be unstarted. November is now the active research month, so this assertion needs correction during the later, explicitly authorized implementation/verification phase. Earlier run #2067 failed on the same expectation. No smoke test was rerun or repaired during the research phase.
+**Latest automation note (2026-12-03):** current research-branch head `55db30113300d4994f02be8102b807c8ff415e9a` triggered Actions run [#2114](https://github.com/smudge3000/p0gger0n1/actions/runs/47219541920). It failed **1,038/1,039** on the stale assertion `README and ROADMAP identify October as formally closed and November as next eligible but unstarted`. The failure is a documentation-expectation mismatch: November is the active month. The failed job was `smoke`; no test was rerun manually and no test/code repair is permitted during research-only work. Carry this assertion update to the later explicitly authorized implementation/verification phase.
+
+
+## Latest November evidence reconciliation — 2026-12-03
+
+The existing English quest websites were rechecked without expanding the source pool. RPG Site's Golden-specific, platform-unspecified quest guide and the platform-unspecified Steam Community quest guide agree on Quest 54's November 1 date and Quest 58's Quest 33 prerequisite, but disagree on Quest 53's October 31 versus November 1 date, Quest 55's Quest 47 versus Quest 42 prerequisite, Quest 56's Quest 1 versus Quest 2 prerequisite, and Quest 57's Fire Signal versus Assault Signal reward label. Existing GameRiv and hXcHector checks add further English-language comparisons: they strengthen October 31 for Quest 53, Quest 2 for Quest 56, and Fire Signal for Quest 57, while Quest 55 remains conflicted. Quest 54's November 1 first-availability claim is stronger than later November 3/6? walkthrough mentions; keep Okina access, request acceptance and daily progress separate.
+
+The English-source evidence supports the conservative November 16 last-safe completion target for the five time-limited quest chains explicitly listed before the November 17 cutoff. Quest 53 is not established as time-limited. The November 27 XBSX-labelled selected-route Tanaka entry records a programme visit but supplies no item pair; do not invent an offer. The older Japanese-guidebook-derived calendar's contrary programme note is historical provenance only and is excluded from the active English-language pass. November's Neoseeker datebook is PC-labelled/indexed, TenSquare3 is XBSX-labelled/selected-route, Zoel is Vita-labelled, and RPG Site/SteamSolo do not state a console build. None is direct North American Switch capture.
+
+The formal 390-row classification, central coverage reconciliation and separate player-facing readiness gate remain pending. November remains OPEN; December remains BLOCKED.
 
 ## Player-facing walkthrough standard (adopted 2026-12-03)
 
