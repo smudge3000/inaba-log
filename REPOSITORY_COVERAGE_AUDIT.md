@@ -21,7 +21,7 @@ The original tree response contained 42 entries and 37 blobs before four researc
 
 Record counts below are structural counts from the checked-in source or the existing application coverage audit. They do not establish factual correctness, complete catalogues, platform verification or playthrough completion.
 
-**Current reconciled coverage (2026-12-03):** 306 dates × 13 categories = **3,978 cells**; status totals are **471 not researched, 799 indexed/unverified, 1,888 verified no-entry, 325 conditional, 89 conflicts, 18 save-dependent and 388 source-cross-checked**. The early 546 cells remain **462 / 8 / 41 / 6 / 4 / 0 / 25**; the 2,496-cell May–November subset is now **9 / 753 / 1,171 / 238 / 82 / 15 / 228**; the late 936 cells remain **0 / 38 / 676 / 81 / 3 / 3 / 135**. July closure contributes 403/403 classified cells with zero not-researched rows. Older totals later in this audit are historical snapshots, not current values.
+**Current reconciled coverage (2026-12-03):** 306 dates × 13 categories = **3,978 cells**; status totals are **471 not researched, 799 indexed/unverified, 1,888 verified no-entry, 324 conditional, 89 conflicts, 19 save-dependent and 388 source-cross-checked**. The early 546 cells remain **462 / 8 / 41 / 6 / 4 / 0 / 25**; the 2,496-cell May–November subset is now **9 / 753 / 1,171 / 237 / 82 / 16 / 228**; the late 936 cells remain **0 / 38 / 676 / 81 / 3 / 3 / 135**. July closure contributes 403/403 classified cells with zero not-researched rows. Older totals later in this audit are historical snapshots, not current values.
 
 ## 2. Data-module inventory
 
