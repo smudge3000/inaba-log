@@ -10,7 +10,7 @@
 
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
 
-## Authoritative current checkpoint - v0.8.25 live; September closed; October research in progress (2026-12-03)
+## Authoritative current checkpoint - v0.8.25 live; October closed; November research in progress (2026-12-03)
 
 ## Permanent player-facing walkthrough quality requirement — 2026-12-03
 
