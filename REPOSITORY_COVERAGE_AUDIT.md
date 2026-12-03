@@ -479,3 +479,7 @@ The 41-date December–February per-link candidate audit remains separate from t
 ## Full-game walkthrough-reference coverage recalculation — 2026-12-02
 
 The dedicated 306-date `walkthroughReferences` category currently totals **51 not researched / 164 indexed-unverified / 3 source conflicts / 88 source-cross-checked**. These four states sum to all 306 date rows. The 34 selected-route comparisons and 16 targeted Adachi checks remain separate partial/targeted evidence and are not counted as full-date verification. Search-indexed Neoseeker excerpts remain indexed/unverified where direct date-specific evidence is unavailable. This does not alter the 3,978-cell aggregate (1,417 / 435 / 1,504 / 166 / 100 / 12 / 344).
+
+## January outing independent gameplay evidence — 2026-12-02
+
+The January 14 and January 21 Yukiko scooter-ride records now include a separate timestamped PS4 gameplay observation showing the completed Hot Springs outings. This is independent cross-playthrough evidence for completed activity on those dates, not direct North American Switch capture. The existing GameFAQs Switch-indexed/Vita-body guide remains caveated. Invitation trigger, receipt and acceptance remain unestablished; the full 3,978-cell matrix is unchanged.
