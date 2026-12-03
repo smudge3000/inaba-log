@@ -1306,7 +1306,7 @@ Added `data/october-13-category-month-closure-audit.js`. All 31 October dates ha
 Keep the separate TenSquare3 Oct 12 Study and Oct 12 Kanji movie-outing index records distinct from Neoseeker's Oct 1 Kanji movie-text trigger candidate. Preserve Tanaka Oct 30/31 as a conflict over one matching bundle pair. Proceed chronologically to November 1–30, reusing existing November research.
 
 
-### November 2011 — 13-category month-level review closed (Dec 3)
+### November 2011 — source-scope review only; formal closure OPEN (Dec 3)
 
 Added `data/november-13-category-month-closure-audit.js`. All 30 dates reviewed across 13 categories (390 date/category cells). Key unresolved quest-date/prerequisite/reward conflicts, Nov16/17 cutoff wording, Nov22–24 invitation-state distinctions, Nanako visit dates through Nov27, source-scoped Tanaka and shop stock, selected-route jobs and metadata-only evening hangouts are preserved. No coverage ledger classifications or aggregate totals changed.
 
@@ -1484,13 +1484,13 @@ The exact final branch head and its matching GitHub Actions smoke run are record
 - Source conflicts, platform limits, conditional invitations, weather, shop stock, TV Shopping, Fusion Forecast and job shifts remain explicit.
 - Optional hangouts/outings remain metadata-only; seven-day future-detail boundary preserved.
 - August 403/403 closure and separate readiness PASS untouched. April/May skipped; June/July/August remain closed.
-- **October 2011 has 403/403 classifications and player-facing readiness PASS; final exact-head smoke verification is pending. November remains blocked and has not been started.**
+- **October 2011 has 403/403 classifications and player-facing readiness PASS; exact-head smoke #2056 passed 1,039/1,039. November 2011 is active and OPEN.**
 - PR #87 untouched. No merge or deployment.
 
 
 ## October 2011 formal closure — 2026-12-03
 
-October's 403 date/category cells are explicitly classified and reconciled to the central coverage grid. The separate player-facing readiness review is PASS with documented evidence limits. The full-grid status totals are now 702 / 607 / 1,870 / 310 / 87 / 14 / 388 across 3,978 cells. Exact-head smoke #2056 passed **1,039/1,039** on closure commit `9b595fd3fcabf773c104475ceb33e86da94956f3` ([run #2056](https://github.com/smudge3000/p0gger0n1/actions/runs/47205757087)). November is next eligible and has not been started.
+October's 403 date/category cells are explicitly classified and reconciled to the central coverage grid. The separate player-facing readiness review is PASS with documented evidence limits. The full-grid status totals are now 702 / 607 / 1,870 / 310 / 87 / 14 / 388 across 3,978 cells. Exact-head smoke #2056 passed **1,039/1,039** on closure commit `9b595fd3fcabf773c104475ceb33e86da94956f3` ([run #2056](https://github.com/smudge3000/p0gger0n1/actions/runs/47205757087)). November is active; the prior source-scope review is not the formal 390-row closure.
 
 
-Final gate: all October closure checks passed, including the exact-head 1,039/1,039 smoke run. November is next eligible, but no November research has begun.
+Final gate: all October closure checks passed, including the exact-head 1,039/1,039 smoke run. November research is active. The earlier category-level source review is being reconciled to explicit date-level classifications, the central coverage tracker and the separate player-facing readiness gate.
