@@ -91,8 +91,8 @@ const april2011CategoryAudit={
     books:{
       reviewedDates:aprilAuditDates,
       acquisitionDates:["2011-04-20"],
-      finding:"Yomenaido Bookstore opens April 20 and the datebook records a new-stock update. Exact item acquisition, stock and selected-route purchase are distinct; no purchase should be inferred.",
-      status:"dated_stock_anchor_indexed_item_level_followup_needed"
+      finding:"Yomenaido Bookstore adds Expert Study Methods (¥2,800), Beginner Fishing (¥1,600) and The Lovely Man (¥1,200) on April 20. Golden books remain on sale after later stock is added; the date is not an expiry deadline. The selected route purchases them, but availability, purchase and reading remain distinct.",
+      status:"three_golden_book_items_and_prices_cross_checked_no_auto_acquisition"
     },
     fusionForecast:{
       reviewedDates:aprilAuditDates,
@@ -109,8 +109,8 @@ const april2011CategoryAudit={
     shopStock:{
       reviewedDates:aprilAuditDates,
       positiveDates:["2011-04-18","2011-04-20","2011-04-28"],
-      finding:"April 18 Shiroku Store and Pub exchange additions are itemized in the follow-up; April 20 Golden bookstore stock is Expert Study Methods, Beginner Fishing and The Lovely Man; April 28 Daidara is a rainy-weather discount opportunity, not new inventory. Availability does not imply purchase or sufficient exchange materials.",
-      status:"dated_updates_indexed_inventory_open"
+      finding:"April 18 Golden Shiroku Store stock is itemized as eight items with prices; six Shiroku Pub exchanges have separate jewel requirements and a retained April 19/20 first-visit conflict; April 20 bookstore stock is itemized as three books with prices and Golden's non-expiring stock rule; April 28 Daidara is a rainy-weather discount opportunity, not new inventory. Stock, price, purchase/exchange and acquisition remain separate.",
+      status:"golden_stock_items_prices_and_exchange_prerequisites_reconciled_source_conflicts_preserved"
     },
     jobShifts:{
       reviewedDates:aprilAuditDates,
