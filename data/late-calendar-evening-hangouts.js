@@ -128,7 +128,7 @@ const lateCalendarEveningHangoutAudit = Object.fromEntries(
       status:"indexed_unverified",applicability:"conditional",value:candidates,
       candidateListIsExhaustive:false,
       detail:"Positive candidate rows transcribed from TenSquare3's per-Social-Link Optional Events tables. Conditions and sequence requirements are preserved. This does not establish all eligible dates, universal availability, or negative findings; ordinary nighttime rank-up candidates are separate.",
-      sources:["tenSquareOptionalEventsXbsx"]
+      sources:["tenSquareOptionalEvents"]
     }
   ])
 );
