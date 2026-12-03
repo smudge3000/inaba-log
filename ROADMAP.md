@@ -1550,3 +1550,12 @@ November remains OPEN. December remains BLOCKED. No implementation, tests, cover
 - Preserve November 27 as a source conflict. Do not infer an item pair or treat the missing table row as proof that the programme could not be viewed.
 - Full provenance, platform caveat and access details are recorded in SOURCES.md. No code, canonical data, formal classifications, coverage aggregates, UI, tests or save structures changed.
 - November remains OPEN; December remains BLOCKED.
+
+
+## November research follow-up — school-answer, Quest 54 and November 27 programme evidence (2026-12-03)
+
+- **November 1 school answer:** four directly inspected Golden/Vita answer references agree. The conflicting line in Zoel's walkthrough is likely legacy PS2-derived carryover; its own introduction says most of the guide is based on PS2 material and that copied errors remain. Keep the source-quality caveat, but do not treat that line as equal-weight Golden evidence.
+- **Quest 54:** RPG Site and the Vita Uruhara quest catalogue explicitly list November 1; Zoel's chronological guide also lists it. RagingTasmanian and Neoseeker record a November 3 route/daybook availability mention, while the Vita Activities index says November 6? and requires Okina City to be unlocked. November 1 is the best-supported earliest listed date, but actual access/acceptance remains conditional on Okina availability. Keep eligibility, access, acceptance and progress separate.
+- **November 27 programme:** a directly opened Vita walkthrough now also records the programme as viewable but says there is nothing useful for sale. This corroborates the XBSX selected-route viewing entry, but the Japanese-guidebook-derived calendar still omits the marker and the itemized Golden offer table has no November 27 pair. Do not invent an offer or claim the disagreement is fully resolved.
+- Full URLs, source dates, platform labels, access methods and exact source sections are recorded in the newest SOURCES.md supplement.
+- Research/documentation only. No code, canonical gameplay data, formal coverage classifications, central aggregates, UI, tests or save structures changed. November remains OPEN; December remains BLOCKED.
