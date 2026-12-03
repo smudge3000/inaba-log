@@ -118,15 +118,34 @@ const aprilOptionalOutingAudit = {
 
 const aprilMissableItemAudit = {
   date:"2011-04-17",
-  item:{name:"Yasogami High Jersey",category:"clothing/costume",acquisition:"Golden Calendar identifies it as an event acquisition after the Morooka handoff; hXcHector describes receiving new clothes after the evening permission-to-leave-home sequence and visiting the Central Shopping District gas station.",status:"story_event_acquisition_not_optional_shop_purchase"},
-  reconciliation:"The item-level identity is supported by the Golden Calendar. Preserve the source wording difference about the immediate handoff/location; do not represent it as a player-selected purchase or claim a separately missable shop window.",
+  item:{name:"Yasogami High Jersey",category:"clothing/costume",acquisition:"Golden Calendar identifies it as an event clothing acquisition after the Morooka handoff; hXcHector describes receiving new clothes after the evening permission-to-leave-home sequence and visiting the Central Shopping District gas station.",status:"story_event_acquisition_not_optional_shop_purchase"},
+  otherAcquisitions:[
+    {name:"Revival Bead",quantity:3,source:"tenSquareAprilXbsx",acquisition:"Teddie gives these when the protagonist enters Yukiko's Castle on April 17.",status:"story_reward_item"},
+    {name:"Peach Seed",quantity:5,source:"tenSquareAprilXbsx",acquisition:"Teddie gives these when the protagonist enters Yukiko's Castle on April 17.",note:"The walkthrough says one Peach Seed is needed for a later quest; retain at least one.",status:"story_reward_item_with_later_quest_reserve"},
+    {name:"Soul Drop",quantity:5,source:"tenSquareAprilXbsx",acquisition:"Teddie gives these when the protagonist enters Yukiko's Castle on April 17.",status:"story_reward_item"}
+  ],
+  cashReward:{amountYen:5000,source:"hxchectorApril",acquisition:"Yosuke gives the protagonist ¥5,000 for equipment shopping on April 17.",status:"story_cash_reward_not_a_purchase"},
+  reconciliation:"The April 17 acquisition record includes the Jersey, Teddie's three item rewards and Yosuke's ¥5,000 cash reward. Preserve the Jersey handoff/location wording difference. The item/cash grants are not player-selected purchases; retain the Peach Seed quest reserve. No separate optional shop-purchase deadline is established.",
   conditionalWindows:[
     {date:"2011-04-25",item:"White Miso",condition:"Only available before Yukiko is rescued."},
     {date:"2011-04-25",item:"Ginger Pork boxed-lunch preparation",condition:"Only available if Yukiko was rescued by April 24."},
     {date:"2011-04-29",item:"Yukiko's Castle rescue deadline",condition:"Final deadline; failure to rescue by this date triggers the game-over condition."}
   ],
   status:"item_identity_and_conditional_windows_reconciled_source_scope_preserved",
-  sources:["goldenCalendar","hxchectorApril","samuraiApril"]
+  sources:["goldenCalendar","hxchectorApril","samuraiApril","tenSquareAprilXbsx"]
+};
+
+const april29EarlyClearAudit = {
+  date:"2011-04-29",
+  indexedCandidate:{character:"Yosuke",eventType:"optional evening hangout",source:"tenSquareOptionalEvents",status:"indexed_candidate_only"},
+  evidence:[
+    {source:"goldenCalendar",claim:"April 29 evening is marked Living Room/story-occupied and is the Yukiko's Castle deadline."},
+    {source:"neoseekerApril",claim:"The indexed April 29 route says the evening is spent watching the Midnight Channel, with no other activity."},
+    {source:"hxchectorApril",claim:"If Yukiko is rescued early, the walkthrough says the player must still wait until April 29 to continue the story."}
+  ],
+  finding:"The independent calendar and selected walkthroughs support a story-occupied April 29 evening; hXcHector additionally says early rescue does not advance the story before April 29. None explicitly documents whether an early-clear save has a free evening or can/cannot trigger the indexed Yosuke optional event. Preserve the candidate and conflict; do not infer a universal block or a guaranteed event.",
+  status:"unresolved_early_clear_branch_not_explicitly_documented",
+  sources:["goldenCalendar","neoseekerApril","hxchectorApril","tenSquareOptionalEvents"]
 };
 
 const aprilShirokuExchangeAudit = {
@@ -160,6 +179,7 @@ const aprilReconciliationFollowup = {
   specialStudy:aprilSpecialStudyAudit,
   optionalOutings:aprilOptionalOutingAudit,
   missables:aprilMissableItemAudit,
+  april29EarlyClear:april29EarlyClearAudit,
   shirokuExchanges:aprilShirokuExchangeAudit,
   remainingGaps:[
     "The ordinary candidate overlay is a source comparison, not a complete or guaranteed roster; direct North American Switch date-by-date capture remains unavailable.",
@@ -167,11 +187,11 @@ const aprilReconciliationFollowup = {
     "April 29 early-dungeon-clear effect on the indexed Yosuke optional evening candidate remains unresolved.",
     "Special Study is source-scoped no-entry in TenSquare3's reviewed per-link index only; ordinary solo studying remains separate and Switch-wide absence is not claimed.",
     "The Daisuke day-off index row dated April 25 is retained as a date/weekday conflict; no April movie or scooter outing is listed in that index, but the broader optional-outing category is not universally closed.",
-    "April 17 Yasogami High Jersey is identified as a story-event acquisition rather than a discretionary purchase; preserve the source-specific handoff/location wording.",
-    "Six April 18 Shiroku Pub exchange requirements are itemized; April 18 stock unlock, earliest supported April 20 jewel visit, sufficient inventory, exchange action and acquisition remain distinct."
+    "April 17 item-level acquisitions now include the Yasogami High Jersey, Teddie's 3 Revival Beads / 5 Peach Seeds / 5 Soul Drops, and Yosuke's ¥5,000 cash reward; preserve the Peach Seed quest reserve and source-specific handoff wording.",
+    "Six April 18 Shiroku Pub exchange requirements are itemized. hXcHector's April 19 Pub visit is a bug-for-fishing-items trade, not a jewel-equipment exchange; the earliest jewel-exchange date remains unresolved, with a secondary Fandom April 20 claim."
   ],
-  sources:["goldenCalendar","neoseekerApril","samuraiApril","tenSquareOptionalEvents","tenSquareFusionForecast","gamefaqsActivitiesVita","megatenShirokuGolden","megatenYomenaidoGolden","questCompendiumJobs"],
-  lastChecked:"2026-12-03"
+  sources:["goldenCalendar","neoseekerApril","samuraiApril","tenSquareAprilXbsx","tenSquareOptionalEvents","tenSquareFusionForecast","gamefaqsActivitiesVita","hxchectorApril","fandomShirokuGolden","megatenShirokuGolden","megatenYomenaidoGolden","questCompendiumJobs"],
+  lastChecked:"2026-12-02"
 };
 
 if(typeof module!=="undefined") module.exports={
@@ -183,6 +203,7 @@ if(typeof module!=="undefined") module.exports={
   aprilSpecialStudyAudit,
   aprilOptionalOutingAudit,
   aprilMissableItemAudit,
+  april29EarlyClearAudit,
   aprilShirokuExchangeAudit,
   aprilReconciliationFollowup
 };
