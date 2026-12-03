@@ -8,6 +8,18 @@
 
 **Current reconciled baseline (2026-12-02):** 306 dates × 13 categories = **3,978 cells**. Status totals (not researched / indexed-unverified / verified no-entry / conditional / source conflict / save-dependent / source-cross-checked): **1,417 / 435 / 1,504 / 166 / 100 / 12 / 344**. The 42-date early block (546 cells) is **462 / 8 / 41 / 6 / 4 / 0 / 25**; the preserved 192-date May 23–November 30 block (2,496 cells) is **955 / 389 / 787 / 79 / 93 / 9 / 184**; the 72-date late block (936 cells) is **0 / 38 / 676 / 81 / 3 / 3 / 135**. Earlier aggregate snapshots retained below are historical and superseded by this full-application reconciliation.
 
+## April 11–30 reconciliation checkpoint — 2026-12-02
+
+April's 260-cell first-pass category review remains open. The current follow-up:
+- Source-scopes special Study as no-entry in TenSquare3's reviewed per-link index for April 11–30, while explicitly separating ordinary solo study.
+- Preserves the TenSquare3 Daisuke day-off row as a 04/25 Sunday versus actual Monday date conflict; it is not merged with the April 24 Strength phone trigger or April 25 evening candidate.
+- Identifies the April 17 Yasogami High Jersey as a story-event acquisition and preserves source-specific handoff/location wording.
+- Records April 25 White Miso and Ginger Pork conditions separately from the April 29 rescue deadline.
+- Itemizes six April 18 Shiroku Pub exchanges and jewel requirements, distinguishing stock date, earliest supported jewel visit, inventory sufficiency, exchange action and acquisition.
+- Retains unresolved April 24 route-specific phone rows and April 20/22/25/29 optional-evening discrepancies.
+
+This does not close April or change the 3,978-cell aggregate. Before May 1–22, finish source-scoped closure checks for ordinary candidates, optional outings, missables, classroom/cooking, bookstore acquisition, Shiroku Store inventory, job shifts and walkthrough references. Do not promote selected-route omissions to absence or claim direct North American Switch verification.
+
 ## 1. Purpose and scope authority
 
 This document establishes the full-game research foundation for Inaba Log. It supersedes earlier project statements that limited the daily calendar to May 23 onward or required separate authorization for December–January calendar research.
