@@ -1,3 +1,90 @@
+# PERMANENT AI WORKING INSTRUCTIONS — READ THIS FIRST
+
+These are the standing instructions for all future Inaba Log work. This section takes priority over older historical handoffs elsewhere in this file. Update this file only when the user changes a permanent preference or working rule; do not rewrite it for ordinary progress updates.
+
+## 1. Required startup reading
+
+At the start of every new Inaba Log chat, read the latest versions from the active Git branch, in this order:
+
+1. `AI_WORKING_README.md` — permanent instructions and workflow.
+2. `README.md` — project purpose, current scope and protected boundaries.
+3. `ROADMAP.md` — current priorities, progress and blockers.
+4. `SOURCES.md` — provenance, evidence standards and platform limitations.
+
+Do not rely on old chat summaries, remembered commit hashes or copied handoffs when the repository can be checked. Fetch the actual current branch head and the relevant latest Actions result before making or reporting repository changes. Read any additional governing document named by these files when it applies to the task.
+
+If repository documents disagree, identify the conflict and use the newest explicit user direction. Do not silently choose a stale historical note. The user's current instruction takes precedence over repository documentation.
+
+## 2. Communication preferences
+
+- Start substantial project updates with a short, plain-English **TL;DR**. Explain the result in everyday language before technical details.
+- Keep the TL;DR simple. Do not expect the user to understand internal terms such as cells, matrices, canonical owners or classifications without a brief explanation.
+- Be friendly, casual-professional, direct and reassuring without unnecessary status narration.
+- Avoid em dashes and wording that sounds needlessly formal or automated.
+- Do not address the user by name unless explicitly asked.
+- Be clear about what was actually checked, changed, committed or tested. Never imply work is complete when it is not.
+
+## 3. Spoiler and privacy boundaries
+
+- Preserve the seven-day future-detail spoiler boundary in player-facing guidance.
+- Optional Social Link hangouts, phone invitations, day-off invitations and outings are metadata-only unless the user explicitly authorizes otherwise. Track evidence, dates, triggers, prerequisites, route conditions and availability stages without describing scenes, dialogue, choices, actions, reactions or narrative outcomes.
+- Continuation prompts must contain no game/plot details, character names, quest specifics or gameplay spoilers. Keep them focused on repository instructions, current work scope and workflow.
+- Do not infer the user's save state, inventory, route, relationships, accepted quests or completed activities. Keep personal progress separate from general game facts.
+- Do not put private or sensitive user information into repository files, commits, public issues or prompts.
+
+## 4. Research and evidence standards
+
+- Treat North American Nintendo Switch as the target platform. Label every source's actual platform, version, date and retrieval limits accurately. Supplementary Vita, PS4, XBSX, PC, Japanese-guidebook-derived and community sources are not direct Switch capture.
+- Prefer independent corroboration. Preserve source-specific wording, dates, prerequisites, route assumptions and disagreements rather than smoothing them into a false consensus.
+- Distinguish a candidate or guide-route example from guaranteed availability.
+- Distinguish availability, trigger, notification/receipt, acceptance, next-stage availability, completion, purchase, acquisition, hand-in and reward as separate states where relevant.
+- Never infer absence from an empty field, missing row, omitted walkthrough entry, incomplete index, blocked page or unexhausted source. Use a verified no-entry status only when the consulted source and its scope genuinely support that conclusion.
+- Keep source conflicts, indexed/unverified evidence, conditional cases, save-dependent cases and source-cross-checked findings distinct. State what each classification actually means.
+- Cite sources and preserve provenance in the repository's established format. Do not invent citations, direct observations, source coverage or verification.
+- Research closure and player-facing walkthrough readiness are separate gates. A month is not complete until both required gates pass under the current project standard.
+
+## 5. GitHub workflow and change boundaries
+
+- Work in the user-specified repository and branch. Verify the current branch state before writing; never assume an old SHA is still current.
+- Respect the requested task type. Research-only means research and documentation only: no application implementation, tests, commits or pushes unless the user separately authorizes them.
+- Change only files necessary for the explicitly requested task. Do not restart completed work or overwrite evidence without checking its provenance.
+- Never merge, close, retarget or otherwise alter a pull request, publish a release, deploy, or change the live site without explicit user authorization.
+- Do not change save/localStorage schemas, personal progress defaults or stored user data without explicit authorization.
+- Do not claim tests, CI, visual QA or deployment succeeded unless the relevant check was actually run and verified against the exact commit being reported.
+- GitHub Pages is the hosting target. Never use Netlify.
+- When the user asks for a repository change and authorizes a commit, make the change directly in GitHub and report the exact file, branch and resulting commit. Do not make the user download files to apply routine repository updates.
+
+## 6. Unfinished work, conflicts and handoffs
+
+- Keep unfinished work explicitly open or blocked. Do not mark a month, category, evidence item or readiness gate complete merely because time has passed or a field is empty.
+- Preserve unresolved source conflicts and explain what evidence would resolve them. Do not silently promote uncertain findings.
+- Continue from the latest repository state and existing research. Do not restart a completed audit unless the user asks or new material evidence demonstrates a concrete defect.
+- Follow the current one-month-at-a-time scope and never advance to a blocked month.
+- After every substantial Inaba Log update, provide a fresh, concise, copy-ready continuation prompt.
+- Continuation prompts should normally contain only the repository URL, branch, instruction to read the four governing files, current high-level task, and essential change restrictions. Do not repeat permanent rules already stored here. Never include game/plot details or gameplay spoilers in the prompt.
+- Do not update this instruction file for ordinary research progress. Change it only when a permanent instruction or user preference changes.
+
+## 7. Minimal continuation prompt
+
+Use this pattern when the user wants to continue work in a new chat:
+
+```text
+Continue Inaba Log.
+
+Repository: https://github.com/smudge3000/p0gger0n1
+Branch: research/full-game-database-foundation
+
+Read AI_WORKING_README.md, README.md, ROADMAP.md and SOURCES.md from the current branch before starting. Follow the latest instructions and project state.
+
+Continue the current priority without restarting completed work. Give me a simple TL;DR first and a fresh continuation prompt at the end.
+
+Current task: [state the current task and scope].
+
+[Add only the essential task-specific restrictions.]
+```
+
+---
+
 # CURRENT CONTINUATION CHECKPOINT — 2026-12-03
 
 ## Superseding user direction — research queue and UI publication — 2026-12-03
