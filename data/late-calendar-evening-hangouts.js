@@ -50,7 +50,7 @@ const lateCalendarEveningHangoutGroups = [
   ]},
   {character:"Naoto",arcana:"Fortune",groups:[
     {sequence:"A",dates:["12/10","12/14","12/21"]},
-    {sequence:"B",dates:["12/17","12/21"],requiresPreviousEvent:true},
+    {sequence:"B",dates:["12/17","12/21"]},
     {sequence:"C",dates:["12/17","12/21"],relationshipCondition:"Rank 9/10 (Romance)"},
     {sequence:"A",dates:["01/11","01/14","01/18","01/21","01/25","01/28"]},
     {sequence:"B",dates:["01/14","01/18","01/21","01/25","01/28"],requiresPreviousEvent:true},
@@ -64,7 +64,7 @@ const lateCalendarEveningHangoutGroups = [
   ]},
   {character:"Kou",arcana:"Strength",route:"Basketball",groups:[
     {sequence:"A",dates:["12/12"],rankCondition:"Below Rank 4, or Above Rank 9"},
-    {sequence:"B",dates:["12/19"],rankCondition:"Below Rank 4, or Above Rank 9",requiresPreviousEvent:true,requiresSkippedDate:"12/12"},
+    {sequence:"B",dates:["12/19"],rankCondition:"Below Rank 4, or Above Rank 9",requiresSkippedDate:"12/12"},
     {sequence:"A",dates:["01/16","01/23","01/30"],rankCondition:"Below Rank 4, or Above Rank 9"},
     {sequence:"A",dates:["02/02","02/04"],rankCondition:"Below Rank 4, or Above Rank 9",sourceDateAnomaly:"The source prints 03/01 in this February group; retained separately below, not normalized."}
   ]},
@@ -76,8 +76,8 @@ const lateCalendarEveningHangoutGroups = [
   {character:"Ai",arcana:"Moon",groups:[
     {sequence:"A",dates:["12/13"]},
     {sequence:"A",dates:["12/20"],rankCondition:"Below Rank 5"},
-    {sequence:"B",dates:["12/20"],rankCondition:"Above Rank 6",requiresPreviousEvent:true},
-    {sequence:"C",dates:["12/20"],relationshipCondition:"Rank 10 (Romance)",requiresPreviousEvent:true},
+    {sequence:"B",dates:["12/20"],rankCondition:"Above Rank 6"},
+    {sequence:"C",dates:["12/20"],relationshipCondition:"Rank 10 (Romance)"},
     {sequence:"A",dates:["01/10","01/17","01/24","01/31"]},
     {sequence:"A",dates:["02/01","02/03","02/04"]},
     {sequence:"B",dates:["02/01","02/03","02/04"],relationshipCondition:"Rank 10 (Romance)"}
