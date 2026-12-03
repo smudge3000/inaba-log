@@ -2234,3 +2234,25 @@ The February 13/14 Valentine's invitation timing remains a source conflict. Do n
 | `neoseekerApril` | [Neoseeker April walkthrough](https://www.neoseeker.com/p4golden/April) | Search-indexed daily sections and date-specific daytime/nighttime candidate lists. Direct page retrieval failed during this pass; selected-route actions and omissions are not exhaustive availability evidence. |
 | Existing `megaten-golden-calendar` | [Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) | April schedule, weather, activity slots, Social Link availability matrix and dated shop/event anchors. The page explicitly warns that the Japanese-guidebook-derived dates may be wrong and availability conditional. |
 | Supplementary April chronology | [Privespa April 18–29 schedule](https://privespa.org/p4g/story/04180429.html); [GameWith April schedule](https://gamewith.jp/persona4/538211) | Used only to compare date/slot availability and selected-route activity; neither is treated as a complete optional-event roster or direct Switch observation. |
+
+
+## April 2011 candidate and acquisition follow-up — 2026-12-03
+
+- **Neoseeker — Persona 4 Golden April walkthrough:** https://www.neoseeker.com/p4golden/April  
+  Search-indexed daily sections were available for April 18–29, including daytime/nighttime candidate pools and the April 24 Strength invitation. Direct page retrieval remains blocked in this research session. Treat candidate lists as that guide's route-specific roster, not exhaustive Switch availability.
+- **SAMURAI GAMERS — Persona 4 Golden April walkthrough:** https://samurai-gamers.com/persona-4-golden/p4g-april-walkthrough/  
+  Directly inspected. Cross-checks date/weather summaries, daily story and Social Link anchors, classroom answers, cooking, forecasts and the April 29 deadline. It is a selected monthly summary, not an exhaustive candidate roster.
+- **TenSquare3 — Daily Fusion Forecast:** https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/daily-fusion-forecast  
+  XBSX-labelled shared Golden reference. Its April 18–29 forecast dates/effects agree with the Japanese-guide-derived Golden Calendar and SAMURAI GAMERS. Not direct North American Switch capture.
+- **TenSquare3 — Social Links Optional Events:** https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses  
+  XBSX-labelled shared Golden per-link event index. Used only for optional-event date, route, sequence and rank/relationship metadata; no event narrative is recorded.
+- **GameFAQs — Activities (Vita):** https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/activities  
+  Explicitly Vita-labelled. Supplementary item/job/forecast evidence only. Its April forecast wording ("Ghoul or Orobas" and "Cu Sith or Orobas") and April 23 Pub Dishwasher date conflict with Golden-specific references; do not silently transfer these claims to Switch.
+- **Megami Tensei Wiki — Shiroku Store / Pub:** https://megatenwiki.com/wiki/Shiroku_Pub  
+  Golden-specific stock and jewel-exchange availability tables. Stock availability is not evidence of purchase or sufficient exchange materials.
+- **Megami Tensei Wiki — Central Shopping District / Yomenaido Bookstore:** https://megatenwiki.com/wiki/Yomenaido_Bookstore  
+  Golden-specific bookstore additions from April 20: Expert Study Methods, Beginner Fishing and The Lovely Man. Availability does not imply purchase.
+- **Quest Compendium — Part-Time Jobs:** https://questcompendium.com/guides/persona-4-golden/part-time-jobs/  
+  Current guide page states that job applications open April 23 and describes at-home jobs and Daycare Assistant weekday/weather rules. The page itself reports 0/9 facts confirmed against sources and says the rest are being checked; use only as supplementary cross-check, not sole authority.
+
+April 25 correction: the Golden Calendar's availability matrix marks Strength at Night; Neoseeker lists Kou/Daisuke as night candidates. The prior early-hangout date audit has been corrected from a matrix discrepancy to time-slot support. The exact optional event remains metadata-only and unverified.
