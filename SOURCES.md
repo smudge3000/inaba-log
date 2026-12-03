@@ -2036,3 +2036,17 @@ The detailed transcription and reconciliation are in `data/october-date-level-re
 The added quest date conflicts are Q48–50: RPG Site Oct 8 versus Zoel/Hurricanehaon route and Golden calendar Oct 12; Q51–52: RPG Site Oct 9 versus Zoel/Hurricanehaon route and Golden calendar Oct 13. Quest 46's Part 2/Part 3 label/date chain remains unresolved. Q53 is listed for Oct 31, requires Q52 and rewards 3 Super Sonic. RPG Site also identifies a mutually exclusive Power Castle item-drop condition between Q47 (Power Rocks) and Q51 (Fine Coal). Preserve this as an acquisition-state constraint.
 
 Additional conflicts: Fortune's Oct 21 flag/prerequisites versus Oct 22 Golden-calendar unlock and selected-route Rank 1; male Gekkou Uniform Oct 20 (TenSquare3) versus Oct 24 (Zoel/Vita checklist). Exam rewards are conditional on actual placement and NPC interaction. No direct North American Switch capture is established by these sources.
+
+
+## October Tanaka, books and optional-activity metadata (Dec 2)
+
+Added `data/october-shop-book-optional-metadata-followup.js` with source sections:
+
+- TenSquare3 Tanaka's Amazing Commodities: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/tanakas-amazing-commodities — October offers lines 298–327; mechanics lines 184–188. XBSX-labelled shared Golden guide.
+- Megami Tensei Wiki Tanaka's Amazing Commodities: https://megatenwiki.com/wiki/Tanaka%27s_Shady_Commodities — Golden table lines 70–82. Lists Oct 2/9/16/23, omits Oct 30.
+- TenSquare3 Books: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/books — Catching Bugs and Home Gardening date-order rows lines 214–221; Who Am I? and Farewell to Man lines 249–260. XBSX-labelled shared Golden guide.
+- Megami Tensei Wiki Catching Bugs: https://www.megatenwiki.com/wiki/Catching_Bugs — confirms 3 chapters, ¥1,800 and June 11 bookstore start.
+- TenSquare3 Optional Events: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses — Magician October rows lines 318–340; Priestess October rows lines 512–538. Activity rows are recorded as metadata only.
+- TenSquare3 October: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/october — Oct 2 lines 211–227; Oct 12 lines 442–465; Oct 13 lines 476–515.
+
+Preserve Oct 2 Tanaka bundle label discrepancy (Bait in both Tanaka resource tables versus Bread Crumbs in daily route). Oct 30 Tanaka offers remain single-source. Farewell to Man's Oct 12 date is repeated in both TenSquare3 Books table orderings but does not resolve Oct 9 Vita or Oct 10 Golden item-page claims. The Oct 12 versus Oct 13 study date/roster conflict is preserved. No ordinary shop inventory snapshot or direct North American Switch observation was found in this batch.
