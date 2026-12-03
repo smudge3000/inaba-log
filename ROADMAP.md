@@ -1201,3 +1201,9 @@ January 14/21 Yukiko Hot Springs completion is now independently observed in tim
 ## October Social Link, books and job evidence follow-up (2026-12-02)
 
 Added `data/october-social-link-books-jobs-evidence-audit.js` as a research-only supplement. It records cross-source Adachi candidate dates (Oct 6, 12, 21, 24, 26); selected/automatic rank markers; Naoto/Fortune activation evidence (Oct 21 guide first-day versus Oct 22 Golden calendar unlock marker); selected-route reading sessions; the Oct 9 Farewell to Man acquisition and ambiguous Oct 12 walkthrough book entry; and weekday/weather-derived job candidates with explicit prerequisites and story-slot caveats. These are candidate/evidence records, not guaranteed player-save availability. October remains open across the 13-category date-level audit. No aggregate status changed.
+
+
+
+## October date-level reconciliation follow-up — 2026-12-02
+
+Added `data/october-date-level-reconciliation-followup.js`. It transcribes the October Golden-calendar availability matrix as raw conditional labels (not guaranteed interactions), cross-checks automatic and selected-route rank markers, and retains the Fortune Oct 21/22 activation conflict. Book evidence now identifies three competing Farewell to Man sale dates (Oct 9 Vita item list; Oct 10 Golden item page; Oct 12 XBSX-labelled guide) and an incomplete Catching Bugs chapter/session trail. Job candidates have been filtered against the calendar's exact weather and free-time slots; no shift is confirmed without accepted-job and stat state. October 1 Quest 46 Part 2/Part 3 wording conflict is preserved. October remains incomplete; no coverage totals changed.
