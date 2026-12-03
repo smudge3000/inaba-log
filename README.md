@@ -584,3 +584,6 @@ The existing Daily Plan renderer is reused. The central coverage grid, datebook 
 **Protected boundaries:** August's 403/403 monthly closure and separate PASS readiness audit remain untouched; April/May remain skipped; June/July remain closed; October has not been started; PR #87 is untouched; no merge or deployment was performed.
 
 **Current gate:** September research closure and player-facing readiness are PASS. The exact-head smoke suite passed **1,020/1,020** on the closure commit. October 2011 is next eligible and has not been started.
+
+
+The final exact-head verification is bound to the current branch head; fetch the latest successful Actions run before continuing work.
