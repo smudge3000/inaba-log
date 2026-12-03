@@ -198,7 +198,7 @@ const januaryOutingInvitationEvidenceAudit = [
     consolidatedSource:"tenSquareSocialActivities", independentSource:"gamefaqsSwitchListedVitaGuide",
     gamefaqsGuideStatement:"Yukiko is available for a scooter ride today.",
     activityAvailability:"gamefaqs_vita_guide_availability_only", availabilityDateConfirmed:true, invitationTrigger:"not_established", invitationReceipt:"not_established", acceptanceAction:"not_established", acceptedOuting:"not_established", completedOuting:"not_established",
-    detail:"TenSquare3's consolidated list calls this a Yukiko Bike Ride. A GameFAQs walkthrough page indexed under Nintendo Switch, whose guide body identifies itself as Vita independently lists Yukiko as available for a scooter ride on January 14. This cross-checks the outing date/availability, not an invitation trigger, received message, acceptance action or completed ride."
+    detail:"TenSquare3's consolidated list calls this a Yukiko Bike Ride. A GameFAQs walkthrough page indexed under Nintendo Switch, whose guide body identifies itself as Vita, lists Yukiko as available for a scooter ride on January 14. This cross-checks the outing date/availability, not an invitation trigger, received message, acceptance action or completed ride."
   },
   {
     date:"2012-01-21", type:"scooter_ride", sourceTerm:"Bike Ride", character:"Yukiko",
@@ -214,7 +214,7 @@ const januaryOutingInvitationEvidenceAudit = [
     consolidatedSource:"tenSquareSocialActivities", independentSource:"vitaSpeedrunGuide", movieCatalogueSource:"tenSquareMoviesAndDollsXbsx", dailyRouteSource:"tenSquareJanuaryXbsx",
     dailyRouteStatement:"The detailed TenSquare3 January walkthrough explicitly says to watch Obatar with Naoto at 30 Frame on January 30.",
     independentWalkthroughStatement:"The independent PS Vita speedrun guide lists Movie: Naoto on January 30.",
-    gamefaqsGuideStatement:"The reviewed Switch walkthrough lists a Kanji scooter-ride candidate and study opportunity on January 30; it does not list a Naoto movie outing in its selected route.",
+    gamefaqsGuideStatement:"The GameFAQs guide page (Switch-indexed, but with a Vita walkthrough body) lists a Kanji scooter-ride candidate and study opportunity on January 30; it does not list a Naoto movie outing in its selected route.",
     activityAvailability:"selected_route_action_performed_in_walkthrough", availabilityDateConfirmed:true, invitationTrigger:"not_established", invitationReceipt:"not_established", acceptanceAction:"not_established", acceptedOuting:"selected_route_walkthrough_action", completedOuting:"selected_route_action_in_source_walkthrough",
     detail:"The consolidated Social Activities Breakdown and detailed TenSquare3 January walkthrough place the Naoto / Obatar movie outing on January 30, and the daily route explicitly performs it. An independent PS Vita speedrun guide also lists Movie: Naoto on January 30. The Movies & Dolls section identifies Obatar as the January film. The GameFAQs guide's selected route lists other daytime choices, but that omission is not proof of unavailability. The outing date/character is cross-checked; the inbound invitation trigger, receipt and acceptance action remain unestablished."
   },
