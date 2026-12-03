@@ -2811,3 +2811,50 @@ This gives a plausible, but unconfirmed, explanation for the existing disagreeme
 - Megami Tensei Wiki, [Calendar in Persona 4 Golden](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden): Japanese-guidebook-derived Golden calendar; its November 27 row omits a shopping marker. The page's own date/availability caveat remains applicable.
 
 No item-level offer, order or delivery on November 27 is verified. No direct North American Switch observation or player-save state was used. November remains OPEN; December remains BLOCKED.
+
+
+## November source follow-up — November 1 school-answer correction, Quest 54 date reconciliation and November 27 programme evidence (2026-12-03)
+
+Research/documentation only. This adds source comparisons; it does not assign formal November date/category classifications, change canonical data or central coverage totals, or complete the player-facing readiness review. No direct North American Nintendo Switch capture was made.
+
+### November 1 school-answer discrepancy
+
+Four directly inspected Golden/Vita answer references agree on the November 1 classroom answer:
+- [RPG Site — Persona 4 Golden school answers](https://www.rpgsite.net/feature/9825-persona-4-golden-answers-school-class-quiz-classroom-test-and-exam-questions-and-solutions), directly opened December 3; November/December section, lines 207–210.
+- [PC Gamer — Persona 4 Golden classroom answers](https://www.pcgamer.com/persona-4-golden-classroom-quiz-answers/), directly opened December 3; November section, lines 676–699.
+- [VGKAMI — Complete Classroom Answers Guide](https://vgkami.com/persona-4-golden-complete-classroom-answers-guide/), directly opened December 3; November section, lines 121–138.
+- [GameFAQs — School Questions Guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/68731), directly opened December 3; explicitly Vita-labelled, November table, lines 230–247.
+
+A conflicting November 1 lesson appears in [Zoel's GameFAQs walkthrough](https://gamefaqs.gamespot.com/ps4/370927-persona-4-golden/faqs/64387), at lines 5059–5061. Although the GameFAQs page is listed under PS4, the guide body identifies itself as a Vita walkthrough (lines 121–124) and explicitly says most of its content is based on the PS2 guide, with new content revised from Vita (lines 174–198). The conflicting November 1 entry therefore appears to be a carried-over legacy entry rather than an equally supported Golden answer. The same walkthrough also lists the correct November 1 datebook context elsewhere, so do not use that one copied lesson line to override the four agreeing Golden/Vita answer references.
+
+**Assessment:** the Golden-specific November 1 answer is strongly cross-supported. Retain the Zoel line as a source-quality caveat, not as an unresolved equal-weight answer conflict. This is still guide evidence, not direct Switch observation.
+
+### Quest 54 earliest availability versus selected-route appearance
+
+The directly inspected quest references give competing date presentations:
+- [RPG Site — Persona 4 Golden Quests Guide](https://www.rpgsite.net/feature/9890-persona-4-golden-quests-guide-complete-quest-walkthroughs-and-rewards): directly opened December 3; Quest 54 entry lists November 1 and places the request-giver in Okina City (lines 283–286).
+- [GameFAQs — Uruhara Quest Guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/67176): directly opened December 3; explicitly Vita-labelled; Quest 54 says “Starting 11/1,” no quest prerequisite, and describes the Okina request and later follow-up steps (lines 632–644).
+- [GameFAQs — Zoel chronological walkthrough](https://gamefaqs.gamespot.com/ps4/370927-persona-4-golden/faqs/64387): directly opened December 3; the page is listed under PS4 but the guide body identifies itself as Vita and notes substantial PS2-derived material. Its November 1 entry lists Quest 54 as available (lines 5051–5076).
+- [GameFAQs — RagingTasmanian walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/65652): directly opened December 3; explicitly Vita-labelled; its November 3 daily entry says Quest 54 is available that day (lines 8728–8745).
+- [Neoseeker — November walkthrough](https://www.neoseeker.com/p4golden/November): search-indexed excerpt says Quest 54 is available on November 3; direct page retrieval remains unavailable.
+- [GameFAQs — Activities 100% Guide](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/activities): directly opened December 3; explicitly Vita-labelled; its Quest 54 row gives “November 6th?” with a question mark and lists unlocking Okina City as a requirement (lines 343–357).
+
+**Assessment:** November 1 is the best-supported earliest listed availability date because the Golden-specific RPG Site quest guide and the Vita quest catalogue both explicitly date the quest to November 1, with a further chronological guide also listing it that day. November 3 is a later daybook/selected-route availability mention, not proof of first availability. The November 6? Activities entry is explicitly uncertain and ties access to unlocking Okina City. Keep first eligibility, Okina access, actual request acceptance and subsequent daily progress distinct. The evidence does not establish that every save can accept the request on November 1; scooter-route access remains a condition. Do not erase the November 3 and November 6? source claims.
+
+### November 27 shopping-programme viewing versus item availability
+
+A further direct source now supports the distinction between programme viewing and useful purchase availability:
+- [GameFAQs — RagingTasmanian Vita walkthrough](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/65652): directly opened December 3; explicitly Vita-labelled; its November 27 entry says the shopping programme can be watched but has nothing useful for sale (lines 9642–9646).
+- [TenSquare3 — November daily walkthrough](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/november): XBSX-labelled shared Golden guide; its selected-route November 27 entry records watching the programme.
+- [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden): Japanese-guidebook-derived calendar; its November 27 row has no shopping-programme marker. The page itself warns that date and availability discrepancies can occur.
+- [Megami Tensei Wiki — Tanaka's Amazing Commodities](https://megatenwiki.com/wiki/Tanaka%27s_Amazing_Commodities): directly opened December 3; the itemized Golden offer table lists November 6, 13 and 20, then resumes January 10, with no November 27 item pair. Its shared P4/P4G mechanics text is not sufficiently version-specific to prove the Golden or Switch broadcast state.
+
+**Assessment:** the additional Vita walkthrough corroborates that a November 27 programme-viewing entry exists in another selected route, while also saying it offers nothing useful. This makes programme viewing more plausible than the calendar omission alone suggested, but it does not establish the actual broadcast state on every route or identify any November 27 item pair. Retain the calendar/source discrepancy and the item-level gap. Do not invent an offer or classify an empty offer-table row as proof that no broadcast occurred.
+
+### Research impact and limits
+
+- November 1 classroom-answer evidence is now strongly reconciled; the contrary Zoel line is downgraded because the guide itself discloses substantial PS2-derived carryover.
+- Quest 54's earliest listed availability now favours November 1, conditional on Okina access; later November 3 and uncertain November 6? route records remain visible.
+- November 27 programme viewing has an additional Vita walkthrough reference, but the exact offer remains unverified and the Golden Calendar still disagrees.
+- No formal November date/category status, central coverage total, canonical data, UI, test, player-save state or readiness result changed.
+- No North American Switch capture was made. November remains OPEN; December remains BLOCKED.
