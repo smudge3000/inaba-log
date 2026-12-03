@@ -693,3 +693,8 @@ Added `data/october-ordinary-rankup-date-overlay.js`, covering October 1–31. I
 The ordinary rank-up date overlay was corrected using Privespa's independent daily chronology: the midterm dates are Oct 14–15 and Oct 17–20, not Oct 14–20 continuously. Oct 16 is a non-exam Sunday with separate phone invitation and special-invite records. Oct 20 retains an after-school free-action slot although its evening is occupied; normal daytime candidate generation is therefore suppressed only on Oct 14, 15 and Oct 17–19. The Oct 20 selected-route candidate list remains separately visible.
 
 Added `data/october-phone-invitation-state-crosscheck.js` for Oct 2, 16, 23 and 31. It records caller/conditional caller, trigger and receipt evidence, acceptance branches, activity availability, costume condition and unresolved phone type without any scene content. The Oct 2 follow-up bonus does not establish the original trigger. Oct 23 preserves the Chie/Rise rank-dependent caller and Ride branch. No coverage-cell classification or aggregate changed; October remains incomplete.
+
+
+## October Tanaka broadcast-date conflict update (Dec 3)
+
+Added `data/october-tanaka-date-conflict-followup.js`. The item pair is stable across the references: Ryugu Stone + Diet Food x2 (¥14,000), or Bead Melon + Scapegoat Eggplant (¥9,800). The date is not stable: TenSquare3 and other indexed references list Oct 30, while Game8 and AppMedia list Oct 31. Game8's Tanaka mechanics description says the programme is normally Sunday-only, making its Oct 31 compensatory-holiday date especially important to preserve rather than normalize. This supersedes the earlier single-source note for Oct 30. No coverage cell or aggregate changed.
