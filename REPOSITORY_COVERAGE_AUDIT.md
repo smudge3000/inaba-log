@@ -474,3 +474,8 @@ April 22, April 29 and May 1 remain route/source conflicts with different explan
 January 14/21 Yukiko scooter rides are availability-only; January 30 Naoto/Obatar and January 31 Rise Hot Springs are actions performed in a selected TenSquare3 route. The evidence model keeps activity date/availability, inbound trigger, receipt, acceptance and source-route performance distinct. No invitation chain has been established and no trigger was inferred.
 
 The 41-date December–February per-link candidate audit remains separate from the February 1/2 three-character final-hangout groups. The Strength 03/01 raw-date anomaly remains unnormalized. No 3,978-cell totals changed.
+
+
+## Full-game walkthrough-reference coverage recalculation — 2026-12-03
+
+The dedicated 306-date `walkthroughReferences` category currently totals **51 not researched / 164 indexed-unverified / 3 source conflicts / 88 source-cross-checked**. These four states sum to all 306 date rows. The 34 selected-route comparisons and 16 targeted Adachi checks remain separate partial/targeted evidence and are not counted as full-date verification. Search-indexed Neoseeker excerpts remain indexed/unverified where direct date-specific evidence is unavailable. This does not alter the 3,978-cell aggregate (1,417 / 435 / 1,504 / 166 / 100 / 12 / 344).
