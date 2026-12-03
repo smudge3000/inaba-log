@@ -88,6 +88,7 @@ const calendarCoverageSourceLabels = {
   neoseekerFebruary: "Neoseeker Persona 4 Golden February walkthrough (search-indexed excerpt; direct retrieval blocked)",
   neoseekerMarch: "Neoseeker Persona 4 Golden March walkthrough (search-indexed excerpt; direct retrieval blocked)",
   zoelGameFAQsPS4: "Zoel/GameFAQs Golden guide listed under PS4; guide body identifies Vita",
+  privespaOctober: "Privespa Japanese Persona 4 Golden October chronology (supplementary; not direct Switch capture)",
   rpgSiteSwitchPort: "RPG Site Persona 4 Golden Switch port review (broad parity only)",
   slashGearSwitchPort: "SlashGear Persona 4 Golden Switch review (broad parity only)",
   gamefaqsDecemberXbsx: "GameFAQs TenSquare3 Persona 4 Golden December walkthrough (XBSX-labelled shared Golden reference)",
@@ -1781,7 +1782,7 @@ function calendarCoverageForDate(date) {
     }
     const septemberClassroomApplicability = key === "classroomCooking" && month === "09" && septemberClassroomCookingAudit[date] ? (septemberClassroomCookingAudit[date].status === "conditional_entry" ? "conditional" : septemberClassroomCookingAudit[date].status === "verified_no_entry" ? "not_applicable" : "available") : null;
     let finalApplicability = septemberClassroomApplicability || (lateCanonicalClassroom ? (answers.length ? "available" : "not_applicable") : lateCanonicalBooks ? (datedBooks.length ? "available" : "not_applicable") : evidenceCell?.applicability || record?.categoryApplicability?.[key] || calendarCoverageDateApplicability(date,key));
-    const monthlyCell = month === "08" ? augustMonthlyCategoryEvidenceAudit[date]?.[key] : month === "09" ? septemberMonthlyCategoryEvidenceAudit[date]?.[key] : null;
+    const monthlyCell = month === "08" ? augustMonthlyCategoryEvidenceAudit[date]?.[key] : month === "09" ? septemberMonthlyCategoryEvidenceAudit[date]?.[key] : month === "10" && key !== "fusionForecast" ? octoberMonthlyCategoryEvidenceAudit[date]?.[key] : null;
     if (monthlyCell) {
       finalStatus = monthlyCell.status;
       finalApplicability = monthlyCell.applicability;

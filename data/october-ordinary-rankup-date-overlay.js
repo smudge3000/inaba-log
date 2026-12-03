@@ -5,7 +5,7 @@
 const octoberOrdinaryRankupDateOverlay = {
   scope:{
     dates:["2011-10-01","2011-10-31"],
-    status:"31_date_weekday_weather_story_exam_intersection; source_conflicts_retained",
+    status:"31_date_weekday_weather_exam_and_actual_free_time_slot_intersection; source_conflicts_retained",
     changesCoverageLedger:false,
     targetPlatform:"North American Nintendo Switch",
     ruleReferencePlatform:"TenSquare3 XBSX-labelled shared Golden guide; not direct Switch capture",
@@ -25,6 +25,260 @@ const octoberOrdinaryRankupDateOverlay = {
     exams:"The daily chronology identifies exams on Oct 14, 15 and Oct 17–20. Oct 16 is a Sunday with a separate phone invitation and special invite marker, not an exam day. Oct 20 retains an after-school free-action slot, while its evening is occupied. Suppress normal daytime candidates only on Oct 14, 15 and Oct 17–19.",
     preExam:"The weekly-rule source excludes Strength and Sun the week before exams; the independent chronology labels Oct 7 as one week before the midterms. Oct 7–13 is used as the week-before window, but the rule remains a general schedule condition rather than Switch-specific capture.",
     rescue:"October 5 is the current rescue deadline. It is flagged separately rather than treated as a normal free-time appointment."
+  },
+  slotAvailabilityReconciliation:{
+    source:"data/late-calendar.js October 2011 encoded free-time schedule, derived from the Golden Calendar matrix; source is guidebook-derived, not direct Switch capture.",
+    semantics:{available:"free-time slot",unavailable:"ordinary free-time slot restricted",home_only:"home-only evening; outside appointments unavailable",conditional:"slot depends on the optional activity or current save condition"},
+    dates:[
+  {
+    "date": "2011-10-01",
+    "daySlot": "available",
+    "nightSlot": "conditional",
+    "dayRuleCandidatesActionable": true,
+    "nightRouteCandidatesActionable": false,
+    "note": "Daytime rule candidates may be considered, subject to rank, weather, route and save gates."
+  },
+  {
+    "date": "2011-10-02",
+    "daySlot": "available",
+    "nightSlot": "conditional",
+    "dayRuleCandidatesActionable": true,
+    "nightRouteCandidatesActionable": false,
+    "note": "Daytime rule candidates may be considered, subject to rank, weather, route and save gates."
+  },
+  {
+    "date": "2011-10-03",
+    "daySlot": "available",
+    "nightSlot": "conditional",
+    "dayRuleCandidatesActionable": true,
+    "nightRouteCandidatesActionable": false,
+    "note": "Daytime rule candidates may be considered, subject to rank, weather, route and save gates."
+  },
+  {
+    "date": "2011-10-04",
+    "daySlot": "available",
+    "nightSlot": "conditional",
+    "dayRuleCandidatesActionable": true,
+    "nightRouteCandidatesActionable": false,
+    "note": "Daytime rule candidates may be considered, subject to rank, weather, route and save gates."
+  },
+  {
+    "date": "2011-10-05",
+    "daySlot": "available",
+    "nightSlot": "home_only",
+    "dayRuleCandidatesActionable": true,
+    "nightRouteCandidatesActionable": false,
+    "note": "Daytime rule candidates may be considered, subject to rank, weather, route and save gates."
+  },
+  {
+    "date": "2011-10-06",
+    "daySlot": "unavailable",
+    "nightSlot": "available",
+    "dayRuleCandidatesActionable": false,
+    "nightRouteCandidatesActionable": true,
+    "note": "The daytime slot is not an actionable ordinary appointment. Night candidates remain route-specific and conditional."
+  },
+  {
+    "date": "2011-10-07",
+    "daySlot": "unavailable",
+    "nightSlot": "available",
+    "dayRuleCandidatesActionable": false,
+    "nightRouteCandidatesActionable": true,
+    "note": "The daytime slot is not an actionable ordinary appointment. Night candidates remain route-specific and conditional."
+  },
+  {
+    "date": "2011-10-08",
+    "daySlot": "unavailable",
+    "nightSlot": "available",
+    "dayRuleCandidatesActionable": false,
+    "nightRouteCandidatesActionable": true,
+    "note": "The daytime slot is not an actionable ordinary appointment. Night candidates remain route-specific and conditional."
+  },
+  {
+    "date": "2011-10-09",
+    "daySlot": "unavailable",
+    "nightSlot": "available",
+    "dayRuleCandidatesActionable": false,
+    "nightRouteCandidatesActionable": true,
+    "note": "The daytime slot is not an actionable ordinary appointment. Night candidates remain route-specific and conditional."
+  },
+  {
+    "date": "2011-10-10",
+    "daySlot": "unavailable",
+    "nightSlot": "available",
+    "dayRuleCandidatesActionable": false,
+    "nightRouteCandidatesActionable": true,
+    "note": "The daytime slot is not an actionable ordinary appointment. Night candidates remain route-specific and conditional."
+  },
+  {
+    "date": "2011-10-11",
+    "daySlot": "unavailable",
+    "nightSlot": "available",
+    "dayRuleCandidatesActionable": false,
+    "nightRouteCandidatesActionable": true,
+    "note": "The daytime slot is not an actionable ordinary appointment. Night candidates remain route-specific and conditional."
+  },
+  {
+    "date": "2011-10-12",
+    "daySlot": "available",
+    "nightSlot": "available",
+    "dayRuleCandidatesActionable": true,
+    "nightRouteCandidatesActionable": true,
+    "note": "Daytime rule candidates may be considered, subject to rank, weather, route and save gates."
+  },
+  {
+    "date": "2011-10-13",
+    "daySlot": "available",
+    "nightSlot": "available",
+    "dayRuleCandidatesActionable": true,
+    "nightRouteCandidatesActionable": true,
+    "note": "Daytime rule candidates may be considered, subject to rank, weather, route and save gates."
+  },
+  {
+    "date": "2011-10-14",
+    "daySlot": "unavailable",
+    "nightSlot": "unavailable",
+    "dayRuleCandidatesActionable": false,
+    "nightRouteCandidatesActionable": false,
+    "note": "The daytime slot is not an actionable ordinary appointment. The evening slot is unavailable for ordinary appointments."
+  },
+  {
+    "date": "2011-10-15",
+    "daySlot": "unavailable",
+    "nightSlot": "unavailable",
+    "dayRuleCandidatesActionable": false,
+    "nightRouteCandidatesActionable": false,
+    "note": "The daytime slot is not an actionable ordinary appointment. The evening slot is unavailable for ordinary appointments."
+  },
+  {
+    "date": "2011-10-16",
+    "daySlot": "available",
+    "nightSlot": "available",
+    "dayRuleCandidatesActionable": true,
+    "nightRouteCandidatesActionable": true,
+    "note": "Daytime rule candidates may be considered, subject to rank, weather, route and save gates."
+  },
+  {
+    "date": "2011-10-17",
+    "daySlot": "unavailable",
+    "nightSlot": "unavailable",
+    "dayRuleCandidatesActionable": false,
+    "nightRouteCandidatesActionable": false,
+    "note": "The daytime slot is not an actionable ordinary appointment. The evening slot is unavailable for ordinary appointments."
+  },
+  {
+    "date": "2011-10-18",
+    "daySlot": "unavailable",
+    "nightSlot": "unavailable",
+    "dayRuleCandidatesActionable": false,
+    "nightRouteCandidatesActionable": false,
+    "note": "The daytime slot is not an actionable ordinary appointment. The evening slot is unavailable for ordinary appointments."
+  },
+  {
+    "date": "2011-10-19",
+    "daySlot": "unavailable",
+    "nightSlot": "unavailable",
+    "dayRuleCandidatesActionable": false,
+    "nightRouteCandidatesActionable": false,
+    "note": "The daytime slot is not an actionable ordinary appointment. The evening slot is unavailable for ordinary appointments."
+  },
+  {
+    "date": "2011-10-20",
+    "daySlot": "available",
+    "nightSlot": "unavailable",
+    "dayRuleCandidatesActionable": true,
+    "nightRouteCandidatesActionable": false,
+    "note": "Daytime rule candidates may be considered, subject to rank, weather, route and save gates."
+  },
+  {
+    "date": "2011-10-21",
+    "daySlot": "available",
+    "nightSlot": "available",
+    "dayRuleCandidatesActionable": true,
+    "nightRouteCandidatesActionable": true,
+    "note": "Daytime rule candidates may be considered, subject to rank, weather, route and save gates."
+  },
+  {
+    "date": "2011-10-22",
+    "daySlot": "available",
+    "nightSlot": "available",
+    "dayRuleCandidatesActionable": true,
+    "nightRouteCandidatesActionable": true,
+    "note": "Daytime rule candidates may be considered, subject to rank, weather, route and save gates."
+  },
+  {
+    "date": "2011-10-23",
+    "daySlot": "available",
+    "nightSlot": "available",
+    "dayRuleCandidatesActionable": true,
+    "nightRouteCandidatesActionable": true,
+    "note": "Daytime rule candidates may be considered, subject to rank, weather, route and save gates."
+  },
+  {
+    "date": "2011-10-24",
+    "daySlot": "available",
+    "nightSlot": "available",
+    "dayRuleCandidatesActionable": true,
+    "nightRouteCandidatesActionable": true,
+    "note": "Daytime rule candidates may be considered, subject to rank, weather, route and save gates."
+  },
+  {
+    "date": "2011-10-25",
+    "daySlot": "available",
+    "nightSlot": "available",
+    "dayRuleCandidatesActionable": true,
+    "nightRouteCandidatesActionable": true,
+    "note": "Daytime rule candidates may be considered, subject to rank, weather, route and save gates."
+  },
+  {
+    "date": "2011-10-26",
+    "daySlot": "available",
+    "nightSlot": "available",
+    "dayRuleCandidatesActionable": true,
+    "nightRouteCandidatesActionable": true,
+    "note": "Daytime rule candidates may be considered, subject to rank, weather, route and save gates."
+  },
+  {
+    "date": "2011-10-27",
+    "daySlot": "unavailable",
+    "nightSlot": "available",
+    "dayRuleCandidatesActionable": false,
+    "nightRouteCandidatesActionable": true,
+    "note": "The daytime slot is not an actionable ordinary appointment. Night candidates remain route-specific and conditional."
+  },
+  {
+    "date": "2011-10-28",
+    "daySlot": "unavailable",
+    "nightSlot": "home_only",
+    "dayRuleCandidatesActionable": false,
+    "nightRouteCandidatesActionable": false,
+    "note": "The daytime slot is not an actionable ordinary appointment. The evening is home-only; no ordinary outside appointment is actionable."
+  },
+  {
+    "date": "2011-10-29",
+    "daySlot": "unavailable",
+    "nightSlot": "home_only",
+    "dayRuleCandidatesActionable": false,
+    "nightRouteCandidatesActionable": false,
+    "note": "The daytime slot is not an actionable ordinary appointment. The evening is home-only; no ordinary outside appointment is actionable."
+  },
+  {
+    "date": "2011-10-30",
+    "daySlot": "unavailable",
+    "nightSlot": "unavailable",
+    "dayRuleCandidatesActionable": false,
+    "nightRouteCandidatesActionable": false,
+    "note": "The daytime slot is not an actionable ordinary appointment. The evening slot is unavailable for ordinary appointments."
+  },
+  {
+    "date": "2011-10-31",
+    "daySlot": "conditional",
+    "nightSlot": "unavailable",
+    "dayRuleCandidatesActionable": false,
+    "nightRouteCandidatesActionable": false,
+    "note": "The daytime slot is not an actionable ordinary appointment. The evening slot is unavailable for ordinary appointments."
+  }
+]
   },
   dates:[
   {
