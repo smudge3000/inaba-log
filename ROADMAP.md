@@ -1133,3 +1133,13 @@ Use the exact 306-date category counts documented in `FULL_GAME_RESEARCH_DATABAS
 ### January outing evidence follow-up
 
 January 14/21 Yukiko Hot Springs completion is now independently observed in timestamped PS4 gameplay, separately from the Switch-indexed/Vita-body availability guide. This strengthens activity-date evidence only; it does not establish invitation trigger, receipt, acceptance or Switch-specific capture. Preserve the four invitation-state dimensions and do not change the 3,978-cell aggregate.
+
+
+### Early optional evening hangout follow-up — December 2, 2026
+
+- Added independent evidence supplement `data/early-hangout-discrepancy-followup.js` for April 22/29 and May 1/20/24/27.
+- May 1 Chie's optional evening scene is independently shown in two gameplay recordings; the TV exploration route is a separate daytime choice that consumes the evening.
+- April 29 Yosuke remains unresolved because the per-link optional-event index conflicts with independent story-occupied evening schedules.
+- May 20/27 preserve Ayane/Yumi as mutually exclusive Sun routes and retain the Yumi rank-condition disagreement.
+- May 24 preserves Yosuke Sequence B's explicit previous-hangout requirement and Ai's separate candidate.
+- No full-grid aggregates changed; invitation chains remain unestablished. Continue early discrepancy research, then proceed chronologically through the remaining full-year calendar.
