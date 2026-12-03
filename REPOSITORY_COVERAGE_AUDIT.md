@@ -517,3 +517,8 @@ Added `data/october-optional-event-candidate-followup.js` as a research-only pos
 ## Dec 2 October Social Link schedule-rule follow-up
 
 Added `data/october-rank-up-schedule-rules-followup.js` to preserve general Social Link weekday and restriction rules. It supports future candidate filtering but does not close any date/category cell by itself. The Strength/Sun pre-exam boundary is unresolved; no aggregate classification changes are authorized. October remains open, and November/December have not been advanced in this batch.
+
+
+## October ordinary rank-up date overlay — 2026-12-03
+
+Added `data/october-ordinary-rankup-date-overlay.js` as a research-only 31-date rules intersection. It records weekday/weather candidate sets, investigation and exam gates, the provisional Strength/Sun pre-exam boundary, and separate selected-route day/night candidate arrays. The Oct 20 selected-route daytime list conflicts with the exam-block restriction and remains unresolved. This is a new evidence layer, not a coverage-ledger reclassification; no 3,978-cell status or aggregate changed. October remains open and no application/runtime files were modified.
