@@ -2463,6 +2463,8 @@ The canonical `quests` owner now records the following August-active chains and 
 
 - Q5: Demon Statue, Magical Magus in Yukiko's Castle; expiry source disagreement (July 26 availability vs before August 31 completion).
 - Q27: Charmed Veil, after Q26; Liberating Idol in Marukyu Striptease; 5 Chest Keys.
+- Q29: Grand Horn from Grave Beetle in Steamy Bathhouse 9–10F; Housewife hand-in; ¥18,000; no source-listed deadline.
+- Q32: Inaba Trout from fishing or dated Tanaka offers (June 5 / September 11); Daidara hand-in; Inaba Trout weapon; prerequisite for Q38.
 - Q30: find the younger twin at the Samegawa gazebo, return to the older twin; conservative November 16 target.
 - Q31: Iai Katana → artisan apprentice / Cleaning Mop; Hospital Janitor job and Okina access for Cleaning Uniform; return both to the original student for Bamboo Broom.
 - Q33: Silver Lump from Silver Dice in Marukyu Striptease; Q6 prerequisite; floor range disagreement retained.

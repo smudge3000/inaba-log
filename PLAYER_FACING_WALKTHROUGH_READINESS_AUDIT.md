@@ -187,7 +187,7 @@ Already-canonical and already-consumed homework answers remain August 26 (No), A
 
 ### 3. August-active quest lifecycles — improved, not fully closed
 
-The existing `data/daily-life.js` quest owner now has expanded lifecycle details for Q5, Q27, Q30, Q31 and Q33–Q38. Existing Q36/Q39/Q40 records remain. Important disagreements are explicit:
+The existing `data/daily-life.js` quest owner now has expanded lifecycle details for Q5, Q27, Q29–Q40. Q29 and Q32 are included as carryover requests that may remain open into August; Q32 is also the prerequisite for Q38. Existing Q36/Q39/Q40 records remain. Important disagreements are explicit:
 
 - Q5: July 26 availability versus before-August-31 completion.
 - Q30/Q35/Q36: November cutoff dates differ; November 16 remains a conservative target, not a universal confirmed cutoff.
@@ -197,7 +197,7 @@ The existing `data/daily-life.js` quest owner now has expanded lifecycle details
 - Q37: rare-chest route is retained; secondary purchase claims are not treated as confirmed.
 - Q38: Q32 prerequisite and garden growth sequence are now explicit.
 
-The August datebook directly displays Q36/Q39/Q40 acquisition-to-hand-in steps. Older active requests are available through the canonical quest journal and now have clearer source/condition notes, but not every older request has a date-specific Daily Plan reminder on every August date. The quest owner does not claim a universal last-safe date where sources do not supply one.
+The August datebook directly displays Q36/Q39/Q40 acquisition-to-hand-in steps. Q5, Q27, Q29–Q38 are available through the canonical quest journal with expanded source/condition notes. Their reminders are save-dependent; not every older request has a date-specific Daily Plan reminder on every August date. Q29/Q32 may remain open carryovers and are not assumed complete. The quest owner does not claim a universal last-safe date where sources do not supply one.
 
 ### 4. Daily-plan presentation
 

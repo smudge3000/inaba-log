@@ -2284,11 +2284,11 @@ Before any edit, fetch the actual research branch head and matching Actions resu
 
 Research branch checkpoint before this follow-up: `6c3f115cce1c7e446f0827fae0f1812e50f065fa`. The August 403-cell, 13-category research closure remains complete and unchanged. Do not repeat it.
 
-This follow-up adds an actionable Void Quest preparation checklist to the August 1 Daily Plan, raises the August 12 deadline as a critical reminder, expands the existing quest-owner lifecycle notes for Q5, Q27, Q30, Q31 and Q33–Q38, and adds source-attributed story-answer notes for August 20, 21, 23 and 30. The August 26/28/29 homework answer owner and consumers are preserved. Sources and platform limitations are recorded in SOURCES.md.
+This follow-up adds an actionable Void Quest preparation checklist to the August 1 Daily Plan, raises the August 12 deadline as a critical reminder, expands the existing quest-owner lifecycle notes for Q5, Q27, Q29–Q40, and adds source-attributed story-answer notes for August 20, 21, 23 and 30. The August 26/28/29 homework answer owner and consumers are preserved. Sources and platform limitations are recorded in SOURCES.md.
 
 **Readiness is still NOT PASSED. September remains blocked.** The remaining blockers are:
 1. Exhaustive August Social Link rank-up answer coverage (character × rank × club branch), including exact prompts/options/effects, matching-Arcana assumptions, stat gates and prerequisites. Existing `data/social-progression.js` remains a selected subset.
 2. Complete exact fixed-story prompt/options coverage. August 21 festival-date, August 23 beach-date and August 30 phone-invitation dialogue must remain metadata-only; do not surface optional outing scenes or answers. The post-Void Quest omelette answer remains trigger-based and is not yet surfaced as a save-aware daily-plan prompt.
-3. Finish reconciling all older active August quests to date-specific daily-plan reminders where applicable. Preserve Q5 expiry, Q30/Q35/Q36 deadline, Q33 floor, Q34 quantity and Q36 floor conflicts.
+3. Finish reconciling older active August quests to date-specific daily-plan reminders where applicable. Q29/Q32 may remain open carryovers; Q32 gates Q38. Preserve Q5 expiry, Q30/Q35/Q36 deadline, Q33 floor, Q34 quantity and Q36 floor conflicts.
 
 **Protected boundaries:** April and May strictly skipped; June and July closed and unchanged; PR #87 untouched; no merge or deployment; v0.8.25 UI layer not repeated; no localStorage/save-schema/personal-progress-default changes; optional hangouts/outings metadata-only; seven-day future-detail boundary preserved. Do not start September until the readiness audit explicitly passes and exact-head smoke succeeds.

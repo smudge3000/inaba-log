@@ -375,12 +375,12 @@ const quests=[
   "Acquire a Horn",
   "2011-06-09",
   "South shopping street · housewife",
-  "Grand Horn: Grave Beetle, Bathhouse 9–10F",
+  "Grand Horn: Grave Beetle, Steamy Bathhouse 9–10F; return to the Housewife in Shopping District South",
   "¥18,000",
   [],
   [],
   "",
-  ""
+  "No prerequisite or deadline is listed in the consulted Golden quest sources. After accepting, defeat Grave Beetles in Steamy Bathhouse 9–10F for a Grand Horn and return it to the Housewife in Shopping District South for ¥18,000. Keep the request marked Accepted/Collected until the hand-in is complete."
  ],
  [
   30,
@@ -406,19 +406,19 @@ const quests=[
    "Okina"
   ],
   "",
-  "Requires scooter access to Okina and acceptance of the Hospital Janitor job before the Cleaning Uniform can be purchased. The Iai Katana is unlocked by selling Golden Cloth from Phantom Mage in Yukiko's Castle; the apprentice trades it for a Cleaning Mop. Return to the original student with both items. Sources disagree in some older guides about when the costume becomes purchasable; use the in-game shop requirement."
+  "Requires scooter access to Okina and acceptance of the Hospital Janitor job before the Cleaning Uniform can be purchased. The Iai Katana is unlocked by selling six Golden Cloth dropped by Phantom Mage in Yukiko's Castle 5–7F; the apprentice trades it for a Cleaning Mop. Return to the original student with both items. Sources disagree in some older guides about when the costume becomes purchasable; use the in-game shop requirement."
  ],
  [
   32,
   "Acquire Inaba Trout",
   "2011-06-14",
   "Daidara",
-  "Deliver Inaba Trout (fish or TV shopping)",
+  "Catch an Inaba Trout at the river or obtain one from Tanaka's Amazing Commodities (listed offers: June 5 or September 11); deliver it to Daidara",
   "Inaba Trout weapon",
   [],
   [],
   "",
-  ""
+  "No prerequisite or deadline is listed. The dated TV Shopping sources list Inaba Trout on June 5 and September 11; August has no listed Tanaka offer for it, so fishing is the current in-month acquisition route unless the fish is already in inventory. Completing this request is required for Q38 (Harvest Two Types of Corn)."
  ],
  [
   33,
