@@ -2315,3 +2315,37 @@ The February 13/14 Valentine's invitation timing remains a source conflict. Do n
   Current guide page states that job applications open April 23 and describes at-home jobs and Daycare Assistant weekday/weather rules. The page itself reports 0/9 facts confirmed against sources and says the rest are being checked; use only as supplementary cross-check, not sole authority.
 
 April 25 correction: the Golden Calendar's availability matrix marks Strength at Night; Neoseeker lists Kou/Daisuke as night candidates. The prior early-hangout date audit has been corrected from a matrix discrepancy to time-slot support. The exact optional event remains metadata-only and unverified.
+
+
+## June 2011 monthly closure — 2026-12-03
+
+June 1–30 is now closed for current month-level research purposes under `MONTHLY_RESEARCH_WORKFLOW.md`. The month audit is `data/june-13-category-month-closure-audit.js`: 30 route-inclusive dates × 13 categories = **390 reviewed cells**, zero applicable `not_researched` cells. The existing June candidate-matrix totals remain unchanged: 0 not researched, 29 indexed/unverified, 265 verified no-entry, 19 source conflicts, 35 source-cross-checked, 39 conditional and 3 save-dependent. This is not a claim that every fact is verified or that every candidate appears on every Switch save.
+
+### Category closure and limitations
+
+- **Study opportunities:** no character-specific Study marker appears in the June Golden Calendar availability matrix. This does not rule out ordinary solo study on otherwise available evenings.
+- **Optional evening hangouts:** the per-link index and Social Activities Breakdown have seven shared candidate dates, nine additional per-link dates omitted by the breakdown, and fourteen dates absent from both. Metadata only; XBSX-labelled supplementary evidence.
+- **Phone invitations:** June 11 (Zoel Vita) versus June 12 (Golden Calendar Phone 1) remains a trigger-date conflict. The June 12 outing is a separate conditional event.
+- **Special Day Off Invites:** no June row appears in the consulted Social Activities Breakdown; source-scoped no-entry.
+- **Invitation conditions:** trigger, receipt, acceptance and next-day availability remain separate for the Yukiko invitation.
+- **Other optional outings:** June 12 only, save-dependent on the accepted invitation; not a Day Off Invite.
+- **Missables:** June 4 Kanji rescue deadline; June 11/12 invitation timing and acceptance; June 17 stat-gated campout options. No hangout scene content is included.
+- **Classroom/cooking:** June 8, 12, 13, 15, 20, 27, 29 and 30 are positive dates; canonical answer/cooking payloads remain in their existing owners.
+- **Books:** June 11 (Forever Macho, 100 Ghost Stories, Catching Bugs) and June 28 (Short on Cash, Expert Fishing) are the dated bookstore restocks. Reading and conditional book rewards are separate.
+- **Fusion forecasts:** positive forecast dates are retained; June 27 Jester versus Hunger remains an irreducible source conflict pending in-game Switch confirmation.
+- **Date-specific walkthrough references:** all 30 date sections investigated; 27 remain indexed/unverified because Neoseeker direct retrieval is blocked, and June 11/12/27 remain source-conflicted.
+- **Shop stock:** June 6/10 Shiroku Pub item-level uncertainty, June 11/19 Croco Fur dates and gates, and June 26 Tanaka price/label conflict remain explicit. Weekly TV continuation is not a new offer.
+- **Job shifts:** all 30 date rows are conditional on weekday, weather, stat, story slot, job acceptance and save state. Pub Dishwasher gate/pay disagreement remains localized.
+
+Ordinary Social Link candidate lists were compared with the selected-route GameFAQs XBSX guide, Zoel Vita walkthrough, SAMURAI GAMERS and the guidebook-derived Golden Calendar. Kou/Basketball versus Daisuke/Soccer and Ayane/Music versus Yumi/Drama remain alternatives. The candidate roster is not direct Switch observation or an exhaustive guarantee.
+
+### Source references and platform labels
+
+- [GameFAQs TenSquare3 June walkthrough](https://gamefaqs.gamespot.com/switch/371758-persona-4-golden/faqs/81937/june) — page is Switch-listed but the guide heading identifies XBSX; treat as supplementary selected-route evidence.
+- [GameFAQs TenSquare3 Social Activities Breakdown](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-activities-breakdown) — XBSX-labelled supplementary index for optional hangouts and Day Off Invites.
+- [Megami Tensei Wiki Golden Calendar](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) — Japanese guidebook-derived; its own page warns of date discrepancies and job/dungeon-state conditions.
+- [Neoseeker June walkthrough](https://www.neoseeker.com/p4golden/June) — indexed date excerpts available; direct page retrieval blocked.
+- [SAMURAI GAMERS June walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-june-walkthrough/) — supplementary date/forecast reference.
+- [Quest Compendium Part-Time Jobs](https://questcompendium.com/guides/persona-4-golden/part-time-jobs/) and [RPG Site Part-Time Jobs](https://www.rpgsite.net/feature/9822-persona-4-golden-part-time-jobs-every-job-requirements-rewards) — cross-check weekday, weather and stat gates; not date-specific proof of a shift on every June day.
+
+The June closure is evidence-limited, not universally verified. No aggregate totals were changed by this closure record. July is the next eligible month; no July research is included in this closure.

@@ -1346,3 +1346,10 @@ The April 18–29 ordinary candidate overlay, April 24 Strength invitation-stage
 A correction to the April 25 optional-evening date audit now recognizes that the Golden Calendar matrix marks Strength at Night and Neoseeker lists Kou/Daisuke among night candidates. This supports the time slot only; the optional-event sequence remains metadata-only. April 20, April 22 and April 29 retain their distinct conflicts/uncertainties.
 
 **Next priority:** finish April category closure without repeating completed sub-audits. Special Study is source-scoped no-entry in TenSquare3's per-link index; April 17 Jersey / Teddie item grants / Yosuke ¥5,000 cash reward, conditional missables, six Pub exchange requirements, eight Shiroku Store stock prices and three bookstore items/prices are documented. Preserve the Daisuke 04/25 weekday conflict and the unresolved earliest jewel-based equipment exchange date (hXcHector's April 19 Pub visit is a bug trade; the Fandom source claims April 20 for jewel exchange). Resolve or explicitly classify the remaining optional-outing scope, April 24 route-specific phone rows, April 29 early-clear question, ordinary candidate/route coverage, classroom/cooking, job shifts and walkthrough references. Only after all 13 categories have defensible source-scoped classifications should work proceed to May 1–22. Do not reopen November–March or change aggregate coverage totals without date-level justification.
+
+
+## June 2011 monthly closure — 2026-12-03
+
+June 1–30 has passed the monthly closure gate at the evidence-limited standard defined in `MONTHLY_RESEARCH_WORKFLOW.md`. The new `data/june-13-category-month-closure-audit.js` records 30 dates × 13 categories = 390 reviewed cells, zero applicable `not_researched` cells, all 13 category classifications and the remaining platform/source limitations. Existing aggregate totals were not changed. The 27 indexed/unverified Neoseeker candidate dates and all source conflicts remain visible; closure is not a claim of direct Switch verification.
+
+April and May remain strictly deferred. No July research was performed. **Next eligible month: July 2011.**

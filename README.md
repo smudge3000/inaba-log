@@ -458,3 +458,12 @@ The late-calendar month-level reconciliation is complete through February 1–15
 ## Latest full-game research checkpoint — April follow-up (2026-12-03)
 
 April's first-pass 260-cell review remains open. A research-only follow-up now reconciles April 18–29 ordinary candidate lists, the April 24 Strength invitation stages, all nine existing April fusion forecasts, April 18–23 shop/book/job milestones and the April 25 Strength evening-slot correction. See `data/april-reconciliation-followup.js`, `FULL_GAME_RESEARCH_DATABASE.md` and `ROADMAP.md`. April must be closed before the research proceeds to May 1–22; no aggregate coverage totals changed.
+
+
+## June 2011 month closure — 2026-12-03
+
+**June is closed for current research purposes.** The month-level audit reviews all 30 dates across all 13 categories (390 date/category cells) with zero applicable `not_researched` cells. The existing June matrix totals are preserved: 0 not researched, 29 indexed/unverified, 265 verified no-entry, 19 source conflicts, 35 source-cross-checked, 39 conditional and 3 save-dependent. Closure does not convert evidence-limited candidates into verified Switch facts. See `data/june-13-category-month-closure-audit.js` and the June section in `SOURCES.md`.
+
+Preserved limitations include the June 11/12 phone-trigger disagreement, June 27 Jester/Hunger forecast conflict, June 11/19 Croco Fur timing and prerequisite conflicts, June 26 TV Shopping price/label conflict, and June 6/10 Shiroku Pub item-level uncertainty. The 27 Neoseeker date-specific candidate rosters remain indexed/unverified because direct page retrieval is blocked. All hangout research remains metadata-only. April and May remain strictly deferred and unchanged.
+
+**Next eligible month: July 2011.** July research was not started in the June closure session.
