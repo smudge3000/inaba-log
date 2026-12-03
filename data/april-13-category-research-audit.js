@@ -58,9 +58,11 @@ const april2011CategoryAudit={
     },
     dayOffInvites:{
       reviewedDates:aprilAuditDates,
-      positiveDates:["2011-04-24"],
-      finding:"April 24 Strength Special Social Link Invite is separately indexed. It is not interchangeable with ordinary phone invitations or optional evening hangouts.",
-      status:"one_indexed_date_metadata_only"
+      positiveDates:["2011-04-24","2011-04-25"],
+      candidateDates:["2011-04-24","2011-04-25"],
+      sourceConflictDates:["2011-04-25"],
+      finding:"The Golden Calendar marks the Strength Special Social Link Invite on April 24. TenSquare3's separate Day Off Invites index lists Daisuke on 04/25 but labels the date Sunday; April 25, 2011 is Monday. Keep the April 25 row as an indexed date/weekday conflict and do not merge it with the April 24 Phone1 trigger or April 25 evening-hangout candidate.",
+      status:"april24_marker_plus_april25_dayoff_index_conflict"
     },
     invitationTriggers:{
       reviewedDates:aprilAuditDates,
@@ -70,8 +72,8 @@ const april2011CategoryAudit={
     },
     optionalOutings:{
       reviewedDates:aprilAuditDates,
-      finding:"TenSquare3's Social Activities Breakdown indexes a Daisuke day-off invitation as 04/25 Sunday, but April 25, 2011 is Monday. The Golden Calendar marks the Strength Special Social Link Invite on April 24; per-link data separately lists the April 24 phone call and April 25 Strength evening candidate. Retain the outing candidate/date conflict without merging stages or treating selected-route omissions as absence. The reviewed index has no April movie or scooter/bike outing rows; this is source-scoped, not universal absence.",
-      status:"candidate_and_date_conflict_retained_not_closed"
+      finding:"The reviewed TenSquare3 Social Activities Breakdown has no April movie or scooter/bike outing rows. The Daisuke 04/25 Sunday row belongs to the separate dayOffInvites category and is retained there as a date/weekday conflict, not reclassified as a movie, ride or confirmed outing. Keep optionalOutings open for any other route-specific outing evidence.",
+      status:"source_scoped_index_no_movie_or_ride_entry_open"
     },
     missables:{
       reviewedDates:aprilAuditDates,
