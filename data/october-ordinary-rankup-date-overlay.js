@@ -13,34 +13,17 @@ const octoberOrdinaryRankupDateOverlay = {
     interpretation:"Candidates are preliminary rule intersections. Current rank, relationship points, route, story flags, actual free-time slot, job acceptance, special events and save state can still change availability. A rule-derived candidate is not a confirmed appearance or rank-up."
   },
   sources:{
-    weeklyRules:{
-      title:"TenSquare3 — Social Links: Rank Up Events: Base Values and Responses",
-      url:"https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses",
-      section:"Social Link Availability table, lines 249–291",
-      platform:"XBSX-labelled shared Golden reference",
-      limitation:"General weekly availability rules; guide notes story/year exceptions. 'Week before exams' is not precisely defined."
-    },
-    calendar:{
-      title:"Megami Tensei Wiki — Calendar in Persona 4 Golden",
-      url:"https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden",
-      section:"October schedule and availability matrix, lines 746–830",
-      platform:"Japanese complete-guidebook-derived Golden calendar",
-      limitation:"The page warns of date discrepancies and conditional availability. Weather triplets are retained in the existing October/November calendar dataset; this overlay uses the middle/daytime period for daytime Social Link weather checks."
-    },
-    walkthrough:{
-      title:"Neoseeker — Persona 4 Golden October walkthrough",
-      url:"https://www.neoseeker.com/p4golden/October",
-      section:"Date-specific day/night Arcana candidate arrays in data/october-november-calendar.js",
-      platform:"Persona 4 Golden; platform unspecified",
-      limitation:"Selected-route candidate list, not exhaustive; omissions are not proof of absence."
-    }
+    weeklyRules:{title:"TenSquare3 — Social Links: Rank Up Events: Base Values and Responses",url:"https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-rank-up-events-base-values-and-responses",section:"Social Link Availability table, lines 249–291",platform:"XBSX-labelled shared Golden reference",limitation:"General weekly availability rules; guide notes story/year exceptions. 'Week before exams' is not precisely defined."},
+    calendar:{title:"Megami Tensei Wiki — Calendar in Persona 4 Golden",url:"https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden",section:"October schedule and availability matrix, lines 746–830",platform:"Japanese complete-guidebook-derived Golden calendar",limitation:"The page warns of date discrepancies and conditional availability. Weather triplets are retained in the existing October/November calendar dataset; this overlay uses the middle/daytime period for daytime Social Link weather checks."},
+    walkthrough:{title:"Neoseeker — Persona 4 Golden October walkthrough",url:"https://www.neoseeker.com/p4golden/October",section:"Date-specific day/night Arcana candidate arrays in data/october-november-calendar.js",platform:"Persona 4 Golden; platform unspecified",limitation:"Selected-route candidate list, not exhaustive; omissions are not proof of absence."},
+    independentChronology:{title:"Privespa — Persona 4 Golden, Chapter 8 calendar",url:"https://privespa.org/p4g/story/10061120.html",section:"October 6–31 daily chronology, lines 12–391",platform:"Japanese Persona 4 Golden walkthrough",limitation:"Selected chronology, supplementary cross-check; not direct Switch capture."}
   },
   ruleSemantics:{
     weekday:"Only the listed weekday rules generate preliminary candidates.",
     rain:"Fortune is explicitly rain-available; Sun has no separate rain restriction in the schedule table. Other listed daytime links are removed on rain days.",
     investigation:"Magician, Priestess, Emperor, Lovers, Chariot and Fortune are explicitly unavailable during investigations in the weekly-rule source. Hanged Man, Moon and Sun are not assigned that restriction by this table; do not extend it to them.",
-    exams:"The calendar identifies October 14–20 as the midterm exam block. Normal daytime rank-up candidates are suppressed on those dates, while special invitation markers and conflicting route rows are kept separately.",
-    preExam:"The weekly-rule source excludes Strength and Sun the week before exams but does not define the boundary. October 7–13 is recorded as a provisional working interpretation only; retain this boundary as unresolved.",
+    exams:"The daily chronology identifies exams on Oct 14, 15 and Oct 17–20. Oct 16 is a Sunday with a separate phone invitation and special invite marker, not an exam day. Oct 20 retains an after-school free-action slot, while its evening is occupied. Suppress normal daytime candidates only on Oct 14, 15 and Oct 17–19.",
+    preExam:"The weekly-rule source excludes Strength and Sun the week before exams; the independent chronology labels Oct 7 as one week before the midterms. Oct 7–13 is used as the week-before window, but the rule remains a general schedule condition rather than Switch-specific capture.",
     rescue:"October 5 is the current rescue deadline. It is flagged separately rather than treated as a normal free-time appointment."
   },
   dates:[
@@ -63,7 +46,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Fortune"
@@ -93,7 +77,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Magician",
@@ -139,7 +124,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Magician",
@@ -185,7 +171,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Fortune",
@@ -218,7 +205,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": true,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Fortune"
@@ -258,7 +246,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": true,
       "preExamWeek": false,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Strength",
@@ -282,7 +271,7 @@ const octoberOrdinaryRankupDateOverlay = {
       "Emperor"
     ],
     "notes": [
-      "Investigation window: only Social Links whose weekly-rule source explicitly says 'not during investigations' are withheld by this overlay; other rules are not silently suppressed."
+      "Investigation window: only links explicitly marked unavailable during investigations by the weekly-rule source are withheld; Hanged Man, Moon and Sun are not silently suppressed by that rule."
     ]
   },
   {
@@ -301,7 +290,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": true,
       "preExamWeek": true,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Moon"
@@ -318,8 +308,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "Magician"
     ],
     "notes": [
-      "Investigation window: only Social Links whose weekly-rule source explicitly says 'not during investigations' are withheld by this overlay; other rules are not silently suppressed.",
-      "Strength and Sun held back under the guide's 'week before exams' rule; the exact boundary is source-undefined and this date band is an explicit working interpretation, not confirmed Switch capture."
+      "Investigation window: only links explicitly marked unavailable during investigations by the weekly-rule source are withheld; Hanged Man, Moon and Sun are not silently suppressed by that rule.",
+      "Strength and Sun held back under the guide's 'week before exams' rule; the Oct 7–13 boundary is supported as the week-before window, but still remains a general guide rule, not direct Switch capture."
     ]
   },
   {
@@ -346,7 +336,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": true,
       "preExamWeek": true,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [],
     "withheldByKnownRuleOrExamGate": [
@@ -364,8 +355,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "Hanged Man"
     ],
     "notes": [
-      "Investigation window: only Social Links whose weekly-rule source explicitly says 'not during investigations' are withheld by this overlay; other rules are not silently suppressed.",
-      "Strength and Sun held back under the guide's 'week before exams' rule; the exact boundary is source-undefined and this date band is an explicit working interpretation, not confirmed Switch capture."
+      "Investigation window: only links explicitly marked unavailable during investigations by the weekly-rule source are withheld; Hanged Man, Moon and Sun are not silently suppressed by that rule.",
+      "Strength and Sun held back under the guide's 'week before exams' rule; the Oct 7–13 boundary is supported as the week-before window, but still remains a general guide rule, not direct Switch capture."
     ]
   },
   {
@@ -386,7 +377,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": true,
       "preExamWeek": true,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [],
     "withheldByKnownRuleOrExamGate": [
@@ -399,8 +391,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "Hierophant"
     ],
     "notes": [
-      "Investigation window: only Social Links whose weekly-rule source explicitly says 'not during investigations' are withheld by this overlay; other rules are not silently suppressed.",
-      "Strength and Sun held back under the guide's 'week before exams' rule; the exact boundary is source-undefined and this date band is an explicit working interpretation, not confirmed Switch capture."
+      "Investigation window: only links explicitly marked unavailable during investigations by the weekly-rule source are withheld; Hanged Man, Moon and Sun are not silently suppressed by that rule.",
+      "Strength and Sun held back under the guide's 'week before exams' rule; the Oct 7–13 boundary is supported as the week-before window, but still remains a general guide rule, not direct Switch capture."
     ]
   },
   {
@@ -427,7 +419,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": true,
       "preExamWeek": true,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Hanged Man"
@@ -442,8 +435,8 @@ const octoberOrdinaryRankupDateOverlay = {
     "selectedWalkthroughDayCandidates": [],
     "selectedWalkthroughNightCandidates": [],
     "notes": [
-      "Investigation window: only Social Links whose weekly-rule source explicitly says 'not during investigations' are withheld by this overlay; other rules are not silently suppressed.",
-      "Strength and Sun held back under the guide's 'week before exams' rule; the exact boundary is source-undefined and this date band is an explicit working interpretation, not confirmed Switch capture."
+      "Investigation window: only links explicitly marked unavailable during investigations by the weekly-rule source are withheld; Hanged Man, Moon and Sun are not silently suppressed by that rule.",
+      "Strength and Sun held back under the guide's 'week before exams' rule; the Oct 7–13 boundary is supported as the week-before window, but still remains a general guide rule, not direct Switch capture."
     ]
   },
   {
@@ -470,7 +463,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": true,
       "preExamWeek": true,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Hanged Man"
@@ -489,8 +483,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "Magician"
     ],
     "notes": [
-      "Investigation window: only Social Links whose weekly-rule source explicitly says 'not during investigations' are withheld by this overlay; other rules are not silently suppressed.",
-      "Strength and Sun held back under the guide's 'week before exams' rule; the exact boundary is source-undefined and this date band is an explicit working interpretation, not confirmed Switch capture."
+      "Investigation window: only links explicitly marked unavailable during investigations by the weekly-rule source are withheld; Hanged Man, Moon and Sun are not silently suppressed by that rule.",
+      "Strength and Sun held back under the guide's 'week before exams' rule; the Oct 7–13 boundary is supported as the week-before window, but still remains a general guide rule, not direct Switch capture."
     ]
   },
   {
@@ -511,7 +505,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": true,
       "preExamWeek": true,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [],
     "withheldByKnownRuleOrExamGate": [
@@ -524,8 +519,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "Justice"
     ],
     "notes": [
-      "Investigation window: only Social Links whose weekly-rule source explicitly says 'not during investigations' are withheld by this overlay; other rules are not silently suppressed.",
-      "Strength and Sun held back under the guide's 'week before exams' rule; the exact boundary is source-undefined and this date band is an explicit working interpretation, not confirmed Switch capture."
+      "Investigation window: only links explicitly marked unavailable during investigations by the weekly-rule source are withheld; Hanged Man, Moon and Sun are not silently suppressed by that rule.",
+      "Strength and Sun held back under the guide's 'week before exams' rule; the Oct 7–13 boundary is supported as the week-before window, but still remains a general guide rule, not direct Switch capture."
     ]
   },
   {
@@ -556,7 +551,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": true,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Magician",
@@ -583,7 +579,7 @@ const octoberOrdinaryRankupDateOverlay = {
       "Emperor"
     ],
     "notes": [
-      "Strength and Sun held back under the guide's 'week before exams' rule; the exact boundary is source-undefined and this date band is an explicit working interpretation, not confirmed Switch capture."
+      "Strength and Sun held back under the guide's 'week before exams' rule; the Oct 7–13 boundary is supported as the week-before window, but still remains a general guide rule, not direct Switch capture."
     ]
   },
   {
@@ -602,7 +598,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": true
+      "midtermExamDay": true,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [],
     "withheldByKnownRuleOrExamGate": [
@@ -612,7 +609,7 @@ const octoberOrdinaryRankupDateOverlay = {
     "selectedWalkthroughDayCandidates": [],
     "selectedWalkthroughNightCandidates": [],
     "notes": [
-      "Midterm exam date: normal daytime rank-up candidate generation is suppressed, but special calendar invitations and conflicting selected-route rows remain separately recorded."
+      "Exam date: normal daytime rank-up candidates are suppressed for the exam-occupied day."
     ]
   },
   {
@@ -639,7 +636,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": true
+      "midtermExamDay": true,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [],
     "withheldByKnownRuleOrExamGate": [
@@ -653,7 +651,7 @@ const octoberOrdinaryRankupDateOverlay = {
     "selectedWalkthroughDayCandidates": [],
     "selectedWalkthroughNightCandidates": [],
     "notes": [
-      "Midterm exam date: normal daytime rank-up candidate generation is suppressed, but special calendar invitations and conflicting selected-route rows remain separately recorded."
+      "Exam date: normal daytime rank-up candidates are suppressed for the exam-occupied day."
     ]
   },
   {
@@ -674,14 +672,15 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": true
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
-    "weeklyRuleCandidatesAfterKnownGates": [],
-    "withheldByKnownRuleOrExamGate": [
+    "weeklyRuleCandidatesAfterKnownGates": [
       "Magician",
       "Emperor",
       "Lovers"
     ],
+    "withheldByKnownRuleOrExamGate": [],
     "selectedWalkthroughDayCandidates": [
       "Magician",
       "Chariot",
@@ -696,7 +695,7 @@ const octoberOrdinaryRankupDateOverlay = {
       "Priestess"
     ],
     "notes": [
-      "Midterm exam date: normal daytime rank-up candidate generation is suppressed, but special calendar invitations and conflicting selected-route rows remain separately recorded."
+      "No midterm exam is listed for Sunday Oct 16; keep the separate Yosuke phone invitation and calendar special-invite marker outside this ordinary rank-up roster."
     ]
   },
   {
@@ -723,7 +722,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": true
+      "midtermExamDay": true,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [],
     "withheldByKnownRuleOrExamGate": [
@@ -737,7 +737,7 @@ const octoberOrdinaryRankupDateOverlay = {
     "selectedWalkthroughDayCandidates": [],
     "selectedWalkthroughNightCandidates": [],
     "notes": [
-      "Midterm exam date: normal daytime rank-up candidate generation is suppressed, but special calendar invitations and conflicting selected-route rows remain separately recorded."
+      "Exam date: normal daytime rank-up candidates are suppressed for the exam-occupied day."
     ]
   },
   {
@@ -764,7 +764,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": true
+      "midtermExamDay": true,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [],
     "withheldByKnownRuleOrExamGate": [
@@ -778,7 +779,7 @@ const octoberOrdinaryRankupDateOverlay = {
     "selectedWalkthroughDayCandidates": [],
     "selectedWalkthroughNightCandidates": [],
     "notes": [
-      "Midterm exam date: normal daytime rank-up candidate generation is suppressed, but special calendar invitations and conflicting selected-route rows remain separately recorded."
+      "Exam date: normal daytime rank-up candidates are suppressed for the exam-occupied day."
     ]
   },
   {
@@ -803,7 +804,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": true
+      "midtermExamDay": true,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [],
     "withheldByKnownRuleOrExamGate": [
@@ -816,7 +818,7 @@ const octoberOrdinaryRankupDateOverlay = {
     "selectedWalkthroughDayCandidates": [],
     "selectedWalkthroughNightCandidates": [],
     "notes": [
-      "Midterm exam date: normal daytime rank-up candidate generation is suppressed, but special calendar invitations and conflicting selected-route rows remain separately recorded."
+      "Exam date: normal daytime rank-up candidates are suppressed for the exam-occupied day."
     ]
   },
   {
@@ -847,10 +849,10 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": true
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": true
     },
-    "weeklyRuleCandidatesAfterKnownGates": [],
-    "withheldByKnownRuleOrExamGate": [
+    "weeklyRuleCandidatesAfterKnownGates": [
       "Magician",
       "Priestess",
       "Emperor",
@@ -860,6 +862,7 @@ const octoberOrdinaryRankupDateOverlay = {
       "Moon",
       "Sun"
     ],
+    "withheldByKnownRuleOrExamGate": [],
     "selectedWalkthroughDayCandidates": [
       "Chariot",
       "Priestess",
@@ -871,7 +874,7 @@ const octoberOrdinaryRankupDateOverlay = {
     ],
     "selectedWalkthroughNightCandidates": [],
     "notes": [
-      "Midterm exam date: normal daytime rank-up candidate generation is suppressed, but special calendar invitations and conflicting selected-route rows remain separately recorded."
+      "Final exam day: the calendar and walkthrough retain an after-school free-action slot; the evening is separately occupied. Do not suppress the daytime candidates solely because this is the final exam date."
     ]
   },
   {
@@ -890,7 +893,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Lovers",
@@ -933,7 +937,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Fortune"
@@ -965,7 +970,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Magician",
@@ -1012,7 +1018,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Magician",
@@ -1061,7 +1068,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Fortune",
@@ -1101,7 +1109,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Priestess",
@@ -1158,7 +1167,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Magician",
@@ -1197,7 +1207,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Lovers",
@@ -1234,7 +1245,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Magician",
@@ -1267,7 +1279,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Magician",
@@ -1303,7 +1316,8 @@ const octoberOrdinaryRankupDateOverlay = {
       "currentRescueDeadline": false,
       "investigationWindow": false,
       "preExamWeek": false,
-      "midtermExamPeriod": false
+      "midtermExamDay": false,
+      "finalExamDayWithAfterSchoolFreeTime": false
     },
     "weeklyRuleCandidatesAfterKnownGates": [
       "Magician",
