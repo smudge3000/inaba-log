@@ -2604,3 +2604,58 @@ The November review was extended by directly opening the RPG Site quest guide an
 - For November 27 TV Shopping, the XBSX-labelled TenSquare3 daily walkthrough records a selected-route programme visit but does not identify the offer pair in the retrieved excerpt. The Japanese-guidebook-derived Golden Calendar says there is no shopping programme that day. Keep the conflict; do not invent the offer items.
 
 **Access limitations:** RPG Site and SteamSolo were directly opened for this follow-up. Neoseeker's November walkthrough remains search-indexed with direct retrieval blocked. TenSquare3's November daily page was available as a search-indexed excerpt for the cited late-month entry; the XBSX label remains explicit. The Golden Calendar page was available as a search-indexed excerpt but direct retrieval was unavailable. These findings improve source reconciliation only; they do not create date/category classifications or close November.
+
+
+## November research follow-up — classroom, books, quest lifecycle, jobs and source conflicts (2026-12-03)
+
+This is a research-only source supplement. It does not assign formal date/category coverage statuses, change the central coverage ledger, or complete the player-facing readiness gate. Optional activities remain metadata-only; no scenes, dialogue, actions or outcomes are recorded.
+
+### Classroom and cooking
+
+- The November classroom-answer set is corroborated by the Golden-specific RPG Site answer guide and SuperCheats' Persona 4 Golden classroom guide. The nine dated November classroom answers are November 1, 4, 7, 11, 17, 22, 24, 25 and 26. The three November exam days in the current month are November 28–30; RPG Site and SuperCheats list both questions and answer choices for those dates. The canonical answer records are already in `data/daily-life.js`; this follow-up does not duplicate them.
+- November 1 answer discrepancy: RPG Site, SuperCheats, GameRiv, Neoseeker's indexed Golden walkthrough and TenSquare3's XBSX-labelled Golden walkthrough give **Geometric Shapes**. Zoel's GameFAQs chronology and the Fandom November calendar instead show a different muscle-related answer for November 1. Treat the Golden-specific answer-guide consensus as stronger for Golden, but retain the older/variant chronology discrepancy; do not blend the answers.
+- November 1 boxed lunch: the canonical record and XBSX-labelled TenSquare3 guide support the simultaneous mixing/cooking choice for California Rolls. The Vita-labelled GameFAQs Activities index and Neoseeker excerpt use “mix and cool simultaneously”; TenSquare3 uses “mix and cool simultaneously” in the daybook, while the XBSX boxed-lunch table labels the method “simultaneously.” Keep the wording variation attached to the same first-choice method, not as competing recipes. Neoseeker identifies the resulting bento as Noble California Roll Bento and notes Naoto as a favourite recipient; GameFAQs' XBSX boxed-lunch table independently identifies Naoto as a favourite.
+
+### Books and reading
+
+- GameFAQs' TenSquare3 guide is explicitly labelled XBSX. Its Books page lists **The Final Lesson** (2 chapters, ¥1,500) and **World-Class Bugs** (3 chapters, ¥4,800) as Yomenaido Bookstore additions dated November 1. Neoseeker's November 1 indexed day entry records a selected-route purchase of both books for ¥6,300 total. The Japanese-guidebook-derived Golden Calendar independently marks new bookstore products on November 1.
+- Separate the November 1 stock/addition date from a route's purchase date and from reading sessions or completion. The XBSX daily walkthrough contains selected-route reading-session examples later in November, but those do not establish a universal reading schedule or the user's ownership. No later November bookstore addition is established by the reviewed complete book list; previously acquired books can still be read. No new North American Switch capture is available.
+
+### Quest lifecycle and disagreements
+
+- **Quest 54:** RPG Site directly accessed, GameRiv and the Golden Calendar list November 1 as the availability date. Neoseeker's indexed November 3 entry says it is available that day; the Vita-labelled GameFAQs Activities table leaves its date uncertain. TenSquare3's XBSX selected route first records accepting the request on November 4, then later dated progress entries. This is a useful distinction between earliest availability and a selected-route acceptance/progress date. November 1 remains the strongest earliest-date estimate, not direct Switch confirmation.
+- **Quest 55:** RPG Site and SteamSolo directly accessed guides, plus the older GameFAQs/other quest references, support Quest 47 as the prerequisite. The earlier Vita-labelled Activities summary recorded Quest 42. Quest 47 is now better supported; preserve the Vita-source conflict.
+- **Quest 56:** RPG Site directly accessed guide lists Quest 1 as prerequisite. SteamSolo, a Steam Community quest guide, GameFAQs Vita quest guide, hXcHector, GameRiv and the XBSX guide's quest data support Quest 2. Quest 2 is substantially better supported by the wider comparison, but retain the RPG Site Quest 1 claim as an unresolved source discrepancy rather than silently deleting it.
+- **Quest 57:** RPG Site, SteamSolo, GameFAQs XBSX and GameRiv list the reward as **Fire Signal x3**. Neoseeker's quest guide uses **Assault Signal x3**. Keep the reward-name conflict; do not normalize the names without direct item evidence.
+- **Quest 58:** RPG Site and SteamSolo list Quest 33 as prerequisite; the previously reviewed Vita-labelled Activities index records Quest 19. Quest 33 is better supported by the directly accessed Golden/community guides, but retain the Vita-source conflict.
+- **Quest 59:** RPG Site and SteamSolo list Quest 39 as prerequisite. The existing record remains consistent with the reviewed sources.
+- Quest 55–59 availability is clustered on November 12 and November 22 as recorded in the current quest guide. Do not infer that all requests are available to a save without their prerequisite quests. Existing cutoff disagreements for Quests 30, 35, 36, 43 and 52 remain: RPG Site says complete before November 17, while the Golden quest page describes availability through November 23. November 16 remains the conservative safe target. Quest 53 is not confirmed as part of that cutoff group.
+
+### Job shifts and datebook examples
+
+- TenSquare3's XBSX-labelled November daily walkthrough records selected-route examples of Daycare Assistant shifts on November 7 and 25; Hospital Janitor shifts on November 9, 11, 18 and 23; and Tutor shifts on November 12, 17, 20, 24 and 26. These are examples from one selected route, not proof of universal availability or job acceptance.
+- Keep the general schedule gates already recorded in the November audit: Daycare Monday/Friday/Saturday afternoons in good weather; Hospital Janitor Wednesday/Thursday/Friday evenings; Tutor Tuesday/Thursday/Saturday evenings. Actual free-slot occupancy, weather, stat thresholds, job-board acceptance and story restrictions remain save-dependent. No shift completion should be inferred for the player.
+
+### Optional activities and ordinary candidate schedules
+
+- The TenSquare3 XBSX Optional Events index separately records November 22 phone-call branches, November 22–24 day-invite candidates, and evening-hangout candidates on its per-link dates. These are source-indexed and gated by rank, route, previous-event and acceptance conditions. They remain metadata-only and are not merged with the Neoseeker day/night Social Link candidate lists or the Golden Calendar room-entry special-invitation marker.
+- The November 22 room-entry trigger for a possible November 23 follow-up remains distinct from the November 22 phone-call rows and the November 22–24 Day invite candidates. Receipt, acceptance, next-stage availability and completion remain separate save-dependent states.
+- TenSquare3's selected-route daybook is useful for cross-checking date order and route examples, but it is not an exhaustive candidate roster. Neoseeker's November day-by-day page remains indexed-only because direct retrieval is blocked. The Golden Calendar is Japanese-guidebook-derived and not direct Switch capture.
+
+### Fusion Forecast and shopping
+
+- TenSquare3's XBSX-labelled Daily Fusion Forecast page and the Japanese-guidebook-derived Golden Calendar agree on 15 November forecast dates: November 2, 3, 4, 7, 8, 9, 11, 12, 13, 15, 18, 19, 20, 24 and 26. Conditions and effects remain conditional on the required Persona/fusion action. Preserve the weekday-label issue already recorded for November 13 and 20 in the source calendar; the date itself remains the date key.
+- TenSquare3's XBSX Tanaka table itemizes November 6, 13 and 20 offers. It has no November 27 offer row. However, its selected-route November 27 day entry says the programme was watched, while the Japanese-guidebook-derived Golden Calendar says there is no programme that day. Keep the November 27 date conflict unresolved and do not invent an offer pair.
+- No dated item-level snapshots were found for ordinary Daidara, Shiroku Store or Shiroku Pub stock. Generic catalogues are not evidence of a date-specific shop update.
+
+### Source access and platform limits
+
+- RPG Site's Golden quest guide and school-answer guide were directly opened in this research pass; they are Golden-specific but do not identify a particular console platform.
+- GameFAQs TenSquare3 pages for November, Books, Optional Events, Daily Fusion Forecast and Tanaka Shopping were directly opened. GameFAQs labels this guide **XBSX**; it is supplementary shared-Golden evidence, not North American Switch capture.
+- SuperCheats' classroom-answer guide was directly opened; it is labelled Persona 4 Golden but not a specific platform.
+- SteamSolo's complete quest guide and the Steam Community quest guide were directly accessed; platform is unspecified/community-authored.
+- GameRiv and hXcHector quest references were search-indexed in this pass. Neoseeker's November daily page and quest guide were search-indexed; the November daily page's direct retrieval remains blocked.
+- The GameFAQs Activities source remains Vita-labelled. Zoel's chronological guide is a separate older platform-labelled chronology. The Fandom calendar is not treated as Golden-specific Switch evidence.
+- No direct North American Nintendo Switch capture or player-save observation was made.
+
+These findings improve the research evidence base only. The 390 formal date/category classifications, central coverage reconciliation and separate player-facing readiness review remain pending for the later technical/closure phase.
