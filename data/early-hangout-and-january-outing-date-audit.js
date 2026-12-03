@@ -25,7 +25,7 @@ const earlyCalendarEveningHangoutDateAudit = [
     candidates:[{character:"Yosuke",arcana:"Magician",sequence:"A",route:"shared",requiresPreviousEvent:false,calendarAvailability:"Day",matrixInterpretation:"day_only_in_calendar_matrix"}],
     walkthroughContext:{source:"samuraiApril",summary:"The selected monthly summary lists no specific evening activity.",daytime:"No specific named activity in the monthly summary.",evening:"No specific evening hangout described in the selected monthly summary."},
     consolidatedBreakdownMatches:[],
-    detail:"TenSquare3 lists a Yosuke evening candidate, while the Golden Calendar matrix labels Magician Day rather than Night. This is a source discrepancy, not a verified no-entry."
+    detail:"TenSquare3's XBSX-labelled per-link Optional Events index explicitly lists Yosuke's April 22 Evening Hangout (Sequence A). The separate Golden Calendar matrix marks Magician Day, and the search-indexed Neoseeker daily roster lists Yosuke as a daytime candidate only, with the selected route spending the evening reading. The Day marker and daytime rank-up are ordinary Social Link evidence; the per-link row is a distinct optional evening scene. Preserve the conflict because the guidebook-derived matrix and selected route do not establish universal unavailability or prove the optional scene occurred."
   },
   {
     date:"2011-04-24", status:"indexed_unverified", dateAuditStatus:"matrix_match",
@@ -49,14 +49,14 @@ const earlyCalendarEveningHangoutDateAudit = [
     candidates:[{character:"Yosuke",arcana:"Magician",sequence:"A",route:"shared",requiresPreviousEvent:false,calendarAvailability:"not_listed",matrixInterpretation:"story_occupied_or_not_listed"}],
     walkthroughContext:{source:"samuraiApril",summary:"Yukiko's Castle deadline; the calendar records the evening as a restricted/story-context slot.",daytime:"Dungeon deadline day",evening:"Story/deadline context; ordinary free-time assumptions are unsafe."},
     consolidatedBreakdownMatches:[],
-    detail:"TenSquare3's per-link table lists Yosuke on April 29, but the Golden Calendar shows a restricted story/deadline evening context and no Magician Night entry. Keep this as an unresolved source discrepancy; do not assume the optional hangout can override the story restriction."
+    detail:"TenSquare3's XBSX-labelled per-link Optional Events index explicitly lists Yosuke's April 29 Evening Hangout (Sequence A). The Golden Calendar records the Yukiko's Castle deadline and a restricted Living Room/story context, while the search-indexed Neoseeker route lists no meetings and spends the evening on the Midnight Channel story sequence. This is a strong selected-route/story-slot conflict, not proof that the per-link candidate is universally impossible; do not assume the optional event overrides the deadline sequence."
   },
   {
     date:"2011-05-01", status:"indexed_unverified", dateAuditStatus:"matrix_discrepancy",
     candidates:[{character:"Chie",arcana:"Chariot",sequence:"A",route:"shared",requiresPreviousEvent:false,calendarAvailability:"not_listed",matrixInterpretation:"not_listed_by_calendar_source"}],
     walkthroughContext:{source:"samuraiMay",summary:"Quest 3 and forecast details; no Chie optional evening hangout named.",daytime:"Quest 3 / free-time context",evening:"No specific evening hangout described in the selected monthly summary."},
     consolidatedBreakdownMatches:[],
-    detail:"The per-link table lists Chie, but the Golden Calendar matrix does not list Chariot at Night. This is a discrepancy between sources, not a conclusive no-entry."
+    detail:"TenSquare3's per-link index lists Chie's May 1 Sequence A optional evening hangout. The search-indexed Neoseeker route has Chie lead the TV exploration and records the selected route as dungeon exploration consuming the evening. That route choice explains why the optional scene is omitted from that playthrough; it does not establish universal unavailability. Keep the per-link candidate and selected-route restriction separate."
   },
   {
     date:"2011-05-02", status:"indexed_unverified", dateAuditStatus:"matrix_discrepancy",
@@ -93,7 +93,7 @@ const earlyCalendarEveningHangoutDateAudit = [
     ],
     walkthroughContext:{source:"samuraiMay",summary:"The selected monthly summary records a forecast, not a full evening candidate roster.",daytime:"No named hangout in the summary.",evening:"No optional hangout roster in the summary."},
     consolidatedBreakdownMatches:[],
-    detail:"The calendar matrix supports Yosuke and Yukiko at Night but lists the Sun route at Day rather than Night. Retain the Music/Drama variants and mark the date as mixed evidence; the source matrix does not establish which optional event was actually available."
+    detail:"The calendar matrix's Sun Day marker describes ordinary daytime Social Link availability, not a negative finding for the separate optional evening scene. TenSquare3's per-link index lists Sequence A evening candidates for Ayane (Music) and Yumi (Drama), and the selected Neoseeker night roster includes the Sun-route character. The Music and Drama routes are mutually exclusive; Yumi's candidate retains its explicit Below Rank 4 or Rank 10 (Romance) condition. Yosuke and Yukiko also have separate evening sequences, with their B follow-ups explicitly requiring the previous hangout. The matrix Day marker does not disprove the optional Sun scene."
   },
   {
     date:"2011-05-23", status:"indexed_unverified", dateAuditStatus:"matrix_discrepancy",
@@ -174,6 +174,12 @@ const earlyCalendarEveningHangoutDateAudit = [
     detail:"The Golden Calendar matrix lists Magician and Moon at Night, supporting Yosuke and Ai at the time-slot level. The consolidated breakdown independently names Ai within the same TenSquare3 guide; the optional sequences remain unverified."
   }
 ];
+// The calendarAvailability field refers to ordinary Social Link schedule markers,
+// not a verdict on the separately indexed optional evening-hangout event.
+earlyCalendarEveningHangoutDateAudit.forEach(row => row.candidates.forEach(candidate => {
+  candidate.calendarAvailabilityScope="ordinary_social_link_availability";
+  candidate.candidateScope="optional_evening_hangout_sequence";
+}));
 
 const januaryOutingInvitationEvidenceAudit = [
   {
@@ -181,7 +187,7 @@ const januaryOutingInvitationEvidenceAudit = [
     status:"source_cross_checked", dateEvidence:"independent_switch_walkthrough",
     consolidatedSource:"tenSquareSocialActivities", independentSource:"ragingTasmanianSwitch",
     switchWalkthroughStatement:"Yukiko is available for a scooter ride today.",
-    invitationTrigger:"not_established", invitationReceipt:"not_established", acceptanceAction:"not_established", acceptedOuting:"not_established",
+    activityAvailability:"switch_walkthrough_availability_only", availabilityDateConfirmed:true, invitationTrigger:"not_established", invitationReceipt:"not_established", acceptanceAction:"not_established", acceptedOuting:"not_established", completedOuting:"not_established",
     detail:"TenSquare3's consolidated list calls this a Yukiko Bike Ride. A Nintendo Switch-labelled GameFAQs walkthrough independently lists Yukiko as available for a scooter ride on January 14. This cross-checks the outing date/availability, not an invitation trigger, received message, acceptance action or completed ride."
   },
   {
@@ -199,7 +205,7 @@ const januaryOutingInvitationEvidenceAudit = [
     dailyRouteStatement:"The detailed TenSquare3 January walkthrough explicitly says to watch Obatar with Naoto at 30 Frame on January 30.",
     independentWalkthroughStatement:"The independent PS Vita speedrun guide lists Movie: Naoto on January 30.",
     switchWalkthroughStatement:"The reviewed Switch walkthrough lists a Kanji scooter-ride candidate and study opportunity on January 30; it does not list a Naoto movie outing in its selected route.",
-    invitationTrigger:"not_established", invitationReceipt:"not_established", acceptanceAction:"not_established", acceptedOuting:"selected_route_walkthrough_action",
+    activityAvailability:"selected_route_action_performed_in_walkthrough", availabilityDateConfirmed:true, invitationTrigger:"not_established", invitationReceipt:"not_established", acceptanceAction:"not_established", acceptedOuting:"selected_route_walkthrough_action", completedOuting:"selected_route_action_in_source_walkthrough",
     detail:"The consolidated Social Activities Breakdown and detailed TenSquare3 January walkthrough place the Naoto / Obatar movie outing on January 30, and the daily route explicitly performs it. An independent PS Vita speedrun guide also lists Movie: Naoto on January 30. The Movies & Dolls section identifies Obatar as the January film. The Switch walkthrough's selected route lists other daytime choices, but that omission is not proof of unavailability. The outing date/character is cross-checked; the inbound invitation trigger, receipt and acceptance action remain unestablished."
   },
   {
@@ -230,7 +236,7 @@ const earlyHangoutDailyWalkthroughCandidateAudit = [
   {date:"2011-05-23",source:"neoseekerMay",sourceAccess:"search_indexed_daily_walkthrough",daytimeCandidates:["Yosuke (Magician)","Chie (Chariot)","Yukiko (Priestess)","Ayane/Yumi (Sun)","Eri (Temperance)"],nighttimeCandidates:["Nanako (Justice)","Kou/Daisuke (Strength)"],selectedRoute:"Quest 18 and daytime Social Link choices; Nanako at night in the selected route.",candidateAssessment:"matches_night_candidate",detail:"The walkthrough lists Kou/Daisuke at night, supporting the per-link Strength optional candidate. The consolidated breakdown names Daisuke; the Basketball/Soccer route variants remain separate."},
   {date:"2011-05-24",source:"neoseekerMay",sourceAccess:"search_indexed_daily_walkthrough",daytimeCandidates:["Chie (Chariot)","Yukiko (Priestess)","Kou/Daisuke (Strength)","Ayane/Yumi (Sun)"],nighttimeCandidates:["Dojima (Hierophant)"],selectedRoute:"Yukiko daytime Social Link and Dojima at night.",candidateAssessment:"not_in_selected_night_roster",detail:"The per-link optional table lists Yosuke and Ai evening events, but the selected daily walkthrough's Night Meetings list only Dojima. The Golden Calendar separately lists Magician and Moon at Night. Preserve this as unresolved source/route evidence; the selected route does not prove that Yosuke or Ai are unavailable."},
   {date:"2011-05-25",source:"neoseekerMay",sourceAccess:"search_indexed_daily_walkthrough",daytimeCandidates:["Yukiko (Priestess)","Adachi (Jester)","Marie (Aeon)"],nighttimeCandidates:["Adachi (Jester)","Chie (Chariot)","Sayoko (Devil)","Nanako (Justice)"],selectedRoute:"Yukiko daytime Social Link; Adachi at night.",candidateAssessment:"matches_night_candidate",detail:"The walkthrough lists Chie at night, matching the per-link and consolidated-breakdown optional hangout date. Keep the Chie optional scene separate from her ordinary nighttime Social Link candidate."},
-  {date:"2011-05-27",source:"neoseekerMay",sourceAccess:"search_indexed_daily_walkthrough",daytimeCandidates:["Ai (Moon)","Eri (Temperance)","Adachi (Jester)"],nighttimeCandidates:["Nanako (Justice)","Ayane/Yumi (Sun)","Adachi (Jester)","Yukiko (Priestess)","Yosuke (Magician)","Sayoko (Devil)"],selectedRoute:"Eri daytime Social Link and Adachi at night.",candidateAssessment:"matches_all_candidate_characters",detail:"The walkthrough lists Yosuke, Yukiko and the selected Sun-route character at night, supporting all per-link candidate identities. The consolidated breakdown names Ayane only; Yumi remains a separate Drama-route per-link candidate. The Golden Calendar's Sun Day marker conflicts with this daily walkthrough."},
+  {date:"2011-05-27",source:"neoseekerMay",sourceAccess:"search_indexed_daily_walkthrough",daytimeCandidates:["Ai (Moon)","Eri (Temperance)","Adachi (Jester)"],nighttimeCandidates:["Nanako (Justice)","Ayane/Yumi (Sun)","Adachi (Jester)","Yukiko (Priestess)","Yosuke (Magician)","Sayoko (Devil)"],selectedRoute:"Eri daytime Social Link and Adachi at night.",candidateAssessment:"matches_all_candidate_characters",detail:"The selected Neoseeker roster lists Yosuke, Yukiko and the selected Sun-route character at night, matching the candidate identities. The Golden Calendar's Sun Day marker is ordinary Social Link availability and does not negate a separate optional evening scene. The consolidated breakdown names Ayane only; Yumi remains a separate Drama-route per-link candidate with its own rank/romance condition. The optional sequence is not the same thing as an ordinary nighttime Social Link rank-up."},
   {date:"2011-05-29",source:"neoseekerMay",sourceAccess:"search_indexed_daily_walkthrough",daytimeCandidates:["Yosuke (Magician)","Marie (Aeon)"],nighttimeCandidates:["Dojima (Hierophant)","Yukiko (Priestess)","Chie (Chariot)"],selectedRoute:"Accepts the Kou/Daisuke day-off outing and its book reward during the day; Chie and Yukiko are listed at night.",candidateAssessment:"matches_night_candidates",detail:"The walkthrough lists both Chie and Yukiko at night, matching the per-link candidates. The daytime Strength outing is separate and requires its phone-invitation chain; it is not an evening hangout."},
   {date:"2011-05-30",source:"neoseekerMay",sourceAccess:"search_indexed_daily_walkthrough",daytimeCandidates:["Yosuke (Magician)","Chie (Chariot)","Yukiko (Priestess)","Eri (Temperance)","Adachi (Jester)"],nighttimeCandidates:["Nanako (Justice)","Adachi (Jester)","Kou/Daisuke (Strength)"],selectedRoute:"Yosuke daytime Social Link and Adachi at night.",candidateAssessment:"matches_night_candidate",detail:"The walkthrough lists Kou/Daisuke at night, supporting the per-link Strength optional candidate. The club route and rank gate still apply."},
   {date:"2011-05-31",source:"neoseekerMay",sourceAccess:"search_indexed_daily_walkthrough",daytimeCandidates:["Chie (Chariot)","Yukiko (Priestess)","Kou/Daisuke (Strength)","Ayane/Yumi (Sun)"],nighttimeCandidates:["Dojima (Hierophant)","Shu (Tower)","Ai (Moon)","Yosuke (Magician)"],selectedRoute:"Kou/Daisuke daytime Social Link; Ai and Yosuke are listed at night.",candidateAssessment:"matches_night_candidates",detail:"The walkthrough lists both Ai and Yosuke at night, supporting the per-link candidates; the consolidated breakdown separately names Ai. Yosuke's follow-up sequence still requires the prior Yosuke hangout."}
