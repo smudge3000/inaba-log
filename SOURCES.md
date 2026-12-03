@@ -3017,7 +3017,7 @@ The existing source register and dated follow-ups already contain the November s
 - Preserve Quest 54's November 1 earliest listed date alongside later route/daybook mentions and its Okina access condition; do not conflate availability, access, acceptance and progress.
 - Keep Quest 55's Quest 42 versus Quest 47 prerequisite conflict unresolved. Existing English references support both sides and guide ancestry is not fully established.
 - Keep Quest 56's Quest 1 versus Quest 2 conflict visible.
-- Quest 57's English reward identity currently favours **Assault Signal x3** based on the directly inspected Japanese Golden item register's Quest 57 mapping together with the English Steam Community quest table; retain Fire Signal as contrary source wording rather than erasing it.
+- Quest 57's English references disagree between **Assault Signal x3** and **Fire Signal x3**. The earlier historical cross-language comparison favoured Assault Signal, but Japanese-language evidence is outside the active English-language pass; therefore keep the English reward label unresolved here and do not use that Japanese comparison to settle it.
 - Keep Quest 58's Quest 33 versus Quest 19 prerequisite discrepancy visible.
 - Keep November 27 Tanaka programme viewing separate from purchase availability. Existing sources do not establish a November 27 item pair; do not invent one or treat a missing item-table row as proof that no programme could be viewed.
 - Daily candidate rosters, selected-route job examples, shop inventory, and invitation receipt/acceptance/completion remain subject to their documented indexing, route, platform and save-state limitations. Do not promote a selected route to universal availability.
