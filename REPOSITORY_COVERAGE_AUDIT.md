@@ -550,3 +550,18 @@ No `calendar-coverage-audit.js` classifications or 3,978-cell aggregate totals w
 Movie-index clarification: TenSquare3's per-Social-Link Optional Events table lists Study on Oct 12, while the separate Social Activities Breakdown / Movies table lists a Kanji movie outing candidate on Oct 12. Neoseeker's Oct 1 indexed entry lists a Kanji movie-text trigger candidate. These records may represent distinct stages, but the trigger/receipt/acceptance/completion chain is not proven. Keep both source records.
 
 Tanaka date clarification: Oct 30 is listed by TenSquare3 and indexed Tanaka tables; Game8 and AppMedia list the same two-bundle pair on Oct 31. Preserve the competing dates and do not create duplicate bundles. October is now closed for this month-level review; November may proceed without promoting these unresolved claims.
+
+
+## November–December 2011 month-level reconciliation closure — 2026-12-03
+
+Added two research-only month audits:
+- `data/november-13-category-month-closure-audit.js`: 30 dates × 13 categories = 390 reviewed date/category cells.
+- `data/december-13-category-month-closure-audit.js`: 31 calendar labels × 13 categories = 403 reviewed cells. Dec27–30 are fixed skipped labels, not verified no-entry; 52 cells are not applicable under the route-inclusive calendar model. December's route-inclusive subset is 27 dates / 351 cells.
+
+The month-level reviews are closed. These counts describe research review, not new central coverage classifications. The central `calendar-coverage-audit.js` remains unchanged; no 3,978-cell aggregate totals were recalculated or promoted.
+
+November's main unresolved claims remain Quest54 date, Quest53 first-availability mention, Quest55/56/57/58 prerequisite/reward disagreements, the Nov16/17 quest cutoff boundary and speculative Quest53 inclusion, weather granularity differences, and save-dependent invitation/visit states. The Nov22 room-entry trigger, Strength phone call and Yosuke Day invite are distinct. Nov23 Chie and Nov24 Rise Day invites remain separate. Nanako visit candidates continue through Nov27. Optional evening-hangout candidates remain per-link and metadata-only.
+
+December's critical route distinctions remain: Dec3–7 story/investigation restrictions; Dec8 access and ordinary-slot return; Dec9–23 conditional ordinary free time only if Magatsu Inaba is uncleared; Dec22 recommended Christmas cutoff; Dec23 optional-route prerequisite deadline; Dec24 absolute rescue deadline; Dec25/26 story restrictions; Dec27–30 fixed skipped interval; Dec31 story-occupied event. The early-clear destination conflict Dec23 versus Dec24 remains unresolved. Per-link optional evening-hangout candidate dates are retained separately from ordinary night availability.
+
+No direct North American Switch date-by-date capture is claimed. TenSquare3 remains XBSX-labelled shared Golden evidence; Zoel and the costume checklist remain Vita supplementary evidence; Neoseeker remains indexed-only where direct retrieval is blocked; the Golden Calendar retains its Japanese-guidebook discrepancy warning. No aggregate coverage totals changed.
