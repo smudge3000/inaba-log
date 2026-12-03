@@ -1900,3 +1900,17 @@ Current full-grid category counts (status order: not researched / indexed-unveri
 | Job shifts | 162 / 14 / 34 / 43 / 38 / 2 / 13 |
 
 The old shorthand “70-date walkthrough backlog” is not a complete measure of the current category. The recalculated 306-date grid contains 51 not-researched, 164 indexed/unverified and 3 conflict walkthrough rows; 88 are source-cross-checked. Keep the 34 partial date comparisons and 16 targeted Adachi checks as separate evidence sets. Neither partial set promotes an entire date's candidate roster to complete verification. The smoke suite also continues to enforce 75 unique Aug–Nov per-link hangout candidate dates and 46 source-scoped no-entry dates within that 122-date period.
+
+
+## Final handoff checkpoint — 2026-12-03
+
+- Research branch: `research/full-game-database-foundation`.
+- Latest tested code/data commit: `64245b5d62238f85a9c32b7c23b0f580fe1ce33d`.
+- GitHub Actions smoke run #1538 [47006391642](https://github.com/smudge3000/p0gger0n1/actions/runs/47006391642) passed **899/899** on that exact code/data commit. The full-grid totals remained 1,417 / 435 / 1,504 / 166 / 100 / 12 / 344 (3,978 cells).
+- Latest data additions: `data/early-calendar-evening-hangouts.js` (18 early candidate dates) and `data/late-calendar-evening-hangouts.js` (41 December–February candidate dates, 12 positive-candidate link/route records). Both remain research-only, indexed/unverified, conditional and non-exhaustive.
+- Late hangout gate corrections: only explicit source “See Previous Hangout” conditions become `requiresPreviousEvent`; relationship/rank-only variants are not inferred as sequences. Yumi's December 16 platonic and romance variants are separate. Chie's January 25/29 entry is retained. Ai's December 20 rank variants, Naoto's December 17/21 row and Kou's December 19 skip-December-12 condition are not mislabeled as previous-event requirements. The Strength raw `03/01` remains unresolved and unnormalized.
+- Recalculated walkthrough-reference category: 51 not researched, 164 indexed/unverified, 3 conflicts, 88 source-cross-checked. The 34 partial comparisons and 16 Adachi checks remain separate and do not certify whole-date candidate rosters.
+- Other major gaps remain: evening hangouts 42 not researched / 100 indexed / 20 conflicts; optional outings 111 not researched / 54 indexed / 5 conflicts; phone invitations 148 not researched; Day Off Invites 155 not researched; invitation triggers 147 not researched. Full category counts are in `FULL_GAME_RESEARCH_DATABASE.md` and `REPOSITORY_COVERAGE_AUDIT.md`.
+- PR #87 remains open, draft, unmerged and untouched on its separate branch at `2ae3d8c364da6d37dbdf3c5443de6166e58dfb9b`. No merge, deployment, live-site change, app integration, localStorage change or save-schema change occurred. GitHub Pages only; never Netlify.
+
+Next work: finish the full date-by-date evening-hangout negative/positive audit, then reconcile the 306-date walkthrough candidate roster (day/night separately), then finish full-game phone invitation / Day Off Invite / movie / scooter / accepted-outing triggers and acceptance. Continue remaining classroom, book, job, shop, fusion, quest, missable and reward gaps. Do not treat candidate-only indexes or selected walkthrough routes as exhaustive.
