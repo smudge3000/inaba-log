@@ -15,7 +15,7 @@ April's 260-cell first-pass category review remains open. The current follow-up:
 - Preserves the TenSquare3 Daisuke day-off row as a 04/25 Sunday versus actual Monday date conflict; it is not merged with the April 24 Strength phone trigger or April 25 evening candidate.
 - Identifies the April 17 Yasogami High Jersey as a story-event acquisition and preserves source-specific handoff/location wording.
 - Records April 25 White Miso and Ginger Pork conditions separately from the April 29 rescue deadline.
-- Itemizes six April 18 Shiroku Pub exchanges and jewel requirements, distinguishing stock date, earliest supported jewel visit, inventory sufficiency, exchange action and acquisition.
+- Itemizes six April 18 Shiroku Pub exchanges and jewel requirements, distinguishing stock date, the disputed April 19 versus April 20 first jewel-and-Pub visit, inventory sufficiency, exchange action and acquisition.
 - Retains unresolved April 24 route-specific phone rows and April 20/22/25/29 optional-evening discrepancies.
 
 This does not close April or change the 3,978-cell aggregate. Before May 1–22, finish source-scoped closure checks for ordinary candidates, optional outings, missables, classroom/cooking, bookstore acquisition, Shiroku Store inventory, job shifts and walkthrough references. Do not promote selected-route omissions to absence or claim direct North American Switch verification.
