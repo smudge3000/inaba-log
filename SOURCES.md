@@ -25,6 +25,53 @@ The canonical research-only definition is `data/calendar-date-universe.js`. The 
 - The application helper `coverageDates()` excludes February 15 through March 19 (34 dates), returning 311. This is not the full calendar-label universe because it drops the two story-only dates together with the fixed skip interval. Do not use it as the final date denominator.
 - The full-game calendar-label envelope contains 345 labels. Do not calculate a 13-category coverage denominator until date-level applicability and route-dependent skips have been modeled. A skipped date is not a verified no-entry date.
 
+## April 2011 category reconciliation follow-up — 2026-12-02
+
+**Scope:** April 11–30, North American Nintendo Switch target. This is a source-scoped reconciliation, not direct Switch capture and not an April-closure declaration. Optional hangouts, study events, invitations and outings remain metadata-only.
+
+### Special Study
+
+The TenSquare3 [Social Links Optional Events index](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses) describes optional events including study sessions and indexes later Study dates, but contains no April 11–30 Study rows in its per-link tables. Classify this as **source-scoped no-entry in that index only**. Ordinary solo studying is a separate free-time activity and is not ruled out. TenSquare3 is XBSX-labelled shared Golden evidence, not direct North American Switch observation.
+
+### Optional outings and day-off index discrepancy
+
+The TenSquare3 [Social Activities Breakdown](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-activities-breakdown) lists a Daisuke day-off invitation as “04/25 Sunday.” April 25, 2011 is Monday. The Golden Calendar independently marks a Strength Special Social Link Invite on April 24 (Sunday); the per-link optional-event index separately lists an April 24 Kou Phone Call and an April 25 Strength Evening Hangout. Preserve the Daisuke row as a date/weekday conflict. Do not silently shift it to April 24 or merge the trigger, phone receipt, acceptance, daytime invite and evening hangout. The same Social Activities Breakdown lists no April movie or scooter/bike outing rows; this is source-scoped evidence, not proof that every possible route-specific outing is absent.
+
+### April 17 clothing acquisition and conditional missables
+
+The Golden Calendar identifies the **Yasogami High Jersey** as an April 17 event clothing acquisition and notes that picking it up from Morooka precedes the evening restriction. The April walkthrough's [April 17–18 section](https://www.hxchector.com/persona-4-golden-walkthrough/finding-yukiko/) describes the evening permission-to-leave-home sequence and receiving new clothes at the Central Shopping District gas station. Preserve the item identity while retaining the source-specific handoff/location wording. Treat this as a story-event acquisition, not a discretionary shop purchase or independently established missable purchase window.
+
+Keep the separate conditional windows intact:
+- April 25 **White Miso** is present only before Yukiko is rescued.
+- April 25 **Ginger Pork** boxed-lunch preparation is available only if Yukiko was rescued by April 24.
+- April 29 is the final Yukiko's Castle rescue deadline; this is distinct from the conditional fridge item and lunch-preparation window.
+
+### Shiroku Pub exchange prerequisites
+
+The Golden-specific [Shiroku Pub stock and exchange table](https://megatenwiki.com/wiki/Shiroku_Pub) lists six exchange options added April 18. The listed jewel requirements are:
+
+| Item | Required jewels |
+|---|---|
+| Spring Boots | 8 Magatsu Xandrite + 1 Kaiou Stone |
+| Inline Skates | 5 Blue Quartz |
+| Loose Socks | 5 Blue Quartz + 1 Kingyou Stone |
+| Foot-Maces | 5 Blue Quartz + 2 Takou Stone |
+| Steel Slippers | 5 Milky Quartz + 1 Ryugu Stone |
+| Red-Leaf Gusoku | 5 Angelite + 1 Ryugu Stone |
+
+The April 18 date is the stock-addition date, not automatic acquisition. The Pub page notes the earliest supported jewel-and-visit sequence is April 20. For every exchange, keep stock availability, jewel acquisition, sufficient inventory, the player's exchange action and actual item acquisition as separate states. Do not imply that all six exchanges can be afforded or completed on April 20.
+
+### April 24 Strength invitation chain
+
+Retain the existing stage split: calendar Phone1 marker / route-specific call record, receipt and its source-specific rank condition, acceptance, and conditional daytime availability are separate states. TenSquare3 lists Kou's April 24 Phone Call with a Kou rank gate and also a Daisuke-table call row conditioned on accepting Kou's invite. Neoseeker identifies the Kou call but does not state the same rank gate. No stronger evidence in this pass establishes a second caller or a second invitation. The April 25 Daisuke day-off index anomaly is an additional unresolved outing discrepancy, not a reason to merge the records.
+
+### Source limitations
+
+- [Megami Tensei Wiki Golden calendar](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) is Japanese-guidebook-derived and explicitly warns that dates and availability may be inaccurate or conditional.
+- [TenSquare3 Optional Events](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses) and [Social Activities Breakdown](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-activities-breakdown) are XBSX-labelled shared Golden references.
+- [Neoseeker April walkthrough](https://www.neoseeker.com/p4golden/April) remains indexed/searchable but direct page retrieval is blocked; treat its daily candidate rows as indexed evidence.
+- [hXcHector April walkthrough](https://www.hxchector.com/persona-4-golden-walkthrough/finding-yukiko/) is supplementary walkthrough evidence for the April 17 item handoff, not direct Switch capture.
+
 ## June 25 conditional job-shift display correction — 2026-12-02
 
 The June 25 evening is classified **Conditional** because clearing Marukyu Striptease that day occupies the evening, while deferring the rescue may leave the slot available. The Daily Plan's job-shift candidate renderer previously treated every status other than Available as an unconditional block, so the Tutor row could say both that the Conditional evening was not workable and that tutoring remained a candidate if the rescue was deferred. The renderer now distinguishes Unavailable/Home only (external shift blocked), Conditional (check the date-specific save/story condition), and Unverified (check in-game). June 25's Tutor note explicitly states the clear-versus-defer sequence and retains Understanding Rank 5 / Saintly, job acceptance and rainy-night caveats. This is a presentation correction only: no source classification, job status, personal progress, save field or research count changes.
