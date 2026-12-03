@@ -15,9 +15,9 @@ const octoberCategoryCrosscheck = [
     evidence:[
       {source:"TenSquare3 Tanaka's Amazing Commodities",url:"https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/tanakas-amazing-commodities",claim:"Lists all five October broadcast dates and both offer combinations for each."},
       {source:"Megami Tensei Wiki Tanaka's Amazing Commodities",url:"https://megatenwiki.com/wiki/Tanaka%27s_Amazing_Commodities",claim:"Independently lists October 2, 9, 16 and 23 offer pairs; its currently indexed list does not include October 30."},
-      {source:"Neoseeker October walkthrough",url:"https://www.neoseeker.com/p4golden/October",claim:"October 2 indexed section reports the Red Goldfish bundle with Bread Crumbs, while Tanaka tables label the second item Bait."}
+      {source:"Neoseeker October walkthrough",url:"https://www.neoseeker.com/p4golden/October",claim:"October 2 Neoseeker indexed section and both TenSquare3 Tanaka resource/daily tables label the Red Goldfish bundle add-on as Bread Crumbs x10; the Megami Tensei Wiki Tanaka table labels it Bait x10."}
     ],
-    conclusion:"October 2/9/16/23 stock dates and offers are cross-listed by TenSquare3 and the Tanaka wiki. October 30 appears in TenSquare3 but not the wiki's current list, so retain it as single-source/indexed evidence rather than promote it to cross-checked. The October 2 second-item label differs between Neoseeker's excerpt (Bread Crumbs) and the Tanaka tables (Bait); preserve the item-label conflict."
+    conclusion:"October 2/9/16/23 stock dates and offers are cross-listed by TenSquare3 and the Tanaka wiki. October 30 appears in TenSquare3 but not the wiki's current list, so retain it as single-source/indexed evidence rather than promote it to cross-checked. The October 2 second-item label differs between TenSquare3 (resource and daily tables: Bread Crumbs) and Megami Tensei Wiki (Tanaka table: Bait); preserve the source-specific conflict."
   },
   {
     date:"2011-10-09",
