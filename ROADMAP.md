@@ -1316,3 +1316,12 @@ January per-link evening-hangout candidate union: 21 dates (Jan 10–21 except J
 - [ ] Direct North American Switch capture, exhaustive daily shop inventory and exhaustive February job-shift availability remain open research gaps.
 
 The dedicated audit is `data/february-march-13-category-month-closure-audit.js`. This closes the late-calendar month-level reconciliation. No aggregate coverage classifications or totals were changed; the 221 review cells are a month-level evidence reconciliation, not a new addition to the 3,978-cell denominator.
+
+
+## 2026-12-03 — Full-game research continuation after late-calendar closure
+
+The branch has moved beyond the verified late-calendar closure checkpoint. November, December, January, February 1–15 and March 19–20 remain closed; do not reopen them absent material new evidence.
+
+The next chronological unfinished block is **April 11–30**, followed by May 1–22. Added `data/april-13-category-research-audit.js`, a first-pass review of all 13 categories across 20 April dates (260 review cells). It is not a month-closure claim and does not change the central 3,978-cell evidence ledger or aggregate totals.
+
+April's next specific work: ordinary Social Link candidate overlay; April 24 invitation-stage reconciliation; April fusion forecast cross-check against the deduplicated forecast owner; dated shop/book/job unlock versus completion checks. Preserve April 20/22/25/29 optional evening candidate discrepancies and the April 29 deadline/story restriction. Once April is fully reconciled, continue into May 1–22. Retain source/platform caveats and the metadata-only spoiler boundary.
