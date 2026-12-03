@@ -1860,3 +1860,9 @@ Continue research-first. Do not broadly integrate into Daily Plans until the evi
 - The three new early-hangout regression checks passed, covering 18 unique candidate dates / eight character-route groups, sequence and route gates, evening-slot and source provenance, and candidate-only semantics.
 - Branch head at verification: `d3cbad50a6e96147af95383a5782ce21ad892d38`. PR #87 re-fetched: still open, draft, unmerged on separate branch `research/june-july-playthrough-readiness`, head `2ae3d8c364da6d37dbdf3c5443de6166e58dfb9b`. No PR modification, merge, deployment or live-site change.
 - This is a partial research milestone only. Early-game hangout negative findings, December–February and remaining per-link groups, the 70-date walkthrough reconciliation, full-game optional outing audit and remaining calendar-system gaps are still open. Do not call the full-game audit complete.
+
+## Late-calendar evening-hangout research checkpoint — 2026-12-02
+
+Added `data/late-calendar-evening-hangouts.js` after re-fetching the research branch at `edd788701ec021e4d4dbf06aab0ab7b564185ecf`. It extracts TenSquare3 positive optional evening-hangout candidates for December 2011, January 2012 and February 2012 across 12 Social Link/route records. Previous-event sequences, route variants, rank and romance gates are retained. The index remains research-only, `indexed_unverified`, conditional and explicitly non-exhaustive. The raw Strength date `03/01` is kept as an unresolved source anomaly, not normalized. This addition does not classify unlisted dates or change the 3,978-cell grid.
+
+The test suite was extended with three regression assertions for route coverage, sequence/relationship gates and the malformed-date boundary. The latest code/data commit must be checked against GitHub Actions before claiming a passing result. PR #87 remains separate and untouched; no merge or deployment is authorized.
