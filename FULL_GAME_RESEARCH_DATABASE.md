@@ -557,3 +557,20 @@ Added research-only `data/february-final-evening-hangouts-audit.js`. TenSquare3'
 The walkthrough says the scenes differ according to relationship status and recommends saving/reloading to view alternate scenes. Its statement that responses do not matter is scoped to its maxed-Social-Link route; do not convert that into a universal rank prerequisite. The selected route does not establish which character the player chose, nor a separate invitation trigger/receipt/acceptance chain.
 
 Keep these six final evening choices separate from the per-Social-Link Optional Events table. That table also lists ordinary sequence candidates on February 1/2 for other characters and some overlapping characters; those rows are not automatically the same event. The malformed Strength `03/01` date remains an unresolved source anomaly and has not been normalized. The 41-date late-game per-link audit remains incomplete.
+
+
+## Follow-up: separate ordinary calendar availability from optional hangout sequences — 2026-12-03
+
+A direct read of TenSquare3's XBSX-labelled per-link Optional Events page confirms Yosuke's April 22/29 entries, the May 20/24/27/31 Yosuke A/B sequence dates, Yukiko's May 20/27 A/B dates, and Ayane/Yumi's May 20/27 Sun-route evening entries. "See Previous Hangout" is applied only to the B sequence rows where the source prints it. Yumi's explicit relationship condition remains separate from a previous-event requirement.
+
+The Golden Calendar's Day/Night columns describe ordinary Social Link schedule availability, not an exhaustive optional-event index. Therefore the Sun Day markers on May 20 and May 27 do not disprove the separate Ayane (Music) / Yumi (Drama) optional evening rows. The selected Neoseeker rosters list the chosen Sun-route character in the evening/night pool on both dates. Keep the route alternatives mutually exclusive and the optional scene distinct from an ordinary nighttime rank-up meeting.
+
+Specific early conflicts remain scoped:
+- April 22: per-link Yosuke optional evening candidate versus ordinary Magician Day marker and a selected route that meets Yosuke during the day, then reads at night.
+- April 29: per-link Yosuke candidate versus the Yukiko's Castle deadline / Midnight Channel story-occupied evening in the calendar and selected route.
+- May 1: Chie per-link candidate versus the selected route's TV exploration, which consumes that route's evening.
+- May 24: per-link Yosuke/Ai optional candidates and Magician/Moon Night markers versus a selected route whose nighttime list contains only Dojima. This is not a universal unavailability result.
+
+January outing records now explicitly distinguish the date's activity availability or source-route action from inbound trigger, message receipt, player acceptance and actual source-route performance. January 14/21 Yukiko scooter entries are availability-only. January 30 Naoto/Obatar and January 31 Rise Hot Springs are actions performed by the selected TenSquare3 route, with independent Vita date/character corroboration. None establishes an inbound invitation chain. The research remains guide-based, with no direct North American Switch capture for these selected route actions.
+
+No early candidate rows or 3,978-cell statuses were added, removed or promoted by this clarification. The 18 audited dates and 39 per-link candidate rows remain intact; the separate 41-date late-game audit and February 1/2 final group audit remain separate.
