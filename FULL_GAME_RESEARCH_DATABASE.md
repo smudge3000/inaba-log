@@ -533,3 +533,20 @@ The old shorthand “70-date walkthrough backlog” is not a complete measure of
 Added `data/social-activities-breakdown-audit.js` to reconcile the per-link optional-event candidate table with TenSquare3's consolidated Social Activities Breakdown. The latter lists eight early hangout date/character pairs that overlap the per-link index (April 24 Chie; April 25 Daisuke; May 4 Chie; May 23 Daisuke; May 25 Chie; May 27 Ayane; May 29 Yukiko; May 31 Ai). These are cross-section matches within one guide, not independent source confirmation, not a guarantee for every route, and not proof that other characters are unavailable on those dates.
 
 The same consolidated table lists January 14 and 21 Yukiko bike rides, January 30 Naoto movie outing (`Obatar`), and January 31 Rise bike ride. The table gives selected-route event dates but does not independently document invitation trigger/receipt/acceptance. These four records remain candidate-only. The new dataset does not alter the 3,978-cell date/category aggregate because it is a research index rather than a complete date audit.
+
+
+## Early hangout date comparison and January outing evidence — 2026-12-03
+
+Added research-only `data/early-hangout-and-january-outing-date-audit.js`. It audits all **18 unique April/May dates** in the early per-link evening-hangout candidate extraction, covering **39 character/route/sequence candidate rows**. Each date now records its per-link candidate(s), the separate Golden Calendar evening-availability matrix comparison, the selected monthly walkthrough context, and same-guide consolidated-breakdown matches where present.
+
+The separate Japanese-guidebook-derived Golden Calendar matrix supports the evening time slot on six dates (April 19, April 24, May 3, May 24, May 25 and May 31), marks May 29 as conditional, provides mixed evidence on May 20 and May 27, and conflicts with or omits the candidate character's night availability on nine dates (April 20, April 22, April 25, April 29, May 1, May 2, May 4, May 23 and May 30). These are **time-slot comparisons**, not proof that the exact optional scene, sequence, invitation or acceptance occurred. The Calendar page itself warns that its Japanese guidebook-derived date/availability data may be inaccurate or conditional. A blank matrix cell is retained as a source discrepancy, not treated as universal proof of no availability.
+
+The April/May SAMURAI GAMERS monthly summaries provide daily daytime/event context, but they do not enumerate a complete evening candidate roster. In particular, the April 29 dungeon deadline/story context is retained as a potential slot restriction against the per-link Yosuke candidate. The eight matches with TenSquare3's consolidated Social Activities Breakdown remain same-guide cross-section evidence, not independent confirmation. No early candidate is promoted to guaranteed or exhaustive availability.
+
+### January optional outing cross-check
+
+The three TenSquare3 January ride candidates are independently corroborated as scooter-ride availability by the Nintendo Switch-labelled RagingTasmanian walkthrough: Yukiko on January 14 and 21, and Rise on January 31. TenSquare3 calls these “Bike Rides”; the Switch walkthrough calls them scooter rides. This confirms date/character availability candidates, not a received invitation or completed outing.
+
+The January 30 Naoto movie candidate (`Obatar`) remains same-guide-only: TenSquare3's Social Activities Breakdown lists the outing, and its Movies & Dolls section identifies Obatar as the January movie. The Switch-labelled walkthrough's selected January 30 route instead lists other daytime candidates and does not name this movie outing; that omission is not a verified negative. For all four outings, the invitation trigger, message/receipt, acceptance action and accepted/completed state remain **not established**.
+
+The new file is research-only and is not loaded by the application. It does not change the 3,978-cell aggregate.
