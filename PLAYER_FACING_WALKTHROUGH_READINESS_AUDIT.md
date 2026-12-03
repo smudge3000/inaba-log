@@ -172,7 +172,7 @@ The August 1 datebook now carries a preparation checklist and the August 12 date
 - Optional Black Frost special fusion (Jack Frost, Pyro Jack, King Frost, Pixie, Ghoul), level 38 base, Fire/Ice drain, Dark repel, Bufula/Ice Boost and Mind Charge at 40.
 - Alternative source-specific party suggestions: Kanji/Yukiko/Yosuke versus the XBSX route's Teddie/Chie/Yukiko.
 
-The encounter is not presented as having an exploitable weakness. Physical / Almighty affinity and exact recommended level vary between sources. Black Frost is optional and does not solve Fear. No player roster, inventory, party level or equipment is assumed.
+The encounter has no documented Fire/Ice/Electric/Wind weakness; Light and Dark are null. Shadow Mitsuo is Lv45 / 4,000 HP; Mitsuo the Hero is Lv45 / 1,400 HP. Physical affinity conflicts between MTWildwood and Megami Tensei Wiki/Fandom; some tables also mark Almighty reduced. Titan's Resist Fear (Lv19) and Yatagarasu's Null Fear (Lv43) are optional Persona-based protection routes. Exact recommended level remains advisory. Black Frost is optional and does not solve Fear. No player roster, inventory, party level or equipment is assumed.
 
 **Classification:** actionable reference is now present in the Daily Plan; target-platform confidence remains supplementary because no direct North American Switch capture was available.
 
@@ -180,11 +180,10 @@ The encounter is not presented as having an exploitable weakness. Physical / Alm
 
 New datebook answer notes:
 - August 20: Nanako's festival response and Rise's festival response, with the answer and point effects listed by the XBSX guide.
-- August 30: Nanako's story response.
 
 Already-canonical and already-consumed homework answers remain August 26 (No), August 28 (Male) and August 29 (It stopped raining by then). They were not duplicated.
 
-**Still blocking:** `data/social-progression.js` remains a selected subset rather than exhaustive August character × rank × club-branch answer coverage. The datebook's rank-up candidates do not guarantee an actual rank-up. Exact prompts/options/effects, matching-Arcana assumptions, stat gates and route variants are still unavailable for multiple August candidates. August 21 festival-date and August 23 beach-date dialogue remains metadata-only and is not exposed. The post-Void Quest omelette prompt is trigger-based and is not yet surfaced as a save-aware daily-plan answer. The XBSX guide remains supplementary and cannot establish direct Switch coverage.
+**Still blocking:** `data/social-progression.js` remains a selected subset rather than exhaustive August character × rank × club-branch answer coverage. The datebook's rank-up candidates do not guarantee an actual rank-up. Exact prompts/options/effects, matching-Arcana assumptions, stat gates and route variants are still unavailable for multiple August candidates. August 21 festival-date, August 23 beach-date and August 30 phone-invitation dialogue remains metadata-only and is not exposed. The post-Void Quest omelette prompt is trigger-based and is not yet surfaced as a save-aware daily-plan answer. The XBSX guide remains supplementary and cannot establish direct Switch coverage.
 
 ### 3. August-active quest lifecycles — improved, not fully closed
 
@@ -204,7 +203,7 @@ The August datebook directly displays Q36/Q39/Q40 acquisition-to-hand-in steps. 
 
 - August 1: encounter preparation, Marie first-entry poem and Monday vending restock are visible.
 - August 12: the Void Quest hard deadline is elevated into critical reminders.
-- August 20 and 30: source-attributed fixed-story answer notes are visible in the datebook. August 21 festival-date and August 23 beach-date opportunities remain metadata-only; no dialogue or outcomes are shown.
+- August 20: source-attributed fixed-story answer notes are visible in the datebook. August 21 festival-date, August 23 beach-date and August 30 phone-invitation opportunities remain metadata-only; no dialogue or outcomes are shown.
 - August 26/28/29: existing homework answer cards remain connected to the canonical answer owner.
 - August 22: Q36/Q39, Tanaka and Croco Fur details remain surfaced.
 - Optional hangouts/outings remain metadata-only.
