@@ -613,3 +613,9 @@ April 22 Yosuke's new video evidence shows the daytime Rank 3 event and evening 
 ## August invitation evidence follow-up (December 2, 2026)
 
 `data/august-invitation-crosscheck.js` records a date-level cross-reference between the August month calendar and TenSquare3's Optional Events index. It distinguishes the August 5 Naoki and August 8 Ai phone invitations; August 10 Kou/Strength and Nanako claims; August 21 romance-dependent phone calls versus the Ai/Sun day-off invite and Divine Way book reward; and the August 23 initial Nanako homework invitation from the August 24–29 homework nights. These source claims do not establish every invitation stage or direct Switch availability. No full-grid status totals changed.
+
+## September–October outing and invitation evidence follow-up (2026-12-02)
+
+Added research-only `data/september-october-evidence-followup.js`. It preserves September 23 Kanji and September 24 Yukiko scooter availability candidates; September 25 Ai's call, Secret Laboratory prerequisite and Yukiko relationship alternative; and the October 1 Chie call → October 2 conditional daytime follow-up. October 2's TenSquare3 phone-call/point-award row is kept distinct from the October 1 call trigger, and the selected-route Kakuni cooking activity remains separate.
+
+Platform metadata was audited rather than copied from GameFAQs URL slugs: the RagingTasmanian page is Switch-listed but its embedded guide says VITA; the Zoel page is PS4-listed but its guide body says VITA and describes PS2-derived content. TenSquare3 remains XBSX-labelled shared Golden evidence. These records do not establish direct North American Switch gameplay, nor do they prove an individual player's receipt, acceptance or completion except where the guide explicitly narrates its own selected route. No aggregate cell status was changed.
