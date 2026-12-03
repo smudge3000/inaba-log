@@ -2046,3 +2046,13 @@ Added `data/october-quest-and-school-evidence-audit.js`. It records Quest 46–5
 - Job candidates were filtered against October weekday, weather and free-time slots. Daycare: Oct 3, 21, 31 (Oct 31 conditional on not losing the slot to the Junes fair). Hospital: Oct 6, 7, 12, 13, 21, 26, 27. Tutor: Oct 1, 4, 6, 8, 11, 13, 22, 25, 27. Pub dishwasher: candidate evenings listed in the data file; blocked evening slots excluded. All remain unconfirmed until job acceptance and stat gates are known. Quest Compendium remains 0/9 confirmed.
 - Oct 1 Quest 46 Part 2 (Vita) / Part 3 (XBSX guide) wording conflict remains open. Existing Tanaka dates were not duplicated. No aggregate statuses changed.
 - Continue October only. Preserve all hangout spoiler restrictions; no narrative descriptions.
+
+
+## Latest October follow-up (Dec 2)
+
+- Added `data/october-walkthrough-date-audit-followup.js`; branch now includes source coverage audit for Zoel PM7 (all 31 October daily headings) and Hurricanehaon Vita route (explicit headings omit Oct 15, 18 and 19; grouped midterm notes are not evidence of no activity).
+- New quest reconciliation: Q48–50 RPG Site Oct 8 vs selected-route/Golden-calendar Oct 12; Q51–52 RPG Site Oct 9 vs selected-route/Golden-calendar Oct 13. Q46 Part 2/Part 3 conflict persists. Q53 Oct 31 requires Q52, reward 3 Super Sonic. Q47 Power Rocks and Q51 Fine Coal share a mutually exclusive Power Castle drop state.
+- Fortune: Oct 21 flag and prerequisites vs Oct 22 calendar unlock / selected-route Rank 1. Male Gekkou Uniform: TenSquare3 Oct 20 vs Zoel/Vita checklist Oct 24. Do not resolve silently.
+- Oct 24 exam rewards remain rank-dependent. Oct 12 Junes Coveralls/Overalls, Oct 30 Drag Costume/Bath Towel, and Oct 31 Halloween Costume are conditional/source-specific item records.
+- Hurricanehaon records Tutor job acceptance on Oct 1 with Understanding Saintly; this is one selected-route state, not proof of confirmed shifts. Previously filtered job dates remain candidates only.
+- No hangout narrative content; no 3,978-cell coverage status changed. Continue October only.
