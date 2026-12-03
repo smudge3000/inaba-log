@@ -4,8 +4,8 @@
 const novemberDates=Array.from({length:30},(_,i)=>`2011-11-${String(i+1).padStart(2,"0")}`);
 const novemberCategoryKeys=["studyActivities","eveningHangouts","phoneInvitations","dayOffInvites","invitationTriggers","optionalOutings","missables","classroomCooking","books","fusionForecast","walkthroughReferences","shopStock","jobShifts"];
 const novemberDateCategoryReview=novemberDates.map(date=>({date,reviewedCategories:novemberCategoryKeys,reviewedCellCount:13,reviewState:"reviewed_source_scope_not_direct_switch_capture"}));
-const novemberMonthClosureAudit={
- scope:{month:"2011-11",targetPlatform:"North American Nintendo Switch",reviewedDates:novemberDates,reviewedCategoryKeys:novemberCategoryKeys,reviewedDateCategoryCells:390,status:"closed_for_month_level_13_category_reconciliation",coverageLedgerChanged:false,aggregateChangeAuthorized:false,spoilerBoundary:"Optional evening hangouts, invitations, phone calls, Nanako visits and other outings are metadata-only; no scene, dialogue, action, narrative development or outcome is recorded."},
+// The source-scope review below is complete, but it is not the formal 390-row closure matrix. Do not infer date-specific statuses from category summaries.\nconst novemberMonthClosureAudit={
+ scope:{month:"2011-11",targetPlatform:"North American Nintendo Switch",reviewedDates:novemberDates,reviewedCategoryKeys:novemberCategoryKeys,reviewedDateCategoryCells:390,status:"open_pending_formal_date_level_reconciliation",coverageLedgerChanged:false,aggregateChangeAuthorized:false,spoilerBoundary:"Optional evening hangouts, invitations, phone calls, Nanako visits and other outings are metadata-only; no scene, dialogue, action, narrative development or outcome is recorded."},
  dateCategoryReview:novemberDateCategoryReview,
  categories:{
   studyActivities:{reviewedDates:novemberDates,positiveDates:[],status:"no_special_social_link_study_row_indexed",detail:"The consulted per-link Optional Events index has no November Study-type row. This is scoped to character-specific optional Study events; ordinary desk/library studying and study-point opportunities remain separate. Classroom and exam answer records are in data/daily-life.js."},
@@ -41,6 +41,6 @@ const novemberMonthClosureAudit={
   "Job shifts remain selected-route examples; no job acceptance or actual completion state is known.",
   "No exhaustive negative roster for optional evening events, rides or Nanako visits."
  ],
- closureDecision:{novemberDateReview:"closed_for_month_level_13_category_reconciliation",dateCategoryCellsReviewed:390,coverageLedgerChanged:false,aggregateCoverage:"unchanged; do not promote review-only cells to coverage statuses",decemberGate:"November closed; December may proceed using late-calendar research and its route-aware applicability model."}
+ closureDecision:{novemberDateReview:"source_scope_review_complete_formal_closure_open",dateCategoryCellsReviewed:390,explicitDateCategoryClassificationsComplete:false,centralCoverageReconciliationComplete:false,playerFacingReadiness:"not_yet_audited",coverageLedgerChanged:false,aggregateCoverage:"unchanged; do not promote review-only category summaries to date-specific coverage statuses",status:"open",decemberGate:"blocked_until_november_date_level_classifications_central_coverage_reconciliation_and_player_facing_readiness_pass"}
 };
 if(typeof module!=="undefined") module.exports={novemberMonthClosureAudit};
