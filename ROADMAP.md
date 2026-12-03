@@ -1373,3 +1373,21 @@ A correction to the April 25 optional-evening date audit now recognizes that the
 June 1–30 has passed the monthly closure gate at the evidence-limited standard defined in `MONTHLY_RESEARCH_WORKFLOW.md`. The new `data/june-13-category-month-closure-audit.js` records 30 dates × 13 categories = 390 reviewed cells, zero applicable `not_researched` cells, all 13 category classifications and the remaining platform/source limitations. Existing aggregate totals were not changed. The 27 indexed/unverified Neoseeker candidate dates and all source conflicts remain visible; closure is not a claim of direct Switch verification.
 
 April and May remain strictly deferred. No July research was performed. **Next eligible month: July 2011.**
+
+## 2026-12-03 — August 2011 research closure; player-facing gate remains open
+
+Completed August 1–31 across all 13 canonical categories: 31 dates × 13 categories = 403 cells, zero applicable not-researched cells. The research-only closure record is data/august-13-category-month-closure-audit.js. August status totals: 225 verified no-entry (source-scoped), 73 indexed/unverified, 63 conditional, 35 source-cross-checked, 5 source-conflict and 2 save-dependent.
+
+Completed in this batch:
+- [x] Re-established the research branch at its actual head before editing; preserved the existing June/July closure records.
+- [x] Classified all 403 August date/category cells and updated the central coverage calculation.
+- [x] Reconciled the August 2/6 Fusion Forecast conflicts, August 9 vending-machine refill conflict and August 21 Divine Way route conflict.
+- [x] Added itemized Yomenaido, Shiroku Store, Croco Fur and Tanaka stock details, with offer windows and one-set-only rules.
+- [x] Added the August 26 Nanako homework answer to the canonical answer owner.
+- [x] Added Marie poem/availability trigger notes and full August Quest 36, 39 and 40 lifecycle steps.
+- [x] Added closure, source-ledger, coverage and player-facing readiness documentation and regression assertions.
+- [x] Preserved the published v0.8.25 UI layer; no duplicate UI work.
+
+**Player-facing readiness: PARTIAL / NOT PASSED.** The review identifies remaining August work: a complete story-choice/Social Link rank-up answer overlay; an evidence-backed Void Quest / Shadow Mitsuo preparation card; and a full August-active quest-owner-to-daily-plan lifecycle check. The date-specific walkthrough roster, optional candidates, some shop stock and route-specific sources remain explicitly qualified.
+
+**Do not start September.** The next task is an August readiness-only follow-up, not another 13-category audit. Resolve the readiness blockers and pass the readiness gate before September becomes eligible. April and May remain skipped; June and July remain closed. PR #87 remains untouched. No research merge or deployment is authorized.
