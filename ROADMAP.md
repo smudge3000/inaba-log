@@ -68,7 +68,7 @@ Research and documentation only. Do not modify application code, canonical gamep
 
 November 2011 remains OPEN; December remains BLOCKED. April/May remain skipped, and June–October remain protected as closed. Optional hangouts/outings remain metadata-only; preserve the seven-day future-detail boundary. PR #87 remains untouched.
 
-**Latest automation result:** exact head `44af3d89074f026a4d180e8a95ef73613f201702` triggered Actions [#2118](https://github.com/smudge3000/p0gger0n1/actions/runs/47220051622), which failed **1,038/1,039** on the stale assertion `README and ROADMAP identify October as formally closed and November as next eligible but unstarted`. November is now active. Do not rerun or repair it during Phase 1; carry the assertion correction into the later explicitly authorized implementation/verification phase.
+**Earlier exact-head automation result (before the current reconciliation commits):** Actions [#2118](https://github.com/smudge3000/p0gger0n1/actions/runs/47220051622) on `44af3d89074f026a4d180e8a95ef73613f201702` failed **1,038/1,039** on the stale assertion `README and ROADMAP identify October as formally closed and November as next eligible but unstarted`. Later documentation-only pushes triggered separate automatic runs; consult the current branch head for their status. Do not rerun or repair it during Phase 1; carry the assertion correction into the later explicitly authorized implementation/verification phase.
 
 ## Current user-directed queue and publication boundary — 2026-12-03
 
