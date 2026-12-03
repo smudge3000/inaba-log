@@ -6,6 +6,14 @@ An unofficial, spoiler-conscious Persona 4 Golden companion and personal playthr
 
 Inaba Log combines a date-based daybook, daily planning, quests, classroom and exam answers, Social Link references, combat preparation, Persona research, fusion tools, and a local journey journal. It is designed to help players make informed choices without turning the experience into a plot-revealing linear walkthrough.
 
+## Research-first workflow checkpoint — 2026-12-03
+
+The project now uses two explicit phases. **Research first:** gather and reconcile the evidence, preserve source conflicts and platform limits, and update the documentation/source register. During this phase, do not edit application code, canonical gameplay data, formal coverage classifications, central coverage totals, UI, tests or save structures, and do not run smoke tests. Documentation-only repository updates and commits are allowed when requested. **Implementation second:** only after research is reconciled and the user explicitly authorizes the transition may canonical data, coverage, UI and tests be changed and smoke-tested. Keep the two phases separate in commits where practical. Research may span multiple chats; continue from the latest evidence instead of forcing premature closure in one chat. See `AI_WORKING_README.md` and `MONTHLY_RESEARCH_WORKFLOW.md`.
+
+November 2011 remains OPEN and December remains BLOCKED. The current task is still evidence collection and documentation, not implementation or formal closure. Optional hangouts/outings remain metadata-only, and the seven-day future-detail boundary remains in force.
+
+**Automation note:** the documentation push at `d2a57e7adf1c36a370f2d1543eca443b0a6b2aa1` automatically triggered Actions run [#2067](https://github.com/smudge3000/p0gger0n1/actions/runs/47209827199). It failed **1,038/1,039** because one existing smoke assertion still expects November research to be unstarted. This is a stale test expectation, not a research result. No test was rerun or changed in the research phase; correct it during the later, explicitly authorized implementation/verification phase.
+
 ## Player-facing walkthrough standard (adopted 2026-12-03)
 
 June 2011 onward must meet the permanent [Player-Facing Walkthrough Completeness Standard](PLAYER_FACING_WALKTHROUGH_STANDARD.md). Inaba Log should tell the player what is happening today, what to do or choose, where to go, what to bring, what can be missed and how to prepare. This is separate from the 13-category research-coverage audit: first verify the underlying data, then prioritize and surface the important information in the UI.
