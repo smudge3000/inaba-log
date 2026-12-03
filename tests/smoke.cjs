@@ -1287,6 +1287,45 @@ b.state.date='2011-06-08';const june8PriorityDatebook=b.dailyPlanDatebookContent
 check('June 8 exact classroom answer is surfaced before expandable reference sections',june8PriorityDatebook.includes('School and cooking answers')&&june8PriorityDatebook.includes('Balance beam')&&june8PriorityDatebook.indexOf('School and cooking answers')<june8PriorityDatebook.indexOf('<details'));
 b.state.date='2011-07-12';const july12PriorityDatebook=b.dailyPlanDatebookContent('2011-07-12');
 check('July 15 phone invitation reminder is surfaced in the seven-day critical window',july12PriorityDatebook.includes('Do not miss')&&july12PriorityDatebook.includes('Phone invitation')&&july12PriorityDatebook.includes('Enter your bedroom'));
+check('Daily Plan exposes preparation shortcuts to Persona, skill, fusion and enemy references',june8PriorityDatebook.includes('Preparation and reference shortcuts')&&june8PriorityDatebook.includes('Preparation planner')&&june8PriorityDatebook.includes('Personas and fusion')&&june8PriorityDatebook.includes('Skills')&&june8PriorityDatebook.includes('Combat and enemy reference'));
+const july3Logistics=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-07-03'));
+check('July 3 TV Shopping details are grouped under discoverable daily logistics without marking purchases complete',july3Logistics.includes('Books, shops and daily extras')&&july3Logistics.includes('Shop stock, TV Shopping and exchanges')&&july3Logistics.includes('TV Shopping')&&july3Logistics.includes('nothing as purchased or owned'));
+const june3Weather=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-06-03'));
+check('June 3 weather-dependent outdoor note is separately discoverable',june3Weather.includes('Weather-dependent opportunities')&&june3Weather.includes('Rain affects outdoor activity'));
+const savedDailyDate=b.state.date,savedQuestState={...(b.state.quest||{})};
+const overdueQuest=b.quests.find(q=>q[8]&&q[8]<'2011-07-12'&&!b.hasUnconfirmedCharacterReference([q[1],q[3],q[4],q[5],q[9]].join(' ')));
+let overdueQuestHtml='',completedQuestHtml='';
+if(overdueQuest){
+ b.state.date='2011-07-12';b.state.quest={[overdueQuest[0]]:'Accepted'};
+ overdueQuestHtml=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-07-12'));
+ b.state.quest={[overdueQuest[0]]:'Completed'};
+ completedQuestHtml=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-07-12'));
+}
+check('Past-deadline quest reminder is save-dependent and completed quests are suppressed',!!overdueQuest&&overdueQuestHtml.includes('Past listed deadline')&&overdueQuestHtml.includes('Q'+overdueQuest[0])&&!completedQuestHtml.includes('Past listed deadline')&&!completedQuestHtml.includes('Q'+overdueQuest[0]));
+b.state.quest=savedQuestState;b.state.date=savedDailyDate;
+const savedLinks={...(b.state.links||{})},savedClub=b.state.club,savedCulture=b.state.culture;
+let dailySocialAnswerMatch=null;
+for(const date of [...Array(30)].map((_,i)=>'2011-06-'+String(i+1).padStart(2,'0')).concat([...Array(31)].map((_,i)=>'2011-07-'+String(i+1).padStart(2,'0')))){
+ b.state.date=date;
+ const candidates=[...b.monthlyCandidateRows(date,'day'),...b.monthlyCandidateRows(date,'night')];
+ for(const candidate of candidates){
+  const name=String(candidate[0]||'').toLowerCase();
+  const answer=b.socialProgressionAnswers.find(r=>{
+   const character=String(r.character||'').toLowerCase();
+   return r.kind==='dialogue'&&(name===character||(['kou','daisuke','ayane','yumi'].includes(character)&&name.includes(character)))&&(!r.unlockAfter||date>=r.unlockAfter);
+  });
+  if(!answer)continue;
+  b.state.links=b.state.links||{};b.state.links[answer.arcana]=answer.rankFrom;
+  if(answer.branch==='basketball')b.state.club='Basketball';
+  if(answer.branch==='music')b.state.culture='Music';
+  if(answer.gate)b.state.stats[answer.gate.stat]=answer.gate.rank;
+  const html=b.spoilerSafeHtml(b.dailyPlanDatebookContent(date));
+  if(html.includes('Social Link answer references')){dailySocialAnswerMatch={date,candidate,answer,html};break;}
+ }
+ if(dailySocialAnswerMatch)break;
+}
+check('Daily Plan surfaces only matching, branch-gated next-rank Social Link dialogue references for an eligible datebook candidate',!!dailySocialAnswerMatch&&dailySocialAnswerMatch.html.includes(dailySocialAnswerMatch.answer.prompts[0].text)&&dailySocialAnswerMatch.html.includes('Candidate · not guaranteed')&&dailySocialAnswerMatch.html.includes('does not guarantee an appearance or rank-up'));
+b.state.links=savedLinks;b.state.club=savedClub;b.state.culture=savedCulture;b.state.date=savedDailyDate;
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
