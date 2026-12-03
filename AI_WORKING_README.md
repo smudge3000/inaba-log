@@ -2061,7 +2061,7 @@ Added `data/october-quest-and-school-evidence-audit.js`. It records Quest 46–5
 ## Latest October shop/book/optional metadata follow-up (Dec 2)
 
 - Added `data/october-shop-book-optional-metadata-followup.js` with item-level Tanaka records for Oct 2, 9, 16, 23 and 30.
-- Oct 2 Tanaka second bundle: Bait x10 in both Tanaka tables vs Bread Crumbs x10 in TenSquare3 daily route; store as label variants, not as two included items.
+- Oct 2 Tanaka second bundle: Bread Crumbs x10 in both TenSquare3 resource/daily tables (also Neoseeker indexed excerpt) vs Bait x10 in Megami Tensei Wiki's Tanaka table; store as source-specific label variants, not as two included items.
 - Oct 30 Tanaka bundles: Ryugu Stone + Diet Food (¥14,000), or Bead Melon + Scapegoat Eggplant (¥9,800). Still single-source; current Golden Tanaka wiki table lists only Oct 2/9/16/23.
 - TenSquare3 Books Date Order and Sofa Order both list Farewell to Man on Oct 12 for ¥1,200 (2 chapters), strengthening but not resolving Oct 9/10/12. Catching Bugs is 3 chapters, ¥1,800, available from June 11; October 7 completion marker still lacks complete session trail.
 - Added optional-event metadata only: Oct 2 conditional phone follow-up after accepting earlier invite; Oct 16 phone-call row; sequence-dependent candidate dates Oct 2/7/16/21/23. Oct 12 study roster vs Oct 13 study roster/date conflict preserved. Do not add scene content or conflate trigger, receipt, acceptance and completion.
