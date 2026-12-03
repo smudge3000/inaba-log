@@ -502,3 +502,8 @@ Added `data/october-walkthrough-date-audit-followup.js` as a research-only suppl
 ## October Tanaka, books and optional-activity metadata follow-up (2026-12-02)
 
 Added `data/october-shop-book-optional-metadata-followup.js`. This is a research-only item-level supplement for Tanaka's five October broadcasts, book availability/session evidence, and metadata-only optional phone/evening/study candidate rows. It preserves Oct 2 Tanaka Bait/Bread Crumbs label conflict, Oct 30 single-source status, Farewell to Man Oct 9/10/12 acquisition conflict, Catching Bugs incomplete three-chapter session trail, and Oct 12/13 study date/roster disagreement. It does not establish ordinary shop stock or close October; no coverage cell or 3,978-cell aggregate changed.
+
+
+## October Social Link matrix and shop inventory follow-up (2026-12-03)
+
+Added `data/october-social-shop-matrix-followup.js`. The Golden calendar availability matrix is recorded for all 31 October dates, including literal conditional markers and footnotes. This is a source-layer crosscheck only, not proof of exhaustive availability. Fortune Oct 21/22, Oct 12/13 study candidates, and conditional Oct 2/16/23 phone/ride states remain separate. The Vita Shiroku Store table lists no new October consumable unlock after its Aug 13 additions. Daidara and Pub stock remain material/gem-dependent without dated October inventories. The full 13-category October reconciliation remains incomplete. No coverage-cell classifications or 3,978-cell aggregate changed.
