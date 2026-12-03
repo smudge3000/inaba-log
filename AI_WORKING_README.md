@@ -5,7 +5,7 @@
 - April and May 2011 are strictly skipped. Do not restart, extend, audit, reconcile or alter their research unless the user explicitly reauthorizes it.
 - June and July 2011 are closed. Retrospective walkthrough-readiness work is presentation-only; do not reopen their 13-category audits or change closure records/aggregates.
 - August 2011 is the next eligible monthly research batch. Do not begin August during a UI-focused task. Existing August reference/forecast material does not mean the full month batch is underway or closed.
-- The user explicitly authorized publishing the remaining daily UI work to GitHub Pages after it is complete. Publish only a narrowly scoped UI change from a branch based on `main`; do not merge the accumulated `research/full-game-database-foundation` branch wholesale. PR #87 remains separate, open and untouched. GitHub Pages only; never Netlify.
+- The user explicitly authorized publishing the daily UI work to GitHub Pages. UI-only PR #88 has been merged to `main` as `cb882a6d789aaec9bcb0e4b55504f15826ddf06e`; the final live main commit is `e884562e3ed4f23d74eaf7c94283e095faf6cafb`, verified by smoke #1921 and Pages deployment #135. The accumulated `research/full-game-database-foundation` branch was not merged wholesale. PR #87 remains separate, open and untouched. GitHub Pages only; never Netlify.
 - This current direction supersedes older chronological handoff notes later in this file that mention April, May or July as the next research batch, and older “do not merge/deploy” notes for this specific UI-only publication task.
 
 ## Permanent walkthrough usefulness requirement — 2026-12-03
@@ -28,7 +28,7 @@
 - All 31 July date-specific walkthrough references were investigated. July 1–16 are cross-checked against LUDO; July 17–31 remain indexed/unverified because Neoseeker direct retrieval is blocked and selected-route sources are not exhaustive. Eighteen shop-stock dates remain indexed/unverified for the same inventory-completeness limitation.
 - June 2011 is closed at 390/390; do not reopen. April and May are strictly skipped and must not be researched or marked complete by omission. August 2011 is next; do not begin it until a new one-month-per-chat session.
 - Optional hangout research remains metadata-only. Preserve the seven-day future spoiler boundary, invitation stage separation, and route-specific alternatives.
-- PR #87 remains separate, open and unmodified. No merge, deployment, app implementation, player save or save-schema changes.
+- PR #87 remains separate, open and unmodified. UI-only PR #88 is merged and deployed; the research branch itself was not merged wholesale. No player save or save-schema changes; no Netlify.
 
 ## Historical continuation checkpoint — 2026-12-02
 
@@ -59,15 +59,15 @@
 - Repository: https://github.com/smudge3000/p0gger0n1
 - Default branch: `main`; GitHub Pages ONLY. Never use Netlify.
 - Live site: https://smudge3000.github.io/p0gger0n1/
-- Live main commit: `ca64427297587d06be27d28c07a8838448b66063` (PR #85 merged).
-- Live app: v0.8.24; service-worker cache: `inaba-web-v0824-july-phone-invitations-1`.
-- Main smoke #1370 passed 771/771; GitHub Pages deployment #132 succeeded. No manual browser visual QA is claimed.
+- Live main commit: `e884562e3ed4f23d74eaf7c94283e095faf6cafb` (UI-only PR #88 merged as `cb882a6d789aaec9bcb0e4b55504f15826ddf06e`).
+- Live app: v0.8.25; service-worker cache: `inaba-web-v0825-daily-walkthrough-priority-1`.
+- Exact-candidate smoke #1918 and post-merge smoke #1919 passed 780/780; final main smoke #1921 [run 47150528470](https://github.com/smudge3000/p0gger0n1/actions/runs/47150528470) passed 780/780. GitHub Pages deployment #135 [run 47150526210](https://github.com/smudge3000/p0gger0n1/actions/runs/47150526210) deployed that exact main SHA successfully. No manual browser visual QA is claimed.
 
 ## Open pull requests
 
 - **PR #86** is open and unmerged. Branch `docs/playthrough-first-june-july-readiness`; exact head `7ee6cb207b519d1abdf852dc5a84b792eb1c82e2`; documentation/test-only; smoke #1375 passed. Do not merge without explicit authorization.
-- **PR #87** is open as a draft on `research/june-july-playthrough-readiness`. The current exact branch head and latest smoke result are tracked on the pull request. It has not been merged or deployed. Recheck the branch head and latest workflow before making further changes.
-- PR #87 is based on current main, not PR #86. Keep the two PRs separate. The docs in PR #87 must describe its actual candidate state and must not imply that PR #86 is merged.
+- **PR #87** is open as a draft on `research/june-july-playthrough-readiness`. Its exact head remains `2ae3d8c364da6d37dbdf3c5443de6166e58dfb9b`; it was not changed by UI-only PR #88. Recheck its head and latest workflow before making further changes.
+- PR #87 remains separate from PR #86 and PR #88. Do not infer that either documentation PR has merged.
 
 ## Historical research branch checkpoint (2026-12-02)
 
