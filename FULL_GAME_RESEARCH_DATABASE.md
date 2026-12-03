@@ -487,3 +487,11 @@ Sequence stages, previous-event requirements, rank gates and Music/Drama or Foot
 ### Integration readiness
 
 This is still a research foundation, not a broad application integration. Preserve candidate-only labels and invitation acceptance state. Continue the 70-date walkthrough reconciliation and remaining source audits before building Daily Plans from these records.
+
+
+## Early-calendar evening hangout candidate extension — 2026-12-02
+
+Added `data/early-calendar-evening-hangouts.js` as a research-only extension for TenSquare3 per-Social-Link optional evening hangout candidates in the early calendar. The new index contains 18 unique dates (April 19–29 and May 1–31) across eight character/route records: Yosuke (Magician), Yukiko (Priestess), Chie (Chariot), Daisuke (Strength/Football), Kou (Strength/Basketball), Ai (Moon), Ayane (Sun/Music) and Yumi (Sun/Drama). Sequence B records retain the previous-event requirement; Kou's rank gate and Yumi's romance/relationship gate remain explicit.
+
+This is a candidate index, not a complete early-calendar availability audit. Dates absent from the extracted positive candidate list are not classified as verified no-entry. Each positive record is `indexed_unverified`, evening-slot constrained, and explicitly non-exhaustive. The data is not loaded by the application and does not alter the 3,978-cell aggregate. Ordinary nighttime Social Link rank-up candidates remain separate. Evidence is TenSquare3's XBSX-labelled shared Golden reference; it is not direct North American Switch capture.
+
