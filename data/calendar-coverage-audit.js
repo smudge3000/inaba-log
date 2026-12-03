@@ -1552,6 +1552,79 @@ const augustMonthlyCategoryEvidenceAudit = (() => {
   return rows;
 })();
 
+
+const septemberMonthlyCategoryEvidenceAudit = (() => {
+  const noEntry=(detail,sources)=>({status:"verified_no_entry",applicability:"not_applicable",value:[],detail,sources});
+  const make=(status,detail,sources,value=[],applicability)=>({status,applicability:applicability||(status==="source_cross_checked"?"available":"conditional"),value,detail,sources});
+  const dates=Array.from({length:30},(_,i)=>"2011-09-"+String(i+1).padStart(2,"0"));
+  const noStudy=noEntry("The complete reviewed Golden Calendar special-study availability matrix and TenSquare3 per-link Optional Events index list no special Social Link Study event for this date. Ordinary solo study remains a separate player choice subject to the actual free-time slot.",["goldenCalendar","tenSquareOptionalEvents"]);
+  const noHangout=noEntry("Neither TenSquare3's per-Social-Link Optional Events index nor its one-route Social Activities Breakdown lists an optional evening hangout on this date. This is source-scoped only; ordinary nighttime rank-up candidates remain separate.",["tenSquareOptionalEvents","tenSquareSocialActivities"]);
+  const noPhone=noEntry("The reviewed Golden Calendar phone-marker table, Neoseeker September walkthrough and TenSquare3 Optional Events index list no phone invitation or accepted-invite phone follow-up for this date. This is source-scoped only.",["goldenCalendar","neoseekerSeptember","tenSquareOptionalEvents"]);
+  const noDayOff=noEntry("TenSquare3's Day Off Invites index lists no September entry. The September 25 special Social Link invitation and phone-call records are separate categories.",["tenSquareSocialActivities","tenSquareOptionalEvents"]);
+  const noTrigger=noEntry("The reviewed Neoseeker date-specific trigger notes, Golden Calendar phone markers and TenSquare3 invitation/optional-event indexes list no dated invitation trigger for this date. Ordinary Social Link availability remains separate.",["neoseekerSeptember","goldenCalendar","tenSquareOptionalEvents","tenSquareSocialActivities"]);
+  const noOuting=noEntry("The reviewed TenSquare3 movie/scooter indexes and Neoseeker September date-specific ride list contain no optional outing candidate for this date. This is source-scoped only.",["neoseekerSeptember","tenSquareSocialActivities","questCompendiumBikeRides"]);
+  const noMissable=noEntry("No date-specific one-time reward, fixed deadline or conditional missable is listed for this date in the reviewed September walkthrough, Golden Calendar and quest references. Ongoing quest deadlines and save-dependent progression are separate.",["neoseekerSeptember","goldenCalendar","rpgSiteQuests","tenSquareMonthlyWalkthroughXbsx"]);
+  const noBook=noEntry("The complete consulted Yomenaido acquisition list and TenSquare3 Books index list no new book stock or dated book reward for this date. Reading an already-owned book is separate.",["tenSquareBooks","megatenYomenaidoGolden","rpgSiteQuests"]);
+  const noShop=make("indexed_unverified","The datebook and consulted shop catalogues do not itemize a dated inventory change for this day. This remains indexed/unverified because the daily walkthrough does not provide a complete item-by-item inventory for every shop; do not infer that all stock is unchanged.",["goldenCalendar","tenSquareTanaka","megatenTanakaGolden","megatenCrocoFur","megatenYomenaidoGolden"],[],"conditional");
+  const phoneDates={
+    "2011-09-04":make("source_cross_checked","The Golden Calendar Phone1 marker and TenSquare3's Yukiko per-link Optional Events table both list a Yukiko Social Link Event phone call. This is not a Day Off Invite and does not prove acceptance.",["goldenCalendar","tenSquareOptionalEvents"],[{type:"social_link_event_call",link:"Yukiko (Priestess)",pointBonus:null}]),
+    "2011-09-25":make("source_cross_checked","Neoseeker's September walkthrough, Zoel's chronological guide and TenSquare3's Ai per-link table support an Ai phone call on this date. The phone-call stage is separate from the conditional special invitation and accepted activity.",["neoseekerSeptember","zoelWalkthrough","tenSquareOptionalEvents"],[{type:"phone_call_event",link:"Ai (Moon)",pointBonus:10}])
+  };
+  const triggerDates={
+    "2011-09-01":make("indexed_unverified","Neoseeker indexes a Yukiko text asking the player to watch a movie. TenSquare3 separately lists the Yukiko movie outing on Sep 2. Keep trigger date and possible outing date separate; acceptance is not confirmed.",["neoseekerSeptember","tenSquareSocialActivities"],[{type:"movie_invitation_trigger",character:"Yukiko",contactMethod:"text",possibleOutingDate:"2011-09-02"}]),
+    "2011-09-25":make("source_conflict","The special Social Link invitation is conditional. The Golden Calendar requires clearing Secret Laboratory and Moon not Reversed/Broken, then gives Moon +10 if not dating Yukiko or Priestess +10 if dating Yukiko. Neoseeker/Zoel describe an Ai call with a Yukiko relationship alternative; TenSquare3 lists the Ai call without the same gate. Preserve source-specific conditions.",["goldenCalendar","neoseekerSeptember","zoelWalkthrough","tenSquareOptionalEvents"],[{type:"special_social_link_invitation",conditional:true}])
+  };
+  const missableDates={
+    "2011-09-05":make("source_conflict","Quest 43 becomes available after Quest 30. RPG Site/GameRiv say complete before November 17 (conservative last-safe date November 16); the Golden quest page lists through November 23. Keep the conservative target and source conflict visible.",["rpgSiteQuests","gameRivQuests","goldenQuestGuide"],[{quest:43,conservativeLastSafeDate:"2011-11-16"}]),
+    "2011-09-11":make("conditional_entry","Last day to obtain the Pyro Jack Doll from the Okina City crane machine. The doll is one-time/non-repeatable; Neko Shogun replaces it starting Sep 12. Optional collection deadline, not a story blocker.",["tenSquareMoviesDollsXbsx","gamefaqsCostumeSetsVita","megatenPyroJackDoll"],["Pyro Jack Doll"]),
+    "2011-09-25":make("conditional_entry","A special Social Link invitation is listed only under source-specific Secret Laboratory/relationship conditions. Check the in-game phone prompt and current save.",["goldenCalendar","neoseekerSeptember","zoelWalkthrough","tenSquareOptionalEvents"],["Special Social Link invitation"])
+  };
+  const bookDates={
+    "2011-09-20":make("source_cross_checked","Yomenaido adds Sensei's Friends (¥1,500), a two-chapter Understanding book. Stock, purchase and reading are separate.",["tenSquareBooks","megatenYomenaidoGolden","goldenCalendar"],["Sensei's Friends"]),
+    "2011-09-26":make("conditional_entry","Who Am I? is the reward for completing Quest 45: A Test of Literary Memory. Requires Quest 40 and four correct answers; it is a quest reward, not bookstore stock. RPG Site and the Books catalogue date the quest/book to Sep 26.",["rpgSiteQuests","tenSquareBooks","gamefaqsActivities"],["Who Am I?"]),
+    "2011-09-27":make("source_conflict","The Golden Calendar and TenSquare3 selected route list Quest 45 on Sep 27; RPG Site and the TenSquare3 Books availability table place Quest 45/Who Am I? on Sep 26. Use Sep 26 as earliest supported availability and preserve Sep 27 as a source/route variant.",["goldenCalendar","tenSquareMonthlyWalkthroughXbsx","rpgSiteQuests","tenSquareBooks"],["Quest 45 date discrepancy"])
+  };
+  const shopDates={
+    "2011-09-04":make("source_cross_checked","Tanaka: Charm Drape ×1 + Heavy Soup ×2 (¥21,800), OR Chest Key ×2 + Prize Sticker ×5 (¥6,800). One set only.",["goldenCalendar","tenSquareTanaka","megatenTanakaGolden"],["Charm Drape + Heavy Soup","Chest Keys + Prize Stickers"]),
+    "2011-09-11":make("source_cross_checked","Tanaka: Fuuma Bundou ×1 + Heavy Soup ×2 (¥27,800), OR Inaba Trout ×4 + Dry Ice ×2 (¥6,980). One set only.",["goldenCalendar","tenSquareTanaka","megatenTanakaGolden"],["Fuuma Bundou + Heavy Soup","Inaba Trout + Dry Ice"]),
+    "2011-09-12":make("source_cross_checked","Croco Fur adds the Cheer Squad Set for ¥59,800, with male Cheer Squad and female Cheerleader variants.",["goldenCalendar","megatenCrocoFur","rpgSiteCostumes","gamefaqsCostumeSetsVita"],["Cheer Squad Set ¥59,800"]),
+    "2011-09-18":make("source_cross_checked","Tanaka: Reprisal Chain ×1 + Heavy Soup ×2 (¥21,800), OR Soma ×1 + Purifying Water ×2 (¥14,800). One set only.",["goldenCalendar","tenSquareTanaka","megatenTanakaGolden"],["Reprisal Chain + Heavy Soup","Soma + Purifying Water"]),
+    "2011-09-20":make("source_cross_checked","Yomenaido adds Sensei's Friends for ¥1,500. Stock availability is separate from purchase and reading.",["goldenCalendar","tenSquareBooks","megatenYomenaidoGolden"],["Sensei's Friends ¥1,500"]),
+    "2011-09-25":make("source_cross_checked","Tanaka: Death Scudetto ×1 + Wasabi Jelly ×2 (¥28,800), OR Diet Food ×8 + Odd Morsel ×8 (¥5,980). One set only.",["goldenCalendar","tenSquareTanaka","megatenTanakaGolden"],["Death Scudetto + Wasabi Jelly","Diet Food + Odd Morsel"])
+  };
+  const walkthroughConflictDates={
+    "2011-09-26":make("source_conflict","Weather conflict: Zoel's chronological walkthrough and the Golden Calendar differ on Sep 26 weather progression. Keep each source's period-specific report; use the in-game forecast for weather-sensitive actions.",["zoelWalkthrough","goldenCalendar","neoseekerSeptember"]),
+    "2011-09-27":make("source_conflict","Weather differs between Zoel and the Golden Calendar; Quest 45 is also dated Sep 27 by the Golden Calendar/selected TenSquare route but Sep 26 by RPG Site and the Books catalogue.",["zoelWalkthrough","goldenCalendar","tenSquareMonthlyWalkthroughXbsx","rpgSiteQuests","tenSquareBooks"]),
+    "2011-09-28":make("source_conflict","Weather differs between Zoel and the Golden Calendar. Quest 46 is dated Sep 28 by the canonical quest owner and several guides, while the Megami Tensei Wiki overview says Sep 29.",["zoelWalkthrough","goldenCalendar","neoseekerSeptember","rpgSiteQuests","megatenQuest46"])
+  };
+  const rows={};
+  dates.forEach(date=>{
+    const day=Number(date.slice(8,10)),weekday=new Date(Date.UTC(2011,8,day)).getUTCDay();
+    const weather=(septemberWeatherTriplets[date]||[])[1]||"Unknown";
+    const shifts=[];
+    if([1,5,6].includes(weekday)&&["Clear","Cloudy"].includes(weather)) shifts.push(["Daycare Assistant","day","Monday/Friday/Saturday afternoons in good weather; job acceptance required."]);
+    if([3,4,5].includes(weekday)) shifts.push(["Hospital Janitor","night","Wednesday/Thursday/Friday evenings; Diligence Rank 3 and job acceptance required."]);
+    if([2,4,6].includes(weekday)) shifts.push(["Tutor","night","Tuesday/Thursday/Saturday evenings; Understanding Rank 5 and job acceptance required."]);
+    shifts.push(["Pub Dishwasher","night","Evening shift; job acceptance required. Sources disagree on whether Understanding Rank 2 is a gate."]);
+    rows[date]={
+      studyActivities:augustNovemberStudyActivityAudit[date]||noStudy,
+      eveningHangouts:augustNovemberEveningHangoutEvidenceAudit[date]||noHangout,
+      phoneInvitations:phoneDates[date]||noPhone,
+      dayOffInvites:noDayOff,
+      invitationTriggers:triggerDates[date]||noTrigger,
+      optionalOutings:augustNovemberOptionalOutingEvidenceAudit[date]||noOuting,
+      missables:missableDates[date]||noMissable,
+      classroomCooking:septemberClassroomCookingAudit[date],
+      books:bookDates[date]||noBook,
+      fusionForecast:septemberFusionForecastAudit[date],
+      walkthroughReferences:walkthroughConflictDates[date]||augustNovemberWalkthroughReferenceAudit[date],
+      shopStock:shopDates[date]||noShop,
+      jobShifts:make("conditional_entry","Potential shifts: "+shifts.map(x=>x[0]+" ("+x[1]+")").join(", ")+". Eligibility depends on weekday, job acceptance, stat gates, weather for Daycare and an actually available free-time slot; story-occupied/home-only periods are not workable shifts.",["questCompendiumJobs","rpgSiteJobs","megaten-part-time-jobs","goldenCalendar"],shifts)
+    };
+  });
+  return rows;
+})();
+
 function calendarCoverageDatebookRecord(date) {
   if (typeof earlyCalendarResearchDates !== "undefined" && earlyCalendarResearchDates[date]) return earlyCalendarResearchDates[date];
   if (typeof mayCalendarData !== "undefined" && mayCalendarData[date]) return mayCalendarData[date];
