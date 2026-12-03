@@ -66,23 +66,23 @@ const aprilFusionForecastCrossCheck = {
   ],
   noDuplicateCreated:true,
   platformNote:"TenSquare3 is XBSX-labelled shared Golden evidence; the Golden Calendar is Japanese-guidebook-derived and explicitly warns about date discrepancies/conditional availability. Neither is direct North American Switch capture.",
-  sources:["goldenCalendar","tenSquareFusionForecast","samuraiApril","gamefaqsActivities"]
+  sources:["goldenCalendar","tenSquareFusionForecast","samuraiApril","gamefaqsActivitiesVita"]
 };
 
 const april18to23AcquisitionAndJobReconciliation = {
   shops:[
-    {date:"2011-04-18",owner:"Shiroku Store",finding:"Golden-specific stock table lists Revival Bead, Stimulant, Goho-M, Vanish Ball, Firecracker, Ice Cube, Pinwheel and Ball Lightning as April 18 availability. Availability is not evidence of a purchase.",sources:["shirokuStoreGolden","gamefaqsActivities"]},
-    {date:"2011-04-18",owner:"Shiroku Pub exchange",finding:"Golden-specific exchange list marks Spring Boots, Inline Skates, Loose Socks, Foot-Maces, Steel Slippers and Red-Leaf Gusoku as available from April 18. These are jewel-exchange options, not automatic acquisitions.",sources:["shirokuStoreGolden"]},
-    {date:"2011-04-20",owner:"Yomenaido Bookstore",finding:"Golden-specific stock list adds Expert Study Methods, Beginner Fishing and The Lovely Man. The selected Neoseeker route buys all three, but that purchase is a route action, not a universal acquisition.",sources:["yomenaidoBooksGolden","neoseekerApril"]},
+    {date:"2011-04-18",owner:"Shiroku Store",finding:"Golden-specific stock table lists Revival Bead, Stimulant, Goho-M, Vanish Ball, Firecracker, Ice Cube, Pinwheel and Ball Lightning as April 18 availability. Availability is not evidence of a purchase.",sources:["megatenShirokuGolden","gamefaqsActivitiesVita"]},
+    {date:"2011-04-18",owner:"Shiroku Pub exchange",finding:"Golden-specific exchange list marks Spring Boots, Inline Skates, Loose Socks, Foot-Maces, Steel Slippers and Red-Leaf Gusoku as available from April 18. These are jewel-exchange options, not automatic acquisitions.",sources:["megatenShirokuGolden"]},
+    {date:"2011-04-20",owner:"Yomenaido Bookstore",finding:"Golden-specific stock list adds Expert Study Methods, Beginner Fishing and The Lovely Man. The selected Neoseeker route buys all three, but that purchase is a route action, not a universal acquisition.",sources:["megatenYomenaidoGolden","neoseekerApril"]},
     {date:"2011-04-28",owner:"Daidara Metalworks",finding:"Neoseeker identifies discounted equipment shopping on this rainy date. This is a weather-based price opportunity, not a dated new-inventory unlock; equipment availability still depends on materials sold to Daidara.",sources:["neoseekerApril","goldenCalendar"]}
   ],
   jobs:[
-    {date:"2011-04-23",owner:"Town Bulletin Board and home work table",finding:"Job listings unlock. Envelope Constructor, Translator and Origami Crane Folder are at-home activities; Translator and Origami have their own stat gates. Applying/accepting a listing is separate from completing a shift.",sources:["neoseekerApril","questCompendiumJobs","gamefaqsActivities"]},
-    {date:"2011-04-23",owner:"Assistant Daycare Caretaker",finding:"The job can be accepted and worked on Saturday April 23 because the day is cloudy and the published schedule is Monday/Friday/Saturday in good weather. The selected Neoseeker route accepts and completes a shift on April 23; that is route evidence, not a guaranteed player action.",sources:["neoseekerApril","questCompendiumJobs","gamefaqsActivities"]},
-    {date:"2011-04-25",owner:"Temperance activation",finding:"A second successful daycare shift is required before the Temperance Social Link starts. The Golden Calendar marks Eri as a conditional daytime candidate on April 25; this depends on the first shift having actually been completed on April 23 and the second shift being available/completed.",sources:["goldenCalendar","neoseekerApril","gamefaqsActivities"]}
+    {date:"2011-04-23",owner:"Town Bulletin Board and home work table",finding:"Job listings unlock. Envelope Constructor, Translator and Origami Crane Folder are at-home activities; Translator and Origami have their own stat gates. Applying/accepting a listing is separate from completing a shift.",sources:["neoseekerApril","questCompendiumJobs","gamefaqsActivitiesVita"]},
+    {date:"2011-04-23",owner:"Assistant Daycare Caretaker",finding:"The job can be accepted and worked on Saturday April 23 because the day is cloudy and the published schedule is Monday/Friday/Saturday in good weather. The selected Neoseeker route accepts and completes a shift on April 23; that is route evidence, not a guaranteed player action.",sources:["neoseekerApril","questCompendiumJobs","gamefaqsActivitiesVita"]},
+    {date:"2011-04-25",owner:"Temperance activation",finding:"A second successful daycare shift is required before the Temperance Social Link starts. The Golden Calendar marks Eri as a conditional daytime candidate on April 25; this depends on the first shift having actually been completed on April 23 and the second shift being available/completed.",sources:["goldenCalendar","neoseekerApril","gamefaqsActivitiesVita"]}
   ],
   platformConflict:"The Vita-labelled GameFAQs Activities guide lists Pub Dishwashing from April 23, while Golden-specific job references place Shiroku Pub Dishwasher from May 25. Do not import the Vita date into the North American Switch Golden schedule; preserve it as a platform/source conflict.",
-  sources:["goldenCalendar","neoseekerApril","questCompendiumJobs","gamefaqsActivities","shirokuStoreGolden","yomenaidoBooksGolden"]
+  sources:["goldenCalendar","neoseekerApril","questCompendiumJobs","gamefaqsActivitiesVita","megatenShirokuGolden","megatenYomenaidoGolden"]
 };
 
 const aprilOptionalEveningDiscrepancyResolution = [
@@ -108,7 +108,7 @@ const aprilReconciliationFollowup = {
     "April special Study, optional-outing and full missable-category evidence remains open; absence from selected walkthroughs is not proof of absence.",
     "April 17 item-level missable notes and the full Shiroku Pub exchange requirements still need any remaining source cross-check before month closure."
   ],
-  sources:["goldenCalendar","neoseekerApril","samuraiApril","tenSquareOptionalEvents","tenSquareFusionForecast","gamefaqsActivities","shirokuStoreGolden","yomenaidoBooksGolden","questCompendiumJobs"],
+  sources:["goldenCalendar","neoseekerApril","samuraiApril","tenSquareOptionalEvents","tenSquareFusionForecast","gamefaqsActivitiesVita","megatenShirokuGolden","megatenYomenaidoGolden","questCompendiumJobs"],
   lastChecked:"2026-12-03"
 };
 
