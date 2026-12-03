@@ -1,5 +1,22 @@
 # Inaba Log
 
+# Active November research direction — 2026-12-03
+
+**TL;DR:** We are finishing November with the English-language guide websites already listed in `SOURCES.md`. No new sources, videos or creator playthroughs. IGN is an accepted practical reference. Keep each guide's real platform label. November is still OPEN; December is BLOCKED.
+
+- Stop source discovery. Reuse the existing source register and completed checks; do not search for additional websites, creators, guides or references.
+- Use existing English-language guide websites. IGN day pages are accepted practical references because the user personally uses them; do not reopen whether IGN belongs in the source pool. Claim-level access and platform limits still need to be recorded honestly.
+- Use existing Switch-specific references where applicable. Keep Vita, Xbox/XBSX, PC, platform-unspecified/shared Golden and Switch evidence distinct. Never describe a source as Switch capture unless established.
+- No video guides, YouTube walkthroughs, creator playthroughs or video-derived evidence. Stop JohneAwesome research. Historical source notes remain historical only.
+- The prior US-only publisher/creator-origin filter is withdrawn. Do not continue applying it.
+- Continue the existing November date-level evidence reconciliation only. Reuse settled findings; preserve unresolved disagreements and route/availability conditions.
+- Keep optional hangouts, invitations, outings and similar events metadata-only. Preserve the seven-day future spoiler boundary.
+- Research/documentation only: do not change application code, canonical gameplay data, formal coverage classifications, central coverage aggregates, UI, tests or save structures. Do not run smoke tests.
+- November remains OPEN until the existing formal date-level, central coverage and player-facing readiness gates pass. December remains BLOCKED.
+
+---
+
+
 An unofficial, spoiler-conscious Persona 4 Golden companion and personal playthrough journal.
 
 **Live guide:** https://smudge3000.github.io/p0gger0n1/
