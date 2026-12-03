@@ -101,3 +101,56 @@ These presentation improvements do not promote any underlying data classificatio
 ## Verification note
 
 The implementation is accompanied by smoke assertions for June 8 exact answers, the July 15 invitation window, contextual preparation links, July 3 TV Shopping/logistics, June 3 weather-dependent notes, save-dependent overdue/completed quest behavior, and candidate-matched Social Link answer references. Research branch code checkpoint `0498c3b16bd7f3642433598496294ba3d977e0b7` passed smoke #1915 [run 47148509038](https://github.com/smudge3000/p0gger0n1/actions/runs/47148509038), 947/947. The isolated publication PR #88 passed #1918, 780/780; final main SHA `e884562e3ed4f23d74eaf7c94283e095faf6cafb` passed #1921, 780/780, and Pages deployment #135 succeeded. Static responsive/focus assertions passed, but no manual browser/device visual QA was performed.
+
+
+## August 2011 player-facing readiness review — 2026-12-03
+
+**Review status: PARTIAL — readiness gate not passed.** The August 13-category research closure is complete (31 dates × 13 categories = 403 cells; zero applicable not-researched cells), but that is not equivalent to a walkthrough-ready month. Do not begin September until the August readiness blockers below are resolved. This review does not reopen or change the 13-category closure record.
+
+### Research/data readiness
+
+| Required information | Status | August finding |
+|---|---|---|
+| Critical deadlines and missables | Partial | Void Quest deadline (Aug 12), conditional O-Cha Way reward (Aug 10), festival/save-dependent choices (Aug 20–21), Divine Way source conflict (Aug 21), and summer-homework deadline (Aug 29) are recorded. The Divine Way route remains disputed. |
+| Story prompts and exact answers | Partial | Nanako homework answers are canonical for Aug 26 (No), Aug 28 (Male) and Aug 29 (It stopped raining by then). The post-Void Quest omelette answer is recorded as an event-triggered prompt, not a fixed Aug 2 date. Not every August story prompt/choice and effect has a complete option-level record. |
+| Social Link rank-up answers | Partial | Existing answer references and candidate lists are available, but there is no exhaustive August date × character × rank × route answer overlay. Ordinary availability is not a guaranteed rank-up. |
+| Marie poems and mini-events | Partial | The poem is a first Velvet Room entry of the month trigger, not a fixed Aug 1 or Aug 8 event. Guides list both dates depending on route/first visit. Marie daytime availability is Aug 3, 7, 10, 13, 14, 24 and 28. The Velvet Room Speak to dwellers interaction is documented separately from outdoor Aeon candidates. |
+| Quest lifecycle and walkthrough steps | Partial | Quests 36, 39 and 40 now have giver, prerequisites, requested item, source location, hand-in and reward. Quest 36's floor range remains disputed. A complete audit of every August-active quest against the canonical quest owner and daily UI consumer is still required. |
+| Encounter preparation | Missing | An August-specific, evidence-backed Void Quest / Shadow Mitsuo preparation card is not complete. The daily plan does not yet connect enemy mechanics, useful Personas/skills, acquisition/fusion routes and protagonist-level constraints in one actionable preparation record. |
+| Daily activities and logistics | Partial | Weather, study, hangout candidates, phone/day-off invitation stages, outings, books, shop additions, Tanaka offers, Fusion Forecast and conditional job shifts are classified. Some stock dates remain indexed/unverified; Aug 9 vending refill is a source conflict. |
+| Source confidence and platform limits | Ready | North American Switch remains the target; XBSX/Vita/PC/PS4 and Japanese guidebook/community evidence remain labelled supplementary. Neoseeker's 31 daily references remain indexed/unverified at full candidate-roster level. |
+| Spoiler and save-state safeguards | Ready | Seven-day future-detail boundary retained. Optional hangouts/outings remain metadata-only. No player inventory, acceptance, purchase or completion state is inferred. |
+
+### Marie-specific August notes
+
+- **Poem:** trigger on the first Velvet Room entry during August. GameFAQs' XBSX-labelled walkthrough lists Aug 1; Neoseeker lists Aug 8; a separate guide explains the first-entry-of-month trigger. Treat these as route/date examples, not two separate poems.
+- **Outdoor availability:** Aug 3, 7, 10, 13, 14, 24 and 28. If Marie is inside the Velvet Room, use Speak to dwellers and talk to her to bring her outside. This does not guarantee a rank-up.
+- No poem text, optional hangout scene, dialogue, action, reaction or narrative outcome is recorded.
+
+### Quest lifecycle additions
+
+- **Quest 40 — Acquire Some Fashionable Dishes:** Aug 9; requires Quest 34; accept from the Avid Reader outside Yomenaido; collect three Fashionable Dishes from Sky Balance in Marukyu Striptease 9F–10F; return them to the Avid Reader; reward Picross Rules! and ¥10,000. Do not sell the materials to Daidara. QuestCompendium's alternate Secret Laboratory/Elegant Turkey route is excluded as inconsistent with Golden-specific sources.
+- **Quest 36 — Carbon Copy, Part 2:** Aug 22; requires Quest 35; accept from the Younger Twin at Samegawa Riverbank; obtain a Leaf Pochette from Blind Cupid in Void Quest; return it for 3 Macca Leaf. Sources differ between 2F–4F and 3F–4F. Complete before Nov 17.
+- **Quest 39 — Acquire an Eternal Lamp:** Aug 22; accept from the Old Man at Samegawa Flood Plain; obtain an Eternal Lamp from Amenti Raven in Void Quest 3F–4F; return it for ¥30,000.
+
+### Player-facing presentation readiness
+
+The Player-Facing Walkthrough Priority Layer remains the already-published **v0.8.25** implementation from UI-only PR #88. This August research task did not repeat or change that UI work. The new datebook notes provide more actionable book, shop, Tanaka, Marie, quest and homework detail to the existing daily-plan consumer, but the Today view does not yet present all August critical preparation and answer information in one consistently prioritized flow.
+
+No manual browser/device visual QA was performed in this research batch. Automated smoke tests are the verification evidence; they do not substitute for manual visual QA.
+
+### Gate and next work
+
+**August research closure:** passed at the evidence-limited standard.
+
+**August player-facing readiness:** not passed. September is blocked.
+
+The next chat must be a narrowly scoped **August readiness-only follow-up**, not another 13-category monthly audit. Resolve, in order:
+
+1. Build and source-check the Void Quest / Shadow Mitsuo preparation record (enemy mechanics, weaknesses/resistances, useful skills, Persona options, fusion/acquisition route and level feasibility).
+2. Complete the August story-choice and Social Link rank-up answer overlay: exact prompts/options/best answers/effects, Arcana Persona assumptions, stat gates, club/route variants and rank prerequisites. Keep optional hangouts/outings metadata-only.
+3. Reconcile every August-active quest in the canonical quest owner and connect acquisition → item source → hand-in → reward → deadline to the daily plan.
+4. Ensure Marie poem/mini-event, bookstore, shop, Tanaka and forecast details are surfaced at the correct priority without duplicating catalogues.
+5. Re-run the full smoke suite and the seven-day spoiler/save-state regressions. Do not start September unless the readiness gate passes.
+
+April and May remain strictly skipped; June and July remain closed and unchanged. PR #87 remains separate and untouched. No merge, deployment, save-schema or localStorage changes were made.
