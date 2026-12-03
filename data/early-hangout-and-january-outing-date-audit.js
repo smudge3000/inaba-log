@@ -250,8 +250,11 @@ const earlyHangoutAndJanuaryOutingAuditMeta = {
   conditionalMatrixMatches:earlyCalendarEveningHangoutDateAudit.filter(row=>row.dateAuditStatus==="conditional_matrix_match").length,
   mixedMatrixEvidence:earlyCalendarEveningHangoutDateAudit.filter(row=>row.dateAuditStatus==="mixed_matrix_evidence").length,
   matrixDiscrepancies:earlyCalendarEveningHangoutDateAudit.filter(row=>["matrix_discrepancy","story_slot_discrepancy"].includes(row.dateAuditStatus)).length,
-  dailyWalkthroughDateCount:earlyHangoutDailyWalkthroughAuditMeta.dateCount,\n  dailyWalkthroughPositiveRosterMatches:earlyHangoutDailyWalkthroughAuditMeta.positiveRosterMatches,\n  dailyWalkthroughSelectedRouteOmissions:earlyHangoutDailyWalkthroughAuditMeta.selectedRouteOmissions,\n  dailyWalkthroughStoryOrRouteRestricted:earlyHangoutDailyWalkthroughAuditMeta.storyOrRouteRestricted,\n  januaryOutingCount:januaryOutingInvitationEvidenceAudit.length,
-  januaryIndependentlyCrossChecked:januaryOutingInvitationEvidenceAudit.filter(row=>row.dateEvidence==="independent_switch_walkthrough").length,
+  dailyWalkthroughDateCount:earlyHangoutDailyWalkthroughAuditMeta.dateCount,
+  dailyWalkthroughPositiveRosterMatches:earlyHangoutDailyWalkthroughAuditMeta.positiveRosterMatches,
+  dailyWalkthroughSelectedRouteOmissions:earlyHangoutDailyWalkthroughAuditMeta.selectedRouteOmissions,
+  dailyWalkthroughStoryOrRouteRestricted:earlyHangoutDailyWalkthroughAuditMeta.storyOrRouteRestricted,\n  januaryOutingCount:januaryOutingInvitationEvidenceAudit.length,
+  januaryIndependentlyCrossChecked:januaryOutingInvitationEvidenceAudit.filter(row=>row.dateEvidence.startsWith("independent_switch_walkthrough")).length,
   invitationChainsEstablished:0,
   aggregateStatusChanged:false,
   integration:"research_only"
@@ -259,6 +262,8 @@ const earlyHangoutAndJanuaryOutingAuditMeta = {
 
 if(typeof module!=="undefined") module.exports={
   earlyCalendarEveningHangoutDateAudit,
+  earlyHangoutDailyWalkthroughCandidateAudit,
+  earlyHangoutDailyWalkthroughAuditMeta,
   januaryOutingInvitationEvidenceAudit,
   earlyHangoutAndJanuaryOutingAuditMeta
 };
