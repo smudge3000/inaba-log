@@ -512,3 +512,8 @@ Added `data/october-social-shop-matrix-followup.js`. The Golden calendar availab
 ## Dec 2 October optional-event follow-up
 
 Added `data/october-optional-event-candidate-followup.js` as a research-only positive candidate index for optional evening events. This improves source indexing for October but does not justify changing any of the 3,978-cell evidence classifications: candidate presence is conditional, and source omissions are not proof of absence. Ordinary rank-up availability, invitation stages, date-slot restrictions and direct Switch confirmation remain separate work. October is not closed; November and December have not been advanced in this batch.
+
+
+## Dec 2 October Social Link schedule-rule follow-up
+
+Added `data/october-rank-up-schedule-rules-followup.js` to preserve general Social Link weekday and restriction rules. It supports future candidate filtering but does not close any date/category cell by itself. The Strength/Sun pre-exam boundary is unresolved; no aggregate classification changes are authorized. October remains open, and November/December have not been advanced in this batch.
