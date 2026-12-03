@@ -2556,4 +2556,4 @@ Key additions/reconciliations:
 
 ### September closure gate status — 2026-12-03
 
-The September research matrix is complete (390/390; zero not-researched). The Daily Plan readiness gate is PASS, and the central coverage grid reflects the monthly classifications. The final 1,020-check exact-head smoke run is pending after this documentation update; October remains blocked until it passes. The source conflicts and platform limitations listed above remain open as documented evidence differences, not unresolved research cells.
+The September research matrix is complete (390/390; zero not-researched). The Daily Plan readiness gate is PASS, and the central coverage grid reflects the monthly classifications. The exact-head 1,020-check smoke suite passed on the closure commit; October 2011 is next eligible and remains unstarted. The source conflicts and platform limitations listed above remain open as documented evidence differences, not unresolved research cells.

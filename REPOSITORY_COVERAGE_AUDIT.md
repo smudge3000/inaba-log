@@ -670,4 +670,4 @@ The August–November date-specific walkthrough window still covers 122 dates; 1
 
 The September 11 Pyro Jack Doll reminder is surfaced within the date's Daily Plan; the September 17 mandatory investigation sequence is kept separate from optional missables. Quest 41–46 lifecycle integration is save-aware. The seven-day future-detail boundary and metadata-only hangout/outing policy are unchanged.
 
-**Gate:** data closure and player-facing readiness are PASS; final exact-head smoke verification is pending. October remains blocked.
+**Gate:** data closure, player-facing readiness and exact-head smoke PASS (1,020/1,020). October is next eligible and remains unstarted.

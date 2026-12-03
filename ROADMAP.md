@@ -1484,5 +1484,5 @@ The exact final branch head and its matching GitHub Actions smoke run are record
 - Source conflicts, platform limits, conditional invitations, weather, shop stock, TV Shopping, Fusion Forecast and job shifts remain explicit.
 - Optional hangouts/outings remain metadata-only; seven-day future-detail boundary preserved.
 - August 403/403 closure and separate readiness PASS untouched. April/May skipped; June/July/August remain closed.
-- **October 2011 has not started and remains blocked pending the final exact-head smoke run (1,020 checks).**
+- **October 2011 is next eligible and has not been started; September's exact-head 1,020-check smoke suite passed.**
 - PR #87 untouched. No merge or deployment.

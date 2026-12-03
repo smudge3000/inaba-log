@@ -2381,3 +2381,124 @@ The exact final branch head and its matching GitHub Actions smoke run are record
 ## Next continuation — September 2011
 
 August's 403-cell closure and separate player-facing readiness gate are complete. Begin September 2011 only. Follow `MONTHLY_RESEARCH_WORKFLOW.md`: one month per chat, inspect governing docs and current branch first, do not reopen April/May or June/July, preserve the seven-day spoiler boundary, keep optional hangouts/outings metadata-only, and do not merge/deploy or touch PR #87 without explicit instruction. Finish the entire September checklist and update the documentation before ending the chat.
+
+## Current handoff — September 2011 closure PASS (2026-12-03)
+
+- Repository: https://github.com/smudge3000/p0gger0n1
+- Live site: https://smudge3000.github.io/p0gger0n1/
+- Branch: `research/full-game-database-foundation`
+- Re-establish the live branch head and matching latest successful Actions run before work; do not rely on an old SHA.
+- September 2011 is closed: 390/390 cells across 13 categories, zero not-researched; player-facing readiness PASS; exact-head smoke suite 1,020/1,020.
+- August remains closed at 403/403 with its separate readiness PASS. June/July remain closed. April/May remain strictly skipped.
+- October 2011 is next eligible and has not been started.
+- PR #87 remains untouched. No merge or deployment was performed.
+
+### Next-chat continuation prompt
+
+# Inaba Log — Begin October 2011 Full-Game Research Closure
+
+Continue my Persona 4 Golden full-game research project.
+
+Repository: https://github.com/smudge3000/p0gger0n1  
+Live site: https://smudge3000.github.io/p0gger0n1/  
+Branch: `research/full-game-database-foundation`
+
+## TL;DR
+
+September 2011 is COMPLETE.
+
+- 390/390 monthly research cells classified across all 13 categories.
+- Zero not-researched cells.
+- Player-facing Daily Plan integration reviewed and PASS.
+- Quest 41–46 lifecycle data integrated.
+- Exact-head smoke suite passed 1,020/1,020.
+- August's 403/403 closure and separate readiness PASS remain untouched.
+- April/May remain skipped; June/July remain closed.
+- October is the next eligible month. Do not start November.
+
+## 1. Re-establish repository state
+
+Fetch the actual branch head and matching Actions run first. Read:
+
+- README.md
+- ROADMAP.md
+- SOURCES.md
+- AI_WORKING_README.md
+- FULL_GAME_RESEARCH_DATABASE.md
+- REPOSITORY_COVERAGE_AUDIT.md
+- MONTHLY_RESEARCH_WORKFLOW.md
+- PLAYER_FACING_WALKTHROUGH_STANDARD.md
+- PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md
+
+Inspect October's existing datebook owners, category evidence, quest/book/shop records and actual Daily Plan consumers. Reuse existing work; do not rebuild the database.
+
+## 2. Protected boundaries
+
+- Do not reopen April, May, June, July, August or September.
+- October only. Do not start November.
+- PR #87 remains untouched.
+- Do not merge or deploy.
+- Do not repeat v0.8.25 UI work or redesign the existing Daily Plan.
+- Do not change localStorage keys, save schema or personal progress defaults.
+- Preserve the seven-day future spoiler boundary.
+- Keep optional hangouts and outings metadata-only: no scenes, dialogue, choices, actions, reactions or outcomes.
+- Do not convert route-specific events into universal guaranteed availability.
+- Do not treat an empty field as proof of absence.
+- Keep source conflicts, platform labels and retrieval limitations explicit; do not claim direct North American Switch capture where none exists.
+
+## 3. October monthly research
+
+Complete October 1–31 across the existing 13-category monthly workflow (31 × 13 = 403 cells):
+
+1. Study activities.
+2. Optional evening hangouts.
+3. Phone invitations.
+4. Day-off invitations.
+5. Invitation triggers.
+6. Optional outings.
+7. Missables.
+8. Classroom and cooking answers.
+9. Books.
+10. Fusion Forecast.
+11. Walkthrough references.
+12. Shop stock.
+13. Part-time job shifts.
+
+Reconcile each date using multiple sources where possible. Preserve route, relationship, weather, story-clear, weekday, stat and time-slot conditions. Document every conflict and platform limitation. No category cell may remain not researched at closure.
+
+## 4. Player-facing integration
+
+After October research, audit the actual Daily Plan presentation for:
+
+- Important deadlines and dungeon preparation.
+- Fixed-story and classroom/cooking answers.
+- Books, shop stock and TV Shopping.
+- Fusion Forecast.
+- Quest acquisition, retention, item collection and hand-in.
+- Job shifts and stat requirements.
+- Weather-dependent opportunities.
+- Conditional invitations and missables.
+- Seven-day future-detail restrictions.
+
+Distinguish canonical data ownership from actual player-facing display. Reuse the existing renderer and tests; do not repeat prior UI work.
+
+## 5. Completion gate
+
+October is complete only when:
+
+- All 31 dates are classified across all 13 categories (403 cells).
+- No applicable cell remains not researched.
+- Source conflicts and platform limitations are documented.
+- Missables and deadlines are actionable.
+- Player-facing data is integrated where appropriate.
+- Optional outings remain metadata-only.
+- All regression tests pass.
+- The full smoke suite passes on the exact final commit.
+- The monthly closure audit explicitly records completion.
+- Documentation and November eligibility are updated only after the gate passes.
+
+If anything remains incomplete, keep November blocked.
+
+## 6. Final response
+
+Start with a plain-English TL;DR. Report category totals, important dates/deadlines, answers, quest lifecycle integration, Daily Plan presentation, files changed, regression and exact-head Actions results, final commit, protected boundaries and next-month eligibility. If work remains, provide a fresh copy-ready continuation prompt.

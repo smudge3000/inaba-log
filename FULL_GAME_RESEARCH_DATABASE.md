@@ -880,4 +880,4 @@ Quest 41–46 lifecycle records now preserve each prerequisite, giver, acquisiti
 
 Shop/date coverage includes Tanaka offers on September 4, 11, 18 and 25 (one set per broadcast), Croco Fur's September 12 Cheer Squad Set, and Yomenaido's September 20 Sensei's Friends. Other daily shop inventories remain indexed/unverified rather than assumed unchanged. All 30 job-shift dates remain conditional on job acceptance, stats, weekday, weather and actual free time.
 
-**Completion state:** research and player-facing integration are complete; the final exact-head smoke gate is pending. October remains blocked until that gate passes.
+**Completion state:** September research closure and player-facing integration PASS; exact-head smoke PASS (1,020/1,020). October 2011 is next eligible and has not been started.
