@@ -1605,7 +1605,7 @@ const septemberMonthlyCategoryEvidenceAudit = (() => {
   };
   const walkthroughConflictDates={
     "2011-09-20":make("source_conflict","Quest 44's Culurium drop is confirmed as coming from Steel Machine in Void Quest, but guide floor bands differ (8F–9F versus 9F–10F). Preserve source-specific ranges.",["rpgSiteQuests","neoseekerSeptember","gamefaqsActivities"]),
-    "2011-09-26":make("source_conflict","Weather conflict: Zoel's chronological walkthrough and the Golden Calendar differ on Sep 26 weather progression. Keep each source's period-specific report; use the in-game forecast for weather-sensitive actions.",["zoelWalkthrough","goldenCalendar","neoseekerSeptember"]),
+    "2011-09-26":make("source_conflict","Weather conflict: Zoel's chronological walkthrough and the Golden Calendar differ on Sep 26 weather progression. Keep each source's period-specific report; use the in-game forecast for weather-sensitive actions. The date-specific walkthrough reference remains available but is not guaranteed to be exhaustive.",["zoelWalkthrough","goldenCalendar","neoseekerSeptember"],[],"available"),
     "2011-09-27":make("source_conflict","Weather differs between Zoel and the Golden Calendar; Quest 45 is also dated Sep 27 by the Golden Calendar/selected TenSquare route but Sep 26 by RPG Site and the Books catalogue.",["zoelWalkthrough","goldenCalendar","tenSquareMonthlyWalkthroughXbsx","rpgSiteQuests","tenSquareBooks"]),
     "2011-09-28":make("source_conflict","Weather differs between Zoel and the Golden Calendar. Quest 46 is dated Sep 28 by the canonical quest owner and several guides, while the Megami Tensei Wiki overview says Sep 29.",["zoelWalkthrough","goldenCalendar","neoseekerSeptember","rpgSiteQuests","megatenQuest46"])
   };
