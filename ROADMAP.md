@@ -1511,3 +1511,19 @@ October's 403 date/category cells are explicitly classified and reconciled to th
 
 
 Final gate: all October closure checks passed, including the exact-head 1,039/1,039 smoke run. November research is active. The earlier category-level source review is being reconciled to explicit date-level classifications, the central coverage tracker and the separate player-facing readiness gate.
+
+
+## November research follow-up — Japanese Golden quest comparison (2026-12-03)
+
+**New source directly reviewed:** [Privespa — Persona4 the Golden: Quests](https://privespa.org/p4g/quest.html), Japanese-language, Golden-specific, platform not specified. Relevant quest entries were inspected directly. This is supplementary evidence, not North American Switch capture. Full provenance and source-by-source details are recorded in the latest November supplement in SOURCES.md.
+
+New reconciliation:
+- Quest 52: Privespa independently supports Quest 36 as the prerequisite, strengthening the Vita Activities claim over RPG Site's Quest 28. Privespa gives November 23 as the linked quest-line deadline, conflicting with RPG Site's November 17 cutoff. Its Japanese reward label also needs reconciliation against the English Chain Bead label.
+- Quest 55: Privespa lists Quest 42 as prerequisite, while RPG Site and SteamSolo list Quest 47. Still unresolved.
+- Quest 56: Privespa and SteamSolo support Quest 2; RPG Site lists Quest 1. Quest 2 is currently better supported, but preserve the conflict.
+- Quest 53: Privespa lists November 1 onward; RPG Site lists October 31. Preserve the one-day availability conflict and the shared November 23 deadline claim.
+- Quest 51: Privespa adds an October 13-or-later date with Quest 24 prerequisite, differing from RPG Site's October 9. Keep the date conflict.
+
+**Next research:** translate/verify the Japanese Quest 52 reward identity and Quest 57 naming against the English quest numbering; seek an independent Golden reference for Quest 55's prerequisite; continue date-level November candidate-roster reconciliation and unresolved shop/TV evidence. Do not promote any of these findings into formal coverage statuses or canonical data during Phase 1.
+
+November remains OPEN. December remains BLOCKED. No implementation, tests, coverage ledger changes, UI changes or save changes were made.
