@@ -71,6 +71,18 @@ a.setDate("2011-11-12");const nov12JobPlan=a.spoilerSafeHtml(a.dailyPlanDatebook
 a.setDate("2011-11-20");const nov20JobPlan=a.spoilerSafeHtml(a.dailyPlanDatebookContent("2011-11-20"));
 a.setDate(savedNovemberJobDate);
 check("November selected-route job shifts surface as conditional Daily Plan candidates with save and schedule caveats",nov7JobPlan.includes("Daycare Assistant")&&nov9JobPlan.includes("Hospital Janitor")&&nov12JobPlan.includes("Tutor")&&nov20JobPlan.includes("Tuesday/Thursday/Saturday")&&[nov7JobPlan,nov9JobPlan,nov12JobPlan,nov20JobPlan].every(plan=>plan.includes("not confirmation that a job was accepted or worked")));
+const savedNovemberShopDate=a.state.date;
+a.setDate("2011-11-01");const nov1ShopPlan=a.spoilerSafeHtml(a.dailyPlanDatebookContent("2011-11-01"));
+a.setDate("2011-11-06");const nov6ShopPlan=a.spoilerSafeHtml(a.dailyPlanDatebookContent("2011-11-06"));
+a.setDate("2011-11-07");const nov7ShopPlan=a.spoilerSafeHtml(a.dailyPlanDatebookContent("2011-11-07"));
+a.setDate("2011-11-13");const nov13ShopPlan=a.spoilerSafeHtml(a.dailyPlanDatebookContent("2011-11-13"));
+a.setDate("2011-11-20");const nov20ShopPlan=a.spoilerSafeHtml(a.dailyPlanDatebookContent("2011-11-20"));
+a.setDate("2011-11-27");const nov27ShopPlan=a.spoilerSafeHtml(a.dailyPlanDatebookContent("2011-11-27"));
+a.setDate(savedNovemberShopDate);
+check("November 1 Daily Plan surfaces final bookstore additions without claiming purchase",nov1ShopPlan.includes("The Final Lesson")&&nov1ShopPlan.includes("World Class Bugs")&&nov1ShopPlan.includes("not proof of acquisition"));
+check("November 7 Daily Plan keeps Croco Fur separate from Tanaka TV Shopping",nov7ShopPlan.includes("Croco Fur")&&!nov7ShopPlan.includes("Combo 1: Eagle Eye"));
+check("November 6, 13 and 20 Daily Plans surface exact Tanaka offer pairs and one-combo limit",nov6ShopPlan.includes("Eagle Eye")&&nov6ShopPlan.includes("Meguro Tuna")&&nov6ShopPlan.includes("Hachiro Octopus")&&nov13ShopPlan.includes("Reisen Brace")&&nov13ShopPlan.includes("Nice Shoes")&&nov13ShopPlan.includes("Red Battlesuit")&&nov20ShopPlan.includes("Angel Skirt")&&nov20ShopPlan.includes("Soma")&&nov20ShopPlan.includes("Amrita Soda")&&[nov6ShopPlan,nov13ShopPlan,nov20ShopPlan].every(plan=>plan.includes("Choose one combo only")));
+check("November 27 Daily Plan separates programme viewing from an unitemized offer pair",nov27ShopPlan.includes("Tanaka programme viewing")&&nov27ShopPlan.includes("no November 27 offer pair")&&!nov27ShopPlan.includes("Eagle Eye")&&!nov27ShopPlan.includes("Soma"));
 check("November live coverage grid matches all 390 formal classifications",(()=>{const ds=Array.from({length:30},(_,i)=>"2011-11-"+String(i+1).padStart(2,"0"));const live=ds.flatMap(d=>a.calendarCoverageForDate(d).categories.map(row=>({date:d,...row})));return live.length===390&&live.every(row=>a.novemberMonthClosureAudit.dateCells.find(cell=>cell.date===row.date&&cell.category===row.key)?.status===row.status);})());
 check("November closure audit is loaded before central coverage and cached offline",html.includes('./data/november-13-category-month-closure-audit.js')&&html.indexOf('./data/november-13-category-month-closure-audit.js')<html.indexOf('./data/calendar-coverage-audit.js')&&sw.includes('./data/november-13-category-month-closure-audit.js'));
 const mayOverviewHtml=a.calendar();
