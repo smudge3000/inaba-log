@@ -48,6 +48,12 @@ Keep the separate conditional windows intact:
 - April 25 **Ginger Pork** boxed-lunch preparation is available only if Yukiko was rescued by April 24.
 - April 29 is the final Yukiko's Castle rescue deadline; this is distinct from the conditional fridge item and lunch-preparation window.
 
+### April 18 Shiroku Store stock and April 20 bookstore stock
+
+The Golden-specific Shiroku Store table lists these April 18 additions: Revival Bead (¥1,950), Stimulant (¥450), Goho-M (¥950), Vanish Ball (¥950), Firecracker (¥450), Ice Cube (¥450), Pinwheel (¥450) and Ball Lightning (¥450). These are stock/price facts, not proof that the player purchased any item.
+
+The Golden-specific Yomenaido table lists three April 20 additions: Expert Study Methods (¥2,800), Beginner Fishing (¥1,600) and The Lovely Man (¥1,200). Crucially, the source states that **Golden books remain on sale even after new books are added**. April 20 is therefore a stock-addition date, not an expiry deadline for earlier books. The selected Neoseeker route purchases all three; do not infer universal player acquisition or reading.
+
 ### Shiroku Pub exchange prerequisites
 
 The Golden-specific [Shiroku Pub stock and exchange table](https://megatenwiki.com/wiki/Shiroku_Pub) lists six exchange options added April 18. The listed jewel requirements are:
