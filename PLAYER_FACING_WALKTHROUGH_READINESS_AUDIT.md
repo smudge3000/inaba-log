@@ -242,3 +242,10 @@ The latest branch head is `61164cfabcb579e3d732f7563eb01941bbf59e00`. New regres
 ## CI failure diagnosis and correction — 2026-12-03
 
 Actions run #1967 on the prior readiness commit failed in the newly added post-Void Quest answer rendering. The Daily Plan referenced `socialProgressionSources`, while the canonical source map is named `socialPlanSources`. This caused a runtime TypeError when the Daily Plan attempted to render the source links. The reference has been corrected to the actual source-map owner. Exact-head smoke verification is required after this correction; August remains NOT PASSED.
+
+
+## August Social Link answer candidate audit — 2026-12-03
+
+The route-specific XBSX Social Activities Breakdown provides these August rank-up candidates: Temperance 6→7 (Aug 1), Star 3→4 (Aug 2), Magician 4→5 (Aug 4), Lovers 1→2 (Aug 7), Lovers 2→3 (Aug 9), Justice 6→7 (Aug 11), Lovers 3→4 (Aug 13), Death 1→2 (Aug 14), Magician 5→6 (Aug 22), Emperor 3→4 (Aug 24), Lovers 4→5 (Aug 26), and Lovers 5→6 (Aug 28). This is a candidate route schedule, not guaranteed daily availability or Switch capture.
+
+Current answer-owner coverage matches Magician 4→5 and 5→6. The other transitions are not yet represented by corresponding selectable-answer records. Their progression type and prerequisites need individual verification before answers can be added. **Social Link answer coverage remains NOT COMPLETE.**

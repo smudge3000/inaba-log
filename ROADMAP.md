@@ -1408,3 +1408,8 @@ Current readiness branch head: `61164cfabcb579e3d732f7563eb01941bbf59e00`. The n
 ### CI failure correction — 2026-12-03
 
 Actions #1967 failed in the new triggered-answer Daily Plan consumer because the source-map variable was referenced under the wrong name. The consumer now references `socialPlanSources`. Re-run exact-head smoke; readiness remains blocked.
+
+
+### August answer-coverage candidate roster — 2026-12-03
+
+A route-specific XBSX walkthrough lists 12 August Social Link rank-up transitions. Current answer-owner matches: Magician 4→5 and 5→6. Remaining candidates without answer records: Temperance 6→7, Star 3→4, Lovers 1→2, Lovers 2→3, Justice 6→7, Lovers 3→4, Death 1→2, Emperor 3→4, Lovers 4→5 and Lovers 5→6. This is a candidate schedule, not Switch-verified guaranteed availability. Research each progression type and prerequisites before adding answer records. August remains open; September blocked.

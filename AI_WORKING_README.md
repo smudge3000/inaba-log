@@ -2313,3 +2313,8 @@ Current research branch head after the August readiness integration and source-m
 ## CI failure correction — 2026-12-03
 
 Actions #1967 (commit `6b8cbd9e4476fb38eba0543a28952bac89c71652`) exposed a runtime ReferenceError/TypeError in the new triggered-answer consumer: it looked up `socialProgressionSources`, but the data file exports `socialPlanSources`. The Daily Plan lookup now uses `socialPlanSources`. The next push must be checked for a new exact-head Actions run before any test claim. The readiness gate remains open.
+
+
+## August candidate-roster checkpoint — 2026-12-03
+
+A first-pass candidate list from TenSquare3's XBSX GameFAQs Social Activities Breakdown identifies August rank-up transitions: Temperance 6→7 (Aug 1), Star 3→4 (Aug 2), Magician 4→5 (Aug 4), Lovers 1→2 (Aug 7), Lovers 2→3 (Aug 9), Justice 6→7 (Aug 11), Lovers 3→4 (Aug 13), Death 1→2 (Aug 14), Magician 5→6 (Aug 22), Emperor 3→4 (Aug 24), Lovers 4→5 (Aug 26), Lovers 5→6 (Aug 28). Only the two Magician transitions currently have answer-owner records. Treat all other entries as research candidates, not guarantees. Next: classify each transition (dialogue / story / quest / stat- or route-gated), then source exact choices and CP effects where applicable. No invented answers. Gate remains open.
