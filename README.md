@@ -400,3 +400,8 @@ Added `data/october-ordinary-rankup-date-overlay.js`, a 31-date intersection of 
 ## October ordinary rank-up and phone-state reconciliation correction (Dec 3)
 
 The October date overlay was corrected after an independent Japanese daily chronology check. Midterms are dated Oct 14, Oct 15 and Oct 17–20; Oct 16 is not an exam day and retains its separate phone invitation / Special Invite records. Oct 20 is the final exam date but has an after-school free-action slot, while the evening is occupied, so ordinary daytime candidates are not suppressed solely because it is the final exam day. The overlay now suppresses normal daytime candidates only on Oct 14, 15 and Oct 17–19. Added `data/october-phone-invitation-state-crosscheck.js` for metadata-only Oct 2/16/23/31 phone records, including the Oct 23 Chie/Rise caller and Ride conditions. Invitation trigger, receipt, acceptance, availability and completion remain distinct. October remains open; no coverage totals changed.
+
+
+## October Tanaka broadcast-date conflict update (Dec 3)
+
+Added `data/october-tanaka-date-conflict-followup.js`. The October 30 bundle pair (Ryugu Stone + Diet Food x2 for ¥14,000; Bead Melon + Scapegoat Eggplant for ¥9,800) is now corroborated by multiple indexed references, but a new independent Japanese Game8 inventory/schedule reference and AppMedia's indexed schedule place the same pair on October 31. Game8's Tanaka page also says the programme is normally Sunday-only, making its October 31 compensatory-holiday listing notable. Preserve October 30 and October 31 as competing offer-date claims; do not duplicate the bundles as two broadcasts or choose one for Switch. This supersedes the earlier "Oct 30 single-source" note. No coverage totals changed.
