@@ -237,3 +237,8 @@ The Daily Plan now includes a save-aware accordion for accepted/collected August
 ### Exact-head verification status — 2026-12-03
 
 The latest branch head is `61164cfabcb579e3d732f7563eb01941bbf59e00`. New regression assertions were added for the trigger-aware answer, the August window, the seven-day boundary and accepted/collected quest rendering. No exact-head Actions run is currently available. The last confirmed run is #1964 (978/978) on parent `909297771ba261ac33ab8255249fb3df702fe9ab`; it does not verify these latest changes. Full smoke verification remains pending, so the readiness gate cannot pass yet.
+
+
+## CI failure diagnosis and correction — 2026-12-03
+
+Actions run #1967 on the prior readiness commit failed in the newly added post-Void Quest answer rendering. The Daily Plan referenced `socialProgressionSources`, while the canonical source map is named `socialPlanSources`. This caused a runtime TypeError when the Daily Plan attempted to render the source links. The reference has been corrected to the actual source-map owner. Exact-head smoke verification is required after this correction; August remains NOT PASSED.

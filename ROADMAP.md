@@ -1403,3 +1403,8 @@ This is a narrow readiness integration, not a repeat of v0.8.25 UI work. The gat
 ### Exact-head test status — 2026-12-03
 
 Current readiness branch head: `61164cfabcb579e3d732f7563eb01941bbf59e00`. The new smoke assertions are committed but have not yet been executed on this head. Actions #1964 (978/978) belongs to the parent commit `909297771ba261ac33ab8255249fb3df702fe9ab`; do not carry that result forward as verification of the new changes. Readiness remains blocked pending exact-head smoke and the outstanding answer-coverage work.
+
+
+### CI failure correction — 2026-12-03
+
+Actions #1967 failed in the new triggered-answer Daily Plan consumer because the source-map variable was referenced under the wrong name. The consumer now references `socialPlanSources`. Re-run exact-head smoke; readiness remains blocked.

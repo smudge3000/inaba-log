@@ -498,3 +498,6 @@ The August 403-cell research closure remains complete. A trigger-based post-Void
 
 
 **Verification note:** the latest readiness integration is committed on `research/full-game-database-foundation`; its new smoke assertions are pending an exact-head run. The previous successful Actions #1964 belongs to the parent commit, not the current head.
+
+
+**Latest CI note:** Actions #1967 failed because the triggered-answer card referenced the wrong source-map variable. The reference has been corrected; exact-head verification is pending. August readiness remains open.

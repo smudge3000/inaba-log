@@ -2308,3 +2308,8 @@ The Daily Plan also has a save-aware accepted/collected quest lifecycle accordio
 Current research branch head after the August readiness integration and source-map correction: `61164cfabcb579e3d732f7563eb01941bbf59e00`. The added smoke assertions cover the post-clear omelette consumer, its August rescue-window boundary, the seven-day spoiler boundary, and save-aware display of Q36/Q39 without assuming Q29/Q32 acceptance.
 
 **Verification is pending on this exact head.** The latest matching Actions run available before these commits is #1964, successful at 978/978 on parent `909297771ba261ac33ab8255249fb3df702fe9ab`. No Actions run or status check has been returned for `61164cfabcb579e3d732f7563eb01941bbf59e00`; do not claim the new assertions or full smoke suite passed. The GitHub connection used for this update does not expose a workflow-dispatch action. Run `node tests/smoke.cjs` on this exact head through a normal push/CI session before considering readiness.
+
+
+## CI failure correction — 2026-12-03
+
+Actions #1967 (commit `6b8cbd9e4476fb38eba0543a28952bac89c71652`) exposed a runtime ReferenceError/TypeError in the new triggered-answer consumer: it looked up `socialProgressionSources`, but the data file exports `socialPlanSources`. The Daily Plan lookup now uses `socialPlanSources`. The next push must be checked for a new exact-head Actions run before any test claim. The readiness gate remains open.
