@@ -2149,14 +2149,14 @@ Important November distinctions:
 - Quest54 Nov1 versus Nov3 (and Nov6? uncertainty); Quest53 Oct31 versus Neoseeker Nov7; Quest55 prerequisite Q42/Q47; Quest56 Q1/Q2; Quest58 Q19/Q33; Quest57 reward Assault Signal/Fire Signal.
 - Quest cutoff: conservative final safe day Nov16, before Nov17 boundary; Quest53 inclusion remains speculative.
 - Nov22 room-entry invitation trigger, Strength phone call and Yosuke Day invite are three separate records. Nov23 Chie and Nov24 Rise Day invites are separate. Nanako visit candidates continue Nov22–27.
-- Per-link optional evening-hangout dates include Nov1,2,8,9,12,13,15,16,22,23,25,26,27; previous-event/rank/romance gates retained. No hangout content.
+- Per-link optional evening-hangout dates include Nov1,2,3,7,8,9,10,12,13,14,15,16,17,21,22,23,24,25,26,27; previous-event/rank/romance gates retained. No hangout content.
 - Nov6/13/20 Tanaka bundles itemized; Nov27 broadcast noted but item pair not itemized. Nov1 book restock and Nov7 Croco Fur update retained. November fusion has 15 matching positive rows and 15 matching source-scoped no-entry rows.
 
 Important December distinctions:
 - Dec1–3 exams; Dec3–7 story/investigation restrictions; Dec8 ordinary slots resume and Magatsu Inaba becomes accessible.
 - Dec9–23 are free-time only while Magatsu Inaba remains uncleared; an early clear skips a variable remainder.
 - Dec22 recommended Christmas-event cutoff, Dec23 optional-route requirements deadline, Dec24 absolute dungeon deadline; early-clear destination remains Dec23/24 conflict.
-- Optional per-link evening hangout candidates on Dec9,10,11,13,14,16,17,18,20,21,23; metadata-only.
+- Optional per-link evening hangout candidates on Dec8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23; metadata-only.
 - Dec23 seasonal invitation is not a phone call or ordinary Day Off Invite. Dec25/26 are story-occupied, Dec27–30 fixed skip, Dec31 story event.
 - No December book acquisition or Tanaka offer is listed in the consulted complete indexes; this is not proof ordinary shops are empty.
 - December 11 positive fusion forecast rows cross-checked. December costume checklist is supplementary Vita evidence.
