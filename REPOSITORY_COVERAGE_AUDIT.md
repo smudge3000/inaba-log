@@ -107,12 +107,12 @@ The existing calendar coverage matrix has **13 categories × 192 dates = 2,496 c
 
 | Classification | Rows |
 |---|---:|
-| Not researched | 1,433 |
-| Indexed / unverified | 211 |
-| Verified no entry | 532 |
-| Source conflict | 131 |
-| Source-cross-checked | 112 |
-| Conditional | 66 |
+| Not researched | 240 |
+| Indexed / unverified | 561 |
+| Verified no entry | 1,153 |
+| Source conflict | 80 |
+| Source-cross-checked | 228 |
+| Conditional | 223 |
 | Save-dependent | 11 |
 | **Total** | **2,496** |
 
