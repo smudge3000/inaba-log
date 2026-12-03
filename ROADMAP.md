@@ -1,5 +1,13 @@
 # Inaba Log — development roadmap
 
+## Current user-directed queue and publication boundary — 2026-12-03
+
+- April and May 2011 are strictly skipped unless the user explicitly reauthorizes either month. Do not restart, extend or reopen their research.
+- June and July 2011 remain closed. Retrospective walkthrough-readiness work is presentation-only and must not alter their 13-category closure records or aggregate classifications.
+- August 2011 is the next eligible monthly research batch. Do not begin it during UI-focused tasks; the existing August reference/forecast material is not a substitute for a full monthly batch.
+- The remaining daily walkthrough UI work may be published to GitHub Pages only as a narrowly scoped UI change. Do not merge the accumulated research branch wholesale, because it contains unrelated historical research records. PR #87 remains separate and untouched.
+
+
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
 
 ## Authoritative current checkpoint - v0.8.24 live; July 2011 closure complete on research branch (2026-12-03)
