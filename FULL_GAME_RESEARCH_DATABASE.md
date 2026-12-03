@@ -759,3 +759,12 @@ February 1–5 are individually distinguished as ordinary or conditional free-ti
 The Valentine's invitation trigger remains unresolved: Neoseeker places the relationship text on February 13, while TenSquare3 and the Vita-authored Zoel guide place invitations on February 14. Trigger, receipt, eligibility, acceptance, event availability and completion are separate states. The February 1–5 per-link evening candidates and the February 1–2 final evening-hangout groups are separate indexes. Study events, homework, ski-trip optional activity, Valentine's invitations and farewell activity remain metadata-only.
 
 March 19 is a packing/departure-preparation story date; March 20 is the final playable day. The final-day farewell index is metadata-only and save-dependent on maxed Social Links. March 21 remains a Japanese-guidebook-derived source outlier, not a playable date. No direct North American Switch date-by-date capture is claimed. No aggregate coverage classifications or totals were changed.
+
+
+## April 2011 early-calendar 13-category first-pass audit — 2026-12-03
+
+Added research-only `data/april-13-category-research-audit.js`. It reviews April 11–30 across all 13 established categories (20 date labels / 260 review cells) and records date-state applicability, known positive candidates, source limits and the next evidence tasks. This is explicitly a **first-pass review, not an April closure**. It does not alter `data/calendar-coverage-audit.js`, the 3,978-cell denominator or any aggregate status.
+
+The audit reuses the existing early-calendar datebook, canonical classroom/cooking answers, forecast records, and the separate early optional-evening candidate/date-discrepancy indexes. It distinguishes the April 18 first ordinary free-time day, April 19 sports-club unlock, April 23 job-board unlock, April 25 cultural-club unlock, and April 29 rescue deadline. April 24 Strength invitation evidence remains split into trigger/receipt/acceptance/availability states. April 20, 22, 25 and 29 evening candidate discrepancies remain open.
+
+Next: finish the April ordinary Social Link candidate overlay, reconcile April 24 invitation stages, cross-check April fusion forecasts against the deduplicated canonical forecast owner, and resolve April shop/book/job unlock versus completion details. Only then proceed to May 1–22. No hangout or outing content is recorded.
