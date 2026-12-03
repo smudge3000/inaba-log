@@ -609,3 +609,7 @@ The final exact-head verification is bound to the current branch head; fetch the
 ### November research update — 2026-12-03
 
 A targeted independent quest-source follow-up now favours Quest 42 as the prerequisite for Quest 55, Quest 2 for Quest 56, and Fire Signal as the Quest 57 reward label. Competing source claims remain documented rather than erased. See the newest dated entry in SOURCES.md. This is research evidence only: November's formal date/category classifications, central coverage reconciliation and player-facing readiness review are still pending. November remains OPEN; December remains BLOCKED.
+
+### November research update — quest dates and cutoff
+
+A further direct source comparison strengthens the November 17 cutoff for the established expiring quest group and October 31 as the best-supported first-availability date for the final October quest in that chain. A Japanese Golden source still gives a later November 23 cutoff, and other date/prerequisite conflicts remain documented. See the newest dated SOURCES.md entry. November remains OPEN; December remains BLOCKED.
