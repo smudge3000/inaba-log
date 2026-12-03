@@ -98,7 +98,7 @@ const april2011CategoryAudit={
       reviewedDates:aprilAuditDates,
       positiveDates:["2011-04-18","2011-04-19","2011-04-21","2011-04-23","2011-04-24","2011-04-25","2011-04-27","2011-04-28","2011-04-29"],
       finding:"All nine positive dates and Golden-specific conditions/effects are cross-checked against the Golden Calendar, TenSquare3 and SAMURAI GAMERS. The existing early-calendar datebook remains the owner; no duplicate forecast records were created. Vita-labelled 'or' ingredient wording conflicts for April 23/25 remain platform-specific.",
-      status:"positive_dates_indexed_crosscheck_incomplete"
+      status:"all_nine_positive_dates_cross_checked_vita_wording_conflicts_preserved"
     },
     walkthroughReferences:{
       reviewedDates:aprilAuditDates,
@@ -134,7 +134,7 @@ const april2011CategoryAudit={
     "Cross-check April fusion forecasts against the deduplicated canonical forecast owner.",
     "Audit April 18–23 shop/book/job acquisition details and distinguish unlock dates from selected-route completion.",
     "Reconcile the April 25 Daisuke day-off index row against any stronger date-specific source; retain the April 24/25 conflict if unresolved.",
-    "Confirm remaining category owners and source scope for April classroom/cooking, bookstore acquisition, Shiroku Store inventory, job shifts, and walkthrough candidate references before any month-closure claim.",
+    "Confirm remaining category owners and source scope for April classroom/cooking, job shifts and walkthrough candidate references before any month-closure claim. Bookstore stock/prices and Golden Shiroku Store stock/prices are itemized; do not infer purchase or reading.",
     "Then continue chronologically into May 1–22 only after every April category has a defensible source-scoped classification."
   ],
   provenance:{
