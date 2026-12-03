@@ -1168,3 +1168,5 @@ January 14/21 Yukiko Hot Springs completion is now independently observed in tim
 - Added `data/september-october-evidence-followup.js` with the September 23 Kanji / September 24 Yukiko scooter candidates, September 25 Ai invitation and route alternative, and October 1 Chie trigger → October 2 accepted-invite follow-up.
 - Platform caveats are explicit: GameFAQs pages labelled Switch/PS4 contain guide bodies that identify themselves as Vita (and, for Zoel, PS2-derived). They are not direct platform capture.
 - Continue October date/category reconciliation next, then November and December, followed by January–March. Prioritize remaining 13-category date evidence, not implementation. Preserve invitation stages, route conditions and source omissions as separate states.
+
+- October-specific unresolved conflict added: Neoseeker's October 1 Kanji movie text says “today”; TenSquare3's consolidated activity index dates Kanji / Dachiko Story to October 12. Preserve as a trigger/outing-date conflict. The October movie catalogue confirms the film, not the date.
