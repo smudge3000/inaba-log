@@ -2514,3 +2514,34 @@ The full August datebook candidate-to-rank-up reconciliation is recorded in `dat
 The audit intersects all 31 daily candidate records with the route schedule. It accounts for 12 dated August progression transitions: 11 selectable rank-up dialogues and Teddie's automatic Star 3→4 progression on clearing Void Quest. Every selectable transition has a canonical answer record. Other Arcana that appear as ordinary datebook candidates are classified as candidate-only for this sample route, not assigned guessed rank-up dialogue. Strength's Football/Basketball and Sun's Drama/Music routes remain distinct answer scripts; no August rank-up date for either pair is listed in the sample route. The XBSX weekly-availability statement and August 9 Lovers 2→3 candidate-date conflict is preserved. Matching-Arcana 1.51x is kept separate from base CP. This is supplementary evidence, not direct North American Switch capture.
 
 The August Daily Plan now surfaces date-specific Fusion Forecast detail and source status from `calendar-coverage-audit.js`. August 2's Samael condition/effect disagreement and August 6's Null Enervate versus Null Exhaust wording conflict remain visible; source-scoped no-forecast dates are labelled as such. The quest owner adds explicit Q5, Q39 and Q40 hand-in/retention notes while retaining the existing Q27 and Q29–Q38 prerequisites and source disagreements. The Daily Plan UI uses its existing native disclosure pattern; no save schema or localStorage changes are required.
+
+
+## September 2011 monthly closure source additions — 2026-12-03
+
+| Source ID | Reference | Use and limitation |
+|---|---|---|
+| `gameRivQuests` | [GameRiv — Persona 4 Golden All Side Quests](https://gameriv.com/persona-4-golden-all-side-quests/) | Supplementary quest giver, prerequisite, reward, item-drop and deadline cross-check for Quests 41–46; community guide, not direct Switch capture. |
+| `megatenQuest43` | [Megami Tensei Wiki — Experiments in Telepathy](https://megatenwiki.com/wiki/Experiments_in_Telepathy) | Quest 43 availability through November 23, giver, prerequisite, hand-in and reward; community reference. |
+| `megatenQuest46` | [Megami Tensei Wiki — Desk Refurbishing Part 3](https://megatenwiki.com/wiki/Desk_Refurbishing_Part_3) | Quest 46 date (September 29), prerequisite, three Proof of Passion and Bead reward; retained as the September 28/29 date conflict. |
+| `megatenPyroJackDoll` | [Megami Tensei Wiki — Pyro Jack Doll](https://megatenwiki.com/wiki/Pyro_Jack_Doll) | Confirms the crane-machine collectible is available July 27–September 11 and is non-repeatable. |
+| `rpgSiteCostumes` | [RPG Site — Persona 4 Golden Costumes](https://www.rpgsite.net/feature/9870-persona-4-golden-costumes-every-outfit-and-how-to-get-them) | Confirms Cheer Squad Set availability from September 12 at Croco Fur and the ¥59,800 price. |
+| `gamefaqsCostumeSetsVita` | [GameFAQs — Costume Sets (Vita guide)](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/65828/costume-sets) | Supplementary costume date/price and character-variant cross-check; Vita-labelled, not direct North American Switch evidence. |
+
+## September 1–30, 2011 — 13-category closure and player-facing integration (2026-12-03)
+
+September was reconciled against the existing 30-day datebook and its separate category owners rather than rebuilt. The new `data/september-13-category-month-closure-audit.js` records 30 × 13 = **390 classified cells** with zero applicable not-researched cells. The central `calendarCoverageForDate` grid now consumes the same September classifications.
+
+The closure preserves the existing evidence policy: Neoseeker's daily page remains indexed/unverified where direct retrieval is blocked; TenSquare3 is XBSX-labelled and route-specific; Zoel is Vita-authored despite a PS4-listed URL; and the Golden Calendar is Japanese guidebook-derived. None is represented as direct North American Switch capture.
+
+Key additions/reconciliations:
+- September 11 is the last date for the non-repeatable Pyro Jack Doll; Neko Shogun replaces it from September 12.
+- September 12 Croco Fur Cheer Squad Set (¥59,800); September 20 Yomenaido Sensei's Friends (¥1,500).
+- Tanaka offers are classified on September 4, 11, 18 and 25, with one set per broadcast.
+- Quest 41–46 lifecycle steps, prerequisites, item sources, hand-ins, rewards and source/date/floor disagreements are consolidated in the canonical quest owner and monthly audit.
+- Quest 45's September 26 versus 27 date and Quest 46's September 28 versus 29 date remain explicit conflicts. Quest 43's November cutoff disagreement remains attached to its save-aware quest lifecycle, not exposed as a far-future September missable reminder.
+- Classroom/cooking coverage has ten dated prompts; three cooking opportunities depend on clearing Secret Laboratory first. Eighteen Fusion Forecast dates are cross-checked and twelve are source-scoped no-forecast dates.
+- Five optional evening hangout candidates and nineteen outing candidates remain metadata-only. No scene, dialogue, choice, action, reaction or outcome content is recorded.
+- All 30 job-shift dates remain conditional on job acceptance, stat gates, weather, weekday and available time slot. Pub Dishwasher's Understanding requirement differs across references.
+- September Daily Plan integration reuses the existing renderer. The Pyro Jack Doll deadline is surfaced in the existing critical-reminder area; no v0.8.25 UI redesign or save/localStorage schema change was made.
+
+**Protected boundaries:** August's 403-cell closure and separate PASS readiness audit remain untouched; April/May remain skipped; June/July remain closed; October has not been started; PR #87 remains untouched; no merge or deployment was performed.
