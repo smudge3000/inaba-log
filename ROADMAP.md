@@ -1180,3 +1180,11 @@ January 14/21 Yukiko Hot Springs completion is now independently observed in tim
 - October remains an in-progress 13-category audit. In particular, books, job shifts, shop stock, complete optional outings/scooter opportunities and complete Social Link progression have not been declared complete. No date/category status totals changed.
 - Preserve the October 1/12 movie-date conflict; October 8/12 and October 9/13 quest-date disagreements; and the October 12/13 study-row distinction. Do not treat selected walkthrough actions or source omissions as exhaustive.
 - Continue through the remaining October gaps, then November, December, January, February and March chronologically. Keep the 41 December–February hangout candidate dates, February 1/2 final evening groups, Strength `03/01` anomaly, January 30 movie-route conflict and January 31 separate ride record intact. Hangout research in future updates must remain metadata-only and spoiler-safe.
+
+
+### October category cross-check — December 2, 2026
+
+- Added `data/october-category-crosscheck.js` for Tanaka stock, book acquisition, job-shift candidate dates, scooter candidate dates and fusion forecast source reuse.
+- Tanaka offers are cross-listed for October 2/9/16/23; October 30 remains TenSquare-only. Preserve the October 2 Bait versus Bread Crumbs label conflict.
+- Farewell to Man is dated October 9 in the item list. Job shift dates are schedule-derived candidates only, filtered by weather, story restrictions, stat gates and job acceptance. Ride dates October 2/3/26 remain indexed candidates, not guaranteed outings.
+- Continue the full October 13-category audit; no full-grid totals or statuses changed. Do not expose hangout scene content in future research summaries.
