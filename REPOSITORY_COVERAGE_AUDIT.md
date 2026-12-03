@@ -483,3 +483,8 @@ The dedicated 306-date `walkthroughReferences` category currently totals **51 no
 ## January outing independent gameplay evidence — 2026-12-02
 
 The January 14 and January 21 Yukiko scooter-ride records now include a separate timestamped PS4 gameplay observation showing the completed Hot Springs outings. This is independent cross-playthrough evidence for completed activity on those dates, not direct North American Switch capture. The existing GameFAQs Switch-indexed/Vita-body guide remains caveated. Invitation trigger, receipt and acceptance remain unestablished; the full 3,978-cell matrix is unchanged.
+
+
+## Early optional hangout evidence supplement — 2026-12-02
+
+Added `data/early-hangout-discrepancy-followup.js` as a research-only supplement for six early discrepancy records (April 22, April 29, May 1, May 20, May 24 and May 27). The original early hangout audit remains 18 dates / 39 candidate rows; this supplement does not replace or delete any candidates. May 1 Chie's evening scene now has independent gameplay footage, while April 29 Yosuke remains a source conflict. May 20/27 preserve the mutually exclusive Sun routes and the Yumi condition disagreement. Invitation stages remain unestablished. No full-grid counts or application files changed.
