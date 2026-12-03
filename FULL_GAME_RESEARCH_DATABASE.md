@@ -638,3 +638,13 @@ The research-only file `data/october-quest-and-school-evidence-audit.js` adds in
 ## October Social Link, books and job evidence follow-up (2026-12-02)
 
 The research-only supplement `data/october-social-link-books-jobs-evidence-audit.js` adds date-level evidence for Social Link progression/availability, selected-route book sessions and weekday/weather-derived job candidates. It records Adachi candidate-date agreement (Oct 6, 12, 21, 24, 26), selected/automatic rank markers, the Fortune activation discrepancy (Oct 21 in the Vita guide versus Oct 22 in the Golden calendar), selected-route book sessions, the Oct 9 Farewell to Man acquisition versus an ambiguous Oct 12 walkthrough entry, and conditional job candidate dates. Job candidates are not confirmed shifts: accepted-job state, stat requirements, weather, free-time slot and story restrictions remain necessary. The Vita sources are not direct Switch capture; the calendar warns of guidebook date discrepancies. October remains incomplete, and no 3,978-cell status or aggregate total changes.
+
+
+
+## October date-level reconciliation follow-up — December 2, 2026
+
+The research-only supplement `data/october-date-level-reconciliation-followup.js` extends the October audit across the Social Link availability matrix, books, jobs, daily walkthrough references and shop cross-checks. The Golden calendar's raw October availability labels are recorded as conditional metadata; they are not guaranteed interactions, and empty cells do not establish absence. Existing automatic/selected-route rank markers and Adachi date candidates are retained without adding hangout content.
+
+Book research now preserves a three-way Farewell to Man sale-date conflict: October 9 in the explicitly Vita-labelled GameFAQs item list, October 10 in the Golden-specific item page, and October 12 in the XBSX-labelled TenSquare3 Books/October guide. The calendar's October 12 bookstore stock update does not independently establish first availability. Catching Bugs is listed as a three-chapter book, but the retrieved selected-route excerpt only records an October 7 completion marker; the earlier reading session(s) are not accounted for.
+
+Job candidate dates have been filtered against the Golden calendar's weekday, weather and free-action slots, using the published job schedule and stat prerequisites. They remain candidates only because the player's accepted jobs and stat state are unknown. October 1 Quest 46 Part 2/Part 3 wording conflict is retained. Existing Tanaka records and fusion forecasts were not duplicated. October remains incomplete; no 3,978-cell status or aggregate total changed. Hangout research remains metadata-only.
