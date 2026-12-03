@@ -1952,3 +1952,8 @@ Next work: finish the full date-by-date evening-hangout negative/positive audit,
 Next: verify the fresh Actions run; continue resolving the nine early matrix discrepancies without converting omissions into negative findings; research the January 30 movie invitation chain; then continue December–February hangout reconciliation and the 306-date walkthrough/category backlog.
 - Added `data/february-final-evening-hangouts-audit.js`: February 1/2 final evening choices are split into two groups of three in TenSquare3's detailed daily walkthrough and consolidated breakdown. Same-guide cross-section only; relationship variants and save/reload note preserved; not merged with ordinary per-link Optional Events candidates.
 - The Strength `03/01` source anomaly remains unresolved. The 41-date late-game per-link audit is not complete; continue reconciling each December–February candidate date against daily walkthroughs and independent evidence.
+
+## January 14/21 Yukiko independent gameplay evidence — 2026-12-02
+
+- A separate PS4 gameplay recording shows the completed Yukiko Hot Springs outing on Jan 14 (00:37:33) and Jan 21 (01:53:49). Dataset records now store this in `independentGameplayEvidence`, separate from the Switch-indexed/Vita-body guide's availability statement and the source-route completion fields.
+- This is not Switch verification. No inbound trigger, message receipt or acceptance mechanic is established. Do not invent a phone/text trigger or promote any unrelated date-category status. The 3,978-cell totals remain unchanged.
