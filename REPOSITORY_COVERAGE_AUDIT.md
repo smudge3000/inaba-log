@@ -595,3 +595,12 @@ March 19 is packing/departure preparation after the 32-day February 16–March 1
 ## 2026-12-03 — April first-pass research audit inventory
 
 Added research-only `data/april-13-category-research-audit.js`. It records 20 April date labels × 13 categories = 260 first-pass review cells. The file is not loaded by the application and does not change the central coverage grid, any category status, denominator or aggregate totals. It is a source-reconciliation/triage record, not a month-closure dataset. The early-calendar foundation still requires April and May category-level work before the earliest-calendar block can be considered reconciled.
+
+
+## April 2011 candidate and acquisition follow-up — 2026-12-03
+
+Added `data/april-reconciliation-followup.js` as a research-only supplement to the existing April 13-category first-pass audit and early-calendar data. It records April 18–29 ordinary candidate comparisons, the April 24 Strength invitation stages, nine forecast cross-checks, April 18–23 stock/book/job details and the April 20/22/25/29 optional-evening evidence state. The existing canonical datebook and forecast records remain the owners; no duplicate forecast catalogue or new coverage-denominator cells were created.
+
+Corrected the April 25 optional-evening matrix comparison: Strength is marked Night in the Golden Calendar and Kou/Daisuke appear in Neoseeker's night candidate list. This supports the slot, not proof of the optional event itself. April 20, April 22 and April 29 remain qualified conflicts/candidates.
+
+The April block remains a 260-cell first-pass review over the existing 3,978-cell grid. Aggregate totals and classifications are unchanged. Remaining April gaps include special Study, optional outings, missables, April 17 item-level evidence, Shiroku Pub exchange prerequisites and April 29 early-dungeon-clear availability. The new file is not loaded by the application and does not affect saves or runtime behavior.
