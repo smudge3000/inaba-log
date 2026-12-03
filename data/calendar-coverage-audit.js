@@ -2118,8 +2118,10 @@ function applyOctoberMonthlyCoverageClassifications(){
     octoberMonthlyCategoryEvidenceAudit[date]={};
     for(const category of categories){
       const current=baseline[date].find(x=>x.key===category);
-      if(!current||current.status!=="not_researched")continue;
+      if(!current)continue;
       const manual=octoberClosureOverrides[category]?.[date];
+      if(category!=="classroomCooking"&&current.status!=="not_researched")continue;
+      if(category==="classroomCooking"&&!manual)continue;
       const status=manual?.status||octoberClosureDefaultStatuses[category]||"indexed_unverified";
       octoberMonthlyCategoryEvidenceAudit[date][category]={
         status,

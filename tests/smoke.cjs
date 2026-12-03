@@ -1480,6 +1480,8 @@ check("October source and platform limitations remain explicit and optional acti
 check("October closure preserves skipped/closed months and blocks November pending final verification",a.octoberMonthClosureAudit.closureGate.aprilMaySkipped===true&&a.octoberMonthClosureAudit.closureGate.juneJulyUnchanged===true&&a.octoberMonthClosureAudit.closureGate.augustSeptemberUnchanged===true&&a.octoberMonthClosureAudit.closureGate.novemberStarted===false&&a.octoberMonthClosureAudit.closureGate.pr87Modified===false&&a.octoberMonthClosureAudit.nextEligibleMonth===null&&a.octoberMonthClosureAudit.blockedNextMonth==="2011-11");
 check("October closure audit is loaded by the player app and cached by the service worker",html.includes('./data/october-13-category-month-closure-audit.js')&&sw.includes('./data/october-13-category-month-closure-audit.js'));
 console.log("FULL_COVERAGE_STATUS_TOTALS "+JSON.stringify({dates:fullCoverageSummary.dateCount,cells:fullCoverageSummary.dateCount*fullCoverageSummary.categoryCount,counts:fullCoverageSummary.byStatus}));
+console.log("OCTOBER_CLOSURE_STATUS_TOTALS "+JSON.stringify(a.octoberMonthClosureAudit.statusTotals));
+console.log("OCTOBER_CLOSURE_CATEGORY_COUNTS "+JSON.stringify(a.octoberMonthClosureAudit.categorySummaries));
 
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
