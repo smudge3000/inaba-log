@@ -676,3 +676,8 @@ Shop crosscheck: the Vita Shiroku Store inventory table lists its latest dated c
 ## October optional-event candidate index follow-up (Dec 2)
 
 `data/october-optional-event-candidate-followup.js` now records positive October optional evening-event candidates from TenSquare3's per-Social-Link tables, with sequence dependencies, route alternatives and rank/relationship conditions. It deliberately excludes scene content and response text. It is not an exhaustive date roster, does not establish accepted or completed invitations, and does not replace the ordinary rank-up schedule audit or the Golden calendar matrix. Source platform remains XBSX-labelled shared Golden reference; no direct North American Switch capture. October's 13-category date reconciliation remains open. Coverage totals are unchanged.
+
+
+## October Social Link schedule-rule cross-check (Dec 2)
+
+`data/october-rank-up-schedule-rules-followup.js` records TenSquare3's general weekday, rain, investigation and exam-week rules, alongside special handling for links without fixed schedules and rank-dependent Jester timing. These rules are not date-specific confirmations. They must be intersected with October weather, investigations, exams, calendar markers, dungeon progress and save state. The exact Strength/Sun pre-exam boundary remains unspecified. October's date-level audit remains open; aggregate coverage is unchanged.
