@@ -2148,3 +2148,48 @@ Additional evidence used:
 Correction/clarification to the earlier movie discrepancy summary: TenSquare3's **per-Social-Link Optional Events** index labels an Oct 12 Study row; its separate **Social Activities Breakdown / Movies** index lists a Kanji movie outing candidate on Oct 12. Neoseeker's indexed Oct 1 section lists a Kanji movie-text trigger candidate. These are separate source tables and potentially separate trigger/activity states; retain both dates and source claims without asserting a confirmed chain or deleting the Oct 12 movie candidate.
 
 Correction to the earlier Tanaka confidence note: Oct 30 is not merely single-source. TenSquare3 and other indexed Tanaka tables list Oct 30; Game8 and AppMedia list the matching pair on Oct 31. Preserve Oct 30/31 as competing broadcast/offer dates for one bundle pair; never duplicate the bundles.
+
+
+## November–December 2011 month closure audits — 2026-12-03
+
+Added:
+- `data/november-13-category-month-closure-audit.js` — 30 dates × 13 categories = 390 reviewed date/category cells.
+- `data/december-13-category-month-closure-audit.js` — 31 calendar labels × 13 categories = 403 reviewed cells. December 27–30 are explicit fixed skips (52 cells not applicable); the route-inclusive December subset is 27 dates / 351 cells.
+
+Evidence used and limits:
+- [Megami Tensei Wiki — Golden Calendar](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden): November/December date schedule, weather, activity slots, Nanako visit series, quest/shop markers, exams and December route restrictions. It is Japanese guidebook-derived; the page itself warns that date/availability entries may be wrong or conditional.
+- [TenSquare3 — November walkthrough](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/november) and [December walkthrough](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/december): detailed selected-route chronology. XBSX-labelled shared Golden references, not direct Switch capture.
+- [TenSquare3 — Social Links Optional Events](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses): per-link evening-hangout, Day invite, Study and phone-call candidate dates and sequence/rank conditions. All optional hangout material remains metadata-only.
+- [TenSquare3 — Social Activities Breakdown](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-activities-breakdown): separate Day Off Invite and optional outing index; seasonal December invitations are kept separate.
+- [TenSquare3 — Tanaka's Amazing Commodities](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/tanakas-amazing-commodities) and [Megami Tensei Wiki — Tanaka](https://www.megatenwiki.com/wiki/Tanaka%27s_Amazing_Commodities): dated November offer bundles; the complete consulted tables contain no December offer row. This is not a daily ordinary-stock inventory.
+- [TenSquare3 — Books](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/books): complete 32-book acquisition chronology; final dated acquisition is November 1. No new December acquisition is listed, but reading books already owned remains possible.
+- [TenSquare3 — Costumes](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/costumes) and [GameFAQs Vita month-by-month checklist](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/65828/month-by-month-checklist): costume dates. The checklist is Vita evidence and remains supplementary, not direct Switch capture.
+- [PlayStationTrophies — Key Dates](https://www.playstationtrophies.org/game/persona-4-golden-ps4/guide/persona-4-golden-key-dates-list.html): Adachi Nov1 checkpoint, Nanako rescue window, Nov22–24 visit start dates, exam period and December rank/deadline summary. PS4 guide, supplementary Golden evidence.
+- [Megami Tensei Wiki — Adachi gameplay reference](https://www.megatenwiki.com/wiki/Gameplay%3ATohru_Adachi): Adachi Jester availability and Nov1 Rank 6 checkpoint.
+- [ibunroku — P4G Game Calendar](https://www.ibunroku.com/p4g/calendar): 732-day community date/calendar reference; used as a secondary cross-check, not direct Switch capture.
+- [Neoseeker — November](https://www.neoseeker.com/p4golden/November) and [December](https://www.neoseeker.com/p4golden/December): indexed day-by-day excerpts; direct page retrieval was blocked, so candidate rosters remain indexed/unverified.
+- [Quest Compendium — December Magatsu Mandala](https://questcompendium.com/guides/persona-4-golden/december-magatsu-mandala/): conservative Dec22 Christmas-event cutoff versus Dec24 hard deadline; partially checked supplementary reference.
+- [ArcanaFuse — P4G Missables](https://arcanafuse.com/p4-golden/guides/missables/): supplementary deadline checklist; the possible Quest53 mid-November cutoff is explicitly treated as speculation, not a confirmed cutoff.
+
+### November reconciliation findings
+
+- Adachi's Jester Rank 6 checkpoint is listed for November 1; finish earlier rather than relying on the final date.
+- Quest 54 first availability remains Nov1 (Golden Calendar/Zoel/RPG Site) versus Nov3 (Neoseeker), with GameFAQs Activities marking Nov6? uncertain. Quest53's Nov7 Neoseeker mention remains distinct from the Oct31 first-availability claim.
+- Quests 30, 35, 36, 43 and 52 should be completed by the end of Nov16; Nov17 is the cutoff boundary in some sources. Quest53's inclusion is speculative.
+- Quest55 prerequisite Q42 versus Q47; Quest56 Q1 versus Q2; Quest58 Q19 versus Q33; Quest57 Assault Signal versus Fire Signal.
+- November 22 has separate records for a room-entry trigger, a Strength phone call and a Yosuke Day invite. November 23 and 24 have separate Chie and Rise Day invite rows. The Nanako visit series has further candidates Nov25–27.
+- The optional-events index has evening-hangout candidates on Nov1,2,8,9,12,13,15,16,22,23,25,26,27. Previous-event, rank and romance conditions remain source-attached; no scene content is recorded.
+- November's 15 fusion forecast rows match between the Golden Calendar and TenSquare3; the same 15 other dates are omitted from both tables. Nov13 and Nov20 have shared weekday-label errors in those tables (both are Sundays).
+
+### December reconciliation findings
+
+- Dec1–3 are the fourth-term exam sequence; Dec3 is also a consequential save/route checkpoint. Dec5–7 are investigation/story-occupied; Dec8 is the results day and earliest Magatsu Inaba access.
+- Dec9–23 ordinary free-time slots are conditional on not having cleared Magatsu Inaba. Clearing early skips a variable remainder of those dates.
+- Keep the Dec22 conservative Christmas-event cutoff, Dec23 optional-route requirement deadline, and Dec24 absolute dungeon deadline distinct. The early-clear destination is source-disputed Dec23 versus Dec24.
+- The optional-events index has per-link evening-hangout candidates on Dec9,10,11,13,14,16,17,18,20,21,23. Previous-event and rank/relationship gates remain metadata-only.
+- Dec23 seasonal date invitations are not phone calls or ordinary Day Off Invites. Dec24/25 seasonal events, Dec26 story transition, Dec27–30 fixed skip and Dec31 New Year's event are not ordinary free-time slots.
+- December has 11 shared positive fusion forecast dates. The remaining route-inclusive December dates are source-scoped no-entry rows.
+- The 32-book index has no December acquisition; no Tanaka offer is listed for December in the complete consulted table. This does not mean ordinary shop inventory is empty.
+- Costume checklist evidence includes Girls' Yaso Outfit Dec24, Christmas outfit Dec25, Midwinter outfit Dec31 and Male Gekkou Uniform Dec8–24 window; the checklist is Vita-labelled supplementary evidence.
+
+No direct North American Switch date-by-date capture is claimed. No central coverage classifications or aggregate totals changed.
