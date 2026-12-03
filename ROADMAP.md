@@ -1265,3 +1265,10 @@ Added `data/october-tanaka-date-conflict-followup.js`. The same two bundles are 
 ### October movie invitation and book-session follow-up (Dec 3)
 
 Added `data/october-movie-book-session-followup.js`. Neoseeker's indexed October 1 entry supports a Kanji movie-text trigger candidate; TenSquare3 Movies & Dolls confirms the October movie and favourite but gives no invitation date. The inspected October 12 optional-activity index entry is Study, not a movie activity, so the apparent date discrepancy is not resolved by treating it as a second movie date. Preserve trigger/receipt/acceptance/availability/completion as separate states. Farewell to Man remains Oct 9/10/12; Catching Bugs has three chapters and an incomplete session trail despite an Oct 7 selected-route completion marker. No aggregate classification changed. October remains open and November/December stay queued.
+
+
+### October 2011 — month-level reconciliation closed (Dec 3)
+
+Added `data/october-13-category-month-closure-audit.js`. All 31 October dates have now been reviewed across all 13 established categories (403 date/category cells). The month-level review pass is closed, while residual source disagreements, candidate-only optional events, invitation-state gaps, incomplete Catching Bugs session evidence, inventory limitations and save-dependent job states remain explicit. No central coverage classification or aggregate total changed.
+
+Keep the separate TenSquare3 Oct 12 Study and Oct 12 Kanji movie-outing index records distinct from Neoseeker's Oct 1 Kanji movie-text trigger candidate. Preserve Tanaka Oct 30/31 as a conflict over one matching bundle pair. Proceed chronologically to November 1–30, reusing existing November research.
