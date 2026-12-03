@@ -10,7 +10,7 @@
 
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
 
-## Authoritative current checkpoint - v0.8.25 live; August research closed, readiness gate open (2026-12-03)
+## Authoritative current checkpoint - v0.8.25 live; September closed; October research in progress (2026-12-03)
 
 ## Permanent player-facing walkthrough quality requirement — 2026-12-03
 
@@ -18,7 +18,7 @@ The project now has a second quality gate: **Player-Facing Walkthrough Completen
 
 June onward must support exact story responses and best answers where sourced, Social Link rank answers, Marie poem/mini-event triggers, complete quest lifecycles, evidence-backed Persona/skill preparation, daily logistics, and a priority-ordered daily view. The UI should surface critical missables/deadlines first, then exact answers/actions, preparation, best use of time, useful extras and expandable reference detail.
 
-June/July remain closed. Perform a retrospective readiness audit without reopening their research closure or changing their aggregates. Apply the standard fully during August and all future month research. Data readiness comes before UI polish: identify ready, buried, partial and missing information before deciding what is only a UI task.
+June/July remain closed. Perform a retrospective readiness audit without reopening their research closure or changing their aggregates. Apply the standard fully during October and all future month research. Data readiness comes before UI polish: identify ready, buried, partial and missing information before deciding what is only a UI task.
 
 ## New full-game research direction (2026-12-02)
 

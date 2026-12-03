@@ -16,7 +16,7 @@ const octoberMonthClosureAudit = {
     reviewedCategoryKeys:octoberCategoryKeys,
     reviewedDateCategoryCells:403,
     status:"research_in_progress_403_cells_reviewed_but_monthly_closure_gate_not_passed",
-    definition:"All 31 October dates were checked against the 13 established calendar-coverage categories and existing source records. This closes the month-level review pass, not every source disagreement, save-dependent state, or direct-Switch observation.",
+    definition:"An initial review pass examined all 31 October dates against the 13 established categories and existing source records. This is not formal monthly closure: explicit date/category statuses and canonical coverage-grid reconciliation are still required, and source disagreements, save-dependent states and platform limitations remain visible.",
     changesCoverageLedger:false,
     aggregateChangeAuthorized:false,
     spoilerBoundary:"All optional evening events, phone invitations, Day Off Invites, movie/scooter outings and special groups are metadata-only. No scene, dialogue, character action, narrative development or outcome is recorded."
