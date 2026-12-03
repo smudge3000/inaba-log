@@ -2077,3 +2077,8 @@ Added `data/october-quest-and-school-evidence-audit.js`. It records Quest 46–5
 - Oct 12 study markers Priestess/Emperor vs Oct 13 markers Magician/Chariot; TenSquare3 daily and optional-events rosters differ. Preserve source/date/roster distinctions.
 - Shiroku Store table's last listed unlock is Aug 13 (Antibiotic Gel, Macca Leaf, Balm of Life); no October unlock is listed. Rain discount is 20%. Daidara unlocks are material-sale-dependent, and Pub trades are gem-dependent; neither can be given a universal dated October inventory from this evidence.
 - No coverage totals changed; October remains open.
+
+
+## Dec 2 research continuation — October optional-event candidates
+
+Latest branch update adds `data/october-optional-event-candidate-followup.js`. Treat it as a positive-only index of TenSquare3 XBSX-labelled optional evening event rows. Preserve sequence A/B requirements, route alternatives, rank/relationship conditions, and the distinction between optional evening events and ordinary rank-up availability. Phone-call bonus rows conditioned on an accepted invite do not establish the trigger, receipt, acceptance or completion. No hangout narrative may be added. Missing rows are unknown, not unavailable. Do not change the coverage ledger from this index. Finish October's remaining categories before moving to November; December remains later in chronological order.
