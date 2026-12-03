@@ -2224,3 +2224,13 @@ The February 1–15 / March 19–20 closure reuses the month-scoped sources abov
 - [ibunroku Game Calendar](https://www.ibunroku.com/p4g/calendar): cross-platform date schedule, including the February 11–15 and March 19–20 date sequence.
 
 The February 13/14 Valentine's invitation timing remains a source conflict. Do not conflate trigger, receipt, relationship eligibility, acceptance, event availability or completion. The Japanese-guidebook-derived Golden Calendar warns that dates/availability may be incorrect or conditional; TenSquare3 is XBSX-labelled; Zoel is Vita-authored despite the PS4 listing; Neoseeker entries are indexed excerpts. No direct North American Switch date-by-date capture is claimed.
+
+
+## April 2011 first-pass date/category reconciliation — 2026-12-03
+
+| Source ID | Reference | Use and limitation |
+|---|---|---|
+| `samuraiApril` | [SAMURAI GAMERS April walkthrough](https://samurai-gamers.com/persona-4-golden/p4g-april-walkthrough/) | English Golden April 11–30 summary covering dated story anchors, class answers, fusion forecasts, Social Link unlocks, quests, lunch preparation and dungeon deadline. Supplementary guide evidence, not direct Switch capture. |
+| `neoseekerApril` | [Neoseeker April walkthrough](https://www.neoseeker.com/p4golden/April) | Search-indexed daily sections and date-specific daytime/nighttime candidate lists. Direct page retrieval failed during this pass; selected-route actions and omissions are not exhaustive availability evidence. |
+| Existing `megaten-golden-calendar` | [Calendar in Persona 4 Golden](https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden) | April schedule, weather, activity slots, Social Link availability matrix and dated shop/event anchors. The page explicitly warns that the Japanese-guidebook-derived dates may be wrong and availability conditional. |
+| Supplementary April chronology | [Privespa April 18–29 schedule](https://privespa.org/p4g/story/04180429.html); [GameWith April schedule](https://gamewith.jp/persona4/538211) | Used only to compare date/slot availability and selected-route activity; neither is treated as a complete optional-event roster or direct Switch observation. |
