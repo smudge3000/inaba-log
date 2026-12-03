@@ -1877,3 +1877,10 @@ Neoseeker's December and February walkthrough excerpts list ordinary daytime/nig
 ## Late hangout source-condition reconciliation — 2026-12-03
 
 The December–February candidate index was rechecked against the exact condition column in TenSquare3's per-Social-Link Optional Events table. Set `requiresPreviousEvent` only where the source explicitly says “See Previous Hangout”; do not infer a sequence merely because a separate row has a rank or romance gate. In particular, retain Yumi's December 16 platonic and romance variants separately; retain Chie's January 25/29 candidate; do not invent previous-event requirements for Ai's December 20 rank variants, Naoto's December 17/21 relationship variant, or the February romance-gated variants. Kou's December 19 condition is specifically to skip the December 12 hangout, not to require completion of it. The Strength `03/01` source entry remains a raw-date anomaly because the reachable calendar skips from February 15 to March 19; do not normalize it. This is still one XBSX-labelled shared Golden reference, not direct Switch verification.
+
+
+## Consolidated social-activities breakdown cross-check — 2026-12-03
+
+Added `data/social-activities-breakdown-audit.js` from TenSquare3's consolidated Social Activities Breakdown (same XBSX-labelled shared Golden guide as the per-link Optional Events index). Eight early evening-hangout dates (April 24, April 25, May 4, May 23, May 25, May 27, May 29 and May 31) name a character/date also present in the per-link candidate index. This is same-guide cross-section corroboration, not an independent-source confirmation or an exhaustive route list.
+
+The same section adds selected-route outing dates: Yukiko bike rides January 14 and 21, Naoto's movie outing January 30 (`Obatar`), and Rise's bike ride January 31. The consolidated list does not specify invitation trigger, invitation receipt, acceptance state or universal platform availability. All 12 rows remain `indexed_unverified`, with acceptance unspecified and route exhaustiveness false. Source ID: `tenSquareSocialActivities`.
