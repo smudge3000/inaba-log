@@ -587,3 +587,17 @@ The 3,978-cell baseline remains 1,417 / 435 / 1,504 / 166 / 100 / 12 / 344. No a
 ## January Yukiko outing independent gameplay observation — 2026-12-02
 
 A separate PS4 gameplay recording independently shows the Yukiko Hot Springs outing completed on January 14 (00:37:33) and January 21 (01:53:49). The two records now carry a separate `independentGameplayEvidence` object with platform and timestamp. This does not convert the Switch-indexed/Vita-body walkthrough into Switch verification, and it does not establish an inbound invitation trigger, receipt or acceptance. Existing activity-date and selected-route completion fields remain distinct.
+
+
+## Early optional evening hangout discrepancy follow-up (December 2, 2026)
+
+The research-only supplement `data/early-hangout-discrepancy-followup.js` adds independent source evidence without replacing the original 18-date / 39-candidate audit.
+
+Current conclusions:
+- April 22 Yosuke: optional Sequence A remains a candidate; independent sources support daytime Yosuke availability and a free evening, but not the optional scene itself.
+- April 29 Yosuke: unresolved conflict between the per-link candidate and independently documented story-restricted evening routes.
+- May 1 Chie: independently shown in two gameplay recordings. TV exploration is a separate daytime choice that consumes the evening on the selected Neoseeker route.
+- May 20/27 Sun: Ayane and Yumi evening scenes are independently listed in Japanese-guide-derived character references; Music and Drama remain mutually exclusive. Yumi's rank/romance condition conflicts between the references and remains unresolved.
+- May 24 Yosuke/Ai: preserve Yosuke A and B separately; B explicitly requires the previous hangout. Ai A is separate. A selected Dojima/reading route is not an exhaustive roster.
+
+Invitation trigger, message receipt and acceptance remain unestablished for these records. No 3,978-cell aggregate classification was changed. See SOURCES.md for precise provenance and platform/route limitations.
