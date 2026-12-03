@@ -2545,3 +2545,10 @@ Key additions/reconciliations:
 - September Daily Plan integration reuses the existing renderer. The Pyro Jack Doll deadline is surfaced in the existing critical-reminder area; no v0.8.25 UI redesign or save/localStorage schema change was made.
 
 **Protected boundaries:** August's 403-cell closure and separate PASS readiness audit remain untouched; April/May remain skipped; June/July remain closed; October has not been started; PR #87 remains untouched; no merge or deployment was performed.
+
+| `rpgSiteAnswers` | [RPG Site — Persona 4 Golden classroom answers](https://www.rpgsite.net/feature/9825-persona-4-golden-answers-school-class-quiz-classroom-test-and-exam-questions-and-solutions) | Primary cross-check for dated classroom answers and quiz wording. |
+| `pushSquareAnswers` | [Push Square — Persona 4 Golden exam answers](https://www.pushsquare.com/guides/persona-4-golden-exam-answers-all-school-test-questions-answered) | Independent classroom/exam answer cross-check. |
+| `pcGamerAnswers` | [PC Gamer — Persona 4 Golden classroom quiz answers](https://www.pcgamer.com/persona-4-golden-classroom-quiz-answers/) | Independent classroom answer cross-check. |
+| `gamefaqsVitaAnswers` | [GameFAQs — Persona 4 Golden Activities guide (Vita)](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145) | Supplementary school/cooking answer reference; Vita-labelled, not direct Switch evidence. |
+| `gameRivAnswers` | [GameRiv — Persona 4 Golden classroom quiz answers](https://gameriv.com/persona-4-golden-classroom-quiz-answers/) | Independent classroom answer cross-check. |
+| `tenSquare3LunchXbsx` | [TenSquare3 — Boxed Lunches (Bento Box)](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/boxed-lunches-bento-box) | Dated lunch schedule, correct preparation choices and dungeon-clear conditions; XBSX-labelled shared Golden guide. |
