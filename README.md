@@ -338,3 +338,8 @@ October and November fusion-forecast cells are now complete (61/61): 29 cross-ch
 ### Full-game research update — August–November walkthrough references and study activities (2026-12-02)
 
 The research-only calendar audit now indexes all 122 August–November date-specific walkthrough references (still unverified at the candidate-list level) and classifies all 122 study-activity cells: 12 conditional special study/school entries, two cross-checked Social Link Study dates, and 108 source-scoped no-special-study dates. Ordinary solo studying is not ruled out on no-entry dates. Remaining full-grid unknowns: 1,786/3,978. Remaining category gaps: 70 walkthrough references, 66 study activities, 164 evening hangouts and 164 optional outings. No application integration or publication change was made.
+
+
+### Full-game research update — December–February evening hangout candidates (2026-12-02)
+
+Added a research-only candidate index for TenSquare3's December 2011–February 2012 optional evening hangouts across 12 Social Link/route records. Sequence, previous-event, rank, romance and club-route conditions are preserved. The index is not a completed availability audit: unlisted dates remain unknown, and the Strength table's raw 03/01 date remains an unresolved source anomaly. No application integration, merge or deployment occurred.
