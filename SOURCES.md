@@ -85,7 +85,7 @@ Retain the existing stage split: calendar Phone1 marker / route-specific call re
 - [TenSquare3 Optional Events](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses) and [Social Activities Breakdown](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-activities-breakdown) are XBSX-labelled shared Golden references.
 - [Neoseeker April walkthrough](https://www.neoseeker.com/p4golden/April) remains indexed/searchable but direct page retrieval is blocked; treat its daily candidate rows as indexed evidence.
 - [hXcHector April walkthrough](https://www.hxchector.com/persona-4-golden-walkthrough/finding-yukiko/) is supplementary walkthrough evidence for the April 17 item handoff and an April 19 Pub visit to trade a Tatsuhime Ladybug for Bread Crumbs/Fishhook after a prior-day Gem drop; this is not a jewel-equipment exchange, and it is not direct Switch capture.
-- [Megami Tensei Wiki Fandom Shiroku Store / Pub](https://megamitensei.fandom.com/wiki/Shiroku_Store) says the earliest jewel-and-Pub visit is April 20; this conflicts with hXcHector's April 19 route example and is retained as a source disagreement.
+- [Megami Tensei Wiki Fandom Shiroku Store / Pub](https://megamitensei.fandom.com/wiki/Shiroku_Store) claims April 20 is the earliest jewel-based Pub exchange date. hXcHector's April 19 entry documents a bug trade, not a conflicting jewel-equipment exchange.
 
 ## June 25 conditional job-shift display correction — 2026-12-02
 
