@@ -2880,3 +2880,28 @@ Privespa's Japanese Quest 52 entry gives 宝玉輪. The bilingual Bead Chain ite
 ### Research impact
 
 The added source strengthens the Quest 42 side of the Quest 55 prerequisite disagreement, while leaving the Quest 47 side intact. It adds an Assault Signal label reference against the better-supported Fire Signal wording in other English sources. It supports Quest 52's Bead Chain reward translation and adds an October 12 date claim for Quest 51. No formal November classifications, central coverage totals, canonical gameplay data, UI, tests or save structures changed. November remains OPEN; December remains BLOCKED.
+
+
+## November source follow-up — Japanese item register and Steam quest guide comparison (2026-12-03)
+
+Research/documentation only. This follow-up directly checks the remaining English/Japanese reward-name disagreement and adds another community quest-table comparison. It does not change canonical data, formal November classifications, central coverage totals, UI, tests or save structures.
+
+### Quest 57 reward identity
+
+- [Omoteura — Persona 4 Golden consumable item data](https://omoteura.com/persona4/p4g/item01.html), directly opened December 3; the page identifies itself as Persona 4 Golden-specific and separates its Golden guide from its PS2 Persona 4 guide. The item entry for **強襲の狼煙** lists Quest No. 57 as a quest-reward source (directly inspected lines 651–663). This independently ties the Japanese item identity to the same quest.
+- [Privespa — Persona4 the Golden: Quests](https://privespa.org/p4g/quest.html), directly opened December 3; its Quest 57 entry lists three **強襲の狼煙** (lines 815–825).
+- [Steam Community — Volmer, Quests Guide: A list of all quests and how to complete them](https://steamcommunity.com/sharedfiles/filedetails/?id=2132194286), directly opened December 3; posted June 16, 2020, platform/build unspecified. Its Quest 57 entry lists **Assault Signal x3** (lines 613–620). Its Quest 55 entry also lists Quest 42 as the prerequisite (lines 597–603).
+- The search-indexed bilingual Persona 4 Golden item reference maps **強襲の狼煙** to English **Assault Signal** (search result only; direct open was unavailable). This is consistent with the Steam Community English quest table and the Japanese Golden item/quest records. Do not describe the bilingual item page as directly opened.
+
+**Assessment:** the item-name mapping is now strongly supported as **Assault Signal x3** for Quest 57. The Japanese Golden item register explicitly connects the Japanese item to Quest 57, and the English Steam Community quest table gives the English item name. The RPG Site, GameRiv, hXcHector, SteamSolo and XBSX-labelled TenSquare3 entries that say Fire Signal remain recorded as contrary source wording, but should no longer be treated as equally supported item identity. Possible shared guide ancestry has not been ruled out, and no direct North American Switch capture was made.
+
+### Quest 55 prerequisite
+
+The same directly opened Steam Community guide lists Quest 42 as the prerequisite for Quest 55. This agrees with the directly inspected Privespa Japanese Golden quest entry, Sharbit's Golden-specific table, hXcHector's Golden guide and the previously registered Vita-labelled references. RPG Site, GameRiv and SteamSolo list Quest 47. The new source strengthens the Quest 42 side but does not settle guide independence or establish direct Switch behaviour. Preserve the Quest 42 / Quest 47 disagreement; do not decide by source count alone.
+
+### Source limitations and impact
+
+- Omoteura and Privespa are Japanese-language Golden-specific references with no console build stated; neither is direct Switch capture.
+- The Steam Community guide is community-authored and platform-unspecified. Its presence on Steam does not establish that it was captured from the PC build or from a Switch build.
+- The bilingual item crosswalk was search-indexed only. The directly opened Japanese item register plus English quest table provide a second route to the same mapping, but keep the retrieval limitation visible.
+- No direct North American Switch observation, player-save state, formal date/category classification, central aggregate, canonical gameplay record, UI or test was changed. November remains OPEN; December remains BLOCKED.
