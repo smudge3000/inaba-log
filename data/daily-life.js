@@ -734,7 +734,7 @@ const quests=[
   ],
   [],
   "",
-  "Prerequisite disagreement: Zoel and one older quest guide list Quest 42; RPG Site, GameFAQs Activities and GameRiv list Quest 47. The tracker uses Quest 47 as the stronger cross-check; check the in-game request if it does not appear."
+  "Prerequisite disagreement: the newer English Steam Community quest table and hXcHector support Quest 42; RPG Site and GameRiv support Quest 47. The tracker retains Quest 47 as a provisional working prerequisite, not a settled fact; check the in-game request if it does not appear."
  ],
  [
   56,
@@ -762,7 +762,7 @@ const quests=[
   ],
   [],
   "",
-  ""
+  "The tracker retains Assault Signal x3. The latest registered English Steam Community quest table supports this label; RPG Site, GameRiv, hXcHector and TenSquare3 use Fire Signal x3. Preserve the source wording difference and do not assume the names are equivalent. No direct North American Switch capture."
  ],
  [
   58,
