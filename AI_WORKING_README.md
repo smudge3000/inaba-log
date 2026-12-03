@@ -1957,3 +1957,17 @@ Next: verify the fresh Actions run; continue resolving the nine early matrix dis
 
 - A separate PS4 gameplay recording shows the completed Yukiko Hot Springs outing on Jan 14 (00:37:33) and Jan 21 (01:53:49). Dataset records now store this in `independentGameplayEvidence`, separate from the Switch-indexed/Vita-body guide's availability statement and the source-route completion fields.
 - This is not Switch verification. No inbound trigger, message receipt or acceptance mechanic is established. Do not invent a phone/text trigger or promote any unrelated date-category status. The 3,978-cell totals remain unchanged.
+
+
+## Current research checkpoint — early hangout discrepancies (2026-12-02)
+
+Latest research branch checkpoint: `d9442a70ef651c60af117f99d1a5de147aa68ba4`.
+
+Read `data/early-hangout-discrepancy-followup.js` alongside the original early hangout datasets. The supplement preserves all original candidate rows and records:
+- April 22 Yosuke: slot supported, optional scene not independently demonstrated.
+- April 29 Yosuke: unresolved conflict with story-restricted evening guides.
+- May 1 Chie: independently shown in two gameplay recordings; TV exploration is a separate competing daytime activity that consumes the evening in the selected Neoseeker route.
+- May 20/27 Sun: Ayane and Yumi are mutually exclusive routes; Yumi's rank condition conflicts between sources.
+- May 24 Yosuke A/B and Ai A remain separate; Yosuke B explicitly requires the previous hangout.
+
+No invitation trigger/receipt/acceptance has been established. No 3,978-cell aggregate counts changed. Prioritize remaining evidence gaps and then continue chronologically through the full year. Defer routine smoke tests until a sensible checkpoint; do not merge/deploy or modify PR #87.
