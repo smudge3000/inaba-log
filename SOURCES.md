@@ -2720,3 +2720,38 @@ A new Japanese-language Persona 4 Golden quest reference, [Privespa — Persona4
 **Directly inspected sections:** Privespa quest page, entries 35–36, 42–53 and 54–59 (page lines 508–860). The relevant October/November claims are at lines 726–768; the Quest 55–59 claims are at lines 785–851. RPG Site's Golden quest guide was also directly opened and its Quest 47–59 section inspected (lines 240–320). SteamSolo's complete quest guide was directly opened (lines 14–29 and quest entries through the November group). Existing source comparisons remain in this register and the November month audit; no formal coverage classification is assigned here.
 
 **Research impact:** Quest 52's Quest 36 prerequisite now has stronger independent support than the Quest 28 alternative, but its deadline and reward label remain disputed. Quest 55 remains unresolved (Quest 42 versus Quest 47). Quest 56 now favours Quest 2 (Privespa + SteamSolo versus RPG Site). Quest 53's October 31/November 1 first-availability disagreement remains open. No canonical data, coverage status, aggregate, UI, test or save state was changed.
+
+## November source follow-up — independent quest prerequisite and reward-label cross-check (2026-12-03)
+
+Research/documentation only. No formal date/category classifications, canonical gameplay records, coverage aggregates, UI, tests or save data were changed.
+
+### Quest 55 prerequisite
+
+A direct inspection of [hXcHector's Persona 4 Golden quest guide](https://www.hxchector.com/persona-4-golden-walkthrough/quests/) (Quest 55 section, directly opened December 3) lists Quest 42 as the prerequisite. This agrees with the Vita-labelled GameFAQs Activities and Zoel chronology, the Vita-labelled Uruhara quest guide, the Japanese Golden Privespa reference, and additional indexed community-guide references. It conflicts with RPG Site and SteamSolo, both of which list Quest 47.
+
+The evidence balance now favours **Quest 42**, rather than Quest 47, but the disagreement remains source-specific and should not be silently erased. hXcHector is a Golden-specific guide with no explicit console/platform label; it is supplementary evidence, not North American Switch capture. The other source labels and access methods remain as recorded in the earlier November follow-ups.
+
+### Quest 56 prerequisite
+
+The same directly opened hXcHector guide lists Quest 2. This independently agrees with Steam Community's All Quests Guide, SteamSolo, the Vita-labelled Activities/quest references, and the Japanese Golden Privespa reference. RPG Site remains the contrary source listing Quest 1.
+
+The current evidence strongly favours **Quest 2**. Keep RPG Site's Quest 1 claim visible as a residual conflict until direct target-platform evidence is available.
+
+### Quest 57 reward label
+
+hXcHector directly lists the reward as **3 Fire Signals**. This agrees with RPG Site, SteamSolo, and the XBSX-labelled TenSquare3 Golden walkthrough. Neoseeker and some community/Vita-derived references use **Assault Signal** wording. The evidence balance favours **Fire Signal**, but preserve the alternate label and do not assume item-name equivalence without an item-level check.
+
+### Access and platform limits
+
+- hXcHector quest guide: directly opened December 3; Golden-specific; platform not stated. Relevant sections: Quest 55 (lines 580–594), Quest 56 (595–603), Quest 57 (604–611).
+- RPG Site quest guide: directly accessed in the prior follow-up; Golden-specific, platform unspecified.
+- SteamSolo complete quest guide: directly accessed in the prior follow-up; platform unspecified community guide.
+- Steam Community guide: search-indexed in this follow-up; community guide, platform/version not established by the excerpt.
+- GameFAQs Uruhara and Activities references: Vita-labelled supplementary sources.
+- TenSquare3: XBSX-labelled shared Golden reference.
+- Neoseeker and Fandom-derived listings: search-indexed/retrieval-limited or direct page access unavailable as recorded above.
+- No direct North American Nintendo Switch capture or player-save observation was made.
+
+### Research impact
+
+This follow-up strengthens the Quest 42 interpretation for Quest 55, Quest 2 for Quest 56, and Fire Signal for Quest 57. It does not resolve all conflicts, prove player-specific quest acceptance/completion, or complete November's 390 formal date/category classifications, central coverage reconciliation or separate player-facing readiness review. November remains OPEN; December remains BLOCKED.
