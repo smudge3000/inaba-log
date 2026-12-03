@@ -1260,3 +1260,8 @@ The date overlay's exam flags were corrected using Privespa's independent Japane
 ### October Tanaka date conflict update (Dec 3)
 
 Added `data/october-tanaka-date-conflict-followup.js`. The same two bundles are listed for Oct 30 by TenSquare3 and other indexed references, while Game8 and AppMedia place them on Oct 31. Game8's item-list page describes Tanaka as normally Sunday-only, but its item table starts these bundles Oct 31, a compensatory holiday Monday. Preserve both dates as a source conflict; do not create duplicate broadcasts or silently normalize the date. The former Oct 30 single-source classification is superseded. No coverage classifications changed.
+
+
+### October movie invitation and book-session follow-up (Dec 3)
+
+Added `data/october-movie-book-session-followup.js`. Neoseeker's indexed October 1 entry supports a Kanji movie-text trigger candidate; TenSquare3 Movies & Dolls confirms the October movie and favourite but gives no invitation date. The inspected October 12 optional-activity index entry is Study, not a movie activity, so the apparent date discrepancy is not resolved by treating it as a second movie date. Preserve trigger/receipt/acceptance/availability/completion as separate states. Farewell to Man remains Oct 9/10/12; Catching Bugs has three chapters and an incomplete session trail despite an Oct 7 selected-route completion marker. No aggregate classification changed. October remains open and November/December stay queued.
