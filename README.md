@@ -643,3 +643,8 @@ The active November evidence pass is now restricted to English-language US sourc
 ### User-used reference note — IGN Persona 4 Golden day pages (2026-12-03)
 
 The user personally uses the [IGN Persona 4 Golden June 9th page](https://www.ign.com/wikis/shin-megami-tensei-persona-4-golden/June_9th) as a reference. It is now recorded in SOURCES.md as a **user-used reference**, separate from sources independently verified for a particular claim. The page could not be directly retrieved in this check because access was blocked; its contents, contributor attribution and platform/build were not independently verified. Do not treat IGN's publication identity or the user's use of the page as proof that this individual wiki page meets the active US-origin evidence filter. Check relevant claims and provenance before relying on it. This note does not change November's research status or evidence classifications.
+
+
+### November US-creator source follow-up — 2026-12-03
+
+A further source-access check confirms JohneAwesome's US creator origin through Let's Play Index and checks indexed metadata for five consecutive Vita playthrough episodes. The descriptions confirm English commentary and the Vita platform, but the inspected metadata does not establish a November in-game date; the videos were not played or frame-reviewed. Do not infer date coverage from episode order. IGN's user-used day page remains inaccessible here, with its contributor and platform unverified. No November date-level finding or formal classification changed. See the latest SOURCES.md entry. November remains OPEN; December remains BLOCKED.
