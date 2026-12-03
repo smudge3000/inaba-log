@@ -2,6 +2,7 @@
 const fs=require('node:fs');
 const julyMonthClosureAudit=require('../data/july-13-category-month-closure-audit.js');
 const augustMonthClosureAudit=require('../data/august-13-category-month-closure-audit.js');
+const augustSocialLinkReadinessAudit=require('../data/august-social-link-readiness-audit.js');
 const html=fs.readFileSync('index.html','utf8');
 const lite=fs.readFileSync('lite.html','utf8');
 const personaSpec=fs.readFileSync('PERSONA_RESEARCH_SPEC.md','utf8');
@@ -444,6 +445,12 @@ check('Daily Plan keeps July 31 evening-hangout identities hidden outside the se
 
 
 check('August daybook has 31 complete date records',Object.keys(b.augustCalendarData).length===31&&Object.keys(b.augustCalendarData).every(d=>b.augustCalendarData[d].weather.length===3&&b.augustCalendarData[d].freeTime.day&&b.augustCalendarData[d].freeTime.night));
+check('August route rank-up audit accounts for all 12 dated transitions with 11 selectable records and one automatic story rank',augustSocialLinkReadinessAudit.rankUpCandidates.length===12&&augustSocialLinkReadinessAudit.rankUpCandidates.filter(x=>x.progression==='dialogue').length===11&&augustSocialLinkReadinessAudit.rankUpCandidates.filter(x=>x.progression==='automatic-dungeon-clear').length===1&&augustSocialLinkReadinessAudit.rankUpCandidates.every(x=>socialProgressionData.includes("id:'"+x.answerId+"'")));
+check('Every selectable August rank-up candidate matches the datebook Arcana/time slot and has a canonical answer record',augustSocialLinkReadinessAudit.rankUpCandidates.filter(x=>x.progression==='dialogue').every(x=>{const d=b.augustCalendarData[x.date];return !!d&&(x.candidateSlot==='day'?d.dayLinks:d.nightLinks).some(row=>row[0]===x.arcana+' Arcana')&&socialProgressionData.includes("id:'"+x.answerId+"'")}));
+check('August candidate-only Arcana are explicitly not assigned unsupported rank-up answers',augustSocialLinkReadinessAudit.candidateOnlyArcana.arcana.every(arc=>!augustSocialLinkReadinessAudit.rankUpCandidates.some(x=>x.arcana===arc))&&augustSocialLinkReadinessAudit.candidateOnlyArcana.status.includes('not_august_rank_up_events'));
+check('Strength and Sun club variants retain separate answer branches and shared availability caveats',augustSocialLinkReadinessAudit.alternateClubRoutes.length===2&&augustSocialLinkReadinessAudit.alternateClubRoutes.some(x=>x.routes.some(r=>r.club==='Basketball')&&x.routes.some(r=>r.club==='Football'))&&augustSocialLinkReadinessAudit.alternateClubRoutes.some(x=>x.routes.some(r=>r.club==='Music')&&x.routes.some(r=>r.club==='Drama'))&&augustSocialLinkReadinessAudit.alternateClubRoutes.every(x=>x.augustRankUp.includes('No August')));
+check('August route audit preserves XBSX evidence and North American Switch limitation',augustSocialLinkReadinessAudit.scope.platformConfidence.includes('not direct North American Nintendo Switch capture')&&augustSocialLinkReadinessAudit.scope.datebookDates===31);
+
 check('September daybook has 30 complete date records',Object.keys(b.septemberCalendarData).length===30&&Object.keys(b.septemberCalendarData).every(d=>b.septemberCalendarData[d].weather.length===3&&b.septemberCalendarData[d].freeTime.day&&b.septemberCalendarData[d].freeTime.night));
 check('August and September candidates are Arcana-only and source-attributed',Object.values(b.augustCalendarData).concat(Object.values(b.septemberCalendarData)).every(x=>x.availabilitySource?.includes('Neoseeker')&&[...(x.dayLinks||[]),...(x.nightLinks||[])].every(row=>row[0].endsWith('Arcana')&&row[2].includes('not guaranteed'))));
 check('August and September daily candidate lists contain no duplicate Arcana labels',Object.values(b.augustCalendarData).concat(Object.values(b.septemberCalendarData)).every(x=>['dayLinks','nightLinks'].every(k=>{const labels=x[k].map(r=>r[0]);return labels.length===new Set(labels).size})));
@@ -462,7 +469,7 @@ b.setDate('2011-05-23');const farPostVoidAnswer=b.spoilerSafeHtml(b.dailyPlanDat
 check('Post-Void Quest answer remains hidden beyond the seven-day future-detail boundary',!farPostVoidAnswer.includes('Asian American, soy flavored'));
 b.setDate('2011-08-22');b.state.quest[36]='Accepted';b.state.quest[39]='Collected';const activeQuestPlan=b.spoilerSafeHtml(b.dailyPlanDatebookContent('2011-08-22'));
 check('Daily Plan shows lifecycle details only for save-accepted August quests',activeQuestPlan.includes('Accepted August quest steps')&&activeQuestPlan.includes('Q36')&&activeQuestPlan.includes('Q39')&&activeQuestPlan.includes('Blind Cupid')&&activeQuestPlan.includes('Amenti Raven'));
-check('Daily Plan does not assume carryover requests are accepted',!activeQuestPlan.includes('Q29 ·')&&!activeQuestPlan.includes('Q32 ·'));
+check('Daily Plan does not assume carryover requests are accepted',!activeQuestPlan.includes('Q29 ·')&&!activeQuestPlan.includes('Q32 ·'));\ncheck('Q39 and Q40 lifecycle notes explicitly preserve required items until hand-in and state the return/reward steps',data.includes('Retain it until returning it to the same giver for ¥30,000')&&data.includes('retain 3 Fashionable Dishes')&&data.includes('do not sell the dishes before hand-in'));
 b.state.quest[36]=undefined;b.state.quest[39]=undefined;b.state.reveal.confirmedIdentities=savedAnswerConfirmations;
 check('August and September detail cards show current-day names but keep distant dates gated',(()=>{b.setTimelineReveal(false);b.setDate('2011-08-24');const x=b.monthlyCalendarCard('2011-08-24');const y=b.monthlyCalendarCard('2011-09-26');return x.includes('Daytime Social Link candidates')&&x.includes('Within seven days')&&!y.includes('Nighttime Social Link candidates')&&y.includes('Detailed activity and interaction notes are hidden');})());
 check('August and September overview routes are integrated',html.includes("monthlyCalendarOverview('August',augustCalendarData)")&&html.includes("monthlyCalendarOverview('September',septemberCalendarData)"));
