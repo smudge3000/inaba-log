@@ -58,7 +58,7 @@ const quests=[
   [],
   [],
   "2011-08-31",
-  "Expiry evidence conflicts: hXcHector says complete before August 31, while the Megami Tensei Wiki request page lists the request as available only through July 26. If already accepted, August 31 is the later source's last-safe completion date; if not accepted, check the in-game request board rather than assuming it can still be started."
+  "After accepting, obtain a Demon Statue from Magical Magus in Yukiko's Castle 5–7F and return it to the shady boy in School 2F for 3 Dokudami Tea. Expiry evidence conflicts: hXcHector says complete before August 31, while the Megami Tensei Wiki request page lists the request as available only through July 26. If already accepted, August 31 is the later source's last-safe completion date; if not accepted, check the in-game request board rather than assuming it can still be started."
  ],
  [
   6,
