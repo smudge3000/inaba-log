@@ -1474,3 +1474,15 @@ The exact final branch head and its matching GitHub Actions smoke run are record
 
 
 **Next eligible research month: September 2011.** Start a new September-only monthly research closure chat. Preserve April/May skip, June/July closure, August closure/readiness pass, and the one-month-per-chat rule.
+
+
+## Current eligibility checkpoint — September 2011 (2026-12-03)
+
+- September research data: **390/390 cells classified across all 13 categories**, zero not-researched cells.
+- Player-facing Daily Plan integration: reviewed and PASS; existing renderer reused, no UI redesign.
+- Quest 41–46 lifecycle details and the September 11 Pyro Jack Doll deadline are integrated.
+- Source conflicts, platform limits, conditional invitations, weather, shop stock, TV Shopping, Fusion Forecast and job shifts remain explicit.
+- Optional hangouts/outings remain metadata-only; seven-day future-detail boundary preserved.
+- August 403/403 closure and separate readiness PASS untouched. April/May skipped; June/July/August remain closed.
+- **October 2011 has not started and remains blocked pending the final exact-head smoke run (1,020 checks).**
+- PR #87 untouched. No merge or deployment.

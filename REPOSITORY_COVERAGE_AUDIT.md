@@ -647,3 +647,27 @@ The 306-date × 13-category denominator remains 3,978. The aggregate now reflect
 August's per-category counts are recorded in data/august-13-category-month-closure-audit.js. The central coverage function's August overrides distinguish source-scoped no-entry, indexed/unverified candidate rosters, route/acceptance-dependent invitations, save-dependent deadlines, shop-stock conflicts and conditional job shifts. August 9's vending refill is a source conflict; August 21 The Divine Way is a source conflict in both Books and Missables.
 
 The full smoke suite after the final August data/test update must be recorded against the exact final research-branch head. The current research branch must not be merged or deployed. June/July closure records and April/May skip boundaries remain protected. September remains blocked by the separate August player-facing readiness gate.
+
+
+## September 2011 monthly closure integration — 2026-12-03
+
+The central calendar coverage grid now consumes the September monthly evidence classifications. September contributes 390 cells (30 dates × 13 categories), all classified. Monthly status totals: 222 verified no-entry, 92 indexed/unverified, 34 source-cross-checked, 6 source conflicts and 36 conditional entries; zero not researched.
+
+The full-game coverage grid remains 3,978 rows. Its current exact status totals are:
+
+| Status | Rows |
+|---|---:|
+| Not researched | 939 |
+| Indexed, unverified | 447 |
+| Verified no entry | 1,852 |
+| Conditional entry | 275 |
+| Source conflict | 79 |
+| Save-dependent | 14 |
+| Source-cross-checked | 372 |
+| **Total** | **3,978** |
+
+The August–November date-specific walkthrough window still covers 122 dates; 118 remain indexed/unverified and four September dates are explicitly source conflicts (Quest 44 floor band; Sep 26–28 weather/Quest 45/46 timing). Applicability remains available: conflicts concern source content, not whether a date-specific reference exists.
+
+The September 11 Pyro Jack Doll reminder is surfaced within the date's Daily Plan; the September 17 mandatory investigation sequence is kept separate from optional missables. Quest 41–46 lifecycle integration is save-aware. The seven-day future-detail boundary and metadata-only hangout/outing policy are unchanged.
+
+**Gate:** data closure and player-facing readiness are PASS; final exact-head smoke verification is pending. October remains blocked.

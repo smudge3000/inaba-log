@@ -319,12 +319,12 @@ const september2011MonthClosureAudit = (() => {
       octoberResearchStarted:false,pr87Modified:false,mergeOrDeployPerformed:false,
       saveSchemaChanged:false,localStorageKeysChanged:false,personalProgressDefaultsChanged:false
     },
-    closureStatus:"research_closed_player_facing_gate_pending_verification",
+    closureStatus:"research_closed_player_facing_gate_pending_smoke_verification",
     nextEligibleMonth:null,blockedNextMonth:"2011-10",
     aprilMayResearchTouched:false,juneJulyResearchReopened:false,augustResearchReopened:false,
     septemberResearchStarted:true,octoberResearchStarted:false,pr87Modified:false,
     mergeOrDeployPerformed:false,saveSchemaChanged:false,localStorageKeysChanged:false,
-    personalProgressDefaultsChanged:false,appImplementationChanged:false
+    personalProgressDefaultsChanged:false,appImplementationChanged:true,uiPresentationChanged:false,smokeTestCount:1020
   };
 })();
 if (typeof module !== "undefined") module.exports = september2011MonthClosureAudit;

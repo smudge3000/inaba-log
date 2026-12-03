@@ -555,3 +555,32 @@ A manual source-level UI/accessibility review confirmed that the additions use n
 The research remains evidence-limited: Neoseeker's August page is indexed but direct retrieval is blocked; the Social Activities Breakdown and rank-up answer table are XBSX-labelled shared Golden sources; the Golden Calendar is Japanese guidebook-derived; and no direct North American Switch capture was available. These limitations are explicit and do not get promoted to direct platform verification.
 
 The August 403-cell closure file is untouched. April/May remain skipped; June/July remain closed. PR #87 remains untouched. No merge/deployment, save-schema/localStorage-key/personal-progress-default change or v0.8.25 UI redesign was made. September research has not been started in this update; it is now eligible as the next chronological month.
+
+
+## Current research checkpoint — September 2011 (2026-12-03)
+
+September's research data is complete across the existing 13-category workflow: **30 dates × 13 categories = 390 classified cells**, with zero not-researched cells.
+
+| September category status | Cells |
+|---|---:|
+| Verified no entry | 222 |
+| Indexed, unverified | 92 |
+| Source-cross-checked | 34 |
+| Source conflicts | 6 |
+| Conditional entries | 36 |
+| **Total** | **390** |
+
+The datebook and canonical data owners now include:
+- September 11: final day for the non-repeatable Pyro Jack Doll; Neko Shogun replaces it September 12.
+- September 12: Croco Fur Cheer Squad Set (¥59,800).
+- September 20: Quest 44 lifecycle and Yomenaido's Sensei's Friends (¥1,500).
+- September 25: conditional special Social Link invitation and Tanaka TV Shopping.
+- September 26/27: Quest 45 date discrepancy; Who Am I? remains a conditional quest reward, not bookstore stock.
+- September 28/29: Quest 46 date discrepancy and Proof of Passion retention/hand-in.
+- Quest 41–46 now have prerequisites, givers, actions, item/answer details, hand-ins, rewards and applicable deadline/source notes.
+
+The existing Daily Plan renderer is reused. The central coverage grid, datebook research data and regression suite were extended; no v0.8.25 UI redesign, save-schema change, localStorage-key change or personal-progress-default change was made. Twenty-two date-indexed optional evening hangout candidates and nineteen outing candidates remain metadata-only.
+
+**Protected boundaries:** August's 403/403 monthly closure and separate PASS readiness audit remain untouched; April/May remain skipped; June/July remain closed; October has not been started; PR #87 is untouched; no merge or deployment was performed.
+
+**Current gate:** player-facing readiness is PASS and the September 390-cell data closure is complete. The 1,020-check exact-head smoke gate is pending on the documentation/closure commit, so October remains blocked until that run passes.

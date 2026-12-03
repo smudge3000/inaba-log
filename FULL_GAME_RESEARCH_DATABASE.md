@@ -860,3 +860,24 @@ North American Switch remains the target, but no direct Switch date-by-date capt
 The August review is complete but **PARTIAL / NOT PASSED**. The 13-category research closure is not a walkthrough-ready certification. Remaining blockers: exhaustive August story-choice/Social Link rank-up answer overlay; an evidence-backed Void Quest / Shadow Mitsuo preparation card linking mechanics, Persona/skill options and feasible acquisition/fusion routes; and a complete August-active quest-owner-to-daily-plan check. The published v0.8.25 UI layer was not repeated or changed. No manual visual QA was performed.
 
 **September is not eligible yet.** Continue with an August readiness-only follow-up; do not repeat the 403-cell category audit and do not start September until the readiness gate passes.
+
+
+## September 2011 research closure — 2026-12-03
+
+September is data-complete: all 30 dates are classified across the 13 monthly categories (390 cells; zero not-researched cells).
+
+| Status | Cells |
+|---|---:|
+| Verified no entry | 222 |
+| Indexed, unverified | 92 |
+| Source-cross-checked | 34 |
+| Source conflicts | 6 |
+| Conditional entries | 36 |
+
+The month includes 22 indexed evening-hangout candidate dates and 19 optional outing candidate dates. These are route/sequence/relationship-dependent candidates, not guaranteed availability; they remain metadata-only. The 10 classroom/cooking prompts are recorded, including three boxed lunches gated on clearing Secret Laboratory. Eighteen Fusion Forecast dates are cross-checked; twelve are source-scoped no-forecast dates.
+
+Quest 41–46 lifecycle records now preserve each prerequisite, giver, acquisition/answer/item step, return/hand-in, reward and deadline/source conflict. Quest 43's conservative November 16 target versus the Golden quest-page November 23 date remains attached to the save-aware quest lifecycle, not exposed as a far-future September missable. Quest 44's Culurium floor-band difference, Quest 45's September 26/27 date, and Quest 46's September 28/29 date remain explicit.
+
+Shop/date coverage includes Tanaka offers on September 4, 11, 18 and 25 (one set per broadcast), Croco Fur's September 12 Cheer Squad Set, and Yomenaido's September 20 Sensei's Friends. Other daily shop inventories remain indexed/unverified rather than assumed unchanged. All 30 job-shift dates remain conditional on job acceptance, stats, weekday, weather and actual free time.
+
+**Completion state:** research and player-facing integration are complete; the final exact-head smoke gate is pending. October remains blocked until that gate passes.
