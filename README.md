@@ -501,3 +501,6 @@ The August 403-cell research closure remains complete. A trigger-based post-Void
 
 
 **Latest CI note:** Actions #1967 failed because the triggered-answer card referenced the wrong source-map variable. The reference has been corrected; exact-head verification is pending. August readiness remains open.
+
+
+**CI rerun trigger:** The August triggered-answer source lookup now uses the canonical `socialPlanSources` map. Verify the Actions run on the exact current branch head before considering readiness.
