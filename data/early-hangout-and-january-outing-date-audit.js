@@ -194,19 +194,21 @@ const januaryOutingInvitationEvidenceAudit = [
   },
   {
     date:"2012-01-30", type:"movie", sourceTerm:"Movies", character:"Naoto", title:"Obatar",
-    status:"indexed_unverified", dateEvidence:"same_guide_only",
-    consolidatedSource:"tenSquareSocialActivities", independentSource:"tenSquareMoviesAndDollsXbsx",
+    status:"indexed_unverified", dateEvidence:"same_guide_daily_route_and_index",
+    consolidatedSource:"tenSquareSocialActivities", independentSource:"tenSquareMoviesAndDollsXbsx", dailyRouteSource:"tenSquareJanuaryXbsx",
+    dailyRouteStatement:"The detailed TenSquare3 January walkthrough explicitly says to watch Obatar with Naoto at 30 Frame on January 30.",
     switchWalkthroughStatement:"The reviewed Switch walkthrough lists a Kanji scooter-ride candidate and study opportunity on January 30; it does not list a Naoto movie outing in its selected route.",
-    invitationTrigger:"not_established", invitationReceipt:"not_established", acceptanceAction:"not_established", acceptedOuting:"not_established",
-    detail:"The consolidated Social Activities Breakdown assigns Naoto an Obatar movie outing on January 30, and the Movies & Dolls section lists Obatar as the January film. The Switch walkthrough's selected January 30 route instead lists other daytime choices. That omission is not proof of unavailability; the exact Naoto invitation chain and date remain unresolved."
+    invitationTrigger:"not_established", invitationReceipt:"not_established", acceptanceAction:"not_established", acceptedOuting:"selected_route_walkthrough_action",
+    detail:"The consolidated Social Activities Breakdown and the detailed TenSquare3 January walkthrough both place the Naoto / Obatar movie outing on January 30; the detailed route explicitly performs the movie outing. The Movies & Dolls section identifies Obatar as the January film. The Switch walkthrough's selected route lists other daytime choices, but that omission is not proof of unavailability. The selected route confirms the outing action, not how the invitation was triggered, received or accepted."
   },
   {
     date:"2012-01-31", type:"scooter_ride", sourceTerm:"Bike Ride", character:"Rise",
-    status:"source_cross_checked", dateEvidence:"independent_switch_walkthrough",
-    consolidatedSource:"tenSquareSocialActivities", independentSource:"ragingTasmanianSwitch",
+    status:"source_cross_checked", dateEvidence:"independent_switch_walkthrough_and_daily_route_option",
+    consolidatedSource:"tenSquareSocialActivities", independentSource:"ragingTasmanianSwitch", dailyRouteSource:"tenSquareJanuaryXbsx",
     switchWalkthroughStatement:"Rise is available for a scooter ride today.",
+    dailyRouteStatement:"The detailed TenSquare3 January route offers taking Rise to the Hot Springs as one of two daytime options on January 31.",
     invitationTrigger:"not_established", invitationReceipt:"not_established", acceptanceAction:"not_established", acceptedOuting:"not_established",
-    detail:"TenSquare3's consolidated list calls this a Rise Bike Ride. The Nintendo Switch-labelled walkthrough independently lists Rise as available for a scooter ride on January 31. Invitation receipt, acceptance and actual completion remain unestablished."
+    detail:"TenSquare3's consolidated list calls this a Rise Bike Ride. The Nintendo Switch-labelled walkthrough independently lists Rise as available for a scooter ride on January 31, and the detailed TenSquare3 route presents the Rise Hot Springs activity as an option. The route gives an alternative activity, so it does not prove the player accepted or completed the ride. Invitation receipt and acceptance remain unestablished."
   }
 ];
 
