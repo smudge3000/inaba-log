@@ -194,21 +194,23 @@ const januaryOutingInvitationEvidenceAudit = [
   },
   {
     date:"2012-01-30", type:"movie", sourceTerm:"Movies", character:"Naoto", title:"Obatar",
-    status:"indexed_unverified", dateEvidence:"same_guide_daily_route_and_index",
-    consolidatedSource:"tenSquareSocialActivities", independentSource:"tenSquareMoviesAndDollsXbsx", dailyRouteSource:"tenSquareJanuaryXbsx",
+    status:"source_cross_checked", dateEvidence:"independent_vita_walkthrough_and_tenSquare_route",
+    consolidatedSource:"tenSquareSocialActivities", independentSource:"vitaSpeedrunGuide", movieCatalogueSource:"tenSquareMoviesAndDollsXbsx", dailyRouteSource:"tenSquareJanuaryXbsx",
     dailyRouteStatement:"The detailed TenSquare3 January walkthrough explicitly says to watch Obatar with Naoto at 30 Frame on January 30.",
+    independentWalkthroughStatement:"The independent PS Vita speedrun guide lists Movie: Naoto on January 30.",
     switchWalkthroughStatement:"The reviewed Switch walkthrough lists a Kanji scooter-ride candidate and study opportunity on January 30; it does not list a Naoto movie outing in its selected route.",
     invitationTrigger:"not_established", invitationReceipt:"not_established", acceptanceAction:"not_established", acceptedOuting:"selected_route_walkthrough_action",
-    detail:"The consolidated Social Activities Breakdown and the detailed TenSquare3 January walkthrough both place the Naoto / Obatar movie outing on January 30; the detailed route explicitly performs the movie outing. The Movies & Dolls section identifies Obatar as the January film. The Switch walkthrough's selected route lists other daytime choices, but that omission is not proof of unavailability. The selected route confirms the outing action, not how the invitation was triggered, received or accepted."
+    detail:"The consolidated Social Activities Breakdown and detailed TenSquare3 January walkthrough place the Naoto / Obatar movie outing on January 30, and the daily route explicitly performs it. An independent PS Vita speedrun guide also lists Movie: Naoto on January 30. The Movies & Dolls section identifies Obatar as the January film. The Switch walkthrough's selected route lists other daytime choices, but that omission is not proof of unavailability. The outing date/character is cross-checked; the inbound invitation trigger, receipt and acceptance action remain unestablished."
   },
   {
     date:"2012-01-31", type:"scooter_ride", sourceTerm:"Bike Ride", character:"Rise",
-    status:"source_cross_checked", dateEvidence:"independent_switch_walkthrough_and_daily_route_option",
-    consolidatedSource:"tenSquareSocialActivities", independentSource:"ragingTasmanianSwitch", dailyRouteSource:"tenSquareJanuaryXbsx",
+    status:"source_cross_checked", dateEvidence:"independent_switch_and_vita_walkthroughs_and_daily_route_option",
+    consolidatedSource:"tenSquareSocialActivities", independentSource:"ragingTasmanianSwitch;vitaSpeedrunGuide", dailyRouteSource:"tenSquareJanuaryXbsx",
     switchWalkthroughStatement:"Rise is available for a scooter ride today.",
+    vitaWalkthroughStatement:"The independent PS Vita speedrun guide lists Hot Spring: Rise on January 31.",
     dailyRouteStatement:"The detailed TenSquare3 January route offers taking Rise to the Hot Springs as one of two daytime options on January 31.",
-    invitationTrigger:"not_established", invitationReceipt:"not_established", acceptanceAction:"not_established", acceptedOuting:"not_established",
-    detail:"TenSquare3's consolidated list calls this a Rise Bike Ride. The Nintendo Switch-labelled walkthrough independently lists Rise as available for a scooter ride on January 31, and the detailed TenSquare3 route presents the Rise Hot Springs activity as an option. The route gives an alternative activity, so it does not prove the player accepted or completed the ride. Invitation receipt and acceptance remain unestablished."
+    invitationTrigger:"not_established", invitationReceipt:"not_established", acceptanceAction:"not_established", acceptedOuting:"selected_route_walkthrough_action",
+    detail:"TenSquare3's consolidated list calls this a Rise Bike Ride. The Nintendo Switch-labelled walkthrough independently lists Rise as available for a scooter ride on January 31, the PS Vita speedrun guide lists Hot Spring: Rise, and the detailed TenSquare3 route offers the Rise Hot Springs activity. The Vita guide's route action cross-checks the outing date/character, but the inbound invitation trigger, receipt and acceptance mechanics remain unestablished."
   }
 ];
 
@@ -255,7 +257,7 @@ const earlyHangoutAndJanuaryOutingAuditMeta = {
   dailyWalkthroughSelectedRouteOmissions:earlyHangoutDailyWalkthroughAuditMeta.selectedRouteOmissions,
   dailyWalkthroughStoryOrRouteRestricted:earlyHangoutDailyWalkthroughAuditMeta.storyOrRouteRestricted,
   januaryOutingCount:januaryOutingInvitationEvidenceAudit.length,
-  januaryIndependentlyCrossChecked:januaryOutingInvitationEvidenceAudit.filter(row=>row.dateEvidence.startsWith("independent_switch_walkthrough")).length,
+  januaryIndependentlyCrossChecked:januaryOutingInvitationEvidenceAudit.filter(row=>row.dateEvidence.startsWith("independent_")).length,
   invitationChainsEstablished:0,
   aggregateStatusChanged:false,
   integration:"research_only"
