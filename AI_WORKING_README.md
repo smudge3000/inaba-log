@@ -2098,3 +2098,11 @@ New file: `data/october-rank-up-schedule-rules-followup.js`. This is a metadata-
 - Midterms are Oct 14–20; normal daytime candidates are suppressed in the derived overlay. Oct 20's selected-route daytime list conflicts and must remain visible.
 - Strength/Sun are provisionally filtered for Oct 7–13 under the pre-exam rule, but the source does not define the exact boundary. Keep it unresolved.
 - No hangout narrative. No coverage totals changed. October remains the only active month; do not advance to November until its 13-category audit is sufficiently reconciled.
+
+
+## Dec 3 — October exam and phone-state corrections
+
+- Corrected `data/october-ordinary-rankup-date-overlay.js`: exam dates are Oct 14, 15 and Oct 17–20. Oct 16 is not an exam date. Oct 20 has an after-school free-action slot; its evening is occupied. Suppress ordinary daytime candidates only on Oct 14, 15 and Oct 17–19.
+- Added `data/october-phone-invitation-state-crosscheck.js` for Oct 2 conditional phone bonus, Oct 16 Yosuke invitation, Oct 23 conditional Chie/Rise caller and Ride branches, and Oct 31 Yosuke costume invitation.
+- Do not conflate Oct 2 phone-call bonus with the Special Invite marker or the original invitation trigger. Oct 23's Rise Phone1/Phone2 type remains unknown.
+- Invitation trigger, receipt, acceptance, availability and completion remain separate. No optional hangout narrative. No coverage totals changed. October remains active; November/December stay queued.
