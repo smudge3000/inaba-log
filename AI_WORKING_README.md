@@ -87,6 +87,18 @@ Current task: [state the current task and scope].
 
 # CURRENT CONTINUATION CHECKPOINT — 2026-12-03
 
+## Active November research checkpoint — 2026-12-03 (supersedes older month-queue notes below)
+
+- October 2011 is formally closed: 403/403 date/category classifications, central coverage reconciliation and player-facing readiness PASS. Exact closure smoke #2056 passed 1,039/1,039 on `9b595fd3fcabf773c104475ceb33e86da94956f3`.
+- November 2011 is the active month. Do not reopen April–October or begin December.
+- The existing `data/november-13-category-month-closure-audit.js` is a useful 30-date, 13-category source-scope review, but it explicitly leaves `coverageLedgerChanged:false` and `aggregateCoverage` unchanged. Its “closed” wording describes that limited review only. It is **not** proof that all 390 date/category rows have explicit classifications, that the central tracker is reconciled, or that the separate player-facing readiness gate has passed.
+- Keep November OPEN until date-level classifications, central coverage reconciliation, source/provenance review, and player-facing readiness all pass under `MONTHLY_RESEARCH_WORKFLOW.md` and `PLAYER_FACING_WALKTHROUGH_STANDARD.md`.
+- Reuse the existing November datebook, category review, source comparisons and canonical data. Do not restart completed source checks. Distinguish datebook candidates from guaranteed availability and preserve all source/platform disagreements.
+- The existing November review already identifies important evidence limitations: indexed-only daily candidate rosters, selected-route examples, no direct North American Switch capture, incomplete item-level shop snapshots, save-dependent invitation/job states, and a non-itemized final TV offer. Keep those limits explicit.
+- The 30-date month has 390 potential category rows. Applicability remains separate from evidence status. Do not manufacture negative coverage from missing rows or empty arrays.
+- The player-facing readiness review is a separate gate. Audit the existing renderer and data consumers; do not redesign the UI or change save/localStorage behavior as a substitute for missing research.
+- PR #87 remains open, draft and untouched. No merge or deployment. Preserve the seven-day spoiler boundary and metadata-only optional activities.
+
 ## Superseding user direction — research queue and UI publication — 2026-12-03
 
 - April and May 2011 are strictly skipped. Do not restart, extend, audit, reconcile or alter their research unless the user explicitly reauthorizes it.
