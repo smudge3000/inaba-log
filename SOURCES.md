@@ -2099,3 +2099,18 @@ Added `data/october-phone-invitation-state-crosscheck.js` and corrected `data/oc
 - TenSquare3, Social Links Optional Events: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses — Oct 2/16 conditional phone-call bonus rows and Oct 23 Phone Call (Social Link Event). XBSX-labelled shared Golden reference, not direct Switch capture.
 
 The phone-state dataset keeps trigger, receipt, acceptance, activity availability and completion separate. Oct 2's phone-call bonus row is conditioned on accepting an earlier Chie invitation and does not identify that invitation's trigger. Oct 16's Yosuke call and Oct 23's Chie/Rise branches are not ordinary rank-up or optional evening-event candidates. Oct 31 is a conditional costume invitation, not a rank-up. No coverage status changed.
+
+
+## October Tanaka broadcast-date conflict update (Dec 3)
+
+Added `data/october-tanaka-date-conflict-followup.js`.
+
+- TenSquare3, Tanaka's Amazing Commodities: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/tanakas-amazing-commodities — lists the matching bundles on Oct 30; XBSX-labelled shared Golden guide.
+- Megami Tensei Wiki Fandom, Tanaka's Amazing Commodities: https://megamitensei.fandom.com/wiki/Tanaka%27s_Amazing_Commodities — search-indexed result lists the bundles on Oct 30; direct page retrieval unavailable.
+- Guias y Juegos, Tanaka schedule: https://guiasyjuegos.com/complete-el-calendario-de-productos-de-amazing-commodities-de-tanaka-para-persona-4-golden/ — indexed Spanish-language result lists the bundles on Oct 30; source relationship not established.
+- Game8, Tanaka item list: https://game8.jp/p4/787642 — lists the same bundles as starting Oct 31, while its mechanics section says the broadcast is normally available on Sundays.
+- Game8, October schedule: https://game8.jp/p4/784988 — lists Tanaka TV Shopping on Oct 31, the compensatory holiday.
+- AppMedia, October schedule: https://appmedia.jp/p4g/76402300 — indexed result lists the same bundles on Oct 31; direct page retrieval unavailable.
+- TenSquare3, Loot/Materials: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/loot-materials — independently lists Ryugu Stone with the Oct 31 price/date inside the same guide; not independent from TenSquare3's Tanaka table.
+
+The two bundles and prices agree; the broadcast/offer date does not. Preserve Oct 30 and Oct 31 as competing claims. This supersedes the prior statement that Oct 30 was single-source. Do not duplicate the bundle pair as two separate broadcasts and do not select a Switch date. No coverage status changed.
