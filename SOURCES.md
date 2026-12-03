@@ -2557,7 +2557,7 @@ Key additions/reconciliations:
 
 ### September closure gate status — 2026-12-03
 
-Historical September closure checkpoint: the September matrix was complete at 390/390. This has been superseded by the October formal closure below; November is next eligible and remains unstarted. The source conflicts and platform limitations listed above remain open as documented evidence differences, not unresolved research cells.
+Historical September closure checkpoint: the September matrix was complete at 390/390. This has been superseded by the October formal closure below; November is now active. The earlier 30-date source-scope review is not formal closure; date-level classification, central tracker reconciliation and player-facing readiness remain open. The source conflicts and platform limitations listed above remain open as documented evidence differences, not unresolved research cells.
 
 
 ## October 2011 quest lifecycle follow-up — 2026-12-03
