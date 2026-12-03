@@ -601,3 +601,10 @@ Current conclusions:
 - May 24 Yosuke/Ai: preserve Yosuke A and B separately; B explicitly requires the previous hangout. Ai A is separate. A selected Dojima/reading route is not an exhaustive roster.
 
 Invitation trigger, message receipt and acceptance remain unestablished for these records. No 3,978-cell aggregate classification was changed. See SOURCES.md for precise provenance and platform/route limitations.
+
+
+## December 2 follow-up: January outing evidence and early candidate gaps
+
+The new research-only `data/january-outing-evidence-followup.js` supplements, rather than replaces, the January outing stage audit. January 30 Naoto / Obatar is cross-supported by the TenSquare3 daily route, consolidated activity list and independent Vita checklist, but a separate Steam completionist route places a different movie character/date. January 31 Rise / Hot Springs is supported separately by the TenSquare3 list/route option and Vita checklist. These are not direct Switch observations. Trigger, message receipt and acceptance remain unestablished.
+
+April 22 Yosuke's new video evidence shows the daytime Rank 3 event and evening study, not the optional evening scene. April 29's early-dungeon-clear question remains unresolved. May 27 Yumi is a selected-route action rather than direct gameplay footage; the Yumi condition conflict remains. May 24 direct scene footage remains missing. The 3,978-cell date/category denominator and all status totals are unchanged.
