@@ -2088,3 +2088,14 @@ Added `data/october-ordinary-rankup-date-overlay.js`.
 - Neoseeker, October walkthrough: https://www.neoseeker.com/p4golden/October — the existing October/November calendar's day/night Arcana arrays are retained as a separate selected-route comparison, not an exhaustive roster.
 
 The overlay intersects weekday and weather rules with the October investigation window and midterm block. The investigation exclusion is applied only to the six Social Links explicitly named by the TenSquare3 table. Fortune remains rain-available; Sun has no separate rain restriction in that table. Strength/Sun's "week before exams" restriction has no defined boundary in the source; Oct 7–13 is a provisional working interpretation. Oct 20's selected-route daytime candidates conflict with the exam-block filter and remain recorded. No coverage cell or aggregate total changed; October remains open.
+
+
+## October exam-date correction and phone invitation state chains (Dec 3)
+
+Added `data/october-phone-invitation-state-crosscheck.js` and corrected `data/october-ordinary-rankup-date-overlay.js`.
+
+- Privespa, Persona 4 Golden Chapter 8 calendar: https://privespa.org/p4g/story/10061120.html — Oct 6–31 daily chronology. Oct 16 phone invitation at lines 164–184; Oct 23 phone invitation at lines 241–257; Oct 31 phone invitation at lines 375–391. Oct 14–15 and Oct 17–20 are the midterm dates; Oct 16 is not an exam day. Oct 20 has an after-school free-action slot and a separate occupied evening.
+- Megami Tensei Wiki, Calendar in Persona 4 Golden: https://www.megatenwiki.com/wiki/Calendar_in_Persona_4_Golden — October matrix and Oct 23 Phone/Ride footnotes. The conditional caller depends on Chie's rank; the Rise phone type remains unresolved between Phone1 and Phone2.
+- TenSquare3, Social Links Optional Events: https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/social-links-optional-events-base-values-and-responses — Oct 2/16 conditional phone-call bonus rows and Oct 23 Phone Call (Social Link Event). XBSX-labelled shared Golden reference, not direct Switch capture.
+
+The phone-state dataset keeps trigger, receipt, acceptance, activity availability and completion separate. Oct 2's phone-call bonus row is conditioned on accepting an earlier Chie invitation and does not identify that invitation's trigger. Oct 16's Yosuke call and Oct 23's Chie/Rise branches are not ordinary rank-up or optional evening-event candidates. Oct 31 is a conditional costume invitation, not a rank-up. No coverage status changed.
