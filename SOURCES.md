@@ -2540,7 +2540,7 @@ Key additions/reconciliations:
 - Quest 41–46 lifecycle steps, prerequisites, item sources, hand-ins, rewards and source/date/floor disagreements are consolidated in the canonical quest owner and monthly audit.
 - Quest 45's September 26 versus 27 date and Quest 46's September 28 versus 29 date remain explicit conflicts. Quest 43's November cutoff disagreement remains attached to its save-aware quest lifecycle, not exposed as a far-future September missable reminder.
 - Classroom/cooking coverage has ten dated prompts; three cooking opportunities depend on clearing Secret Laboratory first. Eighteen Fusion Forecast dates are cross-checked and twelve are source-scoped no-forecast dates.
-- Five optional evening hangout candidates and nineteen outing candidates remain metadata-only. No scene, dialogue, choice, action, reaction or outcome content is recorded.
+- Twenty-two date-indexed optional evening hangout candidate dates and nineteen outing candidate dates remain metadata-only. No scene, dialogue, choice, action, reaction or outcome content is recorded.
 - All 30 job-shift dates remain conditional on job acceptance, stat gates, weather, weekday and available time slot. Pub Dishwasher's Understanding requirement differs across references.
 - September Daily Plan integration reuses the existing renderer. The Pyro Jack Doll deadline is surfaced in the existing critical-reminder area; no v0.8.25 UI redesign or save/localStorage schema change was made.
 
