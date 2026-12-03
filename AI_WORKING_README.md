@@ -1,3 +1,15 @@
+# CURRENT CONTINUATION CHECKPOINT — 2026-12-03
+
+- Active research branch: `research/full-game-database-foundation`.
+- Latest research commit at this checkpoint: `5225f888edbbde9e05c5bc394f26ee4c63699a96`.
+- The prior supplied checkpoint `bf0cd7b0e4a3ce1cdc21e1757aa2a68b2e2f8c57` was still current when this continuation began. The latest verified smoke at that time was #1589, 919/919.
+- New early-hangout clarifications preserve 18 dates and 39 candidate rows while explicitly distinguishing ordinary Social Link calendar availability from per-link optional evening sequences. The Sun Day markers on May 20/27 do not negate Ayane/Yumi optional evening rows. April 22, April 29, May 1 and May 24 remain route/source conflicts, not universal no-entry findings.
+- January outing records now separate activity availability / selected-route action, inbound trigger, invitation receipt, player acceptance and source-route performance. Jan 14/21 Yukiko are availability-only; Jan 30 Naoto/Obatar and Jan 31 Rise Hot Springs are selected-route actions. No invitation chain or phone/text trigger is established.
+- The 41-date December–February per-link audit and separate February 1/2 final evening-hangout audit remain distinct. Strength `03/01` remains an unresolved raw-date anomaly.
+- Full-game grid unchanged: 306 dates × 13 categories = 3,978; totals remain 1,417 / 435 / 1,504 / 166 / 100 / 12 / 344. No date-category statuses were promoted by these clarifications.
+- Actions runs #1590–#1593 were triggered by successive research commits; re-fetch Actions and verify the run on the final exact head before reporting test status. No merge, deployment or live-site changes.
+- PR #87 remains separate, open and unmerged. Never modify it.
+
 # CURRENT HANDOFF - v0.8.24 live; PR #87 June–July readiness candidate open (2026-12-02)
 
 ## Repository and publication
