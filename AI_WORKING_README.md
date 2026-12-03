@@ -2284,7 +2284,7 @@ Before any edit, fetch the actual research branch head and matching Actions resu
 
 Research branch checkpoint before this follow-up: `6c3f115cce1c7e446f0827fae0f1812e50f065fa`. The August 403-cell, 13-category research closure remains complete and unchanged. Do not repeat it.
 
-This follow-up adds an actionable Void Quest preparation checklist to the August 1 Daily Plan, raises the August 12 deadline as a critical reminder, expands the existing quest-owner lifecycle notes for Q5, Q27, Q29–Q40, and adds source-attributed story-answer notes for August 20, 21, 23 and 30. The August 26/28/29 homework answer owner and consumers are preserved. Sources and platform limitations are recorded in SOURCES.md.
+This follow-up adds an actionable Void Quest preparation checklist to the August 1 Daily Plan, raises the August 12 deadline as a critical reminder, expands the existing quest-owner lifecycle notes for Q5, Q27 and Q29–Q40, and adds a source-attributed fixed-story answer note for August 20. August 21 festival-date, August 23 beach-date and August 30 phone-invitation dialogue remain metadata-only. The August 26/28/29 homework answer owner and consumers are preserved. Sources and platform limitations are recorded in SOURCES.md.
 
 **Readiness is still NOT PASSED. September remains blocked.** The remaining blockers are:
 1. Exhaustive August Social Link rank-up answer coverage (character × rank × club branch), including exact prompts/options/effects, matching-Arcana assumptions, stat gates and prerequisites. Existing `data/social-progression.js` remains a selected subset.
