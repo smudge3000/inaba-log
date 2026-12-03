@@ -115,7 +115,7 @@ const aprilOptionalOutingAudit = {
 
 const aprilMissableItemAudit = {
   date:"2011-04-17",
-  item:{name:"Yasogami High Jersey",category:"clothing/costume",acquisition:"Golden Calendar identifies it as an event acquisition after the Morooka handoff; the April walkthrough describes receiving new clothes after the evening permission-to-leave-home sequence and visiting the Central Shopping District gas station.",status:"story_event_acquisition_not_optional_shop_purchase"},
+  item:{name:"Yasogami High Jersey",category:"clothing/costume",acquisition:"Golden Calendar identifies it as an event acquisition after the Morooka handoff; hXcHector describes receiving new clothes after the evening permission-to-leave-home sequence and visiting the Central Shopping District gas station.",status:"story_event_acquisition_not_optional_shop_purchase"},
   reconciliation:"The item-level identity is supported by the Golden Calendar. Preserve the source wording difference about the immediate handoff/location; do not represent it as a player-selected purchase or claim a separately missable shop window.",
   conditionalWindows:[
     {date:"2011-04-25",item:"White Miso",condition:"Only available before Yukiko is rescued."},
@@ -123,13 +123,18 @@ const aprilMissableItemAudit = {
     {date:"2011-04-29",item:"Yukiko's Castle rescue deadline",condition:"Final deadline; failure to rescue by this date triggers the game-over condition."}
   ],
   status:"item_identity_and_conditional_windows_reconciled_source_scope_preserved",
-  sources:["goldenCalendar","neoseekerApril","samuraiApril"]
+  sources:["goldenCalendar","hxchectorApril","samuraiApril"]
 };
 
 const aprilShirokuExchangeAudit = {
   stockUnlockDate:"2011-04-18",
-  earliestSupportedVisitWithJewel:"2011-04-20",
-  distinction:"April 18 is the listed stock-addition date. It does not mean the player can already afford or acquire an exchange item. The Pub is available in the evening; the earliest supported jewel-and-visit sequence is April 20.",
+  pubAvailability:"The Pub is available at night from April 17; the hostess initially declines service until the protagonist has acquired a jewel.",
+  visitTimingEvidence:[
+    {date:"2011-04-19",source:"hxchectorApril",claim:"If a jewel was obtained from a TV World battle on April 18, the April 19 walkthrough directs the player to visit the Pub that night."},
+    {date:"2011-04-20",source:"fandomShirokuGolden",claim:"The Fandom Shiroku article states that April 20 is the earliest date the protagonist can obtain a jewel and visit the Pub."}
+  ],
+  visitTimingStatus:"source_conflict_2011_04_19_vs_2011_04_20",
+  distinction:"April 18 is the listed stock-addition date, not automatic acquisition. Pub access, first jewel acquisition, sufficient inventory, and each separate exchange action are distinct. The April 19 versus April 20 earliest jewel-and-visit claim remains unresolved; do not select one date as definitive.",
   exchanges:[
     {item:"Spring Boots",requirements:{"Magatsu Xandrite":8,"Kaiou Stone":1}},
     {item:"Inline Skates",requirements:{"Blue Quartz":5}},
@@ -139,8 +144,8 @@ const aprilShirokuExchangeAudit = {
     {item:"Red-Leaf Gusoku",requirements:{"Angelite":5,"Ryugu Stone":1}}
   ],
   acquisitionRule:"Each exchange requires the listed jewel inventory and a separate player exchange action. Stock availability, jewel drops/other jewel acquisition, sufficient inventory, purchase/exchange and actual acquisition are distinct states.",
-  sources:["megatenShirokuGolden"],
-  status:"six_item_requirements_cross_checked_stock_vs_acquisition_separated",
+  sources:["megatenShirokuGolden","hxchectorApril","fandomShirokuGolden"],
+  status:"six_item_requirements_cross_checked_visit_timing_conflict_preserved",
   limitation:"The Golden-specific Pub table is the primary item/requirement reference; do not infer that all six exchanges can be completed on April 20 or that the player automatically owns any listed item."
 };
 
