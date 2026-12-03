@@ -709,3 +709,27 @@ Added `data/october-13-category-month-closure-audit.js`. The audit reviews all 3
 Important source clarifications: TenSquare3's per-Social-Link Optional Events index has an October 12 Study row, while its separate Social Activities Breakdown / Movies index has a Kanji movie-outing candidate on October 12. Neoseeker's indexed October 1 entry has a Kanji movie-text trigger candidate. Keep the three records source-specific; no complete invitation chain is established. Tanaka's matching October 30/31 bundle pair remains a two-date conflict (TenSquare3/indexed Tanaka tables versus Game8/AppMedia); do not duplicate the pair.
 
 Continue chronologically with November 1–30, reusing existing November datebook and category research. Do not reopen completed June–September work or silently settle October conflicts.
+
+
+## November 2011 — 13-category month-level reconciliation closed (2026-12-03)
+
+Added `data/november-13-category-month-closure-audit.js`. All 30 November dates were reviewed across all 13 established calendar-coverage categories (390 date/category cells). The audit reuses the existing November datebook, daily-life answer rows, Golden Calendar, optional-event indexes, TenSquare3 route and resource guides, Neoseeker indexed dates and supplementary references.
+
+Key findings retained:
+- Adachi Jester Rank 6 checkpoint: Nov1.
+- Quest54 first-availability disagreement Nov1/Nov3 (with Nov6? uncertainty); Quest53 Oct31 versus Neoseeker Nov7; Quest55 prerequisite Q42/Q47; Quest56 Q1/Q2; Quest58 Q19/Q33; Quest57 reward Assault Signal/Fire Signal.
+- Quests 30,35,36,43,52 conservative safe cutoff Nov16, before the Nov17 boundary; Quest53 inclusion is speculative.
+- Nov22 room-entry trigger, Strength phone call and Yosuke Day invite are separate states. Nov23 Chie and Nov24 Rise Day invites are separate. Nanako visit candidates run Nov22–27.
+- Per-link evening hangout candidates appear on Nov1,2,8,9,12,13,15,16,22,23,25,26,27. Previous-event/rank/relationship conditions are preserved; no hangout content is recorded.
+- Bookstore restock Nov1; Croco Fur update Nov7; Tanaka bundles Nov6/13/20 itemized, Nov27 broadcast indexed without item-level offer.
+- November fusion forecast: 15 positive rows cross-checked and 15 shared source-scoped no-entry rows.
+
+## December 2011 — 13-category month-level reconciliation closed (2026-12-03)
+
+Added `data/december-13-category-month-closure-audit.js`. All 31 December calendar labels were reviewed across all 13 categories (403 date/category cells). Dec27–30 are fixed skipped labels, not missing or verified-no-entry dates; 27 route-inclusive dates account for 351 applicable review cells.
+
+The calendar distinguishes Dec1–3 exams; Dec3–7 story/investigation restrictions; Dec8 return of ordinary slots and earliest Magatsu Inaba access; Dec9–23 free-time availability conditional on the dungeon remaining uncleared; Dec22 recommended Christmas cutoff; Dec23 optional-route requirement deadline; Dec24 absolute dungeon deadline; Dec25/26 story restrictions; Dec27–30 fixed skip; Dec31 story event. The early-clear destination remains a source conflict (Dec23 versus Dec24).
+
+The per-link optional-event index lists evening-hangout candidates on Dec9,10,11,13,14,16,17,18,20,21,23. These remain metadata-only with sequence/rank/relationship gates. Dec23 seasonal invitation is separate from phone calls and ordinary Day Off Invites. No new December book acquisition or Tanaka offer is listed in the consulted complete indexes. December has 11 shared positive fusion forecast dates.
+
+Neither month closure implies direct North American Switch capture, exhaustive optional-event availability, or save-independent acceptance/completion. No central coverage status or aggregate total changed. Continue only with January research when requested.
