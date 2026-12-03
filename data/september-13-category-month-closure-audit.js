@@ -28,7 +28,7 @@ const september2011MonthClosureAudit = (() => {
     },
     eveningHangouts:{
       default:noEntry("Neither TenSquare3's per-Social-Link Optional Events index nor its separate one-route Social Activities Breakdown lists an optional evening hangout on this date. This is source-scoped only; ordinary nighttime rank-up candidates remain separate.",["tenSquareOptionalEvents","tenSquareSocialActivities"]),
-      finding:"Five indexed conditional evening hangout candidates: Chie (Sep 4), Rise (Sep 5), Ai (Sep 6), Ayane (Sep 16), and Yukiko (Sep 25). Twenty-five source-scoped no-entry dates. These are route/previous-event candidates, not guaranteed availability; all remain metadata-only with no scene or dialogue content.",
+      finding:"Twenty-two date-indexed conditional evening hangout candidate dates: 21 dates from the per-Social-Link Optional Events index plus Sep 16 from the separate one-route Social Activities Breakdown. Eight dates are source-scoped no-entry. Candidate lists are not guaranteed availability; all remain metadata-only with no scene or dialogue content. These are route/previous-event candidates, not guaranteed availability; all remain metadata-only with no scene or dialogue content.",
       overrides:{
         "2011-09-04":entry("indexed_unverified","TenSquare3's one-route Social Activities Breakdown indexes a Chie evening hangout. Candidate only; prior hangout, rank and route conditions apply. The evening slot is occupied if the event is available.",sources.social,[{character:"Chie",timeSlot:"evening"}]),
         "2011-09-05":entry("indexed_unverified","TenSquare3 indexes a Rise evening hangout. Candidate only; preserve prior-event and relationship conditions.",sources.social,[{character:"Rise",timeSlot:"evening"}]),
@@ -166,6 +166,41 @@ const september2011MonthClosureAudit = (() => {
       finding:"All 30 dates are classified as conditional job-shift windows, not guaranteed shifts. Daycare is Monday/Friday/Saturday in good weather; Hospital Janitor is Wednesday/Thursday/Friday nights (Diligence 3); Tutor is Tuesday/Thursday/Saturday nights (Understanding 5); Pub Dishwasher is an evening option. Job acceptance and story-occupied/home-only slots can block a nominal weekday shift. Dishwasher stat-gate references disagree (Understanding 2 versus no stated requirement)."
     }
   };
+
+  const hangoutCandidateMap={
+    "01":["Kanji","Rise"],
+    "02":["Yosuke","Yukiko","Ayane","Yumi"],
+    "03":["Naoki"],
+    "04":["Yukiko","Chie"],
+    "05":["Kanji","Rise","Daisuke","Kou"],
+    "06":["Yosuke","Ai"],
+    "11":["Chie"],
+    "13":["Yosuke"],
+    "16":["Ayane"],
+    "17":["Naoki"],
+    "18":["Yukiko","Chie"],
+    "19":["Kanji","Rise"],
+    "20":["Yosuke","Ai"],
+    "21":["Chie"],
+    "22":["Kanji","Rise"],
+    "23":["Yosuke","Yukiko"],
+    "24":["Naoki"],
+    "25":["Yukiko","Chie"],
+    "27":["Yosuke","Ai"],
+    "28":["Chie"],
+    "29":["Kanji","Rise"],
+    "30":["Yosuke","Yukiko","Ayane","Yumi"]
+  };
+  Object.entries(hangoutCandidateMap).forEach(([day,characters])=>{
+    const date="2011-09-"+day;
+    const routeSource=day==="16"?"one-route schedule":"per-link candidate index";
+    cfg.eveningHangouts.overrides[date]=entry(
+      "indexed_unverified",
+      "TenSquare3's "+routeSource+" indexes "+characters.join(", ")+" as optional evening hangout candidate(s). Preserve per-link sequence, previous-event, rank/romance and club-route conditions; this is not guaranteed availability or an ordinary nighttime rank-up. Metadata only; no scene content.",
+      ["tenSquareOptionalEvents","tenSquareSocialActivities"],
+      characters.map(character=>({character,timeSlot:"evening",candidateOnly:true,sourceSection:routeSource}))
+    );
+  });
   const dateCells = dates.flatMap(date => categoryOrder.map(category => {
     const def=cfg[category];
     const cell=def.overrides?.[date]||def.default;
