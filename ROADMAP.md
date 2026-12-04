@@ -1671,3 +1671,21 @@ November remains OPEN. December remains BLOCKED. No implementation, tests, cover
 - IGN's user-used June 9th page remains inaccessible; contributor and platform/build remain unverified. It is retained as a user-used reference, not accepted as US-origin evidence.
 - No new date-level November claim or formal classification was established. Continue seeking directly inspectable US-origin English evidence and keep the date audit open.
 - Research/documentation only. No application code, canonical data, classifications, aggregates, UI, tests or save structures changed. November remains OPEN; December remains BLOCKED.
+
+
+## December 2011 Phase 1 exit checkpoint — 2026-12-04
+
+**December Phase 1 research/documentation pass: READY FOR HANDOFF. December monthly closure: OPEN, not claimed.** The existing registered English-language sources have been rechecked as far as current retrieval allows. Remaining conflicts and inaccessible references are explicitly recorded in the latest December section of SOURCES.md. No new sources were discovered.
+
+- Reconciled the distinct Dec22 recommended Christmas-event cutoff, Dec23/24 calendar-skip claim and Dec24 absolute dungeon deadline. The Dec23-versus-Dec24 transition disagreement remains unresolved; the accessible Quest Compendium page does not establish the competing context.
+- Marie Rank 10 before dungeon clear is retained as the prerequisite. The page's Dec8–23 general availability and reported Dec22/23 practical deadline range are not a guaranteed Dec23 slot or universal hard deadline.
+- Seasonal invitation trigger, eligibility, receipt, acceptance, event availability and completion remain separate metadata-only states. The XBSX index body is inaccessible; no scene content is recorded.
+- The 11 previously indexed positive December Fusion Forecast dates are not newly body-verified. The XBSX page header does not prove its table contents.
+- IGN Dec8/22/23/24 pages and TenSquare3 forecast/social index bodies remain inaccessible on the latest direct retrieval attempt. Do not infer source silence or negative evidence from access failures.
+- Existing selected-route jobs remain conditional. No December book/Tanaka row omissions establish that shops are closed or empty. Costume claims remain Vita supplementary evidence. No direct North American Switch capture is established.
+
+**Scope:** the existing December 403-row audit is still a source-scope baseline only (351 route-inclusive rows plus 52 fixed-skip cells), not formal central-grid closure. No canonical data, formal classifications, central aggregates, application/UI code, tests or save structures changed. No smoke tests were rerun.
+
+**Actions:** exact-head run [#2168](https://github.com/smudge3000/p0gger0n1/actions/runs/47256226134) ran on `322c72a2295f7e93d79bcdc003aef8737300ac24` and failed **1,054/1,055**. The sole failure is the stale assertion that README/ROADMAP still identify November as active Phase 2 and December as blocked. November remains CLOSED; this stale expectation does not reopen it. Do not repair or rerun during Phase 1.
+
+**Next gate:** December's formal date/category classification, central coverage reconciliation and separate player-facing readiness review remain outstanding. Phase 1 is ready for handoff; Phase 2 has not been started or authorized by this checkpoint. PR #87 remains untouched; no merge or deployment. Keep optional activities metadata-only and preserve the seven-day spoiler boundary.
