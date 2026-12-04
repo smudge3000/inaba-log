@@ -2044,6 +2044,18 @@ function calendarCoverageForDate(date,skipNovemberClassification=false) {
       if (classified) { row.status = classified.status; row.detail = classified.detail; row.sources = classified.sources.map(calendarCoverageSourceDisplay); }
     }
   }
+  if (month === "12" && typeof decemberMonthClosureAudit !== "undefined") {
+    for (const row of rows) {
+      const classified = decemberMonthClosureAudit.dateCells.find(cell => cell.date === date && cell.category === row.key);
+      if (classified) {
+        row.status = classified.status;
+        row.applicability = classified.applicability;
+        row.detail = classified.detail;
+        row.sources = classified.sources.map(calendarCoverageSourceDisplay);
+        if (classified.value != null) row.value = classified.value;
+      }
+    }
+  }
 
   return {date,month,weekday:record?.weekday || "",categories:rows,sourceNote:dateNote.note || record?.availabilityNotes || calendarCoverageDateApplicabilityNote(date),monthSources:earlyCalendarResearchDates[date] ? sources.map(calendarCoverageSourceDisplay) : month === "06" ? sources.map(calendarCoverageSourceDisplay) : sources};
 }
