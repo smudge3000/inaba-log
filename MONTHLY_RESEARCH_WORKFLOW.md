@@ -1,3 +1,21 @@
+# December 2011 closure — 2026-12-04
+
+**December is CLOSED for current research purposes, with documented evidence limitations.** The formal research gate and player-facing content-readiness gate are **PASS WITH DOCUMENTED LIMITATIONS**. This is not a claim that every game fact is independently verified on North American Nintendo Switch.
+
+- Formal research: **351/351 applicable date/category rows classified; zero `not_researched`**. The 52 fixed calendar skips remain separately not applicable.
+- December classifications: 27 `indexed_unverified`, 218 `verified_no_entry`, 58 `conditional_entry`, 1 `source_conflict`, 2 `save_dependent`, 45 `source_cross_checked`.
+- Central coverage: **3,978 cells across 306 reachable dates**; current totals are 471 `not_researched`, 825 `indexed_unverified`, 1,840 `verified_no_entry`, 350 `conditional_entry`, 89 `source_conflict`, 20 `save_dependent`, 383 `source_cross_checked`.
+- Player-facing readiness is accepted **with limitations** because researched, source-supported facts and deadlines are surfaced with their conditions/confidence, and every material gap, unresolved disagreement and platform/access caveat is explicitly recorded rather than presented as a verified fact. The remaining incomplete areas are exhaustive date-specific NPC/activity rosters; a complete story-choice walkthrough; full quest lifecycles and item acquisition routes; date-specific ordinary shop inventory; and claim-level IGN comparison where IGN pages remain inaccessible.
+- The remaining limitations are not negative findings. No omitted or inaccessible guide entry is treated as proof that an activity, item, shop stock or event is absent. No direct North American Switch date-by-date capture has been established.
+- **Manual QA remains OUTSTANDING, not passed:** live mobile/tablet/desktop viewport review, touch interaction, full keyboard traversal and screen-reader testing have not been performed. Automated smoke/CSS assertions are not a substitute. Track this as a separate follow-up, not as a claim of completed manual QA.
+- Source pool exhausted for this pass: only the already-registered English-language sources were used; no new source discovery or videos. IGN remains the practical tie-breaker when its relevant page is accessible. Preserve the December 22/23/24 timing distinctions and the Pub Dishwasher gate disagreement.
+- No application code, canonical gameplay data, formal classifications, central aggregates, UI, save structures or tests were changed in this closeout. No PR #87 changes, merge, deployment or publication.
+- Verified branch head before this documentation closeout: `26afc85f035ae529c5a833c33f965000b32cf1cc`. Actions #2318 (run `47411532703`) succeeded on that exact head. Verify the new final head and its matching automatic Actions run after these documentation commits.
+
+This closes December's current research/readiness work with its evidence limitations visible. It does not authorize the separate player-informed UI/content phase; wait for the user's explicit task/authorization before starting that work.
+
+---
+
 # Superseding December status — 2026-12-04
 
 **December formal research gate: PASS. Player-facing walkthrough readiness: NOT PASSED. December remains OPEN.**
