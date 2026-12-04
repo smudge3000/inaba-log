@@ -1019,3 +1019,76 @@ These are direct catalogue donor matches only. They do not establish that the na
 - This crosswalk does not yet cover first acquisition for every card, donor skill-learn conditions, Tanaka's exact offer dates, or all skill-card entries that could be used to build inherited-skill chains.
 
 **Completion effect:** none. The batch remains 0/57 fully researched, 18 partially reviewed and 39 requiring full profile audit. Overall Persona coverage remains 113/205.
+
+
+## 19. Grouped 49–70 roster denominator reconciliation — 2026-12-04
+
+### 19.1 Count by roster rows versus individual Persona forms
+
+The earlier 57-entry handoff denominator is confirmed as **57 roster rows**, not 57 distinct Persona identities. The registered Golden roster has 18 rows in the base-level 49–55 interval and 39 rows in the 56–70 interval. The 18 rows in the first interval comprise the 17 standalone entries already listed in section 17.2 plus the Fortune row at level 55, which groups three party-Persona evolution forms under one roster row.
+
+The grouped level-55 row names **Sukuna-Hikona, Yamato Takeru and Yamato Sumeragi**. These are three distinct Persona forms and must each receive a separate profile/skill/evolution audit. Therefore:
+
+- Roster rows in the 49–70 interval: **57** (18 preliminary rows + 39 not-yet-audited rows).
+- Distinct Persona forms represented by those rows: **59** (the 57 row entries plus the two additional forms inside the grouped level-55 row).
+- Preliminary row-level review: **18** (17 standalone entries plus the grouped Fortune evolution row).
+- Remaining row-level full audits: **39**.
+- Remaining individual-form audit workload after expanding the grouped evolution row: **41** (39 ordinary row entries plus the two additional evolution forms).
+
+This reconciles the former three-entry ambiguity without omitting or double-counting the evolution forms. It also explains why the previous 49–55 recipe table contained 17 standalone rows while the preliminary handoff count was 18. Do not replace the 57 roster-row denominator with 59 without explicitly labelling the unit being counted.
+
+### 19.2 Scope interpretation
+
+The grouped evolution row is a compact roster presentation, not evidence that the three forms share identical stats, affinities, natural skills, acquisition or evolution conditions. The three forms must be tracked separately in the profile-level research checklist, while their shared party-member chain is tracked once as a connected evolution chain. Record the relevant Social Link/story rank requirement separately for each transition. The World/New Game Plus entry remains outside this 49–70 interval.
+
+### 19.3 Additional direct profile-page checks
+
+Further pages within the already-registered English-language VelvetCalc P4G calculator were directly inspected through search results during this continuation. They reinforce the following source-reported distinctions and recipe-count facts; they do **not** promote a profile to complete unless its full checklist is reconciled against the other registered sources:
+
+| Profile | Base level / Arcana | Inheritance label | Source-reported normal recipes or fixed method |
+|---|---|---|---|
+| Shiki-Ouji | 56 / Fool | Fire | 1 normal pair |
+| Taowu | 56 / Hanged | Recovery | 391 normal pairs |
+| Hariti | 59 / Priestess | Recovery | 294 normal pairs |
+| Jinn | 62 / Magician | Fire | 380 normal pairs |
+| Mara | 62 / Tower | Fire | 6 normal pairs |
+| Uriel | 58 / Justice | Fire | 207 normal pairs |
+| Anubis | 59 / Judgement | Light | 2 normal pairs |
+| Kingu | 58 / Aeon | Recovery | 4 normal pairs |
+| Ananta | 58 / Fortune | Physical | 4 normal pairs |
+| Suzaku | 54 / Temperance | Fire | 183 normal pairs |
+| Seth | 68 / Moon | Wind | 174 normal pairs |
+| Raphael | 53 / Lovers | Recovery | 220 normal pairs |
+| Kin-ki | 54 / Chariot | Physical | 262 normal pairs |
+| Cerberus | 52 / Hierophant | Fire | 183 normal pairs |
+| Abaddon | 55 / Tower | Ailment | 6 normal pairs |
+| Skadi | 52 / Empress | Ice | 244 normal pairs |
+| Trumpeter | 67 / Judgement | Almighty | Fixed six-Persona special fusion |
+| Hell Biker | 66 / Hanged | Fire | 190 normal pairs |
+| Daisoujou | 60 / Hierophant | Light | 162 normal pairs |
+| Surt | 69 / Magician | Fire | 102 normal pairs |
+| Barong | 65 / Emperor | Physical | 277 normal pairs |
+| Alilat | 70 / Empress | Support | 165 normal pairs |
+| Tzitzimitl | 70 / Priestess | Electric | 192 normal pairs |
+| Cybele | 64 / Lovers | Recovery | 188 normal pairs |
+| Hachiman | 70 / Hierophant | Electric | 187 normal pairs |
+| Nebiros | 63 / Hermit | Ailment | 152 normal pairs |
+| Melchizedek | 66 / Justice | Recovery | 120 normal pairs |
+| Yurlungur | 69 / Temperance | Ailment | 100 normal pairs |
+| Masakado | 69 / Tower | Light | 3 normal pairs |
+
+The source pages generally expose only the 25 easiest pairs for high-count results; the counts above are source-reported, not independently regenerated complete recipe lists. Six-ingredient Trumpeter is a fixed special result and is not included in normal recipe totals. These pages provide P4G-labelled calculator data, but the calculator does not establish a Nintendo Switch build. The full profile audit still requires five stats, all seven affinities, all innate/learned skills and exact learn levels, skill mechanics, inheritance edge cases, card crosswalk, acquisition/prerequisites, recipe extraction and applicable Social Link/evolution conditions.
+
+### 19.4 Current status and no premature promotion
+
+The batch remains **0 fully researched** under the complete profile standard. Keep the original handoff progress visible as 18 partially reviewed roster rows and 39 rows requiring full audits; when counting distinct individual forms, state the 41-profile remaining audit workload caused by the grouped evolution row. The overall coverage remains **113/205** until profiles satisfy the complete standard. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed in this continuation. No tests were run.
+
+### 19.5 Sources checked in this continuation
+
+All are pages on sites already registered in SOURCES.md:
+
+- Megami Tensei Wiki — [Personas in Persona 4 Golden](https://megatenwiki.com/wiki/Personas_in_Persona_4_Golden) (the roster row structure, levels, Arcana, candidate Shuffle Time locations and grouped party evolution row).
+- VelvetCalc P4G profile pages: [Throne](https://velvetcalc.com/p4g/persona/throne/), [Yatsufusa](https://velvetcalc.com/p4g/persona/yatsufusa/), [Kali](https://velvetcalc.com/p4g/persona/kali/), [Ganesha](https://velvetcalc.com/p4g/persona/ganesha/), [Pabilsag](https://velvetcalc.com/p4g/persona/pabilsag/), [Lachesis](https://velvetcalc.com/p4g/persona/lachesis/), [Quetzalcoatl](https://velvetcalc.com/p4g/persona/quetzalcoatl/), [Skadi](https://velvetcalc.com/p4g/persona/skadi/), [Cerberus](https://velvetcalc.com/p4g/persona/cerberus/), [Raphael](https://velvetcalc.com/p4g/persona/raphael/), [Kin-ki](https://velvetcalc.com/p4g/persona/kin-ki/), [Suzaku](https://velvetcalc.com/p4g/persona/suzaku/), [Abaddon](https://velvetcalc.com/p4g/persona/abaddon/), [Shiki-Ouji](https://velvetcalc.com/p4g/persona/shiki-ouji/), [Taowu](https://velvetcalc.com/p4g/persona/taowu/), [Jinn](https://velvetcalc.com/p4g/persona/jinn/), [Seth](https://velvetcalc.com/p4g/persona/seth/), [Mara](https://velvetcalc.com/p4g/persona/mara/), [Uriel](https://velvetcalc.com/p4g/persona/uriel/), [Anubis](https://velvetcalc.com/p4g/persona/anubis/), [Kingu](https://velvetcalc.com/p4g/persona/kingu/), [Ananta](https://velvetcalc.com/p4g/persona/ananta/), [Hariti](https://velvetcalc.com/p4g/persona/hariti/), [Trumpeter](https://velvetcalc.com/p4g/persona/trumpeter/), [Hell Biker](https://velvetcalc.com/p4g/persona/hell-biker/), [Daisoujou](https://velvetcalc.com/p4g/persona/daisoujou/), [Surt](https://velvetcalc.com/p4g/persona/surt/), [Barong](https://velvetcalc.com/p4g/persona/barong/), [Alilat](https://velvetcalc.com/p4g/persona/alilat/), [Tzitzimitl](https://velvetcalc.com/p4g/persona/tzitzimitl/), [Cybele](https://velvetcalc.com/p4g/persona/cybele/), [Hachiman](https://velvetcalc.com/p4g/persona/hachiman/), [Nebiros](https://velvetcalc.com/p4g/persona/nebiros/), [Melchizedek](https://velvetcalc.com/p4g/persona/melchizedek/) and [Yurlungur](https://velvetcalc.com/p4g/persona/yurlungur/).
+- VelvetCalc — [P4G special fusion guide](https://velvetcalc.com/p4g/guides/special-fusions/) (fixed special ingredient sets; keep distinct from normal two-Persona counts).
+
+No new source site or source class was added. No video or creator-playthrough evidence was used. No direct North American Switch verification is claimed.
