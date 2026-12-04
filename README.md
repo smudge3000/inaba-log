@@ -690,3 +690,16 @@ Reuse the existing English-language guide websites already registered in `SOURCE
 ## December Phase 1 evidence refresh
 
 The existing Quest Compendium December page now reports 23/30 facts checked (7 remaining), replacing the earlier 7/17 snapshot. It separates the December 22 recommended Christmas-event cutoff from the December 24 hard dungeon deadline, and says clears on December 23 or 24 skip to December 25. The existing Marie page reports 38/40 supported, says Rank 10 is required before the dungeon clear, and describes December 22 or 23 as a practical deadline range. This does not establish a universal December 23 hard deadline. Exact IGN December day pages and the TenSquare3 walkthrough body were inaccessible in the latest retrieval pass; no claims were inferred from those failures. See SOURCES.md and ROADMAP.md for provenance and unresolved questions.
+
+
+## Current checkpoint — December Phase 1 research handoff (2026-12-04)
+
+**November 2011 is CLOSED. December 2011 Phase 1 research is READY FOR HANDOFF; December itself remains OPEN.** The existing registered English-language source pool has been rechecked as far as current retrieval permits. Remaining conflicts and access limitations are documented in SOURCES.md. No new guide or website was added.
+
+The current evidence keeps the Dec22 recommended Christmas-event cutoff, the Dec23/24 calendar-skip statement and the Dec24 absolute dungeon deadline distinct. The Dec23-versus-Dec24 transition conflict remains unresolved. Marie Rank 10 must be reached before dungeon clear; the source's Dec8–23 availability statement and Dec22/23 practical deadline range are not a guaranteed Dec23 opportunity. The seasonal invitation and Fusion Forecast claims remain indexed XBSX evidence where their page bodies could not be retrieved. No direct North American Switch capture is established.
+
+The pre-existing December 403-row review remains a source-scope baseline only, not formal monthly classification or central coverage closure. No December canonical data, formal classifications, central aggregates, application/UI code, tests or save structures changed. No smoke tests were rerun.
+
+Latest exact-head Actions [#2168](https://github.com/smudge3000/p0gger0n1/actions/runs/47256226134) ran against `322c72a2295f7e93d79bcdc003aef8737300ac24` and failed **1,054/1,055** on one stale README/ROADMAP expectation that November is active Phase 2 and December blocked. November remains closed. Do not repair or rerun during Phase 1; carry the assertion update to a separately authorized verification phase.
+
+**Next:** formal December date/category classification, central coverage reconciliation and the separate player-facing readiness gate remain future work. Phase 2 has not been started. PR #87 remains untouched; no merge or deployment.
