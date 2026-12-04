@@ -318,7 +318,7 @@ The P4G gameplay page's Persona summary also lists Survive Light in its Skill Ca
 
 ## 4. Skill catalogue impact
 
-Across the five newly researched profiles at levels 45–46, this work covers 35 natural progression rows and identifies eight natural-skill definitions absent from the current 183-skill catalogue: Blade of Fury, Deathbound, Endure Dark, Garudyne, Wind Amp, Evade Physical and Megidola. No existing skill definitions or progression rows were changed.
+Across the five newly researched profiles at levels 45–46, this work covers 35 natural progression rows and identifies seven natural-skill definitions absent from the current 183-skill catalogue: Blade of Fury, Deathbound, Endure Dark, Garudyne, Wind Amp, Evade Physical and Megidola. No existing skill definitions or progression rows were changed.
 
 The skill-card catalogue remains a separate dataset gap. A natural skill being present on a Persona does not imply that it has a Skill Card. Conversely, a card table's omission is not independently treated as proof of nonexistence unless the source explicitly establishes completeness for that claim.
 
@@ -362,7 +362,7 @@ The P4G-specific pages agree on the base stats, affinities and natural progressi
 | Profile research covered to date | 106 / 205, counting the 11 prior text-only profiles |
 | Profiles not yet researched | 99 |
 | New natural progression rows researched in the level-45 and level-46 batches | 35 |
-| Missing natural-skill definitions identified | 8 (Blade of Fury, Deathbound, Endure Dark, Garudyne, Wind Amp, Evade Physical, Megidola) |
+| Missing natural-skill definitions identified | 7 (Blade of Fury, Deathbound, Endure Dark, Garudyne, Wind Amp, Evade Physical, Megidola) |
 | New normal recipes counted across levels 45–46 | 653 source-reported pairs; full pair extraction still open |
 | Skill-card catalogue | Partial; per-card acquisition is not yet normalized |
 | Inheritance edge cases | Not complete |
