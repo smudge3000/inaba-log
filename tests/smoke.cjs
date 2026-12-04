@@ -1541,6 +1541,8 @@ check("December closure audit loads before central coverage and is cached offlin
 const decemberSavedDate=a.state.date;
 a.setDate("2011-12-01");
 const december1DailyPlan=a.spoilerSafeHtml(a.dailyPlanDatebookContent("2011-12-01"));
+check("All 27 reachable December dates render a partial datebook and all four fixed skips remain separately labelled",(()=>{const dates=a.decemberMonthClosureAudit.scope.routeInclusiveDates;const skips=a.decemberMonthClosureAudit.scope.fixedSkippedDates;return dates.length===27&&dates.every(d=>a.dailyPlanDatebookContent(d).includes("Partial datebook"))&&skips.length===4&&skips.every(d=>a.dailyPlanDatebookContent(d).includes("Fixed calendar skip"));})());
+check("All six indexed December classroom/exam answer dates surface their canonical answer panel",(()=>{const dates=["2011-12-01","2011-12-02","2011-12-09","2011-12-10","2011-12-17","2011-12-21"];return dates.every(d=>a.answerRows(d).length>0&&a.dailyPlanDatebookContent(d).includes("School and cooking answers"));})());
 check("December Daily Plan uses a clearly labelled partial datebook instead of the generic no-record branch",december1DailyPlan.includes("Partial datebook")&&december1DailyPlan.includes("Calendar coverage audit")&&december1DailyPlan.includes("Not independently verified"));
 check("December canonical classroom/exam answers are surfaced in the matching Daily Plan",a.answerRows("2011-12-01").length>0&&december1DailyPlan.includes("School and cooking answers"));
 a.setDate("2011-12-22");
