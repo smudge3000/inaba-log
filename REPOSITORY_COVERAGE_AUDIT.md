@@ -715,3 +715,20 @@ The classifications preserve source-scoped omissions, conditional and save-depen
 | **Total** | **3,978** |
 
 The November Daily Plan now surfaces date-specific answers, book acquisitions, Tanaka offers, selected-route job examples, quest prerequisites/rewards and critical deadlines with their source/save-state caveats. The separate player-facing readiness gate is PASS with documented evidence limits. Exact-head Actions verification remains pending; November remains OPEN and December remains BLOCKED until the regression suite and exact-head smoke both pass.
+
+## Persona coverage scope update — 2026-12-04
+
+The full Persona research target is now **all 205 Persona 4 Golden Personas at every base level**. The original level-1–40 data foundation remains historical and intact.
+
+Current canonical coverage is unchanged:
+- 205 Persona names in the ingredient index.
+- 90 detailed profiles in the canonical Persona index.
+- 115 summary-only Persona entries.
+- 183 natural-skill definitions and 598 natural progression rows.
+- 6,160 normal recipes for 88 in-range results and two fixed special recipes.
+
+Research coverage beyond the original implementation foundation is tracked separately in [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md): 11 profiles at levels 41–44 carried forward from the previous text-only batch, plus two newly researched level-45 profiles. These do not count as integrated canonical profile records. The new batch adds 14 researched progression rows and identifies one natural-skill definition absent from the current skill catalogue. It reports 248 and 108 source-listed normal recipes for the two level-45 results; full recipe extraction remains open.
+
+The remaining research includes 102 unresearched profiles, the full higher-level recipe matrix, skill-card acquisition normalization, inheritance edge cases, worked inherited-skill chains and the separately scoped fusion-mechanics workstream. No application data or code was changed in this update.
+
+
