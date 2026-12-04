@@ -6,7 +6,7 @@
 
 This checkpoint supersedes all older statements below that November is OPEN or December is BLOCKED. November 2011 is CLOSED with documented evidence limits: 390/390 date/category classifications, central coverage reconciliation, player-facing readiness PASS, and exact-head Actions run #2160 passed 1,055/1,055 on commit `c6c94301059b49b75df7f96947cf35d19094d29f`. The closure record is `data/november-13-category-month-closure-audit.js`.
 
-December 2011 Phase 1 is READY FOR HANDOFF. The user authorized Phase 2 on 2026-12-04. Reuse the existing registered English-language guide websites only; do not discover new guides or use videos/creator playthroughs. Convert the 403-row source-scope baseline into formal classifications for 351 route-inclusive cells, retaining 52 fixed skips as not applicable. Then reconcile central coverage, complete the separate player-facing readiness gate, make only evidence-supported UI changes if needed, add regression tests and verify exact-head Actions. December remains OPEN until both formal monthly closure and player-facing readiness pass. Preserve source/platform conflicts, metadata-only optional activities and the seven-day spoiler boundary.
+December 2011 Phase 1 is READY FOR HANDOFF. The user authorized Phase 2 on 2026-12-04. The 351 route-inclusive cells now have formal classifications; 52 fixed skips remain not applicable and 115 rows remain not researched. Central coverage has been reconciled and regression-verified. The December player-facing readiness review is NOT PASSED; a partial Daily Plan fallback is implemented, with mobile/accessibility visual QA and full date-by-date walkthrough coverage still open. Actions #2198 passed 1,067/1,067 on exact head `d26887c87f2780245986543fb1e629406b5b2582`; the documentation checkpoint and latest branch head require their own run. Reuse the existing registered English-language guide websites only; no new source discovery, videos or creator playthroughs. December remains OPEN. Preserve source/platform conflicts, metadata-only optional activities and the seven-day spoiler boundary.
 
 ## Permanent player-facing walkthrough quality gate — adopted 2026-12-03
 
@@ -29,13 +29,13 @@ The daily view should prioritize critical missables/deadlines, exact answers and
 - Preserve every existing April/May research record, conflict, source note, status and aggregate. "Skip" means no new work, not delete or mark the research complete.
 - June and July 2011 have passed their monthly closure gates; August's closure and separate readiness gate are complete; September is closed at 390/390 with readiness PASS; October is formally closed at 403/403 with central coverage reconciliation and readiness PASS. Historical November Phase 2 instructions, now superseded: November is CLOSED and December Phase 2 is active. April and May remain strictly deferred.
 
-## Current monthly position — 2026-12-03
+## Historical monthly position — 2026-12-03 (superseded by the current Phase 2 checkpoint above)
 
 - April and May are strictly skipped by user request; do not research or alter them.
 - June and July remain closed; August's research closure and separate player-facing readiness gate are complete; September is closed at 390/390 with readiness PASS; October is formally closed at 403/403 with central coverage reconciliation and readiness PASS.
-- November 2011 is closed with all documented gates passed. December 2011 Phase 1 is active and remains OPEN pending its own evidence review and later closure gates.
-- The November source-scope review and subsequent source follow-ups are evidence inputs only. Formal 390-row date/category classification, central coverage reconciliation and the separate player-facing readiness gate remain pending.
-- The active work phase is research/documentation only. Do not begin implementation or smoke testing until the user explicitly authorizes the transition.
+- At this historical checkpoint, November was closed and December Phase 1 was active. The user has since authorized December Phase 2.
+- The 351-row December formal classification and central coverage integration are now in place. The player-facing readiness gate remains NOT PASSED, so December remains OPEN.
+- Continue with the current Phase 2 instructions at the top of this file; do not follow the superseded Phase 1-only restriction.
 
 ## Research-first phase separation — current user direction (2026-12-03)
 
