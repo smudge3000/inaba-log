@@ -9,6 +9,7 @@ const decemberReachableDates=decemberDates.filter(date=>!decemberFixedSkippedDat
 const decemberOptionalHangoutDates=["2011-12-08","2011-12-09","2011-12-10","2011-12-11","2011-12-12","2011-12-13","2011-12-14","2011-12-15","2011-12-16","2011-12-17","2011-12-18","2011-12-19","2011-12-20","2011-12-21","2011-12-22","2011-12-23"];
 const decemberFusionDates=["2011-12-08","2011-12-11","2011-12-12","2011-12-13","2011-12-15","2011-12-16","2011-12-17","2011-12-19","2011-12-21","2011-12-23","2011-12-24"];
 const decemberMissableDates=["2011-12-03","2011-12-05","2011-12-07","2011-12-08","2011-12-22","2011-12-23","2011-12-24","2011-12-25","2011-12-31"];
+const decemberMarieAvailabilityDates=decemberReachableDates.filter(date=>date>="2011-12-08"&&date<="2011-12-23");
 const decemberClassroomDates=["2011-12-01","2011-12-02","2011-12-03","2011-12-09","2011-12-10","2011-12-17","2011-12-21"];
 const decemberJobDates=["2011-12-08","2011-12-10","2011-12-13","2011-12-14","2011-12-15","2011-12-21"];
 const decemberJobShiftNames={"2011-12-08":"Tutor","2011-12-10":"Tutor","2011-12-13":"Tutor","2011-12-14":"Hospital Janitor","2011-12-15":"Tutor","2011-12-21":"Hospital Janitor"};
@@ -20,7 +21,7 @@ const decemberSources={
  dayOffInvites:["tenSquareSocialActivities"],
  invitationTriggers:["neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember"],
  optionalOutings:["neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember"],
- missables:["neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember"],
+ missables:["neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember","questCompendiumMarie"],
  classroomCooking:["answers","rpgSiteAnswers","tenSquareDecemberXbsx"],
  books:["tenSquareBooks"],
  fusionForecast:["tenSquareFusionForecast","gamefaqsDecemberXbsx"],
@@ -35,7 +36,7 @@ const decemberCategoryDetails={
  dayOffInvites:"The consulted ordinary Day Off Invite index ends on October 31. Seasonal Christmas/New Year invitations are tracked separately and are not ordinary Day Off Invites.",
  invitationTriggers:"The Dec23 seasonal date-invitation prompt remains an indexed candidate. Eligibility, trigger, receipt, acceptance, event availability and completion are separate save-dependent states. This is not a phone call.",
  optionalOutings:"Seasonal and story events are tracked separately from ordinary free time. The Dec24 event depends on prior invitation state and dungeon-clear timing; Dec25, Dec26 and Dec31 are story/event dates, not extra ordinary free-time slots.",
- missables:"Date-specific deadline, route, save and costume-window metadata from the existing audit. Keep the Dec22 conservative Christmas-event cutoff, Dec23 route/transition conflict and Dec24 absolute dungeon deadline distinct. Costume checklist evidence is Vita-labelled supplementary material, not Switch capture.",
+ missables:"Date-specific deadline, route, save and costume-window metadata from the existing audit. The registered Quest Compendium Marie page reports daytime availability Dec8–23 and Rank 10 before dungeon clear; treat this as a conditional guide-reported opportunity, not a guaranteed slot or rank-up. Keep the Dec22 conservative Christmas-event cutoff, Dec23 route/transition conflict and Dec24 absolute dungeon deadline distinct. Costume checklist evidence is Vita-labelled supplementary material, not Switch capture.",
  classroomCooking:"Canonical answer rows are read from data/daily-life.js. Dec1–3 are the fourth-term exam sequence; dated classroom answer rows also exist Dec9, Dec10, Dec17 and Dec21. No answer text is duplicated here.",
  books:"The consulted complete 32-book acquisition index places the final dated acquisition on Nov1. No new December bookstore acquisition is listed. Reading books already owned remains a separate activity.",
  fusionForecast:"The 11 positive dates are prior indexed evidence only; the registered forecast page body remained inaccessible in the Phase 1 exit pass. Do not promote missing rows to universal no-entry or claim fresh cross-checking.",
@@ -51,7 +52,7 @@ const decemberStatusFor=(date,key)=>{
  if(key==="missables"){
   if(date==="2011-12-03"||date==="2011-12-05") return "save_dependent";
   if(date==="2011-12-23") return "source_conflict";
-  return decemberMissableDates.includes(date)?"conditional_entry":"not_researched";
+  return decemberMissableDates.includes(date)||decemberMarieAvailabilityDates.includes(date)?"conditional_entry":"not_researched";
  }
  if(key==="classroomCooking") return decemberClassroomDates.includes(date)?"source_cross_checked":"verified_no_entry";
  if(key==="fusionForecast") return decemberFusionDates.includes(date)?"indexed_unverified":"not_researched";
@@ -90,6 +91,12 @@ const decemberDateRecords={
  "2011-12-26_optionalOutings":{optionalOutings:"Fixed investigation/story transition; daytime movement restricted and evening home-only."},
  "2011-12-31_optionalOutings":{optionalOutings:"New Year's Eve event sequence; story-occupied, not ordinary free time."}
 };
+const decemberMarieAvailabilityNote="Marie (Aeon) is a guide-reported daytime Social Link opportunity at the Central Shopping District entrance to the Velvet Room. Reach Rank 10 before clearing the December dungeon. This does not guarantee a free slot or rank-up; check actual time, weather, story restrictions and your current save.";
+decemberMarieAvailabilityDates.forEach(date=>{
+ const previous=decemberDateRecords[date]?.missables;
+ decemberDateRecords[date]={...(decemberDateRecords[date]||{}),missables:[previous,decemberMarieAvailabilityNote].filter(Boolean).join(" ")};
+});
+decemberDateRecords["2011-12-24"]={...(decemberDateRecords["2011-12-24"]||{}),missables:[decemberDateRecords["2011-12-24"]?.missables,"The registered Marie guide requires Rank 10 before dungeon clear and lists daytime availability from Dec8–23; do not assume an additional Marie slot today."].filter(Boolean).join(" ")};
 const decemberDateCategoryReview=decemberDates.map(date=>({date,reviewedCategories:decemberCategoryKeys,reviewedCellCount:13,reviewState:decemberFixedSkippedDates.includes(date)?"reviewed_fixed_skip_not_applicable":"formal_classification"}));
 const decemberDateCells=decemberReachableDates.flatMap(date=>decemberCategoryKeys.map(category=>{
  const status=decemberStatusFor(date,category);
@@ -126,6 +133,6 @@ const decemberMonthClosureAudit={
  closureGate:{formalClassificationsPresent:decemberDateCells.length===351,fixedSkipsExcluded:decemberNotApplicableCells.length===52,zeroNotResearchedCells:decemberStatusTotals.not_researched===0,canonicalCoverageGridReconciled:true,documentationUpdated:true,playerFacingReadinessPassed:false,regressionTestsPassed:true,exactHeadSmokePassed:true,exactHeadSmokeCommit:"d26887c87f2780245986543fb1e629406b5b2582",exactHeadSmokeRun:2198,exactHeadSmokeTotal:1067},
  closureStatus:"formal_classification_integrated_player_facing_gate_pending",
  playerFacingIntegration:{status:"partial_ui_fallback_implemented_readiness_not_passed",optionalActivities:"metadata-only",spoilerBoundaryDays:7,visualQa:"pending"},
- closureDecision:{decemberDateReview:"formal_classification_integrated",calendarLabelsReviewed:31,dateCategoryCellsReviewed:403,routeInclusiveDates:27,routeInclusiveDateCategoryCells:351,fixedSkippedDates:decemberFixedSkippedDates,fixedSkippedDateCategoryCells:52,coverageLedgerChanged:true,aggregateCoverage:"recalculated from row-level December classifications; 3,978 cells across 306 reachable dates; 586 not_researched, 836 indexed_unverified, 1,750 verified_no_entry, 325 conditional_entry, 89 source_conflict, 20 save_dependent, 372 source_cross_checked; December closure remains open",openWork:["115 applicable date/category rows remain not_researched; do not invent absence or discover new sources without authorization.","Complete the separate player-facing readiness gate, including mobile/accessibility visual QA and a full date-by-date walkthrough assessment.","Reassess closure only if existing registered English-language evidence resolves the remaining gaps."]}
+ closureDecision:{decemberDateReview:"formal_classification_integrated",calendarLabelsReviewed:31,dateCategoryCellsReviewed:403,routeInclusiveDates:27,routeInclusiveDateCategoryCells:351,fixedSkippedDates:decemberFixedSkippedDates,fixedSkippedDateCategoryCells:52,coverageLedgerChanged:true,aggregateCoverage:"recalculated from row-level December classifications; 3,978 cells across 306 reachable dates; 573 not_researched, 836 indexed_unverified, 1,750 verified_no_entry, 338 conditional_entry, 89 source_conflict, 20 save_dependent, 372 source_cross_checked; December closure remains open",openWork:["102 applicable date/category rows remain not_researched (11 eveningHangouts, 26 invitationTriggers, 23 optionalOutings, 5 missables, 16 fusionForecast and 21 jobShifts); do not invent absence.","Complete the separate player-facing readiness gate, including remaining date-by-date walkthrough coverage and manual mobile/accessibility visual QA.","Reassess closure only if existing registered English-language evidence resolves the remaining gaps."]}
 };
 if(typeof module!=="undefined") module.exports={decemberMonthClosureAudit};
