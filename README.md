@@ -25,7 +25,7 @@ This closes December's current research/readiness work with its evidence limitat
 
 The Persona research target has been expanded from the original level-1–40 foundation to **all 205 Persona 4 Golden Personas at every base level**. The original 90 detailed profiles remain intact; 115 indexed entries are still summary-only in the canonical data. The previous text-only batch of 11 profiles at base levels 41–44 is carried forward as complete and will not be repeated.
 
-The current research log is [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md). The first new batches in that log cover five profiles across base levels 45–46 and three at base level 46, their natural skill progression, skill-card findings, acquisition and fusion evidence. It also records seven natural-skill definitions missing from the existing skill catalogue and the remaining recipe/inheritance work.
+The current research log is [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md). Research coverage is now **110/205**, with **95 remaining**. Nine new profiles at base levels 45–47 have been researched beyond the 90-profile canonical foundation and 11 carried-forward profiles. The log records 13 missing natural-skill definitions, source-reported recipe counts, and the remaining recipe/inheritance work. It also tracks 23 Arcana Rank-10 Social Link reward Personas and seven party-member Persona evolution chains as required subsets of the same 205-Persona target. The next batch is three profiles at base level 48.
 
 **This is a documentation/research expansion only.** Canonical data modules and the website remain unchanged until separately authorized. No new sources or videos are permitted; direct North American Switch verification must never be claimed without evidence.
 
