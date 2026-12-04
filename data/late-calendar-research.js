@@ -427,7 +427,7 @@ const lateCalendarResearchMeta = {
   targetCells:936,
   classifiedCells:936,
   remainingUnclassifiedCells:0,
-  statusCounts:{not_researched:0,indexed_unverified:38,verified_no_entry:624,conditional_entry:81,source_conflict:3,save_dependent:3,source_cross_checked:187},
+  statusCounts:{not_researched:0,indexed_unverified:38,verified_no_entry:624,conditional_entry:91,source_conflict:3,save_dependent:3,source_cross_checked:187},
   provenanceRegistry:"All source IDs resolve to unique entries in SOURCES.md.",
   scope:"December 1–26 and 31, January 1–4/6/9–31, February 1–15, March 19–20",
   status:"source_scoped_research_batch",
