@@ -397,7 +397,7 @@ lateCalendarResearchDateLabels.forEach(date=>{
       applicability:"conditional",
       value:decemberCandidates.map(([job,slot])=>({job,slot:slot==="Afternoon"?"day":"night",condition:notes[job]+(selectedRoute&&selectedRoute.includes(job)?"; selected-route XBSX walkthrough also lists this example":"")})),
       detail:"Recurring weekly external-job candidates are matched to this date's weekday using existing English job references. This is not a guarantee that the player's save has an available slot or accepted job. Check the actual free-time slot, job-board application/acceptance, social-stat requirements and weather for Day Care. Pub Dishwasher's stat gate remains disputed. At-home desk work is excluded from this category.",
-      sources:[...new Set([...decemberJobCandidateSourceIds,"goldenCalendar",...lateCalendarResearchMonthSourceIds(date)])]
+      sources:[...new Set([...decemberJobCandidateSourceIds,...lateCalendarResearchMonthSourceIds(date)])]
     });
   } else {
     const weekday=new Date(date+"T00:00:00Z").getUTCDay();
