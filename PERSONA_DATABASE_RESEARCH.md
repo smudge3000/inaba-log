@@ -1817,3 +1817,68 @@ All 63 high-level skill names now have:
 The remaining skill work is inheritance eligibility and profile-specific transfer restrictions, exact detail reconciliation (including Evade Physical), and direct platform validation. The 12 index-only skills have baseline effects and card routes through the Skill Cards table, but still lack dedicated individual skill pages.
 
 **Canonical status unchanged:** all 63 skill definitions remain absent from `data/persona-skills.js`. No canonical data or application code was modified.
+
+
+## 38. Inheritance category crosswalk for the 39 level-56–70 profiles (2026-12-04)
+
+The English-language P4G inheritance matrix on the already-registered Megami Tensei Wiki was reopened and applied to the 39 profile inheritance types recorded in section 22. It provides category-level eligibility, not a complete per-skill exception list.
+
+### 38.1 Profile inheritance types
+
+| Inheritance type | Profiles in this batch |
+|---|---|
+| Fire (6) | Shiki-Ouji; Uriel; Jinn; Mara; Hell Biker; Surt |
+| Recovery (7) | Taowu; Garuda; Kingu; Hariti; Cybele; Melchizedek; Horus |
+| Ice (3) | Sui-Ki; Byakko; Lakshmi |
+| Physical (4) | Ananta; Siegfried; Barong; Seiten Taisei |
+| Dark (3) | White Rider; Chernobog; Belial |
+| Light (3) | Anubis; Daisoujou; Masakado |
+| Electric (6) | Mother Harlot; Belphegor; Thor; Kartikeya; Tzitzimitl; Hachiman |
+| Wind (3) | Jatayu; Atropos; Seth |
+| Ailment (2) | Nebiros; Yurlungur |
+| Almighty (1) | Trumpeter |
+| Support (1) | Alilat |
+
+### 38.2 English P4G category-eligibility matrix
+
+| Persona inheritance type | Physical | Fire | Ice | Electric | Wind | Almighty | Light | Dark | Ailment | Recovery | Support | Passive |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Physical | ✓ | ✗ | ✗ | ✗ | ✗ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ |
+| Fire | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Ice | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Electric | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Wind | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Almighty / Support | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Light | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✓ | ✓ |
+| Dark | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✗ | ✓ | ✓ |
+| Recovery | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ |
+| Ailment | **No row in the English P4G chart** | | | | | | | | | | | |
+
+The P4G chart explicitly combines Almighty and Support inheritance types as functionally the same in Golden; therefore Trumpeter and Alilat use the combined row. The separate skill category “Support” remains a category column and must not be confused with the Persona's inheritance type.
+
+### 38.3 Skill-category distribution for the 63 catalogue gaps
+
+| Skill category | Count | Names |
+|---|---:|---|
+| Physical | 16 | Aeon Rain; Akasha Arts; Arrow Rain; Blight; Brave Blade; Deathbound; God's Hand; Mustard Bomb; Myriad Arrows; Poison Arrow; Primal Force; Rainy Death; Tempest Slash; Vicious Strike; Virus Wave; Vorpal Blade |
+| Fire | 2 | Maragidyne; Ragnarok |
+| Ice | 2 | Bufudyne; Mabufudyne |
+| Electric | 2 | Maziodyne; Thunder Reign |
+| Wind | 2 | Garudyne; Magarudyne |
+| Light | 2 | Mahamaon; Samsara |
+| Dark | 1 | Mamudoon |
+| Almighty | 2 | Megidola; Megidolaon |
+| Recovery | 3 | Amrita; Mediarahan; Samarecarm |
+| Support | 7 | Debilitate; Heat Riser; Makarakarn; Marakunda; Rebellion; Revolution; Wind Break |
+| Passive | 24 | Absorb Fire; Absorb Physical; Absorb Wind; Arms Master; Auto-Masuku; Auto-Mataru; Elec Amp; Endure Dark; Endure Light; Enduring Soul; Evade Physical; Growth 3; High Counter; Ice Amp; Invigorate 3; Null Exhaust; Null Light; Null Physical; Regenerate 3; Repel Elec; Repel Light; Repel Wind; Spell Master; Wind Amp |
+| **Total** | **63** | |
+
+### 38.4 Unresolved Ailment-type inheritance
+
+The English P4G chart contains an Ailment skill-category column but no Ailment Persona-inheritance row. The two Ailment-type profiles in this batch are Nebiros and Yurlungur. Their skill-category eligibility therefore remains unverified from the allowed English source set. The previously registered Japanese ibunroku chart is not used in this continuation because the current instruction restricts research to English-language sources. Do not promote the Ailment profiles based on the earlier provisional Japanese-source mapping.
+
+### 38.5 What this does and does not establish
+
+For the 37 profiles whose inheritance type has a row in the English P4G chart, the category-level eligibility matrix is now source-mapped. The 63 missing skill definitions have their categories recorded in section 38.3, so the category-level rules can be applied without guessing. However, the matrix does not prove every individual skill has no exception, and the two Ailment-type profiles remain unresolved. Per-skill inheritance exceptions and direct NA Switch validation remain open.
+
+**Completion effect: none.** This does not mark any Persona profile complete. The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits, 41 individual-form audits and 113/205 overall.

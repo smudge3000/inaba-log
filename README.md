@@ -916,3 +916,8 @@ All 63 names absent from the canonical catalogue now have baseline MTWildwood P4
 ## High-level Skill Card research — 2026-12-04
 
 The registered P4G Skill Cards list now provides a source-level card crosswalk for all 63 skills missing from the canonical catalogue: 55 have cards with price/rank/Chagall source; eight have no card listed. Special first acquisition: Absorb Physical and Rebellion are Shuffle-Time-only; Debilitate and Heat Riser are Chagall-only; Auto-Mataru also appears in Tanaka Sunday TV shopping. This is P4G-wide wiki data, not direct Switch validation. See section 37.
+
+
+## Inheritance category crosswalk — 2026-12-04
+
+The English P4G inheritance matrix now maps category eligibility for 37/39 profiles in the 56–70 band. Almighty and Support Persona inheritance types share one P4G row. Nebiros and Yurlungur are Ailment type, for which the English chart has no inheritance row; the Japanese chart was not used under the English-only source rule. Per-skill exceptions and direct Switch validation remain open. See section 38.

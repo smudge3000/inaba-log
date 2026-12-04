@@ -3658,3 +3658,8 @@ The final ten dedicated MTWildwood P4G skill pages have been transcribed in sect
 ## Skill Card acquisition crosswalk — 63 high-level skills (2026-12-04)
 
 The existing [Skill Cards in Persona 4 Golden](https://megatenwiki.com/wiki/Skill_Cards_in_Persona_4_Golden) source was cross-checked against all 63 skill names missing from the canonical catalogue. It lists cards for 55 and explicitly omits skills without cards; eight are therefore no-card in this source: Null Exhaust, Null Light, Null Physical, Ragnarok, Repel Elec, Repel Wind, Samsara and Thunder Reign. The 55 card entries provide price, Shuffle Time rank and/or Chagall Persona level. Special first-acquisition notes: Absorb Physical and Rebellion are Shuffle-Time-only; Debilitate and Heat Riser are Chagall-only; Auto-Mataru is also available from Tanaka Sunday TV shopping. Full crosswalk in section 37 of PERSONA_DATABASE_RESEARCH.md. Source is P4G-wide, based on the 2012 Japanese guide, not direct Switch capture.
+
+
+## P4G inheritance matrix application to level-56–70 profiles — 2026-12-04
+
+The registered English Megami Tensei Wiki P4G inheritance matrix was applied to the 39 profiles' inheritance types in section 38 of PERSONA_DATABASE_RESEARCH.md. It maps category eligibility for 37 profiles. Almighty and Support Persona inheritance types share one row in Golden. The English matrix has no Ailment inheritance-type row, leaving Nebiros and Yurlungur unresolved. The Japanese ibunroku chart was not used in this continuation due the English-only source rule. Category eligibility does not rule out individual skill exceptions.

@@ -1932,3 +1932,8 @@ Skill definition source coverage: 63/63 baseline index entries; 51/63 dedicated 
 ## High-level Skill Card crosswalk — 2026-12-04
 
 All 63 missing skill names have a source-level Skill Card determination: 55 listed cards with price/rank/Chagall source, eight no-card skills. First-acquisition exceptions are recorded (Shuffle-Time-only, Chagall-only, Tanaka additional purchase). See section 37. Direct NA Switch verification and skill inheritance remain open.
+
+
+## Inheritance category crosswalk — 2026-12-04
+
+Category-level inheritance eligibility is mapped for 37/39 profiles from the registered English P4G matrix. The two Ailment-type profiles remain unresolved because the English chart has no Ailment inheritance row; do not use Japanese sources under the current source rule. Per-skill exceptions remain open. See section 38.
