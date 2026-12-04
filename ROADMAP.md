@@ -1877,3 +1877,8 @@ MTWildwood explicit P4G sections independently corroborate base level, Arcana, f
 ## Roster-count correction — Thor identified (2026-12-04)
 
 The registered P4G roster explicitly lists Thor (Chariot, level 65), resolving the earlier 38-versus-39 discrepancy. The 56–70 band contains 39 standalone identities. MTWildwood independently corroborates 38/39 profile summaries; Lakshmi is the one inaccessible page. No profile is marked complete; research and checklist counts remain unchanged.
+
+
+## Level-55 Persona extraction update — 2026-12-04
+
+Abaddon, Niddhoggr and Kumbhanda now have direct stat, affinity and natural-skill extraction and independent MTWildwood P4G comparison. Sixteen of 17 standalone 49–55 profiles have these combat fields transcribed; Tam Lin's individual page remains inaccessible, though its special-fusion ingredients are confirmed. Keep the three level-55 Fortune evolution forms as separate audits. No profile promotion or count change.

@@ -861,3 +861,8 @@ High-count recipe lists remain a retrieval limitation: static VelvetCalc pages s
 ## Roster-count correction — Thor identified (2026-12-04)
 
 The earlier 38-profile pass missed **Thor (Chariot, level 65)**. The registered P4G roster explicitly lists him, resolving the 38-versus-39 discrepancy. The 56–70 interval contains 39 standalone identities; 38/39 have accessible independent MTWildwood P4G profile sections with matching level, Arcana, base stats and affinities. Lakshmi is the only inaccessible MTWildwood page. Batch completion counts remain 0 complete, 18 partial rows, 39 row-level audits and 41 individual-form audits remaining; overall coverage 113/205.
+
+
+## Level-55 Persona extraction update — 2026-12-04
+
+Abaddon, Niddhoggr and Kumbhanda now have direct stat, affinity and natural-skill extraction plus MTWildwood P4G cross-checks. Sixteen of the 17 standalone 49–55 profiles now have these combat fields transcribed; Tam Lin's individual page remains inaccessible, though its special-fusion ingredient set is confirmed. The three level-55 Fortune party-evolution forms remain separate profile audits. No profile is complete; batch counts remain 0 complete / 18 partial roster rows / 39 row audits / 41 individual-form audits remaining, with overall coverage 113/205.

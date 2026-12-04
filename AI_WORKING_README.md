@@ -2803,3 +2803,8 @@ High-count recipe pairs are not fully text-accessible: static pages show samples
 ## Roster-count correction — Thor is the missing 39th profile (2026-12-04)
 
 The registered Megami Tensei Wiki roster explicitly lists Thor (Chariot, level 65), resolving the earlier 38-versus-39 discrepancy. Thor's VelvetCalc and MTWildwood P4G pages were opened; base level, Arcana, stats, affinities and visible natural skill progression align. The corrected 56–70 band contains 39 standalone profiles. MTWildwood P4G sections corroborate 38/39 profiles; Lakshmi's page remains inaccessible. The existing 57-row / 59-form denominator and completion counts remain unchanged: 0 complete, 18 partial rows, 39 row-level audits and 41 individual-form audits remaining; 113/205 overall.
+
+
+## Level-55 profile extraction addendum — 2026-12-04
+
+Abaddon, Niddhoggr and Kumbhanda now have direct stat, affinity and natural-skill extraction and MTWildwood P4G cross-checks. Sixteen of the 17 standalone 49–55 profiles have these combat fields transcribed. Tam Lin's individual page remains inaccessible; its special-fusion ingredient set is confirmed. Keep the three level-55 Fortune party-evolution forms separate. No profile is complete. Existing counts remain 0 complete, 18 partial roster rows, 39 row audits, 41 individual-form audits, 113/205 overall.

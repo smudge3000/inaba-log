@@ -1382,3 +1382,52 @@ The registered Megami Tensei Wiki roster table explicitly lists **Thor — Chari
 The 39-row roster denominator is now reconciled. **38/39** level-56–70 standalone profile pages have an accessible independent MTWildwood P4G section with matching base level, Arcana, five stats and seven affinities; Lakshmi remains the only inaccessible independent page. This does not mean the 39 profiles are complete: high-count recipe pairs, complete skill inheritance/card acquisition routes, ingredient acquisition conditions and Switch validation remain outstanding.
 
 **Updated batch status remains unchanged:** 0 fully researched profiles; 18 partially reviewed roster rows; 39 row-level full audits outstanding; 41 individual-form audits outstanding after expanding the grouped Fortune evolution row; overall coverage 113/205. The roster count is reconciled, but no profile is promoted to complete.
+
+
+## 26. Remaining direct 49–55 combat profiles — Abaddon, Niddhoggr and Kumbhanda (2026-12-04)
+
+This pass completes the direct source-page extraction of the three remaining accessible standalone level-55 profiles in the 49–55 band. It reuses the already-registered VelvetCalc P4G calculator and the existing MTWildwood Persona Wiki. Their P4G sections agree on base level, Arcana, five stats, seven affinities and the visible natural-skill progression.
+
+### 26.1 Combat profiles and natural progression
+
+| Persona | Base level / Arcana | STR / MAG / END / AGI / LUK | Phys | Fire | Ice | Elec | Wind | Light | Dark | Inheritance |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Abaddon | 55 / Tower | 43 / 27 / 50 / 23 / 29 | – | Nul | Str | – | – | Wk | Rpl | Ailment |
+| Niddhoggr | 55 / Hermit | 23 / 41 / 35 / 31 / 42 | – | – | Nul | – | – | Wk | Nul | Dark |
+| Kumbhanda | 55 / Jester | 37 / 36 / 35 / 44 / 20 | – | Drn | – | – | Wk | – | – | Fire |
+
+Affinity notation: Wk = weak, Str = resist, Nul = null, Rpl = repel, Drn = absorb, dash = normal.
+
+**Abaddon — innate:** Old One (Ailment, 12 SP, 50% Enervation, all foes); Mudoon (Dark, 15 SP, 60% single-target instant-kill); Arrow Rain (Physical, 20% HP, 80 power, two hits, 75% accuracy, all foes). **Natural:** level 56 Agidyne (Fire, 12 SP, 160 power, one foe); 57 Endure Light (passive, guaranteed survival against Light instant-kill); 60 Tetra Break (Support, 18 SP, removes Tetrakarn from all foes); 62 Null Physical (passive, nullifies Physical damage).
+
+**Niddhoggr — innate:** Mamudoon (Dark, 34 SP, 60% instant-kill, all foes); Evil Smile (Ailment, 12 SP, 40% Fear, all foes). **Natural:** level 57 Ghastly Wail (Dark, 28 SP, guaranteed instant-kill against Feared foes); 58 Bufudyne (Ice, 12 SP, 160 power, one foe); 59 Stagnant Air (Almighty, 5 SP, raises ailment susceptibility for three turns); 60 Resist Physical (passive, Physical damage taken ×0.5); 61 Ice Boost (passive, Ice damage ×1.25).
+
+**Kumbhanda — innate:** Agidyne (Fire, 12 SP, 160 power, one foe); Auto-Masuku (passive, begins battle with Masukukaja). **Natural:** level 56 Alertness (passive, lowers ambush chance); 58 Fire Amp (passive, Fire damage ×1.5); 59 Resist Elec (passive, Electric damage taken ×0.5); 60 Deathbound (Physical, 20% HP, 145 power, 80% accuracy, all foes); 61 Regenerate 2 (passive, 4% HP each turn).
+
+### 26.2 Recipe coverage
+
+| Persona | Normal recipe count | Visible recipe coverage | Easiest displayed pair | Minimum protagonist level |
+|---|---:|---|---|---:|
+| Abaddon | 6 | All six pairs displayed | Cu Chulainn + Mara | 55 |
+| Niddhoggr | 183 | Easiest 25 only | Seiryu + Throne | 55 |
+| Kumbhanda | 6 | All six pairs displayed | Baphomet + Chernobog | 55 |
+
+Abaddon's six displayed pairs: Cu Chulainn + Mara; Cu Chulainn + Masakado; Mara + Masakado; Taotie + Yoshitsune; Cu Chulainn + Yoshitsune; Taotie + Shiva.
+
+Kumbhanda's six displayed pairs: Baphomet + Chernobog; Loa + Seiten Taisei; Baphomet + Seiten Taisei; Chernobog + Seiten Taisei; Pale Rider + Magatsu-Izanagi; Loa + Magatsu-Izanagi.
+
+Niddhoggr's page reports 183 valid normal pairs but displays only the 25 easiest. The full list is not transcribed. The displayed total is source-reported, not independently regenerated.
+
+### 26.3 Independent source comparison
+
+- [Abaddon — MTWildwood P4G section](https://persona.mtwildwood.net/personas/abaddon/): explicit P4G stats, affinities and natural progression align with VelvetCalc. The page begins with Persona 3 Portable; only the P4G section was used.
+- [Niddhoggr — MTWildwood P4G section](https://persona.mtwildwood.net/personas/niddhoggr/): explicit P4G stats, affinities and natural progression align with VelvetCalc. The separate original Persona 4 section was not substituted for the P4G section.
+- [Kumbhanda — MTWildwood P4G section](https://persona.mtwildwood.net/personas/kumbhanda/): explicit P4G stats, affinities and natural progression align with VelvetCalc. The page begins with Persona 3 Portable; only the P4G section was used.
+
+These are Steam-based MTWildwood data, not direct North American Switch capture. No disagreement was found in the compared fields. The three profiles still lack complete individual inheritance restrictions, full skill-card acquisition paths, complete Shuffle Time/dungeon encounter conditions and direct Switch verification. Abaddon and Kumbhanda have all six normal recipe pairs displayed by the calculator; this does not independently verify their in-game validity. Niddhoggr's full recipe list remains inaccessible through the static page.
+
+### 26.4 49–55 standalone profile extraction status
+
+Sixteen of the 17 standalone profiles at base levels 49–55 now have direct stat, affinity and natural-skill extraction in sections 20, 21 and 26. Tam Lin remains the exception: its individual VelvetCalc profile page could not be retrieved. Its four-ingredient special-fusion set is confirmed in section 23, but its other profile fields remain incomplete. The three level-55 Fortune party-evolution forms remain three separate individual profile audits and have not been merged into Tam Lin or into one generic row.
+
+**Completion effect: none.** No profile is promoted to complete. The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after the grouped evolution expansion. Overall coverage remains 113/205. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
