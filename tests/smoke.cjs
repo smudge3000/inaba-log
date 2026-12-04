@@ -1260,7 +1260,8 @@ check('All 936 late-game date/category cells have an explicit evidence classific
 check('The late-game evidence batch has no blank or missing category records',lateDateLabels.every(d=>a.lateCalendarResearchDates[d]&&a.calendarCoverageForDate(d).categories.length===13));
 check('Late-game Social Link candidate references preserve day/night and special-activity distinctions',lateDateLabels.every(d=>a.lateCalendarResearchDates[d].socialLinkCandidates&&Array.isArray(a.lateCalendarResearchDates[d].socialLinkCandidates.night)&&Array.isArray(a.lateCalendarResearchDates[d].socialLinkCandidates.study)));
 const lateStatusCounts=Object.fromEntries(Object.entries(lateResearchRows.reduce((o,x)=>(o[x.status]=(o[x.status]||0)+1,o),{})));
-const priorStatusCounts=Object.fromEntries(Object.entries(fullCoverageSummary.byStatus).map(([k,v])=>[k,v-(earlyStatusCounts[k]||0)-(lateStatusCounts[k]||0)]));
+const lateCentralStatusCounts=Object.fromEntries(Object.entries(lateDateRows.reduce((o,x)=>(o[x.status]=(o[x.status]||0)+1,o),{})));
+const priorStatusCounts=Object.fromEntries(Object.entries(fullCoverageSummary.byStatus).map(([k,v])=>[k,v-(earlyStatusCounts[k]||0)-(lateCentralStatusCounts[k]||0)]));
 check('Late-game 936-cell evidence totals remain stable',lateStatusCounts.verified_no_entry===676&&lateStatusCounts.source_cross_checked===135&&lateStatusCounts.conditional_entry===81&&lateStatusCounts.indexed_unverified===38&&lateStatusCounts.source_conflict===3&&lateStatusCounts.save_dependent===3&&!lateStatusCounts.not_researched);
 check('Late-game research metadata reconciles with all 936 classified cells',a.lateCalendarResearchMeta?.classifiedCells===936&&a.lateCalendarResearchMeta?.remainingUnclassifiedCells===0&&Object.entries(a.lateCalendarResearchMeta.statusCounts||{}).every(([k,v])=>v===(lateStatusCounts[k]||0)));
 const lateSourceRegistryRows=sources.split('\n').filter(line=>line.startsWith('| `')).map(line=>line.split('`')[1]);
