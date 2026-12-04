@@ -921,3 +921,8 @@ The registered P4G Skill Cards list now provides a source-level card crosswalk f
 ## Inheritance category crosswalk — 2026-12-04
 
 The English P4G inheritance matrix now maps category eligibility for 37/39 profiles in the 56–70 band. Almighty and Support Persona inheritance types share one P4G row. Nebiros and Yurlungur are Ailment type, for which the English chart has no inheritance row; the Japanese chart was not used under the English-only source rule. Per-skill exceptions and direct Switch validation remain open. See section 38.
+
+
+## Persona acquisition-route update — 2026-12-04
+
+Roster-level availability is now recorded for all 39 level-56–70 profiles: 26 have dungeon locations, 13 are listed as Fusion. The existing research table records normal recipe counts/easiest pairs and Trumpeter's fixed special fusion; Cybele's Lovers Rank 10 gate is noted. The roster source has no floor-level encounter details, so none are inferred. See section 39.

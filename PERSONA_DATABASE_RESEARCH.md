@@ -1882,3 +1882,56 @@ The English P4G chart contains an Ailment skill-category column but no Ailment P
 For the 37 profiles whose inheritance type has a row in the English P4G chart, the category-level eligibility matrix is now source-mapped. The 63 missing skill definitions have their categories recorded in section 38.3, so the category-level rules can be applied without guessing. However, the matrix does not prove every individual skill has no exception, and the two Ailment-type profiles remain unresolved. Per-skill inheritance exceptions and direct NA Switch validation remain open.
 
 **Completion effect: none.** This does not mark any Persona profile complete. The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits, 41 individual-form audits and 113/205 overall.
+
+
+## 39. Dungeon availability and acquisition-route crosswalk — all 39 profiles (2026-12-04)
+
+The registered English Megami Tensei Wiki page [Personas in Persona 4 Golden](https://megatenwiki.com/wiki/Personas_in_Persona_4_Golden) was checked against the 39 level-56–70 profiles. It provides Persona level and either dungeon location(s) or “Fusion”. The existing section22 table supplies normal recipe counts and easiest displayed pairs, or the fixed special-fusion recipe.
+
+| Persona | Roster-listed availability |
+|---|---|
+| Shiki-Ouji | Heaven; Magatsu Inaba |
+| Taowu | Heaven; Magatsu Inaba |
+| Garuda | Heaven; Magatsu Inaba |
+| Sui-Ki | Heaven; Magatsu Inaba |
+| Uriel | Heaven; Magatsu Inaba |
+| Ananta | Fusion |
+| White Rider | Heaven; Magatsu Inaba |
+| Kingu | Fusion |
+| Hariti | Heaven; Magatsu Inaba |
+| Anubis | Fusion |
+| Mother Harlot | Heaven; Magatsu Inaba |
+| Daisoujou | Heaven; Magatsu Inaba |
+| Belphegor | Heaven; Magatsu Inaba |
+| Jatayu | Heaven; Magatsu Inaba |
+| Jinn | Magatsu Inaba |
+| Mara | Fusion |
+| Byakko | Magatsu Inaba |
+| Chernobog | Magatsu Inaba; Hollow Forest |
+| Nebiros | Magatsu Inaba; Hollow Forest |
+| Siegfried | Magatsu Inaba; Hollow Forest |
+| Cybele | Fusion; Lovers Social Link Rank 10 |
+| Barong | Magatsu Inaba; Hollow Forest |
+| Atropos | Fusion |
+| Thor | Magatsu Inaba; Hollow Forest |
+| Lakshmi | Fusion |
+| Melchizedek | Magatsu Mandala; Hollow Forest; Yomotsu Hirasaka |
+| Hell Biker | Magatsu Mandala; Hollow Forest; Yomotsu Hirasaka |
+| Kartikeya | Magatsu Mandala; Hollow Forest; Yomotsu Hirasaka |
+| Trumpeter | Fusion; fixed special fusion |
+| Belial | Magatsu Mandala; Hollow Forest; Yomotsu Hirasaka |
+| Horus | Magatsu Mandala; Hollow Forest; Yomotsu Hirasaka |
+| Seiten Taisei | Fusion |
+| Seth | Fusion |
+| Surt | Magatsu Mandala; Hollow Forest; Yomotsu Hirasaka |
+| Masakado | Fusion |
+| Yurlungur | Magatsu Mandala; Hollow Forest; Yomotsu Hirasaka |
+| Tzitzimitl | Magatsu Mandala; Hollow Forest; Yomotsu Hirasaka |
+| Alilat | Fusion |
+| Hachiman | Magatsu Mandala; Hollow Forest; Yomotsu Hirasaka |
+
+**Availability summary:** 26 profiles have at least one roster-listed dungeon location; 13 are listed as Fusion. The roster page does not supply floor-level encounter details, so no floors are inferred. “Fusion” is not treated as “special fusion”: the section22 table shows normal recipe counts for 38 profiles, while Trumpeter alone is recorded as a fixed six-Persona special fusion. Cybele's roster note explicitly requires Lovers Rank 10. The exact normal recipe counts and easiest displayed pairs remain in section 22.
+
+This establishes a source-level acquisition route for all 39 profiles: dungeon availability or Fusion, plus the already-recorded normal recipe/easiest pair or fixed special recipe. It does not complete full recipe-pair enumeration, fusion-level gates, Shuffle Time rank details, or direct North American Switch validation. Keep dungeon names as metadata and respect the player's spoiler boundary in any player-facing surface.
+
+**Completion effect: none.** The acquisition/availability field now has a source-level entry for all 39 profiles, but other checklist requirements remain open. The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits, 41 individual-form audits and 113/205 overall.

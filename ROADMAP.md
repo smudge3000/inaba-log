@@ -1937,3 +1937,8 @@ All 63 missing skill names have a source-level Skill Card determination: 55 list
 ## Inheritance category crosswalk — 2026-12-04
 
 Category-level inheritance eligibility is mapped for 37/39 profiles from the registered English P4G matrix. The two Ailment-type profiles remain unresolved because the English chart has no Ailment inheritance row; do not use Japanese sources under the current source rule. Per-skill exceptions remain open. See section 38.
+
+
+## Persona acquisition-route update — 2026-12-04
+
+Source-level availability is mapped for all 39 profiles: 26 dungeon-available, 13 Fusion-listed. Recipe counts/easiest pairs and the fixed Trumpeter special fusion remain in section 22. No floor-level encounter data is supplied by the roster source. Full recipe-pair and direct Switch validation remain open.

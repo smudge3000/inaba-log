@@ -3663,3 +3663,8 @@ The existing [Skill Cards in Persona 4 Golden](https://megatenwiki.com/wiki/Skil
 ## P4G inheritance matrix application to level-56–70 profiles — 2026-12-04
 
 The registered English Megami Tensei Wiki P4G inheritance matrix was applied to the 39 profiles' inheritance types in section 38 of PERSONA_DATABASE_RESEARCH.md. It maps category eligibility for 37 profiles. Almighty and Support Persona inheritance types share one row in Golden. The English matrix has no Ailment inheritance-type row, leaving Nebiros and Yurlungur unresolved. The Japanese ibunroku chart was not used in this continuation due the English-only source rule. Category eligibility does not rule out individual skill exceptions.
+
+
+## Persona availability crosswalk — level-56–70 profiles (2026-12-04)
+
+The registered English [Personas in Persona 4 Golden](https://megatenwiki.com/wiki/Personas_in_Persona_4_Golden) roster was checked for all 39 profiles in the 56–70 band. It lists 26 as dungeon-available and 13 as Fusion; the source does not give floor-level encounter detail. Section 39 of PERSONA_DATABASE_RESEARCH.md records each location. Section 22 retains normal recipe counts/easiest pairs and Trumpeter's fixed special recipe. Cybele's Lovers Rank 10 gate is explicitly noted by the roster.

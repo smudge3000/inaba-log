@@ -2863,3 +2863,8 @@ The registered P4G Skill Cards list has been crosswalked against all 63 high-lev
 ## Inheritance matrix checkpoint — 2026-12-04
 
 The registered English P4G inheritance matrix maps category eligibility for 37/39 profiles. Almighty and Support inheritance types share one row. Nebiros and Yurlungur are Ailment type and remain unresolved because the English matrix has no Ailment row; do not use the Japanese ibunroku chart under the current English-only instruction. See section 38. No profile promotion.
+
+
+## Persona acquisition-route checkpoint — 2026-12-04
+
+All 39 profiles now have roster-listed availability: 26 dungeon locations, 13 Fusion. Section 22 has recipe counts/easiest pairs and Trumpeter's fixed special fusion; Cybele's Lovers Rank 10 gate is noted. The roster source provides no floor-level detail. Do not invent floors; full recipe pairs and Switch validation remain open.
