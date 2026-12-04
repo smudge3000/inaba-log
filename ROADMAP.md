@@ -2,7 +2,7 @@
 
 ## Active next research track — complete Persona Database
 
-The next research track is the **full 205-Persona compendium**, not a level-1–40-only milestone. The existing 90 detailed profiles and 115 summary-only entries are retained. The 11 profiles from the prior text-only batch at base levels 41–44 are carried forward as complete and must not be repeated. Current research coverage is **110/205**, with **95 remaining**; nine new profiles at levels 45–47 have been added to the log.
+The next research track is the **full 205-Persona compendium**, not a level-1–40-only milestone. The existing 90 detailed profiles and 115 summary-only entries are retained. The 11 profiles from the prior text-only batch at base levels 41–44 are carried forward as complete and must not be repeated. Current research coverage is **113/205**, with **92 remaining**; 12 additional profiles across levels 45–48 have been researched in the log.
 
 Current progress and detailed notes: [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md). The log includes 23 Arcana Rank-10 Social Link reward Personas and seven party-member Persona evolution chains as required subsets of the same target.
 
