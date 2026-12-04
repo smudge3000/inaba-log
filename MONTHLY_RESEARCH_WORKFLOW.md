@@ -1,3 +1,17 @@
+# Superseding December status — 2026-12-04
+
+**December formal research gate: PASS. Player-facing walkthrough readiness: NOT PASSED. December remains OPEN.**
+
+The actual branch head at the start of this documentation follow-up was `d94990a955d402716b99eeae05dba6833fa2aeed`; Actions #2309 (run `47408608683`) passed on that exact commit. The formal December matrix has 351/351 applicable cells classified and zero `not_researched` rows. Current December counts are 27 `indexed_unverified`, 218 `verified_no_entry`, 58 `conditional_entry`, 1 `source_conflict`, 2 `save_dependent` and 45 `source_cross_checked`; 52 fixed skips remain separately not applicable. Central coverage is 3,978 cells across 306 reachable dates: 471 / 825 / 1,840 / 350 / 89 / 20 / 383 in the standard status order. Any older 92-gap December snapshot below is superseded.
+
+This follow-up reviewed the existing Quest Compendium December/Marie pages and registered Megami Tensei Wiki shop references. Daily NPC/activity rosters remain incomplete; quest/item acquisition routes remain partial; shop coverage now has a partial standing-stock baseline, but no complete December inventory snapshot exists and Daidara's itemized page is offline. IGN remains primary when accessible, but relevant December day pages remain inaccessible. No direct North American Switch date-by-date capture is established.
+
+Manual mobile/tablet/desktop viewport, touch, keyboard traversal and screen-reader QA remain outstanding. Automated focus/target/wrapping assertions do not count as manual QA. Continue evidence and documentation only. Do not begin UI/content implementation until player-facing readiness passes and the user explicitly authorizes the transition. Do not alter PR #87, merge, deploy or publish.
+
+The documentation follow-up commits are being checked by automatic Actions. The latest final-head run is tracked separately in the current chat; do not treat a queued or in-progress run as a pass.
+
+---
+
 **Verified checkpoint before this documentation-only follow-up — 2026-12-04:** Branch head `707f68e10d9caa425ba8bf5c49f79a497aaeea0d` was confirmed, and exact-head GitHub Actions **#2274** (run `47401185361`) completed with conclusion **success** on that commit. An additional direct-URL retrieval retry against already-registered December references found the same access limitation: the four IGN December day pages, three TenSquare3/GameFAQs pages (December walkthrough, Daily Fusion Forecast and Social Activities Breakdown), and Neoseeker December remained inaccessible. No manual smoke test was run or rerun. December remains OPEN: 92 applicable research rows remain `not_researched`, and player-facing readiness remains NOT PASSED. No new source was discovered or used; no code, canonical data, classifications, central aggregates, UI, tests or save structures are changed. PR #87 remains untouched; no merge, deployment or publication.
 
 **Authority:** This document governs future month-by-month calendar research and supersedes older handoff instructions that imply reopening April/May or advancing after partial category passes.
