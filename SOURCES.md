@@ -3557,3 +3557,15 @@ The level-47 batch used only the already-registered Megami Tensei Wiki, MTWildwo
 - [Megami Tensei Wiki — Skill Cards in Persona 4 Golden](https://megatenwiki.com/wiki/Skill_Cards_in_Persona_4_Golden)
 
 The 205-Persona scope explicitly includes 23 Arcana Rank-10 Social Link reward Personas and seven party-member Persona evolution chains. See PERSONA_DATABASE_RESEARCH.md for the complete spoiler-sensitive crosswalk. Preserve the World/New Game Plus result as a separate acquisition gate. No new source site was added, and no direct North American Switch verification is claimed.
+
+
+## Persona database research source use — level 48 batch (2026-12-04)
+
+The level-48 profile batch reused only source sites already registered in this document. No new source site or source class was added.
+
+- [Megami Tensei Wiki — Personas in Persona 4 Golden](https://megatenwiki.com/wiki/Personas_in_Persona_4_Golden): roster identity, Arcana, base level, listed Shuffle Time locations, Social Link reward and party-form crosswalk.
+- [MTWildwood — Kikuri-Hime](https://persona.mtwildwood.net/personas/kikuri-hime/), [Kurama Tengu](https://persona.mtwildwood.net/personas/kurama-tengu/) and [Girimehkala](https://persona.mtwildwood.net/personas/girimehkala/): P4G-specific profile, stats, affinities and natural skill progression. MTWildwood explicitly identifies its P4G data as Steam-based; this is not direct Switch evidence.
+- [VelvetCalc — Kikuri-Hime](https://velvetcalc.com/p4g/persona/kikuri-hime/), [Kurama Tengu](https://velvetcalc.com/p4g/persona/kurama-tengu/) and [Girimehkala](https://velvetcalc.com/p4g/persona/girimehkala/): P4G inheritance type, fusion-result recipe count, visible easiest pairs, stats, affinities and skill effects. Static profile pages expose only the easiest 25 recipes, not the full pair sets.
+- [Megami Tensei Wiki — Skill Cards in Persona 4 Golden](https://megatenwiki.com/wiki/Skill_Cards_in_Persona_4_Golden): skill-card price, Shuffle Time rank, Chagall donor and card-list coverage. The page explicitly omits skills without cards; no-entry findings are scoped to this registered list.
+
+The batch preserves a Power Charge effect disagreement between MTWildwood and VelvetCalc rather than silently selecting a multiplier. Chagall donor-level notation is retained as published and is not assumed to equal the donor Persona's base level. The full findings and per-profile citations are in [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md). No direct North American Nintendo Switch verification is claimed.
