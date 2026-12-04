@@ -1828,3 +1828,8 @@ The next research batch is the four unresearched profiles at base level 47. See 
 - The 90 canonical profile records remain unchanged. The 11 prior text-only profiles remain carried forward; 12 new profiles are documented in the research log.
 - Social Link scope remains explicit: 23 Arcana Rank-10 reward Personas and seven party-member Persona evolution chains are subsets of the same 205 target.
 - Remaining work: full recipe extraction/validation, complete card acquisition normalization, missing skill definitions, inheritance edge cases, source-backed inherited-skill chains and the separate fusion-mechanics audit. Research remains documentation-only; no canonical data, app/UI, tests, save structures, PRs or deployments changed.
+
+
+## Persona research update — grouped 49–70 source audit (2026-12-04)
+
+The detailed research log now contains an expanded source-audit checkpoint for the active 57-entry batch. Overall coverage remains **113/205** (92 remaining); **0/57** profiles in the batch meet the complete standard, with **18 partially reviewed** and **39 requiring full profile audit** under the current handoff classification. The log records source-reported recipe counts for the preliminary 49–55 interval, separates fixed special-fusion results from normal two-Persona counts, and flags a roster/crosswalk denominator reconciliation still required. These source checks do not count as completed profiles. All remaining profile fields, skill-card acquisition, per-skill inheritance, complete recipe extraction, prerequisites and Social Link/evolution gates remain open. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed.
