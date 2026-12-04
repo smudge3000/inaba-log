@@ -2,12 +2,12 @@
 
 ## Active next research track — complete Persona Database
 
-The next research track is the **full 205-Persona compendium**, not a level-1–40-only milestone. The existing 90 detailed profiles and 115 summary-only entries are retained. The 11 profiles from the prior text-only batch at base levels 41–44 are carried forward as complete and must not be repeated.
+The next research track is the **full 205-Persona compendium**, not a level-1–40-only milestone. The existing 90 detailed profiles and 115 summary-only entries are retained. The 11 profiles from the prior text-only batch at base levels 41–44 are carried forward as complete and must not be repeated. Current research coverage is **110/205**, with **95 remaining**; nine new profiles at levels 45–47 have been added to the log.
 
-Current progress and detailed notes: [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md).
+Current progress and detailed notes: [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md). The log includes 23 Arcana Rank-10 Social Link reward Personas and seven party-member Persona evolution chains as required subsets of the same target.
 
 Research order:
-1. Continue detailed Persona profiles in ascending base-level order, beginning with the level-47 batch.
+1. Continue detailed Persona profiles in ascending base-level order, beginning with the three-profile level-48 batch.
 2. Capture all stats, affinities, natural skills/learn levels, inheritance type/categories, acquisition and prerequisites.
 3. Expand the natural-skill catalogue and record every skill-card acquisition route, price/rank/donor evidence and source-level semantics.
 4. Complete normal and fixed special recipes for every eligible result across the full 205-Persona roster.
