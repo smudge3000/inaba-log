@@ -2653,3 +2653,16 @@ Next: finish the explicit 31 × 13 status matrix and canonical coverage-grid int
 ## Current continuation checkpoint — November Phase 2 authorized (2026-12-03)
 
 The user explicitly authorized Phase 2 to finish November, followed by December Phase 1. November remains OPEN after the 390-cell classifications reconciled to the central coverage grid and the separate player-facing readiness gate passed with documented evidence limits. Exact-head GitHub Actions smoke verification remains pending. The Daily Plan surfaces selected-route November job examples as conditional candidates with route, schedule and save caveats. December remains BLOCKED until then. Reuse existing November English-language sources and the IGN tie-breaker policy; do not discover new sources or use videos. Preserve optional-event metadata-only handling, the seven-day spoiler boundary and platform labels. Always finish substantial updates with a fresh continuation prompt.
+
+
+## Superseding current project checkpoint — 2026-12-04
+
+This dated status note supersedes older historical checkpoint statements elsewhere in this file that say November is active/open or December is blocked. It does not change the permanent workflow, evidence or spoiler rules above.
+
+- **November 2011: CLOSED.** Do not reopen it.
+- **December 2011: Phase 1 research/documentation pass READY FOR HANDOFF.** December's monthly closure is still OPEN and is not claimed complete.
+- The existing registered English-language guide pool has been rechecked as far as retrieval permits. No new sources, videos or creator playthroughs were used. Remaining source conflicts and retrieval limits are documented in SOURCES.md.
+- The December 403-row source-scope baseline is not the formal 351-cell route-inclusive classification matrix. Formal date/category classifications, central coverage reconciliation and the separate player-facing readiness gate remain future requirements.
+- Latest documentation commits before this status note: SOURCES 1509d22c0ae0d144cadf29ec5af6a90cc2bda0d2, ROADMAP 8d79b1f64ef5f87510482705634b05c2a06665f2, README 6b861581e2fe133c9b11ea2c631667492e383061.
+- Actions #2168 on 322c72a2295f7e93d79bcdc003aef8737300ac24 failed 1,054/1,055 on one stale assertion expecting November Phase 2 active and December blocked. Do not rerun or repair tests during Phase 1.
+- Phase 2 has not been started or authorized. PR #87 remains untouched; no merge or deployment. Optional events remain metadata-only, and the seven-day spoiler boundary remains in force.
