@@ -230,6 +230,23 @@ Object.entries(lateCalendarJobShiftExamples).forEach(([date,value])=>lateCalenda
   sources:["goldenCalendar","gamefaqsActivities",...lateCalendarResearchMonthSourceIds(date)]
 }));
 
+
+// December recurring external-job candidates derived from the existing English job
+// references and weekday schedule. These are conditional date candidates, not
+// guaranteed shifts or evidence of an accepted job in any player's save.
+const decemberRecurringJobCandidates={"2011-12-08":[["Hospital Janitor","Evening"],["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-09":[["Daycare Assistant","Afternoon"],["Hospital Janitor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-10":[["Daycare Assistant","Afternoon"],["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-11":[["Pub Dishwasher","Evening"]],"2011-12-12":[["Daycare Assistant","Afternoon"],["Pub Dishwasher","Evening"]],"2011-12-13":[["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-14":[["Hospital Janitor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-15":[["Hospital Janitor","Evening"],["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-16":[["Daycare Assistant","Afternoon"],["Hospital Janitor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-17":[["Daycare Assistant","Afternoon"],["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-18":[["Pub Dishwasher","Evening"]],"2011-12-19":[["Daycare Assistant","Afternoon"],["Pub Dishwasher","Evening"]],"2011-12-20":[["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-21":[["Hospital Janitor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-22":[["Hospital Janitor","Evening"],["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-23":[["Daycare Assistant","Afternoon"],["Hospital Janitor","Evening"],["Pub Dishwasher","Evening"]]};
+const decemberJobCandidateSourceIds=["questCompendiumJobs","rpgSitePartTimeJobs","megaten-part-time-jobs","ibunrokuCalendar"];
+Object.entries(decemberRecurringJobCandidates).forEach(([date,items])=>{
+  const selectedRoute=lateCalendarJobShiftExamples[date];
+  lateCalendarResearchSet(date,"jobShifts",{
+    status:"conditional_entry",
+    applicability:"conditional",
+    value:items.map(([name,slot])=>[name,slot,{"Daycare Assistant":"Weekly candidate: Monday/Friday/Saturday afternoon; weather-dependent (not rainy). Check the player's actual weather, application and Understanding requirement.","Hospital Janitor":"Weekly candidate: Wednesday/Thursday/Friday evening; requires Diligence Rank 3 and an accepted job.","Tutor":"Weekly candidate: Tuesday/Thursday/Saturday evening; requires Understanding Rank 5 and an accepted job.","Pub Dishwasher":"Weekly candidate: any night from May 25 per RPG Site. The stat requirement remains disputed across existing guides; check the job board and current save."}[name]+(selectedRoute&&selectedRoute.includes(name)?" Selected-route XBSX walkthrough also lists this as an example.":"")]),
+    detail:"Recurring weekly external-job schedule candidates are matched to this date's weekday. This is not a guarantee that the player's save has an available slot or accepted job. Day Care additionally depends on non-rainy weather; Hospital Janitor requires Diligence Rank 3; Tutor requires Understanding Rank 5. Pub Dishwasher is listed for any night by RPG Site, while its stat gate remains disputed in other registered guides. At-home desk work is excluded from this category.",
+    sources:[...new Set([...decemberJobCandidateSourceIds,...lateCalendarResearchMonthSourceIds(date)])]
+  });
+});
+
 // Tanaka's dated winter offers. January 8 is listed in the resource table but is a
 // fixed skipped calendar label; the main January walkthrough instead says the
 // programme resumes on the reached January 10. Preserve this as a source conflict.
