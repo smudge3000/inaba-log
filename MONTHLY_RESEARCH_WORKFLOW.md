@@ -1,4 +1,4 @@
-# Inaba Log — Monthly Research Closure Workflow
+**Latest live verification — 2026-12-04:** Branch head `d8769b5667aa46f5caa6e1595623dcf863c12d0f` is confirmed. Exact-head GitHub Actions **#2272** (run `47392675573`) completed with conclusion **success** on that commit. This resolves the preceding documentation-contract failure; no manual smoke-test rerun was performed. December remains OPEN: 92 applicable research rows remain `not_researched`, the formal research closure gate is not passed, and player-facing readiness remains NOT PASSED. This work session is December Phase 2 research/evidence reconciliation only: no application code, canonical gameplay data, classifications, central aggregates, UI, tests or save structures are changed. Existing registered English-language sources only; no new source discovery or video evidence. PR #87 remains untouched; no merge, deployment or publication.\n\n# Inaba Log — Monthly Research Closure Workflow
 
 **Authority:** This document governs future month-by-month calendar research and supersedes older handoff instructions that imply reopening April/May or advancing after partial category passes.
 
