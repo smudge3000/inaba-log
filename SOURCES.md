@@ -3535,5 +3535,13 @@ The Persona research target now covers **all 205 Persona 4 Golden Personas at ev
 
 No sources were added in this update. Profile-specific pages and gameplay subpages consulted for the level-45 research are pages within the already-registered MTWildwood Persona Wiki, Megami Tensei Wiki, VelvetCalc, ArcanaFuse and GameFAQs sources. Continue to use only the existing English-language source register. Preserve the source's platform label and the distinction between P4G/shared Golden references and direct North American Switch evidence. Do not use videos or creator playthroughs.
 
-The level-45 research found one natural-skill definition absent from the current 183-skill catalogue and source-dependent Chagall donor-level notation. These findings are recorded in PERSONA_DATABASE_RESEARCH.md; they do not change the canonical skill or card data. Full recipe extraction, skill-card normalization, inheritance edge cases, worked chains and the separate fusion-mechanics workstream remain open.
+The level-45 research found seven natural-skill definitions absent from the current 183-skill catalogue and source-dependent Chagall donor-level notation. These findings are recorded in PERSONA_DATABASE_RESEARCH.md; they do not change the canonical skill or card data. Full recipe extraction, skill-card normalization, inheritance edge cases, worked chains and the separate fusion-mechanics workstream remain open.
+
+## Persona research checkpoint — 2026-12-04 (level 46 complete)
+
+The current research log now covers 106 of 205 profiles when the 11 previously completed text-only profiles are included: 90 existing canonical profiles, 11 carried-forward profiles from levels 41–44, two newly researched profiles at level 45 and three at level 46. The canonical profile module still contains 90 records; no data integration has occurred.
+
+The level-45 and level-46 research adds 35 natural progression rows and identifies seven natural-skill definitions absent from the existing catalogue. The five newly researched profiles have 653 source-reported normal recipe pairs in total. Full pair extraction and formula validation remain open. Skill-card normalization, inheritance edge cases, worked inherited-skill chains and the separate fusion-mechanics workstream remain open.
+
+The next research batch is the four unresearched profiles at base level 47. See PERSONA_DATABASE_RESEARCH.md for the detailed notes and source caveats. Do not repeat the completed level-41–46 profiles.
 
