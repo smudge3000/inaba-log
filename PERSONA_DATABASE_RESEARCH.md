@@ -1944,3 +1944,34 @@ The new `PERSONA_FUSION_RECIPE_RESEARCH_56_70.md` file records all 5,847 derived
 **Formula conflict remains documented:** ArcanaFuse's calculator text says a pairing is invalid if no Persona of the result Arcana is in range, while VelvetCalc says to use the strongest available Persona when the target level exceeds every Persona in that Arcana. The ArcanaFuse no-fallback interpretation gives alternate counts of White Rider 296 (versus 526), Belial 94 (versus 163), and Hachiman 124 (versus 187). IGN access was blocked by robots.txt, so the project tie-breaker could not be applied. The research file uses the VelvetCalc fallback version for the full pair lists because it matches all 38 published counts, but preserves the three alternate counts and does not treat the conflict as resolved.
 
 This is documentation-only. `data/persona-fusion.js` and all other canonical data remain untouched. No Persona profile is marked complete.
+
+
+## 41. Dungeon availability for the 49–55 standalone profiles and Fortune forms (2026-12-04)
+
+The registered English Megami Tensei Wiki Persona roster was checked for the remaining 17 standalone level-49–55 profiles and the grouped Fortune row. This complements the level-56–70 availability crosswalk in section 39.
+
+| Persona | Roster-listed availability |
+|---|---|
+| Throne | Secret Laboratory; Heaven |
+| Yatsufusa | Fusion; fixed five-Persona special fusion (section 23) |
+| Kali | Secret Laboratory; Heaven |
+| Ganesha | Secret Laboratory; Heaven |
+| Pabilsag | Secret Laboratory; Heaven |
+| Lachesis | Fusion; normal fusion |
+| Quetzalcoatl | Fusion; normal fusion |
+| Cerberus | Secret Laboratory; Heaven |
+| Raphael | Fusion; normal fusion |
+| Skadi | Secret Laboratory; Heaven |
+| Lilith | Heaven |
+| Kin-Ki | Heaven |
+| Suzaku | Heaven |
+| Abaddon | Fusion; normal fusion |
+| Niddhoggr | Heaven |
+| Kumbhanda | Fusion; normal fusion |
+| Tam Lin | Fusion; fixed four-Persona special fusion (section 23) |
+
+The grouped Fortune row is separately classified by the roster as Naoto's initial party Persona / progression forms: Sukuna-Hikona, Yamato Takeru and Yamato Sumeragi. These are not normal-fusion results. Section 27 records their distinct form profiles and progression labels; do not merge them into one profile.
+
+**Availability coverage:** the roster now has a source-level availability/progression classification for all 56 standalone profiles across levels 49–70, plus all three individual Fortune forms in the grouped row. The roster does not provide exact dungeon floors or encounter conditions; none are inferred. Fusion-only entries are further distinguished by the recipe research: 15 normal-fusion profiles in the 49–55 band, two fixed special-fusion profiles (Yatsufusa and Tam Lin), 38 normal-fusion profiles in the 56–70 band and Trumpeter's fixed six-Persona special fusion.
+
+This does not complete the full profile checklist. Direct North American Switch validation, exact floor/Shuffle Time encounter conditions, skill-inheritance restrictions, and the three-form independent corroboration gap remain open. No profile is promoted to complete.

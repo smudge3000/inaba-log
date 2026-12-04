@@ -1947,3 +1947,8 @@ Source-level availability is mapped for all 39 profiles: 26 dungeon-available, 1
 ## Level-56–70 fusion recipe research — 2026-12-04
 
 Full derived recipe pairs are documented for all 38 normal-fusion targets (5,847 pairs); Trumpeter's fixed special fusion is recorded separately. Counts match VelvetCalc for all38. ArcanaFuse no-fallback alternative counts remain documented for White Rider, Belial and Hachiman. Direct Switch verification and the formula conflict remain open.
+
+
+## Persona availability crosswalk — 49–70 (2026-12-04)
+
+Source-level availability/progression is mapped for all 56 standalone profiles plus the three Fortune forms. Dungeon floors/encounter conditions are not provided by the roster source and are not inferred. Special-fusion classifications remain explicit.

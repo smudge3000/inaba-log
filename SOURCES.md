@@ -3673,3 +3673,8 @@ The registered English [Personas in Persona 4 Golden](https://megatenwiki.com/wi
 ## Full fusion recipe derivation for level-56–70 profiles — 2026-12-04
 
 `PERSONA_FUSION_RECIPE_RESEARCH_56_70.md` contains the 5,847 derived normal-fusion pairs for 38 profiles, plus Trumpeter's fixed special fusion. Derived counts match VelvetCalc for all38. The formula uses the registered ArcanaFuse chart and VelvetCalc's strongest-available fallback rule. ArcanaFuse's own calculator text conflicts on that edge case; alternate no-fallback counts are preserved for White Rider, Belial and Hachiman. IGN was blocked. See the new research file for full methodology.
+
+
+## Persona availability crosswalk extension — 49–55 profiles (2026-12-04)
+
+The registered English P4G Persona roster now supplies location/progression classifications for the 17 standalone level-49–55 profiles and the grouped Fortune forms, complementing section 39's 56–70 list. Combined coverage: all 56 standalone profiles and all three Fortune forms. The roster supplies dungeon names but not exact floors or encounter conditions. See section 41.

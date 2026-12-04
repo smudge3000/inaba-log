@@ -2873,3 +2873,8 @@ All 39 profiles now have roster-listed availability: 26 dungeon locations, 13 Fu
 ## Fusion recipe research file — 2026-12-04
 
 The new documentation file `PERSONA_FUSION_RECIPE_RESEARCH_56_70.md` contains the full 5,847 derived normal-fusion pairs for all 38 normal-fusion targets in the 56–70 batch, plus Trumpeter's fixed special recipe. The derived counts match VelvetCalc for all 38. Preserve the ArcanaFuse no-fallback alternate counts for White Rider, Belial and Hachiman; IGN was blocked. Read this file before further recipe work. No canonical fusion data was modified.
+
+
+## Persona availability checkpoint — 49–70 (2026-12-04)
+
+All 56 standalone Persona profiles across levels 49–70 now have roster-listed availability, as do the three separate Fortune forms in the grouped row. The roster supplies dungeon names or Fusion/initial progression, not floors. Yatsufusa, Tam Lin and Trumpeter are fixed special fusions. See sections 39 and 41. No profile promotion.
