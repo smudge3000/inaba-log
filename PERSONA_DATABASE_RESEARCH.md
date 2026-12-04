@@ -679,3 +679,219 @@ The P4G-specific profile pages agree on the four profiles' base levels, stats, a
 ## 12. Next batch
 
 Continue in ascending base-level order with the three unresearched Persona profiles at base level 48. Do not repeat any profiles from levels 41–47. The next batch must retain the explicit Social Link Persona crosswalk above and update its profile/gate/recipe coverage as the Rank-10 and party-evolution Personas are researched.
+
+
+## 13. New profile batch — base level 48
+
+Three additional profiles have been researched from the existing registered English-language Golden references. All three are normal-fusion eligible; none is a fixed special-fusion result. The Golden roster lists each in the Secret Laboratory and Heaven Shuffle Time pools. No direct North American Nintendo Switch capture was performed or claimed.
+
+### 13.1 Kikuri-Hime
+
+**Identity and profile**
+
+| Field | Research finding |
+|---|---|
+| Arcana | Priestess |
+| Base level | 48 |
+| Base stats | Strength 26; Magic 36; Endurance 28; Agility 31; Luck 30 |
+| Affinities | Physical normal; Fire null; Ice normal; Electricity resist; Wind normal; Light normal; Dark weak |
+| Inheritance type | Recovery |
+| Acquisition | Normal fusion; Shuffle Time in Secret Laboratory and Heaven |
+| Protagonist fusion-level gate | Level 48 minimum |
+| Persona-specific Social Link/story gate | None identified in the consulted roster/profile/fusion sources; dungeon access remains a separate route condition |
+| Fixed special fusion | No |
+
+**Natural skill progression**
+
+| Learned | Skill | Category / effect summary |
+|---:|---|---|
+| Innate (48) | Mediarama | Recovery; moderately restores party HP; 12 SP |
+| Innate (48) | Posumudi | Recovery; removes Poison from one ally; 3 SP |
+| Innate (48) | Agilao | Fire; medium damage to one foe; 8 SP |
+| 50 | Samarecarm | Recovery; revives one ally at full HP; 18 SP |
+| 52 | Diarahan | Recovery; fully restores one ally's HP; 18 SP |
+| 53 | Resist Dark | Passive; reduces susceptibility to Dark instant-kill attacks |
+| 54 | Divine Grace | Passive; increases healing-skill effect by 50% |
+
+Samarecarm is absent from the existing 183-definition natural-skill catalogue. Its skill definition and exact per-skill inheritance eligibility must be researched before future data integration. The other six progression skills are represented in the current catalogue.
+
+**Inheritance notes**
+
+The Persona inheritance type is Recovery. The natural categories represented are Recovery, Fire and Passive. The existing per-skill allow-lists permit Recovery inheritance for Mediarama, Posumudi and Diarahan; Agilao's allow-list also includes Recovery; the two passive skills allow Recovery. Samarecarm remains unverified because its definition is absent. Do not infer its eligibility from the broad Recovery type alone.
+
+**Skill-card research**
+
+| Natural skill | Registered P4G card catalogue |
+|---|---|
+| Mediarama | ¥70,000; Shuffle Time Rank 6; Chagall donor Undine (level 36) |
+| Posumudi | ¥10,000; Rank 2; no Chagall donor listed |
+| Agilao | ¥15,000; Rank 3; donor Lamia (level 26) |
+| Samarecarm | ¥60,000; Rank 6; donor Kohryu (level 76) |
+| Diarahan | ¥70,000; Rank 6; donor Kikuri-Hime (level 52) |
+| Resist Dark | No entry in the registered card catalogue; source-scoped no-card finding |
+| Divine Grace | ¥50,000; Rank 6; donor Neko Shogun (level 37) |
+
+**Fusion research**
+
+- VelvetCalc reports 306 valid normal two-Persona recipes; easiest listed pair: Samael + Orthrus.
+- The profile page displays only the 25 easiest pairs. The complete 306-pair list has not been transcribed or independently regenerated.
+- The result is normal-fusion eligible and does not require a fixed special recipe.
+
+### 13.2 Kurama Tengu
+
+**Identity and profile**
+
+| Field | Research finding |
+|---|---|
+| Arcana | Hermit |
+| Base level | 48 |
+| Base stats | Strength 30; Magic 34; Endurance 28; Agility 38; Luck 21 |
+| Affinities | Physical normal; Fire resist; Ice normal; Electricity weak; Wind drain; Light normal; Dark normal |
+| Inheritance type | Wind |
+| Acquisition | Normal fusion; Shuffle Time in Secret Laboratory and Heaven |
+| Protagonist fusion-level gate | Level 48 minimum |
+| Persona-specific Social Link/story gate | None identified in the consulted roster/profile/fusion sources; dungeon access remains a separate route condition |
+| Fixed special fusion | No |
+
+**Natural skill progression**
+
+| Learned | Skill | Category / effect summary |
+|---:|---|---|
+| Innate (48) | Garula | Wind; medium damage to one foe; 8 SP |
+| Innate (48) | Masukunda | Support; lowers all foes' Hit/Evasion for 3 turns; 24 SP |
+| Innate (48) | Vicious Strike | Physical; heavy damage to all foes; 18% HP |
+| 50 | Growth 2 | Passive; gains half experience while inactive |
+| 51 | Wind Boost | Passive; strengthens Wind attacks by 25% |
+| 52 | Red Wall | Support; grants one ally Fire resistance; 18 SP |
+| 53 | Resist Elec | Passive; reduces Electricity damage |
+
+Vicious Strike is absent from the existing 183-definition natural-skill catalogue. Its definition and exact per-skill inheritance eligibility must be researched before future data integration. The other six progression skills are represented in the current catalogue.
+
+**Inheritance notes**
+
+The Persona inheritance type is Wind. Natural categories represented are Wind, Support, Physical and Passive. Existing allow-lists permit Wind inheritance for Garula and for the Support/Passive skills. Vicious Strike remains unverified because its definition is absent; do not infer its eligibility from the Physical category or the Persona's Wind type.
+
+**Skill-card research**
+
+| Natural skill | Registered P4G card catalogue |
+|---|---|
+| Garula | ¥15,000; Shuffle Time Rank 3; Chagall donor Kusi Mitama (level 28) |
+| Masukunda | ¥25,000; Rank 4; donor Kurama Tengu (level 48) |
+| Vicious Strike | ¥50,000; Rank 6; donor Cybele (level 64) |
+| Growth 2 | ¥40,000; Rank 5; donor Shiki-Ouji (level 59) |
+| Wind Boost | ¥18,000; Rank 3; donor Fortuna (level 41) |
+| Red Wall | ¥20,000; Rank 4; donor Yamata-no-Orochi (level 34) |
+| Resist Elec | ¥50,000; Rank 5; donor Kumbhanda (level 59) |
+
+**Fusion research**
+
+- VelvetCalc reports 195 valid normal two-Persona recipes; easiest listed pair: Okuninushi + Hanuman.
+- The profile page displays only the 25 easiest pairs. The complete 195-pair list has not been transcribed or independently regenerated.
+- The result is normal-fusion eligible and does not require a fixed special recipe.
+
+### 13.3 Girimehkala
+
+**Identity and profile**
+
+| Field | Research finding |
+|---|---|
+| Arcana | Moon |
+| Base level | 48 |
+| Base stats | Strength 36; Magic 35; Endurance 23; Agility 30; Luck 27 |
+| Affinities | Physical repel; Fire normal; Ice normal; Electricity normal; Wind normal; Light weak; Dark weak |
+| Inheritance type | Support |
+| Acquisition | Normal fusion; Shuffle Time in Secret Laboratory and Heaven |
+| Protagonist fusion-level gate | Level 48 minimum |
+| Persona-specific Social Link/story gate | None identified in the consulted roster/profile/fusion sources; dungeon access remains a separate route condition |
+| Fixed special fusion | No |
+
+**Natural skill progression**
+
+| Learned | Skill | Category / effect summary |
+|---:|---|---|
+| Innate (48) | Power Charge | Support; amplifies the next Physical attack (MTWildwood says doubles damage; VelvetCalc reports a 2.5× multiplier); 15 SP |
+| Innate (48) | Mighty Swing | Physical; medium damage to one foe; 16% HP |
+| Innate (48) | Poison Mist | Ailment; poisons all foes; 12 SP |
+| 50 | Mamudoon | Dark; medium chance of instant kill against all foes; 34 SP |
+| 51 | Blight | Physical; heavy damage to all foes with a chance of Poison; 21% HP |
+| 52 | Tetraja | Support; nullifies the next instant-kill attack against one ally; 24 SP |
+| 53 | Endure Light | Passive; automatically revives with 1 HP if killed by Light magic |
+| 56 | Repel Physical | Passive; reflects Physical damage |
+
+Mighty Swing, Blight and Endure Light are absent from the existing 183-definition natural-skill catalogue. Mamudoon and Repel Physical were already identified as missing in the level-47 batch; they remain unresolved rather than being counted as new gaps. Power Charge, Poison Mist and Tetraja are represented in the current catalogue. The five missing definitions (Mighty Swing, Blight, Endure Light, Mamudoon and Repel Physical) require individual definition and inheritance research before future data integration.
+
+**Inheritance notes**
+
+The Persona inheritance type is Support. Natural categories represented are Support, Physical, Ailment, Dark and Passive. Existing allow-lists permit Support inheritance for Power Charge, Poison Mist and Tetraja. The exact eligibility of Mighty Swing, Blight, Endure Light, Mamudoon and Repel Physical remains unverified because their definitions are absent. Do not infer eligibility from the broad Support type.
+
+**Skill-card research**
+
+| Natural skill | Registered P4G card catalogue |
+|---|---|
+| Power Charge | ¥90,000; Shuffle Time Rank 8; donor Yoshitsune (level 75) |
+| Mighty Swing | ¥40,000; Rank 5; donor Hanuman (level 42) |
+| Poison Mist | ¥15,000; Rank 3; donor Omoikane (level 8) |
+| Mamudoon | ¥60,000; Rank 7; donor Nebiros (level 63) |
+| Blight | ¥70,000; Rank 8; donor Pabilsag (level 51) |
+| Tetraja | ¥60,000; Rank 7; donor Girimehkala (level 52) |
+| Endure Light | ¥50,000; Rank 6; donor Belial (level 71) |
+| Repel Physical | No entry in the registered card catalogue; source-scoped no-card finding |
+
+**Fusion research**
+
+- VelvetCalc reports 205 valid normal two-Persona recipes; easiest listed pair: Yatagarasu + Fuu-Ki.
+- The profile page displays only the 25 easiest pairs. The complete 205-pair list has not been transcribed or independently regenerated.
+- The result is normal-fusion eligible and does not require a fixed special recipe.
+
+### 13.4 Cross-profile findings and limitations
+
+- The Golden roster lists all three profiles in the Secret Laboratory and Heaven Shuffle Time pools. This is roster evidence for candidate acquisition locations, not direct observation of every spawn or guaranteed availability on a particular run.
+- None of the three is one of the 23 Arcana Rank-10 reward Personas or one of the seven party-member evolution chains. No profile-specific Social Link Rank-10 or party-story evolution gate was identified. Ingredient-level Social Link restrictions across every reported recipe remain open because the static profile pages expose only the first 25 pairs.
+- The three profiles are normal-fusion results, not fixed special-fusion results. The separate 17-result special-fusion audit remains incomplete.
+- The three profiles contribute 22 natural progression rows. Five definitions are newly identified as absent from the 183-skill catalogue: Samarecarm, Vicious Strike, Mighty Swing, Blight and Endure Light. Mamudoon and Repel Physical are two already-known missing definitions re-encountered in this batch. The cumulative unique missing-definition backlog rises from 13 to 18.
+- The registered skill-card catalogue contains entries for 20 of the 22 natural skills in this batch. Resist Dark and Repel Physical have no entries; the source explicitly says skills without cards are omitted, so these are source-scoped no-card findings.
+- VelvetCalc reports 706 normal recipe pairs across the three results (306 + 195 + 205). The calculator's static profile pages show only the easiest 25 pairs per result; all three complete pair lists remain untranscribed. Counts are source-reported, not independently regenerated.
+- Power Charge's effect wording differs: MTWildwood describes doubling the next Physical attack, while VelvetCalc gives a 2.5× multiplier. Preserve the disagreement pending stronger evidence; do not normalize it silently.
+- MTWildwood explicitly labels its P4G database as Steam-based. VelvetCalc labels its calculator as P4G but does not establish a Switch build. The Megami Tensei Wiki roster and card catalogue are Golden references without direct North American Switch capture. No source in this batch establishes direct North American Switch verification.
+
+## 14. Updated coverage after the level-48 batch
+
+| Area | Current status |
+|---|---|
+| Persona names indexed | 205 / 205 |
+| Existing detailed profiles in canonical data | 90 |
+| Additional profile research carried forward from prior chat | 11 |
+| New detailed profile research in this log | 12 (levels 45–48) |
+| Profile research covered to date | 113 / 205, counting the 11 prior text-only profiles |
+| Profiles not yet researched | 92 |
+| New natural progression rows researched in levels 45–48 | 83 (61 from levels 45–47; 22 from level 48) |
+| Unique missing natural-skill definitions identified | 18 (13 through level 47; five new at level 48) |
+| New normal recipes counted across levels 45–48 | 2,058 source-reported pairs (1,352 from levels 45–47; 706 from level 48); complete pair extraction remains open for every result except the previously transcribed eight-pair result |
+| Social Link max-rank reward Persona crosswalk | 23 entries identified; individual profiles and prerequisite/recipe details still to research |
+| Party-member Social Link Persona evolution chains | 7 chains identified; individual progression details still to research |
+| Skill-card catalogue | Partial; all 22 level-48 natural skills checked; 20 have card entries and two have source-scoped no-card findings |
+| Inheritance edge cases | Not complete; five newly missing skill definitions, previously missing definitions, and Ailment/category exceptions remain open |
+| Worked inherited-skill chains | Not complete |
+| Remaining fusion mechanics | Separate workstream; not complete |
+| Application/data integration | Not authorized in this research log |
+
+The 11 carried-forward profiles remain counted as researched based on the prior handoff, but their field-level notes are not reproduced because that transcript was not available in this pass. This does not increase the 90 detailed profile records currently present in the canonical data module.
+
+## 15. Sources used for the level-48 batch
+
+All pages below belong to source sites already registered in SOURCES.md; no new source site or source class was added:
+
+- [Megami Tensei Wiki — Personas in Persona 4 Golden](https://megatenwiki.com/wiki/Personas_in_Persona_4_Golden) (base level, Arcana, Secret Laboratory and Heaven roster locations, Social Link reward labels and grouped party evolution forms).
+- [MTWildwood — Kikuri-Hime P4G profile](https://persona.mtwildwood.net/personas/kikuri-hime/) (Steam-labelled P4G stats, affinities and natural progression).
+- [MTWildwood — Kurama Tengu P4G profile](https://persona.mtwildwood.net/personas/kurama-tengu/) (Steam-labelled P4G stats, affinities and natural progression).
+- [MTWildwood — Girimehkala P4G profile](https://persona.mtwildwood.net/personas/girimehkala/) (Steam-labelled P4G stats, affinities and natural progression).
+- [VelvetCalc — Kikuri-Hime profile and recipes](https://velvetcalc.com/p4g/persona/kikuri-hime/) (inheritance type, recipe count, visible easiest pairs, stats, affinities and skill effects).
+- [VelvetCalc — Kurama Tengu profile and recipes](https://velvetcalc.com/p4g/persona/kurama-tengu/) (inheritance type, recipe count, visible easiest pairs, stats, affinities and skill effects).
+- [VelvetCalc — Girimehkala profile and recipes](https://velvetcalc.com/p4g/persona/girimehkala/) (inheritance type, recipe count, visible easiest pairs, stats, affinities and skill effects).
+- [Megami Tensei Wiki — Skill Cards in Persona 4 Golden](https://megatenwiki.com/wiki/Skill_Cards_in_Persona_4_Golden) (card price, Shuffle Time rank, Chagall donor and first-acquisition footnotes).
+
+MTWildwood's P4G pages and VelvetCalc agree on the three profiles' base levels, stats, affinities and natural progression. Power Charge's damage multiplier differs between the two profile references and is retained as an explicit source conflict. The Chagall donor-level column is reproduced as the source labels it; it may represent a skill-learn level rather than the donor Persona's base level. No direct North American Switch verification is claimed.
+
+## 16. Next batch
+
+Continue in ascending base-level order with the remaining unresearched profiles at base level 49. Do not repeat any profiles from levels 41–48. Keep the 23-entry Social Link reward crosswalk and seven party-member evolution chains within the same 205-profile scope.
