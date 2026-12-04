@@ -7,7 +7,7 @@ The next research track is the **full 205-Persona compendium**, not a level-1–
 Current progress and detailed notes: [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md). The log includes 23 Arcana Rank-10 Social Link reward Personas and seven party-member Persona evolution chains as required subsets of the same target.
 
 Research order:
-1. Continue detailed Persona profiles in ascending base-level order, beginning with the three-profile level-48 batch.
+1. Continue the active grouped profile research batch covering base levels 49–70. Do not split it into one-level-per-chat tasks or credit partially reviewed profiles as complete.
 2. Capture all stats, affinities, natural skills/learn levels, inheritance type/categories, acquisition and prerequisites.
 3. Expand the natural-skill catalogue and record every skill-card acquisition route, price/rank/donor evidence and source-level semantics.
 4. Complete normal and fixed special recipes for every eligible result across the full 205-Persona roster.
