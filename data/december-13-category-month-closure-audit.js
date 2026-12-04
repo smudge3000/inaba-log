@@ -66,8 +66,8 @@ const decemberStatusFor=(date,key)=>{
 const decemberApplicabilityFor=(status,key,date)=>{
  if(key==="invitationTriggers"&&date==="2011-12-23") return "save_dependent";
  if(key==="jobShifts"){
-  if(date<="2011-12-07"||date>="2011-12-24") return "restricted";
-  if(date>="2011-12-08"&&date<="2011-12-23") return "conditional";
+  if(date<="2011-12-07"||date>="2011-12-25") return "restricted";
+  if(date>="2011-12-08"&&date<="2011-12-24") return "conditional";
  }
  if(status==="verified_no_entry") return "not_applicable";
  if(status==="source_cross_checked") return "available";
@@ -145,7 +145,7 @@ const decemberWikiNoEntryDetails={
  invitationTriggers:"The Golden Calendar's date-by-date December Events schedule lists no seasonal invitation trigger on this date. The December 23 Christmas Eve planning prompt is recorded separately; phone-call invitations remain a separate category. This is source-scoped, not a universal absence claim.",
  optionalOutings:"The Golden Calendar's December schedule and Availability table list no Ride, Junes visit or special outing candidate for this date. December 23's planning prompt is an invitation trigger, not an outing; the separately recorded December 24–26 and December 31 events remain distinct. Ordinary Social Link activity is not ruled out.",
  missables:"The Golden Calendar's date-by-date December schedule lists no date-specific deadline or one-time missable for this date. This is source-scoped and does not rule out save-specific objectives or unindexed minor rewards.",
- fusionForecast:"Neither of the two consulted complete date-indexed forecast tables lists a Fusion Forecast for this date. This is a source-scoped no-entry, not a claim that Velvet Room fusion is unavailable.",
+ fusionForecast:"The directly inspected Golden Calendar December Fusion Forecast table lists no forecast for this date. This is source-scoped to that table; the TenSquare3 page body remains inaccessible, so no independent absence claim is made.",
  jobShifts:"The Golden Calendar marks the relevant day and evening slots as restricted/story-occupied on this date, so the registered recurring English external-job schedules do not yield an available shift. At-home desk work is outside this category. This is source-scoped, not a claim that every other activity is unavailable."
 };
 const decemberWikiNoEntrySources={
@@ -153,7 +153,7 @@ const decemberWikiNoEntrySources={
  invitationTriggers:["goldenCalendar"],
  optionalOutings:["goldenCalendar"],
  missables:["goldenCalendar"],
- fusionForecast:["goldenCalendar","tenSquareFusionForecast"],
+ fusionForecast:["goldenCalendar"],
  jobShifts:["goldenCalendar","questCompendiumJobs","rpgSitePartTimeJobs","megaten-part-time-jobs"]
 };
 decemberDateCells.forEach(cell=>{
