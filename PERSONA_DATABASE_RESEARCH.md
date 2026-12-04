@@ -1222,3 +1222,77 @@ Sources checked directly on 2026-12-04, all already registered in SOURCES.md:
 Tam Lin's previously recorded profile URL was also attempted, but was inaccessible in this retrieval pass. No missing field or recipe is inferred from that failure.
 
 **Completion effect: none.** The 49–70 batch remains 0/57 fully researched roster rows, 18 partially reviewed roster rows and 39 rows requiring full audits. Expanding the grouped evolution row still leaves 41 individual-form audits in the remaining workload. Overall Persona research coverage remains 113/205. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
+
+
+## 22. Expanded direct profile-page audit — grouped 49–70 continuation (2026-12-04)
+
+This continuation directly opened the 38 distinct standalone Persona profile pages represented by the registered Golden roster at base levels 56–70 on the already-registered VelvetCalc P4G calculator. This is a substantial source-page review, **not a profile-completion claim**. The source-reported identity, base level, Arcana, inheritance label, normal recipe count or fixed method, easiest displayed pair and weakness summary were transcribed below. Exact five-stat/seven-affinity transcription and complete natural-skill tables remain profile-level work; the earlier sections 20–21 retain their already-transcribed detail and are not repeated here.
+
+| Persona | Level | Arcana | Inheritance | Normal recipes / method | Easiest displayed pair or fixed method |
+|---|---:|---|---|---:|---|
+| Shiki-Ouji | 56 | Fool | Fire | 1 | Decarabia + Loki |
+| Taowu | 56 | Hanged | Recovery | 391 | Raja Naga + Okuninushi |
+| Garuda | 57 | Star | Recovery | 128 | Kali + Lachesis |
+| Sui-Ki | 57 | Moon | Ice | 212 | Narasimha + Ganesha |
+| Uriel | 58 | Justice | Fire | 207 | Girimehkala + Kali |
+| Ananta | 58 | Fortune | Physical | 4 | Lachesis + Atropos |
+| White Rider | 58 | Death | Dark | 526 | Baphomet + Seiryu |
+| Kingu | 58 | Aeon | Recovery | 4 | Quetzalcoatl + Lakshmi |
+| Hariti | 59 | Priestess | Recovery | 294 | Hokuto Seikun + Lachesis |
+| Anubis | 59 | Judgement | Light | 2 | Michael + Satan |
+| Mother Harlot | 60 | Empress | Electric | 195 | Quetzalcoatl + Suzaku |
+| Daisoujou | 60 | Hierophant | Light | 162 | Lilith + Raphael |
+| Belphegor | 61 | Devil | Electric | 159 | Skadi + Suzaku |
+| Jatayu | 61 | Sun | Wind | 281 | Mot + Kurama Tengu |
+| Jinn | 62 | Magician | Fire | 380 | Cu Chulainn + Kikuri-Hime |
+| Mara | 62 | Tower | Fire | 6 | Abaddon + Masakado |
+| Byakko | 62 | Temperance | Ice | 161 | Skadi + Taowu |
+| Chernobog | 62 | Jester | Dark | 4 | Kumbhanda + Seiten Taisei |
+| Nebiros | 63 | Hermit | Ailment | 152 | Abaddon + Kumbhanda |
+| Siegfried | 63 | Strength | Physical | 265 | Narasimha + Kin-Ki |
+| Cybele | 64 | Lovers | Recovery | 188 | Lachesis + Sui-Ki |
+| Barong | 65 | Emperor | Physical | 277 | Ganesha + Lilith |
+| Atropos | 65 | Fortune | Wind | 1 | Ananta + Norn |
+| Lakshmi | 65 | Aeon | Ice | 1 | Kingu + Kaguya |
+| Melchizedek | 66 | Justice | Recovery | 120 | Niddhoggr + Belphegor |
+| Hell Biker | 66 | Hanged | Fire | 190 | Abaddon + Garuda |
+| Kartikeya | 67 | Star | Electric | 143 | Niddhoggr + Anubis |
+| Trumpeter | 67 | Judgement | Almighty | Fixed special fusion | Matador + White Rider + Daisoujou + Pabilsag + Taotie + Taowu |
+| Belial | 68 | Devil | Dark | 163 | Daisoujou + Jinn |
+| Horus | 68 | Sun | Recovery | 83 | Belphegor + Jinn |
+| Seiten Taisei | 68 | Jester | Physical | 1 | Chernobog + Magatsu-Izanagi |
+| Seth | 68 | Moon | Wind | 174 | Garuda + Uriel |
+| Surt | 69 | Magician | Fire | 102 | Byakko + Nebiros |
+| Masakado | 69 | Tower | Light | 3 | Mara + Yoshitsune |
+| Yurlungur | 69 | Temperance | Ailment | 100 | Jatayu + Nebiros |
+| Tzitzimitl | 70 | Priestess | Electric | 192 | Ananta + Daisoujou |
+| Alilat | 70 | Empress | Support | 165 | Kingu + Byakko |
+| Hachiman | 70 | Hierophant | Electric | 187 | Belphegor + Jatayu |
+
+The counts are the calculator's published counts of valid normal two-Persona combinations; they are not independently regenerated totals. A page that displays the easiest 25 does not thereby provide a complete recipe list. Small-count pages that visibly list every pair are still source-page evidence, not independent in-game validation. Trumpeter's six-ingredient fixed special fusion is not a normal recipe count.
+
+### 22.1 Roster denominator discrepancy retained
+
+The registered Megami Tensei Wiki roster visibly yields **38 distinct standalone Persona identities** at base levels 56–70 in the rows inspected here. The active handoff denominator still says **39 remaining roster rows** in that interval. The 38-page direct review does not explain the extra row, and this continuation does not silently reduce the user's established 57-row / 59-form denominator. Reconcile the remaining row against the registered roster representation and party/evolution crosswalk before changing any count. The three level-55 Fortune party forms remain separate profile audits under the grouped row; do not merge their profile data.
+
+### 22.2 What this source pass establishes — and what it does not
+
+- All 38 standalone 56–70 profile URLs listed in section 22.3 were directly opened successfully in this pass. The pages provide P4G-labelled level, Arcana, inheritance category, fusion method/count and easiest displayed pair, plus a weakness summary.
+- Profile pages that expose full stat, affinity and natural-skill tables are being transcribed field by field; this checkpoint does not claim that every table has been independently corroborated or that every natural-skill definition is already in the canonical catalogue.
+- The roster's listed dungeon locations are candidate Shuffle Time pools, not a guarantee of an encounter or a universal availability statement.
+- The calculator's normal recipe counts and displayed pairs do not establish all ingredient-level locks, every fixed special-fusion unlock, Social Link/party-evolution requirements or all valid recipe pairs for high-count results.
+- Skill-card donor crosswalks in section 18 remain separate from natural progression and do not establish first-acquisition routes, Tanaka dates or every skill's card existence.
+- No complete per-skill inheritance restriction matrix, full acquisition route, direct Switch verification or profile-level completion is claimed. VelvetCalc is a fan-made P4G-labelled calculator and does not establish a Nintendo Switch build or direct North American Switch capture.
+- Tam Lin's previously recorded profile URL remains inaccessible in the direct retrieval attempt. No missing data is inferred from that failure.
+
+### 22.3 Direct profile pages checked
+
+All are pages within the already-registered VelvetCalc P4G source; no new source site or source class was added:
+
+- [Shiki-Ouji](https://velvetcalc.com/p4g/persona/shiki-ouji/), [Taowu](https://velvetcalc.com/p4g/persona/taowu/), [Garuda](https://velvetcalc.com/p4g/persona/garuda/), [Sui-Ki](https://velvetcalc.com/p4g/persona/sui-ki/), [Uriel](https://velvetcalc.com/p4g/persona/uriel/), [Ananta](https://velvetcalc.com/p4g/persona/ananta/), [White Rider](https://velvetcalc.com/p4g/persona/white-rider/), [Kingu](https://velvetcalc.com/p4g/persona/kingu/).
+- [Hariti](https://velvetcalc.com/p4g/persona/hariti/), [Anubis](https://velvetcalc.com/p4g/persona/anubis/), [Mother Harlot](https://velvetcalc.com/p4g/persona/mother-harlot/), [Daisoujou](https://velvetcalc.com/p4g/persona/daisoujou/), [Belphegor](https://velvetcalc.com/p4g/persona/belphegor/), [Jatayu](https://velvetcalc.com/p4g/persona/jatayu/), [Jinn](https://velvetcalc.com/p4g/persona/jinn/), [Mara](https://velvetcalc.com/p4g/persona/mara/).
+- [Byakko](https://velvetcalc.com/p4g/persona/byakko/), [Chernobog](https://velvetcalc.com/p4g/persona/chernobog/), [Nebiros](https://velvetcalc.com/p4g/persona/nebiros/), [Siegfried](https://velvetcalc.com/p4g/persona/siegfried/), [Cybele](https://velvetcalc.com/p4g/persona/cybele/), [Barong](https://velvetcalc.com/p4g/persona/barong/), [Atropos](https://velvetcalc.com/p4g/persona/atropos/), [Lakshmi](https://velvetcalc.com/p4g/persona/lakshmi/).
+- [Melchizedek](https://velvetcalc.com/p4g/persona/melchizedek/), [Hell Biker](https://velvetcalc.com/p4g/persona/hell-biker/), [Kartikeya](https://velvetcalc.com/p4g/persona/kartikeya/), [Trumpeter](https://velvetcalc.com/p4g/persona/trumpeter/), [Belial](https://velvetcalc.com/p4g/persona/belial/), [Horus](https://velvetcalc.com/p4g/persona/horus/), [Seiten Taisei](https://velvetcalc.com/p4g/persona/seiten-taisei/), [Seth](https://velvetcalc.com/p4g/persona/seth/).
+- [Surt](https://velvetcalc.com/p4g/persona/surt/), [Masakado](https://velvetcalc.com/p4g/persona/masakado/), [Yurlungur](https://velvetcalc.com/p4g/persona/yurlungur/), [Tzitzimitl](https://velvetcalc.com/p4g/persona/tzitzimitl/), [Alilat](https://velvetcalc.com/p4g/persona/alilat/), [Hachiman](https://velvetcalc.com/p4g/persona/hachiman/).
+
+**Completion effect: none.** The 49–70 batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after expanding the grouped evolution row. Overall research coverage remains **113/205**. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.

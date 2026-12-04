@@ -2769,3 +2769,20 @@ The next research batch is the four unresearched profiles at base level 47. See 
 The text-only all-205 Persona research now covers **110/205 profiles**: 90 existing canonical profiles, 11 carried forward from the earlier text-only batch, and nine new profiles researched at levels 45–47. **95 profiles remain.** The level-47 batch adds 26 natural progression rows, identifies six additional skill definitions missing from the current catalogue (13 missing definitions identified across levels 45–47), and counts 699 source-reported normal recipes (1,352 across levels 45–47). Only the eight-pair level-47 result has its complete pair list transcribed; full extraction/validation remains open for the other results.
 
 The research log now includes a mandatory Social Link Persona crosswalk: 23 Arcana Rank-10 fusion rewards and seven party-member Persona evolution chains. Include these in the same 205-profile audit and explicitly record max-rank/story prerequisites. The World/New Game Plus result is tracked separately. Next batch: the three profiles at base level 48. Continue documentation-only; no canonical data, app/UI, tests, saves, PRs or deployments are authorized.
+
+
+## Superseding active handoff — Persona 49–70 grouped research (2026-12-04)
+
+**December 2011 is CLOSED. Do not reopen, repeat, or spend further research on it.** The formal 351-cell matrix and separate player-facing readiness gate are recorded PASS with documented limitations; 52 fixed skips remain separately not applicable. Manual device/keyboard/screen-reader QA is a follow-up improvement, not a December closure blocker.
+
+**Current branch at handoff:** `8a1e4448f5559f88634580ea5c774039ad3cdc33` on `research/full-game-database-foundation`. The exact-head automatic Actions run #2386 (ID `47428845009`) completed successfully on this exact SHA. Verify the branch head and its matching workflow before each new update.
+
+**Active task:** finish grouped Persona base levels 49–70, documentation/research only. Read the six governing docs before work: this file, README.md, ROADMAP.md, SOURCES.md, PERSONA_RESEARCH_SPEC.md and PERSONA_DATABASE_RESEARCH.md. Use only existing registered English-language sources. Do not repeat completed checks. Preserve source and platform caveats, inaccessible pages, source disagreements and all unknown fields. Never mark a profile complete until every required profile checklist item has evidence.
+
+**Latest Persona counts:** overall 113/205; grouped batch 57 roster rows / 59 individual forms; 18 partially reviewed rows; 39 row-level full audits remaining; 41 individual-form audits remaining after expanding the grouped Fortune evolution row; 0 complete profiles. The latest continuation opened 38 standalone level-56–70 profile pages and transcribed source-reported summary fields. This is not full profile completion. The registered roster yields 38 distinct standalone level-56–70 identities while the handoff expects 39 remaining rows; keep the established denominator and reconcile the extra row before changing counts.
+
+**Next after genuine 49–70 completion:** start the 70–100 band, with level 70 excluded from duplicate work because it belongs to 49–70; begin new profile work at level 71. Do not start that band early.
+
+**Protected scope:** documentation-only changes are authorized. Do not edit canonical data, application code, UI, tests, save structures, PRs or deployments. Do not run tests. Do not use Netlify. No merge or deployment. Keep spoilers out of ordinary user-facing status updates.
+
+**Last continuation added:** section 22 of PERSONA_DATABASE_RESEARCH.md records 38 direct profile-page checks, source-reported normal recipe counts/easiest pairs and the unresolved 38-versus-39 row discrepancy. SOURCES.md, README.md and ROADMAP.md record the same status. No profile was promoted; overall coverage remains 113/205.

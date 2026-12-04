@@ -3569,3 +3569,14 @@ The level-48 profile batch reused only source sites already registered in this d
 - [Megami Tensei Wiki — Skill Cards in Persona 4 Golden](https://megatenwiki.com/wiki/Skill_Cards_in_Persona_4_Golden): skill-card price, Shuffle Time rank, Chagall donor and card-list coverage. The page explicitly omits skills without cards; no-entry findings are scoped to this registered list.
 
 The batch preserves a Power Charge effect disagreement between MTWildwood and VelvetCalc rather than silently selecting a multiplier. Chagall donor-level notation is retained as published and is not assumed to equal the donor Persona's base level. The full findings and per-profile citations are in [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md). No direct North American Nintendo Switch verification is claimed.
+
+
+## Persona 49–70 direct profile-page follow-up — 2026-12-04
+
+The grouped Persona 49–70 continuation directly opened 38 standalone base-level 56–70 pages on the already-registered VelvetCalc P4G calculator. These are page-level references within an existing registered source, not new source discovery. The full page list, source-reported base levels, Arcana, inheritance labels, normal recipe counts/fixed method, easiest displayed pairs and remaining evidence limitations are recorded in section 22 of `PERSONA_DATABASE_RESEARCH.md`.
+
+The 38 directly opened pages are: Shiki-Ouji, Taowu, Garuda, Sui-Ki, Uriel, Ananta, White Rider, Kingu, Hariti, Anubis, Mother Harlot, Daisoujou, Belphegor, Jatayu, Jinn, Mara, Byakko, Chernobog, Nebiros, Siegfried, Cybele, Barong, Atropos, Lakshmi, Melchizedek, Hell Biker, Kartikeya, Trumpeter, Belial, Horus, Seiten Taisei, Seth, Surt, Masakado, Yurlungur, Tzitzimitl, Alilat and Hachiman. Their individual VelvetCalc URLs are listed in the research log.
+
+**Denominator caveat:** the registered Golden roster yields 38 distinct standalone profile identities at base levels 56–70 in the rows checked, while the established handoff says 39 remaining roster rows. Keep the existing 57-row / 59-form denominator unchanged until the extra row is reconciled. Do not infer a missing Persona or silently change counts.
+
+The pages are P4G-labelled and report fusion and combat summary data, but they do not establish a Switch build or direct North American Switch capture. For high-count normal results, static pages generally display only the easiest 25 recipes; source-reported counts are not independently regenerated complete recipe matrices. Preserve all incomplete/inaccessible profile pages, platform limits and unknowns. Tam Lin's previously recorded VelvetCalc page remained inaccessible. No video or creator-playthrough evidence was used.
