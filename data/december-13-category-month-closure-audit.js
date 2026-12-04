@@ -11,6 +11,7 @@ const decemberFusionDates=["2011-12-08","2011-12-11","2011-12-12","2011-12-13","
 const decemberMissableDates=["2011-12-03","2011-12-05","2011-12-07","2011-12-08","2011-12-22","2011-12-23","2011-12-24","2011-12-25","2011-12-31"];
 const decemberClassroomDates=["2011-12-01","2011-12-02","2011-12-03","2011-12-09","2011-12-10","2011-12-17","2011-12-21"];
 const decemberJobDates=["2011-12-08","2011-12-10","2011-12-13","2011-12-14","2011-12-15","2011-12-21"];
+const decemberJobShiftNames={"2011-12-08":"Tutor","2011-12-10":"Tutor","2011-12-13":"Tutor","2011-12-14":"Hospital Janitor","2011-12-15":"Tutor","2011-12-21":"Hospital Janitor"};
 const decemberOutingDates=["2011-12-24","2011-12-25","2011-12-26","2011-12-31"];
 const decemberSources={
  studyActivities:["tenSquareOptionalEvents"],
@@ -95,7 +96,7 @@ const decemberDateCells=decemberReachableDates.flatMap(date=>decemberCategoryKey
   :category==="optionalOutings"&&record?record
   :category==="missables"&&record?record
   :category==="invitationTriggers"&&record?record
-  :category==="jobShifts"&&status==="conditional_entry"?"Selected-route shift example; verify weekday, weather, stat, accepted job, free slot and story state."
+  :category==="jobShifts"&&status==="conditional_entry"?[[decemberJobShiftNames[date],"Evening","Selected-route XBSX guide example only; verify weekday, weather, stat gate, accepted job, free slot and story state."]]
   :category==="fusionForecast"&&status==="indexed_unverified"?"Positive forecast date in the prior index; exact effect remains source-access limited."
   :category==="walkthroughReferences"?["neoseekerDecember","zoelWalkthrough","tenSquareDecemberXbsx","questCompendiumDecember"]
   :null;
