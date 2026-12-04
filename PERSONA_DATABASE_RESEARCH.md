@@ -1633,14 +1633,14 @@ A second pass through the already-registered MTWildwood P4G Skills index identif
 
 Arms Master; Auto-Masuku; Auto-Mataru; Elec Amp; Endure Dark; Endure Light; Enduring Soul; Growth 3; Ice Amp; Invigorate 3; Spell Master; Wind Amp.
 
-The source-index coverage remains 63/63 for baseline category/effect/cost where applicable. The detailed-page state is now 17 missing names transcribed in detail (plus Null Ice already in the catalogue) / 34 additional pages opened but pending transcription / 12 index-only. A dedicated page not being linked from the index does not mean the skill lacks a valid definition; use the index entry and preserve the missing detail fields as source limitations.
+The source-index coverage remains 63/63 for baseline category/effect/cost where applicable. The detailed-page state is now 33 missing names transcribed in detail (plus Null Ice already in the catalogue) / 18 additional pages opened but pending transcription / 12 index-only. A dedicated page not being linked from the index does not mean the skill lacks a valid definition; use the index entry and preserve the missing detail fields as source limitations.
 
 The exact-name comparison remains unchanged: all 63 skills are still absent from `data/persona-skills.js`. This is a research-only status; do not edit the canonical catalogue under the current authorization. The Evade Physical ×3 versus ×1.4 conflict remains unresolved. No Persona profile is complete.
 
 
-## 33. Second high-level skill-detail batch — eight additional missing skills (2026-12-04)
+## 33. Additional high-level skill-detail batches — 16 additional missing skills (2026-12-04)
 
-Eight more individual MTWildwood P4G skill pages have been transcribed. These are all among the 63 skill names absent from the canonical catalogue. Each page explicitly lists a Skill Card field; this confirms card presence, not its first acquisition route, Tanaka date/price/rank, or Chagall availability.
+Sixteen additional individual MTWildwood P4G skill pages have been transcribed across two follow-up batches. These are all among the 63 skill names absent from the canonical catalogue. Each page explicitly lists a Skill Card field; this confirms card presence, not its first acquisition route, Tanaka date/price/rank, or Chagall availability.
 
 | Skill | P4G definition | Learned by (P4G page) | Skill Card |
 |---|---|---|---|
@@ -1663,4 +1663,4 @@ Eight more individual MTWildwood P4G skill pages have been transcribed. These ar
 
 **Name caveat:** the Mabufudyne learned-by list spells the level-65 Persona as “Laksmi”; the roster and profile use “Lakshmi”. Preserve the source spelling in provenance, but do not create a duplicate Persona identity.
 
-**Completion effect:** eight additional missing skill definitions now have dedicated-page detail. Across the missing catalogue set, 25/63 names have detailed page transcription (plus Null Ice, already in the catalogue); 26 more dedicated pages have been opened but await detailed transcription; 12 are index-only. All 63 remain absent from the canonical file. The Evade Physical conflict remains unresolved. No profile is complete.
+**Completion effect:** 16 additional missing skill definitions now have dedicated-page detail. Across the missing catalogue set, 33/63 names have detailed page transcription (plus Null Ice, already in the catalogue); 18 more dedicated pages have been opened but await detailed transcription; 12 are index-only. All 63 remain absent from the canonical file. The Evade Physical conflict remains unresolved. No profile is complete.

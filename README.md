@@ -900,4 +900,4 @@ Of the 63 skill names missing from the canonical catalogue, all 63 have baseline
 
 ## High-level skill detail update — 2026-12-04
 
-Eight additional missing skill definitions have detailed MTWildwood P4G page extraction. Across the 63 skills missing from the canonical catalogue, 25 now have detailed page transcription (plus Null Ice, already catalogued), 26 dedicated pages are opened but pending transcription, and 12 are index-only. The second batch also records skill-card presence for the eight skills. No canonical data changed; see section 33.
+Eight additional missing skill definitions have detailed MTWildwood P4G page extraction. Across the 63 skills missing from the canonical catalogue, 33 now have detailed page transcription (plus Null Ice, already catalogued), 18 dedicated pages are opened but pending transcription, and 12 are index-only. The second batch also records skill-card presence for the eight skills. No canonical data changed; see section 33.
