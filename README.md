@@ -802,3 +802,12 @@ The next research batch is the four unresearched profiles at base level 47. See 
 ## Persona database research status — 2026-12-04
 
 The full Persona research target is all **205** Golden compendium Personas. Current research coverage is **110/205** (90 existing canonical profiles, 11 prior text-only profiles carried forward, and nine additional profiles researched at levels 45–47); **95 remain**. The research-only detail is maintained in [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md). It also tracks 23 Social Link Rank-10 Arcana reward Personas and seven party-member Persona evolution chains as required subsets of the same target. Canonical profile/skill/fusion data and the website have not been updated by this research batch.
+
+
+## Persona database research checkpoint — 2026-12-04 (level 48 complete)
+
+The all-205 Persona research log now covers **113/205 profiles**, with **92 remaining**. This includes the 90 existing canonical detailed profiles, 11 previously completed text-only profiles carried forward, and 12 new profiles researched in the level-45–48 batches. The canonical profile module remains at 90 records; no application data integration has occurred.
+
+The level-48 batch adds 22 natural-skill progression rows, five newly identified missing natural-skill definitions, and 706 source-reported normal fusion pairs. The cumulative unique missing-definition backlog is 18; cumulative source-reported normal recipe pairs across levels 45–48 is 2,058. Full recipe-pair extraction, complete skill-card normalization, inheritance edge cases, worked inherited-skill chains and the separate fusion-mechanics audit remain open.
+
+The research log retains the 23 Arcana Rank-10 Social Link reward Personas and seven party-member evolution chains as required subsets of the same 205-profile target. The next profile batch is the remaining base-level 49 entries. Detailed findings and source limitations are in [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md).
