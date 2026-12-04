@@ -372,6 +372,310 @@ The P4G-specific pages agree on the base stats, affinities and natural progressi
 
 The 11 carried-forward profiles are counted as researched based on the prior handoff, but their field-level notes are not reproduced in this document because that transcript was not available in this pass. This does not increase the 90 detailed profile records currently present in the canonical data module.
 
-## 8. Next batch
+## 8. New profile batch — base level 47
 
-Continue in ascending base-level order with the four unresearched Persona profiles at base level 47. Do not repeat the 11 profiles in the level-41–44 batch, the two level-45 profiles or the three level-46 profiles documented above.
+Four additional profiles have been researched. All four are normal-fusion eligible; none is a fixed special-fusion result. The level-47 roster was cross-checked against the registered Golden compendium list. No direct North American Nintendo Switch capture was performed or claimed.
+
+### 8.1 Rangda
+
+**Identity and profile**
+
+| Field | Research finding |
+|---|---|
+| Arcana | Magician |
+| Base level | 47 |
+| Base stats | Strength 24; Magic 37; Endurance 30; Agility 25; Luck 32 |
+| Affinities | Physical repel; Fire normal; Ice weak; Electricity normal; Wind normal; Light normal; Dark normal |
+| Inheritance type | Fire |
+| Acquisition | Normal fusion; Shuffle Time in Secret Laboratory and Heaven |
+| Protagonist fusion-level gate | Level 47 minimum |
+| Persona-specific Social Link/story gate | None identified in consulted profile/roster sources; dungeon access remains a separate route condition |
+| Fixed special fusion | No |
+
+**Natural skill progression**
+
+| Learned | Skill | Category / effect summary |
+|---:|---|---|
+| Innate (47) | Maragion | Fire; medium damage to all foes; 16 SP |
+| Innate (47) | Tentarafoo | Ailment; inflicts Panic/Confusion on all foes; 12 SP |
+| 49 | Agidyne | Fire; heavy damage to one foe; 12 SP |
+| 50 | Dodge Ice | Passive; increases evasion against Ice attacks |
+| 51 | Mustard Bomb | Physical; medium damage to all foes with a chance of Enervation; 18% HP |
+| 55 | Repel Physical | Passive; reflects Physical damage |
+
+Mustard Bomb and Repel Physical are absent from the current 183-definition natural-skill catalogue. Their definitions and exact inheritance allow-lists remain to be normalized. MTWildwood labels Tentarafoo's ailment as Panic; VelvetCalc's skill table says Confusion. Preserve both source wordings rather than silently normalizing.
+
+**Inheritance notes**
+
+The Persona inheritance type is Fire. Its natural skill categories are Fire, Ailment, Physical and Passive. The existing catalogue's per-skill eligibility must be checked individually; the two missing skill definitions do not yet have local eligibility flags. Do not infer eligibility from the broad category alone.
+
+**Skill-card research**
+
+| Natural skill | Registered P4G card catalogue |
+|---|---|
+| Maragion | ¥40,000; Shuffle Time Rank 5; Chagall donor Pyro Jack (level 36) |
+| Tentarafoo | ¥15,000; Rank 3; donor Leanan Sidhe (level 43) |
+| Agidyne | ¥50,000; Rank 6; donor Mara (level 62) |
+| Dodge Ice | ¥15,000; Rank 3; donor Dis (level 41) |
+| Mustard Bomb | ¥50,000; Rank 6; donor Rangda (learned level 51) |
+| Repel Physical | No entry in the registered complete card list; source-scoped no-card finding |
+
+**Fusion research**
+
+- VelvetCalc reports 279 valid normal two-Persona recipes; easiest listed pair: Raja Naga + Hitokoto-Nushi.
+- The page displays only the easiest 25 pairs; the complete 279-pair list has not been transcribed or independently regenerated.
+- No fixed special recipe is required.
+
+### 8.2 Seiryuu
+
+**Identity and profile**
+
+| Field | Research finding |
+|---|---|
+| Arcana | Temperance |
+| Base level | 47 |
+| Base stats | Strength 30; Magic 31; Endurance 33; Agility 28; Luck 26 |
+| Affinities | Physical normal; Fire weak; Ice normal; Electricity normal; Wind null; Light normal; Dark normal |
+| Inheritance type | Ice |
+| Acquisition | Normal fusion; Shuffle Time in Secret Laboratory and Heaven |
+| Protagonist fusion-level gate | Level 47 minimum |
+| Persona-specific Social Link/story gate | None identified in consulted profile/roster sources; dungeon access remains a separate route condition |
+| Fixed special fusion | No |
+
+**Natural skill progression**
+
+| Learned | Skill | Category / effect summary |
+|---:|---|---|
+| Innate (47) | Mazionga | Electric; medium damage to all foes; 16 SP |
+| Innate (47) | Matarunda | Support; lowers all foes' Attack for 3 turns; 24 SP |
+| 49 | Ziodyne | Electric; heavy damage to one foe; 12 SP |
+| 50 | Poison Mist | Ailment; inflicts Poison on all foes; 12 SP |
+| 51 | Elec Break | Support; removes one foe's Electric resistance for 3 turns; 15 SP |
+| 52 | Elec Boost | Passive; strengthens Electric attacks by 25% |
+| 53 | Resist Exhaust | Passive; reduces the chance of Exhaustion |
+
+All seven skills are represented in the existing natural-skill catalogue. The natural progression data agrees across the registered MTWildwood and VelvetCalc P4G-specific profile tables.
+
+**Inheritance notes**
+
+The Persona inheritance type is Ice. Natural categories represented are Electric, Support, Ailment and Passive. Per-skill category eligibility remains governed by the existing allow-lists; no new exception was established in this profile.
+
+**Skill-card research**
+
+| Natural skill | Registered P4G card catalogue |
+|---|---|
+| Mazionga | ¥40,000; Rank 5; donor Dominion (level 42) |
+| Matarunda | ¥25,000; Rank 4; donor Seiryuu (learned level 47) |
+| Ziodyne | ¥50,000; Rank 6; donor Tam Lin (level 53) |
+| Poison Mist | ¥15,000; Rank 3; donor Omoikane (level 8) |
+| Elec Break | ¥15,000; Rank 3; donor Hachiman (level 71) |
+| Elec Boost | ¥18,000; Rank 3; donor Oberon (level 15) |
+| Resist Exhaust | No entry in the registered complete card list; source-scoped no-card finding |
+
+**Fusion research**
+
+- VelvetCalc reports 220 valid normal two-Persona recipes; easiest listed pair: Yatagarasu + Hitokoto-Nushi.
+- The page displays only the easiest 25 pairs; the complete 220-pair list has not been transcribed or independently regenerated.
+- No fixed special recipe is required.
+
+### 8.3 Narasimha
+
+**Identity and profile**
+
+| Field | Research finding |
+|---|---|
+| Arcana | Sun |
+| Base level | 47 |
+| Base stats | Strength 29; Magic 27; Endurance 30; Agility 35; Luck 27 |
+| Affinities | Physical resist; Fire weak; Ice normal; Electricity normal; Wind normal; Light null; Dark normal |
+| Inheritance type | Light |
+| Acquisition | Normal fusion; Shuffle Time in Secret Laboratory and Heaven |
+| Protagonist fusion-level gate | Level 47 minimum |
+| Persona-specific Social Link/story gate | None identified in consulted profile/roster sources; dungeon access remains a separate route condition |
+| Fixed special fusion | No |
+
+**Natural skill progression**
+
+| Learned | Skill | Category / effect summary |
+|---:|---|---|
+| Innate (47) | Hamaon | Light; medium chance of instant kill against one foe; 15 SP |
+| Innate (47) | Tempest Slash | Physical; heavy damage to one foe, 1–2 hits; 18% HP |
+| 48 | Counterstrike | Passive; 15% chance to reflect Physical attacks |
+| 49 | Evade Wind | Passive; greatly increases evasion against Wind attacks |
+| 51 | Mahamaon | Light; medium chance of instant kill against all foes; 34 SP |
+| 53 | Auto-Mataru | Passive; automatically casts Matarukaja at battle start |
+
+Tempest Slash, Mahamaon and Auto-Mataru are absent from the current 183-definition natural-skill catalogue. Their complete definitions and exact inheritance allow-lists remain open. Note that Auto-Mataru is a distinct skill name from Auto-Matarukaja.
+
+**Inheritance notes**
+
+The Persona inheritance type is Light. Natural categories represented are Light, Physical and Passive. Existing per-skill allow-lists apply to the skills already catalogued; the three missing definitions require individual eligibility research. No additional Social Link gate was identified for this profile.
+
+**Skill-card research**
+
+| Natural skill | Registered P4G card catalogue |
+|---|---|
+| Hamaon | ¥50,000; Rank 6; donor Throne (level 49) |
+| Tempest Slash | ¥60,000; Rank 7; donor Masakado (level 69) |
+| Counterstrike | ¥40,000; Rank 5; donor Fuu-Ki (level 43) |
+| Evade Wind | ¥50,000; Rank 5; donor Vasuki (level 75) |
+| Mahamaon | ¥60,000; Rank 7; donor Anubis (level 64) |
+| Auto-Mataru | ¥80,000; Rank 9; donor Narasimha (learned level 53); also listed in a Tanaka TV-shopping bundle |
+
+The card table's Chagall column reports the donor's level for the card extraction, which can differ from the Persona's base level. The Tanaka offer is a separate acquisition route, not the Marie repeat-purchase price.
+
+**Fusion research**
+
+- VelvetCalc reports 192 valid normal two-Persona recipes; easiest listed pair: Genbu + Okuninushi.
+- The page displays only the easiest 25 pairs; the complete 192-pair list has not been transcribed or independently regenerated.
+- No fixed special recipe is required.
+
+### 8.4 Baphomet
+
+**Identity and profile**
+
+| Field | Research finding |
+|---|---|
+| Arcana | Jester |
+| Base level | 47 |
+| Base stats | Strength 25; Magic 35; Endurance 35; Agility 26; Luck 27 |
+| Affinities | Physical normal; Fire normal; Ice normal; Electricity normal; Wind normal; Light weak; Dark null |
+| Inheritance type | Ailment |
+| Acquisition | Normal fusion; no Shuffle Time location is listed in the registered Golden roster |
+| Protagonist fusion-level gate | Level 47 minimum |
+| Persona-specific Social Link/story gate | None identified for Baphomet; the separate Jester Arcana ultimate Persona is Social Link-gated |
+| Fixed special fusion | No; marked as newly added in Golden |
+
+**Natural skill progression**
+
+| Learned | Skill | Category / effect summary |
+|---:|---|---|
+| Innate (47) | Evil Smile | Ailment; inflicts Fear on all foes; 12 SP |
+| Innate (47) | Maragion | Fire; medium damage to all foes; 16 SP |
+| Innate (47) | Ghastly Wail | Dark; instantly defeats foes affected by Fear; 28 SP |
+| 49 | Ailment Boost | Passive; increases ailment infliction rate |
+| 50 | Dodge Physical | Passive; increases evasion against Physical attacks |
+| 52 | Mamudoon | Dark; medium chance of instant kill against all foes; 34 SP |
+| 53 | Mudo Boost | Passive; increases Dark instant-kill success rate |
+
+Mamudoon is absent from the current 183-definition natural-skill catalogue. The other six progression skills are already represented.
+
+**Inheritance notes**
+
+The Persona inheritance type is Ailment. Natural categories represented are Ailment, Fire, Dark and Passive. The dedicated P4G inheritance chart is required for Ailment-category eligibility; the main chart's omission of an Ailment row and the broader source disagreement remain documented in SOURCES.md. Do not infer the exact eligible-category set from the type label alone. Mamudoon's skill-level inheritance flag also remains unverified until its missing definition is researched.
+
+**Skill-card research**
+
+| Natural skill | Registered P4G card catalogue |
+|---|---|
+| Evil Smile | ¥15,000; Rank 3; donor Incubus (level 28) |
+| Maragion | ¥40,000; Rank 5; donor Pyro Jack (level 36) |
+| Ghastly Wail | ¥60,000; Rank 7; donor Niddhoggr (level 57) |
+| Ailment Boost | ¥60,000; Rank 7; donor Nozuchi (level 27) |
+| Dodge Physical | ¥15,000; Rank 3; donor Baphomet (learned level 50) |
+| Mamudoon | ¥60,000; Rank 7; donor Nebiros (level 63) |
+| Mudo Boost | ¥50,000; Rank 6; donor Mot (learned level 50) |
+
+**Fusion research**
+
+- VelvetCalc reports eight valid normal two-Persona recipes; easiest listed pair: Loa + Kumbhanda.
+- All eight listed recipes are same-Arcana Jester pairs, making the same-Arcana rule directly relevant to this result.
+- The full eight-pair list is available in the registered calculator and transcribed here: Loa + Kumbhanda; Pale Rider + Chernobog; Loa + Chernobog; Kumbhanda + Chernobog; Take-Minakata + Seiten Taisei; Pale Rider + Seiten Taisei; Gurr + Magatsu-Izanagi; Take-Minakata + Magatsu-Izanagi.
+- The last two pairs use a Social Link-gated ingredient. The other six do not require that ingredient. No fixed special recipe is required.
+
+## 9. Social Link Persona coverage — explicit required subset
+
+The 205-Persona research target includes Social Link rewards and Social Link-associated Persona forms. These are not a separate optional list and must be covered in the same profile, acquisition, prerequisite, recipe, skill and card audits.
+
+### 9.1 Arcana max-rank fusion rewards
+
+The registered Golden Persona roster identifies the following Arcana-top Personas as unlocked by the corresponding Social Link at Rank 10. Track each as a profile with a max-rank gate, not as an ordinary unrestricted fusion result:
+
+| Social Link Arcana | Rank-10 Persona |
+|---|---|
+| Fool | Loki |
+| Magician | Mada |
+| Priestess | Scathach |
+| Empress | Isis |
+| Emperor | Odin |
+| Hierophant | Kohryu |
+| Lovers | Ishtar |
+| Chariot | Futsunushi |
+| Justice | Sraosha |
+| Hermit | Ongyo-ki |
+| Fortune | Norn |
+| Strength | Zaou-Gongen |
+| Hanged Man | Attis |
+| Death | Mahakala |
+| Temperance | Vishnu |
+| Devil | Beelzebub |
+| Tower | Shiva |
+| Star | Helel |
+| Moon | Sandalphon |
+| Sun | Asura |
+| Judgement | Lucifer |
+| Aeon | Kaguya |
+| Jester | Magatsu-Izanagi |
+
+This is a 23-entry Arcana reward crosswalk. The World Persona unlocked through New Game Plus is tracked separately; it is not a Social Link Rank-10 reward. Where a rank-10 Persona is also used as a normal-fusion ingredient, retain the prerequisite on that ingredient and distinguish recipes that can avoid it.
+
+### 9.2 Party-member Social Link Persona evolution chains
+
+The Golden roster also groups the following party-member Persona evolution forms under the same base-level record. Record the full chain and the relevant Social Link/story progression gate, while preserving the single compendium identity/count where the source does so:
+
+| Party-member Social Link | Persona evolution chain shown in the Golden roster |
+|---|---|
+| Magician | Jiraiya → Susano-o → Takehaya Susano-o |
+| Chariot | Tomoe → Suzuka Gongen → Haraedo-no-Okami |
+| Priestess | Konohana Sakuya → Amaterasu → Sumeo-Okami |
+| Emperor | Take-Mikazuchi → Rokuten Maoh → Takeji Zaiten |
+| Lovers | Himiko → Kanzeon → Kouzeon |
+| Star | Kintoki-Douji → Kamui → Kamui-Moshiri |
+| Fortune | Sukuna-Hikona → Yamato Takeru → Yamato Sumeragi |
+
+These seven chains must not be confused with the 23 Arcana Rank-10 fusion rewards above. Their evolution timing and character/story prerequisites require separate evidence notes. The Persona list's grouped naming is preserved; no extra compendium entries are invented from the alternate forms.
+
+## 10. Updated coverage after the level-47 batch
+
+| Area | Current status |
+|---|---|
+| Persona names indexed | 205 / 205 |
+| Existing detailed profiles in canonical data | 90 |
+| Additional profile research carried forward from prior chat | 11 |
+| New detailed profile research in this log | 9 (levels 45–47) |
+| Profile research covered to date | 110 / 205, counting the 11 prior text-only profiles |
+| Profiles not yet researched | 95 |
+| New natural progression rows researched in levels 45–47 | 61 (35 from levels 45–46; 26 from level 47) |
+| Missing natural-skill definitions identified | 13 (7 from levels 45–46; 6 from level 47) |
+| New normal recipes counted across levels 45–47 | 1,352 source-reported pairs (653 from levels 45–46; 699 from level 47); full extraction still open for all but the eight-pair Baphomet result |
+| Social Link max-rank reward Persona crosswalk | 23 entries identified; individual profiles and prerequisite/recipe details still to research |
+| Party-member Social Link Persona evolution chains | 7 chains identified; individual progression details still to research |
+| Skill-card catalogue | Partial; the 26 level-47 natural skills have been checked against the registered card list, but full per-card acquisition normalization remains open |
+| Inheritance edge cases | Not complete; Ailment category eligibility and six missing skill definitions remain open |
+| Worked inherited-skill chains | Not complete |
+| Remaining fusion mechanics | Separate workstream; not complete |
+| Application/data integration | Not authorized in this research log |
+
+The 11 carried-forward profiles remain counted as researched based on the prior handoff, but their field-level notes are not reproduced because that transcript was not available in this pass. This does not increase the 90 detailed profile records currently present in the canonical data module.
+
+## 11. Sources used for the level-47 batch
+
+All pages below belong to source sites already registered in SOURCES.md; no new source site or source class was added:
+
+- [Megami Tensei Wiki — Personas in Persona 4 Golden](https://megatenwiki.com/wiki/Personas_in_Persona_4_Golden) (roster, base level, dungeon/Shuffle Time locations, Rank-10 Arcana reward labels and grouped party Persona forms).
+- [MTWildwood — Rangda P4G profile](https://persona.mtwildwood.net/personas/rangda/) (profile, stats, affinities and natural progression).
+- [MTWildwood — Seiryuu P4G profile](https://persona.mtwildwood.net/personas/seiryuu/) (profile, stats, affinities and natural progression).
+- [MTWildwood — Narasimha P4G profile](https://persona.mtwildwood.net/personas/narasimha/) (profile, stats, affinities and natural progression).
+- [MTWildwood — Baphomet P4G profile](https://persona.mtwildwood.net/personas/baphomet/) (profile, stats, affinities and natural progression).
+- [VelvetCalc — Rangda recipes and profile](https://velvetcalc.com/p4g/persona/rangda/) (normal recipe count and visible easiest pairs).
+- [VelvetCalc — Seiryuu recipes and profile](https://velvetcalc.com/p4g/persona/seiryu/) (normal recipe count and visible easiest pairs).
+- [VelvetCalc — Narasimha recipes and profile](https://velvetcalc.com/p4g/persona/narasimha/) (normal recipe count and visible easiest pairs).
+- [VelvetCalc — Baphomet recipes and profile](https://velvetcalc.com/p4g/persona/baphomet/) (complete eight-pair normal recipe list).
+- [Megami Tensei Wiki — Skill Cards in Persona 4 Golden](https://megatenwiki.com/wiki/Skill_Cards_in_Persona_4_Golden) (card price, Shuffle Time rank, Chagall donor and first-acquisition footnotes).
+- [VelvetCalc — P4G fusion calculator](https://velvetcalc.com/p4g/) (normal fusion rule, same-Arcana rule, level gate and 17-special-fusion scope statement).
+
+The P4G-specific profile pages agree on the four profiles' base levels, stats, affinities and natural progression. VelvetCalc and MTWildwood use some different terminology for Tentarafoo's ailment effect; preserve both source wordings. Skill-card donor levels refer to the level field shown in the card catalogue and may be the skill-learn level rather than the donor Persona's base level. No direct North American Switch verification is claimed.
+
+## 12. Next batch
+
+Continue in ascending base-level order with the three unresearched Persona profiles at base level 48. Do not repeat any profiles from levels 41–47. The next batch must retain the explicit Social Link Persona crosswalk above and update its profile/gate/recipe coverage as the Rank-10 and party-evolution Personas are researched.
