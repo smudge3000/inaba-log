@@ -546,3 +546,14 @@ The gaps remain for different reasons: the optional-event index is a positive ca
 
 The fallback is more useful and the Marie/dungeon-preparation facts are now visible, but every December daybook is still partial. The guide lacks a full day-by-day NPC/activity roster, complete December story-choice walkthrough, quest lifecycle and item-acquisition routes, verified ordinary shop stock, exact forecast effects and English-source-verified weather/time slots. The 102 research gaps remain. **Player-facing readiness: NOT PASSED. December monthly closure: OPEN.** Keep optional hangouts, invitations and outings metadata-only; preserve platform labels and the seven-day spoiler boundary.
 
+
+
+## December 2011 Phase 2 readiness follow-up — existing-source recheck (2026-12-03)
+
+The registered Quest Compendium December page was reopened and now directly exposes its current 23/30 checked counter. The Daily Plan's existing general preparation note is supplemented with the page's final-encounter guidance: keep a Debilitate option available, guard against the charged attack, and prioritize buffs, healing and defense during the attack-obscuring effect. The app labels these as guide recommendations, not hard gates or a required party composition. The preparation remains date-gated by the existing seven-day spoiler rule.
+
+The page's quest-material checklist remains conditional on the player's accepted quest state. It names the required materials but does not provide a complete item-acquisition route for every material. The page's seven unchecked facts remain unchecked; this does not close the broader quest-lifecycle requirement.
+
+The already-registered Marie page remains 38/40 supported and continues to support only the documented Dec8–23 daytime candidate window, location, no-rain condition and Rank 10-before-clear prerequisite. The already-registered Part-Time Jobs page reports 0/9 facts checked, so it cannot support new date-level job classifications. The existing XBSX-labelled GameFAQs December, Fusion Forecast and Social Activities pages remained inaccessible. No new sources were added.
+
+**No formal matrix or central coverage totals changed:** December remains at 102 not-researched cells across eveningHangouts (11), invitationTriggers (26), optionalOutings (23), missables (5), fusionForecast (16) and jobShifts (21). The 52 fixed-skip cells remain separately not applicable. The player-facing review remains **NOT PASSED**: all reachable December daybooks are still partial; complete story-choice coverage, exhaustive daily candidate rosters, full quest acquisition/turn-in steps, verified ordinary shop stock, English-source-verified forecast effects and weather/time slots remain incomplete. Manual mobile/tablet/desktop, keyboard and screen-reader QA is still required and has not been performed here. December remains **OPEN**.
