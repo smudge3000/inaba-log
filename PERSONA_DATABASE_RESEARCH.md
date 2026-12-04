@@ -1600,3 +1600,28 @@ The MTWildwood P4G skill page describes Evade Physical as tripling Physical evas
 ### 30.3 Progress
 
 18 of the 63 skill names absent from the current catalogue now have a dedicated registered-source definition page transcribed; 45 remain without this level of skill-definition research. All 63 are still absent from the canonical `data/persona-skills.js` file, which remains untouched. This does not complete the skill definitions, inheritance restrictions or any Persona profile checklist. The 39 level-56–70 profiles remain partial; batch completion counts remain unchanged at 0 complete, 18 partial roster rows, 39 row-level full audits, 41 individual-form audits and 113/205 overall.
+
+
+## 31. Complete source-index coverage for the 63 high-level skill gaps (2026-12-04)
+
+The already-registered [MTWildwood Persona 4 Golden Skills index](https://persona.mtwildwood.net/p4g/skills/) was opened and checked against the 63 skill names absent from `data/persona-skills.js` in section 29. **All 63/63 names have an entry on this P4G skill index.** The index supplies each skill's type/category, listed cost where applicable, and a concise effect description. It is therefore sufficient to establish source-level baseline definitions for all 63 missing catalogue entries without adding a new source site.
+
+This changes the research status of the gap:
+- 63/63 missing names have a registered-source index entry with category/effect and cost where applicable.
+- 18/63 also have dedicated individual MTWildwood P4G skill pages transcribed in section 30, including detailed target, power, accuracy, hit count/effect chance, upgrade path and skill-card field where shown.
+- 45/63 still need dedicated-page/detail-field review where those details are available; the index does not provide all numeric mechanics or card acquisition information.
+- All 63 remain absent from the existing canonical `data/persona-skills.js` file. No canonical data or code has been modified.
+
+### 31.1 Naming discrepancy — Endure Light / Endure Dark
+
+The P4G skill index explicitly lists Endure Light and Endure Dark as passives that automatically revive the user with 1 HP after being killed by the corresponding instant-kill element. The profile pages' natural-skill tables use those same names. These are distinct from the index's separately listed Survive Light and Survive Dark entries, which have a 50% revival chance. Keep these names and effects separate; do not collapse them into one generic "survive" skill.
+
+### 31.2 Evade Physical conflict remains unresolved
+
+The MTWildwood skill index and individual skill page both say Evade Physical triples Physical evasion. VelvetCalc's profile skill description says Physical evasion ×1.4. The IGN tie-breaker remains inaccessible because the domain returned robots.txt blocking. Keep the conflict open and do not select a multiplier without a permitted, accessible tie-breaker or direct game verification.
+
+### 31.3 Scope and completion
+
+The 63 index entries provide baseline effect/category/cost evidence, but they do not complete the full skill-definition checklist. Dedicated numeric details, card presence and acquisition routes, inheritance eligibility, source/platform cross-checks and profile-specific skill transfer restrictions remain open. The high-level Persona profiles therefore remain partial.
+
+**Completion effect: none.** The 63 skill definitions are source-indexed, but the canonical catalogue remains untouched. Persona batch counts remain 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits and 41 individual-form audits outstanding; overall coverage remains 113/205.

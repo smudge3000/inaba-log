@@ -886,3 +886,8 @@ The 39 profile progression tables contain 121 unique skill names; only 58 are pr
 ## High-level skill-definition research — first batch (2026-12-04)
 
 Dedicated MTWildwood P4G skill pages have now been transcribed for 18 of the 63 skill names missing from the existing catalogue. Forty-five missing skills still need this level of definition research. One conflict is recorded: Evade Physical is ×3 in MTWildwood versus ×1.4 in VelvetCalc; IGN access was blocked, so it remains unresolved. No canonical data was changed. See section 30 of PERSONA_DATABASE_RESEARCH.md.
+
+
+## High-level skill source-index coverage — 2026-12-04
+
+All 63 skill names missing from the existing canonical catalogue now have a baseline definition entry in the registered MTWildwood P4G Skills index (category/effect and cost where applicable). Eighteen also have dedicated skill-page detail extraction; 45 still need deeper numeric/card-route review. The canonical file remains untouched. Evade Physical remains disputed (MTWildwood ×3 vs VelvetCalc ×1.4; IGN blocked). See section 31.

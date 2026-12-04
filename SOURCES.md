@@ -3628,3 +3628,8 @@ The section-28 progression index was compared against the existing `data/persona
 The already-registered MTWildwood P4G source was reused for dedicated skill pages covering Revolution, Null Physical, Aeon Rain, Evade Physical, Absorb Fire, Bufudyne, Mediarahan, Arrow Rain, Virus Wave, Mustard Bomb, Regenerate 3, Maziodyne, Repel Elec, Deathbound, High Counter, Maragidyne, Ragnarok and Null Ice. Their P4G definitions, costs/targets/power/accuracy where applicable, upgrade paths and skill-card field status are recorded in section 30 of PERSONA_DATABASE_RESEARCH.md.
 
 **Preserved conflict:** MTWildwood describes Evade Physical as tripling Physical evasion, while VelvetCalc describes it as ×1.4. An IGN tie-breaker lookup was blocked by robots.txt; do not resolve the conflict by assumption. A blank skill-card field is not proof that a card does not exist.
+
+
+## MTWildwood Persona 4 Golden Skills index — full missing-name crosswalk (2026-12-04)
+
+The already-registered [P4G Skills index](https://persona.mtwildwood.net/p4g/skills/) was checked against all 63 skill names absent from `data/persona-skills.js`. Every one of the 63 names appears in the index with a category/type, concise effect and listed cost where applicable. Dedicated individual skill pages have been transcribed for 18/63 in section 30 of PERSONA_DATABASE_RESEARCH.md; the other 45 still need deeper detail review. The index and dedicated pages agree that Evade Physical triples Physical evasion, while VelvetCalc says ×1.4; preserve this unresolved conflict because IGN access was blocked. No canonical data changed.
