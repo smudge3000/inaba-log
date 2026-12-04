@@ -1226,7 +1226,7 @@ Tam Lin's previously recorded profile URL was also attempted, but was inaccessib
 
 ## 22. Expanded direct profile-page audit — grouped 49–70 continuation (2026-12-04)
 
-This continuation directly opened the 38 distinct standalone Persona profile pages represented by the registered Golden roster at base levels 56–70 on the already-registered VelvetCalc P4G calculator. This is a substantial source-page review, **not a profile-completion claim**. The source-reported identity, base level, Arcana, inheritance label, normal recipe count or fixed method, easiest displayed pair and weakness summary were transcribed below. Exact five-stat/seven-affinity transcription and complete natural-skill tables remain profile-level work; the earlier sections 20–21 retain their already-transcribed detail and are not repeated here.
+This continuation directly opened the 39 distinct standalone Persona profile pages represented by the registered Golden roster at base levels 56–70 on the already-registered VelvetCalc P4G calculator. This is a substantial source-page review, **not a profile-completion claim**. The source-reported identity, base level, Arcana, inheritance label, normal recipe count or fixed method, easiest displayed pair and weakness summary were transcribed below. Exact five-stat/seven-affinity transcription and complete natural-skill tables remain profile-level work; the earlier sections 20–21 retain their already-transcribed detail and are not repeated here.
 
 | Persona | Level | Arcana | Inheritance | Normal recipes / method | Easiest displayed pair or fixed method |
 |---|---:|---|---|---:|---|
@@ -1272,7 +1272,7 @@ This continuation directly opened the 38 distinct standalone Persona profile pag
 
 The counts are the calculator's published counts of valid normal two-Persona combinations; they are not independently regenerated totals. A page that displays the easiest 25 does not thereby provide a complete recipe list. Small-count pages that visibly list every pair are still source-page evidence, not independent in-game validation. Trumpeter's six-ingredient fixed special fusion is not a normal recipe count.
 
-### 22.1 Roster denominator discrepancy retained
+### 22.1 Roster denominator reconciled
 
 The registered Megami Tensei Wiki roster yields **39 distinct standalone Persona identities** at base levels 56–70. The earlier 38-page direct review missed **Thor (Chariot, level 65)**; the missing roster row is now identified and his VelvetCalc and MTWildwood P4G pages have been opened. The 57-row / 59-form denominator is therefore reconciled and remains unchanged. The three level-55 Fortune party forms remain separate profile audits under the grouped row; do not merge their profile data.
 
@@ -1342,13 +1342,13 @@ No new source site or source class was added. No video or creator-playthrough ev
 
 ### 24.1 Independent profile cross-check coverage
 
-The already-registered MTWildwood Persona Wiki pages were checked for an explicit Persona 4 Golden section. **38 of the 39 distinct standalone level-56–70 profiles** have an accessible P4G section. Their base level, Arcana, five base stats and seven elemental/physical affinities were compared against the matching VelvetCalc P4G profile pages; the inspected values align on all 37:
+The already-registered MTWildwood Persona Wiki pages were checked for an explicit Persona 4 Golden section. **38 of the 39 distinct standalone level-56–70 profiles** have an accessible P4G section. Their base level, Arcana, five base stats and seven elemental/physical affinities were compared against the matching VelvetCalc P4G profile pages; the inspected values align on all 38:
 
 Shiki-Ouji, Taowu, Jinn, Surt, Hariti, Tzitzimitl, Mother Harlot, Alilat, Barong, Daisoujou, Hachiman, Cybele, Uriel, Melchizedek, Nebiros, Ananta, Atropos, Siegfried, Hell Biker, White Rider, Belphegor, Belial, Mara, Masakado, Garuda, Kartikeya, Sui-Ki, Byakko, Yurlungur, Jatayu, Horus, Anubis, Trumpeter, Kingu, Chernobog, Seiten Taisei and Seth, plus Thor.
 
 **Lakshmi is the one exception:** the registered MTWildwood page URL could not be retrieved. Its VelvetCalc profile remains available, but there is no independent MTWildwood cross-check for Lakshmi in this pass. Do not infer agreement from adjacent Aeon profiles.
 
-This 37/38 result is independent confirmation of profile identity, level, Arcana, base stats and affinities, not a claim that every skill table or every other checklist field has been independently reconciled. Natural-skill tables have been inspected on both sources for a subset; complete row-by-row natural-skill reconciliation remains outstanding. The MTWildwood source is Steam-based and is not direct North American Switch capture.
+This 38/39 result is independent confirmation of profile identity, level, Arcana, base stats and affinities, not a claim that every skill table or every other checklist field has been independently reconciled. Natural-skill tables have been inspected on both sources for a subset; complete row-by-row natural-skill reconciliation remains outstanding. The MTWildwood source is Steam-based and is not direct North American Switch capture.
 
 ### 24.2 Full recipe lists are not text-accessible in the current retrieval path
 
