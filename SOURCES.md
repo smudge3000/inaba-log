@@ -3492,3 +3492,20 @@ A fresh direct inspection of the already-registered Quest Compendium December an
 - The Quest Compendium pages disclose that they are AI-assisted compilations and show their own checked/unchecked fact counters. Treat those counters as the publisher's evidence-status metadata, not independent verification. They are supplementary cross-platform evidence, not direct North American Switch capture.
 
 **Readiness effect:** the broad preparation checklist and deadline distinctions are now better documented, but the complete item-acquisition routes and quest lifecycle remain **partial**. The registered page does not establish ordinary shop inventory. The formal December 351-cell research classification and central aggregate are unchanged by this follow-up. Optional activities remain metadata-only and the seven-day spoiler boundary remains in force.
+
+
+## December 2011 shop-stock follow-up — registered store references (2026-12-04)
+
+The existing registered Megami Tensei Wiki store references were re-opened. This adds a usable baseline for some ordinary daily purchases, but not a complete North American Switch stock snapshot.
+
+- **Shiroku Store:** the Golden table lists default stock (including Medicine and Value Medicine) and item additions through August 13, with prices. The page does not give a separate December stock snapshot or explicitly document later stock removals. Treat the listed default/dated inventory as the source's standing-stock model, not direct Switch observation.
+- **Shiroku Pub:** the Golden jewel-exchange table lists default exchanges and dated additions through October 6. No December-specific exchange addition is listed. The page does not establish that the shop is closed or that unlisted items are unavailable.
+- **Yomenaido:** the Golden bookstore list's last dated addition is World Class Bugs on November 11. The same page says Golden books remain available after later additions; this supports no new December bookstore acquisition in that table, not a claim that the bookstore is closed.
+- **Souzai Daigaku:** the Central Shopping District page lists daily stock: Super Croquette (5; rainy weather only), Steak Croquette (1; always), and Steak Skewer (1; always), with their listed prices.
+- **Vending machines:** the same page lists the South machine's TaP Soda and Orange Smash, and the North machine's Dr. Salt NEO, Second Maid and The Natural, with Monday restocks.
+- **Aiya:** the page lists its weekday menu and rainy-afternoon Mega Beef Bowl. These are recurring schedule details, not December-specific stock changes.
+- **Daidara Metalworks:** the already-registered itemized page remained offline during this check. Since its equipment unlocks depend on materials sold, do not invent or reconstruct the current inventory.
+
+The Golden Calendar and shop pages belong to the Japanese-guidebook-derived Megami Tensei Wiki reference family. Keep this supplementary provenance and do not label the stock as Switch-captured. Tanaka's complete Golden table still has no December offer row; its next listed winter-semester offer is January 10. A missing December Tanaka offer is not a statement about ordinary shops.
+
+**Readiness effect:** ordinary-shop coverage improves from wholly undocumented to **partial baseline coverage** for Shiroku Store/Pub, Yomenaido, Souzai Daigaku, vending machines and Aiya. A complete date-aware stock snapshot remains unavailable, and Daidara's itemized equipment stock remains blocked by the offline page. No formal December classification or central aggregate changed.
