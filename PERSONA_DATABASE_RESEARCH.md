@@ -1684,3 +1684,56 @@ Eight more individual MTWildwood P4G skill pages have been transcribed. All eigh
 Null Exhaust and Null Light are distinct passives: the former protects against Exhaustion, the latter nullifies Light. Null Light's page has no Skill Card row; record that as “not shown”, not proof of unavailability. The learned-by entries for the three Fortune forms are useful corroboration of their shared progression, but do not remove the separate-source and Switch-verification limitations recorded in section 27.
 
 **Updated skill-detail state:** 41/63 missing catalogue names have detailed individual-page transcription (plus Null Ice, already catalogued); 10 more dedicated pages are opened but pending transcription; 12 are index-only. All 63 have baseline index entries. The Evade Physical ×3 versus ×1.4 disagreement remains unresolved. All 63 remain absent from the canonical `data/persona-skills.js`; no canonical data changed. No Persona profile is complete.
+
+
+## 35. Final dedicated high-level skill-page batch — ten remaining linked skills (2026-12-04)
+
+The final ten individual MTWildwood P4G skill pages linked from the registered skills index have been transcribed. This completes detailed-page coverage for all 51 missing skill names that have dedicated individual pages.
+
+| Skill | P4G definition | Learned by (P4G page) | Skill Card |
+|---|---|---|---|
+| Repel Light | Passive; reflects Light attacks | Yurlungur Lv. 75; Lucifer Lv. 96 | Listed |
+| Repel Wind | Passive; reflects Wind damage | Garuda Lv. 62; Helel Lv. 91 | No card row shown |
+| Samarecarm | Recovery; 18 SP; one ally; restores 100% HP; upgrades from Recarm | Leanan Sidhe Lv. 46; Kikuri-Hime Lv. 50; Hariti Lv. 64; Cybele Lv. 68; Ishtar Lv. 71; Yurlungur Lv. 74; Kohryu Lv. 76; Sandalphon Lv. 84; Attis Lv. 86 | Listed |
+| Samsara | Light; 44 SP; all foes; 100% accuracy; 70% instant-kill chance in Golden | Daisoujou Lv. 67 | No card row shown |
+| Tempest Slash | Physical; 18% HP; one foe; 90 power; 85% accuracy; 1–2 hits; 10% critical; upgrades from Torrent Shot in Golden | Narasimha Lv. 47; Masakado Lv. 69; the three Fortune party forms (level not listed in the learned-by row) | Listed |
+| Thunder Reign | Electricity; 48 SP; one foe; 200 power; 95% accuracy | Thor Lv. 70 | No card row shown |
+| Vicious Strike | Physical; 18% HP; all foes; 140 power; 80% accuracy; 5% critical; upgrades to Vorpal Blade from Herculean Strike | Kurama Tengu Lv. 48; Cerberus Lv. 53; Sui-Ki Lv. 57; Kingu Lv. 62; Cybele Lv. 64; Arahabaki Lv. 73 | Listed |
+| Vorpal Blade | Physical; 25% HP; all foes; 200 power; 80% accuracy; 5% critical; upgrades from Vicious Strike and Deathbound | Michael Lv. 72; Seiten Taisei Lv. 76; Magatsu-Izanagi Lv. 86; Zaou-Gongen Lv. 96; the three Fortune party forms at Lv. 73 | Listed |
+| Wind Break | Support; 15 SP; one foe; nullifies that foe's Wind resistance | Seth Lv. 71 | Listed |
+| Amrita | Recovery; 12 SP; all allies; cures all ailments except Down and KO | Raphael Lv. 56; Garuda Lv. 60; Jatayu Lv. 62; Byakko Lv. 66; source spells level-71 Persona “Laksmi”; Atavaka Lv. 72; Ishtar Lv. 75; Scathach Lv. 81; Attis Lv. 82; Sandalphon Lv. 84 | Listed |
+
+**Version-specific details preserved:** Samsara's instant-kill chance is 70% in Golden (50% in the original P4 section); Tempest Slash upgrades from Torrent Shot in Golden (the original P4 section says Deathbound); and the three Fortune party forms are listed as learning Tempest Slash, Megidolaon and Vorpal Blade at their source-listed levels. Do not collapse the P4G and original P4 fields.
+
+**Name caveat:** the Amrita page repeats the “Laksmi” spelling for the level-71 Persona. This is a source spelling discrepancy, not a separate Persona identity.
+
+## 36. The 12 index-only skill definitions — baseline evidence recorded (2026-12-04)
+
+The 12 missing catalogue skills without dedicated individual-page links in the registered MTWildwood P4G Skills index have these baseline passive definitions:
+
+| Skill | Index-listed effect |
+|---|---|
+| Arms Master | Halves HP cost for Physical skills |
+| Auto-Masuku | Automatic Masukukaja at battle start |
+| Auto-Mataru | Automatic Matarukaja at battle start |
+| Elec Amp | Strengthens Electric attacks by 50% |
+| Endure Dark | Automatically revives with 1 HP when killed by Darkness magic |
+| Endure Light | Automatically revives with 1 HP when killed by Light magic |
+| Enduring Soul | Restores all HP upon unconsciousness once per battle |
+| Growth 3 | Persona gains full EXP while inactive |
+| Ice Amp | Strengthens Ice attacks by 50% |
+| Invigorate 3 | Restores 7 SP each turn in battle |
+| Spell Master | Halves SP cost for magic skills |
+| Wind Amp | Strengthens Wind attacks by 50% |
+
+These are index-level definitions only. No individual Skill Card field is shown for these 12, so their card availability and acquisition routes remain unknown. The index definitions are evidence for category/effect, not proof of the full skill-transfer/inheritance rules.
+
+### 36.1 Skill-definition research status
+
+- **63/63** names missing from `data/persona-skills.js` have baseline MTWildwood P4G index definitions.
+- **51/63** have dedicated individual skill pages fully transcribed across sections 30, 33, 34 and 35 (plus Null Ice, already in the canonical catalogue, also has a detailed page).
+- **12/63** are index-only, with their baseline effects recorded in this section.
+- **1 unresolved numeric conflict:** Evade Physical is ×3 in MTWildwood and ×1.4 in VelvetCalc; IGN was blocked by robots.txt.
+- **51 dedicated-page Skill Card fields** are now recorded as listed/not shown; this is not the same as identifying the first card source, Shuffle Time rank, Tanaka date/price or Chagall route. The 12 index-only card fields remain unknown.
+
+All 63 names remain absent from the canonical skill catalogue. No canonical data or application code has been modified. All 39 level-56–70 Persona profiles remain partial because profile-level inheritance restrictions, acquisition routes, complete fusion recipe pairs, skill-card first-acquisition routes and platform validation are still open. No profile is promoted to complete.

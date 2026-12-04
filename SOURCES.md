@@ -3648,3 +3648,8 @@ Dedicated MTWildwood P4G skill pages have now been transcribed for Absorb Physic
 ## High-level skill detail batch 3 — eight additional pages (2026-12-04)
 
 Dedicated MTWildwood P4G skill pages have also been transcribed for Megidolaon, Myriad Arrows, Null Exhaust, Null Light, Poison Arrow, Primal Force, Rainy Death and Rebellion. See section 34 of PERSONA_DATABASE_RESEARCH.md for exact mechanics, learned-by levels and Skill Card fields. This brings detailed coverage to 41/63 missing catalogue skills (plus Null Ice, already catalogued); 10 dedicated pages remain pending transcription and 12 names are index-only.
+
+
+## High-level skill definition closure — dedicated pages and index-only skills (2026-12-04)
+
+The final ten dedicated MTWildwood P4G skill pages have been transcribed in section 35: Repel Light, Repel Wind, Samarecarm, Samsara, Tempest Slash, Thunder Reign, Vicious Strike, Vorpal Blade, Wind Break and Amrita. This completes all 51 dedicated individual pages linked for the 63 missing catalogue names. The remaining 12 are index-only; their baseline effects are recorded in section 36. All 63 names have source-index definitions. Preserve P4G/original-P4 differences and the Evade Physical ×3 versus ×1.4 conflict. The canonical skill file remains untouched.

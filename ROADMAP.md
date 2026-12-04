@@ -1922,3 +1922,8 @@ Eight more skill pages are transcribed. Current state for 63 missing catalogue n
 ## High-level skill detail update — 2026-12-04
 
 Skill detail coverage is now 41/63 missing names (plus Null Ice already catalogued), 10 dedicated pages opened but pending transcription, and 12 index-only. All 63 have baseline P4G skill-index definitions. Preserve the Evade Physical conflict and leave canonical data unchanged.
+
+
+## High-level skill definition status — 2026-12-04
+
+Skill definition source coverage: 63/63 baseline index entries; 51/63 dedicated pages transcribed; 12/63 index-only. Preserve P4G versus original-P4 skill differences and the unresolved Evade Physical multiplier conflict. Skill Card presence is not first-acquisition route. No canonical data changes.

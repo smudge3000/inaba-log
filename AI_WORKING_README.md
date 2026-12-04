@@ -2848,3 +2848,8 @@ Eight more MTWildwood P4G skill pages are transcribed in section 33. Current sta
 ## High-level skill detail addendum — 2026-12-04
 
 Dedicated skill-page transcription now covers 41/63 missing catalogue names (plus Null Ice, already catalogued); 10 dedicated pages are opened but pending transcription and 12 are index-only. All 63 have baseline MTWildwood P4G index entries. The Evade Physical ×3 versus ×1.4 conflict remains unresolved. No canonical skill data changed.
+
+
+## High-level skill definition checkpoint — 2026-12-04
+
+All 63 names missing from the canonical skill catalogue have baseline MTWildwood P4G index entries. Dedicated detail pages are transcribed for all 51 names with pages; the other 12 are index-only with baseline effects recorded. Skill Card presence is recorded for the 51 pages, but first acquisition routes remain open; 12 card fields are unknown. Preserve the Evade Physical ×3 versus ×1.4 conflict and P4G/original-P4 differences. No canonical changes.

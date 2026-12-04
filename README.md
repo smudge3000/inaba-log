@@ -906,3 +906,8 @@ Eight additional missing skill definitions have detailed MTWildwood P4G page ext
 ## High-level skill detail update — 2026-12-04
 
 Detailed MTWildwood P4G skill-page transcription now covers 41/63 missing catalogue names (plus Null Ice, already catalogued). Ten more dedicated pages are opened but pending transcription; 12 names are index-only. All 63 have baseline skill-index entries. The Evade Physical multiplier conflict remains open. No canonical skill data changed; see section 34.
+
+
+## High-level skill definition status — 2026-12-04
+
+All 63 names absent from the canonical catalogue now have baseline MTWildwood P4G index definitions. Dedicated detail pages are transcribed for all 51 names with dedicated pages; the remaining 12 are index-only, with baseline effects recorded. One conflict remains: Evade Physical ×3 (MTWildwood) versus ×1.4 (VelvetCalc); IGN was blocked. Skill Card presence is known for the 51 dedicated pages but first-acquisition routes remain open; the 12 index-only card fields are unknown. No canonical data changed.
