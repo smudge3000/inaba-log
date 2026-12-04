@@ -232,6 +232,12 @@ Object.entries(lateCalendarJobShiftExamples).forEach(([date,value])=>lateCalenda
 
 
 
+// English-source-only December weekly job schedule candidates. The final loop below
+// keeps these conditional and does not derive December availability from Japanese
+// guidebook weather or time-slot data.
+const decemberRecurringJobCandidates={"2011-12-08":[["Hospital Janitor","Evening"],["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-09":[["Daycare Assistant","Afternoon"],["Hospital Janitor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-10":[["Daycare Assistant","Afternoon"],["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-11":[["Pub Dishwasher","Evening"]],"2011-12-12":[["Daycare Assistant","Afternoon"],["Pub Dishwasher","Evening"]],"2011-12-13":[["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-14":[["Hospital Janitor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-15":[["Hospital Janitor","Evening"],["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-16":[["Daycare Assistant","Afternoon"],["Hospital Janitor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-17":[["Daycare Assistant","Afternoon"],["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-18":[["Pub Dishwasher","Evening"]],"2011-12-19":[["Daycare Assistant","Afternoon"],["Pub Dishwasher","Evening"]],"2011-12-20":[["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-21":[["Hospital Janitor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-22":[["Hospital Janitor","Evening"],["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-23":[["Daycare Assistant","Afternoon"],["Hospital Janitor","Evening"],["Pub Dishwasher","Evening"]]};
+const decemberJobCandidateSourceIds=["questCompendiumJobs","rpgSitePartTimeJobs","megaten-part-time-jobs","ibunrokuCalendar"];
+
 // Tanaka's dated winter offers. January 8 is listed in the resource table but is a
 // fixed skipped calendar label; the main January walkthrough instead says the
 // programme resumes on the reached January 10. Preserve this as a source conflict.
