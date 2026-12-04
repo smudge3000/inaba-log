@@ -3142,3 +3142,41 @@ No new sources were added during the Phase 2 implementation pass. The formal cla
 8. Keep costume checklist claims labelled as Vita supplementary evidence. Do not promote them to Switch facts.
 
 No December canonical data, formal coverage classifications, central aggregates, application code, UI, tests or save structures changed in this Phase 1 kickoff. December remains OPEN. Optional hangouts/invitations/outings remain metadata-only, and the seven-day spoiler boundary remains in force.
+
+
+## December 2011 Phase 1 follow-up — source refresh and deadline reconciliation (2026-12-03)
+
+This follow-up reuses only references already registered in this file. No new guide/site was discovered or added. No videos, creator playthroughs, episode metadata or video-derived evidence was used. This is evidence/documentation only; no canonical data, formal date/category classifications, central coverage aggregates, UI, tests or save structures changed.
+
+### Quest Compendium December page: refreshed state and exact deadline wording
+
+- Directly opened the already-registered [Quest Compendium — December: Magatsu Mandala](https://questcompendium.com/guides/persona-4-golden/december-magatsu-mandala/) page on this check. Its footer now reports **23 of 30 facts checked, 7 still being checked** (last checked Nov 2026). This supersedes the older kickoff note's 7/17 count; that earlier count was a prior page snapshot and should not be repeated as current.
+- The page gives **December 22** as the recommended latest clear date to retain the Christmas Eve event with a romantic partner. It says clearing on December 23 or 24 skips to December 25.
+- The same page gives **December 24** as the absolute hard clear deadline, with failure to clear by then causing a game over. These are two distinct consequences and must not be collapsed into a single deadline.
+- The page's own December section does **not** establish a separate December 23 hard prerequisite deadline for an optional route. Its Dec23 statement is part of the claim about the calendar skip after clearing. Keep the existing Dec23 optional-route deadline claim provisional until another already-registered English source directly supports that exact scope.
+- The page still marks its World 6 barrier claim as not yet confirmed. Do not promote that fact to verified.
+- The page identifies its upstream source pool in the footer as gamespot.com, gamefaqs.gamespot.com, megatenwiki.com, persona4revival.vi.ki and arcanafuse.com. This is a compilation, not independent primary capture; do not count its citations as five independent confirmations.
+
+### Quest Compendium Marie page: prerequisite and availability wording
+
+- Directly opened the already-registered [Quest Compendium — Marie](https://questcompendium.com/guides/persona-4-golden/marie/) page. Its footer reports **38/40 facts supported** (last checked Nov 2026).
+- It states that Marie is available on every playable day from **December 8 through December 23**. Treat this as the page's general availability statement, not proof of a specific rank-up, event trigger or guaranteed free slot on every save/route.
+- It states that Rank 10 must be reached before clearing the December dungeon. Its Missables section says other guides give **December 22 or 23** as the practical deadline. This is a source-attributed practical deadline range, not a distinct universal Dec23 hard deadline. The exact last usable day remains conditional on when the player clears the dungeon and on the competing source wording.
+- This helps separate three concepts: the Dec22 recommended cutoff for preserving the Christmas Eve event; the Rank 10-before-clear prerequisite with a practical Dec22/23 window; and the Dec24 absolute dungeon deadline. Do not convert the practical Dec23 reference into a guaranteed extra free-time day or a hard deadline independent of dungeon clear.
+- No optional-event scene content is recorded. The page contains broader narrative material; only the date, rank prerequisite and availability metadata above are retained for this project.
+
+### Existing-source access checks
+
+- The already-registered IGN day-page pattern was tested for December 8, 22, 23 and 24. All four exact page URLs were inaccessible to direct retrieval in this check. IGN remains an accepted practical reference, but these attempts establish no claim about page contents, contributor, platform/build or the disputed December facts. Do not treat access failure as source silence or as a negative finding.
+- TenSquare3's already-registered December walkthrough page was also inaccessible to direct retrieval in this check. Its XBSX-labelled shared-Golden provenance remains as previously recorded; no new date claim is inferred from the failed retrieval.
+- The existing TenSquare3 Daily Fusion Forecast and Social Activities Breakdown pages exposed their GameFAQs guide headers identifying the guide as XBSX, authored by TenSquare3, but subsequent body retrieval failed. This confirms the source label only, not the December forecast date list or invitation-trigger details. Keep the existing 11 positive December forecast dates and seasonal-invitation candidates as prior indexed/source-register evidence, not newly reverified in this pass.
+
+### Current December conflict register and next evidence priorities
+
+1. **Dungeon clear / calendar skip:** Quest Compendium currently says Dec23 or Dec24 clears skip to Dec25; the earlier repository note records a Dec23-versus-Dec24 destination dispute from other existing English references. Preserve the disagreement. The accessible Quest Compendium page alone cannot resolve whether the destination is identical for both clear dates or whether the competing guide is describing a different transition context.
+2. **Marie prerequisite:** Rank 10 before dungeon clear is the page's requirement. Its practical Dec22/23 range is not equivalent to a guaranteed Dec23 opportunity. Keep source wording and route/save dependency visible.
+3. **Seasonal invitation:** the existing TenSquare3 index remains XBSX-labelled and body-inaccessible in this check. Preserve the Dec23 candidate trigger separately from Dec24 event availability and from invitation eligibility, receipt, acceptance and completion. No event content.
+4. **Fusion Forecast:** do not promote the 11 positive dates to newly rechecked. The XBSX guide header was visible, but the forecast table body was inaccessible. Japanese-guidebook-derived calendar data remains excluded from the active English-source pass.
+5. **IGN:** the four exact December page retrieval attempts failed. Keep IGN in the accepted source pool; record access limits and revisit only if the existing pages become accessible, without searching for replacement guides.
+
+No December formal classifications, central coverage totals or player-facing claims changed. December remains OPEN. Optional hangouts, invitations and outings remain metadata-only, and the seven-day future-detail boundary remains in force.
