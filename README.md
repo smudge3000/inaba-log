@@ -21,6 +21,16 @@ This closes December's current research/readiness work with its evidence limitat
 
 # Inaba Log
 
+## Active Persona Database Research — all 205
+
+The Persona research target has been expanded from the original level-1–40 foundation to **all 205 Persona 4 Golden Personas at every base level**. The original 90 detailed profiles remain intact; 115 indexed entries are still summary-only in the canonical data. The previous text-only batch of 11 profiles at base levels 41–44 is carried forward as complete and will not be repeated.
+
+The current research log is [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md). The first new batch in that log covers the two profiles at base level 45, their natural skill progression, skill-card findings, acquisition and fusion evidence. It also records one natural-skill definition missing from the existing skill catalogue and the remaining recipe/inheritance work.
+
+**This is a documentation/research expansion only.** Canonical data modules and the website remain unchanged until separately authorized. No new sources or videos are permitted; direct North American Switch verification must never be claimed without evidence.
+
+
+
 # Historical November research-only direction — superseded by Phase 2
 
 **TL;DR:** We are finishing November with the English-language guide websites already listed in `SOURCES.md`. No new sources, videos or creator playthroughs. IGN is an accepted practical reference. Keep each guide's real platform label. At the time of this historical checkpoint, November was open and December was blocked. November is now CLOSED; December Phase 2 is active and remains OPEN.
