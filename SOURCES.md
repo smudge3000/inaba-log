@@ -3375,3 +3375,45 @@ A materially different retrieval route was used for the already-registered `neos
 **Evidence scope and limits:** Neoseeker's parent walkthrough is labelled a **PC walkthrough**, not North American Nintendo Switch capture. Search-indexed snippets are not equivalent to a complete directly inspected page. Treat the returned names as positive date-specific meeting candidates only; they do not establish guaranteed availability, rank-up eligibility, save-specific state, a complete/exhaustive daily roster, or the separate per-link optional evening-hangout events. Omitted dates and categories are not negative evidence. Keep this source distinct from TenSquare3's XBSX selected-route examples and the Japanese-guidebook-derived Golden Calendar. Optional outing/hangout material remains metadata-only and the seven-day spoiler boundary remains mandatory.
 
 **Classification effect: none.** This recovery can inform the documentation of partial date-specific candidate coverage, but it does not justify changing the formal December matrix, central aggregates, canonical gameplay data or player-facing readiness decision. The 92 `not_researched` rows remain unresolved; December remains OPEN and player-facing readiness remains NOT PASSED.
+
+## December 2011 Phase 2 — registered GameFAQs index recovery (2026-12-04)
+
+A materially different retrieval route exposed search-engine indexed extracts from the **already-registered TenSquare3 / GameFAQs XBSX guide family**. This is not source discovery and does not create new source IDs. Direct opening of the same page URLs remains unavailable through the current web route. All findings below are therefore **indexed-only**, not a claim that the complete page bodies were directly inspected. Preserve the source's XBSX label; it is supplementary evidence, not direct North American Nintendo Switch capture.
+
+### Daily walkthrough — `tenSquareDecemberXbsx`
+
+The indexed extract of the existing December chapter exposes dated entries across Dec1–26 and Dec31. The visible structure includes date-specific classroom-answer records, selected-route daytime/nighttime activities, job examples, book-reading progress, quest steps and item-acquisition guidance. Dec22's visible preparation section gives enemy/drop locations for several quest materials and optional equipment-farming examples. The Dec23–26 extract includes seasonal invitation metadata and story-occupied date/time slots. No story-choice answers, route outcomes, scene details, dialogue or narrative sequence have been copied into this research note.
+
+The walkthrough is a selected route. Its listed activity/job is a positive route example only; omissions do not prove that an activity, job, NPC or event was unavailable in another save. Keep date, time slot, job/stat/weather gates, accepted-job state, story lock and platform as separate evidence dimensions. The index can help locate exact page sections, but it does not replace direct source inspection or direct Switch capture.
+
+### Per-link optional events — `tenSquareOptionalEvents`
+
+The indexed extract exposes positive December evening-hangout candidate dates across the existing Dec8–23 window. Visible candidate dates include Dec8, Dec9, Dec11–16, Dec17–23; several links show multi-date sequences with explicit previous-event, rank and/or relationship conditions. The extract is not a complete directly inspected page, and the snippets do not reliably preserve every character-section boundary. Do not reconstruct uncertain character/date pairings from detached snippets. Record only positive date/candidate metadata where the association is unambiguous; keep the event content, dialogue, actions and outcomes out of the database and player-facing output.
+
+The separate `tenSquareSocialActivities` overview index visibly includes Dec9 and Dec16 evening-hangout entries. Do not conflate that overview's shorter list with the per-link optional-events index. Ordinary Day Off Invite listings remain distinct from seasonal Dec23 date-invitation triggers. No absence is inferred from omitted December dates.
+
+### Daily Fusion Forecast — `tenSquareFusionForecast`
+
+The indexed extract now exposes the effects for the same 11 already-indexed December forecast dates:
+
+| Date | Indexed condition / effect |
+|---|---|
+| Dec8 | Fuse Hell Biker; learn Evade Ice; stats increase |
+| Dec11 | Use a Judgement Persona as fusion material; learn Fire and Elec skills; increased Social Link bonus EXP |
+| Dec12 | Increased Social Link bonus EXP |
+| Dec13 | Skill change |
+| Dec15 | Fuse Alice; learn Angelic Grace |
+| Dec16 | Stats increase |
+| Dec17 | Increased Social Link bonus EXP |
+| Dec19 | Fuse Yoshitsune; learn Arms Master |
+| Dec21 | Fuse Ishtar; learn Insta-Heal and a Fire skill |
+| Dec23 | Stats increase; increased Social Link bonus EXP |
+| Dec24 | Fuse Yoshitsune; learn Debilitate |
+
+These remain **XBSX indexed-only** effects. The page body could not be directly opened, so preserve the existing `indexed_unverified` status and do not present the forecast as freshly body-verified or Switch-confirmed. Dates not present in the extract are not classified as no-forecast.
+
+### Evidence and classification effect
+
+This retrieval materially improves the source inventory for date-specific walkthrough references, optional-event candidate metadata and forecast effects. It does not provide exhaustive candidate rosters, guarantee a save-specific event, resolve every invitation stage, or establish direct North American Switch behavior. The Dec23 invitation trigger remains separate from receipt, acceptance, eligibility and event completion. Optional events remain metadata-only; the seven-day spoiler boundary remains mandatory.
+
+**No formal classification, canonical gameplay data or central aggregate changed.** The December 351-cell matrix remains at 92 `not_researched` rows (11 eveningHangouts, 26 invitationTriggers, 23 optionalOutings, 5 missables, 16 fusionForecast and 11 jobShifts); 52 fixed skips remain separately not applicable. Central coverage remains 3,978 cells across 306 dates. December monthly closure remains OPEN and player-facing readiness remains NOT PASSED.
