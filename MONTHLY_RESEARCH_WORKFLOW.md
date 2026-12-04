@@ -102,3 +102,10 @@ Use a practical stopping rule: exhaust reasonable independent sources and direct
 - Do not change the user's save, localStorage/save schema, app implementation, or broad integrations during research-only work.
 - Do not merge, deploy, alter PR #87, or use Netlify without explicit authorization.
 - Every substantial Inaba Log update starts with a plain-English TL;DR and ends with a fresh next-chat continuation prompt.
+
+
+## Current December Phase 2 evidence-reconciliation checkpoint — 2026-12-04
+
+The latest user instruction is to finish the December research pass before the user supplies UI guidelines. Continue with existing registered English-language sources only. The materially different search-index retrieval described in the latest SOURCES.md supplement has recovered indexed-only XBSX extracts for the daily December walkthrough, per-link optional events and all 11 currently indexed December Fusion Forecast dates. Preserve indexed-only/platform caveats and metadata-only optional-event handling. Do not infer absence from omitted dates or selected-route omissions.
+
+The formal December matrix remains 351 applicable cells with 92 `not_researched` rows; central coverage remains 3,978 cells / 306 reachable dates. Player-facing readiness remains NOT PASSED. The user has not authorized application/UI implementation in this research pass. No canonical data, classifications, aggregates, tests or save structures changed. Actions #2290 (run `47403868920`) failed two documentation assertions on starting head `475b5508b5ad3b08c74d3aba5f26df6fb3382a0d`; do not manually rerun tests. One assertion expects an unsupported old PR #87 candidate-version label; do not falsify it. No manual test or rerun was performed. PR #87 remains untouched.
