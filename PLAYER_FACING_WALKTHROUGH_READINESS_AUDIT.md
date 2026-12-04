@@ -422,3 +422,65 @@ The existing `late-calendar.js` contains December schedule flags and rank-choice
 ### Remaining readiness gate
 
 The focused fallback/reminder update is now implemented in the Daily Plan. December records are explicitly labelled **Partial datebook**; canonical answer rows are surfaced; Dec22 conservative event cutoff, Dec23 optional-route/Marie prerequisite checkpoint and Dec24 absolute rescue deadline are distinct; job candidates remain conditional; forecast dates remain indexed/unverified; weather and time slots are labelled not independently verified. Fixed skip dates Dec27–30 are rendered as fixed calendar skips, not empty days. The regression suite verifies the seven-day boundary and metadata-only invitation lifecycle. Actions #2198 passed 1,067/1,067 on exact head d26887c87f2780245986543fb1e629406b5b2582. No mobile/accessibility visual QA has been performed. This review remains **NOT PASSED** because the December evidence gaps remain, including 115 not-researched formal cells and the absence of a complete date-by-date story/quest walkthrough. The fallback surfaces what is supported; it does not make December walkthrough-ready.
+
+
+## December 2011 Phase 2 readiness follow-up — 2026-12-04
+
+**Status: NOT PASSED.** The following findings update the initial pre-fallback baseline above. This is a player-facing audit, not a claim that the 13-category matrix or the full December walkthrough is complete.
+
+### Evidence-backed improvements
+
+- The already-registered Quest Compendium Marie page was directly opened. It reports 38/40 facts supported, lists Marie as generally available during the day on playable dates Dec8–23, gives the location as outside the Velvet Room entrance in the Central Shopping District, and requires Aeon Rank 10 before clearing the December dungeon. This is a secondary, cross-platform compiled guide, not direct North American Switch capture.
+- The 13 missables cells for Dec9–21 now classify as **conditional_entry** using that date-window evidence. The Dec23 source conflict and Dec24 absolute rescue deadline remain distinct. The 351-cell matrix now has 102 not_researched and 46 conditional_entry cells; 52 fixed skips remain separate.
+- The Daily Plan surfaces Marie's location and Rank 10 prerequisite during the relevant window. The exact Dec23 endpoint is withheld until it enters the seven-day window.
+- The registered Quest Compendium December page (23/30 facts checked) contributes guide-labelled preparation notes: restore party HP/SP before the final stretch; level 75 is a recommendation, not a hard gate; and its optional quest checklist names 1 Orichalcum, 3 Golden Chains and 8 Magatsu Xandrites. The app explicitly tells players to verify the related accepted quest and item acquisition route in their own journal because this page does not establish every acquisition route.
+
+### December date-by-date player-facing inventory
+
+| Date(s) | What the Daily Plan can currently surface | Remaining limitation |
+|---|---|---|
+| Dec1–2 | Fourth-term exam answers; the Dec8 Marie availability start is previewed within the seven-day boundary | No complete story-choice walkthrough or full NPC roster |
+| Dec3 | Exam-period/save checkpoint reminder | No separate classroom answer is indexed for the final exam day |
+| Dec4–7 | Spoiler-safe save and progression reminders; Dec8 Marie window preview | Consequential story choices are not reproduced; no exhaustive daily schedule |
+| Dec8 | Dungeon access reminder, Marie daytime location/prerequisite, selected-route Tutor example, indexed-unverified Fusion Forecast note and preparation shortcuts | Job is conditional; forecast effect and full social roster are not verified |
+| Dec9–10 | Classroom answers; Marie prerequisite; selected-route job/hangout metadata where indexed | No complete NPC roster or full quest walkthrough |
+| Dec11–16 | Marie prerequisite and date-scoped conditional metadata | No exhaustive daily activity, job, invitation or forecast coverage |
+| Dec17 | Classroom answer and Marie prerequisite | No complete daily roster or quest progression |
+| Dec18–21 | Marie prerequisite; Dec21 classroom answer and selected-route job example | Remaining daily candidates and ordinary logistics are incomplete |
+| Dec22 | Conservative recommended clear cutoff for preserving Christmas Eve plans; Marie prerequisite | Not the absolute dungeon deadline |
+| Dec23 | Source-disputed early-clear destination, seasonal invitation candidate and Marie window checkpoint | Trigger, eligibility, receipt, acceptance and completion remain separate; no event content |
+| Dec24 | Absolute dungeon rescue deadline; prior invitation/clear-timing caveat | Not interchangeable with the Dec22 recommendation |
+| Dec25–26 | Fixed story/event metadata; Vita-labelled costume evidence remains supplementary | No direct Switch costume verification; no ordinary free-time inference |
+| Dec27–30 | Fixed calendar skip labels | Not applicable, not verified no-entry days |
+| Dec31 | New Year's event metadata and Vita-labelled outfit reminder | Not direct Switch capture; no ordinary free-time inference |
+
+Canonical school/exam answers are currently surfaced for Dec1, Dec2, Dec9, Dec10, Dec17 and Dec21. The date-specific walkthrough still does not provide a complete set of story choices, Social Link rank-up rosters, quest activation-to-reward steps, shop inventory, weather/time-slot facts or date-specific fusion effects.
+
+### Remaining 102 research gaps
+
+| Category | Not researched |
+|---|---:|
+| Evening hangouts | 11 |
+| Invitation triggers | 26 |
+| Optional outings | 23 |
+| Missables | 5 |
+| Fusion Forecast | 16 |
+| Job shifts | 21 |
+| **Total** | **102** |
+
+The gaps remain for different reasons: the optional-event index is a positive candidate index rather than an exhaustive absence list; the seasonal trigger index does not establish every date; the Fusion Forecast and Social Activities page bodies remain inaccessible; the job evidence contains six selected-route examples rather than a complete date roster; and the remaining missable dates have no adequate claim-level evidence. No omitted row is treated as proof of absence.
+
+### Mobile and accessibility QA
+
+- Increased Daily Plan disclosure summaries from a 32px minimum to 44px and set daybook buttons to a 44px minimum.
+- Added visible focus treatment for disclosure summaries and textareas as well as existing buttons, links and inputs.
+- Allowed datebook entry rows and status pills to wrap, with min-width: 0 and overflow-wrap: anywhere to reduce horizontal overflow risk.
+- Added smoke assertions for these CSS contracts and the existing 760px/500px responsive breakpoints.
+- Native details/summary controls remain keyboard-operable; the visible focus ring is now explicit.
+
+**QA limitation:** this environment did not provide a live browser/device viewport or screen-reader session. The CSS and markup were inspected and regression-tested, but actual mobile, tablet and desktop rendering at measured viewport sizes, touch interaction, keyboard traversal and screen-reader announcements have not been manually verified. Do not mark accessibility visual QA complete.
+
+### Current readiness decision
+
+The fallback is more useful and the Marie/dungeon-preparation facts are now visible, but every December daybook is still partial. The guide lacks a full day-by-day NPC/activity roster, complete December story-choice walkthrough, quest lifecycle and item-acquisition routes, verified ordinary shop stock, exact forecast effects and English-source-verified weather/time slots. The 102 research gaps remain. **Player-facing readiness: NOT PASSED. December monthly closure: OPEN.** Keep optional hangouts, invitations and outings metadata-only; preserve platform labels and the seven-day spoiler boundary.
+
