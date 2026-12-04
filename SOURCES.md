@@ -3308,3 +3308,14 @@ This update reuses only the existing registered English-language source pool. Th
 - Every reachable December date still uses a **Partial datebook**, not a full daybook. Complete story choices, full NPC/activity rosters, December quest lifecycle and item-acquisition routes, shop stock, exact forecast effects and verified weather/time slots remain incomplete.
 - **December remains OPEN.** Both the research/evidence gate (102 not-researched cells) and the player-facing readiness gate (NOT PASSED) remain unsatisfied. PR #87 remains untouched; no merge or deployment.
 
+
+
+## December 2011 Phase 2 source recheck — existing references only (2026-12-03)
+
+The already-registered Quest Compendium December and Marie pages were reopened directly. The December page currently reports 23/30 facts checked (seven remain unchecked). It supports the existing full-HP/SP and level-75 preparation note, the conditional Orichalcum / Golden Chains / Magatsu Xandrites checklist, and additional final-encounter tactics: a Debilitate option, guarding against a charged attack, and prioritizing buffs, healing and defense during the attack-obscuring phase. These are guide recommendations, not hard gates or a required party composition. The page also explicitly distinguishes the Dec22 recommended Christmas-event cutoff from the Dec24 absolute rescue deadline and says Dec23/24 clears skip to Dec25. Preserve the existing destination/transition conflict rather than normalizing it.
+
+The Marie page still reports 38/40 facts supported, daytime availability on playable dates Dec8–23, no rainy-day availability, the Central Shopping District location outside the Velvet Room entrance, and Rank 10 before dungeon clear. It remains compiled cross-platform secondary evidence, not direct North American Switch capture.
+
+The already-registered Quest Compendium Part-Time Jobs page was also reopened. It reports 0/9 facts checked; its listed weekday and stat-gate examples therefore remain unverified guide candidates and do not justify additional date-level job-shift classifications. The registered XBSX-labelled GameFAQs December walkthrough, Daily Fusion Forecast and Social Activities Breakdown pages remained inaccessible. No new sources were discovered or added.
+
+No December date/category classifications or central coverage totals change from this source recheck. In particular, the existing 102 not-researched rows remain open; inaccessible source bodies, incomplete indexes and unverified candidate schedules are not converted to verified no-entry. Optional activities remain metadata-only and the seven-day spoiler boundary remains mandatory.
