@@ -1935,3 +1935,12 @@ The registered English Megami Tensei Wiki page [Personas in Persona 4 Golden](ht
 This establishes a source-level acquisition route for all 39 profiles: dungeon availability or Fusion, plus the already-recorded normal recipe/easiest pair or fixed special recipe. It does not complete full recipe-pair enumeration, fusion-level gates, Shuffle Time rank details, or direct North American Switch validation. Keep dungeon names as metadata and respect the player's spoiler boundary in any player-facing surface.
 
 **Completion effect: none.** The acquisition/availability field now has a source-level entry for all 39 profiles, but other checklist requirements remain open. The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits, 41 individual-form audits and 113/205 overall.
+
+
+## 40. Full fusion recipe derivation — separate research file (2026-12-04)
+
+The new `PERSONA_FUSION_RECIPE_RESEARCH_56_70.md` file records all 5,847 derived normal-fusion pairs for the 38 normal-fusion targets in this batch and Trumpeter's fixed six-Persona special recipe. The derivation uses the registered ArcanaFuse P4G chart and VelvetCalc's highest-available fallback rule; all 38 generated counts match the published VelvetCalc counts, and the same algorithm reproduces the 88 existing in-repo recipe sets exactly.
+
+**Formula conflict remains documented:** ArcanaFuse's calculator text says a pairing is invalid if no Persona of the result Arcana is in range, while VelvetCalc says to use the strongest available Persona when the target level exceeds every Persona in that Arcana. The ArcanaFuse no-fallback interpretation gives alternate counts of White Rider 296 (versus 526), Belial 94 (versus 163), and Hachiman 124 (versus 187). IGN access was blocked by robots.txt, so the project tie-breaker could not be applied. The research file uses the VelvetCalc fallback version for the full pair lists because it matches all 38 published counts, but preserves the three alternate counts and does not treat the conflict as resolved.
+
+This is documentation-only. `data/persona-fusion.js` and all other canonical data remain untouched. No Persona profile is marked complete.

@@ -1942,3 +1942,8 @@ Category-level inheritance eligibility is mapped for 37/39 profiles from the reg
 ## Persona acquisition-route update — 2026-12-04
 
 Source-level availability is mapped for all 39 profiles: 26 dungeon-available, 13 Fusion-listed. Recipe counts/easiest pairs and the fixed Trumpeter special fusion remain in section 22. No floor-level encounter data is supplied by the roster source. Full recipe-pair and direct Switch validation remain open.
+
+
+## Level-56–70 fusion recipe research — 2026-12-04
+
+Full derived recipe pairs are documented for all 38 normal-fusion targets (5,847 pairs); Trumpeter's fixed special fusion is recorded separately. Counts match VelvetCalc for all38. ArcanaFuse no-fallback alternative counts remain documented for White Rider, Belial and Hachiman. Direct Switch verification and the formula conflict remain open.

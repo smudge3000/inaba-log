@@ -926,3 +926,8 @@ The English P4G inheritance matrix now maps category eligibility for 37/39 profi
 ## Persona acquisition-route update — 2026-12-04
 
 Roster-level availability is now recorded for all 39 level-56–70 profiles: 26 have dungeon locations, 13 are listed as Fusion. The existing research table records normal recipe counts/easiest pairs and Trumpeter's fixed special fusion; Cybele's Lovers Rank 10 gate is noted. The roster source has no floor-level encounter details, so none are inferred. See section 39.
+
+
+## Level-56–70 fusion recipe research — 2026-12-04
+
+The full 5,847 derived normal-fusion pairs for all 38 normal-fusion targets are recorded in `PERSONA_FUSION_RECIPE_RESEARCH_56_70.md`; Trumpeter's fixed six-Persona special recipe is included. All 38 counts match VelvetCalc. Preserve the ArcanaFuse no-fallback alternate counts for White Rider, Belial and Hachiman; IGN was blocked. No canonical fusion data changed.

@@ -3668,3 +3668,8 @@ The registered English Megami Tensei Wiki P4G inheritance matrix was applied to 
 ## Persona availability crosswalk — level-56–70 profiles (2026-12-04)
 
 The registered English [Personas in Persona 4 Golden](https://megatenwiki.com/wiki/Personas_in_Persona_4_Golden) roster was checked for all 39 profiles in the 56–70 band. It lists 26 as dungeon-available and 13 as Fusion; the source does not give floor-level encounter detail. Section 39 of PERSONA_DATABASE_RESEARCH.md records each location. Section 22 retains normal recipe counts/easiest pairs and Trumpeter's fixed special recipe. Cybele's Lovers Rank 10 gate is explicitly noted by the roster.
+
+
+## Full fusion recipe derivation for level-56–70 profiles — 2026-12-04
+
+`PERSONA_FUSION_RECIPE_RESEARCH_56_70.md` contains the 5,847 derived normal-fusion pairs for 38 profiles, plus Trumpeter's fixed special fusion. Derived counts match VelvetCalc for all38. The formula uses the registered ArcanaFuse chart and VelvetCalc's strongest-available fallback rule. ArcanaFuse's own calculator text conflicts on that edge case; alternate no-fallback counts are preserved for White Rider, Belial and Hachiman. IGN was blocked. See the new research file for full methodology.
