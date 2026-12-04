@@ -1,6 +1,18 @@
-> **Current calendar gate (2026-12-03):** November 2011 is CLOSED. The 390/390 date/category classifications reconcile to the central coverage grid, player-facing readiness is PASS with documented evidence limits, and exact-head Actions run #2160 passed **1,055/1,055** on `c6c94301059b49b75df7f96947cf35d19094d29f`. December 2011 Phase 1 is active. Documentation commit `5346a6ad2ad82e892dd64719b8507f70d50a3277` triggered Actions #2165, which failed **1,054/1,055** on one stale smoke assertion expecting November to remain active and December blocked. Do not rerun or repair tests during Phase 1. The failure does not reopen November. Full-grid totals remain 471 / 799 / 1,888 / 324 / 89 / 19 / 388 (not researched / indexed-unverified / verified no-entry / conditional / source conflict / save-dependent / source-cross-checked).
+**Current Phase 2 checkpoint (2026-12-04):** November 2011 is **CLOSED**. December 2011 Phase 1 is **READY FOR HANDOFF**, and December monthly closure remains **OPEN**. The user has authorized Phase 2 implementation. Actions #2172 on `bcdc39b8babbdb24547ad6fe061919fff527d40e` failed 1,054/1,055 solely because the smoke test still expects November to be active and December blocked. The first Phase 2 task is to synchronize operational documentation and this stale assertion; no December classifications or central coverage rows have yet been changed. Reuse existing registered English-language research only. Preserve the 351 route-inclusive cells and 52 fixed skips as distinct applicability scope, all source/platform caveats, metadata-only optional activities and the seven-day spoiler boundary. PR #87 remains untouched; no merge or deployment is authorized.
 
-## Current December 2011 Phase 1 — refreshed evidence checkpoint
+## December 2011 Phase 2 — implementation and verification active
+
+1. Synchronize stale operational documentation and the outdated smoke assertion.
+2. Formalize the 351 route-inclusive December date/category classifications; retain the 52 fixed-skip cells as not applicable.
+3. Reconcile the formal classifications with the central coverage grid and derive aggregates from row-level data.
+4. Complete a separate December player-facing readiness review.
+5. Make only evidence-supported Daily Plan changes, then add targeted regression coverage.
+6. Run smoke tests and verify the exact final branch head and matching Actions result.
+7. Close December only after both the formal monthly gate and player-facing readiness gate pass.
+
+December remains OPEN until those gates pass. November remains CLOSED. PR #87 remains untouched; no merge or deployment is authorized.
+
+## Historical December Phase 1 evidence checkpoint (retained for provenance)
 
 - Quest Compendium December page now reports 23/30 facts checked (7 still being checked), replacing the older 7/17 snapshot. It distinguishes Dec22 recommended Christmas-event cutoff from Dec24 hard dungeon deadline; its page says Dec23/24 clears skip to Dec25. It does not independently establish a separate Dec23 optional-route hard deadline.
 - Quest Compendium Marie page reports 38/40 supported; it states Marie availability Dec8–23 and Rank 10 before dungeon clear, while describing Dec22 or Dec23 as a practical deadline range in other guides. Keep this route/clear-dependent, not a universal Dec23 deadline.
@@ -78,7 +90,7 @@ Research and documentation only. Do not modify application code, canonical gamep
 
 **Phase 2 is not authorized yet.** Only after the research is reconciled and the user explicitly says to proceed may implementation begin, followed by formal coverage reconciliation, player-facing readiness work, regression-test updates and smoke verification. Keep research/documentation and implementation/test commits separate where practical. Research can span multiple chats; the handoff must preserve the current gap list rather than forcing closure in one session.
 
-November 2011 remains OPEN; December remains BLOCKED. April/May remain skipped, and June–October remain protected as closed. Optional hangouts/outings remain metadata-only; preserve the seven-day future-detail boundary. PR #87 remains untouched.
+November 2011 is CLOSED; December 2011 is the active Phase 2 month and remains OPEN. April/May remain skipped, and June–October remain protected as closed. Optional hangouts/outings remain metadata-only; preserve the seven-day future-detail boundary. PR #87 remains untouched.
 
 **Earlier exact-head automation result (before the current reconciliation commits):** Actions [#2118](https://github.com/smudge3000/p0gger0n1/actions/runs/47220051622) on `44af3d89074f026a4d180e8a95ef73613f201702` failed **1,038/1,039** on the stale assertion `README and ROADMAP identify October as formally closed and November as next eligible but unstarted`. Later documentation-only pushes triggered separate automatic runs; consult the current branch head for their status. Do not rerun or repair it during Phase 1; carry the assertion correction into the later explicitly authorized implementation/verification phase.
 
