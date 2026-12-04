@@ -8,7 +8,7 @@
 - December formal research gate: PASS, 351/351 applicable cells classified, zero unresearched.
 - December player-facing readiness: NOT PASSED; month remains OPEN.
 - Central coverage: 3,978 cells across 306 reachable dates.
-- Remaining player-facing blockers: exhaustive date-specific NPC/activity rosters, complete date-specific story/quest walkthrough detail, full item acquisition routes, ordinary shop inventory evidence, and manual responsive/touch/keyboard/screen-reader QA.
+- Remaining player-facing blockers: exhaustive date-specific NPC/activity rosters, complete date-specific story/quest walkthrough detail, full item acquisition routes, complete date-aware shop inventory evidence (partial baseline exists; Daidara's itemized page remains offline), and manual responsive/touch/keyboard/screen-reader QA.
 - Source limits: IGN remains primary when accessible but relevant December pages are inaccessible; Neoseeker is PC-labelled/indexed-only; TenSquare3 is XBSX-labelled/indexed-only and selected-route; Golden Calendar is Japanese-guidebook-derived; Quest Compendium is an AI-assisted cross-platform compilation with unchecked facts. No direct North American Switch capture is established.
 - PR #87 remains untouched. No merge, deployment, publication or Netlify.
 
