@@ -1263,7 +1263,7 @@ const lateStatusCounts=Object.fromEntries(Object.entries(lateResearchRows.reduce
 const lateCentralStatusCounts=Object.fromEntries(Object.entries(lateDateRows.reduce((o,x)=>(o[x.status]=(o[x.status]||0)+1,o),{})));
 const priorStatusCounts=Object.fromEntries(Object.entries(fullCoverageSummary.byStatus).map(([k,v])=>[k,v-(earlyStatusCounts[k]||0)-(lateCentralStatusCounts[k]||0)]));
 
-check('Late-game 936-cell evidence totals remain stable',lateStatusCounts.verified_no_entry===614&&lateStatusCounts.source_cross_checked===187&&lateStatusCounts.conditional_entry===91&&lateStatusCounts.indexed_unverified===38&&lateStatusCounts.source_conflict===3&&lateStatusCounts.save_dependent===3&&!lateStatusCounts.not_researched);
+check('Late-game 936-cell evidence totals remain stable',lateStatusCounts.verified_no_entry===622&&lateStatusCounts.source_cross_checked===181&&lateStatusCounts.conditional_entry===89&&lateStatusCounts.indexed_unverified===38&&lateStatusCounts.source_conflict===3&&lateStatusCounts.save_dependent===3&&!lateStatusCounts.not_researched);
 check('Late-game research metadata reconciles with all 936 classified cells',a.lateCalendarResearchMeta?.classifiedCells===936&&a.lateCalendarResearchMeta?.remainingUnclassifiedCells===0&&Object.entries(a.lateCalendarResearchMeta.statusCounts||{}).every(([k,v])=>v===(lateStatusCounts[k]||0)));
 const lateSourceRegistryRows=sources.split('\n').filter(line=>line.startsWith('| `')).map(line=>line.split('`')[1]);
 const lateSourceRegistryIds=new Set(lateSourceRegistryRows);
