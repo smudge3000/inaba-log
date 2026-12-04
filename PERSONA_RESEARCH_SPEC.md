@@ -267,8 +267,8 @@ Do not overwrite the working curated recommendations or personal roster. Keep re
 ## 12. Phased work plan
 
 1. **Audit and schema:** reconcile current arrays, stable IDs, save fields and existing recipes; finalize a normalized, provenance-aware format without changing the local save schema.
-2. **Canonical 1–40 roster:** identify every P4G Persona with base level 1–40 inclusive, cross-check the expected roster/count and record omissions or source conflicts.
-3. **Complete profiles:** verify all five stats, seven affinities, starting skills, every natural level-up skill and learn level, skill mechanics, inheritance categories/restrictions and source confidence for every in-range Persona.
+2. **Canonical all-205 roster:** identify every one of the 205 P4G Personas at every base level, cross-check the expected roster/count and record omissions or source conflicts.
+3. **Complete profiles:** verify all five stats, seven affinities, starting skills, every natural level-up skill and learn level, skill mechanics, inheritance categories/restrictions and source confidence for every one of the 205 Personas.
 4. **Acquisition and spoiler metadata:** record fusion/access method, locations where relevant, level/Social Link/story gates, availability confidence and conservative spoiler tiers.
 5. **Normal/special fusion matrix:** calculate and cross-check every valid normal recipe and fixed special recipe producing an in-range result; validate ingredients, restrictions, unlocks and inheritance. Triangle Spread remains deferred.
 6. **Editorial recommendations:** explain practical roles and trade-offs without assuming the user's roster, inventory, route or progress.
@@ -289,7 +289,7 @@ Do not overwrite the working curated recommendations or personal roster. Keep re
 
 - No non-Golden game data.
 - All included names, levels, stats, affinities and skills have traceable provenance.
-- Every Persona with P4G base level 1–40 inclusive is present, with the expected roster count independently cross-checked.
+- Every one of the 205 P4G Personas is present, with the expected full-roster count independently cross-checked.
 - Every in-range profile has complete, traceable stats, affinities, initial and natural skills/learn levels, inheritance metadata, acquisition methods and spoiler metadata.
 - Acquisition status is explicit rather than inferred from an empty field: Shuffle Time pools are either listed, source-disputed, or not applicable; Social Link requirements use the scoped no_persona_specific_social_link_gate_found_in_consulted_sources status; story prerequisites distinguish route access from individual Persona-specific unlocks; special unlock conditions and mandatory fusion gates are represented separately.
 - Normal fusion result-level gates are mandatory; Shuffle Time is an optional route where a pool is confirmed; fixed special-fusion spreads and their ingredient sets are mandatory. General advanced-fusion menu availability and specific recipe availability are recorded as separate milestones.
@@ -482,3 +482,47 @@ Date-specific Social Link Study markers and special school/homework events are i
 4. **Invitation chain:** keep incoming phone calls, direct invitations, text/movie prompts, Day Off Invite index dates, accepted-invite follow-ups and actual outing dates distinct. An invitation trigger is not proof of acceptance.
 5. **Outing completion:** movie dates and scooter ride availability are candidate evidence; do not mark an outing completed without player-state evidence. Scooter ride progression and slot consumption are separate from Social Link progression.
 6. **Source scope:** TenSquare3's one-route schedules are useful positive examples, not exhaustive negative evidence. Neoseeker monthly guide candidate pools are guide-derived and may be platform/version-specific; record platform limitations and source conflicts explicitly.
+
+## 14. Full compendium completion scope — 2026-12-04
+
+**This section supersedes any earlier active wording that treats base levels 1–40 as the final Persona research target.** The level-1–40 profile set is a completed historical foundation. The current completion target is every one of the **205 Persona 4 Golden Personas at every base level**.
+
+The existing foundation must be preserved: 90 detailed profiles, 115 summary-only Persona index entries, 183 natural-skill definitions, 598 natural progression rows, 6,160 normal recipes for 88 in-range results, and two fixed special recipes. These counts describe the current canonical data, not the expanded research completion state.
+
+The prior text-only batch of 11 profiles at base levels 41–44 is carried forward as complete and must not be repeated. The new research log, PERSONA_DATABASE_RESEARCH.md, records that batch and the next two level-45 profiles. One additional natural skill definition absent from the current skill catalogue has been identified.
+
+### Required all-205 research sequence
+
+1. Establish and cross-check the complete 205-Persona P4G roster.
+2. Complete detailed profiles for every Persona: Arcana, base level, all five stats, all seven affinities, initial skills, every natural skill and learned level, inheritance type/categories/restrictions, acquisition routes, prerequisites and provenance.
+3. Complete the natural-skill catalogue and definitions, including skill costs, target, effect, accuracy/power/hit details where supported, passive effects and inheritance eligibility.
+4. Research acquisition comprehensively: Shuffle Time/dungeon pools, normal fusion, fixed special fusion, level gates, Social Link gates, story/route prerequisites and source/platform limitations. An unlisted pool is not automatically proof of no acquisition route.
+5. Complete all valid normal two-Persona recipes and all fixed special recipes for every eligible result across the full 205-Persona roster. Distinguish source-reported recipe totals, formula-derived candidates and individually verified recipes.
+6. Build a separate skill-card catalogue with card identity, skill, Shuffle Time rank, Chagall donor and relevant level semantics, price, Tanaka/other acquisition routes, and explicit uncertainty for unlisted cards.
+7. Complete inheritance-category eligibility, restrictions and edge cases. Preserve the existing provisional Ailment and disputed Support findings until resolved by registered evidence.
+8. Build worked, source-backed inherited-skill chains showing every ingredient, intermediate result, legal inherited skill, category compatibility and recipe-specific restrictions.
+9. Research remaining fusion mechanics as a separately scoped workstream: normal fusion formula and rounding, same-Arcana behavior, complete Arcana chart, result-level selection, special spreads and ingredient sets, Social Link locks, Triangle Spread and larger spreads, forecast interactions, and inheritance behavior.
+
+### Research boundaries
+
+- Keep the 90-profile foundation intact. Do not replace or downgrade existing profiles.
+- Do not repeat the 11 completed profiles at levels 41–44. Continue from the next unresearched Persona in ascending base-level order.
+- Use only existing registered English-language sources. No source discovery, videos or creator playthroughs.
+- Preserve source conflicts, source-specific level semantics and platform/version limitations. Never claim direct North American Nintendo Switch verification without evidence.
+- Keep Persona spoilers and detailed game facts out of ordinary chat updates. Chat updates should use plain language and report progress, gaps, next batch and the research-log location.
+- Documentation/research updates are permitted. Canonical data, application/UI, tests, save structures, PRs and deployments remain off-limits until the user explicitly authorizes implementation.
+
+### Current research checkpoint
+
+- Existing detailed profiles in canonical data: 90.
+- Additional profiles carried forward from the previous text-only batch: 11.
+- New profiles researched in the current log: 2.
+- Profile research covered to date: 103 of 205, counting the prior text-only batch.
+- Remaining profiles not yet researched: 102.
+- New natural progression rows in the current level-45 batch: 14.
+- New natural-skill definition identified: 1.
+- Source-reported normal recipe counts for the two new level-45 results: 248 and 108; full recipe-pair extraction and formula validation remain open.
+- Skill-card normalization, inheritance edge cases, worked chains and the separate fusion-mechanics workstream remain incomplete.
+- Canonical data remains unchanged; the research log is documentation, not application data.
+
+
