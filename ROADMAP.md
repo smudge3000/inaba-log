@@ -1897,3 +1897,8 @@ All 39 VelvetCalc P4G profile pages in this interval now have innate skill lists
 ## High-level skill-definition gap — 2026-12-04
 
 The level-56–70 natural-skill index contains 121 unique names; 58 match the existing catalogue and 63 are missing from `data/persona-skills.js`. See section 29 for the exact list. Research these definitions from already-registered sources before profile completion. The canonical file remains untouched; this is a documentation-only audit.
+
+
+## High-level skill-definition research — first batch (2026-12-04)
+
+18/63 missing skill names now have dedicated registered-source definition pages transcribed; 45 remain. Preserve the Evade Physical ×3 (MTWildwood) versus ×1.4 (VelvetCalc) conflict; IGN was inaccessible. Do not modify the canonical skill catalogue under the current authorization. No profile completion count changes.

@@ -1562,3 +1562,41 @@ This is a name-presence comparison only. It does not create or infer any missing
 **Scope respected:** `data/persona-skills.js` was read for audit only and was not modified. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
 
 **Completion effect: none.** All 39 profiles remain partial. The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding; overall coverage remains 113/205.
+
+
+## 30. First high-level skill-definition batch — 18 of 63 missing skills (2026-12-04)
+
+The already-registered MTWildwood P4G skill pages were opened for 18 of the 63 skill names missing from `data/persona-skills.js`. The pages provide P4G type/category, cost, target, power, accuracy, hits/effect chance where applicable, upgrade path and skill-card presence. This is source-level research only; the canonical catalogue was not modified.
+
+| Skill | MTWildwood P4G definition | Skill Card field |
+|---|---|---|
+| Revolution | Support; 5 SP; everyone; increases critical rate | Listed |
+| Null Physical | Passive; nullifies Physical damage; upgraded from Resist Physical | No card row shown |
+| Aeon Rain | Physical; 18% HP; all foes; 90 power; 75% accuracy; 1–3 hits; 5% critical; upgrades to Agneyastra from Rampage | Listed |
+| Evade Physical | Passive; triples evasion rate against Physical; upgraded from Dodge Physical | Listed |
+| Absorb Fire | Passive; absorbs Fire damage | Listed |
+| Bufudyne | Ice; 12 SP; one foe; 160 power; 98% accuracy; upgrades to Mabufudyne | Listed |
+| Mediarahan | Recovery; 30 SP; all allies; restores 100% HP; upgraded from Diarahan | Listed |
+| Arrow Rain | Physical; 20% HP; all foes; 80 power; 75% accuracy; 2 hits; 5% critical; upgrades to Akasha Arts from Blade of Fury | Listed |
+| Virus Wave | Physical; 21% HP; all foes; 90 power; 85% accuracy; 5% critical; 55% Poison chance in Golden; upgrades to Blight from Poison Arrow | Listed |
+| Mustard Bomb | Physical; 18% HP; all foes; 110 power; 80% accuracy; 5% critical; 25% Enervation chance; upgraded from Cell Breaker | Listed |
+| Regenerate 3 | Passive; restores 6% max HP each turn; upgraded from Regenerate 2 | Listed |
+| Maziodyne | Electricity; 22 SP; all foes; 160 power; 95% accuracy; upgraded from Ziodyne | Listed |
+| Repel Elec | Passive; reflects Electric damage | No card row shown |
+| Deathbound | Physical; 20% HP; all foes; 145 power; 80% accuracy; 5% critical; upgrades to Vorpal Blade | Listed |
+| High Counter | Passive; 20% chance to reflect Physical attacks; upgraded from Counterstrike | Listed |
+| Maragidyne | Fire; 22 SP; all foes; 160 power; 95% accuracy; upgraded from Agidyne | Listed |
+| Ragnarok | Fire; 48 SP; one foe; 200 power; 98% accuracy | No card row shown |
+| Null Ice | Passive; nullifies Ice damage; upgraded from Resist Ice | No card row shown |
+
+### 30.1 Source disagreement — Evade Physical
+
+The MTWildwood P4G skill page describes Evade Physical as tripling Physical evasion. The VelvetCalc P4G profile skill table for Taowu describes it as Physical evasion ×1.4. These are materially different multipliers. The existing IGN P4G wiki source was checked for a tie-breaker, but IGN access was blocked by robots.txt in this retrieval attempt. Do not choose one value or normalize the wording; preserve the conflict until an accessible registered English source or in-game verification resolves it.
+
+### 30.2 Skill-card caveat
+
+“Listed” means the MTWildwood skill page explicitly has a Skill Card row. “No card row shown” means only that the page does not display one; it is not treated as proof that no card exists. First-acquisition routes, Shuffle Time ranks, Chagall availability, Tanaka dates/prices and Marie repeat-purchase details remain separate research items.
+
+### 30.3 Progress
+
+18 of the 63 skill names absent from the current catalogue now have a dedicated registered-source definition page transcribed; 45 remain without this level of skill-definition research. All 63 are still absent from the canonical `data/persona-skills.js` file, which remains untouched. This does not complete the skill definitions, inheritance restrictions or any Persona profile checklist. The 39 level-56–70 profiles remain partial; batch completion counts remain unchanged at 0 complete, 18 partial roster rows, 39 row-level full audits, 41 individual-form audits and 113/205 overall.

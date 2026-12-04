@@ -2823,3 +2823,8 @@ Innate skill lists and natural learned-skill names/levels are now transcribed fo
 ## Skill catalogue audit addendum — 2026-12-04
 
 The 39 level-56–70 natural-skill progressions contain 121 unique skill names. Exact-name comparison with the existing 183-entry `data/persona-skills.js` finds 58 present and 63 missing. Section 29 of PERSONA_DATABASE_RESEARCH.md records all 63 missing names. The catalogue was read-only; do not modify canonical data or code under the current authorization. All 39 profiles remain partial until the missing definitions and the remaining profile checklist fields are researched.
+
+
+## High-level skill-definition research addendum — 2026-12-04
+
+18 of the 63 skill names missing from `data/persona-skills.js` now have dedicated MTWildwood P4G skill pages transcribed; 45 remain. Section 30 records definitions and card-field status. Preserve the Evade Physical conflict: MTWildwood says ×3 Physical evasion, VelvetCalc says ×1.4; IGN was blocked by robots.txt. Do not infer a winner or modify the canonical catalogue. Blank Skill Card fields are not proof of no card.

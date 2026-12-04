@@ -881,3 +881,8 @@ Innate skills and natural learn levels have now been transcribed from the Velvet
 ## High-level skill catalogue gap — 2026-12-04
 
 The 39 profile progression tables contain 121 unique skill names; only 58 are present in the existing 183-entry `data/persona-skills.js` catalogue, while 63 definitions are missing. The exact missing list is in section 29 of PERSONA_DATABASE_RESEARCH.md. The catalogue was inspected read-only and not modified. All 39 profiles remain partial until those skill definitions and the other checklist requirements are researched.
+
+
+## High-level skill-definition research — first batch (2026-12-04)
+
+Dedicated MTWildwood P4G skill pages have now been transcribed for 18 of the 63 skill names missing from the existing catalogue. Forty-five missing skills still need this level of definition research. One conflict is recorded: Evade Physical is ×3 in MTWildwood versus ×1.4 in VelvetCalc; IGN access was blocked, so it remains unresolved. No canonical data was changed. See section 30 of PERSONA_DATABASE_RESEARCH.md.

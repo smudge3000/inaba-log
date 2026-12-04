@@ -3621,3 +3621,10 @@ All 39 registered VelvetCalc P4G profile pages in the 56–70 band were opened a
 ## High-level Persona skill catalogue gap — 2026-12-04
 
 The section-28 progression index was compared against the existing `data/persona-skills.js` catalogue (183 definitions, file header describes Persona base levels 1–40). The 39 level-56–70 profile progressions contain 121 unique skill names: 58 are present and 63 are absent. The exact missing-name list and checklist requirements are recorded in section 29 of PERSONA_DATABASE_RESEARCH.md. This was a read-only audit; no canonical skill data was changed. Do not treat a name-only progression index as a completed skill-definition or inheritance audit.
+
+
+## High-level skill definition pages — first batch of 18 (2026-12-04)
+
+The already-registered MTWildwood P4G source was reused for dedicated skill pages covering Revolution, Null Physical, Aeon Rain, Evade Physical, Absorb Fire, Bufudyne, Mediarahan, Arrow Rain, Virus Wave, Mustard Bomb, Regenerate 3, Maziodyne, Repel Elec, Deathbound, High Counter, Maragidyne, Ragnarok and Null Ice. Their P4G definitions, costs/targets/power/accuracy where applicable, upgrade paths and skill-card field status are recorded in section 30 of PERSONA_DATABASE_RESEARCH.md.
+
+**Preserved conflict:** MTWildwood describes Evade Physical as tripling Physical evasion, while VelvetCalc describes it as ×1.4. An IGN tie-breaker lookup was blocked by robots.txt; do not resolve the conflict by assumption. A blank skill-card field is not proof that a card does not exist.
