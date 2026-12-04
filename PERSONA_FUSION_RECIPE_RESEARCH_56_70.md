@@ -6152,3 +6152,8 @@ Ongyo-Ki × Zaou-Gongen
 - The formula edge-case disagreement for White Rider, Belial and Hachiman remains open because IGN is inaccessible in this retrieval session.
 - Direct North American Switch validation of all pairs and minimum protagonist level gates remains outstanding.
 - These recipe lists do not complete Persona profiles; skill inheritance, exact acquisition/floor details, card routes and other checklist fields remain governed by PERSONA_DATABASE_RESEARCH.md.
+
+
+## ArcanaFuse profile and first-pair validation — 2026-12-04
+
+All 39 ArcanaFuse individual profile pages were opened and compared with the VelvetCalc extracts; no discrepancy was observed in base stats, listed affinities or natural-skill progression. The first-listed normal recipe pair on each of the 38 normal-fusion profile pages appears in the corresponding full derived pair list above (38/38). Trumpeter's ArcanaFuse page confirms its special-fusion-only classification and fixed recipe. The three formula-edge disagreements remain open as described in the source-disagreement section.

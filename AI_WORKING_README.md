@@ -2883,3 +2883,8 @@ All 56 standalone Persona profiles across levels 49–70 now have roster-listed 
 ## Fusion recipe research file — levels 49–55 (2026-12-04)
 
 `PERSONA_FUSION_RECIPE_RESEARCH_49_55.md` contains all 2,331 derived normal-fusion pairs for the 15 normal-fusion profiles in the 49–55 band, plus fixed special recipes for Yatsufusa and Tam Lin and the no-normal-fusion classification for the three Fortune forms. All 15 counts match VelvetCalc; the four fully displayed low-count lists match exact pair sets. Read this file with `PERSONA_FUSION_RECIPE_RESEARCH_56_70.md`. No canonical fusion data changed.
+
+
+## ArcanaFuse cross-check — full 49–70 band (2026-12-04)
+
+All 39 individual ArcanaFuse pages for levels 56–70 were opened and compared with VelvetCalc; no discrepancy was observed in base stats, affinities or natural-skill progression. The 38 normal targets' first-listed ArcanaFuse recipe pairs are present in the full derived lists. Combined with the 49–55 cross-check, 55/56 standalone profiles have two-source combat data; Tam Lin is ArcanaFuse-only because its VelvetCalc page is inaccessible. See sections 43–44 and both fusion recipe research files. Keep all profiles partial.

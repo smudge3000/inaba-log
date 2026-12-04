@@ -941,3 +941,8 @@ Roster-level availability is now recorded for all 56 standalone profiles across 
 ## Fusion recipe research — full 49–70 band (2026-12-04)
 
 The 49–55 file records all 2,331 normal-fusion pairs for 15 profiles plus Yatsufusa and Tam Lin's fixed special recipes and the three Fortune forms' non-normal-fusion status. The 56–70 file records all 5,847 normal-fusion pairs for 38 profiles plus Trumpeter's fixed special fusion. All source-reported counts match the derived lists; preserve the three ArcanaFuse/VelvetCalc formula-edge alternative counts in the 56–70 file. No canonical fusion data changed.
+
+
+## ArcanaFuse cross-check — full 49–70 band (2026-12-04)
+
+All 39 level-56–70 individual ArcanaFuse profile pages were checked against VelvetCalc; no discrepancy was observed in base stats, affinities or natural-skill progression. The 38 normal targets' first-listed ArcanaFuse recipe pairs are present in their full derived lists. Across the 49–70 band, 55/56 standalone profiles have two-source combat data; Tam Lin is ArcanaFuse-only. No profile is marked complete.

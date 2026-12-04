@@ -1957,3 +1957,8 @@ Source-level availability/progression is mapped for all 56 standalone profiles p
 ## Fusion recipe research — 49–70 (2026-12-04)
 
 Full derived recipe pairs are now documented for 15 normal-fusion profiles at levels 49–55 (2,331 pairs) and 38 profiles at levels 56–70 (5,847 pairs). Fixed special fusions for Yatsufusa, Tam Lin and Trumpeter are documented separately; the three Fortune forms are non-normal-fusion progression forms. Formula conflict for White Rider, Belial and Hachiman remains documented in the 56–70 file. Direct Switch verification remains open.
+
+
+## ArcanaFuse cross-check — full 49–70 band (2026-12-04)
+
+The 39 level-56–70 ArcanaFuse profile pages were checked against VelvetCalc with no observed base-stat, affinity or natural-skill progression discrepancies. All 38 normal targets' first-listed ArcanaFuse recipe pairs appear in the derived lists. Across levels 49–70, 55/56 standalone profiles have two-source combat data; Tam Lin remains single-source. Direct Switch validation and the three recipe-formula conflicts remain open.

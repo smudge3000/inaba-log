@@ -2464,3 +2464,8 @@ Chernobog × Seiten Taisei
 - The roster source supplies dungeon names or Fusion, not exact floor/encounter conditions; see section 41.
 - Tam Lin's VelvetCalc profile page remains inaccessible; ArcanaFuse now supplies stats, affinities and natural skills, but these fields remain single-source and still need independent/direct Switch corroboration.
 - The three Fortune forms have no normal fusion route in the roster; their independent corroboration and direct Switch verification remain open.
+
+
+## ArcanaFuse first-pair validation — 2026-12-04
+
+The first-listed normal recipe pair on each of the 15 ArcanaFuse profile pages for this band is present in the corresponding full derived pair list above (15/15). This complements the 15/15 VelvetCalc recipe-count match and the exact pair-set match for the four low-count profiles. Source display ordering may differ; see section 43 of PERSONA_DATABASE_RESEARCH.md.

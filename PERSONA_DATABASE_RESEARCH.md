@@ -1997,3 +1997,14 @@ The registered ArcanaFuse P4G Persona List links to individual English profile p
 **Displayed easiest-pair ordering is not identical across sites:** the first-listed pairs differ for Skadi (VelvetCalc: Hokuto Seikun + Thoth; ArcanaFuse: Lakshmi + Nigi Mitama), Lilith (Hokuto Seikun + Mot; Samael + Cerberus), Suzaku (Narasimha + Kurama Tengu; Narcissus + Alilat) and Kumbhanda (Baphomet + Chernobog; Loa + Seiten Taisei). Quetzalcoatl and Throne also show different first-listed pairs with tied combined ingredient levels. These are display-order/ranking differences, not evidence that a listed pair is invalid; preserve both source displays. The four low-count full recipe sets for Lachesis, Quetzalcoatl, Abaddon and Kumbhanda match after ingredient-order normalization.
 
 The 17 profile pages improve independent source coverage, but they do not complete profiles: exact Shuffle Time floors/conditions, per-skill inheritance restrictions, and direct North American Switch validation remain open. Keep Tam Lin marked single-source/partial.
+
+
+## 44. ArcanaFuse second-source profile cross-check — 56–70 band (2026-12-04)
+
+All 39 ArcanaFuse individual profile pages for the level-56–70 batch were opened and compared with the VelvetCalc profile extracts in section 28. No discrepancy was observed in the inspected base stats, listed affinities or natural-skill progression across the 39 profiles. ArcanaFuse's page data is marked as last checked 2026-08-09.
+
+The 38 normal-fusion targets' first-listed ArcanaFuse recipe pair is present in the corresponding full derived recipe list in `PERSONA_FUSION_RECIPE_RESEARCH_56_70.md`. Trumpeter's ArcanaFuse profile confirms special-fusion-only status; its fixed six-Persona recipe is recorded separately. This is a sample-level check of the reverse-recipe lists, not direct Switch testing of every pair.
+
+**Combined profile-source status for the full 49–70 batch:** 55 of 56 standalone profiles now have matching VelvetCalc and ArcanaFuse profile data for stats, affinities and natural skills. Tam Lin is the single-source exception: its VelvetCalc page is inaccessible, while ArcanaFuse supplies the combat profile. The grouped Fortune row remains three distinct party-evolution forms. No Persona profile is marked complete.
+
+The three high-level recipe formula differences remain open and are preserved in the 56–70 recipe file: White Rider, Belial and Hachiman have different counts under ArcanaFuse's no-fallback wording versus VelvetCalc's strongest-available fallback rule. All 38 derived lists match VelvetCalc's published counts, and all 38 first-listed ArcanaFuse recipe pairs appear in those lists. IGN was inaccessible in this retrieval pass, so the project tie-breaker could not be applied.

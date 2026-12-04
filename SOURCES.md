@@ -3683,3 +3683,8 @@ The registered English P4G Persona roster now supplies location/progression clas
 ## Full fusion recipe derivation for level-49–55 profiles — 2026-12-04
 
 `PERSONA_FUSION_RECIPE_RESEARCH_49_55.md` contains 2,331 derived normal-fusion pairs for 15 profiles. All counts match VelvetCalc; the four low-count full lists displayed by VelvetCalc also match after ingredient-order normalization. Yatsufusa and Tam Lin fixed special recipes and the Fortune evolution forms' non-normal-fusion status are recorded. See the new file for methodology.
+
+
+## ArcanaFuse individual profile cross-check — 49–70 (2026-12-04)
+
+The registered ArcanaFuse P4G Persona Database / Persona List links to individual profile pages. All 17 level-49–55 pages and all 39 level-56–70 pages were opened. Across the 56 standalone profiles, 55 match VelvetCalc on base stats, listed affinities and visible natural-skill progression; Tam Lin is ArcanaFuse-only because its VelvetCalc profile page remains inaccessible. The 38 normal targets in the 56–70 band and all 15 normal targets in the 49–55 band also have their first-listed ArcanaFuse recipe pair present in the derived full recipe lists. Individual page links are reached from the registered ArcanaFuse Persona List.
