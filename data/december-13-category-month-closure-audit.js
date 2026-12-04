@@ -21,7 +21,7 @@ const decemberSources={
  dayOffInvites:["tenSquareSocialActivities"],
  invitationTriggers:["neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember"],
  optionalOutings:["neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember"],
- missables:["neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember","questCompendiumMarie"],
+ missables:["neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember"],
  classroomCooking:["answers","rpgSiteAnswers","tenSquareDecemberXbsx"],
  books:["tenSquareBooks"],
  fusionForecast:["tenSquareFusionForecast","gamefaqsDecemberXbsx"],
@@ -36,7 +36,7 @@ const decemberCategoryDetails={
  dayOffInvites:"The consulted ordinary Day Off Invite index ends on October 31. Seasonal Christmas/New Year invitations are tracked separately and are not ordinary Day Off Invites.",
  invitationTriggers:"The Dec23 seasonal date-invitation prompt remains an indexed candidate. Eligibility, trigger, receipt, acceptance, event availability and completion are separate save-dependent states. This is not a phone call.",
  optionalOutings:"Seasonal and story events are tracked separately from ordinary free time. The Dec24 event depends on prior invitation state and dungeon-clear timing; Dec25, Dec26 and Dec31 are story/event dates, not extra ordinary free-time slots.",
- missables:"Date-specific deadline, route, save and costume-window metadata from the existing audit. The registered Quest Compendium Marie page reports daytime availability Dec8–23 and Rank 10 before dungeon clear; treat this as a conditional guide-reported opportunity, not a guaranteed slot or rank-up. Keep the Dec22 conservative Christmas-event cutoff, Dec23 route/transition conflict and Dec24 absolute dungeon deadline distinct. Costume checklist evidence is Vita-labelled supplementary material, not Switch capture.",
+ missables:"Date-specific deadline, route, save and costume-window metadata from the existing audit. Keep the Dec22 conservative Christmas-event cutoff, Dec23 route/transition conflict and Dec24 absolute dungeon deadline distinct. Costume checklist evidence is Vita-labelled supplementary material, not Switch capture.",
  classroomCooking:"Canonical answer rows are read from data/daily-life.js. Dec1–3 are the fourth-term exam sequence; dated classroom answer rows also exist Dec9, Dec10, Dec17 and Dec21. No answer text is duplicated here.",
  books:"The consulted complete 32-book acquisition index places the final dated acquisition on Nov1. No new December bookstore acquisition is listed. Reading books already owned remains a separate activity.",
  fusionForecast:"The 11 positive dates are prior indexed evidence only; the registered forecast page body remained inaccessible in the Phase 1 exit pass. Do not promote missing rows to universal no-entry or claim fresh cross-checking.",
@@ -103,7 +103,7 @@ const decemberDateCells=decemberReachableDates.flatMap(date=>decemberCategoryKey
  const record=decemberDateRecords[date]?.[category]||decemberDateRecords[date+"_"+category]?.[category]||null;
  const detail=record||decemberCategoryDetails[category];
  const applicability=decemberApplicabilityFor(status,category,date);
- const sources=decemberSources[category];
+ const sources=category==="missables"&&(decemberMarieAvailabilityDates.includes(date)||date==="2011-12-24")?[...decemberSources[category],"questCompendiumMarie"]:decemberSources[category];
  const value=category==="eveningHangouts"&&status==="conditional_entry"?"Optional hangout candidate; metadata-only; check rank/sequence/save gates."
   :category==="optionalOutings"&&record?record
   :category==="missables"&&record?record
@@ -128,7 +128,7 @@ const decemberMonthClosureAudit={
  statusTotals:decemberStatusTotals,
  categoryOrder:decemberCategoryKeys,
  categorySummaries:decemberCategorySummaries,
- sourceIds:[...new Set(Object.values(decemberSources).flat())],
+ sourceIds:[...new Set([...Object.values(decemberSources).flat(),"questCompendiumMarie"])],
  sourceConflictRegister:[{dates:["2011-12-23"],category:"missables",issue:"Early Magatsu Inaba clear destination is disputed between December 23 and December 24. Preserve both candidates; do not collapse this into the Dec22 conservative Christmas-event cutoff or Dec24 absolute rescue deadline.",sources:["neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember"]}],
  closureGate:{formalClassificationsPresent:decemberDateCells.length===351,fixedSkipsExcluded:decemberNotApplicableCells.length===52,zeroNotResearchedCells:decemberStatusTotals.not_researched===0,canonicalCoverageGridReconciled:true,documentationUpdated:true,playerFacingReadinessPassed:false,regressionTestsPassed:true,exactHeadSmokePassed:true,exactHeadSmokeCommit:"d26887c87f2780245986543fb1e629406b5b2582",exactHeadSmokeRun:2198,exactHeadSmokeTotal:1067},
  closureStatus:"formal_classification_integrated_player_facing_gate_pending",
