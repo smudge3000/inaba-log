@@ -797,3 +797,8 @@ The level-45 and level-46 research adds 35 natural progression rows and identifi
 
 The next research batch is the four unresearched profiles at base level 47. See PERSONA_DATABASE_RESEARCH.md for the detailed notes and source caveats. Do not repeat the completed level-41–46 profiles.
 
+
+
+## Persona database research status — 2026-12-04
+
+The full Persona research target is all **205** Golden compendium Personas. Current research coverage is **110/205** (90 existing canonical profiles, 11 prior text-only profiles carried forward, and nine additional profiles researched at levels 45–47); **95 remain**. The research-only detail is maintained in [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md). It also tracks 23 Social Link Rank-10 Arcana reward Personas and seven party-member Persona evolution chains as required subsets of the same target. Canonical profile/skill/fusion data and the website have not been updated by this research batch.
