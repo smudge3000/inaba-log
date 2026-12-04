@@ -25,7 +25,7 @@ This closes December's current research/readiness work with its evidence limitat
 
 The Persona research target has been expanded from the original level-1–40 foundation to **all 205 Persona 4 Golden Personas at every base level**. The original 90 detailed profiles remain intact; 115 indexed entries are still summary-only in the canonical data. The previous text-only batch of 11 profiles at base levels 41–44 is carried forward as complete and will not be repeated.
 
-The current research log is [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md). The first new batch in that log covers the two profiles at base level 45, their natural skill progression, skill-card findings, acquisition and fusion evidence. It also records one natural-skill definition missing from the existing skill catalogue and the remaining recipe/inheritance work.
+The current research log is [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md). The first new batches in that log cover five profiles across base levels 45–46 and three at base level 46, their natural skill progression, skill-card findings, acquisition and fusion evidence. It also records seven natural-skill definitions missing from the existing skill catalogue and the remaining recipe/inheritance work.
 
 **This is a documentation/research expansion only.** Canonical data modules and the website remain unchanged until separately authorized. No new sources or videos are permitted; direct North American Switch verification must never be claimed without evidence.
 
@@ -788,3 +788,12 @@ Central coverage is now 3,978 cells / 306 reachable dates: 471 not_researched, 8
 **Formal research gate: PASS. Player-facing readiness: NOT PASSED. December monthly closure remains OPEN.** All 351 applicable December cells have formal classifications and zero `not_researched` rows: 27 indexed_unverified, 218 verified_no_entry, 58 conditional_entry, 1 source_conflict, 2 save_dependent and 45 source_cross_checked. The 52 fixed skipped dates remain separately not applicable.
 
 Central coverage is 3,978 cells across 306 reachable dates: 471 not_researched, 825 indexed_unverified, 1,840 verified_no_entry, 350 conditional_entry, 89 source_conflict, 20 save_dependent and 383 source_cross_checked. Player-facing readiness remains NOT PASSED; complete date-specific walkthrough coverage, item acquisition routes, ordinary shop-stock evidence, and manual mobile/tablet/desktop plus keyboard/screen-reader QA remain open. Do not begin the UI/content phase until readiness passes and the user explicitly authorizes it.
+
+## Persona research checkpoint — 2026-12-04 (level 46 complete)
+
+The current research log now covers 106 of 205 profiles when the 11 previously completed text-only profiles are included: 90 existing canonical profiles, 11 carried-forward profiles from levels 41–44, two newly researched profiles at level 45 and three at level 46. The canonical profile module still contains 90 records; no data integration has occurred.
+
+The level-45 and level-46 research adds 35 natural progression rows and identifies seven natural-skill definitions absent from the existing catalogue. The five newly researched profiles have 653 source-reported normal recipe pairs in total. Full pair extraction and formula validation remain open. Skill-card normalization, inheritance edge cases, worked inherited-skill chains and the separate fusion-mechanics workstream remain open.
+
+The next research batch is the four unresearched profiles at base level 47. See PERSONA_DATABASE_RESEARCH.md for the detailed notes and source caveats. Do not repeat the completed level-41–46 profiles.
+
