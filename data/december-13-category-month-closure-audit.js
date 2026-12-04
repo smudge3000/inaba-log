@@ -130,7 +130,10 @@ const decemberMonthClosureAudit={
  categoryOrder:decemberCategoryKeys,
  categorySummaries:decemberCategorySummaries,
  sourceIds:[...new Set([...Object.values(decemberSources).flat(),"questCompendiumMarie"])],
- sourceConflictRegister:[{dates:["2011-12-23"],category:"missables",issue:"Early Magatsu Inaba clear destination is disputed between December 23 and December 24. Preserve both candidates; do not collapse this into the Dec22 conservative Christmas-event cutoff or Dec24 absolute rescue deadline.",sources:["neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember"]}],
+ sourceConflictRegister:[
+  {dates:["2011-12-23"],category:"missables",issue:"Early Magatsu Inaba clear destination is disputed between December 23 and December 24. Preserve both candidates; do not collapse this into the Dec22 conservative Christmas-event cutoff or Dec24 absolute rescue deadline.",sources:["neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember"]},
+  {dates:["2011-12-08","2011-12-09","2011-12-10","2011-12-11","2011-12-12","2011-12-13","2011-12-14","2011-12-15","2011-12-16","2011-12-17","2011-12-18","2011-12-19","2011-12-20","2011-12-21","2011-12-22","2011-12-23"],category:"jobShifts",issue:"Pub Dishwasher's recurring any-night schedule is listed by RPG Site, but other registered job references give a stat gate that RPG Site does not specify. Preserve the schedule as a conditional candidate; do not select a disputed gate or imply job acceptance/eligibility.",sources:["rpgSitePartTimeJobs","questCompendiumJobs","megaten-part-time-jobs"]}
+ ],
  closureGate:{formalClassificationsPresent:decemberDateCells.length===351,fixedSkipsExcluded:decemberNotApplicableCells.length===52,zeroNotResearchedCells:decemberStatusTotals.not_researched===0,canonicalCoverageGridReconciled:true,documentationUpdated:true,playerFacingReadinessPassed:false,regressionTestsPassed:true,exactHeadSmokePassed:true,exactHeadSmokeCommit:"b2ff6be8833b712dd6a983bd50ae6701f21cc726",exactHeadSmokeRun:2226,exactHeadSmokeTotal:1076},
  closureStatus:"formal_classification_integrated_player_facing_gate_pending",
  playerFacingIntegration:{status:"partial_ui_fallback_implemented_readiness_not_passed",optionalActivities:"metadata-only",spoilerBoundaryDays:7,visualQa:"static_responsive_and_focus_regressions_added_manual_browser_and_screenreader_qa_pending"},
