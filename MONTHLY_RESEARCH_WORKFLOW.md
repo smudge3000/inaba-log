@@ -27,7 +27,7 @@ The daily view should prioritize critical missables/deadlines, exact answers and
 - **April 2011 and May 2011 are strictly deferred.** The user has completed gameplay for both months and does not want research time spent on them right now.
 - Do not reopen, audit, reconcile, expand, or otherwise work on April or May unless the user explicitly asks.
 - Preserve every existing April/May research record, conflict, source note, status and aggregate. "Skip" means no new work, not delete or mark the research complete.
-- June and July 2011 have passed their monthly closure gates; August's closure and separate readiness gate are complete; September is closed at 390/390 with readiness PASS; October is formally closed at 403/403 with central coverage reconciliation and readiness PASS. November 2011 is the active Phase 2 implementation/verification month. Its 390 date/category classifications now reconcile to the central grid, and selected-route job examples are surfaced as conditional Daily Plan candidates. The separate player-facing readiness gate and exact-head passing smoke run remain open. December is BLOCKED until all November gates pass. April and May remain strictly deferred.
+- June and July 2011 have passed their monthly closure gates; August's closure and separate readiness gate are complete; September is closed at 390/390 with readiness PASS; October is formally closed at 403/403 with central coverage reconciliation and readiness PASS. Historical November Phase 2 instructions, now superseded: November is CLOSED and December Phase 2 is active. April and May remain strictly deferred.
 
 ## Current monthly position — 2026-12-03
 
@@ -90,7 +90,7 @@ Use a practical stopping rule: exhaust reasonable independent sources and direct
 4. Continue evidence gathering and source reconciliation for November only. Reuse completed checks and keep optional activities metadata-only.
 5. Update source provenance and project-status documentation as findings change. Do not edit canonical gameplay data or coverage classifications during Phase 1.
 6. Historical November/December instructions above are superseded. Current work is December Phase 2 under the latest checkpoint.
-7. Only after the user explicitly authorizes Phase 2 may canonical data, formal classifications, central coverage, UI, tests or save structures be changed as appropriate.
+7. The user authorized December Phase 2 on 2026-12-04. Continue only within the current December scope and preserve all evidence, platform and spoiler constraints.
 8. During Phase 2, complete the formal monthly gate and separate player-facing readiness gate, update regression coverage, run smoke tests and verify the exact final head's Actions result.
 9. End every substantial update with a fresh, concise continuation prompt that carries forward the current phase and essential restrictions.
 

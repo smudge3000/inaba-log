@@ -1,14 +1,16 @@
-**Current Phase 2 checkpoint (2026-12-04):** November 2011 is **CLOSED**. December 2011 Phase 1 is **READY FOR HANDOFF**, and December monthly closure remains **OPEN**. The user has authorized Phase 2 implementation. Actions #2172 on `bcdc39b8babbdb24547ad6fe061919fff527d40e` failed 1,054/1,055 solely because the smoke test still expects November to be active and December blocked. The first Phase 2 task is to synchronize operational documentation and this stale assertion; no December classifications or central coverage rows have yet been changed. Reuse existing registered English-language research only. Preserve the 351 route-inclusive cells and 52 fixed skips as distinct applicability scope, all source/platform caveats, metadata-only optional activities and the seven-day spoiler boundary. PR #87 remains untouched; no merge or deployment is authorized.
+**Current Phase 2 checkpoint (2026-12-04):** November 2011 is **CLOSED**. December Phase 1 is **READY FOR HANDOFF**; December monthly closure remains **OPEN**. The user authorized Phase 2. December 351-cell formal matrix: 115 not_researched, 38 indexed_unverified, 128 verified_no_entry, 33 conditional_entry, 1 source_conflict, 2 save_dependent and 34 source_cross_checked. The 52 Dec27–30 fixed-skip cells are separately not_applicable and excluded from those totals. The 115 not_researched cells remain explicit evidence gaps; no absence is inferred. Central coverage now contains 3,978 date/category cells across 306 reachable dates: 586 not_researched, 836 indexed_unverified, 1,750 verified_no_entry, 325 conditional_entry, 89 source_conflict, 20 save_dependent and 372 source_cross_checked. Actions #2198 passed **1,067/1,067** on exact branch head `d26887c87f2780245986543fb1e629406b5b2582`. The formal matrix is integrated with central coverage and the regression suite verifies row-level equality and fixed-skip handling. The separate player-facing readiness review is **NOT PASSED**: the December Daily Plan has no full datebook record, so a clearly labelled partial fallback now surfaces canonical answers, deadlines, evidence-limited candidates and source confidence without implying complete walkthrough coverage. Keep all platform/source limits, metadata-only optional activities and the seven-day spoiler boundary. Reuse existing English-language sites only; no new source discovery. PR #87 remains untouched; no merge or deployment.
 
 ## December 2011 Phase 2 — implementation and verification active
 
-1. Synchronize stale operational documentation and the outdated smoke assertion.
-2. Formalize the 351 route-inclusive December date/category classifications; retain the 52 fixed-skip cells as not applicable.
-3. Reconcile the formal classifications with the central coverage grid and derive aggregates from row-level data.
-4. Complete a separate December player-facing readiness review.
-5. Make only evidence-supported Daily Plan changes, then add targeted regression coverage.
-6. Run smoke tests and verify the exact final branch head and matching Actions result.
-7. Close December only after both the formal monthly gate and player-facing readiness gate pass.
+1. **Complete:** synchronize operational documentation and the stale smoke assertion.
+2. **Complete as a formal record, evidence gate still open:** classify all 351 route-inclusive cells; retain 52 fixed skips as not applicable. December 351-cell formal matrix: 115 not_researched, 38 indexed_unverified, 128 verified_no_entry, 33 conditional_entry, 1 source_conflict, 2 save_dependent and 34 source_cross_checked. The 52 Dec27–30 fixed-skip cells are separately not_applicable and excluded from those totals. The 115 not_researched cells remain explicit evidence gaps; no absence is inferred.
+3. **Integrated and regression-verified:** reconcile the 351 classifications with the central coverage grid. Central coverage now contains 3,978 date/category cells across 306 reachable dates: 586 not_researched, 836 indexed_unverified, 1,750 verified_no_entry, 325 conditional_entry, 89 source_conflict, 20 save_dependent and 372 source_cross_checked.
+4. **Complete, NOT PASSED:** separate December player-facing readiness review; see PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md.
+5. **Implemented:** add a partial December Daily Plan fallback, surface canonical answers and separate Dec22/23/24 reminders, and keep candidate activities metadata-only and conditional.
+6. **Passed on the previous exact head:** Actions #2198 passed 1,067/1,067 on d26887c87f2780245986543fb1e629406b5b2582. The next Actions run must verify this documentation checkpoint commit.
+7. **Still open:** December cannot close while 115 cells remain not researched and the player-facing readiness gate is NOT PASSED.
+
+November remains CLOSED. December remains OPEN. PR #87 remains untouched; no merge or deployment is authorized.
 
 December remains OPEN until those gates pass. November remains CLOSED. PR #87 remains untouched; no merge or deployment is authorized.
 
@@ -64,7 +66,7 @@ Additional date-level clarifications:
 - The Nov 27 TenSquare3 entry is XBSX-labelled and selected-route evidence for viewing Tanaka's programme, but it gives no item pair. The conflicting no-programme note is from the Japanese-guidebook-derived Golden Calendar and is excluded from the active English-language pass. Do not claim an itemized offer or universal purchase availability.
 - Neoseeker's November daily roster is PC-labelled and indexed/retrieval-limited; TenSquare3 is XBSX-labelled and selected-route; Zoel is Vita-labelled. The November weather triplets in the datebook derive from the Japanese-guidebook-derived Golden Calendar and are not active English-source verification. None of these references is direct North American Switch capture.
 
-No canonical data, formal classifications, aggregates, application code, UI, tests or save structures changed. November remains OPEN; December remains BLOCKED.
+Historical November checkpoint, superseded by the current December Phase 2 status at the top of ROADMAP.md. November is CLOSED; December Phase 2 is active.
 
 ## November 30-date reconciliation result — 2026-12-03
 
@@ -1696,7 +1698,7 @@ November remains OPEN. December remains BLOCKED. No implementation, tests, cover
 - IGN Dec8/22/23/24 pages and TenSquare3 forecast/social index bodies remain inaccessible on the latest direct retrieval attempt. Do not infer source silence or negative evidence from access failures.
 - Existing selected-route jobs remain conditional. No December book/Tanaka row omissions establish that shops are closed or empty. Costume claims remain Vita supplementary evidence. No direct North American Switch capture is established.
 
-**Scope:** the existing December 403-row audit is still a source-scope baseline only (351 route-inclusive rows plus 52 fixed-skip cells), not formal central-grid closure. No canonical data, formal classifications, central aggregates, application/UI code, tests or save structures changed. No smoke tests were rerun.
+Historical Phase 1 scope statement: the 403-row review was then only a source-scope baseline. Phase 2 has since added the 351-row formal matrix and central coverage integration; see the current checkpoint at the top of this roadmap.
 
 **Actions:** exact-head run [#2168](https://github.com/smudge3000/p0gger0n1/actions/runs/47256226134) ran on `322c72a2295f7e93d79bcdc003aef8737300ac24` and failed **1,054/1,055**. The sole failure is the stale assertion that README/ROADMAP still identify November as active Phase 2 and December as blocked. November remains CLOSED; this stale expectation does not reopen it. Do not repair or rerun during Phase 1.
 

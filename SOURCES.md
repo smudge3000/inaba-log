@@ -2755,7 +2755,7 @@ hXcHector directly lists the reward as **3 Fire Signals**. This agrees with RPG 
 
 ### Research impact
 
-This follow-up strengthens the Quest 42 interpretation for Quest 55, Quest 2 for Quest 56, and Fire Signal for Quest 57. It does not resolve all conflicts, prove player-specific quest acceptance/completion, or complete November's 390 formal date/category classifications, central coverage reconciliation or separate player-facing readiness review. November remains OPEN; December remains BLOCKED.
+This follow-up strengthens the Quest 42 interpretation for Quest 55, Quest 2 for Quest 56, and Fire Signal for Quest 57. It does not resolve all conflicts, prove player-specific quest acceptance/completion, or complete November's 390 formal date/category classifications, central coverage reconciliation or separate player-facing readiness review. Historical status superseded: November is CLOSED; December Phase 2 is active and remains OPEN.
 
 ## November source follow-up — quest-chain cutoff and date comparison (2026-12-03)
 
@@ -2811,7 +2811,7 @@ This gives a plausible, but unconfirmed, explanation for the existing disagreeme
 - TenSquare3, [November daily walkthrough](https://gamefaqs.gamespot.com/xbox-series-x/370653-persona-4-golden/faqs/81937/november): XBSX-labelled shared Golden guide; its November 27 entry is a selected-route example.
 - Megami Tensei Wiki, [Calendar in Persona 4 Golden](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden): Japanese-guidebook-derived Golden calendar; its November 27 row omits a shopping marker. The page's own date/availability caveat remains applicable.
 
-No item-level offer, order or delivery on November 27 is verified. No direct North American Switch observation or player-save state was used. November remains OPEN; December remains BLOCKED.
+No item-level offer, order or delivery on November 27 is verified. No direct North American Switch observation or player-save state was used. Historical status superseded: November is CLOSED; December Phase 2 is active and remains OPEN.
 
 
 ## November source follow-up — November 1 school-answer correction, Quest 54 date reconciliation and November 27 programme evidence (2026-12-03)
@@ -2858,7 +2858,7 @@ A further direct source now supports the distinction between programme viewing a
 - Quest 54's earliest listed availability now favours November 1, conditional on Okina access; later November 3 and uncertain November 6? route records remain visible.
 - November 27 programme viewing has an additional Vita walkthrough reference, but the exact offer remains unverified and the Golden Calendar still disagrees.
 - No formal November date/category status, central coverage total, canonical data, UI, test, player-save state or readiness result changed.
-- No North American Switch capture was made. November remains OPEN; December remains BLOCKED.
+- No North American Switch capture was made. Historical status superseded: November is CLOSED; December Phase 2 is active and remains OPEN.
 
 
 ## November source follow-up — independent quest-table comparison (2026-12-03)
@@ -2880,7 +2880,7 @@ Privespa's Japanese Quest 52 entry gives 宝玉輪. The bilingual Bead Chain ite
 
 ### Research impact
 
-The added source strengthens the Quest 42 side of the Quest 55 prerequisite disagreement, while leaving the Quest 47 side intact. It adds an Assault Signal label reference against the better-supported Fire Signal wording in other English sources. It supports Quest 52's Bead Chain reward translation and adds an October 12 date claim for Quest 51. No formal November classifications, central coverage totals, canonical gameplay data, UI, tests or save structures changed. November remains OPEN; December remains BLOCKED.
+The added source strengthens the Quest 42 side of the Quest 55 prerequisite disagreement, while leaving the Quest 47 side intact. It adds an Assault Signal label reference against the better-supported Fire Signal wording in other English sources. It supports Quest 52's Bead Chain reward translation and adds an October 12 date claim for Quest 51. No formal November classifications, central coverage totals, canonical gameplay data, UI, tests or save structures changed. Historical status superseded: November is CLOSED; December Phase 2 is active and remains OPEN.
 
 
 ## November source follow-up — Japanese item register and Steam quest guide comparison (2026-12-03)
@@ -2905,7 +2905,7 @@ The same directly opened Steam Community guide lists Quest 42 as the prerequisit
 - Omoteura and Privespa are Japanese-language Golden-specific references with no console build stated; neither is direct Switch capture.
 - The Steam Community guide is community-authored and platform-unspecified. Its presence on Steam does not establish that it was captured from the PC build or from a Switch build.
 - The bilingual item crosswalk was search-indexed only. The directly opened Japanese item register plus English quest table provide a second route to the same mapping, but keep the retrieval limitation visible.
-- No direct North American Switch observation, player-save state, formal date/category classification, central aggregate, canonical gameplay record, UI or test was changed. November remains OPEN; December remains BLOCKED.
+- No direct North American Switch observation, player-save state, formal date/category classification, central aggregate, canonical gameplay record, UI or test was changed. Historical status superseded: November is CLOSED; December Phase 2 is active and remains OPEN.
 
 
 ## November 2011 — US-English source-only follow-up (2026-12-03)
@@ -2990,7 +2990,7 @@ This distinction is intentional: a source can be useful in the user's personal w
 - Platform limitation: Vita, not North American Nintendo Switch. Use only as supplementary US-creator playthrough evidence if a relevant episode can later be tied directly to an on-screen in-game date and the relevant claim can be inspected.
 - The [IGN June 9th page](https://www.ign.com/wikis/shin-megami-tensei-persona-4-golden/June_9th) remains registered as the user's personally used reference. Direct page access remains blocked in this environment; contributor attribution, page contents and platform/build are still unverified. It is not eligible to settle a November claim under the US-only filter until those details are independently established.
 - No new date-level November fact was confirmed in this pass. The US-authored PC Gamer answer reference remains the only currently verified US-authored editorial source in the November register; it is not a playthrough and does not establish daily activity availability.
-- No formal classifications, canonical data, coverage totals, application code, UI, tests or save structures changed. November remains OPEN; December remains BLOCKED.
+- No formal classifications, canonical data, coverage totals, application code, UI, tests or save structures changed. Historical status superseded: November is CLOSED; December Phase 2 is active and remains OPEN.
 
 
 ## Active November source-policy correction — 2026-12-03 (supersedes earlier US-only/video lead)
@@ -3023,7 +3023,7 @@ The existing source register and dated follow-ups already contain the November s
 - Keep November 27 Tanaka programme viewing separate from purchase availability. Existing sources do not establish a November 27 item pair; do not invent one or treat a missing item-table row as proof that no programme could be viewed.
 - Daily candidate rosters, selected-route job examples, shop inventory, and invitation receipt/acceptance/completion remain subject to their documented indexing, route, platform and save-state limitations. Do not promote a selected route to universal availability.
 
-No new source was added by this policy correction. No formal date/category classifications, central coverage totals, canonical gameplay data, application code, UI, tests or save structures were changed. November remains OPEN; December remains BLOCKED.
+No new source was added by this policy correction. No formal date/category classifications, central coverage totals, canonical gameplay data, application code, UI, tests or save structures were changed. Historical status superseded: November is CLOSED; December Phase 2 is active and remains OPEN.
 
 
 ## November English-source recheck and date-level reconciliation — 2026-12-03
@@ -3049,7 +3049,7 @@ No new source was added by this policy correction. No formal date/category class
 
 ### Impact and remaining limits
 
-This recheck sharpens the English-source evidence hierarchy for Quest 53–58 and clarifies which November 27 and weather claims are outside the active source policy. It does not complete the formal 390 date/category classifications, central coverage reconciliation or player-facing readiness gate. No canonical data, classifications, aggregates, application code, UI, tests or save structures changed. November remains OPEN; December remains BLOCKED.
+This recheck sharpens the English-source evidence hierarchy for Quest 53–58 and clarifies which November 27 and weather claims are outside the active source policy. It does not complete the formal 390 date/category classifications, central coverage reconciliation or player-facing readiness gate. No canonical data, classifications, aggregates, application code, UI, tests or save structures changed. Historical status superseded: November is CLOSED; December Phase 2 is active and remains OPEN.
 ## November date-level activity reconciliation — English-source pass (2026-12-03)
 
 **Scope:** a 30-date pass over the already-indexed November daybook, existing English quest/answer/book/job/TV/Fusion Forecast references, and the existing per-link Optional Events index. No new source was discovered. This section supersedes older source-follow-up wording where it conflicts with the active English-only policy. It is a research note, not a formal 390-cell classification.
@@ -3110,7 +3110,7 @@ This table makes the 30 datebook headings traceable, but it does not convert the
 
 The English-source date-level reconciliation remains the evidence foundation. Phase 2 has added an explicit 390-row date/category classification matrix and connected it to the central runtime coverage view. Matrix-derived November status totals are **271 indexed/unverified, 48 verified-no-entry, 8 source-conflict, 13 source-cross-checked, 37 conditional-entry and 13 save-dependent**, with zero not-researched cells. These totals sum to 390 and match the date-level matrix. The 390-cell live-grid equality regression passes, and the full 3,978-cell aggregate has been updated. The Daily Plan surfaces selected-route job examples as conditional candidates with schedule/save caveats. The separate player-facing readiness review now PASSes with documented evidence limits; exact-head passing Actions verification remains pending, so November remains OPEN. The source pool cannot establish direct North American Switch availability; Neoseeker remains PC-labelled/indexed-only, TenSquare3 XBSX-selected-route, Zoel Vita, and RPG Site/SteamSolo platform-unspecified. These are documented evidence limits, not open-ended invitations to discover more sources.
 
-No new sources were added during the Phase 2 implementation pass. The formal classifications and central coverage reconciliation are complete; the Daily Plan integration and regression checks are in place. The separate player-facing readiness gate and exact-head passing Actions verification remain pending. November remains OPEN; December remains BLOCKED.
+No new sources were added during the Phase 2 implementation pass. The formal classifications and central coverage reconciliation are complete; the Daily Plan integration and regression checks are in place. The separate player-facing readiness gate and exact-head passing Actions verification remain pending. Historical status superseded: November is CLOSED; December Phase 2 is active and remains OPEN.
 
 ## December 2011 Phase 1 kickoff and initial English-source check — 2026-12-03
 
@@ -3179,7 +3179,7 @@ This follow-up reuses only references already registered in this file. No new gu
 4. **Fusion Forecast:** do not promote the 11 positive dates to newly rechecked. The XBSX guide header was visible, but the forecast table body was inaccessible. Japanese-guidebook-derived calendar data remains excluded from the active English-source pass.
 5. **IGN:** the four exact December page retrieval attempts failed. Keep IGN in the accepted source pool; record access limits and revisit only if the existing pages become accessible, without searching for replacement guides.
 
-No December formal classifications, central coverage totals or player-facing claims changed. December remains OPEN. Optional hangouts, invitations and outings remain metadata-only, and the seven-day future-detail boundary remains in force.
+At the Phase 1 handoff, no December formal classifications or central coverage totals had changed. Phase 2 has since integrated the formal matrix; December remains OPEN. Optional hangouts, invitations and outings remain metadata-only, and the seven-day future-detail boundary remains in force.
 
 
 ## December 2011 Phase 1 exit review — existing-source pool exhausted (2026-12-04)
@@ -3214,10 +3214,12 @@ No December formal classifications, central coverage totals or player-facing cla
 - Optional hangouts, invitations and outings remain metadata-only. Preserve the seven-day future-detail spoiler boundary.
 
 
-## December 2011 Phase 2 implementation kickoff — 2026-12-04
+## December 2011 Phase 2 implementation and verification checkpoint — 2026-12-04
 
-- User authorized Phase 2. November 2011 remains CLOSED; December Phase 1 remains READY FOR HANDOFF; December monthly closure remains OPEN.
-- The existing December 403-row review is a source-scope baseline only: 351 route-inclusive date/category cells and 52 fixed-skip cells (Dec27–30). It is not the formal classification matrix and did not change the central coverage ledger.
-- Actions #2172 on exact branch head `bcdc39b8babbdb24547ad6fe061919fff527d40e` failed 1,054/1,055 on the stale README/ROADMAP status assertion. The test expectation is being synchronized with the current project state.
-- Phase 2 sequence: formal row-level classifications; central coverage reconciliation; separate player-facing readiness review; only evidence-supported presentation changes; regression coverage; exact-head smoke verification. December must remain OPEN until both closure gates pass.
-- No new source discovery. Existing source pool and all access/platform limitations remain in force. Optional activities remain metadata-only; seven-day spoiler boundary preserved. PR #87 untouched; no merge or deployment.
+- November 2011 is CLOSED. December Phase 1 remains READY FOR HANDOFF; December monthly closure remains OPEN. Phase 2 is authorized and active.
+- The formal December matrix contains 351 route-inclusive date/category rows. Status totals: 115 not researched, 38 indexed/unverified, 128 verified no-entry, 33 conditional, 1 source conflict, 2 save-dependent and 34 source-cross-checked. The 52 fixed-skip cells for Dec27–30 remain separately not applicable. The 115 not-researched rows are intentionally not promoted to no-entry.
+- Central coverage is integrated and regression-verified at 3,978 cells / 306 reachable dates: 586 not researched, 836 indexed/unverified, 1,750 verified no-entry, 325 conditional, 89 source conflicts, 20 save-dependent and 372 source-cross-checked.
+- Actions #2198 passed 1,067/1,067 on exact branch head `d26887c87f2780245986543fb1e629406b5b2582`. A subsequent documentation checkpoint commit requires its own exact-head run.
+- The separate December player-facing readiness review is NOT PASSED. The Daily Plan did not have December datebook records; a partial fallback is now implemented to surface canonical answer rows, distinct Dec22/23/24 reminders, source confidence, conditional job/forecast metadata and metadata-only optional activities. No full story/quest walkthrough is invented. Mobile/accessibility visual QA remains pending.
+- No new sources were discovered. The active source pool remains existing English-language websites; Japanese guidebook-derived material is not active evidence. TenSquare3/XBSX, Zoel/Vita, Neoseeker/PC retrieval limits and Quest Compendium partial coverage remain explicit. No direct North American Switch date-by-date capture is claimed.
+- Optional hangouts, invitations and outings remain metadata-only. Preserve the seven-day spoiler boundary. PR #87 remains untouched; no merge or deployment.
