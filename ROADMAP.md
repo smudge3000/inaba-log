@@ -1838,3 +1838,8 @@ The detailed research log now contains an expanded source-audit checkpoint for t
 ## Persona 49–70 skill-card crosswalk update — 2026-12-04
 
 The detailed Persona research log now includes a direct crosswalk of registered Golden skill-card catalogue entries to Chagall donor Personas within the active 49–70 band, with card price, Shuffle Time rank and the catalogue's donor-level field kept distinct from Persona base level. This is supporting evidence only; natural progression, donor-level semantics, first-acquisition route and all remaining profile fields still require profile-level verification. Batch completion remains 0/57 fully researched, 18 partially reviewed, 39 requiring full profile audit; overall coverage remains 113/205. No profile has been promoted based on this catalogue crosswalk.
+
+
+## Persona research checkpoint — 2026-12-04
+
+The grouped base-level 49–70 research batch remains OPEN. The former 57-entry denominator counts roster rows; the level-55 Fortune row groups three distinct party-Persona forms, so the batch represents 59 individual Persona forms. Current row-level status remains 18 partially reviewed rows and 39 requiring full audits; after expanding the grouped evolution row, 41 individual-form audits remain. No profile in this batch is yet promoted to complete under the full checklist. Overall Persona coverage remains 113/205. Detailed reconciliation and source-reported profile-page findings are in PERSONA_DATABASE_RESEARCH.md section 19. Research is documentation-only; no canonical data, app/UI, tests, save structures, PRs or deployments changed. No tests were run.
