@@ -3545,3 +3545,15 @@ The level-45 and level-46 research adds 35 natural progression rows and identifi
 
 The next research batch is the four unresearched profiles at base level 47. See PERSONA_DATABASE_RESEARCH.md for the detailed notes and source caveats. Do not repeat the completed level-41–46 profiles.
 
+
+
+### Persona research source additions and Social Link crosswalk — 2026-12-04
+
+The level-47 batch used only the already-registered Megami Tensei Wiki, MTWildwood, VelvetCalc and Skill Card catalogue sources. Page-level references added to the research log are:
+
+- [Megami Tensei Wiki — Personas in Persona 4 Golden](https://megatenwiki.com/wiki/Personas_in_Persona_4_Golden)
+- [MTWildwood — Rangda](https://persona.mtwildwood.net/personas/rangda/), [Seiryuu](https://persona.mtwildwood.net/personas/seiryuu/), [Narasimha](https://persona.mtwildwood.net/personas/narasimha/) and [Baphomet](https://persona.mtwildwood.net/personas/baphomet/)
+- [VelvetCalc — Rangda](https://velvetcalc.com/p4g/persona/rangda/), [Seiryuu](https://velvetcalc.com/p4g/persona/seiryu/), [Narasimha](https://velvetcalc.com/p4g/persona/narasimha/), [Baphomet](https://velvetcalc.com/p4g/persona/baphomet/) and [P4G fusion calculator](https://velvetcalc.com/p4g/)
+- [Megami Tensei Wiki — Skill Cards in Persona 4 Golden](https://megatenwiki.com/wiki/Skill_Cards_in_Persona_4_Golden)
+
+The 205-Persona scope explicitly includes 23 Arcana Rank-10 Social Link reward Personas and seven party-member Persona evolution chains. See PERSONA_DATABASE_RESEARCH.md for the complete spoiler-sensitive crosswalk. Preserve the World/New Game Plus result as a separate acquisition gate. No new source site was added, and no direct North American Switch verification is claimed.
