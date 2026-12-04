@@ -231,21 +231,6 @@ Object.entries(lateCalendarJobShiftExamples).forEach(([date,value])=>lateCalenda
 }));
 
 
-// December recurring external-job candidates derived from the existing English job
-// references and weekday schedule. These are conditional date candidates, not
-// guaranteed shifts or evidence of an accepted job in any player's save.
-const decemberRecurringJobCandidates={"2011-12-08":[["Hospital Janitor","Evening"],["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-09":[["Daycare Assistant","Afternoon"],["Hospital Janitor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-10":[["Daycare Assistant","Afternoon"],["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-11":[["Pub Dishwasher","Evening"]],"2011-12-12":[["Daycare Assistant","Afternoon"],["Pub Dishwasher","Evening"]],"2011-12-13":[["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-14":[["Hospital Janitor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-15":[["Hospital Janitor","Evening"],["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-16":[["Daycare Assistant","Afternoon"],["Hospital Janitor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-17":[["Daycare Assistant","Afternoon"],["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-18":[["Pub Dishwasher","Evening"]],"2011-12-19":[["Daycare Assistant","Afternoon"],["Pub Dishwasher","Evening"]],"2011-12-20":[["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-21":[["Hospital Janitor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-22":[["Hospital Janitor","Evening"],["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-23":[["Daycare Assistant","Afternoon"],["Hospital Janitor","Evening"],["Pub Dishwasher","Evening"]]};
-const decemberJobCandidateSourceIds=["questCompendiumJobs","rpgSitePartTimeJobs","megaten-part-time-jobs","ibunrokuCalendar"];
-Object.entries(decemberRecurringJobCandidates).forEach(([date,items])=>{
-  const selectedRoute=lateCalendarJobShiftExamples[date];
-  lateCalendarResearchSet(date,"jobShifts",{
-    status:"conditional_entry",
-    applicability:"conditional",
-    value:items.map(([name,slot])=>[name,slot,{"Daycare Assistant":"Weekly candidate: Monday/Friday/Saturday afternoon; weather-dependent (not rainy). Check the player's actual weather, application and Understanding requirement.","Hospital Janitor":"Weekly candidate: Wednesday/Thursday/Friday evening; requires Diligence Rank 3 and an accepted job.","Tutor":"Weekly candidate: Tuesday/Thursday/Saturday evening; requires Understanding Rank 5 and an accepted job.","Pub Dishwasher":"Weekly candidate: any night from May 25 per RPG Site. The stat requirement remains disputed across existing guides; check the job board and current save."}[name]+(selectedRoute&&selectedRoute.includes(name)?" Selected-route XBSX walkthrough also lists this as an example.":"")]),
-    detail:"Recurring weekly external-job schedule candidates are matched to this date's weekday. This is not a guarantee that the player's save has an available slot or accepted job. Day Care additionally depends on non-rainy weather; Hospital Janitor requires Diligence Rank 3; Tutor requires Understanding Rank 5. Pub Dishwasher is listed for any night by RPG Site, while its stat gate remains disputed in other registered guides. At-home desk work is excluded from this category.",
-    sources:[...new Set([...decemberJobCandidateSourceIds,...lateCalendarResearchMonthSourceIds(date)])]
-  });
-});
 
 // Tanaka's dated winter offers. January 8 is listed in the resource table but is a
 // fixed skipped calendar label; the main January walkthrough instead says the
@@ -398,27 +383,45 @@ lateCalendarResearchDateLabels.forEach(date=>{
       :"No dated Tanaka broadcast, bookstore restock or other scheduled stock-change event is listed for this date in the consulted Golden Calendar and complete Tanaka offer table. This does not claim ordinary shops are closed or that their standing stock is empty.",
     sources:stock?.status?["goldenCalendar","tenSquareTanaka",...lateCalendarResearchMonthSourceIds(date)]:["goldenCalendar","tenSquareTanaka"]
   });
-  const weekday=new Date(date+"T00:00:00Z").getUTCDay();
-  const weather=typeof laterWeatherFor==="function"?laterWeatherFor(date):null;
-  const dayUsable=["F","C","D","W"].includes(daySlot);
-  const nightUsable=["F","C","D","W"].includes(nightSlot);
-  const rainy=weather?.[0]==="Rain"||weather?.[0]==="Rain/Thunder";
-  const jobs=[];
-  if(lateCalendarJobWeekdays.daycare.includes(weekday)&&dayUsable&&!rainy) jobs.push({job:"Day Care Assistant",slot:"day",condition:"Monday, Friday or Saturday; non-rainy weather; application/route requirements apply"});
-  if(lateCalendarJobWeekdays.tutor.includes(weekday)&&nightUsable) jobs.push({job:"Tutor",slot:"night",condition:"Tuesday, Thursday or Saturday; Understanding requirement applies"});
-  if(lateCalendarJobWeekdays.hospitalJanitor.includes(weekday)&&nightUsable) jobs.push({job:"Hospital Janitor",slot:"night",condition:"Wednesday, Thursday or Friday; Diligence requirement applies"});
-  const routeConditional=date>="2011-12-09"&&date<="2011-12-23";
-  const jobConditional=jobs.some(j=>(j.slot==="day"?daySlot:nightSlot)!=="F")||routeConditional;
-  const jobExamples=lateCalendarJobShiftExamples[date];
-  lateCalendarResearchSet(date,"jobShifts",{
-    status:jobs.length?(jobExamples?"source_cross_checked":jobConditional?"conditional_entry":"indexed_unverified"):"verified_no_entry",
-    applicability:jobs.length?(jobConditional?"conditional":"available"):(storyRestricted||(late&&["R","I","H"].includes(daySlot)&&["R","I","H"].includes(nightSlot))?"restricted":"not_applicable"),
-    value:jobs.length?jobs:[],
-    detail:jobs.length
-      ?"External job candidates are derived from the canonical weekly job days and this date's day/night slot plus weather flags. "+(jobExamples?"The date-by-date walkthrough also records a shift example. ":"")+"Day Care Assistant requires a non-rainy Monday/Friday/Saturday afternoon; Tutor is Tuesday/Thursday/Saturday night; Hospital Janitor is Wednesday/Thursday/Friday night. Apply/attribute gates and story/route restrictions still apply. At-home desk jobs are deliberately outside this external-shift category."
-      :"No external Day Care Assistant, Tutor or Hospital Janitor shift is available on this date under the consulted weekly schedule, slot and weather rules. This does not rule out at-home desk work or other ordinary activities.",
-    sources:["questCompendiumJobs","goldenCalendar","gamefaqsActivities",...lateCalendarResearchMonthSourceIds(date)]
-  });
+  const decemberCandidates=decemberRecurringJobCandidates[date];
+  if(decemberCandidates){
+    const selectedRoute=lateCalendarJobShiftExamples[date];
+    const notes={
+      "Daycare Assistant":"Monday/Friday/Saturday afternoon; non-rainy weather; Understanding requirement and application apply",
+      "Hospital Janitor":"Wednesday/Thursday/Friday evening; Diligence Rank 3 and accepted job required",
+      "Tutor":"Tuesday/Thursday/Saturday evening; Understanding Rank 5 and accepted job required",
+      "Pub Dishwasher":"Any night from May 25 per RPG Site; stat gate disputed in other registered guides"
+    };
+    lateCalendarResearchSet(date,"jobShifts",{
+      status:"conditional_entry",
+      applicability:"conditional",
+      value:decemberCandidates.map(([job,slot])=>({job,slot:slot==="Afternoon"?"day":"night",condition:notes[job]+(selectedRoute&&selectedRoute.includes(job)?"; selected-route XBSX walkthrough also lists this example":"")})),
+      detail:"Recurring weekly external-job candidates are matched to this date's weekday using existing English job references. This is not a guarantee that the player's save has an available slot or accepted job. Check the actual free-time slot, job-board application/acceptance, social-stat requirements and weather for Day Care. Pub Dishwasher's stat gate remains disputed. At-home desk work is excluded from this category.",
+      sources:[...new Set([...decemberJobCandidateSourceIds,"goldenCalendar",...lateCalendarResearchMonthSourceIds(date)])]
+    });
+  } else {
+    const weekday=new Date(date+"T00:00:00Z").getUTCDay();
+    const weather=typeof laterWeatherFor==="function"?laterWeatherFor(date):null;
+    const dayUsable=["F","C","D","W"].includes(daySlot);
+    const nightUsable=["F","C","D","W"].includes(nightSlot);
+    const rainy=weather?.[0]==="Rain"||weather?.[0]==="Rain/Thunder";
+    const jobs=[];
+    if(lateCalendarJobWeekdays.daycare.includes(weekday)&&dayUsable&&!rainy) jobs.push({job:"Day Care Assistant",slot:"day",condition:"Monday, Friday or Saturday; non-rainy weather; application/route requirements apply"});
+    if(lateCalendarJobWeekdays.tutor.includes(weekday)&&nightUsable) jobs.push({job:"Tutor",slot:"night",condition:"Tuesday, Thursday or Saturday; Understanding requirement applies"});
+    if(lateCalendarJobWeekdays.hospitalJanitor.includes(weekday)&&nightUsable) jobs.push({job:"Hospital Janitor",slot:"night",condition:"Wednesday, Thursday or Friday; Diligence requirement applies"});
+    const routeConditional=date>="2011-12-09"&&date<="2011-12-23";
+    const jobConditional=jobs.some(j=>(j.slot==="day"?daySlot:nightSlot)!=="F")||routeConditional;
+    const jobExamples=lateCalendarJobShiftExamples[date];
+    lateCalendarResearchSet(date,"jobShifts",{
+      status:jobs.length?(jobExamples?"source_cross_checked":jobConditional?"conditional_entry":"indexed_unverified"):"verified_no_entry",
+      applicability:jobs.length?(jobConditional?"conditional":"available"):(storyRestricted||(late&&["R","I","H"].includes(daySlot)&&["R","I","H"].includes(nightSlot))?"restricted":"not_applicable"),
+      value:jobs.length?jobs:[],
+      detail:jobs.length
+        ?"External job candidates are derived from the canonical weekly job days and this date's day/night slot plus weather flags. "+(jobExamples?"The date-by-date walkthrough also records a shift example. ":"")+"Day Care Assistant requires a non-rainy Monday/Friday/Saturday afternoon; Tutor is Tuesday/Thursday/Saturday night; Hospital Janitor is Wednesday/Thursday/Friday night. Apply/attribute gates and story/route restrictions still apply. At-home desk jobs are deliberately outside this external-shift category."
+        :"No external Day Care Assistant, Tutor or Hospital Janitor shift is available on this date under the consulted weekly schedule, slot and weather rules. This does not rule out at-home desk work or other ordinary activities.",
+      sources:["questCompendiumJobs","goldenCalendar","gamefaqsActivities",...lateCalendarResearchMonthSourceIds(date)]
+    });
+  }
 });
 
 const lateCalendarResearchMeta = {
@@ -427,10 +430,10 @@ const lateCalendarResearchMeta = {
   targetCells:936,
   classifiedCells:936,
   remainingUnclassifiedCells:0,
-  statusCounts:{not_researched:0,indexed_unverified:38,verified_no_entry:624,conditional_entry:91,source_conflict:3,save_dependent:3,source_cross_checked:187},
+  statusCounts:{not_researched:0,indexed_unverified:38,verified_no_entry:614,conditional_entry:91,source_conflict:3,save_dependent:3,source_cross_checked:187},
   provenanceRegistry:"All source IDs resolve to unique entries in SOURCES.md.",
   scope:"December 1–26 and 31, January 1–4/6/9–31, February 1–15, March 19–20",
   status:"source_scoped_research_batch",
   platformNote:"No direct North American Switch date-by-date capture was available. TenSquare3 references are XBSX-labelled shared Golden guides; Zoel is a Vita guide; Megami Tensei Wiki is based on a Japanese guidebook and warns of date discrepancies; Neoseeker pages are indexed excerpts where direct retrieval was blocked.",
-  lastChecked:"2026-12-02"
+  lastChecked:"2026-12-03"
 };
