@@ -744,3 +744,12 @@ The next research batch is the four unresearched profiles at base level 47. See 
 ## Persona research coverage update — 2026-12-04 (level 47)
 
 The Persona research denominator remains **205**. Research coverage is **110/205**: 90 existing canonical profiles, 11 carried forward from the prior text-only batch, and nine additional researched profiles across levels 45–47. **95 profiles remain.** The level-47 batch adds 26 natural progression rows, six missing natural-skill definitions and 699 source-reported normal recipe pairs; full extraction/validation remains incomplete. The research-only crosswalk now includes 23 Arcana Rank-10 Social Link reward Personas and seven party-member Persona evolution chains. These are required profile subsets, not additional denominator entries. The canonical Persona index remains at 90 profiles and the application modules remain unchanged.
+
+
+## Full Persona research progress — 2026-12-04 (level 48 complete)
+
+The repository's Persona research target is all 205 Golden compendium entries, not only the original 1–40 implementation range. Current research coverage is **113/205**, with **92 remaining**. The original 90 canonical detailed records are unchanged; the 11 carried-forward text-only profiles and 12 newly researched profiles are recorded in [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md).
+
+Levels 41–48 are complete for the current pass. The level-48 batch contributes 22 natural progression rows, five new missing skill definitions, and 706 source-reported normal fusion pairs. The cumulative missing-definition backlog is 18 unique skills and cumulative reported normal recipe count across levels 45–48 is 2,058. The complete recipe sets, full skill-card acquisition normalization, inheritance edge cases, worked inherited-skill chains and remaining fusion mechanics are still open.
+
+The 23 Arcana Rank-10 reward Personas and seven party-member evolution chains are included in the same 205-profile scope. No canonical data modules or application code were changed.
