@@ -2878,3 +2878,8 @@ The new documentation file `PERSONA_FUSION_RECIPE_RESEARCH_56_70.md` contains th
 ## Persona availability checkpoint — 49–70 (2026-12-04)
 
 All 56 standalone Persona profiles across levels 49–70 now have roster-listed availability, as do the three separate Fortune forms in the grouped row. The roster supplies dungeon names or Fusion/initial progression, not floors. Yatsufusa, Tam Lin and Trumpeter are fixed special fusions. See sections 39 and 41. No profile promotion.
+
+
+## Fusion recipe research file — levels 49–55 (2026-12-04)
+
+`PERSONA_FUSION_RECIPE_RESEARCH_49_55.md` contains all 2,331 derived normal-fusion pairs for the 15 normal-fusion profiles in the 49–55 band, plus fixed special recipes for Yatsufusa and Tam Lin and the no-normal-fusion classification for the three Fortune forms. All 15 counts match VelvetCalc; the four fully displayed low-count lists match exact pair sets. Read this file with `PERSONA_FUSION_RECIPE_RESEARCH_56_70.md`. No canonical fusion data changed.

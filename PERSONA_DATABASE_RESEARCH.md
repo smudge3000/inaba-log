@@ -1975,3 +1975,12 @@ The grouped Fortune row is separately classified by the roster as Naoto's initia
 **Availability coverage:** the roster now has a source-level availability/progression classification for all 56 standalone profiles across levels 49–70, plus all three individual Fortune forms in the grouped row. The roster does not provide exact dungeon floors or encounter conditions; none are inferred. Fusion-only entries are further distinguished by the recipe research: 15 normal-fusion profiles in the 49–55 band, two fixed special-fusion profiles (Yatsufusa and Tam Lin), 38 normal-fusion profiles in the 56–70 band and Trumpeter's fixed six-Persona special fusion.
 
 This does not complete the full profile checklist. Direct North American Switch validation, exact floor/Shuffle Time encounter conditions, skill-inheritance restrictions, and the three-form independent corroboration gap remain open. No profile is promoted to complete.
+
+
+## 42. Full level-49–55 fusion recipe derivation — separate research file (2026-12-04)
+
+The new `PERSONA_FUSION_RECIPE_RESEARCH_49_55.md` records all 2,331 derived normal-fusion pairs for the 15 normal-fusion profiles in this band. All 15 generated counts match VelvetCalc; the four profiles for which VelvetCalc displays every pair (Lachesis, Quetzalcoatl, Abaddon and Kumbhanda) match those pair sets after normalizing ingredient order. The same algorithm reproduces the 88 existing in-repo recipe sets exactly.
+
+The file also records the fixed special recipes for Yatsufusa (five ingredients) and Tam Lin (four ingredients), plus the three Fortune party-evolution forms as separate non-normal-fusion profiles. Tam Lin's individual profile page remains inaccessible, so only its special-fusion ingredient set is confirmed.
+
+This completes source-level recipe-pair research for all 15 normal-fusion profiles at levels 49–55; direct North American Switch verification and the other profile checklist fields remain open. No canonical fusion data changed.

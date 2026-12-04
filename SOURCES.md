@@ -3678,3 +3678,8 @@ The registered English [Personas in Persona 4 Golden](https://megatenwiki.com/wi
 ## Persona availability crosswalk extension — 49–55 profiles (2026-12-04)
 
 The registered English P4G Persona roster now supplies location/progression classifications for the 17 standalone level-49–55 profiles and the grouped Fortune forms, complementing section 39's 56–70 list. Combined coverage: all 56 standalone profiles and all three Fortune forms. The roster supplies dungeon names but not exact floors or encounter conditions. See section 41.
+
+
+## Full fusion recipe derivation for level-49–55 profiles — 2026-12-04
+
+`PERSONA_FUSION_RECIPE_RESEARCH_49_55.md` contains 2,331 derived normal-fusion pairs for 15 profiles. All counts match VelvetCalc; the four low-count full lists displayed by VelvetCalc also match after ingredient-order normalization. Yatsufusa and Tam Lin fixed special recipes and the Fortune evolution forms' non-normal-fusion status are recorded. See the new file for methodology.

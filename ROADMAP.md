@@ -1952,3 +1952,8 @@ Full derived recipe pairs are documented for all 38 normal-fusion targets (5,847
 ## Persona availability crosswalk — 49–70 (2026-12-04)
 
 Source-level availability/progression is mapped for all 56 standalone profiles plus the three Fortune forms. Dungeon floors/encounter conditions are not provided by the roster source and are not inferred. Special-fusion classifications remain explicit.
+
+
+## Fusion recipe research — 49–70 (2026-12-04)
+
+Full derived recipe pairs are now documented for 15 normal-fusion profiles at levels 49–55 (2,331 pairs) and 38 profiles at levels 56–70 (5,847 pairs). Fixed special fusions for Yatsufusa, Tam Lin and Trumpeter are documented separately; the three Fortune forms are non-normal-fusion progression forms. Formula conflict for White Rider, Belial and Hachiman remains documented in the 56–70 file. Direct Switch verification remains open.

@@ -936,3 +936,8 @@ The full 5,847 derived normal-fusion pairs for all 38 normal-fusion targets are 
 ## Persona availability crosswalk — full 49–70 band (2026-12-04)
 
 Roster-level availability is now recorded for all 56 standalone profiles across levels 49–70, plus the three individual Fortune forms in the grouped row. The roster supplies dungeon names or Fusion/initial-progression classification, not exact floors. Yatsufusa and Tam Lin are fixed special fusions; Trumpeter is a fixed special fusion. See sections 39 and 41.
+
+
+## Fusion recipe research — full 49–70 band (2026-12-04)
+
+The 49–55 file records all 2,331 normal-fusion pairs for 15 profiles plus Yatsufusa and Tam Lin's fixed special recipes and the three Fortune forms' non-normal-fusion status. The 56–70 file records all 5,847 normal-fusion pairs for 38 profiles plus Trumpeter's fixed special fusion. All source-reported counts match the derived lists; preserve the three ArcanaFuse/VevletCalc formula-edge alternative counts in the 56–70 file. No canonical fusion data changed.
