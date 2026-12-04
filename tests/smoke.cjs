@@ -1262,6 +1262,11 @@ check('Late-game Social Link candidate references preserve day/night and special
 const lateStatusCounts=Object.fromEntries(Object.entries(lateResearchRows.reduce((o,x)=>(o[x.status]=(o[x.status]||0)+1,o),{})));
 const lateCentralStatusCounts=Object.fromEntries(Object.entries(lateDateRows.reduce((o,x)=>(o[x.status]=(o[x.status]||0)+1,o),{})));
 const priorStatusCounts=Object.fromEntries(Object.entries(fullCoverageSummary.byStatus).map(([k,v])=>[k,v-(earlyStatusCounts[k]||0)-(lateCentralStatusCounts[k]||0)]));
+console.log("DEBUG_DECEMBER_STATUS",JSON.stringify(a.decemberMonthClosureAudit.statusTotals));
+console.log("DEBUG_LATE_RESEARCH_ROWS",lateResearchRows.length,JSON.stringify(lateStatusCounts));
+console.log("DEBUG_LATE_CLASSROOM",lateClassroomRows.length,JSON.stringify(lateClassroomRows.reduce((o,x)=>(o[x.status]=(o[x.status]||0)+1,o),{})),a.calendarCoverageForDate('2012-02-10').categories.find(x=>x.key==='classroomCooking').detail);
+console.log("DEBUG_GLOBAL_CATEGORIES",JSON.stringify({classroomCooking:fullCoverageSummary.byCategory.classroomCooking,eveningHangouts:fullCoverageSummary.byCategory.eveningHangouts,phoneInvitations:fullCoverageSummary.byCategory.phoneInvitations,invitationTriggers:fullCoverageSummary.byCategory.invitationTriggers,optionalOutings:fullCoverageSummary.byCategory.optionalOutings}));
+
 check('Late-game 936-cell evidence totals remain stable',lateStatusCounts.verified_no_entry===676&&lateStatusCounts.source_cross_checked===135&&lateStatusCounts.conditional_entry===81&&lateStatusCounts.indexed_unverified===38&&lateStatusCounts.source_conflict===3&&lateStatusCounts.save_dependent===3&&!lateStatusCounts.not_researched);
 check('Late-game research metadata reconciles with all 936 classified cells',a.lateCalendarResearchMeta?.classifiedCells===936&&a.lateCalendarResearchMeta?.remainingUnclassifiedCells===0&&Object.entries(a.lateCalendarResearchMeta.statusCounts||{}).every(([k,v])=>v===(lateStatusCounts[k]||0)));
 const lateSourceRegistryRows=sources.split('\n').filter(line=>line.startsWith('| `')).map(line=>line.split('`')[1]);
