@@ -905,3 +905,14 @@ Central coverage totals: 3,978 cells / 306 reachable dates — 471 not_researche
 
 The directly inspected registered Golden Calendar page provides December Schedule, Availability, Points and Stats, and Fusion Forecast data, but it is Japanese-guidebook-derived and explicitly marked as needing research. Its December 11 Fusion Forecast weekday label is wrong; the date key is retained. December 23's optional-dungeon unlock prerequisite is recorded without plot details. IGN remains the primary practical reference when accessible.
 
+## Persona Database research expansion — 2026-12-04
+
+Persona research now has a full-roster target: **all 205 Persona 4 Golden Personas, at every base level**. The original level-1–40 set remains the existing detailed-profile foundation, not the final stopping point.
+
+The repository currently contains 90 detailed Persona profiles and 115 summary-only entries. The natural-skill catalogue contains 183 definitions and 598 progression rows. The fusion database contains 6,160 normal recipes for 88 in-range results and two fixed special recipes. These remain the current canonical data counts; they have not been expanded by this documentation-only research pass.
+
+The prior text-only batch of 11 profiles at base levels 41–44 is carried forward as complete. The current research log covers two further profiles at base level 45, including stats, affinities, natural progression, inheritance type, acquisition, fusion counts and card-acquisition findings. This pass identified one additional natural-skill definition missing from the current catalogue. It also records that the two new profiles have 356 source-reported normal recipe pairs in total, but those full recipe lists have not yet been transcribed or independently enumerated.
+
+See [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md) for detailed findings, source notes, carried-forward coverage, open conflicts and the next batch. Skill-card normalization, complete higher-level recipe matrices, inheritance edge cases, worked inherited-skill chains and the separate remaining-fusion-mechanics workstream are still open. No canonical data, application code, UI, tests or save structures were changed.
+
+
