@@ -8,6 +8,8 @@ Current progress and detailed notes: [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATA
 
 Research order:
 1. Continue the active grouped profile research batch covering base levels 49–70. Do not split it into one-level-per-chat tasks or credit partially reviewed profiles as complete.
+
+Latest partial-review update (2026-12-04): direct combat-profile details have been extracted for four additional profiles in this band. They remain partial; overall coverage remains 113/205 and the batch remains 0/57 fully researched roster rows.
 2. Capture all stats, affinities, natural skills/learn levels, inheritance type/categories, acquisition and prerequisites.
 3. Expand the natural-skill catalogue and record every skill-card acquisition route, price/rank/donor evidence and source-level semantics.
 4. Complete normal and fixed special recipes for every eligible result across the full 205-Persona roster.
