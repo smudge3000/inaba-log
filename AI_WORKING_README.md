@@ -6,7 +6,8 @@ The active Persona research target is the **complete 205-Persona Persona 4 Golde
 
 - Preserve the existing 90 detailed profile records and 115 summary-only index entries.
 - Carry forward the 11 profiles researched in the previous text-only batch at base levels 41–44; do not repeat them.
-- The next profile batch begins at base level 47. Current detailed research notes are in [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md).
+- The level-47 batch is complete; the next profile batch contains three unresearched profiles at base level 48. Current detailed research notes and coverage are in [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md).
+- The all-205 scope explicitly includes the 23 Arcana Rank-10 Social Link reward Personas and seven party-member Persona evolution chains. Track their profiles, skills, acquisition, fusion and rank/story prerequisites in the same research log.
 - Keep detailed Persona names, stats, abilities, acquisition routes and other game spoilers out of ordinary chat progress updates. Give the user plain-language progress, coverage, gaps and the next continuation prompt.
 - Use only the English-language sources already registered in SOURCES.md. Do not add sources, use videos or creator playthroughs, or claim direct North American Nintendo Switch verification without evidence.
 - Research all natural skills and progression, acquisition/prerequisites, normal and fixed special fusion recipes, skill cards and acquisition, inheritance categories/restrictions/edge cases, worked inherited-skill chains, and remaining fusion mechanics as a separately scoped workstream.
