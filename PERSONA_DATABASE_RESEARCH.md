@@ -895,3 +895,68 @@ MTWildwood's P4G pages and VelvetCalc agree on the three profiles' base levels, 
 ## 16. Next batch
 
 Continue with the grouped base-level 49–70 batch as one research unit, not one level per chat. Current overall coverage remains 113/205 (92 remaining) until individual profiles meet the complete research standard. Preliminary source review has begun, but no profile in this range is yet complete or credited toward coverage. Report fully researched, partially reviewed and not-yet-reviewed profiles separately. Keep the 23-entry Social Link reward crosswalk and seven party-member evolution chains within the same 205-profile scope.
+
+
+## 17. Expanded source audit — grouped base levels 49–70 (2026-12-04)
+
+This is a continuation checkpoint, not a completion claim. Overall coverage remains **113/205**. No profile in the 49–70 batch is promoted to fully researched in this checkpoint. The handoff denominator remains 57 entries: 18 preliminary and 39 requiring full profile audit.
+
+### 17.1 Roster denominator reconciliation
+
+The registered Megami Tensei Wiki Golden roster and the MTWildwood Golden compendium index were rechecked. The visible standalone base-level rows in the 49–55 interval account for 17 entries, while the prior handoff classifies 18 entries as preliminarily reviewed. The visible standalone rows in 49–70 likewise do not, by themselves, explain the 57-entry handoff denominator. This is a real crosswalk issue, not permission to silently change the user's scope. Preserve 57 as the active work denominator and reconcile the three-entry difference against the grouped party-Persona evolution records / roster representation before final closure. Do not omit grouped evolution forms or count them twice.
+
+The Golden roster is useful for base level, Arcana, listed dungeon Shuffle Time candidate pools, Fusion labels and explicit Rank-10 reward labels. It does not establish profile stats, full natural progression, inheritance, every acquisition condition or a complete recipe list. A listed dungeon is a candidate pool, not a guarantee for every run.
+
+### 17.2 Preliminary recipe and fusion-method audit for the 49–55 interval
+
+VelvetCalc profile pages were checked for the following 49–55 results. The numbers are source-reported valid normal two-Persona recipe counts, not independently regenerated totals; the static profile pages generally expose only the easiest 25 recipes.
+
+| Base level | Profile | Inheritance label | Normal recipe count / method | Easiest displayed pair or fixed method |
+|---:|---|---|---:|---|
+| 49 | Throne | Light | 302 | Pazuzu + Orthrus |
+| 49 | Yatsufusa | Fire | Fixed special fusion | Thoth + Orthrus + Makami + Narasimha + Mothman |
+| 50 | Kali | Ice | 217 | Loa + Gabriel |
+| 50 | Ganesha | Wind | 137 | Hanuman + Clotho |
+| 51 | Pabilsag | Physical | 163 | Kushinada-Hime + Cu Chulainn |
+| 51 | Lachesis | Wind | 5 | Clotho + Ananta |
+| 51 | Quetzalcoatl | Pending full page audit | 6 | Not transcribed in this checkpoint |
+| 52 | Skadi | Ice | 244 | Hokuto Seikun + Thoth |
+| 52 | Cerberus | Fire | 183 | Fuu-Ki + Seiryu |
+| 53 | Raphael | Recovery | 220 | Alraune + Clotho |
+| 53 | Lilith | Electric | 214 | Hokuto Seikun + Mot |
+| 53 | Tam Lin | Pending full method audit | Special-only in prior preliminary notes | Fixed recipe not revalidated in this checkpoint |
+| 54 | Kin-ki | Physical | 262 | Gurr + Triglav |
+| 54 | Suzaku | Fire | 183 | Narasimha + Kurama Tengu |
+| 55 | Abaddon | Ailment | 6 | Cu Chulainn + Mara |
+| 55 | Niddhoggr | Dark | 183 | Seiryu + Throne |
+| 55 | Kumbhanda | Fire | 6 | Baphomet + Chernobog |
+
+The 15 normal-result counts above total **2,331 source-reported pairs**. Yatsufusa is a fixed five-Persona special fusion, not a normal recipe result. Tam Lin's special-only classification is carried from preliminary notes and still requires direct page / fixed-recipe revalidation. Do not combine fixed special recipes with normal pair counts.
+
+Additional direct recipe-page checks:
+- Yatsufusa's fixed ingredient set and level-49 gate are explicitly shown on its VelvetCalc page.
+- Lachesis has five displayed recipes, and the page exposes all five rather than a truncated 25-pair list.
+- Abaddon has six displayed recipes; the page exposes all six, including same-Arcana Tower combinations.
+- Kumbhanda has six displayed recipes and is explicitly labelled as new in Golden.
+- The remaining recipe counts are not full recipe extraction. Ingredient-level Social Link locks, special-fusion ingredient gates, and all recipe pairs remain to be normalized.
+
+### 17.3 Profile-source scope and limitations
+
+MTWildwood's profile pages are game-specific sections within a multi-game site. Use only the explicit Persona 4 Golden section. Do not copy P3/P3P/P4 values into P4G records. The current direct-page checks show that some entries have no accessible explicit Golden section in the page body even though the roster lists them; indexed snippets are not equivalent to a complete, directly inspected profile. Those cases remain evidence-limited rather than being filled from another game.
+
+The P4G skill-card catalogue explicitly says that skills without cards are omitted. A missing row is therefore a source-scoped no-entry only after the complete relevant catalogue has been checked; it is not a general proof that a skill has no card. Card price, Shuffle Time rank, first-acquisition method and Chagall donor level must be tracked separately. The donor-level field's meaning must not be conflated with the donor Persona's base level.
+
+### 17.4 Current completion gate for this batch
+
+The work still required for every one of the 57 scoped entries is:
+- full P4G-specific five-stat and seven-affinity profile confirmation;
+- all innate and learned natural skills with exact learn levels and skill mechanics;
+- Persona inheritance type plus per-skill inheritance eligibility, including missing skill definitions and category exceptions;
+- Shuffle Time / fusion / fixed-special acquisition methods, dungeon and ingredient prerequisites, and applicable Social Link or party-evolution gates;
+- source-reported normal recipe count plus complete recipe-pair extraction where the calculator exposes it, and fixed special recipe ingredients separately;
+- skill-card existence, card price, rank, first-acquisition route, donor Persona and source-level semantics;
+- explicit source conflicts, inaccessible pages, source scope and platform caveats.
+
+The current work has expanded source discovery within the already-registered pool only. No new source site, video, creator playthrough or unregistered reference was introduced. MTWildwood's P4G database is Steam-labelled; VelvetCalc's P4G calculator does not establish a Nintendo Switch build; the roster/card wiki is a Golden reference without direct North American Switch capture. No direct North American Switch verification is claimed.
+
+**Status:** 0/57 fully researched to the complete standard; 18/57 remain partially reviewed under the existing handoff classification; 39/57 remain requiring full profile audit. This checkpoint does not change the overall 113/205 profile coverage.
