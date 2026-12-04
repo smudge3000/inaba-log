@@ -8,27 +8,28 @@ const decemberFixedSkippedDates=["2011-12-27","2011-12-28","2011-12-29","2011-12
 const decemberReachableDates=decemberDates.filter(date=>!decemberFixedSkippedDates.includes(date));
 const decemberOptionalHangoutDates=["2011-12-08","2011-12-09","2011-12-10","2011-12-11","2011-12-12","2011-12-13","2011-12-14","2011-12-15","2011-12-16","2011-12-17","2011-12-18","2011-12-19","2011-12-20","2011-12-21","2011-12-22","2011-12-23"];
 const decemberFusionDates=["2011-12-08","2011-12-11","2011-12-12","2011-12-13","2011-12-15","2011-12-16","2011-12-17","2011-12-19","2011-12-21","2011-12-23","2011-12-24"];
-const decemberMissableDates=["2011-12-03","2011-12-05","2011-12-07","2011-12-08","2011-12-22","2011-12-23","2011-12-24","2011-12-25","2011-12-31"];
+const decemberMissableDates=["2011-12-03","2011-12-05","2011-12-07","2011-12-08","2011-12-22","2011-12-23","2011-12-24","2011-12-25","2011-12-26","2011-12-31"];
 const decemberMarieAvailabilityDates=decemberReachableDates.filter(date=>date>="2011-12-08"&&date<="2011-12-23");
 const decemberClassroomDates=["2011-12-01","2011-12-02","2011-12-03","2011-12-09","2011-12-10","2011-12-17","2011-12-21"];
-const decemberJobDates=["2011-12-08","2011-12-09","2011-12-10","2011-12-11","2011-12-12","2011-12-13","2011-12-14","2011-12-15","2011-12-16","2011-12-17","2011-12-18","2011-12-19","2011-12-20","2011-12-21","2011-12-22","2011-12-23"];
+const decemberJobDates=["2011-12-08","2011-12-09","2011-12-10","2011-12-11","2011-12-12","2011-12-13","2011-12-14","2011-12-15","2011-12-16","2011-12-17","2011-12-18","2011-12-19","2011-12-20","2011-12-21","2011-12-22","2011-12-23","2011-12-24"];
 const decemberJobShiftCandidates={"2011-12-08":[["Hospital Janitor","Evening"],["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-09":[["Daycare Assistant","Afternoon"],["Hospital Janitor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-10":[["Daycare Assistant","Afternoon"],["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-11":[["Pub Dishwasher","Evening"]],"2011-12-12":[["Daycare Assistant","Afternoon"],["Pub Dishwasher","Evening"]],"2011-12-13":[["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-14":[["Hospital Janitor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-15":[["Hospital Janitor","Evening"],["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-16":[["Daycare Assistant","Afternoon"],["Hospital Janitor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-17":[["Daycare Assistant","Afternoon"],["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-18":[["Pub Dishwasher","Evening"]],"2011-12-19":[["Daycare Assistant","Afternoon"],["Pub Dishwasher","Evening"]],"2011-12-20":[["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-21":[["Hospital Janitor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-22":[["Hospital Janitor","Evening"],["Tutor","Evening"],["Pub Dishwasher","Evening"]],"2011-12-23":[["Daycare Assistant","Afternoon"],["Hospital Janitor","Evening"],["Pub Dishwasher","Evening"]]};
+decemberJobShiftCandidates["2011-12-24"]=[["Daycare Assistant","Afternoon"]];
 const decemberJobShiftNames={"2011-12-08":"Tutor","2011-12-10":"Tutor","2011-12-13":"Tutor","2011-12-14":"Hospital Janitor","2011-12-15":"Tutor","2011-12-21":"Hospital Janitor"};
 const decemberOutingDates=["2011-12-24","2011-12-25","2011-12-26","2011-12-31"];
 const decemberSources={
  studyActivities:["tenSquareOptionalEvents"],
- eveningHangouts:["tenSquareOptionalEvents","tenSquareSocialActivities"],
+ eveningHangouts:["goldenCalendar","tenSquareOptionalEvents","tenSquareSocialActivities"],
  phoneInvitations:["tenSquareOptionalEvents","tenSquareSocialActivities"],
  dayOffInvites:["tenSquareSocialActivities"],
- invitationTriggers:["neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember"],
- optionalOutings:["neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember"],
- missables:["neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember"],
+ invitationTriggers:["goldenCalendar","neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember"],
+ optionalOutings:["goldenCalendar","neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember"],
+ missables:["goldenCalendar","neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember"],
  classroomCooking:["answers","rpgSiteAnswers","tenSquareDecemberXbsx"],
  books:["tenSquareBooks"],
- fusionForecast:["tenSquareFusionForecast","gamefaqsDecemberXbsx"],
+ fusionForecast:["goldenCalendar","tenSquareFusionForecast","gamefaqsDecemberXbsx"],
  walkthroughReferences:["neoseekerDecember","zoelWalkthrough","tenSquareDecemberXbsx","questCompendiumDecember"],
  shopStock:["tenSquareTanaka","tenSquareBooks","megatenTanakaGolden","megatenYomenaidoGolden"],
- jobShifts:["questCompendiumJobs","rpgSitePartTimeJobs","megaten-part-time-jobs","ibunrokuCalendar","tenSquareDecemberXbsx"]
+ jobShifts:["goldenCalendar","questCompendiumJobs","rpgSitePartTimeJobs","megaten-part-time-jobs","ibunrokuCalendar","tenSquareDecemberXbsx"]
 };
 const decemberCategoryDetails={
  studyActivities:"The consulted per-link Optional Events index has no December Social Link Study-type row. This is limited to character-specific optional Study events; ordinary desk/library studying remains separate.",
@@ -43,7 +44,7 @@ const decemberCategoryDetails={
  fusionForecast:"The 11 positive dates are prior indexed evidence only; the registered forecast page body remained inaccessible in the Phase 1 exit pass. Do not promote missing rows to universal no-entry or claim fresh cross-checking.",
  walkthroughReferences:"Date-specific walkthrough/calendar references exist for each route-inclusive date, but sources are cross-platform Golden references. TenSquare3 is XBSX-labelled, Zoel is Vita-labelled, Neoseeker is indexed/retrieval-limited, and Quest Compendium is partially checked. No direct North American Switch capture is claimed.",
  shopStock:"The consulted complete Tanaka offer table has no December broadcast offer and the book index has no December restock. No dated ordinary inventory snapshot exists for Daidara, Shiroku Store or Shiroku Pub. Do not infer shops are closed or ordinary stock is empty.",
- jobShifts:"Existing English job guides provide recurring weekly external-shift schedules. Date-matched weekday candidates are listed for Dec8–23 only; actual availability remains conditional on the save's free slot, weather for Day Care, job application/acceptance and stat gates. Pub Dishwasher's stat requirement remains disputed. At-home desk jobs are outside this external-shift category."
+ jobShifts:"Existing English job guides provide recurring weekly external-shift schedules. Date-matched weekday candidates are listed for Dec8–24; Dec24 has a conditional Daycare Assistant afternoon candidate because the Golden Calendar marks daytime movement as dungeon-clear-dependent and the listed weather is not rainy. Actual availability remains conditional on the save's free slot, weather, job application/acceptance and stat gates. Pub Dishwasher's stat requirement remains disputed. At-home desk jobs are outside this external-shift category."
 };
 const decemberStatusFor=(date,key)=>{
  if(key==="studyActivities"||key==="phoneInvitations"||key==="dayOffInvites"||key==="books") return "verified_no_entry";
@@ -93,6 +94,7 @@ const decemberDateRecords={
  "2011-12-31_optionalOutings":{optionalOutings:"New Year's Eve event sequence; story-occupied, not ordinary free time."}
 };
 const decemberMarieAvailabilityNote="Marie (Aeon) is a guide-reported daytime Social Link opportunity at the Central Shopping District entrance to the Velvet Room. Reach Rank 10 before clearing the December dungeon. This does not guarantee a free slot or rank-up; check actual time, weather, story restrictions and your current save.";
+decemberDateRecords["2011-12-26"]={missables:"Story transition before the fixed December 27–30 skipped interval; December 26 remains reachable, but the following four labels are not ordinary player-controlled days."};
 decemberMarieAvailabilityDates.forEach(date=>{
  const previous=decemberDateRecords[date]?.missables;
  decemberDateRecords[date]={...(decemberDateRecords[date]||{}),missables:[previous,decemberMarieAvailabilityNote].filter(Boolean).join(" ")};
@@ -116,6 +118,65 @@ const decemberDateCells=decemberReachableDates.flatMap(date=>decemberCategoryKey
   :null;
  return {date,category,status,applicability,detail,sources,value};
 }));
+
+const decemberWikiForecastValues={
+ "2011-12-08":"Fuse Hell Biker: Evade Ice; bonus stats",
+ "2011-12-11":"Use a Judgement Persona as fusion material: learn a Fire skill and an Elec skill; increased Social Link bonus EXP",
+ "2011-12-12":"Increased Social Link bonus EXP",
+ "2011-12-13":"Skill change",
+ "2011-12-15":"Fuse Alice: Angelic Grace",
+ "2011-12-16":"Bonus stats",
+ "2011-12-17":"Increased Social Link bonus EXP",
+ "2011-12-19":"Fuse Yoshitsune: Arms Master",
+ "2011-12-21":"Fuse Ishtar: Insta-Heal and a Fire skill",
+ "2011-12-23":"Bonus stats and increased Social Link bonus EXP",
+ "2011-12-24":"Fuse Yoshitsune: Debilitate"
+};
+const decemberWikiNoEntryDates={
+ eveningHangouts:["2011-12-01","2011-12-02","2011-12-03","2011-12-04","2011-12-05","2011-12-06","2011-12-07","2011-12-24","2011-12-25","2011-12-26","2011-12-31"],
+ invitationTriggers:decemberReachableDates.filter(date=>date!=="2011-12-23"),
+ optionalOutings:decemberReachableDates.filter(date=>!decemberOutingDates.includes(date)),
+ missables:["2011-12-01","2011-12-02","2011-12-04","2011-12-06"],
+ fusionForecast:decemberReachableDates.filter(date=>!Object.keys(decemberWikiForecastValues).includes(date)),
+ jobShifts:["2011-12-01","2011-12-02","2011-12-03","2011-12-04","2011-12-05","2011-12-06","2011-12-07","2011-12-25","2011-12-26","2011-12-31"]
+};
+const decemberWikiNoEntryDetails={
+ eveningHangouts:"The registered Golden Calendar's complete December Availability table lists no evening Social Link availability candidate for this date. This is source-scoped to that table; it does not rule out every possible optional interaction or guarantee a save-specific absence.",
+ invitationTriggers:"The Golden Calendar's date-by-date December Events schedule lists no seasonal invitation trigger on this date. The December 23 Christmas Eve planning prompt is recorded separately; phone-call invitations remain a separate category. This is source-scoped, not a universal absence claim.",
+ optionalOutings:"The Golden Calendar's December schedule and Availability table list no Ride, Junes visit or special outing candidate for this date. December 23's planning prompt is an invitation trigger, not an outing; the separately recorded December 24–26 and December 31 events remain distinct. Ordinary Social Link activity is not ruled out.",
+ missables:"The Golden Calendar's date-by-date December schedule lists no date-specific deadline or one-time missable for this date. This is source-scoped and does not rule out save-specific objectives or unindexed minor rewards.",
+ fusionForecast:"Neither of the two consulted complete date-indexed forecast tables lists a Fusion Forecast for this date. This is a source-scoped no-entry, not a claim that Velvet Room fusion is unavailable.",
+ jobShifts:"The Golden Calendar marks the relevant day and evening slots as restricted/story-occupied on this date, so the registered recurring English external-job schedules do not yield an available shift. At-home desk work is outside this category. This is source-scoped, not a claim that every other activity is unavailable."
+};
+const decemberWikiNoEntrySources={
+ eveningHangouts:["goldenCalendar"],
+ invitationTriggers:["goldenCalendar"],
+ optionalOutings:["goldenCalendar"],
+ missables:["goldenCalendar"],
+ fusionForecast:["goldenCalendar","tenSquareFusionForecast"],
+ jobShifts:["goldenCalendar","questCompendiumJobs","rpgSitePartTimeJobs","megaten-part-time-jobs"]
+};
+decemberDateCells.forEach(cell=>{
+ const noEntryDates=decemberWikiNoEntryDates[cell.category]||[];
+ if(cell.status==="not_researched"&&noEntryDates.includes(cell.date)){
+  cell.status="verified_no_entry";
+  cell.applicability=cell.category==="eveningHangouts"||cell.category==="jobShifts"?"restricted":"not_applicable";
+  cell.detail=decemberWikiNoEntryDetails[cell.category];
+  cell.sources=decemberWikiNoEntrySources[cell.category];
+  cell.value=[];
+ }
+ if(cell.category==="fusionForecast"&&decemberWikiForecastValues[cell.date]){
+  cell.status="source_cross_checked";
+  cell.applicability="available";
+  cell.detail="The Megami Tensei Wiki Golden Calendar and TenSquare3's Daily Fusion Forecast index list the same date-specific condition/effect. The Golden Calendar is Japanese-guidebook-derived and warns that date/availability discrepancies may occur; TenSquare3 is XBSX-labelled shared Golden evidence. This is a cross-source match, not direct North American Switch capture.";
+  cell.sources=["goldenCalendar","tenSquareFusionForecast"];
+  cell.value=decemberWikiForecastValues[cell.date];
+ }
+ if(cell.category==="missables"&&cell.date==="2011-12-26"&&cell.status==="conditional_entry"){
+  cell.detail="Story transition before the fixed December 27–30 skipped interval; December 26 remains reachable, but the following four labels are not ordinary player-controlled days. Preserve the time-skip boundary without exposing story details.";
+  cell.sources=["goldenCalendar","tenSquareDecemberXbsx","neoseekerDecember","questCompendiumDecember"];
+ }
+});
 const decemberNotApplicableCells=decemberFixedSkippedDates.flatMap(date=>decemberCategoryKeys.map(category=>({date,category,applicability:"not_applicable",reason:"Fixed story time-skip label; no player-controlled daily slot. Not a verified no-entry result."})));
 const decemberStatusOrder=["not_researched","indexed_unverified","verified_no_entry","conditional_entry","source_conflict","save_dependent","source_cross_checked"];
 const decemberStatusTotals=Object.fromEntries(decemberStatusOrder.map(status=>[status,decemberDateCells.filter(cell=>cell.status===status).length]));
@@ -134,9 +195,9 @@ const decemberMonthClosureAudit={
   {dates:["2011-12-23"],category:"missables",issue:"Early Magatsu Inaba clear destination is disputed between December 23 and December 24. Preserve both candidates; do not collapse this into the Dec22 conservative Christmas-event cutoff or Dec24 absolute rescue deadline.",sources:["neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember"]},
   {dates:["2011-12-08","2011-12-09","2011-12-10","2011-12-11","2011-12-12","2011-12-13","2011-12-14","2011-12-15","2011-12-16","2011-12-17","2011-12-18","2011-12-19","2011-12-20","2011-12-21","2011-12-22","2011-12-23"],category:"jobShifts",issue:"Pub Dishwasher's recurring any-night schedule is listed by RPG Site, but other registered job references give a stat gate that RPG Site does not specify. Preserve the schedule as a conditional candidate; do not select a disputed gate or imply job acceptance/eligibility.",sources:["rpgSitePartTimeJobs","questCompendiumJobs","megaten-part-time-jobs"]}
  ],
- closureGate:{formalClassificationsPresent:decemberDateCells.length===351,fixedSkipsExcluded:decemberNotApplicableCells.length===52,zeroNotResearchedCells:decemberStatusTotals.not_researched===0,canonicalCoverageGridReconciled:true,documentationUpdated:true,playerFacingReadinessPassed:false,regressionTestsPassed:true,exactHeadSmokePassed:true,exactHeadSmokeCommit:"b2ff6be8833b712dd6a983bd50ae6701f21cc726",exactHeadSmokeRun:2226,exactHeadSmokeTotal:1076},
+ closureGate:{formalClassificationsPresent:decemberDateCells.length===351,fixedSkipsExcluded:decemberNotApplicableCells.length===52,zeroNotResearchedCells:decemberStatusTotals.not_researched===0,canonicalCoverageGridReconciled:true,documentationUpdated:true,playerFacingReadinessPassed:false,regressionTestsPassed:false,exactHeadSmokePassed:false,exactHeadSmokeCommit:null,exactHeadSmokeRun:null,exactHeadSmokeTotal:null},
  closureStatus:"formal_classification_integrated_player_facing_gate_pending",
  playerFacingIntegration:{status:"partial_ui_fallback_implemented_readiness_not_passed",optionalActivities:"metadata-only",spoilerBoundaryDays:7,visualQa:"static_responsive_and_focus_regressions_added_manual_browser_and_screenreader_qa_pending"},
- closureDecision:{decemberDateReview:"formal_classification_integrated",calendarLabelsReviewed:31,dateCategoryCellsReviewed:403,routeInclusiveDates:27,routeInclusiveDateCategoryCells:351,fixedSkippedDates:decemberFixedSkippedDates,fixedSkippedDateCategoryCells:52,coverageLedgerChanged:true,aggregateCoverage:"recalculated from row-level December classifications; 3,978 cells across 306 reachable dates; 563 not_researched, 836 indexed_unverified, 1,750 verified_no_entry, 348 conditional_entry, 89 source_conflict, 20 save_dependent, 372 source_cross_checked; December closure remains open",openWork:["92 applicable date/category rows remain not_researched (11 eveningHangouts, 26 invitationTriggers, 23 optionalOutings, 5 missables, 16 fusionForecast and 11 jobShifts); do not invent absence.","Complete the separate player-facing readiness gate, including remaining date-by-date walkthrough coverage and manual mobile/accessibility visual QA.","Reassess closure only if existing registered English-language evidence resolves the remaining gaps."]}
+ closureDecision:{decemberDateReview:"formal_classification_integrated",calendarLabelsReviewed:31,dateCategoryCellsReviewed:403,routeInclusiveDates:27,routeInclusiveDateCategoryCells:351,fixedSkippedDates:decemberFixedSkippedDates,fixedSkippedDateCategoryCells:52,coverageLedgerChanged:true,aggregateCoverage:"recalculated from row-level December classifications; 3,978 cells across 306 reachable dates; 471 not_researched, 825 indexed_unverified, 1,840 verified_no_entry, 350 conditional_entry, 89 source_conflict, 20 save_dependent, 383 source_cross_checked; December closure remains open pending player-facing readiness",openWork:["The formal 351-cell matrix now has zero not_researched rows. Source-scoped no-entry classifications retain their exact table scope and do not claim universal unavailability.","Complete the separate player-facing readiness gate, including remaining date-by-date walkthrough coverage and manual mobile/accessibility visual QA.","Reassess only if IGN or another already-registered source directly contradicts a specific claim; retain source/platform limitations."]}
 };
 if(typeof module!=="undefined") module.exports={decemberMonthClosureAudit};
