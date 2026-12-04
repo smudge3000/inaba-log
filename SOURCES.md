@@ -3632,7 +3632,7 @@ The already-registered MTWildwood P4G source was reused for dedicated skill page
 
 ## MTWildwood Persona 4 Golden Skills index — full missing-name crosswalk (2026-12-04)
 
-The already-registered [P4G Skills index](https://persona.mtwildwood.net/p4g/skills/) was checked against all 63 skill names absent from `data/persona-skills.js`. Every one of the 63 names appears in the index with a category/type, concise effect and listed cost where applicable. Dedicated individual skill pages have been transcribed for 18/63 in section 30 of PERSONA_DATABASE_RESEARCH.md; the other 45 still need deeper detail review. The index and dedicated pages agree that Evade Physical triples Physical evasion, while VelvetCalc says ×1.4; preserve this unresolved conflict because IGN access was blocked. No canonical data changed.
+The already-registered [P4G Skills index](https://persona.mtwildwood.net/p4g/skills/) was checked against all 63 skill names absent from `data/persona-skills.js`. Every one of the 63 names appears in the index with a category/type, concise effect and listed cost where applicable. Dedicated individual skill pages have been transcribed for 17 of the 63 missing names (plus Null Ice, already in the catalogue) in section 30 of PERSONA_DATABASE_RESEARCH.md; 34 additional dedicated pages are opened but pending transcription, and 12 names are index-only. The index and dedicated pages agree that Evade Physical triples Physical evasion, while VelvetCalc says ×1.4; preserve this unresolved conflict because IGN access was blocked. No canonical data changed.
 
 
 ## Dedicated skill-page availability map — 2026-12-04

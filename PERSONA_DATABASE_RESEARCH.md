@@ -1564,9 +1564,9 @@ This is a name-presence comparison only. It does not create or infer any missing
 **Completion effect: none.** All 39 profiles remain partial. The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding; overall coverage remains 113/205.
 
 
-## 30. First high-level skill-definition batch — 18 of 63 missing skills (2026-12-04)
+## 30. First high-level skill-definition batch — 17 of 63 missing skills, plus Null Ice cross-check (2026-12-04)
 
-The already-registered MTWildwood P4G skill pages were opened for 18 of the 63 skill names missing from `data/persona-skills.js`. The pages provide P4G type/category, cost, target, power, accuracy, hits/effect chance where applicable, upgrade path and skill-card presence. This is source-level research only; the canonical catalogue was not modified.
+The already-registered MTWildwood P4G skill pages were opened for 17 of the 63 skill names missing from `data/persona-skills.js`. The pages provide P4G type/category, cost, target, power, accuracy, hits/effect chance where applicable, upgrade path and skill-card presence. This is source-level research only; the canonical catalogue was not modified.
 
 | Skill | MTWildwood P4G definition | Skill Card field |
 |---|---|---|
@@ -1608,7 +1608,7 @@ The already-registered [MTWildwood Persona 4 Golden Skills index](https://person
 
 This changes the research status of the gap:
 - 63/63 missing names have a registered-source index entry with category/effect and cost where applicable.
-- 18/63 also have dedicated individual MTWildwood P4G skill pages transcribed in section 30, including detailed target, power, accuracy, hit count/effect chance, upgrade path and skill-card field where shown.
+- 17/63 missing names, plus Null Ice (already present in the catalogue), have dedicated individual MTWildwood P4G skill pages transcribed in section 30, including detailed target, power, accuracy, hit count/effect chance, upgrade path and skill-card field where shown.
 - 45/63 still need dedicated-page/detail-field review where those details are available; the index does not provide all numeric mechanics or card acquisition information.
 - All 63 remain absent from the existing canonical `data/persona-skills.js` file. No canonical data or code has been modified.
 
@@ -1633,6 +1633,6 @@ A second pass through the already-registered MTWildwood P4G Skills index identif
 
 Arms Master; Auto-Masuku; Auto-Mataru; Elec Amp; Endure Dark; Endure Light; Enduring Soul; Growth 3; Ice Amp; Invigorate 3; Spell Master; Wind Amp.
 
-The source-index coverage remains 63/63 for baseline category/effect/cost where applicable. The detailed-page state is now 18 transcribed / 33 opened but pending transcription / 12 index-only. A dedicated page not being linked from the index does not mean the skill lacks a valid definition; use the index entry and preserve the missing detail fields as source limitations.
+The source-index coverage remains 63/63 for baseline category/effect/cost where applicable. The detailed-page state is now 17 missing names transcribed in detail (plus Null Ice already in the catalogue) / 34 opened but pending transcription / 12 index-only. A dedicated page not being linked from the index does not mean the skill lacks a valid definition; use the index entry and preserve the missing detail fields as source limitations.
 
 The exact-name comparison remains unchanged: all 63 skills are still absent from `data/persona-skills.js`. This is a research-only status; do not edit the canonical catalogue under the current authorization. The Evade Physical ×3 versus ×1.4 conflict remains unresolved. No Persona profile is complete.
