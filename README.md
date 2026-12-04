@@ -1,3 +1,21 @@
+# Current project status — 2026-12-04
+
+**TL;DR:** December's research review is complete, but its player-facing walkthrough is not ready to close. Continue evidence and documentation work only. Do not start UI/content implementation until readiness passes and the user explicitly authorizes that transition.
+
+- Branch: `research/full-game-database-foundation`
+- Verified starting head for this follow-up: `d94990a955d402716b99eeae05dba6833fa2aeed`
+- Latest verified Actions: #2309, run `47408608683`, success on the exact starting head.
+- December formal research gate: PASS, 351/351 applicable cells classified, zero unresearched.
+- December player-facing readiness: NOT PASSED; month remains OPEN.
+- Central coverage: 3,978 cells across 306 reachable dates.
+- Remaining player-facing blockers: exhaustive date-specific NPC/activity rosters, complete date-specific story/quest walkthrough detail, full item acquisition routes, ordinary shop inventory evidence, and manual responsive/touch/keyboard/screen-reader QA.
+- Source limits: IGN remains primary when accessible but relevant December pages are inaccessible; Neoseeker is PC-labelled/indexed-only; TenSquare3 is XBSX-labelled/indexed-only and selected-route; Golden Calendar is Japanese-guidebook-derived; Quest Compendium is an AI-assisted cross-platform compilation with unchecked facts. No direct North American Switch capture is established.
+- PR #87 remains untouched. No merge, deployment, publication or Netlify.
+
+See the latest dated December entries in `ROADMAP.md`, `SOURCES.md` and `PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md` for the current evidence and limitations.
+
+---
+
 **Current December Phase 2 checkpoint — 2026-12-04:** Verified branch head at the start of this evidence-documentation follow-up: `ff715d4520571b0d80d324898a529a57917c9cf9`; subsequent commits in this follow-up are documentation-only and are reflected in the live branch head. Actions #2279 (`47403104926`) completed against its exact prior head `f76bbd87c2b05c14c628054721147f8358878f38`: **1,078/1,079 passed**, with one legacy documentation-contract assertion requiring historical June–July PR #87 candidate/release reconciliation phrases. Automatic Actions #2282 (`47403603456`) was observed running against earlier documentation head `7d850713ec9efd0e7ea896f2fc634a4995e34d51`; no exact-head run for `ff715d4` was returned at the latest check. No tests were manually run or rerun. November is **CLOSED**; December monthly closure is **OPEN**; player-facing readiness is **NOT PASSED**. The existing source pool produced one new indexed-only Neoseeker December roster extract for Dec8–22 through a materially different search-index route; the page remains inaccessible directly and is a PC walkthrough. It supports positive candidate metadata only, not guaranteed availability, exhaustive rosters or Switch capture. No formal classification changed. December remains 351 applicable cells: 92 not researched, 38 indexed/unverified, 128 verified no-entry, 56 conditional, 1 source conflict, 2 save-dependent and 34 source-cross-checked; 52 fixed skips remain separately not applicable. Central coverage remains 3,978 cells across 306 dates. Phase 2 remains evidence reconciliation/documentation only. No code, gameplay data, classifications, aggregates, UI, tests or save structures changed. PR #87 remains untouched; no merge, deployment or publication. UI/content work remains blocked until both December gates pass and the user explicitly authorizes the transition.
 
 # Inaba Log
