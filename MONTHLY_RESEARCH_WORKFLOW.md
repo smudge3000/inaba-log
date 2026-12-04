@@ -2,11 +2,11 @@
 
 **Authority:** This document governs future month-by-month calendar research and supersedes older handoff instructions that imply reopening April/May or advancing after partial category passes.
 
-## Superseding current checkpoint — November closed; December Phase 1 active (2026-12-03)
+## Superseding current checkpoint — November closed; December Phase 2 active (2026-12-04)
 
 This checkpoint supersedes all older statements below that November is OPEN or December is BLOCKED. November 2011 is CLOSED with documented evidence limits: 390/390 date/category classifications, central coverage reconciliation, player-facing readiness PASS, and exact-head Actions run #2160 passed 1,055/1,055 on commit `c6c94301059b49b75df7f96947cf35d19094d29f`. The closure record is `data/november-13-category-month-closure-audit.js`.
 
-December 2011 Phase 1 is now active. Reuse only the existing English-language guide websites already registered in `SOURCES.md`; do not discover new guides or use videos/creator playthroughs. The existing December 403-row month-level review (351 route-inclusive, 52 fixed skips) is a source-scope baseline, not formal central-grid closure. Phase 1 is evidence/documentation only: no canonical data, formal classifications, central aggregates, UI, tests or save structures. Preserve source/platform conflicts, metadata-only optional activities and the seven-day spoiler boundary. December remains OPEN until its later closure gates pass.
+December 2011 Phase 1 is READY FOR HANDOFF. The user authorized Phase 2 on 2026-12-04. Reuse the existing registered English-language guide websites only; do not discover new guides or use videos/creator playthroughs. Convert the 403-row source-scope baseline into formal classifications for 351 route-inclusive cells, retaining 52 fixed skips as not applicable. Then reconcile central coverage, complete the separate player-facing readiness gate, make only evidence-supported UI changes if needed, add regression tests and verify exact-head Actions. December remains OPEN until both formal monthly closure and player-facing readiness pass. Preserve source/platform conflicts, metadata-only optional activities and the seven-day spoiler boundary.
 
 ## Permanent player-facing walkthrough quality gate — adopted 2026-12-03
 
@@ -57,7 +57,7 @@ The user's current workflow supersedes the older instruction below that expected
 - Keep research/documentation commits distinct from implementation/test commits where practical.
 - Verify the exact final branch head and its matching Actions result before reporting a technical or monthly closure.
 
-A completed source review or a documentation checkpoint is not itself a formal month closure. November is closed; December remains open until both the monthly research gate and player-facing readiness gate pass.
+A completed source review or a documentation checkpoint is not itself a formal month closure. November is closed; December remains open until both the formal monthly research gate and separate player-facing readiness gate pass.
 
 ## One-month-per-chat completion rule
 
@@ -89,7 +89,7 @@ Use a practical stopping rule: exhaust reasonable independent sources and direct
 3. Respect all protected month boundaries. For the current checkpoint, December Phase 1 is active; November is closed; April/May remain skipped and June–October remain closed.
 4. Continue evidence gathering and source reconciliation for November only. Reuse completed checks and keep optional activities metadata-only.
 5. Update source provenance and project-status documentation as findings change. Do not edit canonical gameplay data or coverage classifications during Phase 1.
-6. Keep November OPEN and December BLOCKED. At handoff, list remaining evidence gaps and unresolved source conflicts.
+6. Historical November/December instructions above are superseded. Current work is December Phase 2 under the latest checkpoint.
 7. Only after the user explicitly authorizes Phase 2 may canonical data, formal classifications, central coverage, UI, tests or save structures be changed as appropriate.
 8. During Phase 2, complete the formal monthly gate and separate player-facing readiness gate, update regression coverage, run smoke tests and verify the exact final head's Actions result.
 9. End every substantial update with a fresh, concise continuation prompt that carries forward the current phase and essential restrictions.
