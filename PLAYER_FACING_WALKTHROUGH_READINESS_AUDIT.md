@@ -607,3 +607,33 @@ The relevant registered IGN pages could not be retrieved in this pass, including
 The December evidence-backed classification review is complete for the newly recovered indexed extracts. **No formal status change was justified:** the 11 indexed Fusion Forecast dates already have `indexed_unverified` status; the optional-event index only adds or affirms positive candidate metadata within the already-classified Dec8–23 window; the daily walkthrough index is not exhaustive enough to prove missing-category absence or fill the remaining date-specific missable, invitation, outing or job rows; and the recurring job evidence already supports the Dec8–23 conditional window. No omission from an incomplete index is treated as verified no-entry.
 
 The formal December matrix therefore remains 351 applicable rows: 92 `not_researched`, 38 `indexed_unverified`, 128 `verified_no_entry`, 56 `conditional_entry`, 1 `source_conflict`, 2 `save_dependent` and 34 `source_cross_checked`; 52 fixed skips remain separately not applicable. Central coverage remains 3,978 cells across 306 reachable dates: 563 `not_researched`, 836 `indexed_unverified`, 1,750 `verified_no_entry`, 348 `conditional_entry`, 89 `source_conflict`, 20 `save_dependent` and 372 `source_cross_checked`. December remains OPEN; player-facing readiness remains NOT PASSED. No UI, app code, tests, save structures, PRs or deployments were changed.
+
+
+## December 2011 Phase 2 — registered Golden Calendar reconciliation — 2026-12-04
+
+The user authorized direct review of the main wiki guide. The URL mentioned in the latest message was not visible in the chat, so this pass used the already-registered `goldenCalendar` source: [Megami Tensei Wiki — Calendar in Persona 4 Golden](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden). Its December Schedule, Availability, Points and Stats, and Fusion Forecast sections were directly inspected. If the user intended a different wiki URL, obtain that exact link before treating it as reviewed.
+
+**Source limitation:** the wiki page identifies itself as based on the Japanese Persona 4 Golden complete guidebook, is marked as needing research, and warns that dates and availability can be inaccurate or conditional. It is not direct North American Switch capture. IGN remains the primary practical reference and tie-breaker whenever its relevant day page is accessible; the relevant IGN pages, including the supplied June 9 example, remained inaccessible in this pass, so no claim is attributed to IGN and no IGN conflict is guessed away.
+
+### Evidence used in the December matrix
+
+- The full December Schedule lists all calendar labels, daily movement restrictions, the December 23 Christmas Eve planning prompt, the December 24 deadline, and the December 25/26/31 event restrictions. The 27 reachable dates remain distinct from the 4 fixed skipped dates.
+- The Availability table lists daytime and evening Social Link candidates for December 8–23. For the 11 other reachable dates, the table lists no evening Social Link availability candidate; these are recorded as source-scoped no-entry in this table only. This does not claim universal absence of every optional interaction. Existing positive per-link hangout candidates remain conditional and metadata-only.
+- The schedule and Availability tables list no Ride/Junes/special outing candidate for December 1–23. December 23's planning prompt is an invitation trigger, not an outing; the separately recorded December 24/25/26/31 event rows remain distinct.
+- The December Events schedule lists the December 23 seasonal planning prompt and no other date-specific invitation trigger in this calendar. Phone invitations remain a separate category.
+- The Golden Calendar's missable/deadline schedule supports source-scoped no-entry for December 1, 2, 4 and 6; December 26 is retained as a conditional story-transition/time-skip reminder. The December 22 conservative event cutoff, December 23 route conflict, and December 24 absolute deadline remain distinct.
+- The 11 positive December Fusion Forecast dates and their conditions/effects match the previously indexed TenSquare3 forecast extract. Those positive rows are now source-cross-checked with an explicit indexed-only TenSquare caveat. The 16 other reachable dates are source-scoped no-entry in the directly inspected Golden Calendar forecast table only; the TenSquare3 page body remains inaccessible, so no second-source absence claim is made.
+- Existing English weekly job schedules plus the Golden Calendar's day/night slots and weather resolve the 11 former job gaps: no external shift on December 1–7, 25, 26 or 31; December 24 has a conditional Daycare Assistant afternoon candidate (Saturday, cloudy, daytime slot still dependent on dungeon-clear state). Pub Dishwasher's stat-gate disagreement remains open.
+
+### Updated December and full-grid totals
+
+- December: 351 applicable cells — **0 not_researched, 27 indexed_unverified, 218 verified_no_entry, 58 conditional_entry, 1 source_conflict, 2 save_dependent, 45 source_cross_checked**. The 52 fixed-skip cells remain separately not_applicable.
+- Central coverage: 3,978 cells / 306 reachable dates — **471 not_researched, 825 indexed_unverified, 1,840 verified_no_entry, 350 conditional_entry, 89 source_conflict, 20 save_dependent, 383 source_cross_checked**.
+- The formal December matrix now has zero `not_researched` rows. December is still **OPEN** because the separate player-facing readiness gate is **NOT PASSED**. Daily Plan completeness, complete quest/item routes, ordinary shop-stock evidence, manual mobile/tablet/desktop QA, and keyboard/screen-reader checks remain outstanding.
+- The user has not authorized the UI/content phase yet. Do not begin it until player-facing readiness passes and the user explicitly authorizes the transition. PR #87 remains open/draft and untouched; no merge, deployment or publication.
+
+### Verification state
+
+- Exact-head Actions #2302 (run `47406008526`) failed 2/1,079 documentation assertions: the version-separation wording and the current-month status wording.
+- Actions #2303 (run `47407141216`) failed 14/1,079 because existing smoke assertions still expected the former December 92-gap matrix and the previous 3,978-cell totals. The December assertions and full-grid aggregate expectations have been updated in `tests/smoke.cjs`; the next exact-head run must be checked before claiming success.
+- No manual smoke test or rerun was performed. Automatic Actions runs are push-triggered. The audit's `regressionTestsPassed` and `exactHeadSmokePassed` remain false until an exact-head run passes.

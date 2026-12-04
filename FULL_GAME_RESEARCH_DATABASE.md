@@ -6,7 +6,7 @@
 **Branch lineage:** `research/full-game-database-foundation`; PR #87 remains separate and untouched  
 **Last audited:** 2026-12-03
 
-**Current reconciled baseline (2026-12-04):** 306 dates × 13 categories = **3,978 cells**. Status totals (not researched / indexed-unverified / verified no-entry / conditional / source conflict / save-dependent / source-cross-checked): **563 / 836 / 1,750 / 348 / 89 / 20 / 372**. December Phase 2 remains active and open: 351 applicable cells, 92 not researched; 52 fixed skips remain separately not applicable. The separate player-facing readiness gate is NOT PASSED. The 42-date early block (546 cells) is **462 / 8 / 41 / 6 / 4 / 0 / 25**; the 192-date May 23–November 30 block (2,496 cells) is now **9 / 753 / 1,171 / 237 / 82 / 16 / 228** after the November Phase 2 classifications; the 72-date late block (936 cells) remains **0 / 38 / 676 / 81 / 3 / 3 / 135**. Earlier aggregate snapshots retained below are historical and superseded by this full-application reconciliation.
+**Current reconciled baseline (2026-12-04):** 306 dates × 13 categories = **3,978 cells**. Status totals (not researched / indexed-unverified / verified no-entry / conditional / source conflict / save-dependent / source-cross-checked): **471 / 825 / 1,840 / 350 / 89 / 20 / 383**. December Phase 2 remains active and open: 351 applicable cells, zero not researched; 52 fixed skips remain separately not applicable. The separate player-facing readiness gate is NOT PASSED. The 42-date early block (546 cells) is **462 / 8 / 41 / 6 / 4 / 0 / 25**; the 192-date May 23–November 30 block (2,496 cells) is now **9 / 753 / 1,171 / 237 / 82 / 16 / 228** after the November Phase 2 classifications; the 72-date late block (936 cells) remains **0 / 38 / 676 / 81 / 3 / 3 / 135**. Earlier aggregate snapshots retained below are historical and superseded by this full-application reconciliation.
 
 ## Player-facing walkthrough completeness — permanent requirement (2026-12-03)
 
@@ -34,7 +34,7 @@ This does not close April or change the 3,978-cell aggregate. Before May 1–22,
 
 - April and May remain strictly deferred by the user; neither is marked complete by omission.
 - June and July remain closed; August's research closure and player-facing readiness review are complete; September is closed at 390/390 with readiness PASS; October is closed at 403/403 with readiness PASS; November is CLOSED.
-- December 2011 Phase 2 is the only active monthly batch. Its formal matrix has 92 not-researched cells and its separate player-facing readiness gate is NOT PASSED. Do not close December by converting incomplete-index omissions or inaccessible pages into absences.
+- December 2011 Phase 2 is the only active monthly batch. Its formal 351-cell matrix now has zero not-researched cells after evidence-backed, source-scoped classifications; its separate player-facing readiness gate is NOT PASSED. Do not treat source-scoped no-entry as universal absence or close December until the player-facing gate passes.
 - After December genuinely closes, the user wants a separate player-informed UI/content improvement pass, followed later by the remaining full-game research. That sequence is queued, not active.
 - PR #87 remains untouched; no merge, deployment or publication is authorized.
 
@@ -886,3 +886,12 @@ Shop/date coverage includes Tanaka offers on September 4, 11, 18 and 25 (one set
 ## October 2011 formal closure — 2026-12-03
 
 The 31 × 13 October matrix is fully classified and reconciled to the canonical coverage grid. October's status split is 243 indexed/unverified, 79 verified no-entry, 13 source conflicts, 32 source-cross-checked and 36 conditional, with zero not-researched cells. The player-facing readiness review passes with documented limitations. Full-game totals are 702 / 607 / 1,870 / 310 / 87 / 14 / 388 across 3,978 cells. Exact-head smoke #2056 passed 1,039/1,039 on closure commit `9b595fd3fcabf773c104475ceb33e86da94956f3` ([run #2056](https://github.com/smudge3000/p0gger0n1/actions/runs/47205757087)). November is next eligible and has not been started.
+
+
+## December 2011 Phase 2 — Golden Calendar reconciliation — 2026-12-04
+
+The user authorized direct review of the already-registered [Megami Tensei Wiki Golden Calendar](https://megatenwiki.com/wiki/Calendar_in_Persona_4_Golden). The user-mentioned wiki URL itself was not visible in the latest message; this registered page was used as the available main calendar reference. If a different page was intended, request its exact URL. The page is Japanese-guidebook-derived, marked as needing research, and warns of date/availability discrepancies; it is supplementary evidence, not direct Switch capture. IGN remains the primary practical reference and tie-breaker whenever accessible.
+
+The December Schedule, Availability, Points and Stats, and Fusion Forecast tables were directly inspected. The formal audit now records 0 not_researched cells across 351 applicable rows: 27 indexed_unverified, 218 verified_no_entry, 58 conditional_entry, 1 source_conflict, 2 save_dependent and 45 source_cross_checked. The central 3,978-cell totals are 471 / 825 / 1,840 / 350 / 89 / 20 / 383. All negative findings are explicitly source-scoped; no universal absence is inferred from a missing entry in an incomplete source. The 11 positive forecasts match the previously indexed TenSquare3 extract, but that page body remains inaccessible; retain the indexed-only caveat.
+
+December remains OPEN because player-facing readiness is NOT PASSED. Full date-specific walkthrough coverage, complete quest/item routes, ordinary shop-stock evidence, manual mobile/tablet/desktop visual checks and keyboard/screen-reader QA remain outstanding. The UI/content improvement phase is still blocked pending readiness PASS and explicit user authorization. PR #87 remains untouched.
