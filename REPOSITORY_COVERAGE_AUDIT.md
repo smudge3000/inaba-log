@@ -758,3 +758,8 @@ The repository's Persona research target is all 205 Golden compendium entries, n
 Levels 41–48 are complete for the current pass. The level-48 batch contributes 22 natural progression rows, five new missing skill definitions, and 706 source-reported normal fusion pairs. The cumulative missing-definition backlog is 18 unique skills and cumulative reported normal recipe count across levels 45–48 is 2,058. The complete recipe sets, full skill-card acquisition normalization, inheritance edge cases, worked inherited-skill chains and remaining fusion mechanics are still open.
 
 The 23 Arcana Rank-10 reward Personas and seven party-member evolution chains are included in the same 205-profile scope. No canonical data modules or application code were changed.
+
+
+## Persona research update — grouped 49–70 source audit (2026-12-04)
+
+The detailed research log now contains an expanded source-audit checkpoint for the active 57-entry batch. Overall coverage remains **113/205** (92 remaining); **0/57** profiles in the batch meet the complete standard, with **18 partially reviewed** and **39 requiring full profile audit** under the current handoff classification. The log records source-reported recipe counts for the preliminary 49–55 interval, separates fixed special-fusion results from normal two-Persona counts, and flags a roster/crosswalk denominator reconciliation still required. These source checks do not count as completed profiles. All remaining profile fields, skill-card acquisition, per-skill inheritance, complete recipe extraction, prerequisites and Social Link/evolution gates remain open. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed.
