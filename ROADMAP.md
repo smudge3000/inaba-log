@@ -1,5 +1,25 @@
 # December 2011 closure — 2026-12-04
 
+## Active next research track — complete Persona Database
+
+The next research track is the **full 205-Persona compendium**, not a level-1–40-only milestone. The existing 90 detailed profiles and 115 summary-only entries are retained. The 11 profiles from the prior text-only batch at base levels 41–44 are carried forward as complete and must not be repeated.
+
+Current progress and detailed notes: [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md).
+
+Research order:
+1. Continue detailed Persona profiles in ascending base-level order, beginning with the level-45 batch.
+2. Capture all stats, affinities, natural skills/learn levels, inheritance type/categories, acquisition and prerequisites.
+3. Expand the natural-skill catalogue and record every skill-card acquisition route, price/rank/donor evidence and source-level semantics.
+4. Complete normal and fixed special recipes for every eligible result across the full 205-Persona roster.
+5. Resolve inheritance categories, restrictions and edge cases; then build source-backed worked inherited-skill chains.
+6. Research remaining fusion mechanics as a separately scoped workstream, including spread types, formula edge cases, special locks and forecast interactions.
+
+Use only the registered English-language sources. No new sources, videos or creator playthroughs. Preserve source conflicts and platform limitations. Do not claim direct North American Switch verification without evidence. Keep spoilers out of chat progress updates.
+
+This phase authorizes documentation/research notes only. Do not alter canonical data, application/UI code, tests, save structures, PRs or deployments until the user explicitly authorizes implementation.
+
+
+
 **December is CLOSED for current research purposes, with documented evidence limitations.** The formal research gate and player-facing content-readiness gate are **PASS WITH DOCUMENTED LIMITATIONS**. This is not a claim that every game fact is independently verified on North American Nintendo Switch.
 
 - Formal research: **351/351 applicable date/category rows classified; zero `not_researched`**. The 52 fixed calendar skips remain separately not applicable.
