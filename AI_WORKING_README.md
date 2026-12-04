@@ -1,5 +1,20 @@
 # PERMANENT AI WORKING INSTRUCTIONS — READ THIS FIRST
 
+## Current Persona Database Research Directive — 2026-12-04
+
+The active Persona research target is the **complete 205-Persona Persona 4 Golden roster at every base level**. The original level-1–40 scope is a completed historical foundation, not a cap or final acceptance boundary.
+
+- Preserve the existing 90 detailed profile records and 115 summary-only index entries.
+- Carry forward the 11 profiles researched in the previous text-only batch at base levels 41–44; do not repeat them.
+- The next profile batch begins at base level 45. Current detailed research notes are in [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md).
+- Keep detailed Persona names, stats, abilities, acquisition routes and other game spoilers out of ordinary chat progress updates. Give the user plain-language progress, coverage, gaps and the next continuation prompt.
+- Use only the English-language sources already registered in SOURCES.md. Do not add sources, use videos or creator playthroughs, or claim direct North American Nintendo Switch verification without evidence.
+- Research all natural skills and progression, acquisition/prerequisites, normal and fixed special fusion recipes, skill cards and acquisition, inheritance categories/restrictions/edge cases, worked inherited-skill chains, and remaining fusion mechanics as a separately scoped workstream.
+- Documentation-only research notes and readme/spec/roadmap updates are authorized. Do not modify canonical data modules, app/UI code, tests, save structures, PRs or deployments unless the user separately authorizes implementation.
+
+This directive supersedes older handoff language that described base levels 1–40 as the complete Persona research target.
+
+
 These are the standing instructions for all future Inaba Log work. This section takes priority over older historical handoffs elsewhere in this file. Update this file only when the user changes a permanent preference or working rule; do not rewrite it for ordinary progress updates.
 
 ## 1. Required startup reading
