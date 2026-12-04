@@ -848,7 +848,7 @@ No canonical data, application code, UI, tests, save structures, PRs or deployme
 
 ## Persona 49–70 evidence follow-up — special fusion and cross-check (2026-12-04)
 
-The registered VelvetCalc special-fusion guide confirms the fixed ingredient sets for Yatsufusa, Tam Lin and Trumpeter. Tam Lin's individual profile page remains inaccessible, but its special-fusion ingredient list is now documented; no other missing profile fields are inferred. Six explicit MTWildwood P4G profile sections (Shiki-Ouji, Taowu, Jinn, Surt, Hariti and Tzitzimitl) independently align with VelvetCalc for the inspected profile fields. MTWildwood's P4G dataset is Steam-based and is not direct Switch capture. These checks do not complete any Persona profile. Counts remain 0 complete / 18 partial / 39 roster-row audits remaining / 41 individual-form audits remaining; overall coverage remains 113/205.
+The registered VelvetCalc special-fusion guide confirms the fixed ingredient sets for Yatsufusa, Tam Lin and Trumpeter. Tam Lin's VelvetCalc page remains inaccessible; its ArcanaFuse page now supplies stats, affinities and natural skills, but these fields remain single-source. Six explicit MTWildwood P4G profile sections (Shiki-Ouji, Taowu, Jinn, Surt, Hariti and Tzitzimitl) independently align with VelvetCalc for the inspected profile fields. MTWildwood's P4G dataset is Steam-based and is not direct Switch capture. These checks do not complete any Persona profile. Counts remain 0 complete / 18 partial / 39 roster-row audits remaining / 41 individual-form audits remaining; overall coverage remains 113/205.
 
 
 ## Persona 49–70 cross-check coverage — 2026-12-04
@@ -865,7 +865,7 @@ The earlier 38-profile pass missed **Thor (Chariot, level 65)**. The registered 
 
 ## Level-55 Persona extraction update — 2026-12-04
 
-Abaddon, Niddhoggr and Kumbhanda now have direct stat, affinity and natural-skill extraction plus MTWildwood P4G cross-checks. Sixteen of the 17 standalone 49–55 profiles now have these combat fields transcribed; Tam Lin's individual page remains inaccessible, though its special-fusion ingredient set is confirmed. The three level-55 Fortune party-evolution forms remain separate profile audits. No profile is complete; batch counts remain 0 complete / 18 partial roster rows / 39 row audits / 41 individual-form audits remaining, with overall coverage 113/205.
+Abaddon, Niddhoggr and Kumbhanda now have direct stat, affinity and natural-skill extraction plus MTWildwood P4G cross-checks. All 17 standalone 49–55 profiles now have source-level combat fields; 16 cross-check between VelvetCalc and ArcanaFuse, while Tam Lin is ArcanaFuse-only. The three level-55 Fortune party-evolution forms remain separate profile audits. No profile is complete; batch counts remain 0 complete / 18 partial roster rows / 39 row audits / 41 individual-form audits remaining, with overall coverage 113/205.
 
 
 ## Grouped Fortune evolution profiles — 2026-12-04

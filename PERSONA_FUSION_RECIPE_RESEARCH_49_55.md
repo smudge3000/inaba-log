@@ -2462,5 +2462,5 @@ Chernobog × Seiten Taisei
 
 - The recipe pairs are formula-derived and count-matched; direct North American Switch verification of every pair remains outstanding.
 - The roster source supplies dungeon names or Fusion, not exact floor/encounter conditions; see section 41.
-- Tam Lin's profile page remains inaccessible; its special-fusion ingredient set is confirmed, but its stats, affinities, natural skills and other profile fields remain incomplete.
+- Tam Lin's VelvetCalc profile page remains inaccessible; ArcanaFuse now supplies stats, affinities and natural skills, but these fields remain single-source and still need independent/direct Switch corroboration.
 - The three Fortune forms have no normal fusion route in the roster; their independent corroboration and direct Switch verification remain open.

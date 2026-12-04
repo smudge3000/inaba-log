@@ -3579,7 +3579,7 @@ The 38 directly opened pages are: Shiki-Ouji, Taowu, Garuda, Sui-Ki, Uriel, Anan
 
 **Denominator caveat:** the registered Golden roster yields 38 distinct standalone profile identities at base levels 56–70 in the rows checked, while the established handoff says 39 remaining roster rows. Keep the existing 57-row / 59-form denominator unchanged until the extra row is reconciled. Do not infer a missing Persona or silently change counts.
 
-The pages are P4G-labelled and report fusion and combat summary data, but they do not establish a Switch build or direct North American Switch capture. For high-count normal results, static pages generally display only the easiest 25 recipes; source-reported counts are not independently regenerated complete recipe matrices. Preserve all incomplete/inaccessible profile pages, platform limits and unknowns. Tam Lin's previously recorded VelvetCalc page remained inaccessible. No video or creator-playthrough evidence was used.
+The pages are P4G-labelled and report fusion and combat summary data, but they do not establish a Switch build or direct North American Switch capture. For high-count normal results, static pages generally display only the easiest 25 recipes; source-reported counts are not independently regenerated complete recipe matrices. Preserve all incomplete/inaccessible profile pages, platform limits and unknowns. Tam Lin's previously recorded VelvetCalc page remains inaccessible; its ArcanaFuse individual profile page was subsequently accessed and now supplies stats, affinities and natural skills as single-source evidence. No video or creator-playthrough evidence was used.
 
 
 ## Persona special-fusion and cross-check pages — 2026-12-04

@@ -924,14 +924,14 @@ VelvetCalc profile pages were checked for the following 49–55 results. The num
 | 52 | Cerberus | Fire | 183 | Fuu-Ki + Seiryu |
 | 53 | Raphael | Recovery | 220 | Alraune + Clotho |
 | 53 | Lilith | Electric | 214 | Hokuto Seikun + Mot |
-| 53 | Tam Lin | Pending full method audit | Special-only in prior preliminary notes | Fixed recipe not revalidated in this checkpoint |
+| 53 | Tam Lin | ArcanaFuse profile accessible; stats, affinities and skills transcribed | Special-only fixed four-Persona fusion | Fixed recipe confirmed; VelvetCalc page remains inaccessible; ArcanaFuse-only profile evidence |
 | 54 | Kin-ki | Physical | 262 | Gurr + Triglav |
 | 54 | Suzaku | Fire | 183 | Narasimha + Kurama Tengu |
 | 55 | Abaddon | Ailment | 6 | Cu Chulainn + Mara |
 | 55 | Niddhoggr | Dark | 183 | Seiryu + Throne |
 | 55 | Kumbhanda | Fire | 6 | Baphomet + Chernobog |
 
-The 15 normal-result counts above total **2,331 source-reported pairs**. Yatsufusa is a fixed five-Persona special fusion, not a normal recipe result. Tam Lin's special-only classification is carried from preliminary notes and still requires direct page / fixed-recipe revalidation. Do not combine fixed special recipes with normal pair counts.
+The 15 normal-result counts above total **2,331 source-reported pairs**. Yatsufusa is a fixed five-Persona special fusion, not a normal recipe result. Tam Lin's fixed special-only status and four-Persona recipe are confirmed; the ArcanaFuse profile supplies the remaining combat fields, while the VelvetCalc page remains inaccessible. Do not combine fixed special recipes with normal pair counts.
 
 Additional direct recipe-page checks:
 - Yatsufusa's fixed ingredient set and level-49 gate are explicitly shown on its VelvetCalc page.
@@ -1219,7 +1219,7 @@ Sources checked directly on 2026-12-04, all already registered in SOURCES.md:
 - [Kin-Ki — VelvetCalc P4G](https://velvetcalc.com/p4g/persona/kin-ki/)
 - [Suzaku — VelvetCalc P4G](https://velvetcalc.com/p4g/persona/suzaku/)
 
-Tam Lin's previously recorded profile URL was also attempted, but was inaccessible in this retrieval pass. No missing field or recipe is inferred from that failure.
+Tam Lin's previously recorded VelvetCalc profile URL was attempted but remained inaccessible; subsequent retrieval of the registered ArcanaFuse individual profile page supplied stats, affinities and natural skills. See section 43.
 
 **Completion effect: none.** The 49–70 batch remains 0/57 fully researched roster rows, 18 partially reviewed roster rows and 39 rows requiring full audits. Expanding the grouped evolution row still leaves 41 individual-form audits in the remaining workload. Overall Persona research coverage remains 113/205. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
 
@@ -1284,7 +1284,7 @@ The registered Megami Tensei Wiki roster yields **39 distinct standalone Persona
 - The calculator's normal recipe counts and displayed pairs do not establish all ingredient-level locks, every fixed special-fusion unlock, Social Link/party-evolution requirements or all valid recipe pairs for high-count results.
 - Skill-card donor crosswalks in section 18 remain separate from natural progression and do not establish first-acquisition routes, Tanaka dates or every skill's card existence.
 - No complete per-skill inheritance restriction matrix, full acquisition route, direct Switch verification or profile-level completion is claimed. VelvetCalc is a fan-made P4G-labelled calculator and does not establish a Nintendo Switch build or direct North American Switch capture.
-- Tam Lin's previously recorded profile URL remains inaccessible in the direct retrieval attempt. No missing data is inferred from that failure.
+- Tam Lin's VelvetCalc profile URL remains inaccessible; the ArcanaFuse profile page is now available and supplies the fields listed in section 43.
 
 ### 22.3 Direct profile pages checked
 
@@ -1308,7 +1308,7 @@ The already-registered VelvetCalc P4G special-fusion guide was directly opened. 
 | Result | Base level | Source-listed ingredients | Checklist status |
 |---|---:|---|---|
 | Yatsufusa | 49 | Thoth + Orthrus + Makami + Narasimha + Mothman | Ingredient set confirmed from special-fusion guide; full profile still partial |
-| Tam Lin | 53 | Gdon + Phoenix + Yatagarasu + Narasimha | Ingredient set confirmed even though the individual profile page remains inaccessible |
+| Tam Lin | 53 | Gdon + Phoenix + Yatagarasu + Narasimha | VelvetCalc page remains inaccessible; ArcanaFuse profile now supplies stats, affinities and skills; special recipe corroborated by the guide |
 | Trumpeter | 67 | Matador + White Rider + Daisoujou + Pabilsag + Taotie + Taowu | Ingredient set confirmed from special-fusion guide; full profile still partial |
 
 The guide says special fusions bypass the normal fusion chart and require all ingredients in stock at once. It also calls out Social Link max-rank gates for several other special results, but does not list a rank gate beside these three entries. That omission is not treated as proof that no other acquisition or progression condition exists. Do not assign a normal two-Persona recipe count to any of these fixed special fusions.
@@ -1333,7 +1333,7 @@ No disagreement was found in these six comparisons. This is limited independent 
 - [VelvetCalc — Persona 4 Golden special fusions](https://velvetcalc.com/p4g/guides/special-fusions/): fixed ingredient lists for Yatsufusa, Tam Lin and Trumpeter.
 - [MTWildwood — Shiki-Ouji](https://persona.mtwildwood.net/personas/shiki-ouji/), [Taowu](https://persona.mtwildwood.net/personas/taowu/), [Jinn](https://persona.mtwildwood.net/personas/jinn/), [Surt](https://persona.mtwildwood.net/personas/surt/), [Hariti](https://persona.mtwildwood.net/personas/hariti/) and [Tzitzimitl](https://persona.mtwildwood.net/personas/tzitzimitl/): cross-checks use only each page's explicit Persona 4 Golden section.
 
-No new source site or source class was added. No video or creator-playthrough evidence was used. The cross-check does not establish complete individual skill-inheritance restrictions, full recipe matrices, complete Shuffle Time acquisition routes, all skill-card routes or direct Switch behavior. Tam Lin's special-fusion ingredients are now documented; its individual profile page remains inaccessible, so its other fields remain unknown.
+No new source site or source class was added. No video or creator-playthrough evidence was used. The cross-check does not establish complete individual skill-inheritance restrictions, full recipe matrices, complete Shuffle Time acquisition routes, all skill-card routes or direct Switch behavior. Tam Lin's VelvetCalc page remains inaccessible; its ArcanaFuse profile page now supplies base stats, affinities and natural skills, but it is single-source and not Switch-verified.
 
 **Completion effect: none.** The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after the grouped evolution expansion. Overall coverage remains 113/205. The 38-versus-39 roster-row discrepancy is resolved by the Thor (level 65, Chariot) roster entry. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
 
@@ -1428,7 +1428,7 @@ These are Steam-based MTWildwood data, not direct North American Switch capture.
 
 ### 26.4 49–55 standalone profile extraction status
 
-Sixteen of the 17 standalone profiles at base levels 49–55 now have direct stat, affinity and natural-skill extraction in sections 20, 21 and 26. Tam Lin remains the exception: its individual VelvetCalc profile page could not be retrieved. Its four-ingredient special-fusion set is confirmed in section 23, but its other profile fields remain incomplete. The three level-55 Fortune party-evolution forms remain three separate individual profile audits and have not been merged into Tam Lin or into one generic row.
+Sixteen of the 17 standalone profiles at base levels 49–55 now have direct stat, affinity and natural-skill extraction in sections 20, 21 and 26. Tam Lin remains the exception to VelvetCalc page access: that page could not be retrieved, but the registered ArcanaFuse profile page now supplies its stats, affinities and natural skills (section 43). Those fields are single-source and still need independent/direct Switch corroboration. The three level-55 Fortune party-evolution forms remain three separate individual profile audits and have not been merged into Tam Lin or into one generic row.
 
 **Completion effect: none.** No profile is promoted to complete. The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after the grouped evolution expansion. Overall coverage remains 113/205. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
 
@@ -1981,6 +1981,19 @@ This does not complete the full profile checklist. Direct North American Switch 
 
 The new `PERSONA_FUSION_RECIPE_RESEARCH_49_55.md` records all 2,331 derived normal-fusion pairs for the 15 normal-fusion profiles in this band. All 15 generated counts match VelvetCalc; the four profiles for which VelvetCalc displays every pair (Lachesis, Quetzalcoatl, Abaddon and Kumbhanda) match those pair sets after normalizing ingredient order. The same algorithm reproduces the 88 existing in-repo recipe sets exactly.
 
-The file also records the fixed special recipes for Yatsufusa (five ingredients) and Tam Lin (four ingredients), plus the three Fortune party-evolution forms as separate non-normal-fusion profiles. Tam Lin's individual profile page remains inaccessible, so only its special-fusion ingredient set is confirmed.
+The file also records the fixed special recipes for Yatsufusa (five ingredients) and Tam Lin (four ingredients), plus the three Fortune party-evolution forms as separate non-normal-fusion profiles. Tam Lin's VelvetCalc profile page remains inaccessible; its ArcanaFuse profile now supplies stats, affinities and natural skills, but those fields remain single-source.
 
 This completes source-level recipe-pair research for all 15 normal-fusion profiles at levels 49–55; direct North American Switch verification and the other profile checklist fields remain open. No canonical fusion data changed.
+
+
+## 43. ArcanaFuse second-source profile cross-check — 49–55 band (2026-12-04)
+
+The registered ArcanaFuse P4G Persona List links to individual English profile pages for all 17 standalone profiles in this band. Those pages were opened and compared with the existing VelvetCalc extracts.
+
+**Cross-check result:** 16 profiles have matching base stats, listed affinities and visible natural-skill progression across VelvetCalc and ArcanaFuse: Throne, Yatsufusa, Kali, Ganesha, Pabilsag, Lachesis, Quetzalcoatl, Cerberus, Raphael, Skadi, Lilith, Kin-Ki, Suzaku, Abaddon, Niddhoggr and Kumbhanda. No combat-field disagreement was observed in the inspected values.
+
+**Tam Lin is now partially filled from ArcanaFuse:** its VelvetCalc profile page remains inaccessible, but its ArcanaFuse page is available at https://arcanafuse.com/p4-golden/personas/tam-lin/. It lists level 53 Sun, stats 45/31/34/39/25 (St/En/Ma/Ag/Lu), Physical Resist, Fire Resist, Electric Null and Light Null, with Ziodyne, Deathbound and High Counter as innate skills; Auto-Maraku at 54, Power Charge at 55, Elec Amp at 56, Evade Physical at 58 and Enduring Soul at 59. The fixed special recipe remains Gdon + Phoenix + Yatagarasu + Narasimha. Tam Lin now has source-level combat data, but only from ArcanaFuse; no VelvetCalc comparison or direct Switch validation is possible yet.
+
+**Displayed easiest-pair ordering is not identical across sites:** the first-listed pairs differ for Skadi (VelvetCalc: Hokuto Seikun + Thoth; ArcanaFuse: Lakshmi + Nigi Mitama), Lilith (Hokuto Seikun + Mot; Samael + Cerberus), Suzaku (Narasimha + Kurama Tengu; Narcissus + Alilat) and Kumbhanda (Baphomet + Chernobog; Loa + Seiten Taisei). Quetzalcoatl and Throne also show different first-listed pairs with tied combined ingredient levels. These are display-order/ranking differences, not evidence that a listed pair is invalid; preserve both source displays. The four low-count full recipe sets for Lachesis, Quetzalcoatl, Abaddon and Kumbhanda match after ingredient-order normalization.
+
+The 17 profile pages improve independent source coverage, but they do not complete profiles: exact Shuffle Time floors/conditions, per-skill inheritance restrictions, and direct North American Switch validation remain open. Keep Tam Lin marked single-source/partial.
