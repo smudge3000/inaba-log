@@ -894,4 +894,4 @@ MTWildwood's P4G pages and VelvetCalc agree on the three profiles' base levels, 
 
 ## 16. Next batch
 
-Continue in ascending base-level order with the remaining unresearched profiles at base level 49. Do not repeat any profiles from levels 41–48. Keep the 23-entry Social Link reward crosswalk and seven party-member evolution chains within the same 205-profile scope.
+Continue with the grouped base-level 49–70 batch as one research unit, not one level per chat. Current overall coverage remains 113/205 (92 remaining) until individual profiles meet the complete research standard. Preliminary source review has begun, but no profile in this range is yet complete or credited toward coverage. Report fully researched, partially reviewed and not-yet-reviewed profiles separately. Keep the 23-entry Social Link reward crosswalk and seven party-member evolution chains within the same 205-profile scope.
