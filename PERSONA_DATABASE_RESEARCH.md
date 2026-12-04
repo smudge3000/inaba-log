@@ -960,3 +960,62 @@ The work still required for every one of the 57 scoped entries is:
 The current work has expanded source discovery within the already-registered pool only. No new source site, video, creator playthrough or unregistered reference was introduced. MTWildwood's P4G database is Steam-labelled; VelvetCalc's P4G calculator does not establish a Nintendo Switch build; the roster/card wiki is a Golden reference without direct North American Switch capture. No direct North American Switch verification is claimed.
 
 **Status:** 0/57 fully researched to the complete standard; 18/57 remain partially reviewed under the existing handoff classification; 39/57 remain requiring full profile audit. This checkpoint does not change the overall 113/205 profile coverage.
+
+
+## 18. Skill-card catalogue crosswalk for the 49–70 band (2026-12-04)
+
+This is an additional source crosswalk, not a profile-completion claim. The registered Golden skill-card catalogue was checked directly. It provides three separate values: Velvet Room card price, Shuffle Time rank (or an explicit no-rank marker), and a Chagall donor Persona with a parenthesized level. The parenthesized value is the catalogue's Chagall donor level for the skill-card source relationship; it must not be copied into the Persona profile as that Persona's base level or treated as a fusion gate.
+
+### 18.1 Direct Chagall donor matches among the 49–55 preliminary entries
+
+| Persona named as Chagall donor | Skill card | Velvet Room price | Shuffle Time rank | Catalogue donor level |
+|---|---|---:|---:|---:|
+| Throne | Hamaon | ¥50,000 | 6 | 49 |
+| Yatsufusa | Heat Wave | ¥40,000 | 5 | 51 |
+| Kali | Revolution | ¥25,000 | 4 | 53 |
+| Ganesha | Endure | ¥70,000 | 7 | 55 |
+| Pabilsag | Blight | ¥70,000 | 8 | 51 |
+| Lachesis | Makara Break | ¥70,000 | 8 | 54 |
+| Quetzalcoatl | Masukukaja | ¥25,000 | 4 | 51 |
+| Skadi | Ice Amp | ¥80,000 | 7 | 56 |
+| Cerberus | Gigantic Fist | ¥60,000 | 7 | 52 |
+| Raphael | Null Dizzy | ¥25,000 | 4 | 57 |
+| Lilith | Makarakarn | ¥80,000 | 9 | 53 |
+| Kin-ki | Vile Assault | ¥70,000 | 8 | 54 |
+| Suzaku | Resist Ice | ¥50,000 | 5 | 58 |
+| Abaddon | Arrow Rain | ¥60,000 | 7 | 55 |
+| Niddhoggr | Ghastly Wail | ¥60,000 | 7 | 57 |
+| Kumbhanda | Resist Elec | ¥50,000 | 5 | 59 |
+
+Yatsufusa's entry is especially useful because it independently cross-checks its presence in the five-ingredient special-fusion result against a card-catalogue donor relationship. It does not, by itself, verify every natural skill in Yatsufusa's progression.
+
+### 18.2 Direct Chagall donor matches among later entries in the 49–70 band
+
+| Persona named as Chagall donor | Skill card | Velvet Room price | Shuffle Time rank | Catalogue donor level |
+|---|---|---:|---:|---:|
+| Taowu | Aeon Rain | ¥50,000 | 6 | 56 |
+| Garuda | Garudyne | ¥50,000 | 6 | 57 |
+| Hariti | Bufudyne | ¥50,000 | 6 | 59 |
+| Sui-ki | Tetra Break | ¥70,000 | 8 | 60 |
+| Belphegor | Marakunda | ¥25,000 | 4 | 63 |
+| White Rider | Evade Ice | ¥50,000 | 5 | 62 |
+| Anubis | Mahamaon | ¥60,000 | 7 | 64 |
+| Mother Harlot | Resist Fire | ¥50,000 | 5 | 64 |
+| Daisoujou | Endure Dark | ¥50,000 | 6 | 63 |
+| Jatayu | Magarudyne | ¥60,000 | 7 | 66 |
+| Chernobog | Resist Wind | ¥50,000 | 5 | 66 |
+| Byakko | Mabufudyne | ¥60,000 | 7 | 68 |
+| Mara | Agidyne | ¥50,000 | 6 | 62 |
+| Ananta | Green Wall | ¥20,000 | 4 | 62 |
+
+These are direct catalogue donor matches only. They do not establish that the named Persona naturally learns the card skill at the parenthesized level until checked against its own P4G natural-progression profile. That cross-check remains an explicit per-profile requirement.
+
+### 18.3 Acquisition-route interpretation and exclusions
+
+- The catalogue's introductory note says not every game skill has a card and skills without cards are omitted. A missing row is not proof of a universal no-card state unless the catalogue's relevant coverage is complete and the exact skill has been checked.
+- Shuffle Time rank is a card reward tier, not a fixed dungeon guarantee. Dungeon-specific candidate pools and random card draws must be tracked separately.
+- The catalogue's footnotes distinguish cards obtainable only through Shuffle Time from cards obtainable only through Chagall; another note marks cards additionally available through Tanaka's TV shopping. Do not flatten these into a single generic "obtainable" flag.
+- The general P4G skill-card page describes Shuffle Time sword cards and Chagall Cafe as the two primary acquisition routes. The catalogue itself is based on Japanese guidebook data as recorded in its references; it is not direct North American Switch capture.
+- This crosswalk does not yet cover first acquisition for every card, donor skill-learn conditions, Tanaka's exact offer dates, or all skill-card entries that could be used to build inherited-skill chains.
+
+**Completion effect:** none. The batch remains 0/57 fully researched, 18 partially reviewed and 39 requiring full profile audit. Overall Persona coverage remains 113/205.
