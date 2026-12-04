@@ -152,9 +152,173 @@ The GameFAQs community card list often records the donor's base level (for examp
 - The static profile output shows only the easiest 25; the complete 108-pair list has not yet been transcribed into this log or the canonical fusion module.
 - The normal-fusion result is not a fixed special recipe.
 
+### 3.3 Cu Chulainn
+
+**Identity and profile**
+
+| Field | Research finding |
+|---|---|
+| Arcana | Tower |
+| Base level | 46 |
+| Base stats | Strength 40; Magic 32; Endurance 28; Agility 25; Luck 20 |
+| Affinities | Physical resist; Fire normal; Ice weak; Electricity normal; Wind repel; Light resist; Dark resist |
+| Inheritance type | Wind |
+| Acquisition | Normal fusion only in the consulted P4G gameplay reference; no Shuffle Time pool is listed |
+| Protagonist fusion-level gate | Level 46 minimum |
+| Persona-specific Social Link/story gate | None identified in the consulted profile and fusion sources |
+| Fixed special fusion | No; normal fusion result |
+
+**Natural skill progression**
+
+| Learned | Skill | Category / effect summary |
+|---:|---|---|
+| Innate (46) | Magarula | Wind; medium damage to all foes; 16 SP |
+| Innate (46) | Deathbound | Physical; heavy damage to all foes; 20% HP |
+| 47 | Matarukaja | Support; raises party Attack for 3 turns; 24 SP |
+| 48 | Mind Charge | Support; more than doubles next magic damage; 15 SP |
+| 49 | White Wall | Support; adds Ice resistance to one ally; 18 SP |
+| 50 | Endure Dark | Passive; automatic revival with 1 HP if killed by Darkness magic |
+| 51 | Garudyne | Wind; heavy damage to one foe; 12 SP |
+| 53 | Wind Amp | Passive; strengthens Wind attacks by 50% |
+
+Four natural-skill definitions are absent from the current catalogue: Deathbound, Endure Dark, Garudyne and Wind Amp. The other four are already represented.
+
+**Inheritance notes**
+
+The inheritance type is Wind. Natural categories are Wind, Physical, Support and Passive. The existing per-skill allow-lists include Wind for Magarula, Matarukaja, Mind Charge and White Wall. The four missing skill definitions need their own inheritance eligibility recorded before any future data integration.
+
+**Skill-card research**
+
+| Natural skill | Card evidence in the registered P4G card catalogue |
+|---|---|
+| Magarula | ¥40,000; Shuffle Time Rank 5; Chagall donor: Clotho (level 44) |
+| Deathbound | ¥60,000; Shuffle Time Rank 7; Chagall donor: Thor (level 65) |
+| Matarukaja | ¥25,000; Shuffle Time Rank 4; Chagall donor: Kushinada-Hime (level 44) |
+| Mind Charge | ¥90,000; Shuffle Time Rank 8; Chagall donor: Alice (level 77) |
+| White Wall | ¥20,000; Shuffle Time Rank 4; Chagall donor: Cu Chulainn (learned level 49) |
+| Endure Dark | ¥50,000; Shuffle Time Rank 6; Chagall donor: Daisoujou (level 63) |
+| Garudyne | ¥50,000; Shuffle Time Rank 6; Chagall donor: Garuda (level 57) |
+| Wind Amp | ¥80,000; Shuffle Time Rank 7; Chagall donor: Odin (level 76) |
+
+**Fusion research**
+
+- VelvetCalc reports four valid two-Persona recipes.
+- Its easiest listed recipe is Taotie + Abaddon.
+- All four listed recipes use two Tower-Arcana ingredients, so the same-Arcana fusion rule is relevant to this result.
+- The complete four-pair list is present in the VelvetCalc page and is transcribed in the source record; no fixed special recipe is required.
+
+### 3.4 Decarabia
+
+**Identity and profile**
+
+| Field | Research finding |
+|---|---|
+| Arcana | Fool |
+| Base level | 46 |
+| Base stats | Strength 27; Magic 36; Endurance 25; Agility 26; Luck 31 |
+| Affinities | Physical weak; Fire normal; Ice normal; Electricity null; Wind resist; Light null; Dark resist |
+| Inheritance type | Fire |
+| Acquisition | Shuffle Time in Secret Laboratory and Heaven; normal fusion |
+| Protagonist fusion-level gate | Level 46 minimum |
+| Persona-specific Social Link/story gate | None identified in the consulted profile and fusion sources |
+| Fixed special fusion | No; normal fusion result |
+
+**Natural skill progression**
+
+| Learned | Skill | Category / effect summary |
+|---:|---|---|
+| Innate (46) | Agidyne | Fire; heavy damage to one foe; 12 SP |
+| Innate (46) | Matarunda | Support; lowers all foes' Attack for 3 turns; 24 SP |
+| Innate (46) | Tetrakarn | Support; reflects one Physical attack; 36 SP |
+| 48 | Evade Physical | Passive; greatly raises evasion against Physical attacks |
+| 50 | Megidola | Almighty; heavy damage to all foes; 24 SP |
+| 51 | Fire Amp | Passive; strengthens Fire attacks by 50% |
+| 52 | Resist Physical | Passive; reduces Physical damage taken |
+
+Two natural-skill definitions are absent from the current catalogue: Evade Physical and Megidola. The other five are already represented.
+
+**Inheritance notes**
+
+The inheritance type is Fire. Natural categories are Fire, Support, Almighty and Passive. The existing per-skill allow-lists include Fire for Agidyne, Matarunda, Tetrakarn, Fire Amp and Resist Physical. Evade Physical and Megidola need their own inheritance eligibility recorded before any future data integration.
+
+**Skill-card research**
+
+| Natural skill | Card evidence in the registered P4G card catalogue |
+|---|---|
+| Agidyne | ¥50,000; Shuffle Time Rank 6; Chagall donor: Mara (level 62) |
+| Matarunda | ¥25,000; Shuffle Time Rank 4; Chagall donor: Seiryu (level 47) |
+| Tetrakarn | ¥80,000; Shuffle Time Rank 9; Chagall donor: Arahabaki (level 76) |
+| Evade Physical | ¥50,000; Shuffle Time Rank 5; Chagall donor: Alilat (level 73) |
+| Megidola | ¥70,000; Shuffle Time Rank 8; Chagall donor: Decarabia (learned level 50) |
+| Fire Amp | ¥80,000; Shuffle Time Rank 7; Chagall donor: Black Frost (level 42) |
+| Resist Physical | ¥70,000; Shuffle Time Rank 6; Chagall donor: Jinn (level 65) |
+
+**Fusion research**
+
+- VelvetCalc reports four valid two-Persona recipes.
+- Its easiest listed recipe is Black Frost + Shiki-Ouji.
+- All four listed recipes use two Fool-Arcana ingredients, so the same-Arcana fusion rule is relevant to this result.
+- The complete four-pair list is shown on the VelvetCalc profile page. The result is not a fixed special fusion.
+
+### 3.5 Mot
+
+**Identity and profile**
+
+| Field | Research finding |
+|---|---|
+| Arcana | Death |
+| Base level | 46 |
+| Base stats | Strength 32; Magic 38; Endurance 30; Agility 24; Luck 21 |
+| Affinities | Physical normal; Fire normal; Ice normal; Electricity null; Wind weak; Light resist; Dark repel |
+| Inheritance type | Dark |
+| Acquisition | Shuffle Time in Void Quest and Secret Laboratory; normal fusion |
+| Protagonist fusion-level gate | Level 46 minimum |
+| Persona-specific Social Link/story gate | None identified in the consulted profile and fusion sources |
+| Fixed special fusion | No; normal fusion result |
+
+Use the Persona 4 Golden section of the gameplay reference: it lists Void Quest and Secret Laboratory. The Persona 4 (non-Golden) section has a different location pair; do not substitute the base Persona 4 locations for Golden.
+
+**Natural skill progression**
+
+| Learned | Skill | Category / effect summary |
+|---:|---|---|
+| Innate (46) | Mudoon | Dark; medium chance of instant kill against one foe; 15 SP |
+| Innate (46) | Evil Smile | Ailment; inflicts Fear on all foes; 12 SP |
+| Innate (46) | Tentarafoo | Ailment; inflicts Panic/Confusion on all foes; 12 SP |
+| 48 | Survive Light | Passive; 50% chance to revive with 1 HP after a Light instant kill |
+| 49 | Ghastly Wail | Dark; instantly kills foes affected by Fear; 28 SP |
+| 50 | Mudo Boost | Passive; increases the success rate of Dark instant-kill skills |
+
+All six natural-skill definitions are already represented in the current catalogue.
+
+**Inheritance notes**
+
+The inheritance type is Dark. Natural categories are Dark, Ailment and Passive. The existing per-skill allow-lists include Dark for all six skills. No new category exception was established in this batch.
+
+**Skill-card research**
+
+| Natural skill | Card evidence in the registered P4G card catalogue |
+|---|---|
+| Mudoon | ¥50,000; Shuffle Time Rank 6; Chagall donor: Loa (level 40) |
+| Evil Smile | ¥15,000; Shuffle Time Rank 3; Chagall donor: Incubus (level 28) |
+| Tentarafoo | ¥15,000; Shuffle Time Rank 3; Chagall donor: Leanan Sidhe (level 43) |
+| Survive Light | ¥40,000; Shuffle Time Rank 5; Chagall donor: Samael (level 41) |
+| Ghastly Wail | ¥60,000; Shuffle Time Rank 7; Chagall donor: Niddhoggr (level 57) |
+| Mudo Boost | ¥50,000; Shuffle Time Rank 6; Chagall donor: Mot (learned level 50) |
+
+The P4G gameplay page's Persona summary also lists Survive Light in its Skill Card field, while the skill-card catalogue identifies Samael as the Chagall donor. Keep these as separate source fields rather than assuming the two labels describe the same acquisition route. The sources also use Panic and Confusion wording for Tentarafoo; preserve the source wording in any future data note until the terminology is reconciled.
+
+**Fusion research**
+
+- VelvetCalc reports 289 valid two-Persona recipes.
+- Its easiest listed recipe is Undine + Dis.
+- The static profile page displays the easiest 25; the complete 289-pair list has not yet been transcribed into this log or the canonical fusion module.
+- The result is not a fixed special fusion.
+
+
 ## 4. Skill catalogue impact
 
-This batch adds 14 natural progression rows across the two level-45 profiles. It identifies one new natural-skill definition missing from the current 183-skill catalogue: Blade of Fury. No existing skill definitions or progression rows were changed.
+Across the five newly researched profiles at levels 45–46, this work covers 35 natural progression rows and identifies eight natural-skill definitions absent from the current 183-skill catalogue: Blade of Fury, Deathbound, Endure Dark, Garudyne, Wind Amp, Evade Physical and Megidola. No existing skill definitions or progression rows were changed.
 
 The skill-card catalogue remains a separate dataset gap. A natural skill being present on a Persona does not imply that it has a Skill Card. Conversely, a card table's omission is not independently treated as proof of nonexistence unless the source explicitly establishes completeness for that claim.
 
@@ -194,12 +358,12 @@ The P4G-specific pages agree on the base stats, affinities and natural progressi
 | Persona names indexed | 205 / 205 |
 | Existing detailed profiles in canonical data | 90 |
 | Additional profile research carried forward from prior chat | 11 |
-| New detailed profile research in this batch | 2 |
-| Profile research covered to date | 103 / 205, counting the 11 prior text-only profiles |
-| Profiles not yet researched | 102 |
-| New natural progression rows researched in this batch | 14 |
-| Missing natural-skill definitions identified | 1 (Blade of Fury) |
-| New normal recipes counted in this batch | 356 source-reported pairs; full pair extraction still open |
+| New detailed profile research in this log | 5 |
+| Profile research covered to date | 106 / 205, counting the 11 prior text-only profiles |
+| Profiles not yet researched | 99 |
+| New natural progression rows researched in the level-45 and level-46 batches | 35 |
+| Missing natural-skill definitions identified | 8 (Blade of Fury, Deathbound, Endure Dark, Garudyne, Wind Amp, Evade Physical, Megidola) |
+| New normal recipes counted across levels 45–46 | 653 source-reported pairs; full pair extraction still open |
 | Skill-card catalogue | Partial; per-card acquisition is not yet normalized |
 | Inheritance edge cases | Not complete |
 | Worked inherited-skill chains | Not complete |
@@ -210,4 +374,4 @@ The 11 carried-forward profiles are counted as researched based on the prior han
 
 ## 8. Next batch
 
-Continue in ascending base-level order with the three unresearched Persona profiles at base level 46. Do not repeat the 11 profiles in the level-41–44 batch or the two level-45 profiles documented above.
+Continue in ascending base-level order with the four unresearched Persona profiles at base level 47. Do not repeat the 11 profiles in the level-41–44 batch, the two level-45 profiles or the three level-46 profiles documented above.
