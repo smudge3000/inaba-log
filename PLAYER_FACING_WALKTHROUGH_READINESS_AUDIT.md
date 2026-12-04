@@ -690,3 +690,18 @@ Automated 44px target, focus and wrapping assertions are not manual QA. No live 
 - Every reachable December datebook: **PARTIAL**.
 - Remaining blockers: exhaustive date-specific daily roster coverage; full story/quest walkthrough detail; complete item-acquisition routes; ordinary shop-stock evidence; claim-level accessible IGN comparison; and manual responsive/touch/keyboard/screen-reader QA.
 - No UI/content implementation, canonical gameplay-data change, formal reclassification, aggregate change, test edit, save/localStorage change, PR change or deployment is authorized by this follow-up.
+
+
+## December ordinary shop-stock evidence follow-up — 2026-12-04
+
+The already-registered Megami Tensei Wiki shop references were directly inspected. Shop coverage is now **PARTIAL baseline**, not wholly missing:
+
+- Shiroku Store has a listed Golden standing-stock table with default stock and dated additions through August 13.
+- Shiroku Pub has default jewel exchanges and dated additions through October 6.
+- Yomenaido's last listed Golden book addition is November 11; Golden books remain available after later additions according to the page.
+- Souzai Daigaku has a daily-stock table; the Central Shopping District page also lists Monday vending-machine restocks and Aiya's weekday/rainy-day menu.
+- Daidara Metalworks' itemized page remains offline, and its material-dependent equipment inventory cannot be reconstructed from the available page.
+
+These are Japanese-guidebook-derived community reference tables, not direct Switch capture or a December in-game inventory observation. No December-specific ordinary-shop restock snapshot is established. Do not claim that omitted goods are unavailable or that a shop is closed. The complete Tanaka offer table has no December row and next lists January 10; that is separate from ordinary store stock.
+
+**Revised blocker:** baseline recurring shop information can be documented, but date-aware inventory availability and Daidara's current material-unlock stock remain partial. This does not change the readiness decision: **NOT PASSED**.
