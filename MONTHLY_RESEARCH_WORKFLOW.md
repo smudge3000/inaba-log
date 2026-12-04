@@ -128,3 +128,11 @@ November is CLOSED. December Phase 2 remains active and the monthly closure rema
 
 Central coverage is 3,978 cells across 306 reachable dates: 471 not_researched, 825 indexed_unverified, 1,840 verified_no_entry, 350 conditional_entry, 89 source_conflict, 20 save_dependent and 383 source_cross_checked. Player-facing readiness remains NOT PASSED. Continue the readiness audit only; no UI/content work until both closure gates pass and the user authorizes the transition. Preserve all source and platform caveats, the seven-day spoiler boundary and metadata-only optional activities.
 
+
+
+## December research-gate status — 2026-12-04
+
+The formal December research gate has passed: all 351 applicable cells are classified and zero remain `not_researched`. The status counts are 27 indexed_unverified, 218 verified_no_entry, 58 conditional_entry, 1 source_conflict, 2 save_dependent and 45 source_cross_checked. The 52 fixed skipped dates remain separately not applicable.
+
+December is still OPEN because the player-facing readiness gate is NOT PASSED. Continue only the remaining walkthrough/content evidence and manual accessibility/responsive QA. No UI/content phase until readiness passes and the user explicitly authorizes the transition. Latest successful exact data/test checkpoint: #2307, run `47407971242`, 1,079/1,079; Actions #2308 on the latest audit/test update was in progress at the time of this checkpoint.
+

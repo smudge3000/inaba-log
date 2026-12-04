@@ -895,3 +895,13 @@ The user authorized direct review of the already-registered [Megami Tensei Wiki 
 The December Schedule, Availability, Points and Stats, and Fusion Forecast tables were directly inspected. The formal audit now records 0 not_researched cells across 351 applicable rows: 27 indexed_unverified, 218 verified_no_entry, 58 conditional_entry, 1 source_conflict, 2 save_dependent and 45 source_cross_checked. The central 3,978-cell totals are 471 / 825 / 1,840 / 350 / 89 / 20 / 383. All negative findings are explicitly source-scoped; no universal absence is inferred from a missing entry in an incomplete source. The 11 positive forecasts match the previously indexed TenSquare3 extract, but that page body remains inaccessible; retain the indexed-only caveat.
 
 December remains OPEN because player-facing readiness is NOT PASSED. Full date-specific walkthrough coverage, complete quest/item routes, ordinary shop-stock evidence, manual mobile/tablet/desktop visual checks and keyboard/screen-reader QA remain outstanding. The UI/content improvement phase is still blocked pending readiness PASS and explicit user authorization. PR #87 remains untouched.
+
+
+## December formal research gate — 2026-12-04
+
+**Formal research gate: PASS. Player-facing readiness: NOT PASSED. December monthly closure remains OPEN.** The 351 applicable December cells now have zero `not_researched` rows. Status totals: 27 indexed_unverified, 218 verified_no_entry, 58 conditional_entry, 1 source_conflict, 2 save_dependent and 45 source_cross_checked; 52 fixed skips remain separately not applicable.
+
+Central coverage totals: 3,978 cells / 306 reachable dates — 471 not_researched, 825 indexed_unverified, 1,840 verified_no_entry, 350 conditional_entry, 89 source_conflict, 20 save_dependent and 383 source_cross_checked. The research gate is not the monthly closure gate: the separate player-facing walkthrough-readiness audit remains NOT PASSED.
+
+The directly inspected registered Golden Calendar page provides December Schedule, Availability, Points and Stats, and Fusion Forecast data, but it is Japanese-guidebook-derived and explicitly marked as needing research. Its December 11 Fusion Forecast weekday label is wrong; the date key is retained. December 23's optional-dungeon unlock prerequisite is recorded without plot details. IGN remains the primary practical reference when accessible.
+

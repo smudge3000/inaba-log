@@ -637,3 +637,20 @@ The user authorized direct review of the main wiki guide. The URL mentioned in t
 - Exact-head Actions #2302 (run `47406008526`) failed 2/1,079 documentation assertions: the version-separation wording and the current-month status wording.
 - Actions #2303 (run `47407141216`) failed 14/1,079 because existing smoke assertions still expected the former December 92-gap matrix and the previous 3,978-cell totals. The December assertions and full-grid aggregate expectations have been updated in `tests/smoke.cjs`; the next exact-head run must be checked before claiming success.
 - No manual smoke test or rerun was performed. Automatic Actions runs are push-triggered. The audit's `regressionTestsPassed` and `exactHeadSmokePassed` remain false until an exact-head run passes.
+
+
+## Superseding December research-gate and wiki-detail update — 2026-12-04
+
+**Formal research gate: PASS. Player-facing readiness: NOT PASSED. December monthly closure: OPEN.** All 351 applicable December date/category cells now have a formal evidence classification, with zero `not_researched` rows. The remaining 27 `indexed_unverified`, 2 `save_dependent`, and 1 `source_conflict` classifications are intentionally retained; they are not silently promoted to verified facts. The 52 fixed skipped dates remain separately not applicable.
+
+The successful exact data/test checkpoint is `2d023b08c021a9dfdc4eefcd23b164dfa624509a`; automatic GitHub Actions #2307 (run `47407971242`) passed **1,079/1,079**. The current audit/test update is `139ff85ace2b8513e1a143e28938cebcf402fe4d`; its automatic Actions #2308 (run `47408331534`) was still in progress at the time of this note. No manual smoke test or rerun was performed.
+
+The Golden Calendar source detail has also been reconciled: its December 23 schedule marks the last day to fulfil a separate optional-dungeon unlock prerequisite; retain that as a spoiler-safe missable reminder, separate from the Christmas invitation prompt, December 22 recommended clear cutoff and December 24 absolute deadline. Its Fusion Forecast table labels December 11 as Monday even though the date is Sunday; the audit uses the date key and records this weekday error. The Points and Stats table independently lists December 1/2 exam answers and December 9/10/17/21 classroom answers; the Schedule marks December 3 as the final exam day.
+
+The page's explicit caveat remains in force: it is based on the Japanese Persona 4 Golden complete guidebook, is marked as needing research, and warns about date/availability discrepancies. It is supplementary evidence, not direct North American Switch capture. IGN remains the primary practical reference and tie-breaker whenever its relevant day page is accessible; no IGN claim is invented where the page is inaccessible.
+
+
+
+### Readiness impact of the Golden Calendar review
+
+The page supplies a complete December date schedule, time-slot restrictions, weather, the December 8–23 Social Link availability table, six classroom/exam answer dates, and eleven Fusion Forecast entries. This improves date/time and deadline provenance but does not complete the player-facing Daily Plan. It does not supply the complete date-specific NPC/activity roster, full quest and item acquisition routes, complete ordinary shop stock, or a full North American Switch walkthrough. Its guidebook-derived status and the December 11 weekday typo must remain visible as caveats.

@@ -752,3 +752,10 @@ The formal December matrix therefore remains 351 applicable rows: 92 `not_resear
 November 2011 is **CLOSED**. December monthly closure remains **OPEN**. The user authorized Phase 2. The Golden Calendar reconciliation has brought the formal December 351-cell matrix to zero `not_researched` rows: 27 indexed_unverified, 218 verified_no_entry, 58 conditional_entry, 1 source_conflict, 2 save_dependent and 45 source_cross_checked. The 52 fixed skips remain separately not applicable.
 
 Central coverage is now 3,978 cells / 306 reachable dates: 471 not_researched, 825 indexed_unverified, 1,840 verified_no_entry, 350 conditional_entry, 89 source_conflict, 20 save_dependent and 383 source_cross_checked. This is not a full monthly closure: player-facing readiness remains NOT PASSED. Continue only the readiness blockers; do not begin the UI/content phase until the gate passes and the user explicitly authorizes it. IGN remains the primary practical reference whenever accessible. The registered Golden Calendar page was directly inspected with its Japanese-guidebook and availability caveats preserved.
+
+
+## December research-gate status — 2026-12-04
+
+**Formal research gate: PASS. Player-facing readiness: NOT PASSED. December monthly closure remains OPEN.** All 351 applicable December cells have formal classifications and zero `not_researched` rows: 27 indexed_unverified, 218 verified_no_entry, 58 conditional_entry, 1 source_conflict, 2 save_dependent and 45 source_cross_checked. The 52 fixed skipped dates remain separately not applicable.
+
+Central coverage is 3,978 cells across 306 reachable dates: 471 not_researched, 825 indexed_unverified, 1,840 verified_no_entry, 350 conditional_entry, 89 source_conflict, 20 save_dependent and 383 source_cross_checked. Player-facing readiness remains NOT PASSED; complete date-specific walkthrough coverage, item acquisition routes, ordinary shop-stock evidence, and manual mobile/tablet/desktop plus keyboard/screen-reader QA remain open. Do not begin the UI/content phase until readiness passes and the user explicitly authorizes it.

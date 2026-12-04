@@ -1747,3 +1747,11 @@ Published GitHub Pages version: **v0.8.25 live**. Research branch **Branch candi
 
 December's 351 applicable cells now have zero `not_researched` rows: 27 indexed_unverified, 218 verified_no_entry, 58 conditional_entry, 1 source_conflict, 2 save_dependent and 45 source_cross_checked. The 52 fixed skips remain separately not applicable. Central coverage: 3,978 cells / 306 dates — 471 / 825 / 1,840 / 350 / 89 / 20 / 383 in the standard status order. Player-facing readiness remains NOT PASSED; December remains OPEN until both gates pass. No merge, deployment or publication.
 
+
+
+## December research-gate status — 2026-12-04
+
+**Formal research gate: PASS. Player-facing readiness: NOT PASSED. December monthly closure remains OPEN.** The formal matrix contains 351 applicable cells and zero `not_researched` rows: 27 indexed_unverified, 218 verified_no_entry, 58 conditional_entry, 1 source_conflict, 2 save_dependent and 45 source_cross_checked. The 52 fixed skipped dates remain separately not applicable.
+
+Central coverage is 3,978 cells / 306 reachable dates: 471 / 825 / 1,840 / 350 / 89 / 20 / 383 in standard status order. Published GitHub Pages remains v0.8.25 live; the research branch candidate is v0.8.28 and is not deployed. PR #87 remains a separate open/draft/unmerged June–July candidate (v0.8.24 on its own branch) and is untouched. No UI/content work, merge, deployment or publication is authorized yet.
+

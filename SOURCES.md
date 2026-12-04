@@ -3463,3 +3463,20 @@ The user authorized direct review of the main wiki guide. The URL mentioned in t
 ## June–July playthrough readiness reconciliation — preserved source context
 
 This source register preserves the June–July playthrough readiness reconciliation across **27 dates**. The **June 11 and June 12** evidence split, **November 16** note and **Quest 25** cross-check remain recorded. The **July missable, preparation and conditional-time audit** supersedes the older 30-row source-conflict classification. These historical notes remain separate from December's current evidence pass.
+
+
+## Superseding December research-gate and wiki-detail update — 2026-12-04
+
+**Formal research gate: PASS. Player-facing readiness: NOT PASSED. December monthly closure: OPEN.** All 351 applicable December date/category cells now have a formal evidence classification, with zero `not_researched` rows. The remaining 27 `indexed_unverified`, 2 `save_dependent`, and 1 `source_conflict` classifications are intentionally retained; they are not silently promoted to verified facts. The 52 fixed skipped dates remain separately not applicable.
+
+The successful exact data/test checkpoint is `2d023b08c021a9dfdc4eefcd23b164dfa624509a`; automatic GitHub Actions #2307 (run `47407971242`) passed **1,079/1,079**. The current audit/test update is `139ff85ace2b8513e1a143e28938cebcf402fe4d`; its automatic Actions #2308 (run `47408331534`) was still in progress at the time of this note. No manual smoke test or rerun was performed.
+
+The Golden Calendar source detail has also been reconciled: its December 23 schedule marks the last day to fulfil a separate optional-dungeon unlock prerequisite; retain that as a spoiler-safe missable reminder, separate from the Christmas invitation prompt, December 22 recommended clear cutoff and December 24 absolute deadline. Its Fusion Forecast table labels December 11 as Monday even though the date is Sunday; the audit uses the date key and records this weekday error. The Points and Stats table independently lists December 1/2 exam answers and December 9/10/17/21 classroom answers; the Schedule marks December 3 as the final exam day.
+
+The page's explicit caveat remains in force: it is based on the Japanese Persona 4 Golden complete guidebook, is marked as needing research, and warns about date/availability discrepancies. It is supplementary evidence, not direct North American Switch capture. IGN remains the primary practical reference and tie-breaker whenever its relevant day page is accessible; no IGN claim is invented where the page is inaccessible.
+
+
+
+### Golden Calendar detail corrections
+
+The December 23 Events row includes the last date to fulfil a separate optional-dungeon unlock prerequisite. Keep this separate from the December 23 invitation prompt, the December 22 recommended dungeon-clear cutoff, the December 24 absolute deadline and the existing early-clear source conflict. The Fusion Forecast table's December 11 row incorrectly labels the weekday as Monday; the actual calendar date is Sunday, so the date key is authoritative. The Points and Stats table lists exam answers for December 1/2 and classroom answers for December 9/10/17/21; December 3 is the final exam day, not an additional answer prompt.
