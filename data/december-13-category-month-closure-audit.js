@@ -46,7 +46,7 @@ const decemberCategoryDetails={
 const decemberStatusFor=(date,key)=>{
  if(key==="studyActivities"||key==="phoneInvitations"||key==="dayOffInvites"||key==="books") return "verified_no_entry";
  if(key==="eveningHangouts") return decemberOptionalHangoutDates.includes(date)?"conditional_entry":"not_researched";
- if(key==="invitationTriggers") return date==="2011-12-23"?"save_dependent":"not_researched";
+ if(key==="invitationTriggers") return date==="2011-12-23"?"conditional_entry":"not_researched";
  if(key==="optionalOutings") return decemberOutingDates.includes(date)?"conditional_entry":"not_researched";
  if(key==="missables"){
   if(date==="2011-12-03"||date==="2011-12-05") return "save_dependent";
@@ -61,6 +61,11 @@ const decemberStatusFor=(date,key)=>{
  return "not_researched";
 };
 const decemberApplicabilityFor=(status,key,date)=>{
+ if(key==="invitationTriggers"&&date==="2011-12-23") return "save_dependent";
+ if(key==="jobShifts"){
+  if(date<="2011-12-07"||date>="2011-12-24") return "restricted";
+  if(date>="2011-12-08"&&date<="2011-12-23") return "conditional";
+ }
  if(status==="verified_no_entry") return "not_applicable";
  if(status==="source_cross_checked") return "available";
  if(status==="save_dependent") return "save_dependent";
@@ -97,6 +102,7 @@ const decemberDateCells=decemberReachableDates.flatMap(date=>decemberCategoryKey
   :category==="missables"&&record?record
   :category==="invitationTriggers"&&record?record
   :category==="jobShifts"&&status==="conditional_entry"?[[decemberJobShiftNames[date],"Evening","Selected-route XBSX guide example only; verify weekday, weather, stat gate, accepted job, free slot and story state."]]
+  :category==="jobShifts"?[]
   :category==="fusionForecast"&&status==="indexed_unverified"?"Positive forecast date in the prior index; exact effect remains source-access limited."
   :category==="walkthroughReferences"?["neoseekerDecember","zoelWalkthrough","tenSquareDecemberXbsx","questCompendiumDecember"]
   :null;
