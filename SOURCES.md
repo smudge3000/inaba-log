@@ -3235,7 +3235,7 @@ This update reuses only the existing registered English-language source pool. Th
 
 - Directly opened the registered Quest Compendium — Marie page. It reports **38/40 facts supported** (last checked Nov 2026), says Marie is generally available during the day on playable dates **Dec8–23**, gives her location as outside the Velvet Room entrance in the Central Shopping District, and states Aeon Rank 10 must be reached before clearing the December dungeon.
 - This is compiled, AI-assisted, cross-platform secondary evidence with a broad upstream source list. It is not direct North American Switch capture and does not guarantee a free slot, a rank-up or a particular save outcome.
-- The 13 previously not-researched missables cells for Dec9–21 are now **conditional_entry**. Dec8 and Dec22 were already conditional; Dec23 remains a source conflict; Dec24 remains the absolute rescue deadline. The Marie window is not converted into a universal Dec23 hard deadline or an extra guaranteed free-time day.
+- The 13 previously not-researched missables cells for Dec9–21 are now **conditional_entry**. The Marie source ID is attached only to the date-specific missables rows it supports (Dec8–24), not as a blanket citation for every December missables row. Dec8 and Dec22 were already conditional; Dec23 remains a source conflict; Dec24 remains the absolute rescue deadline. The Marie window is not converted into a universal Dec23 hard deadline or an extra guaranteed free-time day.
 - The Daily Plan now surfaces Marie's location and Rank 10-before-clear prerequisite. The Dec23 window endpoint is withheld until it enters the seven-day future-detail window.
 
 ### December dungeon preparation evidence
