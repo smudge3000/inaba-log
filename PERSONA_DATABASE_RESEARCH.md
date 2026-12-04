@@ -1092,3 +1092,84 @@ All are pages on sites already registered in SOURCES.md:
 - VelvetCalc — [P4G special fusion guide](https://velvetcalc.com/p4g/guides/special-fusions/) (fixed special ingredient sets; keep distinct from normal two-Persona counts).
 
 No new source site or source class was added. No video or creator-playthrough evidence was used. No direct North American Switch verification is claimed.
+
+
+## 20. Direct combat-profile extraction — first nine 49–53 profiles (2026-12-04)
+
+This checkpoint deepens the existing preliminary review for nine individual profiles. The values below are transcribed from the registered VelvetCalc P4G profile pages. They are source-reported P4G calculator data, not direct North American Nintendo Switch capture. The calculator's visible stat/affinity/natural-skill sections are now recorded here; this does **not** complete the full profile standard. In particular, acquisition and dungeon availability, individual skill inheritance exceptions, complete normal recipe-pair extraction (except where the page lists all pairs), skill-card first-acquisition routes, Social Link gates and independent corroboration remain open.
+
+Affinity notation below is the source's: Wk = weak, Str = resist, Nul = null, Rpl = repel, Drn = absorb, dash = normal. Almighty is not one of the seven requested Persona affinities and is omitted from the compact tables.
+
+### 20.1 Combat data and natural progression
+
+| Persona | Base level / Arcana | STR / MAG / END / AGI / LUK | Phys | Fire | Ice | Elec | Wind | Light | Dark | Inheritance |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Throne | 49 / Justice | 37 / 30 / 24 / 37 / 26 | – | Drn | – | – | – | Nul | Wk | Light |
+| Yatsufusa | 49 / Hanged | 32 / 33 / 27 / 36 / 26 | – | Drn | – | – | Rpl | Nul | Str | Fire |
+| Kali | 50 / Strength | 37 / 25 / 36 / 35 / 27 | – | – | Nul | Wk | – | Str | Nul | Ice |
+| Ganesha | 50 / Star | 38 / 29 / 31 / 27 / 32 | – | – | – | Wk | Nul | Str | Str | Wind |
+| Pabilsag | 51 / Emperor | 38 / 29 / 30 / 33 / 30 | – | Nul | Wk | – | – | Wk | Rpl | Physical |
+| Lachesis | 51 / Fortune | 31 / 39 / 25 / 34 / 31 | – | – | Str | Wk | Nul | Str | Str | Wind |
+| Quetzalcoatl | 51 / Aeon | 30 / 31 / 31 / 35 / 33 | – | – | – | – | Str | Nul | Wk | Wind |
+| Cerberus | 52 / Hierophant | 37 / 30 / 32 / 35 / 29 | – | Rpl | Wk | – | – | Str | Str | Fire |
+| Raphael | 53 / Lovers | 32 / 38 / 24 / 33 / 39 | – | – | Rpl | – | – | Nul | Wk | Recovery |
+
+**Throne — innate:** Hamaon (Light, 15 SP, 60% single-target instant-kill); Agidyne (Fire, 12 SP, 160 power, one foe); Hama Boost (passive, Light instant-kill rate ×1.25). **Natural:** level 51 Mind Charge (15 SP, next magic attack ×2.5); 53 Regenerate 2 (4% HP each turn); 54 Resist Dark (Dark susceptibility ×0.5); 55 Endure Dark (guaranteed survival against a Dark instant-kill once per battle).
+
+**Yatsufusa — innate:** Agidyne (Fire, 12 SP, 160 power, one foe); Masukukaja (24 SP, party hit/evasion ×1.33 for three turns); Fire Boost (passive, Fire damage ×1.25). **Natural:** level 51 Heat Wave (Physical, 16% HP, 125 power, 75% accuracy, all foes); 52 Power Charge (15 SP, next Physical attack ×2.5); 53 Dodge Physical (passive, Physical evasion ×1.15); 54 Maragidyne (Fire, 22 SP, 160 power, all foes); 55 Mind Charge (15 SP, next magic attack ×2.5).
+
+**Kali — innate:** Bufudyne (Ice, 12 SP, 160 power, one foe); Mudoon (Dark, 15 SP, 60% single-target instant-kill). **Natural:** level 52 Deathbound (Physical, 20% HP, 145 power, 80% accuracy, all foes); 53 Revolution (Support, 5 SP, universal critical rate +15% for three turns); 54 High Counter (passive, 20% chance to repel Physical damage); 55 Power Charge (15 SP, next Physical attack ×2.5).
+
+**Ganesha — innate:** Garudyne (Wind, 12 SP, 160 power, one foe); Mustard Bomb (Physical, 18% HP, 110 power, 80% accuracy, 25% Enervation, all foes); Makarakarn (Support, 36 SP, repels the next non-Almighty magic attack against one ally). **Natural:** level 52 Power Charge (15 SP, next Physical attack ×2.5); 54 High Counter (passive, 20% chance to repel Physical damage); 55 Endure (passive, survive a mortal blow with 1 HP once per battle); 56 Magarudyne (Wind, 22 SP, 160 power, all foes).
+
+**Pabilsag — innate:** Blight (Physical, 21% HP, 130 power, 80% accuracy, 30% Poison, all foes); Foolish Whisper (Ailment, 12 SP, 40% Silence, all foes). **Natural:** level 53 Stagnant Air (Almighty, 5 SP, raises ailment susceptibility for three turns, universal); 54 Silence Boost (passive, Silence rate ×1.25); 55 Mudoon (Dark, 15 SP, 60% single-target instant-kill); 56 Arrow Rain (Physical, 20% HP, 80 power, two hits, 75% accuracy, all foes).
+
+**Lachesis — innate:** Garudyne (Wind, 12 SP, 160 power, one foe); Masukukaja (Support, 24 SP, party hit/evasion ×1.33 for three turns). **Natural:** level 53 Recarm (Recovery, 8 SP, revives one ally with 50% HP); 54 Makara Break (Support, 18 SP, removes Makarakarn from all foes); 55 Absorb Wind (passive, drains Wind damage); 56 Red Wall (Support, 18 SP, gives one ally Fire resistance for three turns); 57 Resist Exhaust (passive, Exhaustion susceptibility ×0.5).
+
+**Quetzalcoatl — innate:** Magarula (Wind, 16 SP, 100 power, all foes); Masukukaja (Support, 24 SP, party hit/evasion ×1.33 for three turns); Growth 2 (passive, gains 50% experience while inactive). **Natural:** level 52 Garudyne (Wind, 12 SP, 160 power, one foe); 53 Heat Wave (Physical, 16% HP, 125 power, 75% accuracy, all foes); 55 Mahamaon (Light, 34 SP, 60% instant-kill, all foes); 57 Wind Amp (passive, Wind damage ×1.5). The page explicitly marks Quetzalcoatl as new in Golden.
+
+**Cerberus — innate:** Agidyne (Fire, 12 SP, 160 power, one foe); Gigantic Fist (Physical, 18% HP, 330 power, 25% critical, one foe). **Natural:** level 53 Vicious Strike (Physical, 18% HP, 140 power, 80% accuracy, all foes); 54 Maragidyne (Fire, 22 SP, 160 power, all foes); 55 Regenerate 2 (passive, 4% HP each turn); 57 Fire Amp (passive, Fire damage ×1.5); 58 Auto-Sukukaja (passive, begins battle with Sukukaja).
+
+**Raphael — innate:** Diarahan (Recovery, 18 SP, restores one ally to 100% HP); Megidola (Almighty, 24 SP, 180 power, all foes). **Natural:** level 55 Masukukaja (Support, 24 SP, party hit/evasion ×1.33 for three turns); 56 Amrita (Recovery, 12 SP, removes ailments from all allies); 57 Null Dizzy (passive, prevents Dizzy); 59 Mediarahan (Recovery, 30 SP, restores all allies to 100% HP).
+
+### 20.2 Recipe and acquisition evidence status
+
+| Persona | VelvetCalc normal recipe count | Visible recipe coverage in source page | Minimum protagonist level stated | Method note |
+|---|---:|---|---:|---|
+| Throne | 302 | Easiest 25 only | 49 | Normal fusion |
+| Yatsufusa | Not applicable | Fixed ingredient set shown | 49 | Special fusion only: Thoth + Orthrus + Makami + Narasimha + Mothman |
+| Kali | 217 | Easiest 25 only | 50 | Normal fusion |
+| Ganesha | 137 | Easiest 25 only | 50 | Normal fusion |
+| Pabilsag | 163 | Easiest 25 only | 51 | Normal fusion |
+| Lachesis | 5 | All five pairs displayed | 51 | Normal fusion; all pairs transcribed below |
+| Quetzalcoatl | 6 | All six pairs displayed | 51 | Normal fusion; new in Golden |
+| Cerberus | 183 | Easiest 25 only | 52 | Normal fusion |
+| Raphael | 220 | Easiest 25 only | 53 | Normal fusion |
+
+Lachesis's complete five-pair list is: Clotho + Ananta; Fortuna + Atropos; Clotho + Atropos; Ananta + Atropos; Fortuna + Norn. Quetzalcoatl's complete six-pair list is: Kushinada-Hime + Kingu; Raja Naga + Lakshmi; Kushinada-Hime + Lakshmi; Kingu + Lakshmi; Sati + Kaguya; Raja Naga + Kaguya. These are the complete pairs displayed by the calculator, not an independently regenerated in-game matrix.
+
+For high-count profiles, the page says that it lists all combinations but displays only the 25 easiest; the remaining pairs have not been extracted here. Representative easiest pairs include Pazuzu + Orthrus for Throne; Loa + Gabriel for Kali; Hanuman + Clotho for Ganesha; Kushinada-Hime + Cu Chulainn for Pabilsag; Fuu-Ki + Seiryu for Cerberus; and Alraune + Clotho for Raphael. Do not present these examples as the only recipes.
+
+### 20.3 Card crosswalk and remaining checks
+
+The existing section 18 catalogue crosswalk contains a Chagall donor row for each of these nine Personas: Throne, Yatsufusa, Kali, Ganesha, Pabilsag, Lachesis, Quetzalcoatl, Cerberus and Raphael. That crosswalk records the card, price, Shuffle Time rank and catalogue donor-level value. It does not prove that the donor Persona naturally learns that card skill at the catalogue level until compared with the natural progression above; it also does not establish first acquisition or every alternative route. These nine natural progression tables provide the first direct cross-check layer, but the complete card routes still need review.
+
+Not established by this checkpoint: the complete individual skill-inheritance restriction list for each Persona; independent confirmation of every stat, affinity and skill; dungeon Shuffle Time availability and encounter conditions; full acquisition route and story/level gates beyond the calculator's fusion-level statement; the 23-entry Social Link reward crosswalk; party evolution-chain requirements for the grouped forms; full recipe-pair extraction for the seven high-count results; and source conflicts with other registered profile references. Keep all nine profiles **partially reviewed**, not complete.
+
+### 20.4 Sources and platform limitations
+
+All nine profile pages are registered-source reuse within VelvetCalc's P4G calculator:
+
+- [Throne](https://velvetcalc.com/p4g/persona/throne/)
+- [Yatsufusa](https://velvetcalc.com/p4g/persona/yatsufusa/)
+- [Kali](https://velvetcalc.com/p4g/persona/kali/)
+- [Ganesha](https://velvetcalc.com/p4g/persona/ganesha/)
+- [Pabilsag](https://velvetcalc.com/p4g/persona/pabilsag/)
+- [Lachesis](https://velvetcalc.com/p4g/persona/lachesis/)
+- [Quetzalcoatl](https://velvetcalc.com/p4g/persona/quetzalcoatl/)
+- [Cerberus](https://velvetcalc.com/p4g/persona/cerberus/)
+- [Raphael](https://velvetcalc.com/p4g/persona/raphael/)
+
+The calculator identifies the data as Persona 4 Golden. It does not establish a specific Switch build or direct North American Switch capture. No new site, source class or video was introduced.
+
+**Status remains unchanged:** 0 fully researched in the 49–70 batch; 18 partially reviewed roster rows; 39 roster rows still requiring full audits; 41 individual-form audits remain after expanding the grouped evolution row. The nine profiles above have deeper combat-field extraction but remain in the partial category. Overall coverage remains **113/205**. No canonical data, app/UI, tests, save structures, PRs or deployments were changed; no tests were run.
