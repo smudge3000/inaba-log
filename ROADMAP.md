@@ -1819,3 +1819,12 @@ The next research batch is the four unresearched profiles at base level 47. See 
 - The level-47 batch adds 26 natural skill progression rows, six missing natural-skill definitions, and 699 source-reported normal recipes. Recipe extraction/validation remains incomplete; the complete eight-pair set is transcribed for one result only.
 - Explicitly include the 23 Arcana Rank-10 Social Link reward Personas and seven party-member Persona evolution chains in the same profile/acquisition/skill/card/fusion audit. Record max-rank and story prerequisites; do not treat them as an optional side catalogue.
 - Remaining work includes full normal/special recipe coverage, all card acquisition routes, inheritance edge cases, source-backed inherited-skill chains, and the separate fusion-mechanics audit. Documentation-only remains the authorized scope.
+
+
+## Persona research checkpoint — 2026-12-04 (level 48 complete)
+
+- Full Persona profile research: **113/205 covered; 92 remaining**. Levels 41–48 are complete for the current pass; next ascending-level batch is base level 49.
+- The level-48 batch adds 22 natural progression rows, five newly identified missing natural-skill definitions, and 706 source-reported normal recipes. Cumulative unique missing-skill backlog: 18. Cumulative source-reported normal recipes across levels 45–48: 2,058.
+- The 90 canonical profile records remain unchanged. The 11 prior text-only profiles remain carried forward; 12 new profiles are documented in the research log.
+- Social Link scope remains explicit: 23 Arcana Rank-10 reward Personas and seven party-member Persona evolution chains are subsets of the same 205 target.
+- Remaining work: full recipe extraction/validation, complete card acquisition normalization, missing skill definitions, inheritance edge cases, source-backed inherited-skill chains and the separate fusion-mechanics audit. Research remains documentation-only; no canonical data, app/UI, tests, save structures, PRs or deployments changed.
