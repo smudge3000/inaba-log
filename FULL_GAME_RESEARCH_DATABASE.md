@@ -928,3 +928,15 @@ The next research batch is the four unresearched profiles at base level 47. See 
 ## Persona database research checkpoint — 2026-12-04
 
 All-205 Persona research is active and remains separate from the calendar research and canonical app data. Current coverage is **110/205** (90 canonical detailed profiles + 11 prior text-only profiles + nine new profiles at levels 45–47); 95 profiles remain. The level-47 batch contributes 26 natural progression rows, six additional missing natural-skill definitions, and 699 source-reported normal recipe pairs. Full recipe extraction, inheritance edge cases, skill-card acquisition normalization, and worked inherited-skill chains remain open. The research log now tracks 23 Arcana Rank-10 Social Link reward Personas and seven party-member Persona evolution chains as required subsets of the same 205-Persona target. Next: the three profiles at base level 48. No canonical data or application changes were made.
+
+
+## Persona database research checkpoint — 2026-12-04 (level 48 complete)
+
+This update concerns the reusable Persona reference track only; it does not change the calendar's 3,978-cell coverage totals or monthly closure classifications.
+
+- Full roster: 205 Personas indexed; **113/205 profile research covered, 92 remaining**.
+- Coverage consists of 90 existing canonical detailed profiles, 11 previously completed text-only profiles carried forward, and 12 new research-log profiles across base levels 45–48. The canonical Persona index remains at 90 records.
+- Level 48 adds 22 natural progression rows, five newly identified missing skill definitions, and 706 source-reported normal fusion pairs. Cumulative unique missing skill definitions: 18. Cumulative source-reported normal recipe pairs for levels 45–48: 2,058.
+- The 23 Arcana Rank-10 Social Link reward Personas and seven party-member evolution chains remain required subsets of the same roster. Profile-level coverage of their rank/story gates remains incomplete.
+- Full recipe-pair extraction/validation, skill-card normalization, inheritance edge cases, worked inherited-skill chains and the separate fusion-mechanics audit remain open. No canonical data, app/UI, tests, save structures, PRs or deployments changed.
+- Detailed findings and source/platform caveats: [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md). Next ascending-level batch: base level 49.
