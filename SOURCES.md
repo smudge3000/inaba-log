@@ -3653,3 +3653,8 @@ Dedicated MTWildwood P4G skill pages have also been transcribed for Megidolaon, 
 ## High-level skill definition closure — dedicated pages and index-only skills (2026-12-04)
 
 The final ten dedicated MTWildwood P4G skill pages have been transcribed in section 35: Repel Light, Repel Wind, Samarecarm, Samsara, Tempest Slash, Thunder Reign, Vicious Strike, Vorpal Blade, Wind Break and Amrita. This completes all 51 dedicated individual pages linked for the 63 missing catalogue names. The remaining 12 are index-only; their baseline effects are recorded in section 36. All 63 names have source-index definitions. Preserve P4G/original-P4 differences and the Evade Physical ×3 versus ×1.4 conflict. The canonical skill file remains untouched.
+
+
+## Skill Card acquisition crosswalk — 63 high-level skills (2026-12-04)
+
+The existing [Skill Cards in Persona 4 Golden](https://megatenwiki.com/wiki/Skill_Cards_in_Persona_4_Golden) source was cross-checked against all 63 skill names missing from the canonical catalogue. It lists cards for 55 and explicitly omits skills without cards; eight are therefore no-card in this source: Null Exhaust, Null Light, Null Physical, Ragnarok, Repel Elec, Repel Wind, Samsara and Thunder Reign. The 55 card entries provide price, Shuffle Time rank and/or Chagall Persona level. Special first-acquisition notes: Absorb Physical and Rebellion are Shuffle-Time-only; Debilitate and Heat Riser are Chagall-only; Auto-Mataru is also available from Tanaka Sunday TV shopping. Full crosswalk in section 37 of PERSONA_DATABASE_RESEARCH.md. Source is P4G-wide, based on the 2012 Japanese guide, not direct Switch capture.

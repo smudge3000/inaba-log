@@ -1927,3 +1927,8 @@ Skill detail coverage is now 41/63 missing names (plus Null Ice already catalogu
 ## High-level skill definition status — 2026-12-04
 
 Skill definition source coverage: 63/63 baseline index entries; 51/63 dedicated pages transcribed; 12/63 index-only. Preserve P4G versus original-P4 skill differences and the unresolved Evade Physical multiplier conflict. Skill Card presence is not first-acquisition route. No canonical data changes.
+
+
+## High-level Skill Card crosswalk — 2026-12-04
+
+All 63 missing skill names have a source-level Skill Card determination: 55 listed cards with price/rank/Chagall source, eight no-card skills. First-acquisition exceptions are recorded (Shuffle-Time-only, Chagall-only, Tanaka additional purchase). See section 37. Direct NA Switch verification and skill inheritance remain open.

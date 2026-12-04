@@ -2853,3 +2853,8 @@ Dedicated skill-page transcription now covers 41/63 missing catalogue names (plu
 ## High-level skill definition checkpoint — 2026-12-04
 
 All 63 names missing from the canonical skill catalogue have baseline MTWildwood P4G index entries. Dedicated detail pages are transcribed for all 51 names with pages; the other 12 are index-only with baseline effects recorded. Skill Card presence is recorded for the 51 pages, but first acquisition routes remain open; 12 card fields are unknown. Preserve the Evade Physical ×3 versus ×1.4 conflict and P4G/original-P4 differences. No canonical changes.
+
+
+## High-level Skill Card crosswalk checkpoint — 2026-12-04
+
+The registered P4G Skill Cards list has been crosswalked against all 63 high-level skills missing from the canonical catalogue: 55 cards listed with price/rank/Chagall source, eight no-card skills. Absorb Physical and Rebellion are Shuffle-Time-only; Debilitate and Heat Riser are Chagall-only; Auto-Mataru has a Tanaka Sunday TV add-on. See section 37. This is P4G-wide wiki data, not direct Switch validation. No canonical edits.

@@ -1737,3 +1737,83 @@ These are index-level definitions only. No individual Skill Card field is shown 
 - **51 dedicated-page Skill Card fields** are now recorded as listed/not shown; this is not the same as identifying the first card source, Shuffle Time rank, Tanaka date/price or Chagall route. The 12 index-only card fields remain unknown.
 
 All 63 names remain absent from the canonical skill catalogue. No canonical data or application code has been modified. All 39 level-56–70 Persona profiles remain partial because profile-level inheritance restrictions, acquisition routes, complete fusion recipe pairs, skill-card first-acquisition routes and platform validation are still open. No profile is promoted to complete.
+
+
+## 37. Skill Card acquisition crosswalk for all 63 high-level skill gaps (2026-12-04)
+
+The registered [Skill Cards in Persona 4 Golden](https://megatenwiki.com/wiki/Skill_Cards_in_Persona_4_Golden) table was checked against all 63 skill names absent from `data/persona-skills.js`. It explicitly states that skills without cards are omitted. **55 of the 63 have Skill Cards** with a listed Velvet Room price, Shuffle Time rank and/or Chagall Persona source. The remaining eight are absent from the comprehensive card list and are treated as no-card skills in this source.
+
+| Skill | Velvet Room price | Shuffle Time | Chagall Persona (level) |
+|---|---:|---|---|
+| Absorb Fire | 300,000 | Rank 10 | Hell Biker (71) |
+| Absorb Physical | 300,000 | Rank 10 | — (Shuffle Time only) |
+| Absorb Wind | 300,000 | Rank 10 | Horus (73) |
+| Aeon Rain | 50,000 | Rank 6 | Taowu (56) |
+| Akasha Arts | 80,000 | Rank 9 | Melchizedek (66) |
+| Amrita | 40,000 | Rank 5 | Scathach (81) |
+| Arms Master | 120,000 | Rank 9 | Futsunushi (85) |
+| Arrow Rain | 60,000 | Rank 7 | Abaddon (55) |
+| Auto-Masuku | 80,000 | Rank 9 | Kingu (58) |
+| Auto-Mataru | 80,000 | Rank 9 | Narasimha (53) — also Tanaka Sunday TV shopping |
+| Blight | 70,000 | Rank 8 | Pabilsag (51) |
+| Brave Blade | 80,000 | Rank 8 | Atavaka (74) |
+| Bufudyne | 50,000 | Rank 6 | Hariti (59) |
+| Deathbound | 60,000 | Rank 7 | Thor (65) |
+| Debilitate | 200,000 | — (Chagall only) | Trumpeter (73) |
+| Elec Amp | 80,000 | Rank 7 | Suparna (83) |
+| Endure Dark | 50,000 | Rank 6 | Daisoujou (63) |
+| Endure Light | 50,000 | Rank 6 | Belial (71) |
+| Enduring Soul | 90,000 | Rank 8 | Attis (84) |
+| Evade Physical | 50,000 | Rank 5 | Alilat (73) |
+| Garudyne | 50,000 | Rank 6 | Garuda (57) |
+| God's Hand | 150,000 | Rank 10 | Ardha (90) |
+| Growth 3 | 70,000 | Rank 8 | Saturnus (79) |
+| Heat Riser | 200,000 | — (Chagall only) | Magatsu-Izanagi (84) |
+| High Counter | 50,000 | Rank 6 | Uriel (60) |
+| Ice Amp | 80,000 | Rank 7 | Skadi (56) |
+| Invigorate 3 | 90,000 | Rank 8 | Satan (78) |
+| Mabufudyne | 60,000 | Rank 7 | Byakko (68) |
+| Magarudyne | 60,000 | Rank 7 | Jatayu (66) |
+| Mahamaon | 60,000 | Rank 7 | Anubis (64) |
+| Makarakarn | 80,000 | Rank 9 | Lilith (53) |
+| Mamudoon | 60,000 | Rank 7 | Nebiros (63) |
+| Maragidyne | 60,000 | Rank 7 | Surt (71) |
+| Marakunda | 25,000 | Rank 4 | Belphegor (63) |
+| Maziodyne | 60,000 | Rank 7 | Kartikeya (67) |
+| Mediarahan | 100,000 | Rank 9 | Ishtar (71) |
+| Megidola | 70,000 | Rank 8 | Decarabia (50) |
+| Megidolaon | 120,000 | Rank 10 | Metatron (86) |
+| Mustard Bomb | 50,000 | Rank 6 | Rangda (51) |
+| Myriad Arrows | 70,000 | Rank 8 | Mahakala (78) |
+| Poison Arrow | 50,000 | Rank 6 | Hitokoto-Nushi (41) |
+| Primal Force | 150,000 | Rank 10 | Beelzebub (83) |
+| Rainy Death | 70,000 | Rank 8 | Siegfried (68) |
+| Rebellion | 10,000 | Rank 2 | — (Shuffle Time only) |
+| Regenerate 3 | 90,000 | Rank 8 | Vishnu (75) |
+| Repel Light | 80,000 | Rank 8 | Yurlungur (75) |
+| Revolution | 25,000 | Rank 4 | Kali (53) |
+| Samarecarm | 60,000 | Rank 6 | Kohryu (76) |
+| Spell Master | 120,000 | Rank 9 | Shiva (83) |
+| Tempest Slash | 60,000 | Rank 7 | Masakado (69) |
+| Vicious Strike | 50,000 | Rank 6 | Cybele (64) |
+| Virus Wave | 60,000 | Rank 7 | Tzitzimitl (70) |
+| Vorpal Blade | 150,000 | Rank 10 | Zaou-Gongen (96) |
+| Wind Amp | 80,000 | Rank 7 | Odin (76) |
+| Wind Break | 15,000 | Rank 3 | Seth (72) |
+
+**No Skill Card listed (8):** Null Exhaust; Null Light; Null Physical; Ragnarok; Repel Elec; Repel Wind; Samsara; Thunder Reign.
+
+**First-acquisition notes:** Absorb Physical and Rebellion are Shuffle-Time-only for their first card; Debilitate and Heat Riser are Chagall-only (no Shuffle Time); Auto-Mataru can additionally be purchased through Tanaka's Sunday TV shopping program. The remaining card rows list both a Shuffle Time rank and a Chagall Persona source.
+
+This is the P4G-wide English wiki card table, not direct North American Switch capture. Its reference notes trace the list to the 2012 Japanese P4G Complete Guide; preserve that provenance and platform limitation. The card page supplies the source-level first-acquisition method, but in-game NA Switch validation remains outstanding. Do not infer that a card is unobtainable from a blank Chagall field alone; use the source's explicit note [a] for Shuffle-Time-only and [b] for Chagall-only.
+
+### 37.1 Card crosswalk effect on profile research
+
+All 63 high-level skill names now have:
+- a baseline category/effect/cost entry in the registered MTWildwood P4G Skills index;
+- a skill-card presence/absence determination from the registered P4G Skill Cards list;
+- for 55 card skills, a source-listed price, Shuffle Time rank and/or Chagall Persona-level source.
+
+The remaining skill work is inheritance eligibility and profile-specific transfer restrictions, exact detail reconciliation (including Evade Physical), and direct platform validation. The 12 index-only skills have baseline effects and card routes through the Skill Cards table, but still lack dedicated individual skill pages.
+
+**Canonical status unchanged:** all 63 skill definitions remain absent from `data/persona-skills.js`. No canonical data or application code was modified.
