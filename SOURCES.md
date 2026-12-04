@@ -3212,3 +3212,12 @@ No December formal classifications, central coverage totals or player-facing cla
 - PR #87 remains untouched; no merge or deployment occurred.
 - **Phase 1 research handoff:** READY for a separately authorized Phase 2 planning/implementation decision, with the above conflicts and evidence ceilings carried forward. **December monthly closure:** NOT CLAIMED. The formal classification, central coverage reconciliation and separate player-facing readiness requirements remain future gates.
 - Optional hangouts, invitations and outings remain metadata-only. Preserve the seven-day future-detail spoiler boundary.
+
+
+## December 2011 Phase 2 implementation kickoff — 2026-12-04
+
+- User authorized Phase 2. November 2011 remains CLOSED; December Phase 1 remains READY FOR HANDOFF; December monthly closure remains OPEN.
+- The existing December 403-row review is a source-scope baseline only: 351 route-inclusive date/category cells and 52 fixed-skip cells (Dec27–30). It is not the formal classification matrix and did not change the central coverage ledger.
+- Actions #2172 on exact branch head `bcdc39b8babbdb24547ad6fe061919fff527d40e` failed 1,054/1,055 on the stale README/ROADMAP status assertion. The test expectation is being synchronized with the current project state.
+- Phase 2 sequence: formal row-level classifications; central coverage reconciliation; separate player-facing readiness review; only evidence-supported presentation changes; regression coverage; exact-head smoke verification. December must remain OPEN until both closure gates pass.
+- No new source discovery. Existing source pool and all access/platform limitations remain in force. Optional activities remain metadata-only; seven-day spoiler boundary preserved. PR #87 untouched; no merge or deployment.
