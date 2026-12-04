@@ -1,4 +1,4 @@
-> **Current calendar gate (2026-12-03):** November 2011 is in Phase 2 implementation and remains OPEN. Its 390 explicit date/category classifications now reconcile to the live coverage grid; the separate player-facing readiness gate has PASS with documented evidence limits; exact-head passing Actions verification remains pending. December remains BLOCKED until November closes. Current full-grid totals: **471 not researched, 799 indexed/unverified, 1,888 verified no-entry, 324 conditional, 89 source conflicts, 19 save-dependent and 388 source-cross-checked**.
+> **Current calendar gate (2026-12-03):** November 2011 is **CLOSED**. Its 390/390 date/category classifications reconcile to the central coverage grid, player-facing readiness is PASS with documented evidence limits, and exact-head Actions run #2160 passed **1,055/1,055** on `c6c94301059b49b75df7f96947cf35d19094d29f`. December 2011 Phase 1 is now active, reusing existing English-language guide websites only. Its earlier 403-cell month-level review is a source-scope starting point, not a completed formal coverage closure. Full-grid totals remain **471 not researched, 799 indexed/unverified, 1,888 verified no-entry, 324 conditional, 89 source conflicts, 19 save-dependent and 388 source-cross-checked**.
 
 # Inaba Log
 
@@ -680,3 +680,8 @@ The user personally uses the [IGN Persona 4 Golden June 9th page](https://www.ig
 ### November US-creator source follow-up — 2026-12-03
 
 A further source-access check confirms JohneAwesome's US creator origin through Let's Play Index and checks indexed metadata for five consecutive Vita playthrough episodes. The descriptions confirm English commentary and the Vita platform, but the inspected metadata does not establish a November in-game date; the videos were not played or frame-reviewed. Do not infer date coverage from episode order. IGN's user-used day page remains inaccessible here, with its contributor and platform unverified. No November date-level finding or formal classification changed. See the latest SOURCES.md entry. November remains OPEN; December remains BLOCKED.
+
+
+## December 2011 Phase 1 — active
+
+Reuse the existing English-language guide websites already registered in `SOURCES.md`; do not discover additional guides or use videos, creator playthroughs or video-derived evidence. The pre-existing December 403-cell month-level review (351 route-inclusive cells plus 52 fixed-skip cells) is a source-scope baseline only. It did not alter the central coverage ledger and is not a formal monthly closure. Keep platform labels, source disagreements, conditional/save-dependent states and metadata-only optional activities explicit. Preserve the seven-day spoiler boundary. No December canonical data, formal classifications, central aggregates, UI or tests are changed during Phase 1.
