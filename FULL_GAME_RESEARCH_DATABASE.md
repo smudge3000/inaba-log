@@ -945,3 +945,8 @@ This update concerns the reusable Persona reference track only; it does not chan
 - The 23 Arcana Rank-10 Social Link reward Personas and seven party-member evolution chains remain required subsets of the same roster. Profile-level coverage of their rank/story gates remains incomplete.
 - Full recipe-pair extraction/validation, skill-card normalization, inheritance edge cases, worked inherited-skill chains and the separate fusion-mechanics audit remain open. No canonical data, app/UI, tests, save structures, PRs or deployments changed.
 - Detailed findings and source/platform caveats: [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md). Next ascending-level batch: base level 49.
+
+
+## Persona research update — grouped 49–70 source audit (2026-12-04)
+
+The detailed research log now contains an expanded source-audit checkpoint for the active 57-entry batch. Overall coverage remains **113/205** (92 remaining); **0/57** profiles in the batch meet the complete standard, with **18 partially reviewed** and **39 requiring full profile audit** under the current handoff classification. The log records source-reported recipe counts for the preliminary 49–55 interval, separates fixed special-fusion results from normal two-Persona counts, and flags a roster/crosswalk denominator reconciliation still required. These source checks do not count as completed profiles. All remaining profile fields, skill-card acquisition, per-skill inheritance, complete recipe extraction, prerequisites and Social Link/evolution gates remain open. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed.
