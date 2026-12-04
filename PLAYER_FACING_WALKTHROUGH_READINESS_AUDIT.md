@@ -364,3 +364,18 @@ The readiness audit must still inspect the underlying datebook/quest/answer/logi
 - **Weather and walkthrough rosters:** current three-period weather is not fully corroborated by the active English source set; Neoseeker remains PC-labelled/indexed-only, TenSquare3 XBSX-labelled selected-route, Zoel Vita, and RPG Site/Steam Community platform-unspecified. None is direct Switch capture.
 
 The 390-cell live-grid equality regression now passes. Remaining gate work: complete the final review of Daily Plan and quest consumers for all November-critical data, verify the seven-day reveal boundary and conditional-state labels, confirm aggregate documentation matches the latest job-shift integration, and pass exact-head Actions smoke verification. Do not unblock December before all gates pass.
+
+
+## November 2011 player-facing readiness gate — PASS with documented evidence limits (2026-12-03)
+
+**Status: PASS.** The separate player-facing review has inspected the November Daily Plan, datebook and relevant canonical data consumers. The 390 explicit date/category classifications reconcile to the live coverage grid; this gate assesses whether the player-facing surfaces communicate the critical available information accurately without overstating source certainty.
+
+- **Daily answers:** November 1 surfaces the classroom answer (Geometric shapes) and boxed-lunch answer (California rolls); the remaining classroom dates and November 28–30 exam answers remain in the canonical answer owner and are reachable through the Answer Finder.
+- **Quest lifecycle and deadlines:** Quest 54's access, acceptance and repeated-feeding stages remain distinct. Quest 55's Quest 42/Quest 47 prerequisite conflict remains explicit, with Quest 47 only provisional in the tracker. Quest 56 uses Quest 2 as the stronger supported prerequisite; Quest 58 uses Quest 33. Quest 57 retains Assault Signal x3 and exposes contrary Fire Signal x3 wording without claiming equivalence. The conservative November 16 cutoff for Quests 30, 35, 36, 43 and 52 and the November 20 Heaven rescue deadline are surfaced separately.
+- **Books and shopping:** November 1's The Final Lesson and World Class Bugs are presented as acquisition opportunities, not proof of purchase. Croco Fur is distinct from Tanaka stock. The November 6, 13 and 20 Tanaka offer pairs and one-combo limit are surfaced; November 27 programme viewing is separated from the unitemized offer table.
+- **Jobs:** selected-route Daycare Assistant, Hospital Janitor and Tutor examples are surfaced as conditional candidates with job acceptance, stat, weather, schedule and free-slot caveats. No job acceptance or completed shift is inferred.
+- **Optional activities:** phone calls, invitation triggers, Day Invites, Nanako visits, rides and evening hangouts remain metadata-only. No scenes, dialogue, actions, reactions or outcomes are exposed.
+- **Spoilers:** the seven-day future-detail boundary is preserved. The November 1 answer regression now checks visibility at exactly seven days and suppression at eight days.
+- **Evidence limits:** no direct North American Switch capture is established. Neoseeker remains PC-labelled/indexed-only, TenSquare3 XBSX-labelled selected-route, Zoel Vita, and RPG Site/SteamSolo platform-unspecified. Weather corroboration, exhaustive ordinary shop inventories, and exhaustive Social Link candidate rosters remain incomplete and are labelled as such.
+
+This PASS is not a claim that November is an exhaustive linear walkthrough or that every source-scoped candidate is guaranteed on every save. The monthly closure gate still requires passing regression tests and a successful Actions result on the exact final branch head.

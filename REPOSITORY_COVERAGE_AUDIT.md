@@ -682,3 +682,36 @@ The September 11 Pyro Jack Doll reminder is surfaced within the date's Daily Pla
 - The October audit is loaded before the canonical coverage consumer and finalized after datebook answer data initializes. The Daily Plan and Guide coverage view use the same central classification owner.
 - Current full grid: 306 dates × 13 categories = 3,978 cells; 702 / 607 / 1,870 / 310 / 87 / 14 / 388 (not researched / indexed-unverified / verified no-entry / conditional / source conflict / save-dependent / source-cross-checked).
 - Exact-head smoke #2056 passed **1,039/1,039** on closure commit `9b595fd3fcabf773c104475ceb33e86da94956f3` ([run #2056](https://github.com/smudge3000/p0gger0n1/actions/runs/47205757087)). November is next eligible but has not been started. No deployment or PR #87 change was performed.
+
+
+## November 2011 Phase 2 central coverage reconciliation — 2026-12-03
+
+The November month audit now supplies **390 explicit date/category rows** (30 dates × 13 categories) and is loaded before the central coverage consumer. The smoke regression compares every November row against the live grid; all 390 statuses must match.
+
+| November status | Cells |
+|---|---:|
+| Not researched | 0 |
+| Indexed / unverified | 271 |
+| Verified no-entry | 48 |
+| Source conflict | 8 |
+| Source-cross-checked | 13 |
+| Conditional entry | 37 |
+| Save-dependent | 13 |
+| **Total** | **390** |
+
+The classifications preserve source-scoped omissions, conditional and save-dependent opportunities, and irreducible source conflicts. They do not claim direct North American Switch verification.
+
+**Full 3,978-cell runtime totals after November integration:**
+
+| Status | Cells |
+|---|---:|
+| Not researched | 471 |
+| Indexed / unverified | 799 |
+| Verified no-entry | 1,888 |
+| Conditional entry | 324 |
+| Source conflict | 89 |
+| Save-dependent | 19 |
+| Source-cross-checked | 388 |
+| **Total** | **3,978** |
+
+The November Daily Plan now surfaces date-specific answers, book acquisitions, Tanaka offers, selected-route job examples, quest prerequisites/rewards and critical deadlines with their source/save-state caveats. The separate player-facing readiness gate is PASS with documented evidence limits. Exact-head Actions verification remains pending; November remains OPEN and December remains BLOCKED until the regression suite and exact-head smoke both pass.

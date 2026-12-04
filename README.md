@@ -1,4 +1,4 @@
-> **Current calendar gate (2026-12-03):** November 2011 is in Phase 2 implementation and remains OPEN. Its 390 explicit date/category classifications now reconcile to the live coverage grid; the separate player-facing readiness audit and exact-head passing Actions verification remain pending. December remains BLOCKED until November closes. Current full-grid totals: **471 not researched, 799 indexed/unverified, 1,888 verified no-entry, 324 conditional, 89 source conflicts, 19 save-dependent and 388 source-cross-checked**.
+> **Current calendar gate (2026-12-03):** November 2011 is in Phase 2 implementation and remains OPEN. Its 390 explicit date/category classifications now reconcile to the live coverage grid; the separate player-facing readiness gate has PASS with documented evidence limits; exact-head passing Actions verification remains pending. December remains BLOCKED until November closes. Current full-grid totals: **471 not researched, 799 indexed/unverified, 1,888 verified no-entry, 324 conditional, 89 source conflicts, 19 save-dependent and 388 source-cross-checked**.
 
 # Inaba Log
 
@@ -32,7 +32,7 @@ The user has explicitly authorized Phase 2 to finish November, followed by Decem
 
 The Daily Plan now surfaces November's critical answer, deadline, book, Tanaka, job-shift and quest information with the documented source and save-state caveats. Quest 55's Quest 42/Quest 47 prerequisite remains unresolved; Quest 57 retains the Assault Signal/Fire Signal wording disagreement. These are not to be silently normalized. Optional hangouts, invitations and outings remain metadata-only.
 
-The remaining November gates are the final player-facing readiness PASS, consistent documentation, passing regression tests and a passing GitHub Actions run on the exact final branch head. November remains OPEN and December remains BLOCKED until all gates pass. The latest failed run (#2154) reported 1,053/1,054 checks, with only the case-sensitive California rolls assertion failing. The test was corrected to compare case-insensitively and an explicit seven-day/eight-day November answer-visibility check was added in commit `5f7e45a2a321c4fcea5e297a132a1f5488e2a158`; exact-head verification is pending.
+The player-facing readiness gate now PASSes with documented evidence limits. Remaining November gates are passing regression tests and a passing GitHub Actions run on the exact final branch head. November remains OPEN and December remains BLOCKED until all gates pass. The latest failed run (#2154) reported 1,053/1,054 checks, with only the case-sensitive California rolls assertion failing. The test was corrected to compare case-insensitively and an explicit seven-day/eight-day November answer-visibility check was added in commit `5f7e45a2a321c4fcea5e297a132a1f5488e2a158`; exact-head verification is pending.
 
 ## Latest November evidence reconciliation — 2026-12-03
 

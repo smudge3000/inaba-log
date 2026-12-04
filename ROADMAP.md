@@ -8,7 +8,7 @@
 - The Daily Plan surfaces the November answers, deadlines, book acquisitions, itemized Tanaka offers, selected-route job examples and quest conflict notes. The seven-day boundary is being tested specifically against November 1 answers.
 - Quest 55 remains Quest 42 versus Quest 47; the tracker retains Quest 47 only as provisional. Quest 57 retains Assault Signal x3 while documenting Fire Signal x3 as contrary guide wording. Do not assert equivalence.
 - Optional activities remain metadata-only. Preserve platform/source labels and non-exhaustive selected-route caveats. Do not discover new guides or use videos.
-- **Remaining closure gates:** complete the separate player-facing readiness review, reconcile documentation, pass regression tests, and verify a passing Actions run on the exact final head. November remains OPEN; December remains BLOCKED until then.
+- **Player-facing readiness: PASS with documented evidence limits.** Remaining closure gates: pass regression tests and verify a passing Actions run on the exact final head. November remains OPEN; December remains BLOCKED until then.
 - The previous exact-head run #2154 failed 1,053/1,054 only on a case-sensitive California rolls test assertion. That assertion has been made case-insensitive and a specific seven-day/eight-day November answer visibility regression check has been added. Verification on the updated head is pending.
 
 ## Historical November Phase 1 research direction — superseded by Phase 2
