@@ -1,3 +1,8 @@
+
+
+## Persona research checkpoint — grouped base levels 49–70 active
+
+The latest reconciled Persona research coverage remains **113/205**, with **92 remaining**. The 49–70 range is being treated as one grouped research batch. Preliminary source checks have begun, but no profile in that range has yet met the full research standard and none is credited toward coverage. The original 90 canonical profiles remain unchanged. The batch remains open pending complete profile fields, skill effects/costs/targets, inheritance eligibility, acquisition gates, normal/special fusion evidence, skill-card details, and applicable Social Link/evolution prerequisites. Source-reported recipe counts must not be represented as complete recipe lists. No app data, UI, tests or save structures changed.
 # Inaba Log — Full-Game Research Database and Integration Plan
 
 **Status:** Research foundation / architecture audit  
