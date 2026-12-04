@@ -489,7 +489,7 @@ Date-specific Social Link Study markers and special school/homework events are i
 
 The existing foundation must be preserved: 90 detailed profiles, 115 summary-only Persona index entries, 183 natural-skill definitions, 598 natural progression rows, 6,160 normal recipes for 88 in-range results, and two fixed special recipes. These counts describe the current canonical data, not the expanded research completion state.
 
-The prior text-only batch of 11 profiles at base levels 41–44 is carried forward as complete and must not be repeated. The new research log, PERSONA_DATABASE_RESEARCH.md, records that batch and the next two level-45 profiles. One additional natural skill definition absent from the current skill catalogue has been identified.
+The prior text-only batch of 11 profiles at base levels 41–44 is carried forward as complete and must not be repeated. The new research log, PERSONA_DATABASE_RESEARCH.md, records that batch and the next five profiles across levels 45–46. One additional natural skill definition absent from the current skill catalogue has been identified.
 
 ### Required all-205 research sequence
 
@@ -517,7 +517,7 @@ The prior text-only batch of 11 profiles at base levels 41–44 is carried forwa
 - Existing detailed profiles in canonical data: 90.
 - Additional profiles carried forward from the previous text-only batch: 11.
 - New profiles researched in the current log: 2.
-- Profile research covered to date: 103 of 205, counting the prior text-only batch.
+- Profile research covered to date: 106 of 205, counting the prior text-only batch.
 - Remaining profiles not yet researched: 102.
 - New natural progression rows in the current level-45 batch: 14.
 - New natural-skill definition identified: 1.
@@ -525,4 +525,11 @@ The prior text-only batch of 11 profiles at base levels 41–44 is carried forwa
 - Skill-card normalization, inheritance edge cases, worked chains and the separate fusion-mechanics workstream remain incomplete.
 - Canonical data remains unchanged; the research log is documentation, not application data.
 
+## Persona research checkpoint — 2026-12-04 (level 46 complete)
+
+The current research log now covers 106 of 205 profiles when the 11 previously completed text-only profiles are included: 90 existing canonical profiles, 11 carried-forward profiles from levels 41–44, two newly researched profiles at level 45 and three at level 46. The canonical profile module still contains 90 records; no data integration has occurred.
+
+The level-45 and level-46 research adds 35 natural progression rows and identifies seven natural-skill definitions absent from the existing catalogue. The five newly researched profiles have 653 source-reported normal recipe pairs in total. Full pair extraction and formula validation remain open. Skill-card normalization, inheritance edge cases, worked inherited-skill chains and the separate fusion-mechanics workstream remain open.
+
+The next research batch is the four unresearched profiles at base level 47. See PERSONA_DATABASE_RESEARCH.md for the detailed notes and source caveats. Do not repeat the completed level-41–46 profiles.
 
