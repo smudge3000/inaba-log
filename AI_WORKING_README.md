@@ -2818,3 +2818,8 @@ The three level-55 Fortune forms now have separate P4G profile extractions for s
 ## Level-56–70 natural-skill progression addendum — 2026-12-04
 
 Innate skill lists and natural learned-skill names/levels are now transcribed for all 39 standalone profiles in the 56–70 interval. See section 28 of PERSONA_DATABASE_RESEARCH.md. This is a single-source progression index, not a completed skill-definition/effect crosswalk. Remaining profile checklist work includes skill costs/effects, inheritance restrictions, skill-card acquisition, Persona availability/acquisition, and complete fusion recipes. No profile promotion or count change.
+
+
+## Skill catalogue audit addendum — 2026-12-04
+
+The 39 level-56–70 natural-skill progressions contain 121 unique skill names. Exact-name comparison with the existing 183-entry `data/persona-skills.js` finds 58 present and 63 missing. Section 29 of PERSONA_DATABASE_RESEARCH.md records all 63 missing names. The catalogue was read-only; do not modify canonical data or code under the current authorization. All 39 profiles remain partial until the missing definitions and the remaining profile checklist fields are researched.

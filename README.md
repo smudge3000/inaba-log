@@ -876,3 +876,8 @@ The three level-55 Fortune forms in the grouped roster row now have separate P4G
 ## Level-56–70 natural-skill index — 2026-12-04
 
 Innate skills and natural learn levels have now been transcribed from the VelvetCalc P4G pages for all 39 standalone level-56–70 profiles. The new index is in section 28 of PERSONA_DATABASE_RESEARCH.md. Skill effect/cost definitions, inheritance restrictions, card/acquisition routes and full high-count recipe lists remain separate open checklist items; this extraction does not complete any profile. Batch counts remain unchanged.
+
+
+## High-level skill catalogue gap — 2026-12-04
+
+The 39 profile progression tables contain 121 unique skill names; only 58 are present in the existing 183-entry `data/persona-skills.js` catalogue, while 63 definitions are missing. The exact missing list is in section 29 of PERSONA_DATABASE_RESEARCH.md. The catalogue was inspected read-only and not modified. All 39 profiles remain partial until those skill definitions and the other checklist requirements are researched.

@@ -3616,3 +3616,8 @@ The existing registered Megami Tensei Wiki was reused for three separate Persona
 ## Level-56–70 natural-skill progression index — 2026-12-04
 
 All 39 registered VelvetCalc P4G profile pages in the 56–70 band were opened at their natural-skill sections. The innate skill lists and learned-skill names/levels are transcribed in section 28 of PERSONA_DATABASE_RESEARCH.md. This is single-source profile progression extraction; it is not a complete skill-definition/effect crosswalk and is not an independent MTWildwood skill audit. Do not promote profiles until each referenced skill's definition and the remaining acquisition, inheritance, card and recipe requirements are reconciled.
+
+
+## High-level Persona skill catalogue gap — 2026-12-04
+
+The section-28 progression index was compared against the existing `data/persona-skills.js` catalogue (183 definitions, file header describes Persona base levels 1–40). The 39 level-56–70 profile progressions contain 121 unique skill names: 58 are present and 63 are absent. The exact missing-name list and checklist requirements are recorded in section 29 of PERSONA_DATABASE_RESEARCH.md. This was a read-only audit; no canonical skill data was changed. Do not treat a name-only progression index as a completed skill-definition or inheritance audit.

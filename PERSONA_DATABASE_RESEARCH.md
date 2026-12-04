@@ -1547,3 +1547,18 @@ The natural-skill tables on all 39 VelvetCalc P4G profile pages in the 56–70 b
 This index is transcribed from the profile pages and has not been independently checked line by line against the MTWildwood skill tables for all 39. The 38/39 MTWildwood comparison in section 24 covers base level, Arcana, five stats and seven affinities only. Skill definitions/effects, inheritance restrictions, skill-card routes, acquisition routes and full recipe lists remain separate checklist items. The index is a research extraction, not profile completion.
 
 **Completion effect: none.** The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding. Overall coverage remains 113/205.
+
+
+## 29. Natural-skill catalogue crosswalk — 63 missing definitions (2026-12-04)
+
+The 39-row progression index in section 28 was compared by exact skill name against the existing read-only canonical catalogue at `data/persona-skills.js`. That file contains 183 skill definitions and its header describes coverage for Persona base levels 1–40. Across the 39 level-56–70 profiles, the progression index contains **121 unique skill names**: **58** already exist in the catalogue and **63** do not.
+
+**Missing from `data/persona-skills.js` (63):**
+
+Absorb Fire; Absorb Physical; Absorb Wind; Aeon Rain; Akasha Arts; Amrita; Arms Master; Arrow Rain; Auto-Masuku; Auto-Mataru; Blight; Brave Blade; Bufudyne; Deathbound; Debilitate; Elec Amp; Endure Dark; Endure Light; Enduring Soul; Evade Physical; Garudyne; God's Hand; Growth 3; Heat Riser; High Counter; Ice Amp; Invigorate 3; Mabufudyne; Magarudyne; Mahamaon; Makarakarn; Mamudoon; Maragidyne; Marakunda; Maziodyne; Mediarahan; Megidola; Megidolaon; Mustard Bomb; Myriad Arrows; Null Exhaust; Null Light; Null Physical; Poison Arrow; Primal Force; Ragnarok; Rainy Death; Rebellion; Regenerate 3; Repel Elec; Repel Light; Repel Wind; Revolution; Samarecarm; Samsara; Spell Master; Tempest Slash; Thunder Reign; Vicious Strike; Virus Wave; Vorpal Blade; Wind Amp; Wind Break.
+
+This is a name-presence comparison only. It does not create or infer any missing definitions. Before any profile can be marked complete, each missing skill needs its own P4G evidence for category/element, target, cost, power, hits, accuracy, ailment rates, effect, inheritance eligibility and source/platform status where applicable. The existing 58 definitions also need exact profile-use validation; name presence alone does not prove that every effect or inheritance restriction is correct for every profile.
+
+**Scope respected:** `data/persona-skills.js` was read for audit only and was not modified. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
+
+**Completion effect: none.** All 39 profiles remain partial. The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding; overall coverage remains 113/205.
