@@ -739,3 +739,8 @@ The level-45 and level-46 research adds 35 natural progression rows and identifi
 
 The next research batch is the four unresearched profiles at base level 47. See PERSONA_DATABASE_RESEARCH.md for the detailed notes and source caveats. Do not repeat the completed level-41–46 profiles.
 
+
+
+## Persona research coverage update — 2026-12-04 (level 47)
+
+The Persona research denominator remains **205**. Research coverage is **110/205**: 90 existing canonical profiles, 11 carried forward from the prior text-only batch, and nine additional researched profiles across levels 45–47. **95 profiles remain.** The level-47 batch adds 26 natural progression rows, six missing natural-skill definitions and 699 source-reported normal recipe pairs; full extraction/validation remains incomplete. The research-only crosswalk now includes 23 Arcana Rank-10 Social Link reward Personas and seven party-member Persona evolution chains. These are required profile subsets, not additional denominator entries. The canonical Persona index remains at 90 profiles and the application modules remain unchanged.
