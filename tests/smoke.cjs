@@ -1533,6 +1533,26 @@ check("December formal classifications reconcile exactly with the central covera
 check("December fixed skips remain not applicable rather than verified no-entry",a.decemberMonthClosureAudit.notApplicableCells.length===52&&a.decemberMonthClosureAudit.notApplicableCells.every(x=>x.applicability==="not_applicable"&&!a.decemberMonthClosureAudit.dateCells.some(c=>c.date===x.date&&c.category===x.category)));
 check("December source limitations, seasonal invite lifecycle and metadata-only spoiler boundary remain explicit",a.decemberMonthClosureAudit.sourceConflictRegister.some(x=>x.dates.includes("2011-12-23"))&&a.decemberMonthClosureAudit.dateCells.find(x=>x.date==="2011-12-23"&&x.category==="invitationTriggers")?.status==="save_dependent"&&a.decemberMonthClosureAudit.scope.spoilerBoundary.includes("metadata-only")&&a.decemberMonthClosureAudit.sourceIds.includes("tenSquareDecemberXbsx"));
 check("December closure audit loads before central coverage and is cached offline",html.includes('./data/december-13-category-month-closure-audit.js')&&html.indexOf('./data/december-13-category-month-closure-audit.js')<html.indexOf('./data/calendar-coverage-audit.js')&&sw.includes('./data/december-13-category-month-closure-audit.js'));
+const decemberSavedDate=a.state.date;
+a.setDate("2011-12-01");
+const december1DailyPlan=a.spoilerSafeHtml(a.dailyPlanDatebookContent("2011-12-01"));
+check("December Daily Plan uses a clearly labelled partial datebook instead of the generic no-record branch",december1DailyPlan.includes("Partial datebook")&&december1DailyPlan.includes("Calendar coverage audit")&&december1DailyPlan.includes("Not independently verified"));
+check("December canonical classroom/exam answers are surfaced in the matching Daily Plan",a.answerRows("2011-12-01").length>0&&december1DailyPlan.includes("School and cooking answers"));
+a.setDate("2011-12-22");
+const december22DailyPlan=a.spoilerSafeHtml(a.dailyPlanDatebookContent("2011-12-22"));
+check("December 22 recommended event cutoff and December 24 absolute rescue deadline remain distinct in the Daily Plan",december22DailyPlan.includes("Recommended dungeon-clear cutoff for Christmas Eve plans")&&december22DailyPlan.includes("Absolute dungeon rescue deadline")&&december22DailyPlan.includes("not the absolute rescue deadline"));
+a.setDate("2011-12-16");
+const december23Visible=a.spoilerSafeHtml(a.dailyPlanDatebookContent("2011-12-23"));
+a.setDate("2011-12-15");
+const december23Hidden=a.spoilerSafeHtml(a.dailyPlanDatebookContent("2011-12-23"));
+check("December seasonal invitation metadata appears within seven days and remains hidden at eight days",december23Visible.includes("Seasonal date-invitation trigger")&&december23Visible.includes("receipt")&&december23Hidden.includes("SPOILER ZONE")&&!december23Hidden.includes("Seasonal date-invitation trigger"));
+a.setDate("2011-12-08");
+const december8DailyPlan=a.spoilerSafeHtml(a.dailyPlanDatebookContent("2011-12-08"));
+check("December job examples and Fusion Forecast retain conditional and indexed-unverified labels",december8DailyPlan.includes("Tutor")&&december8DailyPlan.includes("Selected-route XBSX guide example only")&&december8DailyPlan.includes("exact effect is not freshly verified"));
+a.setDate("2011-12-27");
+const decemberFixedSkipPlan=a.spoilerSafeHtml(a.dailyPlanDatebookContent("2011-12-27"));
+check("December 27–30 render as fixed calendar skips, not ordinary empty days",decemberFixedSkipPlan.includes("Fixed calendar skip")&&decemberFixedSkipPlan.includes("not a verified no-entry day"));
+a.setDate(decemberSavedDate);
 check("October's Privespa chronology is registered as supplementary Japanese date/slot evidence",sources.includes("| `privespaOctober` |")&&a.octoberMonthClosureAudit.sourceIds.includes("privespaOctober"));
 
 const failed=checks.filter(x=>!x.ok);
