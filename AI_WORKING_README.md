@@ -6,7 +6,7 @@ The active Persona research target is the **complete 205-Persona Persona 4 Golde
 
 - Preserve the existing 90 detailed profile records and 115 summary-only index entries.
 - Carry forward the 11 profiles researched in the previous text-only batch at base levels 41–44; do not repeat them.
-- The next profile batch begins at base level 45. Current detailed research notes are in [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md).
+- The next profile batch begins at base level 47. Current detailed research notes are in [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md).
 - Keep detailed Persona names, stats, abilities, acquisition routes and other game spoilers out of ordinary chat progress updates. Give the user plain-language progress, coverage, gaps and the next continuation prompt.
 - Use only the English-language sources already registered in SOURCES.md. Do not add sources, use videos or creator playthroughs, or claim direct North American Nintendo Switch verification without evidence.
 - Research all natural skills and progression, acquisition/prerequisites, normal and fixed special fusion recipes, skill cards and acquisition, inheritance categories/restrictions/edge cases, worked inherited-skill chains, and remaining fusion mechanics as a separately scoped workstream.
@@ -2752,4 +2752,12 @@ The successful exact data/test checkpoint is `2d023b08c021a9dfdc4eefcd23b164dfa6
 The Golden Calendar source detail has also been reconciled: its December 23 schedule marks the last day to fulfil a separate optional-dungeon unlock prerequisite; retain that as a spoiler-safe missable reminder, separate from the Christmas invitation prompt, December 22 recommended clear cutoff and December 24 absolute deadline. Its Fusion Forecast table labels December 11 as Monday even though the date is Sunday; the audit uses the date key and records this weekday error. The Points and Stats table independently lists December 1/2 exam answers and December 9/10/17/21 classroom answers; the Schedule marks December 3 as the final exam day.
 
 The page's explicit caveat remains in force: it is based on the Japanese Persona 4 Golden complete guidebook, is marked as needing research, and warns about date/availability discrepancies. It is supplementary evidence, not direct North American Switch capture. IGN remains the primary practical reference and tie-breaker whenever its relevant day page is accessible; no IGN claim is invented where the page is inaccessible.
+
+## Persona research checkpoint — 2026-12-04 (level 46 complete)
+
+The current research log now covers 106 of 205 profiles when the 11 previously completed text-only profiles are included: 90 existing canonical profiles, 11 carried-forward profiles from levels 41–44, two newly researched profiles at level 45 and three at level 46. The canonical profile module still contains 90 records; no data integration has occurred.
+
+The level-45 and level-46 research adds 35 natural progression rows and identifies seven natural-skill definitions absent from the existing catalogue. The five newly researched profiles have 653 source-reported normal recipe pairs in total. Full pair extraction and formula validation remain open. Skill-card normalization, inheritance edge cases, worked inherited-skill chains and the separate fusion-mechanics workstream remain open.
+
+The next research batch is the four unresearched profiles at base level 47. See PERSONA_DATABASE_RESEARCH.md for the detailed notes and source caveats. Do not repeat the completed level-41–46 profiles.
 
