@@ -379,3 +379,46 @@ The 390-cell live-grid equality regression now passes. Remaining gate work: comp
 - **Evidence limits:** no direct North American Switch capture is established. Neoseeker remains PC-labelled/indexed-only, TenSquare3 XBSX-labelled selected-route, Zoel Vita, and RPG Site/SteamSolo platform-unspecified. Weather corroboration, exhaustive ordinary shop inventories, and exhaustive Social Link candidate rosters remain incomplete and are labelled as such.
 
 This PASS is not a claim that November is an exhaustive linear walkthrough or that every source-scoped candidate is guaranteed on every save. The monthly closure gate still requires passing regression tests and a successful Actions result on the exact final branch head.
+
+
+## December 2011 player-facing walkthrough readiness review — IN PROGRESS (2026-12-04)
+
+**Status: NOT PASSED.** This review is separate from the December 351-row formal classification and central coverage integration. It inventories the existing canonical data and current Daily Plan consumers; it does not infer personal save state or claim direct North American Switch verification.
+
+### Executive finding
+
+The current Daily Plan has no December datebook records. `dailyPlanRecord(date)` returns records only through November. December dates therefore enter the generic partial-daybook branch, which shows broad weather/time availability but returns before rendering the date-specific answer cards, milestones, missables, invitation metadata, job candidates, Fusion Forecast detail, source-confidence rows and 13-category coverage audit. The separate Answers and reference pages remain accessible, but the information is not surfaced in the relevant December day view.
+
+The existing `late-calendar.js` contains December schedule flags and rank-choice references. Those values trace to the Japanese-guidebook-derived Golden Calendar and are not active English-source verification. Do not present those time-slot or weather values as verified Switch facts. The research-only `late-calendar-research.js` is not loaded by the player app and contains mixed-source material, including excluded Japanese-guidebook-derived claims. Use the formal December audit and its explicitly registered English-source limits as the integration boundary.
+
+### Readiness inventory
+
+| Required feature | Finding | Evidence / limitation |
+|---|---|---|
+| Critical deadlines and missables | **Partial / present but buried** | The global milestone list includes Dec3 and Dec5 save reminders and the Dec24 absolute dungeon deadline. It does not yet surface the Dec22 conservative Christmas-event cutoff or the separate Dec23 route/Marie prerequisite checkpoint. December's formal audit retains the three distinct date meanings and the Dec23/24 destination conflict. The Daily Plan currently skips its date-specific renderer for December. |
+| Classroom and exam answers | **Ready in data; present but buried in the Daily Plan** | Canonical answer records exist for Dec1–3, Dec9, Dec10, Dec17 and Dec21. The no-record branch returns before `answerRows(date)` and `answerCards`, so the answers are not surfaced in the date-specific Daily Plan. |
+| Story choices and dialogue | **Missing / insufficiently evidenced** | No complete, source-verified December choice-by-choice walkthrough has been integrated. Do not invent prompts, options or effects. Keep consequential decision dates as spoiler-safe save reminders only until the evidence and spoiler policy permit exact content. |
+| Quest lifecycle and deadlines | **Partial** | The general quest journal and save-state-aware accepted/collected deadline renderer exist. A December-specific activation-to-item-acquisition-to-turn-in-to-reward walkthrough is not integrated into the Daily Plan. The deadline reminders must remain conditional on the player's saved quest status. |
+| Marie / Aeon prerequisite | **Partial / buried** | Existing December sources record general Dec8–23 availability and Rank 10 before dungeon clear. The exact last usable slot is route/clear dependent; Dec22 is a conservative Christmas-event cutoff, not a universal Marie hard deadline. This condition is not currently surfaced in the December Daily Plan. |
+| Persona and encounter preparation | **Partial** | Generic Persona, fusion, skill and combat references exist. No complete date-linked December preparation plan is integrated. Do not assume the player's roster, level, inventory or dungeon state. |
+| Social Link and ordinary daily candidates | **Partial / source-limited** | The existing sources contain selected-route and per-link candidates, with XBSX/Vita/PC/platform-unspecified labels. There is no direct North American Switch date-by-date capture. Candidate availability must remain conditional, not guaranteed. |
+| Optional hangouts, invitations and outings | **Partial; metadata-only** | The existing audit has candidate dates and separate trigger/receipt/acceptance/event/completion states. The current Daily Plan does not surface December metadata. Never add scene, dialogue, action, reaction or narrative-outcome content. |
+| Fusion Forecast | **Partial / indexed-unverified** | Eleven positive dates remain prior indexed evidence. The registered TenSquare3 page body was inaccessible in the Phase 1 exit pass; missing rows are not universal no-entry. Do not present exact effects as newly cross-checked. |
+| Books and shop stock | **Source-scoped no-entry / partial** | No new December book acquisition or Tanaka offer is indexed in the consulted complete tables. No dated ordinary inventory snapshot exists for Daidara, Shiroku Store or Shiroku Pub. Do not imply shops are closed or standing stock is empty. |
+| Job shifts | **Partial / conditional** | Six selected-route examples are indexed. Weekday, weather, stat, accepted-job, time-slot and story-state conditions remain. The examples do not establish availability on unlisted dates or completion. |
+| Weather and time slots | **Not verified for active English-source pass** | Existing December schedule/weather values are guidebook-derived and excluded from active English-source verification. Keep them labelled unverified; do not present them as direct Switch facts. |
+| Date-specific walkthrough references | **Partial** | Neoseeker is indexed/retrieval-limited; TenSquare3 is XBSX-labelled selected-route/shared Golden; Zoel is Vita-labelled; Quest Compendium is partially checked. No direct North American Switch capture is established. |
+
+### Focused UI work authorized by the readiness findings
+
+1. Add a December datebook fallback that allows the existing Daily Plan renderer to show canonical answer rows, the current formal coverage audit, source confidence and spoiler-safe date metadata rather than falling back to the generic no-entry branch.
+2. Surface the Dec22 conservative event-preservation cutoff, Dec23 route/Marie prerequisite checkpoint and Dec24 absolute dungeon deadline as distinct reminders. Do not label Dec23 a universal hard deadline.
+3. Show only evidence-backed missable and invitation metadata within the seven-day window. Keep invitation eligibility, trigger, receipt, acceptance, event availability and completion distinct.
+4. Display the 11 Fusion Forecast dates only with the prior-indexed/unverified caveat; do not promote the inaccessible forecast body to a verified effect list.
+5. Keep job candidates conditional and display their accepted-job/stat/weather/slot/story prerequisites. Do not turn selected-route examples into guaranteed shifts.
+6. Do not surface Japanese-guidebook-derived December weather or schedule values as verified English-source findings.
+7. Keep the seven-day future-detail boundary and metadata-only optional activity policy intact.
+
+### Remaining readiness gate
+
+The December Daily Plan has not yet received the focused fallback/reminder update, and no mobile/accessibility visual QA has been performed. After the targeted UI work, rerun the relevant regression checks and inspect the final rendered output in the test harness. This review remains **NOT PASSED** until the critical information is surfaced correctly, the evidence gaps remain visible, and the spoiler/save-state checks pass.
