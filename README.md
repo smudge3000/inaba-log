@@ -826,3 +826,8 @@ The detailed Persona research log now includes a direct crosswalk of registered 
 ## Current Persona research status — 2026-12-04
 
 The active Persona research batch is the grouped base-level 49–70 roster. Its denominator is 57 roster rows / 59 distinct Persona forms because one level-55 party evolution row groups three forms. Current status: 18 partially reviewed rows, 39 row-level full audits remaining (41 individual-form audits after expanding that grouped row), and 0 fully researched profiles in this batch. Overall coverage remains 113/205. See PERSONA_DATABASE_RESEARCH.md section 19 for the reconciliation and source limitations. Do not begin implementation or UI changes as part of this research task.
+
+
+## Persona 49–53 combat-profile extraction — 2026-12-04
+
+The research log now contains a source-transcribed combat-profile layer for nine existing partially reviewed profiles in the 49–53 base-level interval: five base stats, seven affinities, innate/natural skills with exact levels, skill costs/effects/targets, inheritance labels, source-reported recipe counts and visible recipe coverage. This is not full profile completion: seven profiles expose only the easiest 25 of larger recipe sets, and independent corroboration, individual skill inheritance restrictions, full acquisition conditions, complete skill-card routes and Social Link/evolution prerequisites remain open. Batch status remains 0 fully researched, 18 partially reviewed roster rows, 39 roster rows requiring full audits (41 individual-form audits after expanding the grouped evolution row); overall coverage remains 113/205. No canonical data, app/UI, tests, save structures, PRs or deployments changed; no tests were run.
