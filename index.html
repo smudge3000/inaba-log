@@ -212,6 +212,7 @@ function dailyPlanSocialAnswerReferences(date){
 }
 function dailyPlanDatebookContent(d){
  const record=dailyPlanRecord(d);
+ if(typeof decemberMonthClosureAudit!=='undefined'&&decemberMonthClosureAudit.scope.fixedSkippedDates.includes(d))return '<section class="daily-plan-section daily-plan-daybook"><h3>Fixed calendar skip</h3><p>No player-controlled daily slots occur on this fixed story time-skip label. This is not a verified no-entry day.</p></section>';
  if(spoilerFar(d)){
   return '<section class="daily-plan-section daily-plan-daybook"><h3>Things happening today</h3>'+spoilerNotice('Daily activity details, including missable opportunities and their conditions, remain hidden beyond seven in-game days. Details become available when the date enters the seven-day window.')+'</section>';
  }
