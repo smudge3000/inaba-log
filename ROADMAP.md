@@ -34,9 +34,12 @@ This phase authorizes documentation/research notes only. Do not alter canonical 
 
 This closes December's current research/readiness work with its evidence limitations visible. It does not authorize the separate player-informed UI/content phase; wait for the user's explicit task/authorization before starting that work.
 
+
+> **Status precedence (2026-12-04):** December 2011 is CLOSED under the closure summary immediately above, with documented evidence limitations. Older December Phase 2 checkpoints retained below are historical snapshots and are superseded by that closure record. Do not treat their stale OPEN / NOT PASSED wording or old gap counts as current. Manual accessibility/browser QA remains a separate outstanding follow-up; it does not reopen December. The active workstream is the all-205 Persona database research described below.
+
 ---
 
-# Current December 2011 status — 2026-12-04
+# Historical December 2011 status — 2026-12-04
 
 **Formal research gate: PASS. Player-facing walkthrough readiness: NOT PASSED. December remains OPEN.**
 
