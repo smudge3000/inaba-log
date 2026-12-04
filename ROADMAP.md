@@ -1,6 +1,20 @@
 > **Current calendar gate (2026-12-03):** November 2011 is in Phase 2 implementation and remains OPEN. Its 390 explicit date/category classifications now reconcile to the live coverage grid; the separate player-facing readiness audit and exact-head passing Actions verification remain pending. December remains BLOCKED until November closes. Current full-grid totals: **471 not researched, 799 indexed/unverified, 1,888 verified no-entry, 324 conditional, 89 source conflicts, 19 save-dependent and 388 source-cross-checked**.
 
-# Current research direction — November 2011 (2026-12-03)
+## Active November Phase 2 implementation — 2026-12-03
+
+- The user explicitly authorized Phase 2 to finish November, followed by December Phase 1.
+- The November matrix contains **390/390 explicit date/category classifications** across 30 dates and 13 categories, with zero `not_researched` cells. The live central coverage grid matches all 390 rows.
+- The full 3,978-cell runtime totals are **471 not researched, 799 indexed/unverified, 1,888 verified no-entry, 324 conditional, 89 source conflicts, 19 save-dependent and 388 source-cross-checked**.
+- The Daily Plan surfaces the November answers, deadlines, book acquisitions, itemized Tanaka offers, selected-route job examples and quest conflict notes. The seven-day boundary is being tested specifically against November 1 answers.
+- Quest 55 remains Quest 42 versus Quest 47; the tracker retains Quest 47 only as provisional. Quest 57 retains Assault Signal x3 while documenting Fire Signal x3 as contrary guide wording. Do not assert equivalence.
+- Optional activities remain metadata-only. Preserve platform/source labels and non-exhaustive selected-route caveats. Do not discover new guides or use videos.
+- **Remaining closure gates:** complete the separate player-facing readiness review, reconcile documentation, pass regression tests, and verify a passing Actions run on the exact final head. November remains OPEN; December remains BLOCKED until then.
+- The previous exact-head run #2154 failed 1,053/1,054 only on a case-sensitive California rolls test assertion. That assertion has been made case-insensitive and a specific seven-day/eight-day November answer visibility regression check has been added. Verification on the updated head is pending.
+
+## Historical November Phase 1 research direction — superseded by Phase 2
+
+The source-reconciliation notes below are retained as provenance. Their historical statements that the 390-row matrix or central coverage reconciliation were pending are superseded by the active Phase 2 status above. Do not follow old research-only instructions as current work direction.
+
 
 **TL;DR:** Finish November using only the English-language guide websites already in `SOURCES.md`. Do not expand the bibliography. IGN is accepted as a practical reference. No video/creator-playthrough evidence. November stays OPEN; December stays BLOCKED.
 
