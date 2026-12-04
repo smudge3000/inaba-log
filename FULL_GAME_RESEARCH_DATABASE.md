@@ -6,7 +6,7 @@
 **Branch lineage:** `research/full-game-database-foundation`; PR #87 remains separate and untouched  
 **Last audited:** 2026-12-03
 
-**Current reconciled baseline (2026-12-03):** 306 dates × 13 categories = **3,978 cells**. Status totals (not researched / indexed-unverified / verified no-entry / conditional / source conflict / save-dependent / source-cross-checked): **471 / 799 / 1,888 / 324 / 89 / 19 / 388**. The 42-date early block (546 cells) is **462 / 8 / 41 / 6 / 4 / 0 / 25**; the 192-date May 23–November 30 block (2,496 cells) is now **9 / 753 / 1,171 / 237 / 82 / 16 / 228** after the November Phase 2 classifications; the 72-date late block (936 cells) remains **0 / 38 / 676 / 81 / 3 / 3 / 135**. Earlier aggregate snapshots retained below are historical and superseded by this full-application reconciliation.
+**Current reconciled baseline (2026-12-04):** 306 dates × 13 categories = **3,978 cells**. Status totals (not researched / indexed-unverified / verified no-entry / conditional / source conflict / save-dependent / source-cross-checked): **563 / 836 / 1,750 / 348 / 89 / 20 / 372**. December Phase 2 remains active and open: 351 applicable cells, 92 not researched; 52 fixed skips remain separately not applicable. The separate player-facing readiness gate is NOT PASSED. The 42-date early block (546 cells) is **462 / 8 / 41 / 6 / 4 / 0 / 25**; the 192-date May 23–November 30 block (2,496 cells) is now **9 / 753 / 1,171 / 237 / 82 / 16 / 228** after the November Phase 2 classifications; the 72-date late block (936 cells) remains **0 / 38 / 676 / 81 / 3 / 3 / 135**. Earlier aggregate snapshots retained below are historical and superseded by this full-application reconciliation.
 
 ## Player-facing walkthrough completeness — permanent requirement (2026-12-03)
 
@@ -30,13 +30,13 @@ April's 260-cell first-pass category review remains open. The current follow-up:
 
 This does not close April or change the 3,978-cell aggregate. Before May 1–22, finish source-scoped closure checks for ordinary candidates, optional outings, missables, classroom/cooking, job shifts and walkthrough references. Bookstore stock/prices and Golden Shiroku Store stock/prices are now itemized; purchase, exchange and reading remain separate player actions. Do not promote selected-route omissions to absence or claim direct North American Switch verification.
 
-## Current monthly closure status — 2026-12-03
+## Current monthly closure status — 2026-12-04
 
 - April and May remain strictly deferred by the user; neither is marked complete by omission.
-- June 2011 is closed at 390/390 date/category cells with zero applicable not-researched cells. Do not reopen it.
-- July 2011 is closed at 403/403 date/category cells with zero applicable not-researched cells. See `data/july-13-category-month-closure-audit.js` for the 13-category breakdown, 18 source-conflict cells, source limitations and item/acquisition reconciliation.
-- August 2011 is the next eligible monthly research batch. Keep the one-entire-month-per-chat rule.
-- No application implementation, player save, localStorage/save schema, PR #87, merge or deployment was changed.
+- June and July remain closed; August's research closure and player-facing readiness review are complete; September is closed at 390/390 with readiness PASS; October is closed at 403/403 with readiness PASS; November is CLOSED.
+- December 2011 Phase 2 is the only active monthly batch. Its formal matrix has 92 not-researched cells and its separate player-facing readiness gate is NOT PASSED. Do not close December by converting incomplete-index omissions or inaccessible pages into absences.
+- After December genuinely closes, the user wants a separate player-informed UI/content improvement pass, followed later by the remaining full-game research. That sequence is queued, not active.
+- PR #87 remains untouched; no merge, deployment or publication is authorized.
 
 ## 1. Purpose and scope authority
 

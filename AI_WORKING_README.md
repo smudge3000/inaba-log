@@ -2666,3 +2666,16 @@ This dated status note supersedes older historical checkpoint statements elsewhe
 - Latest documentation commits before this status note: SOURCES 1509d22c0ae0d144cadf29ec5af6a90cc2bda0d2, ROADMAP 8d79b1f64ef5f87510482705634b05c2a06665f2, README 6b861581e2fe133c9b11ea2c631667492e383061.
 - Actions #2168 on 322c72a2295f7e93d79bcdc003aef8737300ac24 failed 1,054/1,055 on one stale assertion expecting November Phase 2 active and December blocked. Do not rerun or repair tests during Phase 1.
 - Phase 2 has not been started or authorized. PR #87 remains untouched; no merge or deployment. Optional events remain metadata-only, and the seven-day spoiler boundary remains in force.
+
+
+## Superseding current project checkpoint — December Phase 2 (2026-12-04)
+
+- **Actual branch head:** `90d7a4b4c1f69065cbcfef2d601283f81549a578` on `research/full-game-database-foundation`.
+- **Exact-head Actions:** #2268 (run `47339263616`) passed on `90d7a4b4c1f69065cbcfef2d601283f81549a578`; preceding documentation commit #2267 (run `47339228658`) also passed. Earlier #2266 on `c3911246fbb381762e594d63d709fc2906680907` and code/data #2265 on `bd12ce170c26d917550369e6bf24d3cf70c1287e` passed.
+- **November 2011: CLOSED. December 2011: Phase 2 active, monthly closure OPEN.** The formal 351-cell matrix remains 92 `not_researched`, 38 `indexed_unverified`, 128 `verified_no_entry`, 56 `conditional_entry`, 1 `source_conflict`, 2 `save_dependent` and 34 `source_cross_checked`; 52 fixed skips are separately `not_applicable`.
+- The 92 gaps are 11 eveningHangouts, 26 invitationTriggers, 23 optionalOutings, 5 missables, 16 fusionForecast and 11 jobShifts. Central coverage remains 3,978 cells / 306 dates: 563 not researched, 836 indexed/unverified, 1,750 verified no-entry, 348 conditional, 89 conflicts, 20 save-dependent and 372 cross-checked.
+- Existing registered English-source rechecks did not resolve the remaining gaps. Do not reuse the older December–March research-only `late-calendar-research.js` as a replacement for the stricter December matrix where its no-entry conclusions rely on the Japanese-guidebook-derived Golden Calendar or incomplete indexes. Preserve source-scoped uncertainty.
+- Player-facing readiness remains NOT PASSED. Remaining gaps include complete December story/quest walkthrough coverage, exhaustive daily candidate rosters, item-acquisition routes, ordinary shop inventory evidence, exact forecast effects, English-source-verified weather/time slots, and manual live browser/device/touch/keyboard/screen-reader QA. No manual QA has been performed.
+- **After December closes:** the user wants a separate player-informed UI/content improvement pass based on their current playthrough; only after that should remaining full-game research resume. This is queued, not active. Do not begin UI work before both December gates pass.
+- PR #87 remains open/draft and untouched. No merge, deployment or publication. Optional hangouts/outings remain metadata-only; preserve the seven-day spoiler boundary.
+- For every substantial update, start with a plain-English TL;DR and finish with a fresh continuation prompt.
