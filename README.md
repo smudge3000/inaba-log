@@ -816,3 +816,8 @@ The research log retains the 23 Arcana Rank-10 Social Link reward Personas and s
 ## Persona research update — grouped 49–70 source audit (2026-12-04)
 
 The detailed research log now contains an expanded source-audit checkpoint for the active 57-entry batch. Overall coverage remains **113/205** (92 remaining); **0/57** profiles in the batch meet the complete standard, with **18 partially reviewed** and **39 requiring full profile audit** under the current handoff classification. The log records source-reported recipe counts for the preliminary 49–55 interval, separates fixed special-fusion results from normal two-Persona counts, and flags a roster/crosswalk denominator reconciliation still required. These source checks do not count as completed profiles. All remaining profile fields, skill-card acquisition, per-skill inheritance, complete recipe extraction, prerequisites and Social Link/evolution gates remain open. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed.
+
+
+## Persona 49–70 skill-card crosswalk update — 2026-12-04
+
+The detailed Persona research log now includes a direct crosswalk of registered Golden skill-card catalogue entries to Chagall donor Personas within the active 49–70 band, with card price, Shuffle Time rank and the catalogue's donor-level field kept distinct from Persona base level. This is supporting evidence only; natural progression, donor-level semantics, first-acquisition route and all remaining profile fields still require profile-level verification. Batch completion remains 0/57 fully researched, 18 partially reviewed, 39 requiring full profile audit; overall coverage remains 113/205. No profile has been promoted based on this catalogue crosswalk.
