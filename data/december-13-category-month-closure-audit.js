@@ -1,59 +1,124 @@
 // INABA LOG — December 2011 13-category month closure audit.
-// Reuses the 72-date / 13-category late-calendar research batch and the canonical date-universe skip model.
-// The four fixed skipped labels (Dec 27–30) are reviewed as not applicable, never as verified no-entry.
+// Phase 2 formal classification matrix built from the existing Phase 1 evidence only.
+// Applicability and evidence status are separate. Fixed skipped dates are not applicable,
+// never verified no-entry. Optional events remain metadata-only; no scene content is stored.
 const decemberDates=Array.from({length:31},(_,i)=>`2011-12-${String(i+1).padStart(2,"0")}`);
 const decemberCategoryKeys=["studyActivities","eveningHangouts","phoneInvitations","dayOffInvites","invitationTriggers","optionalOutings","missables","classroomCooking","books","fusionForecast","walkthroughReferences","shopStock","jobShifts"];
 const decemberFixedSkippedDates=["2011-12-27","2011-12-28","2011-12-29","2011-12-30"];
-const decemberDateCategoryReview=decemberDates.map(date=>({date,reviewedCategories:decemberCategoryKeys,reviewedCellCount:13,reviewState:decemberFixedSkippedDates.includes(date)?"reviewed_fixed_skip_not_applicable":"reviewed_source_scope_and_route_applicability"}));
+const decemberReachableDates=decemberDates.filter(date=>!decemberFixedSkippedDates.includes(date));
 const decemberOptionalHangoutDates=["2011-12-08","2011-12-09","2011-12-10","2011-12-11","2011-12-12","2011-12-13","2011-12-14","2011-12-15","2011-12-16","2011-12-17","2011-12-18","2011-12-19","2011-12-20","2011-12-21","2011-12-22","2011-12-23"];
 const decemberFusionDates=["2011-12-08","2011-12-11","2011-12-12","2011-12-13","2011-12-15","2011-12-16","2011-12-17","2011-12-19","2011-12-21","2011-12-23","2011-12-24"];
-const decemberReachableDates=decemberDates.filter(date=>!decemberFixedSkippedDates.includes(date));
+const decemberMissableDates=["2011-12-03","2011-12-05","2011-12-07","2011-12-08","2011-12-22","2011-12-23","2011-12-24","2011-12-25","2011-12-31"];
+const decemberClassroomDates=["2011-12-01","2011-12-02","2011-12-03","2011-12-09","2011-12-10","2011-12-17","2011-12-21"];
+const decemberJobDates=["2011-12-08","2011-12-10","2011-12-13","2011-12-14","2011-12-15","2011-12-21"];
+const decemberOutingDates=["2011-12-24","2011-12-25","2011-12-26","2011-12-31"];
+const decemberSources={
+ studyActivities:["tenSquareOptionalEvents"],
+ eveningHangouts:["tenSquareOptionalEvents","tenSquareSocialActivities"],
+ phoneInvitations:["tenSquareOptionalEvents","tenSquareSocialActivities"],
+ dayOffInvites:["tenSquareSocialActivities"],
+ invitationTriggers:["neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember"],
+ optionalOutings:["neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember"],
+ missables:["neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember"],
+ classroomCooking:["answers","rpgSiteAnswers","tenSquareDecemberXbsx"],
+ books:["tenSquareBooks"],
+ fusionForecast:["tenSquareFusionForecast","gamefaqsDecemberXbsx"],
+ walkthroughReferences:["neoseekerDecember","zoelWalkthrough","tenSquareDecemberXbsx","questCompendiumDecember"],
+ shopStock:["tenSquareTanaka","tenSquareBooks","megatenTanakaGolden","megatenYomenaidoGolden"],
+ jobShifts:["tenSquareSocialActivities","megaten-part-time-jobs","tenSquareDecemberXbsx"]
+};
+const decemberCategoryDetails={
+ studyActivities:"The consulted per-link Optional Events index has no December Social Link Study-type row. This is limited to character-specific optional Study events; ordinary desk/library studying remains separate.",
+ eveningHangouts:"Metadata-only per-link optional evening-hangout candidate. XBSX-labelled shared Golden index; previous-event, relationship and rank gates apply. This is not direct North American Switch capture and does not guarantee a save-specific event.",
+ phoneInvitations:"The consulted per-link Optional Events index has no December phone-call invitation row. The Dec23 seasonal date-invitation prompt is a separate trigger, not a phone call. Source-scoped no-entry only.",
+ dayOffInvites:"The consulted ordinary Day Off Invite index ends on October 31. Seasonal Christmas/New Year invitations are tracked separately and are not ordinary Day Off Invites.",
+ invitationTriggers:"The Dec23 seasonal date-invitation prompt remains an indexed candidate. Eligibility, trigger, receipt, acceptance, event availability and completion are separate save-dependent states. This is not a phone call.",
+ optionalOutings:"Seasonal and story events are tracked separately from ordinary free time. The Dec24 event depends on prior invitation state and dungeon-clear timing; Dec25, Dec26 and Dec31 are story/event dates, not extra ordinary free-time slots.",
+ missables:"Date-specific deadline, route, save and costume-window metadata from the existing audit. Keep the Dec22 conservative Christmas-event cutoff, Dec23 route/transition conflict and Dec24 absolute dungeon deadline distinct. Costume checklist evidence is Vita-labelled supplementary material, not Switch capture.",
+ classroomCooking:"Canonical answer rows are read from data/daily-life.js. Dec1–3 are the fourth-term exam sequence; dated classroom answer rows also exist Dec9, Dec10, Dec17 and Dec21. No answer text is duplicated here.",
+ books:"The consulted complete 32-book acquisition index places the final dated acquisition on Nov1. No new December bookstore acquisition is listed. Reading books already owned remains a separate activity.",
+ fusionForecast:"The 11 positive dates are prior indexed evidence only; the registered forecast page body remained inaccessible in the Phase 1 exit pass. Do not promote missing rows to universal no-entry or claim fresh cross-checking.",
+ walkthroughReferences:"Date-specific walkthrough/calendar references exist for each route-inclusive date, but sources are cross-platform Golden references. TenSquare3 is XBSX-labelled, Zoel is Vita-labelled, Neoseeker is indexed/retrieval-limited, and Quest Compendium is partially checked. No direct North American Switch capture is claimed.",
+ shopStock:"The consulted complete Tanaka offer table has no December broadcast offer and the book index has no December restock. No dated ordinary inventory snapshot exists for Daidara, Shiroku Store or Shiroku Pub. Do not infer shops are closed or ordinary stock is empty.",
+ jobShifts:"Six selected-route job examples are indexed. Weekly weekday/weather rules are only candidates; exact slot, job acceptance, stat gates and story state remain save-dependent. These examples do not establish availability on unlisted dates."
+};
+const decemberStatusFor=(date,key)=>{
+ if(key==="studyActivities"||key==="phoneInvitations"||key==="dayOffInvites"||key==="books") return "verified_no_entry";
+ if(key==="eveningHangouts") return decemberOptionalHangoutDates.includes(date)?"conditional_entry":"not_researched";
+ if(key==="invitationTriggers") return date==="2011-12-23"?"save_dependent":"not_researched";
+ if(key==="optionalOutings") return decemberOutingDates.includes(date)?"conditional_entry":"not_researched";
+ if(key==="missables"){
+  if(date==="2011-12-03"||date==="2011-12-05") return "save_dependent";
+  if(date==="2011-12-23") return "source_conflict";
+  return decemberMissableDates.includes(date)?"conditional_entry":"not_researched";
+ }
+ if(key==="classroomCooking") return decemberClassroomDates.includes(date)?"source_cross_checked":"verified_no_entry";
+ if(key==="fusionForecast") return decemberFusionDates.includes(date)?"indexed_unverified":"not_researched";
+ if(key==="walkthroughReferences") return "source_cross_checked";
+ if(key==="shopStock") return "indexed_unverified";
+ if(key==="jobShifts") return decemberJobDates.includes(date)?"conditional_entry":"not_researched";
+ return "not_researched";
+};
+const decemberApplicabilityFor=(status,key,date)=>{
+ if(status==="verified_no_entry") return "not_applicable";
+ if(status==="source_cross_checked") return "available";
+ if(status==="save_dependent") return "save_dependent";
+ if(status==="conditional_entry"||status==="source_conflict") return "conditional";
+ if(key==="walkthroughReferences") return "available";
+ if(key==="shopStock"||status==="indexed_unverified") return "unknown";
+ return "unknown";
+};
+const decemberDateRecords={
+ "2011-12-03":{missables:"Preserve a separate save before the major early-December route/ending decision sequence; no narrative detail."},
+ "2011-12-05":{missables:"Preserve a separate save before the next consequential route decision sequence; no narrative detail."},
+ "2011-12-07":{missables:"One-time social-progression branch requires listed rank and choice conditions; spoiler-safe metadata only."},
+ "2011-12-08":{missables:"Magatsu Inaba earliest access; clearing advances the calendar."},
+ "2011-12-22":{missables:"Conservative recommended latest dungeon-clear date to preserve Christmas Eve plans; soft cutoff, not the hard deadline."},
+ "2011-12-23":{missables:"Early-clear destination is source-disputed (Dec23 versus Dec24). Keep separate from the Dec23 route prerequisite and Marie Rank 10-before-clear condition."},
+ "2011-12-24":{missables:"Absolute Magatsu Inaba rescue deadline; distinct from the Dec22 recommended cutoff. Costume checklist details are Vita-labelled supplementary evidence."},
+ "2011-12-25":{missables:"Christmas costume/outfit fixed story reward; not direct Switch capture."},
+ "2011-12-31":{missables:"Midwinter outfit fixed story reward; not direct Switch capture."},
+ "2011-12-23_invitationTriggers":{invitationTriggers:"Christmas Eve date-invitation prompt candidate; exact eligibility and receipt remain save-dependent."},
+ "2011-12-24_optionalOutings":{optionalOutings:"Christmas Eve date/fallback event; requires prior invitation state and dungeon timing."},
+ "2011-12-25_optionalOutings":{optionalOutings:"Fixed Christmas Day story/family event; not ordinary free time."},
+ "2011-12-26_optionalOutings":{optionalOutings:"Fixed investigation/story transition; daytime movement restricted and evening home-only."},
+ "2011-12-31_optionalOutings":{optionalOutings:"New Year's Eve event sequence; story-occupied, not ordinary free time."}
+};
+const decemberDateCategoryReview=decemberDates.map(date=>({date,reviewedCategories:decemberCategoryKeys,reviewedCellCount:13,reviewState:decemberFixedSkippedDates.includes(date)?"reviewed_fixed_skip_not_applicable":"formal_classification"}));
+const decemberDateCells=decemberReachableDates.flatMap(date=>decemberCategoryKeys.map(category=>{
+ const status=decemberStatusFor(date,category);
+ const record=decemberDateRecords[date]?.[category]||decemberDateRecords[date+"_"+category]?.[category]||null;
+ const detail=record||decemberCategoryDetails[category];
+ const applicability=decemberApplicabilityFor(status,category,date);
+ const sources=decemberSources[category];
+ const value=category==="eveningHangouts"&&status==="conditional_entry"?"Optional hangout candidate; metadata-only; check rank/sequence/save gates."
+  :category==="optionalOutings"&&record?record
+  :category==="missables"&&record?record
+  :category==="invitationTriggers"&&record?record
+  :category==="jobShifts"&&status==="conditional_entry"?"Selected-route shift example; verify weekday, weather, stat, accepted job, free slot and story state."
+  :category==="fusionForecast"&&status==="indexed_unverified"?"Positive forecast date in the prior index; exact effect remains source-access limited."
+  :category==="walkthroughReferences"?["neoseekerDecember","zoelWalkthrough","tenSquareDecemberXbsx","questCompendiumDecember"]
+  :null;
+ return {date,category,status,applicability,detail,sources,value};
+}));
+const decemberNotApplicableCells=decemberFixedSkippedDates.flatMap(date=>decemberCategoryKeys.map(category=>({date,category,applicability:"not_applicable",reason:"Fixed story time-skip label; no player-controlled daily slot. Not a verified no-entry result."})));
+const decemberStatusOrder=["not_researched","indexed_unverified","verified_no_entry","conditional_entry","source_conflict","save_dependent","source_cross_checked"];
+const decemberStatusTotals=Object.fromEntries(decemberStatusOrder.map(status=>[status,decemberDateCells.filter(cell=>cell.status===status).length]));
+const decemberCategorySummaries=Object.fromEntries(decemberCategoryKeys.map(category=>[category,{cells:27,statusCounts:Object.fromEntries(decemberStatusOrder.map(status=>[status,decemberDateCells.filter(cell=>cell.category===category&&cell.status===status).length]).filter(([,count])=>count))}]));
 const decemberMonthClosureAudit={
- scope:{month:"2011-12",targetPlatform:"North American Nintendo Switch",reviewedDates:decemberDates,reviewedCategoryKeys:decemberCategoryKeys,reviewedDateCategoryCells:403,routeInclusiveDates:decemberReachableDates,routeInclusiveDateCategoryCells:351,fixedSkippedDates:decemberFixedSkippedDates,fixedSkippedDateCategoryCells:52,status:"closed_for_month_level_13_category_reconciliation",coverageLedgerChanged:false,aggregateChangeAuthorized:false,spoilerBoundary:"All optional evening hangouts, seasonal invitations, Christmas/New Year events and other outings are metadata-only. No scene, dialogue, character action, narrative development, emotional outcome or event-specific revelation is recorded."},
+ scope:{month:"2011-12",targetPlatform:"North American Nintendo Switch",reviewedDates:decemberDates,reviewedCategoryKeys:decemberCategoryKeys,reviewedDateCategoryCells:403,routeInclusiveDates:decemberReachableDates,routeInclusiveDateCategoryCells:351,fixedSkippedDates:decemberFixedSkippedDates,fixedSkippedDateCategoryCells:52,status:"formal_classifications_integrated_readiness_gate_pending",coverageLedgerChanged:true,aggregateChangeAuthorized:true,spoilerBoundary:"All optional evening hangouts, seasonal invitations, Christmas/New Year events and other outings are metadata-only. No scene, dialogue, character action, narrative development, emotional outcome or event-specific revelation is recorded."},
  dateCategoryReview:decemberDateCategoryReview,
- categories:{
-  studyActivities:{reviewedDates:decemberReachableDates,positiveDates:[],status:"no_december_special_social_link_study_row_indexed",detail:"The consulted per-link Optional Events index has no December Study-type row. This is limited to character-specific optional Study events; ordinary desk/library studying remains distinct and may be possible during an available evening."},
-  eveningHangouts:{reviewedDates:decemberReachableDates,positiveCandidateDates:decemberOptionalHangoutDates,status:"per_link_optional_candidates_indexed_metadata_only",detail:"TenSquare3's per-link Optional Events index lists optional evening-hangout candidates on the listed dates. Some candidates require a previous event; some require relationship/rank conditions, including Rank 9/10 romance gates. The seven-date generic late-calendar evening-availability overlay is not an exhaustive per-link optional-event roster; this audit retains additional per-link rows on Dec8, Dec10, Dec12, Dec14, Dec15, Dec17, Dec19, Dec21 and Dec22. These are XBSX-labelled shared Golden references, not direct Switch capture. No event content is reproduced."},
-  phoneInvitations:{reviewedDates:decemberReachableDates,positiveDates:[],status:"no_phone_call_invitation_row_indexed",detail:"The consulted per-link Optional Events index has no December phone-call invitation row. The December 23 seasonal Christmas date invitation is a separate text/date trigger, not a phone call. Source-scoped no-entry only."},
-  dayOffInvites:{reviewedDates:decemberReachableDates,positiveDates:[],status:"no_ordinary_day_off_invite_after_october_31_in_consulted_index",detail:"The complete Social Activities Breakdown's ordinary Day Off Invite index ends on October 31. Seasonal Christmas/New Year invitations are tracked separately under invitationTriggers and are not relabelled as ordinary Day Off Invites."},
-  invitationTriggers:{reviewedDates:decemberReachableDates,positiveDates:["2011-12-23"],status:"one_seasonal_date_invitation_trigger_candidate",records:[{date:"2011-12-23",type:"Christmas Eve date invitation prompt",state:"conditional on relationship/save state; invitation trigger is separate from Dec24 outing and separate from dungeon-clear deadline"}],detail:"Neoseeker, TenSquare3 and the Golden Calendar place the seasonal date-invitation prompt on Dec23. The exact eligible recipient, receipt, acceptance and completion state is save-dependent. This is not a phone call."},
-  optionalOutings:{reviewedDates:decemberReachableDates,positiveDates:["2011-12-24","2011-12-25","2011-12-26","2011-12-31"],status:"seasonal_and_story_events_separated_from_free_time",records:[{date:"2011-12-24",candidate:"Christmas Eve date/fallback event; requires prior invitation state and Magatsu Inaba clear by the conservative Dec22 cutoff"},{date:"2011-12-25",candidate:"fixed Christmas Day story/family event; not ordinary town free time"},{date:"2011-12-26",candidate:"fixed investigation/story transition; day movement restricted and evening home-only"},{date:"2011-12-31",candidate:"New Year's Eve shrine/event sequence; story-occupied, not ordinary free time"}],detail:"The December 24 event is conditional on the December 23 invitation and dungeon timing. Do not count these seasonal/story events as ordinary outings or extra free-time slots."},
-  missables:{reviewedDates:decemberReachableDates,positiveDates:["2011-12-03","2011-12-05","2011-12-07","2011-12-08","2011-12-22","2011-12-23","2011-12-24","2011-12-25","2011-12-31"],status:"critical_route_saves_deadlines_and_costume_windows_audited",records:[{date:"2011-12-03",item:"Preserve a separate save before the major early-December route/ending decision sequence",state:"save-dependent; no narrative detail"},{date:"2011-12-05",item:"Preserve a separate save before the next consequential route decision sequence",state:"save-dependent; no narrative detail"},{date:"2011-12-07",item:"One-time social-progression branch requires the listed rank and choice conditions",state:"conditional; spoiler-safe metadata only"},{date:"2011-12-08",item:"Magatsu Inaba earliest access; clearing advances the calendar",state:"route transition"},{date:"2011-12-22",item:"Conservative recommended latest dungeon-clear date to preserve Christmas Eve plans",state:"soft cutoff"},{date:"2011-12-23",item:"Last day listed to fulfill requirements for the optional late-game route; Marie Aeon Rank 10 is also listed by secondary guides as due by this date",state:"conditional route prerequisite; source wording varies"},{date:"2011-12-24",item:"Absolute Magatsu Inaba rescue deadline",state:"hard deadline; distinct from Dec22 recommendation"},{date:"2011-12-24",item:"Girls' Yaso Outfit checklist date and final Male Gekkou Uniform shop window date",state:"Vita checklist supplementary evidence"},{date:"2011-12-25",item:"Christmas costume/outfit",state:"fixed story reward"},{date:"2011-12-31",item:"Midwinter outfit",state:"fixed story reward"}],detail:"Keep the Dec22 conservative Christmas-event cutoff, Dec23 optional-route prerequisite deadline, and Dec24 absolute dungeon deadline distinct. The early-clear destination is disputed Dec23 versus Dec24; an early clear skips a variable subset of Dec9–23. Costume checklist sources are Vita-labelled supplementary evidence, not Switch capture."},
-  classroomCooking:{reviewedDates:decemberReachableDates,positiveDates:["2011-12-01","2011-12-02","2011-12-03","2011-12-09","2011-12-10","2011-12-17","2011-12-21"],status:"canonical_exam_and_class_answer_rows_cross_checked",detail:"Use data/daily-life.js answerRows(date) for canonical payloads. Dec1–3 are the fourth-term exam sequence (Dec3 final day); Dec9, Dec10, Dec17 and Dec21 have classroom answer rows. The December story-occupied dates are not ordinary study/cooking slots. No answer text is duplicated here."},
-  books:{reviewedDates:decemberReachableDates,acquisitionDates:[],status:"source_scoped_no_new_acquisition_after_november_1",detail:"The consulted complete 32-book acquisition index places the final dated acquisition on Nov1. No new December bookstore acquisition is listed. This does not prevent reading books already owned when an evening is available; book no-entry is not a reading restriction."},
-  fusionForecast:{reviewedDates:decemberReachableDates,positiveDates:decemberFusionDates,sourceScopedNoEntryDates:decemberReachableDates.filter(d=>!decemberFusionDates.includes(d)),status:"11_positive_forecasts_cross_checked_remaining_reachable_dates_source_scoped_no_entry",detail:"The Golden Calendar and TenSquare3 Daily Fusion Forecast agree on the 11 positive December date/effect rows listed. Other reachable December dates have no row in the consulted complete tables. The Dec24 forecast is recorded even though its ordinary evening slot is restricted; forecast listing does not imply the player can access the Velvet Room that day."},
-  walkthroughReferences:{reviewedDates:decemberReachableDates,status:"27_reachable_date_labels_cross_checked_in_late_calendar_research",detail:"The existing lateCalendarResearchMeta covers December 1–26 and 31 with date-specific walkthrough/calendar references in all 13 categories. TenSquare3 is XBSX-labelled shared Golden evidence; Zoel is a Vita guide; Neoseeker December is indexed-only; the Golden Calendar is Japanese guidebook-derived and warns of date/availability discrepancies. No direct North American Switch date-by-date capture is claimed. Dec27–30 are fixed skipped labels, not missing walkthrough coverage."},
-  shopStock:{reviewedDates:decemberReachableDates,positiveDates:[],status:"no_december_dated_tanaka_or_bookstore_offer_in_consulted_complete_tables",detail:"The complete Tanaka offer table contains no December broadcast offer; the complete book acquisition index has no December bookstore restock. No dated ordinary inventory snapshot is available for Daidara, Shiroku Store or Shiroku Pub. A no-entry does not mean shops are closed or ordinary stock is empty. Costumes are recorded under missables, not shop-stock."},
-  jobShifts:{reviewedDates:decemberReachableDates,positiveRouteExamples:["2011-12-08","2011-12-10","2011-12-13","2011-12-14","2011-12-15","2011-12-21"],status:"route_filtered_weekday_weather_and_slot_candidates",detail:"TenSquare3 route examples include Tutor shifts on Dec8/10/13/15 and Hospital Janitor shifts on Dec14/21. The late-calendar research filters Daycare Assistant to Monday/Friday/Saturday afternoons in non-rainy weather, Tutor to Tuesday/Thursday/Saturday evenings and Hospital Janitor to Wednesday/Thursday/Friday evenings. Dec9–23 shifts are conditional on Magatsu Inaba not already being cleared. Job acceptance, stat gates, exact free slot and story state remain save-dependent. Dec3–7, Dec24–26 and Dec31 are story/restriction windows; Dec27–30 are skipped, not job no-entry days."}
- },
- dateStateModel:[
-  {dates:["2011-12-01","2011-12-02"],state:"exam_restricted",detail:"Fourth-term exams; normal daytime/evening free-time slots unavailable."},
-  {dates:["2011-12-03","2011-12-04"],state:"story_occupied",detail:"Final exam/route transition and subsequent fixed story progression; do not treat any evening living-room state as ordinary free time."},
-  {dates:["2011-12-05","2011-12-06","2011-12-07"],state:"investigation_story_occupied",detail:"Investigation progression restricts actions. Dec5 has conditional movement but actions remain restricted; Dec6–7 are story-occupied."},
-  {dates:["2011-12-08"],state:"ordinary_slots_resume",detail:"Exam results and earliest Magatsu Inaba access; ordinary slots resume, subject to the player's choice to enter/clear the dungeon."},
-  {dates:["2011-12-09","2011-12-10","2011-12-11","2011-12-12","2011-12-13","2011-12-14","2011-12-15","2011-12-16","2011-12-17","2011-12-18","2011-12-19","2011-12-20","2011-12-21","2011-12-22","2011-12-23"],state:"route_conditional_free_time",detail:"Ordinary free movement and activities remain available only while Magatsu Inaba has not been cleared. An early clear skips the remaining dates to a disputed Dec23/24 destination. Do not describe these as unconditional daily opportunities."},
-  {dates:["2011-12-24"],state:"deadline_day_restricted",detail:"Daytime movement is conditional on Magatsu Inaba remaining uncleared; evening is restricted. This is the absolute deadline, not the recommended Christmas-event cutoff."},
-  {dates:["2011-12-25"],state:"story_occupied",detail:"Fixed Christmas Day event and costume reward; no ordinary free time."},
-  {dates:["2011-12-26"],state:"restricted_day_home_evening",detail:"Daytime restricted; evening living-room/story transition. Resting advances to Dec31."},
-  {dates:decemberFixedSkippedDates,state:"fixed_story_skip",detail:"No player-controlled daily slots; these four dates are fixed skipped labels, not 52 verified-no-entry coverage cells."},
-  {dates:["2011-12-31"],state:"story_occupied",detail:"New Year's Eve event and Midwinter outfit; no ordinary free-time slots."}
- ],
- preservedConflicts:[
-  "Early Magatsu Inaba clear destination: December 23 versus December 24. Keep both source candidates; the skipped subset of Dec9–23 varies with clear date.",
-  "December 22 is the conservative latest dungeon-clear date for Christmas Eve plans; December 24 is the absolute rescue deadline. These are not interchangeable.",
-  "December 23 is listed as the last day to fulfil requirements for the optional late-game route; Marie Aeon Rank 10 is a separate rank prerequisite and secondary sources differ in wording.",
-  "Per-link Optional Events index includes Dec10, Dec14, Dec17 and Dec21 evening candidates beyond the seven dates in the generic late-calendar optional-evening overlay; keep per-link optional hangouts distinct from ordinary Night availability.",
-  "Costume checklist dates (Girls' Yaso Outfit Dec24, Christmas outfit Dec25, Midwinter Outfit Dec31 and Male Gekkou Uniform Dec8–24) come from supplementary Vita evidence, not direct Switch capture."
- ],
- residualEvidenceGaps:[
-  "No direct North American Switch date-by-date capture for December.",
-  "The December 9–23 set of reachable dates depends on delaying the Magatsu Inaba clear; a player's route may skip a variable subset.",
-  "Exact Dec23/24 early-clear destination remains unresolved.",
-  "Christmas Eve invite eligibility, receipt, acceptance and completion are relationship/save-dependent.",
-  "Optional evening hangout candidate lists are metadata-only and retain rank/sequence gates; no scene content is recorded.",
-  "No December Tanaka offer or new bookstore acquisition is indexed in the consulted complete tables; this is source-scoped, not proof of ordinary shop closure.",
-  "Jobs remain route examples and schedule-derived candidates, not confirmed accepted/completed shifts."
- ],
- closureDecision:{decemberDateReview:"closed_for_month_level_13_category_reconciliation",calendarLabelsReviewed:31,dateCategoryCellsReviewed:403,routeInclusiveDates:27,routeInclusiveDateCategoryCells:351,fixedSkippedDates:decemberFixedSkippedDates,fixedSkippedDateCategoryCells:52,coverageLedgerChanged:false,aggregateCoverage:"unchanged; fixed skips remain not-applicable and route-dependent dates remain conditional",nextMonth:"December is the final calendar month in 2011; proceed to January research only after user request."}
+ dateCells:decemberDateCells,
+ notApplicableCells:decemberNotApplicableCells,
+ statusOrder:decemberStatusOrder,
+ statusTotals:decemberStatusTotals,
+ categoryOrder:decemberCategoryKeys,
+ categorySummaries:decemberCategorySummaries,
+ sourceIds:[...new Set(Object.values(decemberSources).flat())],
+ sourceConflictRegister:[{dates:["2011-12-23"],category:"missables",issue:"Early Magatsu Inaba clear destination is disputed between December 23 and December 24. Preserve both candidates; do not collapse this into the Dec22 conservative Christmas-event cutoff or Dec24 absolute rescue deadline.",sources:["neoseekerDecember","tenSquareDecemberXbsx","questCompendiumDecember"]}],
+ closureGate:{formalClassificationsPresent:decemberDateCells.length===351,fixedSkipsExcluded:decemberNotApplicableCells.length===52,zeroNotResearchedCells:decemberStatusTotals.not_researched===0,canonicalCoverageGridReconciled:false,documentationUpdated:true,playerFacingReadinessPassed:false,regressionTestsPassed:false,exactHeadSmokePassed:false},
+ closureStatus:"formal_classification_integrated_player_facing_gate_pending",
+ playerFacingIntegration:{status:"not_yet_audited",optionalActivities:"metadata-only",spoilerBoundaryDays:7},
+ closureDecision:{decemberDateReview:"formal_classification_integrated",calendarLabelsReviewed:31,dateCategoryCellsReviewed:403,routeInclusiveDates:27,routeInclusiveDateCategoryCells:351,fixedSkippedDates:decemberFixedSkippedDates,fixedSkippedDateCategoryCells:52,coverageLedgerChanged:true,aggregateCoverage:"recalculated from row-level December classifications; December closure remains open",openWork:["Resolve or explicitly retain all not-researched rows without inventing absence.","Reconcile exact December rows with the central coverage grid.","Complete the separate player-facing readiness audit.","Add and pass targeted regression tests and exact-head Actions verification."]}
 };
 if(typeof module!=="undefined") module.exports={decemberMonthClosureAudit};
