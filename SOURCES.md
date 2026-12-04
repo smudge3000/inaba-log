@@ -3528,3 +3528,12 @@ The existing registered Megami Tensei Wiki store references were re-opened. This
 The Golden Calendar and shop pages belong to the Japanese-guidebook-derived Megami Tensei Wiki reference family. Keep this supplementary provenance and do not label the stock as Switch-captured. Tanaka's complete Golden table still has no December offer row; its next listed winter-semester offer is January 10. A missing December Tanaka offer is not a statement about ordinary shops.
 
 **Readiness effect:** ordinary-shop coverage improves from wholly undocumented to **partial baseline coverage** for Shiroku Store/Pub, Yomenaido, Souzai Daigaku, vending machines and Aiya. A complete date-aware stock snapshot remains unavailable, and Daidara's itemized equipment stock remains blocked by the offline page. No formal December classification or central aggregate changed.
+
+## Persona Database scope expansion — 2026-12-04
+
+The Persona research target now covers **all 205 Persona 4 Golden Personas at every base level**. The original level-1–40 profile set remains the historical foundation; it is not the final research boundary. The previous 11-profile text-only batch at levels 41–44 is carried forward as complete. The active research log is [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md).
+
+No sources were added in this update. Profile-specific pages and gameplay subpages consulted for the level-45 research are pages within the already-registered MTWildwood Persona Wiki, Megami Tensei Wiki, VelvetCalc, ArcanaFuse and GameFAQs sources. Continue to use only the existing English-language source register. Preserve the source's platform label and the distinction between P4G/shared Golden references and direct North American Switch evidence. Do not use videos or creator playthroughs.
+
+The level-45 research found one natural-skill definition absent from the current 183-skill catalogue and source-dependent Chagall donor-level notation. These findings are recorded in PERSONA_DATABASE_RESEARCH.md; they do not change the canonical skill or card data. Full recipe extraction, skill-card normalization, inheritance edge cases, worked chains and the separate fusion-mechanics workstream remain open.
+
