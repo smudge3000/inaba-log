@@ -1,4 +1,4 @@
-> **Current calendar gate (2026-12-03):** November 2011 is **CLOSED**. Its 390/390 date/category classifications reconcile to the central coverage grid, player-facing readiness is PASS with documented evidence limits, and exact-head Actions run #2160 passed **1,055/1,055** on `c6c94301059b49b75df7f96947cf35d19094d29f`. December 2011 Phase 1 is active. The latest documentation commit `5346a6ad2ad82e892dd64719b8507f70d50a3277` triggered Actions #2165, which failed **1,054/1,055** on a stale assertion expecting November to remain active and December blocked. This test is not being changed or rerun during Phase 1; the failure does not reopen November. Full-grid totals remain **471 not researched, 799 indexed/unverified, 1,888 verified no-entry, 324 conditional, 89 source conflicts, 19 save-dependent and 388 source-cross-checked**.
+**Current Phase 2 checkpoint (2026-12-04):** November 2011 is **CLOSED**. December 2011 Phase 1 is **READY FOR HANDOFF**, and December monthly closure remains **OPEN**. The user has authorized Phase 2 implementation. Actions #2172 on `bcdc39b8babbdb24547ad6fe061919fff527d40e` failed 1,054/1,055 solely because the smoke test still expects November to be active and December blocked. The first Phase 2 task is to synchronize operational documentation and this stale assertion; no December classifications or central coverage rows have yet been changed. Reuse existing registered English-language research only. Preserve the 351 route-inclusive cells and 52 fixed skips as distinct applicability scope, all source/platform caveats, metadata-only optional activities and the seven-day spoiler boundary. PR #87 remains untouched; no merge or deployment is authorized.
 
 # Inaba Log
 
@@ -15,7 +15,7 @@
 - Keep optional hangouts, invitations, outings and similar events metadata-only. Preserve the seven-day future spoiler boundary.
 - Phase 2 is now explicitly authorized. Reuse the completed research and existing English-language website sources; do not discover new guides or use videos. Implement only evidence-supported changes, preserve source conflicts/platform limits, keep optional events metadata-only, and retain the seven-day spoiler boundary.
 - Keep English-source disagreements unresolved when the current English references do not settle them. In particular, do not use Japanese-language evidence to settle the Quest 57 English reward-label disagreement.
-- November remains OPEN until the existing formal date-level, central coverage and player-facing readiness gates pass. December remains BLOCKED.
+- November is now CLOSED. This older checkpoint is retained for provenance and is superseded by the current Phase 2 checkpoint at the top of this file.
 
 ---
 
@@ -26,7 +26,7 @@ An unofficial, spoiler-conscious Persona 4 Golden companion and personal playthr
 
 Inaba Log combines a date-based daybook, daily planning, quests, classroom and exam answers, Social Link references, combat preparation, Persona research, fusion tools, and a local journey journal. It is designed to help players make informed choices without turning the experience into a plot-revealing linear walkthrough.
 
-## November Phase 2 implementation checkpoint — 2026-12-03
+## Historical November Phase 2 implementation checkpoint — 2026-12-03 (closed; retained for provenance)
 
 The user has explicitly authorized Phase 2 to finish November, followed by December Phase 1. The 390-row (30 dates × 13 categories) November classification matrix is present, contains zero `not_researched` cells, and is reconciled against the live central coverage grid by regression test. The repository-wide 3,978-cell runtime totals are **471 not researched, 799 indexed/unverified, 1,888 verified no-entry, 324 conditional, 89 source conflicts, 19 save-dependent and 388 source-cross-checked**.
 
