@@ -2670,7 +2670,7 @@ This dated status note supersedes older historical checkpoint statements elsewhe
 
 ## Superseding current project checkpoint — December Phase 2 (2026-12-04)
 
-- **Verified branch head after latest documentation-only evidence update:** `ff715d4520571b0d80d324898a529a57917c9cf9` on `research/full-game-database-foundation`.
+- **Verified branch head at the start of the latest evidence-documentation follow-up:** `ff715d4520571b0d80d324898a529a57917c9cf9`; subsequent commits in that follow-up are documentation-only and are reflected in the live branch head. Branch: `research/full-game-database-foundation`.
 - **Actions #2279:** run `47403104926` completed against prior exact head `f76bbd87c2b05c14c628054721147f8358878f38` with **1,078/1,079 passed**. Sole failure: legacy documentation-contract assertion expecting historical June–July PR #87 candidate/release reconciliation phrases.
 - **Automatic Actions #2282:** run `47403603456` was observed in progress against earlier documentation head `7d850713ec9efd0e7ea896f2fc634a4995e34d51`. No exact-head run for `ff715d4` was returned at the latest check. No manual smoke tests or reruns.
 - **November 2011: CLOSED. December 2011: Phase 2 active, monthly closure OPEN.** Player-facing readiness remains NOT PASSED.
