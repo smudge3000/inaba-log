@@ -891,3 +891,8 @@ Dedicated MTWildwood P4G skill pages have now been transcribed for 18 of the 63 
 ## High-level skill source-index coverage — 2026-12-04
 
 All 63 skill names missing from the existing canonical catalogue now have a baseline definition entry in the registered MTWildwood P4G Skills index (category/effect and cost where applicable). Eighteen also have dedicated skill-page detail extraction; 45 still need deeper numeric/card-route review. The canonical file remains untouched. Evade Physical remains disputed (MTWildwood ×3 vs VelvetCalc ×1.4; IGN blocked). See section 31.
+
+
+## Skill-page availability refinement — 2026-12-04
+
+Of the 63 skill names missing from the canonical catalogue, all 63 have baseline entries in the registered MTWildwood P4G Skills index. Fifty-one have dedicated individual pages: 18 fully transcribed, 33 opened but awaiting detailed transcription. Twelve are index-only. The exact index-only list and status are in section 32. The canonical catalogue remains untouched.

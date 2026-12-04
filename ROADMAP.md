@@ -1907,3 +1907,8 @@ The level-56–70 natural-skill index contains 121 unique names; 58 match the ex
 ## High-level skill source-index coverage — 2026-12-04
 
 All 63 names absent from `data/persona-skills.js` have baseline category/effect/cost entries in the registered MTWildwood P4G Skills index. Dedicated skill pages: 18/63 complete at the current detail level; 45 need deeper numeric/card-route review. Evade Physical remains unresolved: MTWildwood ×3 vs VelvetCalc ×1.4; IGN blocked. Do not modify canonical data under the current authorization.
+
+
+## Skill-page availability refinement — 2026-12-04
+
+For the 63 missing catalogue skills: 63/63 have index entries; 51/63 have dedicated individual pages (18 transcribed in detail, 33 opened but pending); 12/63 are index-only. See section 32. No canonical edits.

@@ -2833,3 +2833,8 @@ The 39 level-56–70 natural-skill progressions contain 121 unique skill names. 
 ## Skill source-index update — 2026-12-04
 
 All 63 high-level skill names missing from `data/persona-skills.js` now have baseline category/effect/cost entries in the registered MTWildwood P4G Skills index. Dedicated individual pages are transcribed for 18/63; 45 remain for deeper numeric and card-route detail. Evade Physical remains disputed (MTWildwood index/page says ×3; VelvetCalc says ×1.4; IGN blocked). The canonical catalogue remains untouched. No Persona profile is complete.
+
+
+## Skill-page availability refinement — 2026-12-04
+
+For the 63 high-level skills absent from the canonical catalogue: all 63 have baseline MTWildwood P4G index entries; 51 have dedicated individual pages (18 detailed, 33 opened but not yet transcribed); 12 are index-only. See section 32 of PERSONA_DATABASE_RESEARCH.md. The canonical file remains untouched. Preserve the Evade Physical conflict.

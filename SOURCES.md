@@ -3633,3 +3633,8 @@ The already-registered MTWildwood P4G source was reused for dedicated skill page
 ## MTWildwood Persona 4 Golden Skills index — full missing-name crosswalk (2026-12-04)
 
 The already-registered [P4G Skills index](https://persona.mtwildwood.net/p4g/skills/) was checked against all 63 skill names absent from `data/persona-skills.js`. Every one of the 63 names appears in the index with a category/type, concise effect and listed cost where applicable. Dedicated individual skill pages have been transcribed for 18/63 in section 30 of PERSONA_DATABASE_RESEARCH.md; the other 45 still need deeper detail review. The index and dedicated pages agree that Evade Physical triples Physical evasion, while VelvetCalc says ×1.4; preserve this unresolved conflict because IGN access was blocked. No canonical data changed.
+
+
+## Dedicated skill-page availability map — 2026-12-04
+
+Of the 63 high-level skill names absent from the canonical catalogue, 51 have dedicated individual MTWildwood P4G skill-page links; 18 have been transcribed in detail and 33 are opened but pending detailed transcription. Twelve have only the index entry and no dedicated link: Arms Master, Auto-Masuku, Auto-Mataru, Elec Amp, Endure Dark, Endure Light, Enduring Soul, Growth 3, Ice Amp, Invigorate 3, Spell Master and Wind Amp. All 63 have baseline entries in the registered index. See section 32 of PERSONA_DATABASE_RESEARCH.md.

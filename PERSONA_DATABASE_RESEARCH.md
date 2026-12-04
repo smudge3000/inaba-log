@@ -1625,3 +1625,14 @@ The MTWildwood skill index and individual skill page both say Evade Physical tri
 The 63 index entries provide baseline effect/category/cost evidence, but they do not complete the full skill-definition checklist. Dedicated numeric details, card presence and acquisition routes, inheritance eligibility, source/platform cross-checks and profile-specific skill transfer restrictions remain open. The high-level Persona profiles therefore remain partial.
 
 **Completion effect: none.** The 63 skill definitions are source-indexed, but the canonical catalogue remains untouched. Persona batch counts remain 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits and 41 individual-form audits outstanding; overall coverage remains 113/205.
+
+
+## 32. Dedicated skill-page availability map — 51 of 63 (2026-12-04)
+
+A second pass through the already-registered MTWildwood P4G Skills index identified **51 of the 63 catalogue-missing skill names** with dedicated individual skill-page links. Of those, 18 have detailed page data transcribed in section 30; 33 additional dedicated pages have been opened but their full detail fields have not yet been transcribed. The remaining 12 names have an index entry but no dedicated individual-page link in the index:
+
+Arms Master; Auto-Masuku; Auto-Mataru; Elec Amp; Endure Dark; Endure Light; Enduring Soul; Growth 3; Ice Amp; Invigorate 3; Spell Master; Wind Amp.
+
+The source-index coverage remains 63/63 for baseline category/effect/cost where applicable. The detailed-page state is now 18 transcribed / 33 opened but pending transcription / 12 index-only. A dedicated page not being linked from the index does not mean the skill lacks a valid definition; use the index entry and preserve the missing detail fields as source limitations.
+
+The exact-name comparison remains unchanged: all 63 skills are still absent from `data/persona-skills.js`. This is a research-only status; do not edit the canonical catalogue under the current authorization. The Evade Physical ×3 versus ×1.4 conflict remains unresolved. No Persona profile is complete.
