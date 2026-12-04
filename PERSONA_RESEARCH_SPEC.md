@@ -533,3 +533,8 @@ The level-45 and level-46 research adds 35 natural progression rows and identifi
 
 The next research batch is the four unresearched profiles at base level 47. See PERSONA_DATABASE_RESEARCH.md for the detailed notes and source caveats. Do not repeat the completed level-41–46 profiles.
 
+
+
+## All-205 Social Link Persona coverage override — 2026-12-04
+
+The all-205 research target explicitly includes every Persona unlocked by maxing a Social Link, plus the party-member Persona evolution forms associated with Social Link/story progression. Maintain the 23-entry Arcana Rank-10 reward crosswalk and seven party-member evolution chains in PERSONA_DATABASE_RESEARCH.md. Each must receive the same profile, skill progression, card, inheritance, acquisition, recipe and prerequisite treatment as other Personas. Record max-rank and story gates as explicit acquisition prerequisites; do not classify them as unrestricted ordinary fusion results. Keep the World/New Game Plus Persona separate from Social Link Rank-10 rewards. This is a research requirement only and does not authorize canonical data or UI integration.
