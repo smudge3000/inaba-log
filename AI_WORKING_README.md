@@ -2813,3 +2813,8 @@ Abaddon, Niddhoggr and Kumbhanda now have direct stat, affinity and natural-skil
 ## Grouped Fortune evolution profile addendum — 2026-12-04
 
 The three level-55 Fortune forms now have separate P4G profile extractions for stats, affinities, initial/natural skills, Social Link rewards, Bike skills and progression labels. MTWildwood page URLs for all three were inaccessible, so the data remains single-source. Their skill-card fields and independent corroboration remain open; none is promoted to complete. Keep the three forms separate and progression details spoiler-gated.
+
+
+## Level-56–70 natural-skill progression addendum — 2026-12-04
+
+Innate skill lists and natural learned-skill names/levels are now transcribed for all 39 standalone profiles in the 56–70 interval. See section 28 of PERSONA_DATABASE_RESEARCH.md. This is a single-source progression index, not a completed skill-definition/effect crosswalk. Remaining profile checklist work includes skill costs/effects, inheritance restrictions, skill-card acquisition, Persona availability/acquisition, and complete fusion recipes. No profile promotion or count change.

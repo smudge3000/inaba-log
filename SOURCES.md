@@ -3611,3 +3611,8 @@ The existing MTWildwood Persona Wiki was reused to compare explicit P4G sections
 ## Grouped Fortune party-evolution profiles — 2026-12-04
 
 The existing registered Megami Tensei Wiki was reused for three separate Persona 4 Golden profile pages: [Sukuna-Hikona](https://megatenwiki.com/wiki/Sukuna-Hikona_(Persona)), [Yamato Takeru](https://megatenwiki.com/wiki/Yamato_Takeru_(Persona)) and [Yamato Sumeragi](https://megatenwiki.com/wiki/Yamato_Sumeragi). Each is a separate level-55 Fortune form with its own affinity profile. The pages provide initial skills, natural learn levels, Social Link reward skills, Bike skills and progression labels. MTWildwood page URLs attempted for these three forms were inaccessible, so no independent MTWildwood corroboration is claimed. See section 27 of PERSONA_DATABASE_RESEARCH.md. Keep progression details metadata-only and spoiler-gated.
+
+
+## Level-56–70 natural-skill progression index — 2026-12-04
+
+All 39 registered VelvetCalc P4G profile pages in the 56–70 band were opened at their natural-skill sections. The innate skill lists and learned-skill names/levels are transcribed in section 28 of PERSONA_DATABASE_RESEARCH.md. This is single-source profile progression extraction; it is not a complete skill-definition/effect crosswalk and is not an independent MTWildwood skill audit. Do not promote profiles until each referenced skill's definition and the remaining acquisition, inheritance, card and recipe requirements are reconciled.

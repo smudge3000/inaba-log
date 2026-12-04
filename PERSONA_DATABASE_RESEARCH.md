@@ -1496,3 +1496,54 @@ The source also lists these Bike skill rewards separately: rank 1 Bufudyne; rank
 The registered P4G pages establish the three forms' visible stats, affinities, initial/natural skills, Social Link skill rewards, Bike skills and progression labels. Remaining limitations: no independent second source page was accessible for these three forms; no direct North American Switch capture; the source's blank Skill Card field does not prove that every possible card route is impossible; no complete card-acquisition crosswalk or separate verification of all evolution prerequisites beyond the page's max-rank / winter labels. Keep the three forms partial until those remaining checklist requirements and the grouped-row count treatment are reconciled. The progression details remain internal research and must not be surfaced as plot/scene text in player-facing UI before the relevant encounter/progression boundary.
 
 **Completion effect: none.** The grouped row now has separate profile extraction for all three forms, but none is promoted to complete in this checkpoint. Preserve the established counts until the individual-form audit denominator is reconciled: 0 fully researched profiles in this batch, 18 partially reviewed roster rows, 39 row-level full audits and 41 individual-form audits outstanding; overall coverage 113/205.
+
+
+## 28. Full natural-skill progression index — all 39 level-56–70 profiles (2026-12-04)
+
+The natural-skill tables on all 39 VelvetCalc P4G profile pages in the 56–70 band were opened and transcribed as a profile-level progression index. This table separates innate skills from learned skills and preserves the learn level. It does **not** replace the separate skill-definition audit for exact costs, targets, power, accuracy, ailment rates and effects; those definitions must be matched against the skill catalogue before a profile is complete. It also does not include Social Link, Bike, inheritance, or skill-card reward tracks.
+
+| Persona | Innate skills | Natural learned progression |
+|---|---|---|
+| Shiki-Ouji | Navas Nebula; Matarunda; Revolution | 58 Apt Pupil; 59 Growth 2; 62 Null Physical |
+| Taowu | Aeon Rain; Dekaja; Matarukaja | 58 Null Enervate; 60 Power Charge; 61 Evade Physical; 62 Absorb Fire |
+| Garuda | Diarama; Garudyne; Arrow Rain | 60 Amrita; 61 High Counter; 62 Repel Wind; 63 Auto-Sukukaja |
+| Sui-Ki | Bufudyne; Power Charge; Vicious Strike | 59 Regenerate 2; 60 Tetra Break; 62 Enduring Soul |
+| Uriel | Maragion; Hamaon | 60 High Counter; 61 Agidyne; 62 Endure Dark; 63 Fire Amp; 64 Null Dark |
+| Ananta | Mabufula; White Wall | 59 Marakukaja; 61 Bufudyne; 62 Green Wall; 63 Invigorate 3; 64 Null Exhaust |
+| White Rider | Mudoon; Hamaon | 60 Agidyne; 62 Evade Ice; 63 Mahamaon; 65 Mamudoon; 66 Hama Boost; 67 Mudo Boost |
+| Kingu | Mediarama; Evade Fire; Auto-Masuku | 59 Null Confuse; 60 Null Poison; 62 Vicious Strike; 63 Endure |
+| Hariti | Diarahan; Bufudyne; Marakukaja | 61 Mediarahan; 62 Arrow Rain; 64 Samarecarm |
+| Anubis | Hamaon; Makarakarn; Mudoon | 60 Poison Arrow; 61 Mustard Bomb; 62 Megidola; 64 Mahamaon; 65 Hama Boost |
+| Mother Harlot | Maziodyne; Mamudoon | 62 Mudo Boost; 63 Foolish Whisper; 64 Resist Fire; 65 Ailment Boost |
+| Daisoujou | Hamaon; Diarahan; Makarakarn | 62 Agidyne; 63 Endure Dark; 64 Mahamaon; 65 Hama Boost; 67 Samsara |
+| Belphegor | Maziodyne; Evil Smile | 63 Marakunda; 64 Fear Boost; 65 Old One; 66 Enervate Boost; 67 Elec Amp |
+| Jatayu | Garudyne; Null Confuse | 62 Amrita; 64 Growth 3; 65 Repel Elec; 66 Magarudyne |
+| Jinn | Agidyne; Foolish Whisper | 65 Resist Physical; 66 Fire Boost; 67 Null Physical; 68 Valiant Dance |
+| Mara | Agidyne; Blight | 63 Power Charge; 64 Makarakarn; 66 Absorb Physical; 67 Fire Amp |
+| Byakko | Bufudyne; Deathbound; High Counter | 64 Auto-Sukukaja; 66 Amrita; 67 Ice Amp; 68 Mabufudyne |
+| Chernobog | Mamudoon; Rainy Death; Tetra Break | 64 Myriad Arrows; 66 Resist Wind; 68 Megidola; 69 Invigorate 3 |
+| Nebiros | Mamudoon; Agidyne; Dekaja | 65 Mind Charge; 67 Mudo Boost; 69 Null Light; 70 Spell Master |
+| Siegfried | Akasha Arts; Power Charge; Masukukaja | 65 High Counter; 67 Regenerate 3; 68 Rainy Death; 70 God's Hand |
+| Cybele | Mediarama; Vicious Strike; Recarm | 67 Myriad Arrows; 68 Samarecarm; 70 Mediarahan |
+| Barong | Ziodyne; Poison Mist; Me Patra | 67 Marakukaja; 69 Invigorate 2; 71 High Counter; 72 Maziodyne |
+| Atropos | Garudyne; Wind Boost | 67 Mind Charge; 68 Magarudyne; 69 Evade Fire; 70 Wind Amp |
+| Thor | Ziodyne; Deathbound; High Counter | 67 Arms Master; 68 Maziodyne; 69 Null Physical; 70 Thunder Reign |
+| Lakshmi | Bufudyne; Mabufudyne | 66 Ice Break; 68 Null Dark; 70 Resist Fire; 71 Amrita |
+| Melchizedek | Mediarahan; Hamaon; Akasha Arts | 68 Matarukaja; 69 Mahamaon; 72 God's Hand |
+| Hell Biker | Agidyne; Aeon Rain | 68 Endure; 69 Mudoon; 70 Maragidyne; 71 Absorb Fire; 73 Fire Amp |
+| Kartikeya | Maziodyne; Auto-Mataru | 68 High Counter; 69 Myriad Arrows; 70 Growth 2; 75 Primal Force |
+| Trumpeter | Megidola; Ziodyne; Elec Amp | 68 Marakukaja; 69 Cool Breeze; 70 Megidolaon; 73 Debilitate; 74 Heat Riser |
+| Belial | Mudoon; Myriad Arrows | 69 Agidyne; 71 Endure Light; 72 Fire Amp; 73 Maragidyne |
+| Horus | Diarahan; Mahamaon; Magarudyne | 70 Wind Amp; 71 Matarukaja; 73 Absorb Wind |
+| Seiten Taisei | Brave Blade; Rebellion; Evade Elec | 69 High Counter; 71 Arms Master; 74 Regenerate 3; 76 Vorpal Blade |
+| Seth | Magarudyne; Garudyne | 71 Wind Break; 72 Null Light; 73 Wind Amp; 74 Evade Elec |
+| Surt | Agidyne; Deathbound; High Counter | 71 Maragidyne; 74 Ragnarok; 75 Fire Amp; 76 Null Ice |
+| Masakado | Mahamaon; Tempest Slash | 71 Myriad Arrows; 73 Hama Boost; 74 Arms Master; 76 Enduring Soul |
+| Yurlungur | Virus Wave; Bufudyne | 71 Growth 3; 72 Mediarahan; 74 Samarecarm; 75 Repel Light |
+| Tzitzimitl | Ziodyne; Virus Wave; Mustard Bomb | 71 Silence Boost; 72 Dekaja; 73 Regenerate 3; 76 Maziodyne; 77 Repel Elec |
+| Alilat | Makarakarn; Mabufudyne | 72 Regenerate 3; 73 Evade Physical; 74 Growth 2; 75 Auto-Maraku |
+| Hachiman | Maziodyne; Makarakarn; Matarukaja | 72 Elec Break; 74 Dekunda; 75 Revolution |
+
+This index is transcribed from the profile pages and has not been independently checked line by line against the MTWildwood skill tables for all 39. The 38/39 MTWildwood comparison in section 24 covers base level, Arcana, five stats and seven affinities only. Skill definitions/effects, inheritance restrictions, skill-card routes, acquisition routes and full recipe lists remain separate checklist items. The index is a research extraction, not profile completion.
+
+**Completion effect: none.** The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding. Overall coverage remains 113/205.
