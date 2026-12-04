@@ -3180,3 +3180,35 @@ This follow-up reuses only references already registered in this file. No new gu
 5. **IGN:** the four exact December page retrieval attempts failed. Keep IGN in the accepted source pool; record access limits and revisit only if the existing pages become accessible, without searching for replacement guides.
 
 No December formal classifications, central coverage totals or player-facing claims changed. December remains OPEN. Optional hangouts, invitations and outings remain metadata-only, and the seven-day future-detail boundary remains in force.
+
+
+## December 2011 Phase 1 exit review — existing-source pool exhausted (2026-12-04)
+
+**Phase 1 outcome:** the existing registered English-language source pool has been rechecked to the extent the current retrieval environment permits. This completes the present research/documentation pass and provides a bounded handoff for a separately authorized implementation phase. It does **not** close December's monthly research gate, create formal date/category classifications, or pass the player-facing readiness gate. December remains OPEN; November remains CLOSED.
+
+### Final registered-reference access pass
+
+- Re-attempted the exact already-registered IGN December day pages for Dec 8, 22, 23 and 24. All four remain inaccessible to direct retrieval. IGN remains an accepted practical reference, but this pass yields no claim-level evidence from those pages. An access failure is not source silence.
+- Re-attempted the already-registered TenSquare3 XBSX Daily Fusion Forecast and Social Activities Breakdown pages. Both remain inaccessible to direct retrieval. Their XBSX guide-header provenance was visible in the prior pass, but no table/body claims were newly verified. The 11 positive December Fusion Forecast dates and the seasonal-invitation candidate remain prior indexed/source-register evidence only.
+- The already-registered Quest Compendium December and Marie pages remain the only directly inspected, current date-specific pages from the prior refresh. Their reported completeness counters, Dec22 recommended Christmas-event cutoff, Dec24 absolute clear deadline, Dec23/24 calendar-skip statement, Marie Dec8–23 general availability and Rank 10-before-clear prerequisite are recorded above. Do not promote the Dec23 practical Marie window to a universal extra free-time day or a distinct hard optional-route deadline.
+- No additional guide, website, creator, video, playthrough or source was discovered or used.
+
+### December Phase 1 reconciled position
+
+1. **Dungeon clear and calendar transition:** the current Quest Compendium wording supports a Dec22 recommended clear cutoff for retaining the Christmas Eve event, says Dec23/24 clears skip to Dec25, and gives Dec24 as the absolute clear deadline. The repository's prior English-source notes retain a Dec23-versus-Dec24 destination/transition disagreement. The accessible source does not settle whether the competing claim describes a different transition context. Preserve the conflict.
+2. **Marie:** Rank 10 before dungeon clear is the supported prerequisite. Dec8–23 is the page's general availability range; Dec22/23 is a reported practical deadline range. Exact last usable time remains dependent on clear timing, free slots and route/save state.
+3. **Seasonal invitation:** the Dec23 candidate trigger remains indexed XBSX evidence only. Eligibility, trigger, receipt, acceptance, Dec24 event availability and completion remain distinct states. No scene content is retained.
+4. **Fusion Forecast:** 11 positive December dates remain previously indexed, not freshly body-verified. Missing rows are not universal no-entry evidence.
+5. **Dec1–3 exams/route checkpoint and Dec8 transition:** prior registered daily-guide/index material remains subject to platform and retrieval limits. No new IGN day-page claim was available to cross-check in this pass.
+6. **Jobs, books, Tanaka and shops:** selected-route job examples remain conditional. The source-scoped absence of December book additions or Tanaka offer rows does not prove ordinary shops are closed or have no stock.
+7. **Costume checklist:** Vita-labelled supplementary evidence only; not Switch fact.
+8. **Platform ceiling:** no direct North American Switch capture has been established by the registered sources reviewed here. Preserve PC, Vita, PS4, XBSX and platform-unspecified labels.
+
+### Phase 1 boundary and handoff
+
+- The December 403-row source-scope baseline remains only a source-scope review: 31 calendar labels × 13 categories, including 52 fixed-skip/not-applicable cells and 351 route-inclusive rows. It is not the formal central 351-cell classification matrix.
+- No December canonical data, formal date/category classifications, central coverage aggregates, application/UI code, tests or save structures changed.
+- No smoke tests were rerun. The latest exact-head Actions run at the prior head, **#2168**, checked commit `322c72a2295f7e93d79bcdc003aef8737300ac24` and failed **1,054/1,055**. Its only failure is the stale assertion “README and ROADMAP identify November as the active Phase 2 month and December as blocked.” This is a documentation-state expectation, not evidence that November reopened. Do not repair or rerun it during Phase 1; carry the assertion update into a separately authorized implementation/verification phase.
+- PR #87 remains untouched; no merge or deployment occurred.
+- **Phase 1 research handoff:** READY for a separately authorized Phase 2 planning/implementation decision, with the above conflicts and evidence ceilings carried forward. **December monthly closure:** NOT CLAIMED. The formal classification, central coverage reconciliation and separate player-facing readiness requirements remain future gates.
+- Optional hangouts, invitations and outings remain metadata-only. Preserve the seven-day future-detail spoiler boundary.
