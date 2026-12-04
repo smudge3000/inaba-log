@@ -1855,6 +1855,7 @@ The date applicability model is now 345 calendar labels, 39 fixed skipped labels
 | `neoseekerMarch` | [Neoseeker March walkthrough](https://www.neoseeker.com/p4golden/March) | Search-indexed Golden walkthrough excerpt identifies March 19 packing and March 20 final farewell day; direct page retrieval unavailable. |
 | `zoelWalkthrough` | [Zoel's GameFAQs Golden guide](https://gamefaqs.gamespot.com/ps4/370927-persona-4-golden/faqs/64387) | Page is listed under PS4, but the guide body identifies itself as a VITA guide (version 0.83, updated 2013). Use as supplementary chronology only, not Switch capture. |
 | `questCompendiumDecember` | [Quest Compendium: December — Magatsu Mandala](https://questcompendium.com/guides/persona-4-golden/december-magatsu-mandala/) | Christmas event cutoff and absolute dungeon deadline; its Marie prerequisite wording is kept distinct from other sources. The page reports that some facts remain unchecked. |
+| `questCompendiumMarie` | [Quest Compendium: Marie — Location & Missions](https://questcompendium.com/guides/persona-4-golden/marie/) | Guide-reported daytime availability Dec8–23, outside the Velvet Room entrance in Central Shopping District, and Aeon Rank 10 before dungeon clear. Page reports 38/40 facts supported; AI-assisted compiled cross-platform reference, not direct Switch capture. |
 | `questCompendiumJanuary` | [Quest Compendium: January — Ski Trip](https://questcompendium.com/guides/persona-4-golden/january-ski-trip/) | January daytime progression and Hollow Forest prerequisites; the page reports that its facts remain unchecked. |
 | `questCompendiumFebruary` | [Quest Compendium: February — Hollow Forest](https://questcompendium.com/guides/persona-4-golden/february-hollow-forest/) | One-day Hollow Forest access and prerequisite reminders; partially checked, not treated as sole authority. |
 | `questCompendiumMarch` | [Quest Compendium: March — True Ending](https://questcompendium.com/guides/persona-4-golden/march-true-ending/) | Final playable day, farewell visits and single-day ending route; keep all details internal to spoiler-protected research. |
@@ -3223,3 +3224,45 @@ At the Phase 1 handoff, no December formal classifications or central coverage t
 - The separate December player-facing readiness review is NOT PASSED. The Daily Plan did not have December datebook records; a partial fallback is now implemented to surface canonical answer rows, distinct Dec22/23/24 reminders, source confidence, conditional job/forecast metadata and metadata-only optional activities. No full story/quest walkthrough is invented. Mobile/accessibility visual QA remains pending.
 - No new sources were discovered. The active source pool remains existing English-language websites; Japanese guidebook-derived material is not active evidence. TenSquare3/XBSX, Zoel/Vita, Neoseeker/PC retrieval limits and Quest Compendium partial coverage remain explicit. No direct North American Switch date-by-date capture is claimed.
 - Optional hangouts, invitations and outings remain metadata-only. Preserve the seven-day spoiler boundary. PR #87 remains untouched; no merge or deployment.
+
+
+## December 2011 Phase 2 follow-up — Marie window, remaining gaps and player-facing QA (2026-12-04)
+
+This update reuses only the existing registered English-language source pool. The Quest Compendium Marie page was already linked in the December source notes; it is now given the explicit source ID questCompendiumMarie so the date/category matrix and central coverage can preserve claim-level attribution. No new website, guide, video or creator source was discovered.
+
+### Marie availability evidence and classification effect
+
+- Directly opened the registered Quest Compendium — Marie page. It reports **38/40 facts supported** (last checked Nov 2026), says Marie is generally available during the day on playable dates **Dec8–23**, gives her location as outside the Velvet Room entrance in the Central Shopping District, and states Aeon Rank 10 must be reached before clearing the December dungeon.
+- This is compiled, AI-assisted, cross-platform secondary evidence with a broad upstream source list. It is not direct North American Switch capture and does not guarantee a free slot, a rank-up or a particular save outcome.
+- The 13 previously not-researched missables cells for Dec9–21 are now **conditional_entry**. Dec8 and Dec22 were already conditional; Dec23 remains a source conflict; Dec24 remains the absolute rescue deadline. The Marie window is not converted into a universal Dec23 hard deadline or an extra guaranteed free-time day.
+- The Daily Plan now surfaces Marie's location and Rank 10-before-clear prerequisite. The Dec23 window endpoint is withheld until it enters the seven-day future-detail window.
+
+### December dungeon preparation evidence
+
+- The registered Quest Compendium — December: Magatsu Mandala page reports **23/30 facts checked**. It recommends restoring party HP/SP before the final stretch and being around level 75 before the main boss; level 75 is a guide recommendation, not a hard game gate.
+- Its quest checklist names 1 Orichalcum, 3 Golden Chains and 8 Magatsu Xandrites to collect before leaving the dungeon. The Daily Plan labels this conditional and tells the player to verify the related accepted quest and exact acquisition route in their own journal; the page does not establish every acquisition route.
+- The page's Dec22 recommended Christmas-event cutoff and Dec24 absolute dungeon deadline remain distinct. Its Dec23/24 calendar-skip wording does not settle the existing Dec23-versus-Dec24 destination conflict.
+
+### Reconciled December matrix and central grid
+
+- December route-inclusive matrix: **351 cells** — 102 not_researched, 38 indexed_unverified, 128 verified_no_entry, 46 conditional_entry, 1 source_conflict, 2 save_dependent and 34 source_cross_checked.
+- Fixed skips: **52** Dec27–30 cells remain separately not_applicable.
+- Remaining 102 not-researched cells: 11 eveningHangouts, 26 invitationTriggers, 23 optionalOutings, 5 missables, 16 fusionForecast and 21 jobShifts.
+- Central coverage: **3,978 cells / 306 reachable dates** — 573 not_researched, 836 indexed_unverified, 1,750 verified_no_entry, 338 conditional_entry, 89 source_conflict, 20 save_dependent and 372 source_cross_checked.
+- The remaining cells are not converted to no-entry. Positive candidate indexes, inaccessible guide bodies and selected-route examples do not establish universal absence.
+
+### Remaining source-access limits
+
+- The existing IGN December 8, 22, 23 and 24 pages remain inaccessible to direct retrieval in this pass. IGN remains an accepted practical reference; access failure establishes no page-content claim.
+- TenSquare3's December walkthrough, Daily Fusion Forecast and Social Activities Breakdown bodies remain inaccessible after their XBSX guide headers were visible. The 11 positive forecast dates and seasonal invitation candidate remain prior indexed evidence, not newly body-verified.
+- Neoseeker December remains indexed/retrieval-limited. Its omitted dates are not treated as no-entry.
+- No video, YouTube guide, creator playthrough or new guide was used. No Japanese-guidebook-derived calendar values were promoted into the active English-source pass.
+
+### Player-facing and accessibility QA status
+
+- The Daily Plan now surfaces the Marie prerequisite/location, guide-labelled dungeon preparation, the conditional material checklist, canonical answer rows, separate deadlines, evidence confidence and conditional candidates.
+- Daily Plan accordion summaries and buttons now have 44px minimum targets; keyboard focus styling includes summaries and textareas; long datebook rows and status pills wrap.
+- Automated smoke assertions cover these changes and the existing responsive breakpoints. Manual browser testing at mobile/tablet/desktop viewport sizes and screen-reader testing remain outstanding because no live browser/device session was available.
+- Every reachable December date still uses a **Partial datebook**, not a full daybook. Complete story choices, full NPC/activity rosters, December quest lifecycle and item-acquisition routes, shop stock, exact forecast effects and verified weather/time slots remain incomplete.
+- **December remains OPEN.** Both the research/evidence gate (102 not-researched cells) and the player-facing readiness gate (NOT PASSED) remain unsatisfied. PR #87 remains untouched; no merge or deployment.
+
