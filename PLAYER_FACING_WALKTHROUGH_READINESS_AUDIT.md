@@ -654,3 +654,39 @@ The page's explicit caveat remains in force: it is based on the Japanese Persona
 ### Readiness impact of the Golden Calendar review
 
 The page supplies a complete December date schedule, time-slot restrictions, weather, the December 8–23 Social Link availability table, six classroom/exam answer dates, and eleven Fusion Forecast entries. This improves date/time and deadline provenance but does not complete the player-facing Daily Plan. It does not supply the complete date-specific NPC/activity roster, full quest and item acquisition routes, complete ordinary shop stock, or a full North American Switch walkthrough. Its guidebook-derived status and the December 11 weekday typo must remain visible as caveats.
+
+
+## December 2011 player-facing readiness follow-up — route detail and roster limits (2026-12-04)
+
+**Decision: NOT PASSED.** The formal research gate remains passed (351/351 applicable cells classified, zero unresearched), but the walkthrough is not yet complete enough to close December.
+
+### Date-specific NPC and activity rosters — partial
+
+- The Golden Calendar's December availability table provides Social Link candidates for Dec8–23, not an exhaustive NPC/activity roster across all time slots.
+- The registered Neoseeker December page has indexed-only positive daytime/nighttime meeting candidates for Dec8–22. It is PC-labelled; direct page inspection is unavailable. The snippets do not establish exhaustive daily coverage, rank-up eligibility, or guaranteed availability.
+- The registered TenSquare3/GameFAQs December chapter has indexed-only date entries across Dec1–26 and Dec31. It is XBSX-labelled, selected-route evidence; the full page body remains inaccessible. Omitted activities and dates are not negative evidence.
+- Ordinary meetings, ordinary Social Link candidates, optional per-link evening hangouts, invitation triggers/receipt/acceptance, and seasonal events remain separate categories. Optional activities stay metadata-only.
+
+### Quest and item routes — partial
+
+The registered Quest Compendium December chapter currently reports 23/30 facts checked. It adds a broad dungeon route outline and a checklist of one Orichalcum, three Golden Chains and eight Magatsu Xandrites to collect before leaving, plus a preparation/level reminder. However, it does not give a complete source-backed enemy/drop/floor acquisition route for every listed material or a complete quest activation → prerequisite → item source → hand-in → reward lifecycle. Keep the checklist as a reminder, not a complete route. Its December 22 recommended event cutoff and December 24 absolute deadline remain distinct; the page's calendar-jump wording conflicts with the separate registered dungeon reference and must remain unresolved. The Marie page reports a Dec8–23 daytime window and Rank 10-before-clear condition, but remains cross-platform, condition-dependent and not direct Switch capture.
+
+### Ordinary shops and scheduled stock — partial
+
+The existing complete Tanaka offer reference and book index do not establish ordinary day-to-day inventory at Daidara Metalworks, Shiroku Store or Shiroku Pub. No dated ordinary-stock snapshots are available for December. A missing scheduled restock or Tanaka offer is not evidence that a shop is closed or has empty standing stock. Do not invent item names, prices, quantities or availability.
+
+### Source, platform and date limitations
+
+IGN remains the primary practical reference and conflict tie-breaker when the relevant page is accessible, but the checked December IGN day pages remain inaccessible. Neoseeker is PC-labelled/indexed-only; TenSquare3 is XBSX-labelled/indexed-only and selected-route; the Golden Calendar is Japanese-guidebook-derived, explicitly cautions about date/availability accuracy, and contains a December 11 weekday-label error; Quest Compendium is an AI-assisted cross-platform compilation with unchecked facts. None establishes direct North American Switch capture. Preserve the December 23/24 transition disagreement and Pub Dishwasher stat-gate disagreement.
+
+### Responsive and accessibility QA
+
+Automated 44px target, focus and wrapping assertions are not manual QA. No live mobile/tablet/desktop browser viewport review, touch interaction session, full keyboard traversal, or screen-reader session has been performed. These checks remain **outstanding** and must not be marked passed.
+
+### Gate summary
+
+- Formal December research gate: **PASS**, 351/351 applicable cells classified.
+- Player-facing readiness: **NOT PASSED**.
+- Every reachable December datebook: **PARTIAL**.
+- Remaining blockers: exhaustive date-specific daily roster coverage; full story/quest walkthrough detail; complete item-acquisition routes; ordinary shop-stock evidence; claim-level accessible IGN comparison; and manual responsive/touch/keyboard/screen-reader QA.
+- No UI/content implementation, canonical gameplay-data change, formal reclassification, aggregate change, test edit, save/localStorage change, PR change or deployment is authorized by this follow-up.
