@@ -127,7 +127,7 @@ function dailyPlanDecemberRecord(d){
  if(d==='2011-12-23')dateNotes[d]={labels:['Early-clear destination conflict: Dec23 versus Dec24.','Seasonal invitation candidate; save-dependent.'],note:'Do not treat the optional-route / Marie prerequisite checkpoint as a universal extra free-time day or merge it with the Dec22 and Dec24 dungeon timing rules.'};
  if(d==='2011-12-24')dateNotes[d]={labels:['Absolute dungeon rescue deadline.','Seasonal event depends on prior invitation and clear timing.'],note:'The Dec24 hard deadline is distinct from the Dec22 conservative Christmas-event cutoff.'};
  return {
-  date:d,weekday:new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{weekday:'long',timeZone:'UTC'}),
+  date:d,partialDatebook:true,weekday:new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{weekday:'long',timeZone:'UTC'}),
   weather:['Not independently verified','Not independently verified'],
   freeTime:{day:'Not independently verified in the active English-source pass',night:'Not independently verified in the active English-source pass'},
   dayLinks:[],nightLinks:[],interactions:[],studyActivities:[],eveningHangouts:optional,phoneInvitations:[],dayOffInvites:[],invitationTriggers:triggers,optionalOutings:outings,
@@ -272,7 +272,7 @@ function dailyPlanDatebookContent(d){
  const coverageHtml='<details class="daily-plan-accordion"><summary>Calendar coverage audit <span class="small">· '+coverageAudit.categories.length+' categories</span></summary><p class="small">An empty or missing field is not proof that nothing happens. The statuses below describe research and indexing, not your personal completion.</p>'+coverageRows+'<p class="small">Accepted quest deadlines remain personalized to quests marked Accepted or Collected in your save; they are not guide defaults.</p></details>';
  const fox=record.fox&&identityIsConfirmed({name:'Fox',type:'social',arcana:'Hermit'})?'<p><b>Shrine availability:</b> '+esc(record.fox)+'</p>':'';
  const eventHtml=otherEvents.length?dailyPlanEventRows(otherEvents,d):'<p class="small">No other fixed events or one-time interactions indexed for this date.</p>';
- return '<section class="daily-plan-section daily-plan-daybook"><div class="daily-plan-section-heading"><div><span class="eyebrow">Selected date</span><h3>What is happening</h3></div><span class="pill">Date-specific entry · '+esc(dateContextLabel)+'</span></div>'+missables+priorityToday+questLifecycleHtml+answerHtml+triggeredAnswerHtml+socialAnswerHtml+preparationHtml+'<h4>Events and one-time interactions</h4>'+eventHtml+fox+studyHtml+extrasHtml+jobShiftHtml+usefulToday+coverageHtml+sourceStatus+'</section>';
+ return '<section class="daily-plan-section daily-plan-daybook"><div class="daily-plan-section-heading"><div><span class="eyebrow">Selected date</span><h3>What is happening</h3></div><span class="pill">'+(record.partialDatebook?'Partial datebook':'Date-specific entry')+' · '+esc(dateContextLabel)+'</span></div>'+missables+priorityToday+questLifecycleHtml+answerHtml+triggeredAnswerHtml+socialAnswerHtml+preparationHtml+'<h4>Events and one-time interactions</h4>'+eventHtml+fox+studyHtml+extrasHtml+jobShiftHtml+usefulToday+coverageHtml+sourceStatus+'</section>';
 }
 function dailyPlanProgressContent(d,day){
  const slots=['Afternoon','Evening'];
