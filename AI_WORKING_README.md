@@ -2808,3 +2808,8 @@ The registered Megami Tensei Wiki roster explicitly lists Thor (Chariot, level 6
 ## Level-55 profile extraction addendum — 2026-12-04
 
 Abaddon, Niddhoggr and Kumbhanda now have direct stat, affinity and natural-skill extraction and MTWildwood P4G cross-checks. Sixteen of the 17 standalone 49–55 profiles have these combat fields transcribed. Tam Lin's individual page remains inaccessible; its special-fusion ingredient set is confirmed. Keep the three level-55 Fortune party-evolution forms separate. No profile is complete. Existing counts remain 0 complete, 18 partial roster rows, 39 row audits, 41 individual-form audits, 113/205 overall.
+
+
+## Grouped Fortune evolution profile addendum — 2026-12-04
+
+The three level-55 Fortune forms now have separate P4G profile extractions for stats, affinities, initial/natural skills, Social Link rewards, Bike skills and progression labels. MTWildwood page URLs for all three were inaccessible, so the data remains single-source. Their skill-card fields and independent corroboration remain open; none is promoted to complete. Keep the three forms separate and progression details spoiler-gated.

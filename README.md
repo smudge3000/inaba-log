@@ -866,3 +866,8 @@ The earlier 38-profile pass missed **Thor (Chariot, level 65)**. The registered 
 ## Level-55 Persona extraction update — 2026-12-04
 
 Abaddon, Niddhoggr and Kumbhanda now have direct stat, affinity and natural-skill extraction plus MTWildwood P4G cross-checks. Sixteen of the 17 standalone 49–55 profiles now have these combat fields transcribed; Tam Lin's individual page remains inaccessible, though its special-fusion ingredient set is confirmed. The three level-55 Fortune party-evolution forms remain separate profile audits. No profile is complete; batch counts remain 0 complete / 18 partial roster rows / 39 row audits / 41 individual-form audits remaining, with overall coverage 113/205.
+
+
+## Grouped Fortune evolution profiles — 2026-12-04
+
+The three level-55 Fortune forms in the grouped roster row now have separate P4G profile extractions: stats, individual affinities, initial/natural skills, Social Link reward skills, Bike skills and progression labels. Their MTWildwood pages were inaccessible, so this remains single-source evidence; their skill-card fields and independent verification remain open. None is promoted to complete. Counts remain 0 complete / 18 partial rows / 39 full-audit rows / 41 individual-form audits / 113 of 205 overall.

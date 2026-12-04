@@ -1882,3 +1882,8 @@ The registered P4G roster explicitly lists Thor (Chariot, level 65), resolving t
 ## Level-55 Persona extraction update — 2026-12-04
 
 Abaddon, Niddhoggr and Kumbhanda now have direct stat, affinity and natural-skill extraction and independent MTWildwood P4G comparison. Sixteen of 17 standalone 49–55 profiles have these combat fields transcribed; Tam Lin's individual page remains inaccessible, though its special-fusion ingredients are confirmed. Keep the three level-55 Fortune evolution forms as separate audits. No profile promotion or count change.
+
+
+## Grouped Fortune evolution profiles — 2026-12-04
+
+Separate P4G profile extractions now exist for all three level-55 Fortune party-evolution forms, including distinct affinities, initial/natural skills, Social Link rewards, Bike skills and progression labels. Independent MTWildwood pages were inaccessible. Keep all three partial pending remaining checklist evidence and audit-count reconciliation; do not merge the forms or expose progression details before the encounter boundary.

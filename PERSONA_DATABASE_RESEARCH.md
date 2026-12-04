@@ -1431,3 +1431,68 @@ These are Steam-based MTWildwood data, not direct North American Switch capture.
 Sixteen of the 17 standalone profiles at base levels 49–55 now have direct stat, affinity and natural-skill extraction in sections 20, 21 and 26. Tam Lin remains the exception: its individual VelvetCalc profile page could not be retrieved. Its four-ingredient special-fusion set is confirmed in section 23, but its other profile fields remain incomplete. The three level-55 Fortune party-evolution forms remain three separate individual profile audits and have not been merged into Tam Lin or into one generic row.
 
 **Completion effect: none.** No profile is promoted to complete. The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after the grouped evolution expansion. Overall coverage remains 113/205. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
+
+
+## 27. Grouped Fortune party-evolution row — three separate level-55 forms (2026-12-04)
+
+The registered Megami Tensei Wiki P4G pages for [Sukuna-Hikona](https://megatenwiki.com/wiki/Sukuna-Hikona_(Persona)), [Yamato Takeru](https://megatenwiki.com/wiki/Yamato_Takeru_(Persona)) and [Yamato Sumeragi](https://megatenwiki.com/wiki/Yamato_Sumeragi) were opened and transcribed separately. They are three individual Persona forms within one grouped roster row; do not merge their affinity profiles or count them as one Persona. The MTWildwood pages attempted for these forms were inaccessible, so this is single-registered-source evidence, not independent corroboration.
+
+### 27.1 Identity, stats and affinities
+
+All three forms are Fortune Arcana, base level 55, with identical base stats: STR 32 / MAG 38 / END 32 / AGI 40 / LUK 31.
+
+| Form | Physical | Fire | Ice | Electric | Wind | Light | Dark | Source-listed acquisition |
+|---|---|---|---|---|---|---|---|---|
+| Sukuna-Hikona | – | – | – | – | – | Str | Str | Initial party Persona |
+| Yamato Takeru | – | Str | – | – | – | Nul | Nul | Transfiguration after maxing the associated Social Link |
+| Yamato Sumeragi | – | Nul | – | – | – | Rpl | Rpl | Further transfiguration during winter progression |
+
+The source's Shuffle Time field is ✘ for all three; inheritance and skill-card fields are shown as blank/—. The roster describes the first form as an initial party Persona and the other two as progression forms, not ordinary normal-fusion results. No normal recipe or fixed special-fusion recipe is listed for these forms. Treat normal fusion, Shuffle Time, inheritance and ordinary skill-card acquisition as not evidenced/applicable in this source representation; do not invent a recipe or card route.
+
+### 27.2 Initial skills and natural progression
+
+The P4G pages show the same initial skill set and natural progression for all three forms. Keep this separate from Social Link rewards and Bike skills.
+
+**Initial skills:**
+- Tempest Slash — 18% HP; heavy Physical damage to one foe, 1–2 hits.
+- Agidyne — 12 SP; heavy Fire damage to one foe.
+- Garudyne — 12 SP; heavy Wind damage to one foe.
+- Mudoon — 15 SP; medium instant-kill chance against one foe.
+- Hamaon — 15 SP; medium instant-kill chance against one foe.
+- Megidola — 24 SP; heavy Almighty damage to all foes.
+- Deathbound — 20% HP; heavy Physical damage to all foes.
+
+**Natural skills:**
+
+| Learn level | Skill | Source-listed effect/cost |
+|---:|---|---|
+| 56 | Tetrakarn | 36 SP; reflects Physical damage once |
+| 58 | Blight | 21% HP; heavy Physical damage to all foes with a chance of Poison |
+| 60 | Mudo Boost | Increases Darkness instant-kill success |
+| 62 | Hama Boost | Increases Light instant-kill success |
+| 64 | Makarakarn | 36 SP; reflects magic damage once |
+| 68 | Mamudoon | 34 SP; medium instant-kill chance against all foes |
+| 70 | Mahamaon | 34 SP; medium instant-kill chance against all foes |
+| 73 | Vorpal Blade | 25% HP; heavy Physical damage to all foes |
+| 75 | Megidolaon | 38 SP; severe Almighty damage to all foes |
+
+### 27.3 Separate Social Link and Bike skill rewards
+
+The source lists the following Social Link skill progression separately from natural Persona level-up skills:
+
+| Social Link rank / condition | Skill |
+|---|---|
+| 2 | Invigorate 1 |
+| 4 | Mind Charge |
+| 6 | Invigorate 2 |
+| 8 | Heat Riser |
+| Max / first transfiguration | Invigorate 3 |
+| Second transfiguration | Shield of Justice |
+
+The source also lists these Bike skill rewards separately: rank 1 Bufudyne; rank 2 Ziodyne; rank 3 Tetraja; rank 4 Myriad Arrows; rank 5 Angelic Grace. Do not merge either reward track into natural skill progression.
+
+### 27.4 Remaining verification and completion status
+
+The registered P4G pages establish the three forms' visible stats, affinities, initial/natural skills, Social Link skill rewards, Bike skills and progression labels. Remaining limitations: no independent second source page was accessible for these three forms; no direct North American Switch capture; the source's blank Skill Card field does not prove that every possible card route is impossible; no complete card-acquisition crosswalk or separate verification of all evolution prerequisites beyond the page's max-rank / winter labels. Keep the three forms partial until those remaining checklist requirements and the grouped-row count treatment are reconciled. The progression details remain internal research and must not be surfaced as plot/scene text in player-facing UI before the relevant encounter/progression boundary.
+
+**Completion effect: none.** The grouped row now has separate profile extraction for all three forms, but none is promoted to complete in this checkpoint. Preserve the established counts until the individual-form audit denominator is reconciled: 0 fully researched profiles in this batch, 18 partially reviewed roster rows, 39 row-level full audits and 41 individual-form audits outstanding; overall coverage 113/205.
