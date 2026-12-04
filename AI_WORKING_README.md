@@ -2843,3 +2843,8 @@ For the 63 high-level skills absent from the canonical catalogue: all 63 have ba
 ## High-level skill detail addendum — 2026-12-04
 
 Eight more MTWildwood P4G skill pages are transcribed in section 33. Current state: 25/63 missing skill names have detailed page transcription (plus Null Ice already catalogued); 26 dedicated pages are opened but pending transcription; 12 are index-only. Skill Card presence is not the same as first-acquisition route. Preserve the “Laksmi” spelling on the Mabufudyne source as a source typo, not a separate Persona. No canonical changes.
+
+
+## High-level skill detail addendum — 2026-12-04
+
+Dedicated skill-page transcription now covers 41/63 missing catalogue names (plus Null Ice, already catalogued); 10 dedicated pages are opened but pending transcription and 12 are index-only. All 63 have baseline MTWildwood P4G index entries. The Evade Physical ×3 versus ×1.4 conflict remains unresolved. No canonical skill data changed.

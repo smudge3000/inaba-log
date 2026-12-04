@@ -1664,3 +1664,23 @@ Sixteen additional individual MTWildwood P4G skill pages have been transcribed a
 **Name caveat:** the Mabufudyne learned-by list spells the level-65 Persona as “Laksmi”; the roster and profile use “Lakshmi”. Preserve the source spelling in provenance, but do not create a duplicate Persona identity.
 
 **Completion effect:** 16 additional missing skill definitions now have dedicated-page detail. Across the missing catalogue set, 33/63 names have detailed page transcription (plus Null Ice, already in the catalogue); 18 more dedicated pages have been opened but await detailed transcription; 12 are index-only. All 63 remain absent from the canonical file. The Evade Physical conflict remains unresolved. No profile is complete.
+
+
+## 34. Third high-level skill-detail batch — eight more missing skills (2026-12-04)
+
+Eight more individual MTWildwood P4G skill pages have been transcribed. All eight are among the 63 names missing from the canonical skill catalogue.
+
+| Skill | P4G definition | Learned by (P4G page) | Skill Card |
+|---|---|---|---|
+| Megidolaon | Almighty; 38 SP; all foes; 210 power; 95% accuracy; upgrades from Megidola | Trumpeter Lv. 70; Vishnu Lv. 73; Michael Lv. 74; Atavaka Lv. 75; Satan Lv. 76; Sraosha Lv. 80; Magatsu-Izanagi Lv. 80; Shiva Lv. 84; Metatron Lv. 86; Beelzebub Lv. 87; Helel Lv. 87; Ardha Lv. 91; Izanagi-no-Okami Lv. 91; the three Fortune party forms at Lv. 75 | Listed |
+| Myriad Arrows | Physical; 22% HP; all foes; 75 power; 85% accuracy; 1–3 hits; 5% critical; upgrades from Akasha Arts | Chernobog Lv. 64; Cybele Lv. 67; Belial Lv. 68; Kartikeya Lv. 69; Masakado Lv. 71; Mahakala Lv. 78 | Listed |
+| Null Exhaust | Passive; protects user from Exhaustion; upgrades from Resist Exhaust | Fuu-ki Lv. 49; Ananta Lv. 64 | Listed |
+| Null Light | Passive; nullifies Light attacks; upgrades from Resist Light | Nebiros Lv. 69; Seth Lv. 72 | No card row shown |
+| Poison Arrow | Physical; 18% HP; one foe; 130 power; 90% accuracy; 5% critical; 45% Poison chance in Golden; upgrades to Virus Wave from Poison Skewer | Hitokotonusi Lv. 41; Anubis Lv. 60 | Listed |
+| Primal Force | Physical; 22% HP; one foe; 1100 power; 90% accuracy; 25% critical | Kartikeya Lv. 75; Futsunushi Lv. 80; Beelzebub Lv. 83; Asura Lv. 86; Ardha Lv. 90; the three Fortune party forms at Lv. 73 | Listed |
+| Rainy Death | Physical; 21% HP; one foe; 195 power; 90% accuracy; 35% critical | Chernobog Lv. 62; Siegfried Lv. 68; three Fortune party forms at Lv. 67 | Listed |
+| Rebellion | Support; 5 SP; one ally; increases Critical Rate | Seiten Taisei Lv. 68 | Listed |
+
+Null Exhaust and Null Light are distinct passives: the former protects against Exhaustion, the latter nullifies Light. Null Light's page has no Skill Card row; record that as “not shown”, not proof of unavailability. The learned-by entries for the three Fortune forms are useful corroboration of their shared progression, but do not remove the separate-source and Switch-verification limitations recorded in section 27.
+
+**Updated skill-detail state:** 41/63 missing catalogue names have detailed individual-page transcription (plus Null Ice, already catalogued); 10 more dedicated pages are opened but pending transcription; 12 are index-only. All 63 have baseline index entries. The Evade Physical ×3 versus ×1.4 disagreement remains unresolved. All 63 remain absent from the canonical `data/persona-skills.js`; no canonical data changed. No Persona profile is complete.

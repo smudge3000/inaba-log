@@ -901,3 +901,8 @@ Of the 63 skill names missing from the canonical catalogue, all 63 have baseline
 ## High-level skill detail update — 2026-12-04
 
 Eight additional missing skill definitions have detailed MTWildwood P4G page extraction. Across the 63 skills missing from the canonical catalogue, 33 now have detailed page transcription (plus Null Ice, already catalogued), 18 dedicated pages are opened but pending transcription, and 12 are index-only. The second batch also records skill-card presence for the eight skills. No canonical data changed; see section 33.
+
+
+## High-level skill detail update — 2026-12-04
+
+Detailed MTWildwood P4G skill-page transcription now covers 41/63 missing catalogue names (plus Null Ice, already catalogued). Ten more dedicated pages are opened but pending transcription; 12 names are index-only. All 63 have baseline skill-index entries. The Evade Physical multiplier conflict remains open. No canonical skill data changed; see section 34.

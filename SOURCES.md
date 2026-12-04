@@ -3643,3 +3643,8 @@ Of the 63 high-level skill names absent from the canonical catalogue, 51 have de
 ## High-level skill detail batch 2 — eight additional pages (2026-12-04)
 
 Dedicated MTWildwood P4G skill pages have now been transcribed for Absorb Physical, Absorb Wind, Akasha Arts, Blight, Brave Blade, Debilitate, Garudyne, God's Hand, Heat Riser, Mabufudyne, Magarudyne, Mahamaon, Makarakarn, Mamudoon, Marakunda and Megidola (in addition to the first-batch entries in section 30). Each has a Skill Card field listed. Learned-by levels, mechanics and the “Laksmi” spelling discrepancy on the Mabufudyne page are recorded in section 33 of PERSONA_DATABASE_RESEARCH.md. This verifies card presence, not first acquisition route or vendor timing.
+
+
+## High-level skill detail batch 3 — eight additional pages (2026-12-04)
+
+Dedicated MTWildwood P4G skill pages have also been transcribed for Megidolaon, Myriad Arrows, Null Exhaust, Null Light, Poison Arrow, Primal Force, Rainy Death and Rebellion. See section 34 of PERSONA_DATABASE_RESEARCH.md for exact mechanics, learned-by levels and Skill Card fields. This brings detailed coverage to 41/63 missing catalogue skills (plus Null Ice, already catalogued); 10 dedicated pages remain pending transcription and 12 names are index-only.
