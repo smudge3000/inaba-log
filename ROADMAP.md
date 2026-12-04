@@ -1912,3 +1912,8 @@ All 63 names absent from `data/persona-skills.js` have baseline category/effect/
 ## Skill-page availability refinement — 2026-12-04
 
 For the 63 missing catalogue skills: 63/63 have index entries; 51/63 have dedicated individual pages (18 transcribed in detail, 33 opened but pending); 12/63 are index-only. See section 32. No canonical edits.
+
+
+## High-level skill detail update — 2026-12-04
+
+Eight more skill pages are transcribed. Current state for 63 missing catalogue names: 25 detailed (plus Null Ice already catalogued), 26 dedicated pages opened but pending transcription, 12 index-only. Skill Card presence is confirmed for the second-batch eight, but acquisition routes/timing remain open. No canonical changes.

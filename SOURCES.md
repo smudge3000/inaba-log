@@ -3638,3 +3638,8 @@ The already-registered [P4G Skills index](https://persona.mtwildwood.net/p4g/ski
 ## Dedicated skill-page availability map — 2026-12-04
 
 Of the 63 high-level skill names absent from the canonical catalogue, 51 have dedicated individual MTWildwood P4G skill-page links; 18 have been transcribed in detail and 33 are opened but pending detailed transcription. Twelve have only the index entry and no dedicated link: Arms Master, Auto-Masuku, Auto-Mataru, Elec Amp, Endure Dark, Endure Light, Enduring Soul, Growth 3, Ice Amp, Invigorate 3, Spell Master and Wind Amp. All 63 have baseline entries in the registered index. See section 32 of PERSONA_DATABASE_RESEARCH.md.
+
+
+## High-level skill detail batch 2 — eight additional pages (2026-12-04)
+
+Dedicated MTWildwood P4G skill pages have now been transcribed for Absorb Physical, Absorb Wind, Akasha Arts, Blight, Brave Blade, Debilitate, Garudyne, God's Hand, Heat Riser, Mabufudyne, Magarudyne, Mahamaon, Makarakarn, Mamudoon, Marakunda and Megidola (in addition to the first-batch entries in section 30). Each has a Skill Card field listed. Learned-by levels, mechanics and the “Laksmi” spelling discrepancy on the Mabufudyne page are recorded in section 33 of PERSONA_DATABASE_RESEARCH.md. This verifies card presence, not first acquisition route or vendor timing.

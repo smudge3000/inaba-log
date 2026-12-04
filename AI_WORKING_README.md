@@ -2838,3 +2838,8 @@ All 63 high-level skill names missing from `data/persona-skills.js` now have bas
 ## Skill-page availability refinement — 2026-12-04
 
 For the 63 high-level skills absent from the canonical catalogue: all 63 have baseline MTWildwood P4G index entries; 51 have dedicated individual pages (18 detailed, 33 opened but not yet transcribed); 12 are index-only. See section 32 of PERSONA_DATABASE_RESEARCH.md. The canonical file remains untouched. Preserve the Evade Physical conflict.
+
+
+## High-level skill detail addendum — 2026-12-04
+
+Eight more MTWildwood P4G skill pages are transcribed in section 33. Current state: 25/63 missing skill names have detailed page transcription (plus Null Ice already catalogued); 26 dedicated pages are opened but pending transcription; 12 are index-only. Skill Card presence is not the same as first-acquisition route. Preserve the “Laksmi” spelling on the Mabufudyne source as a source typo, not a separate Persona. No canonical changes.

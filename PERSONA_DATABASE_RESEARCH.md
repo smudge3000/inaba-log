@@ -1636,3 +1636,31 @@ Arms Master; Auto-Masuku; Auto-Mataru; Elec Amp; Endure Dark; Endure Light; Endu
 The source-index coverage remains 63/63 for baseline category/effect/cost where applicable. The detailed-page state is now 17 missing names transcribed in detail (plus Null Ice already in the catalogue) / 34 additional pages opened but pending transcription / 12 index-only. A dedicated page not being linked from the index does not mean the skill lacks a valid definition; use the index entry and preserve the missing detail fields as source limitations.
 
 The exact-name comparison remains unchanged: all 63 skills are still absent from `data/persona-skills.js`. This is a research-only status; do not edit the canonical catalogue under the current authorization. The Evade Physical ×3 versus ×1.4 conflict remains unresolved. No Persona profile is complete.
+
+
+## 33. Second high-level skill-detail batch — eight additional missing skills (2026-12-04)
+
+Eight more individual MTWildwood P4G skill pages have been transcribed. These are all among the 63 skill names absent from the canonical catalogue. Each page explicitly lists a Skill Card field; this confirms card presence, not its first acquisition route, Tanaka date/price/rank, or Chagall availability.
+
+| Skill | P4G definition | Learned by (P4G page) | Skill Card |
+|---|---|---|---|
+| Absorb Physical | Passive; absorbs Physical damage | Mara Lv. 66 | Listed |
+| Absorb Wind | Passive; absorbs Wind damage | Lachesis Lv. 55; Horus Lv. 73; Ishtar Lv. 77 | Listed |
+| Akasha Arts | Physical; 22% HP; all foes; 130 power; 80% accuracy; 1–2 hits; 5% critical; upgrades to Myriad Arrows from Arrow Rain | Siegfried Lv. 63; Melchizedek Lv. 66; Vishnu Lv. 73 | Listed |
+| Blight | Physical; 21% HP; all foes; 130 power; 80% accuracy; 5% critical; 30% Poison chance in Golden; upgrades from Virus Wave | Girimehkala Lv. 51; Pabilsag Lv. 51; Mara Lv. 62; party forms learn at Lv. 58 | Listed |
+| Brave Blade | Physical; 20% HP; one foe; 700 power; 90% accuracy; 20% critical; upgrades to God's Hand from Gigantic Fist | Seiten Taisei Lv. 68; Sraosha Lv. 74; Atavaka Lv. 74; Yoshitsune Lv. 75; Lucifer Lv. 93 | Listed |
+| Debilitate | Support; 30 SP; one foe; lowers Attack, Defense and Hit/Evasion | Trumpeter Lv. 73; Norn Lv. 79 | Listed |
+| Garudyne | Wind; 12 SP; one foe; 160 power; 98% accuracy; upgrades to Magarudyne | Clotho Lv. 49; Ganesha Lv. 50; Cu Chulainn Lv. 51; Lachesis Lv. 51; Quetzalcoatl Lv. 52; Garuda Lv. 57; Jatayu Lv. 61; Atropos Lv. 65; Seth Lv. 68; Norn Lv. 72; Suparna Lv. 77; Scathach Lv. 79; Izanagi-no-Okami Lv. 95 | Listed |
+| God's Hand | Physical; 22% HP; one foe; 800 power; 90% accuracy; 15% critical; upgrades from Brave Blade | Siegfried Lv. 70; Melchizedek Lv. 72; Vishnu Lv. 76; Helel Lv. 87; Ardha Lv. 90; Zaou-Gongen Lv. 90 | Listed |
+| Heat Riser | Support; 30 SP; one ally; raises Attack, Defense and Hit/Evasion | Trumpeter Lv. 74; Yoshitsune Lv. 77; Magatsu-Izanagi Lv. 84 | Listed |
+| Mabufudyne | Ice; 22 SP; all foes; 160 power; 95% accuracy; upgrades from Bufudyne | Source spells the name “Laksmi” Lv. 65; Loki Lv. 68; Byakko Lv. 68; Alilat Lv. 70; Vishnu Lv. 73; Baal Zebul Lv. 77; Scathach Lv. 79; Beelzebub Lv. 81; Isis Lv. 83 | Listed |
+| Magarudyne | Wind; 22 SP; all foes; 160 power; 95% accuracy; upgrades from Garudyne | Ganesha Lv. 56; Jatayu Lv. 66; Atropos Lv. 68; Seth Lv. 68; Horus Lv. 68; Norn Lv. 72; Odin Lv. 74; Magatsu-Izanagi Lv. 78; Shiva Lv. 80; Suparna Lv. 81; Scathach Lv. 82 | Listed |
+| Mahamaon | Light; 34 SP; all foes; 100% accuracy; 60% instant-kill chance in Golden; upgrades from Hamaon | Narasimha Lv. 51; Quetzalcoatl Lv. 55; White Rider Lv. 63; Daisoujou Lv. 64; Anubis Lv. 64; Horus Lv. 68; Melchizedek Lv. 69; Masakado Lv. 69; Atavaka Lv. 72; Sraosha Lv. 74; Michael Lv. 75; Vasuki Lv. 76; Kaguya Lv. 77; Metatron Lv. 83; Sandalphon Lv. 84; Asura Lv. 88 | Listed |
+| Makarakarn | Support; 36 SP; one ally; reflects magic damage once | Alraune Lv. 43; Clotho Lv. 47; Ganesha Lv. 50; Kushinada Lv. 50; Lilith Lv. 53; Anubis Lv. 59; Daisoujou Lv. 60; Mara Lv. 64; Hachiman Lv. 70; Alilat Lv. 70 | Listed |
+| Mamudoon | Dark; 34 SP; all foes; 100% accuracy; 60% instant-kill chance in Golden; upgrades from Mudoon | Girimehkala Lv. 50; Baphomet Lv. 52; Niddhoggr Lv. 55; Mother Harlot Lv. 60; Chernobog Lv. 62; Nebiros Lv. 63; White Rider Lv. 65; Alice Lv. 72; Baal Zebul Lv. 77; Mahakala Lv. 83; Beelzebub Lv. 84; Attis Lv. 88 | Listed |
+| Marakunda | Support; 24 SP; all foes; lowers Defense for three turns; upgrades from Rakunda | Belphegor Lv. 63 | Listed |
+| Megidola | Almighty; 24 SP; all foes; 180 power; 95% accuracy; upgrades to Megidolaon from Megido | Decarabia Lv. 50; Raphael Lv. 53; Anubis Lv. 62; Trumpeter Lv. 67; Chernobog Lv. 68; Michael Lv. 72; Alice Lv. 76 | Listed |
+
+**Name caveat:** the Mabufudyne learned-by list spells the level-65 Persona as “Laksmi”; the roster and profile use “Lakshmi”. Preserve the source spelling in provenance, but do not create a duplicate Persona identity.
+
+**Completion effect:** eight additional missing skill definitions now have dedicated-page detail. Across the missing catalogue set, 25/63 names have detailed page transcription (plus Null Ice, already in the catalogue); 26 more dedicated pages have been opened but await detailed transcription; 12 are index-only. All 63 remain absent from the canonical file. The Evade Physical conflict remains unresolved. No profile is complete.
