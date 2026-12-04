@@ -1253,6 +1253,7 @@ This continuation directly opened the 38 distinct standalone Persona profile pag
 | Cybele | 64 | Lovers | Recovery | 188 | Lachesis + Sui-Ki |
 | Barong | 65 | Emperor | Physical | 277 | Ganesha + Lilith |
 | Atropos | 65 | Fortune | Wind | 1 | Ananta + Norn |
+| Thor | 65 | Chariot | Electric | 223 | Pale Rider + Kin-Ki |
 | Lakshmi | 65 | Aeon | Ice | 1 | Kingu + Kaguya |
 | Melchizedek | 66 | Justice | Recovery | 120 | Niddhoggr + Belphegor |
 | Hell Biker | 66 | Hanged | Fire | 190 | Abaddon + Garuda |
@@ -1273,11 +1274,11 @@ The counts are the calculator's published counts of valid normal two-Persona com
 
 ### 22.1 Roster denominator discrepancy retained
 
-The registered Megami Tensei Wiki roster visibly yields **38 distinct standalone Persona identities** at base levels 56–70 in the rows inspected here. The active handoff denominator still says **39 remaining roster rows** in that interval. The 38-page direct review does not explain the extra row, and this continuation does not silently reduce the user's established 57-row / 59-form denominator. Reconcile the remaining row against the registered roster representation and party/evolution crosswalk before changing any count. The three level-55 Fortune party forms remain separate profile audits under the grouped row; do not merge their profile data.
+The registered Megami Tensei Wiki roster yields **39 distinct standalone Persona identities** at base levels 56–70. The earlier 38-page direct review missed **Thor (Chariot, level 65)**; the missing roster row is now identified and his VelvetCalc and MTWildwood P4G pages have been opened. The 57-row / 59-form denominator is therefore reconciled and remains unchanged. The three level-55 Fortune party forms remain separate profile audits under the grouped row; do not merge their profile data.
 
 ### 22.2 What this source pass establishes — and what it does not
 
-- All 38 standalone 56–70 profile URLs listed in section 22.3 were directly opened successfully in this pass. The pages provide P4G-labelled level, Arcana, inheritance category, fusion method/count and easiest displayed pair, plus a weakness summary.
+- All 39 standalone 56–70 profile URLs listed in section 22.3, including the subsequently identified Thor page, were directly opened successfully. The pages provide P4G-labelled level, Arcana, inheritance category, fusion method/count and easiest displayed pair, plus a weakness summary.
 - Profile pages that expose full stat, affinity and natural-skill tables are being transcribed field by field; this checkpoint does not claim that every table has been independently corroborated or that every natural-skill definition is already in the canonical catalogue.
 - The roster's listed dungeon locations are candidate Shuffle Time pools, not a guarantee of an encounter or a universal availability statement.
 - The calculator's normal recipe counts and displayed pairs do not establish all ingredient-level locks, every fixed special-fusion unlock, Social Link/party-evolution requirements or all valid recipe pairs for high-count results.
@@ -1293,7 +1294,7 @@ All are pages within the already-registered VelvetCalc P4G source; no new source
 - [Hariti](https://velvetcalc.com/p4g/persona/hariti/), [Anubis](https://velvetcalc.com/p4g/persona/anubis/), [Mother Harlot](https://velvetcalc.com/p4g/persona/mother-harlot/), [Daisoujou](https://velvetcalc.com/p4g/persona/daisoujou/), [Belphegor](https://velvetcalc.com/p4g/persona/belphegor/), [Jatayu](https://velvetcalc.com/p4g/persona/jatayu/), [Jinn](https://velvetcalc.com/p4g/persona/jinn/), [Mara](https://velvetcalc.com/p4g/persona/mara/).
 - [Byakko](https://velvetcalc.com/p4g/persona/byakko/), [Chernobog](https://velvetcalc.com/p4g/persona/chernobog/), [Nebiros](https://velvetcalc.com/p4g/persona/nebiros/), [Siegfried](https://velvetcalc.com/p4g/persona/siegfried/), [Cybele](https://velvetcalc.com/p4g/persona/cybele/), [Barong](https://velvetcalc.com/p4g/persona/barong/), [Atropos](https://velvetcalc.com/p4g/persona/atropos/), [Lakshmi](https://velvetcalc.com/p4g/persona/lakshmi/).
 - [Melchizedek](https://velvetcalc.com/p4g/persona/melchizedek/), [Hell Biker](https://velvetcalc.com/p4g/persona/hell-biker/), [Kartikeya](https://velvetcalc.com/p4g/persona/kartikeya/), [Trumpeter](https://velvetcalc.com/p4g/persona/trumpeter/), [Belial](https://velvetcalc.com/p4g/persona/belial/), [Horus](https://velvetcalc.com/p4g/persona/horus/), [Seiten Taisei](https://velvetcalc.com/p4g/persona/seiten-taisei/), [Seth](https://velvetcalc.com/p4g/persona/seth/).
-- [Surt](https://velvetcalc.com/p4g/persona/surt/), [Masakado](https://velvetcalc.com/p4g/persona/masakado/), [Yurlungur](https://velvetcalc.com/p4g/persona/yurlungur/), [Tzitzimitl](https://velvetcalc.com/p4g/persona/tzitzimitl/), [Alilat](https://velvetcalc.com/p4g/persona/alilat/), [Hachiman](https://velvetcalc.com/p4g/persona/hachiman/).
+- [Surt](https://velvetcalc.com/p4g/persona/surt/), [Masakado](https://velvetcalc.com/p4g/persona/masakado/), [Yurlungur](https://velvetcalc.com/p4g/persona/yurlungur/), [Tzitzimitl](https://velvetcalc.com/p4g/persona/tzitzimitl/), [Alilat](https://velvetcalc.com/p4g/persona/alilat/), [Hachiman](https://velvetcalc.com/p4g/persona/hachiman/), [Thor](https://velvetcalc.com/p4g/persona/thor/).
 
 **Completion effect: none.** The 49–70 batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after expanding the grouped evolution row. Overall research coverage remains **113/205**. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
 
@@ -1334,16 +1335,16 @@ No disagreement was found in these six comparisons. This is limited independent 
 
 No new source site or source class was added. No video or creator-playthrough evidence was used. The cross-check does not establish complete individual skill-inheritance restrictions, full recipe matrices, complete Shuffle Time acquisition routes, all skill-card routes or direct Switch behavior. Tam Lin's special-fusion ingredients are now documented; its individual profile page remains inaccessible, so its other fields remain unknown.
 
-**Completion effect: none.** The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after the grouped evolution expansion. Overall coverage remains 113/205. The 38-versus-39 roster-row discrepancy remains open. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
+**Completion effect: none.** The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after the grouped evolution expansion. Overall coverage remains 113/205. The 38-versus-39 roster-row discrepancy is resolved by the Thor (level 65, Chariot) roster entry. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
 
 
 ## 24. Broad P4G profile cross-check and fusion-recipe retrieval limits — 2026-12-04
 
 ### 24.1 Independent profile cross-check coverage
 
-The already-registered MTWildwood Persona Wiki pages were checked for an explicit Persona 4 Golden section. **37 of the 38 distinct standalone level-56–70 profiles** have an accessible P4G section. Their base level, Arcana, five base stats and seven elemental/physical affinities were compared against the matching VelvetCalc P4G profile pages; the inspected values align on all 37:
+The already-registered MTWildwood Persona Wiki pages were checked for an explicit Persona 4 Golden section. **38 of the 39 distinct standalone level-56–70 profiles** have an accessible P4G section. Their base level, Arcana, five base stats and seven elemental/physical affinities were compared against the matching VelvetCalc P4G profile pages; the inspected values align on all 37:
 
-Shiki-Ouji, Taowu, Jinn, Surt, Hariti, Tzitzimitl, Mother Harlot, Alilat, Barong, Daisoujou, Hachiman, Cybele, Uriel, Melchizedek, Nebiros, Ananta, Atropos, Siegfried, Hell Biker, White Rider, Belphegor, Belial, Mara, Masakado, Garuda, Kartikeya, Sui-Ki, Byakko, Yurlungur, Jatayu, Horus, Anubis, Trumpeter, Kingu, Chernobog, Seiten Taisei and Seth.
+Shiki-Ouji, Taowu, Jinn, Surt, Hariti, Tzitzimitl, Mother Harlot, Alilat, Barong, Daisoujou, Hachiman, Cybele, Uriel, Melchizedek, Nebiros, Ananta, Atropos, Siegfried, Hell Biker, White Rider, Belphegor, Belial, Mara, Masakado, Garuda, Kartikeya, Sui-Ki, Byakko, Yurlungur, Jatayu, Horus, Anubis, Trumpeter, Kingu, Chernobog, Seiten Taisei and Seth, plus Thor.
 
 **Lakshmi is the one exception:** the registered MTWildwood page URL could not be retrieved. Its VelvetCalc profile remains available, but there is no independent MTWildwood cross-check for Lakshmi in this pass. Do not infer agreement from adjacent Aeon profiles.
 
@@ -1355,7 +1356,7 @@ The VelvetCalc static profile pages display the full pair list only for small-co
 
 ### 24.3 Remaining checklist work
 
-The 37/38 cross-check does not resolve the 38-visible-identities versus 39-remaining-roster-rows discrepancy. It also does not establish:
+The former 38-versus-39 roster discrepancy is resolved: the missing 39th identity is Thor (Chariot, level 65). It also does not establish:
 - complete normal fusion recipe pairs for high-count profiles;
 - ingredient acquisition routes and Shuffle Time encounter conditions;
 - special-fusion ingredient acquisition and any additional unlock conditions beyond the fixed ingredient list;
@@ -1367,3 +1368,17 @@ The 37/38 cross-check does not resolve the 38-visible-identities versus 39-remai
 Keep every profile partial until all required checklist fields are evidenced. Do not use a recipe count, sample pair or profile summary as a substitute for the full checklist.
 
 **Completion effect: none.** The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after the grouped evolution expansion. Overall Persona coverage remains 113/205. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
+
+
+## 25. Roster reconciliation — missing level-65 Thor added (2026-12-04)
+
+The registered Megami Tensei Wiki roster table explicitly lists **Thor — Chariot, level 65** between Kin-Ki (54) and Atavaka (72). This is the missing 39th standalone profile in the base-level 56–70 interval. The earlier 38-page pass had omitted Thor; the table in section 22 is now corrected.
+
+**Thor profile evidence from the already-registered sources:**
+- VelvetCalc P4G profile: level 65, Chariot, Electric inheritance; 223 normal two-Persona combinations; easiest displayed pair Pale Rider + Kin-Ki; base stats 43 / 39 / 53 / 32 / 35; Phys resist, Elec absorb, Wind weak, Light/Dark neutral.
+- MTWildwood explicit P4G section: level 65, Chariot; base stats 43 / 39 / 53 / 32 / 35; Phys strong, Elec drain, Wind weak, other listed affinities neutral. This agrees with VelvetCalc's equivalent resistance labels.
+- Natural progression visible on VelvetCalc: innate Ziodyne, Deathbound and High Counter; level 67 Arms Master; 68 Maziodyne; 69 Null Physical; 70 Thunder Reign. MTWildwood's P4G skill table shows the same progression.
+
+The 39-row roster denominator is now reconciled. **38/39** level-56–70 standalone profile pages have an accessible independent MTWildwood P4G section with matching base level, Arcana, five stats and seven affinities; Lakshmi remains the only inaccessible independent page. This does not mean the 39 profiles are complete: high-count recipe pairs, complete skill inheritance/card acquisition routes, ingredient acquisition conditions and Switch validation remain outstanding.
+
+**Updated batch status remains unchanged:** 0 fully researched profiles; 18 partially reviewed roster rows; 39 row-level full audits outstanding; 41 individual-form audits outstanding after expanding the grouped Fortune evolution row; overall coverage 113/205. The roster count is reconciled, but no profile is promoted to complete.

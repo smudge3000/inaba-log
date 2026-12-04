@@ -856,3 +856,8 @@ The registered VelvetCalc special-fusion guide confirms the fixed ingredient set
 The MTWildwood Persona Wiki has an explicit P4G section for **37/38** distinct standalone profiles in the 56–70 range. Base level, Arcana, five stats and seven affinities align with the corresponding VelvetCalc pages for all 37; Lakshmi's MTWildwood page was inaccessible and remains un-cross-checked. This is not Switch capture (MTWildwood's P4G dataset is Steam-based) and does not complete profile checklists.
 
 High-count recipe lists remain a retrieval limitation: static VelvetCalc pages show only the easiest 25, while the complete list requires JavaScript; MTWildwood pair links likewise open a JavaScript calculator that does not expose rendered pairs in text retrieval. Do not claim complete recipe audits from sample pairs or counts. See section 24 of PERSONA_DATABASE_RESEARCH.md. Counts remain unchanged: 0 complete, 18 partial roster rows, 39 row audits and 41 individual-form audits remaining; 113/205 overall.
+
+
+## Roster-count correction — Thor identified (2026-12-04)
+
+The earlier 38-profile pass missed **Thor (Chariot, level 65)**. The registered P4G roster explicitly lists him, resolving the 38-versus-39 discrepancy. The 56–70 interval contains 39 standalone identities; 38/39 have accessible independent MTWildwood P4G profile sections with matching level, Arcana, base stats and affinities. Lakshmi is the only inaccessible MTWildwood page. Batch completion counts remain 0 complete, 18 partial rows, 39 row-level audits and 41 individual-form audits remaining; overall coverage 113/205.

@@ -2798,3 +2798,8 @@ The registered VelvetCalc special-fusion guide now confirms fixed ingredient set
 MTWildwood explicit Persona 4 Golden sections corroborate base level, Arcana, five stats and seven affinities for 37/38 standalone level-56–70 profiles. Lakshmi's MTWildwood page was inaccessible; it is the sole profile in this interval without that independent cross-check. MTWildwood's P4G dataset is Steam-based, not Switch capture. Natural-skill row reconciliation remains partial.
 
 High-count recipe pairs are not fully text-accessible: static pages show samples (often 25 easiest), and full lists require JavaScript calculators that do not render in the available text retrieval. Do not mark recipe matrices complete based on counts or samples. Current completion counts remain unchanged: 0 complete, 18 partial roster rows, 39 roster-row audits and 41 individual-form audits remaining; overall 113/205.
+
+
+## Roster-count correction — Thor is the missing 39th profile (2026-12-04)
+
+The registered Megami Tensei Wiki roster explicitly lists Thor (Chariot, level 65), resolving the earlier 38-versus-39 discrepancy. Thor's VelvetCalc and MTWildwood P4G pages were opened; base level, Arcana, stats, affinities and visible natural skill progression align. The corrected 56–70 band contains 39 standalone profiles. MTWildwood P4G sections corroborate 38/39 profiles; Lakshmi's page remains inaccessible. The existing 57-row / 59-form denominator and completion counts remain unchanged: 0 complete, 18 partial rows, 39 row-level audits and 41 individual-form audits remaining; 113/205 overall.

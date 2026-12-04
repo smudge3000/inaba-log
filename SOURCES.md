@@ -3596,3 +3596,8 @@ Within the already-registered MTWildwood Persona Wiki, 37 of the 38 standalone b
 MTWildwood P4G data is Steam-based, not direct North American Switch capture. For pages with multiple game sections, only the explicit P4G section was compared.
 
 Fusion recipe limitation: VelvetCalc static pages commonly display only the easiest 25 pairs for high-count results, while the full pair list is exposed by a JavaScript calculator. MTWildwood's pair links likewise lead to a JavaScript-driven selection interface that does not render the list in the available text extraction. Do not treat sample pairs or source-reported totals as a complete recipe matrix. Small-count static lists may be recorded only where all pairs are visibly enumerated.
+
+
+## Thor — corrected 39th level-56–70 roster entry (2026-12-04)
+
+The registered Megami Tensei Wiki P4G roster lists Thor at base level 65 under Chariot. The profile is now included in the 39 standalone identities in the 56–70 interval. The registered VelvetCalc P4G profile reports Electric inheritance, 223 normal recipes and Pale Rider + Kin-Ki as the easiest displayed pair; the MTWildwood explicit P4G section corroborates base level, Arcana, five stats and seven affinities. See section 25 of PERSONA_DATABASE_RESEARCH.md. This corrects the earlier 38-page count; no source or denominator was silently dropped.

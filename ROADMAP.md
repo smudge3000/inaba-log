@@ -1872,3 +1872,8 @@ The registered VelvetCalc special-fusion guide confirms ingredient sets for Yats
 ## Persona 49–70 source validation update — 2026-12-04
 
 MTWildwood explicit P4G sections independently corroborate base level, Arcana, five stats and seven affinities for 37/38 standalone level-56–70 profiles; Lakshmi's page was inaccessible. This source is Steam-based, not direct NA Switch evidence. Static source retrieval also cannot expose the complete high-count fusion pair lists: VelvetCalc and MTWildwood route full results through JavaScript calculators. Preserve this as a documented limitation, and do not treat sample recipes or counts as full recipe audits. Profile completion counts remain unchanged.
+
+
+## Roster-count correction — Thor identified (2026-12-04)
+
+The registered P4G roster explicitly lists Thor (Chariot, level 65), resolving the earlier 38-versus-39 discrepancy. The 56–70 band contains 39 standalone identities. MTWildwood independently corroborates 38/39 profile summaries; Lakshmi is the one inaccessible page. No profile is marked complete; research and checklist counts remain unchanged.
