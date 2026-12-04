@@ -2681,3 +2681,18 @@ This dated status note supersedes older historical checkpoint statements elsewhe
 - **Authorization boundary:** evidence reconciliation and documentation only. No application code, canonical gameplay data, formal classifications, central aggregates, UI, tests or save structures. No manual smoke-test runs or reruns.
 - PR #87 remains open/draft and untouched. No merge, deployment or publication. The player-informed UI/content phase remains blocked until both December gates pass and the user explicitly authorizes the transition.
 - For every substantial update, start with a plain-English TL;DR and finish with a fresh continuation prompt.
+
+
+
+
+## Current December Phase 2 evidence checkpoint — 2026-12-04
+
+The user authorized December Phase 2 for evidence reconciliation and documentation. The current scope remains evidence-only; it does not authorize UI, implementation or testing work.
+
+- Starting branch head for this follow-up: `475b5508b5ad3b08c74d3aba5f26df6fb3382a0d`.
+- Exact-head automatic Actions #2290 (run `47403868920`) completed with **1,077/1,079 passed**. The two failures are documentation assertions: an old PR #87 candidate-version assertion expects an unsupported v0.8.28 label, and a current-month wording assertion. Do not falsify the candidate version. The accurate current-month wording is now explicit in this checkpoint. No manual tests or reruns were performed.
+- A materially different search-index retrieval exposed additional extracts from the already-registered TenSquare3 / GameFAQs XBSX source family: date-specific December walkthrough entries, positive per-link evening-hangout candidate dates and the 11 existing December Fusion Forecast effects. Direct page opening remains unavailable. These are indexed-only XBSX evidence, not directly inspected full page bodies or North American Switch capture. See the newest dated supplement in `SOURCES.md` and the readiness audit.
+- This improves evidence inventory but does not establish exhaustive rosters, universal availability, every invitation stage, complete quest/item routes or direct Switch behavior. Optional activities remain metadata-only. The seven-day spoiler boundary remains mandatory.
+- Formal December status is unchanged: 351 applicable cells; 92 `not_researched`, 38 `indexed_unverified`, 128 `verified_no_entry`, 56 `conditional_entry`, 1 `source_conflict`, 2 `save_dependent`, 34 `source_cross_checked`; 52 fixed skips separately not applicable. The 92 gaps remain 11 eveningHangouts, 26 invitationTriggers, 23 optionalOutings, 5 missables, 16 fusionForecast and 11 jobShifts. Central coverage remains 3,978 cells / 306 reachable dates.
+- **December monthly closure: OPEN. Player-facing readiness: NOT PASSED.** No canonical gameplay data, formal classifications, central aggregates, application code, UI, tests or save structures changed.
+- PR #87 remains untouched. No merge, deployment or publication. Do not begin UI/content work until both closure gates pass and the user explicitly authorizes the transition.
