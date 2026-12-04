@@ -1173,3 +1173,52 @@ All nine profile pages are registered-source reuse within VelvetCalc's P4G calcu
 The calculator identifies the data as Persona 4 Golden. It does not establish a specific Switch build or direct North American Switch capture. No new site, source class or video was introduced.
 
 **Status remains unchanged:** 0 fully researched in the 49–70 batch; 18 partially reviewed roster rows; 39 roster rows still requiring full audits; 41 individual-form audits remain after expanding the grouped evolution row. The nine profiles above have deeper combat-field extraction but remain in the partial category. Overall coverage remains **113/205**. No canonical data, app/UI, tests, save structures, PRs or deployments were changed; no tests were run.
+
+
+## 21. Direct combat-profile extraction — four additional 52–54 profiles (2026-12-04)
+
+This checkpoint adds direct extraction from four more profile pages on the already-registered VelvetCalc Persona 4 Golden calculator. It deepens the preliminary review but **does not complete or promote any profile**. All values below are calculator-reported P4G data. VelvetCalc does not identify a Nintendo Switch build, so this is not direct North American Switch verification.
+
+### 21.1 Combat profile and natural progression
+
+| Persona | Base level / Arcana | STR / MAG / END / AGI / LUK | Phys | Fire | Ice | Elec | Wind | Light | Dark | Inheritance |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Skadi | 52 / Empress | 27 / 37 / 32 / 36 / 31 | – | Wk | Drn | – | Str | Str | Str | Ice |
+| Lilith | 53 / Devil | 30 / 43 / 30 / 36 / 27 | – | – | – | Rpl | – | Wk | Nul | Electric |
+| Kin-Ki | 54 / Chariot | 41 / 25 / 53 / 23 / 27 | Nul | – | – | – | – | Str | Str | Physical |
+| Suzaku | 54 / Temperance | 30 / 36 / 31 / 42 / 30 | – | Rpl | Wk | – | – | Str | Str | Fire |
+
+Affinity shorthand follows the source: Wk = weak, Str = resist, Nul = null, Rpl = repel, Drn = absorb; dash = normal. Almighty is omitted from the seven-affinity summary.
+
+**Skadi — innate:** Mabufula (Ice, 16 SP, 100 power, all foes); Aeon Rain (Physical, 18% HP, 90 power, 1–3 hits, 75% accuracy, all foes). **Natural:** level 54 Bufudyne (Ice, 12 SP, 160 power, one foe); 56 Ice Amp (passive, Ice damage ×1.5); 57 Repel Ice (passive, repels Ice damage); 59 Repel Fire (passive, repels Fire damage); 60 Spell Master (passive, halves SP costs).
+
+**Lilith — innate:** Ziodyne (Electric, 12 SP, 160 power, one foe); Makarakarn (Support, 36 SP, repels the next non-Almighty magic attack against one ally). **Natural:** level 54 Old One (Ailment, 12 SP, 50% Enervation, all foes); 55 Maziodyne (Electric, 22 SP, 160 power, all foes); 56 Elec Break (Support, 15 SP, removes one foe's Electric resistance for three turns); 57 Ailment Boost (passive, ailment affliction rate ×1.25).
+
+**Kin-Ki — innate:** Vile Assault (Physical, 18% HP, 350 power, damage ×1.5 against Downed foes, one foe); High Counter (passive, 20% chance to repel Physical damage). **Natural:** level 56 Gigantic Fist (Physical, 18% HP, 330 power, 25% critical, one foe); 57 Seal Bomb (Physical, 14% HP, 90 power, 80% accuracy, 25% Silence, all foes); 59 Revolution (Support, 5 SP, universal critical rate +15% for three turns); 60 Power Charge (Support, 15 SP, next Physical attack damage ×2.5).
+
+**Suzaku — innate:** Maragion (Fire, 16 SP, 100 power, all foes); Energy Shower (Recovery, 18 SP, removes Exhaustion and Enervation from all allies). **Natural:** level 55 Masukukaja (Support, 24 SP, party hit/evasion ×1.33 for three turns); 56 Agidyne (Fire, 12 SP, 160 power, one foe); 58 Resist Ice (passive, Ice damage taken ×0.5); 59 Fire Amp (passive, Fire damage ×1.5); 60 Auto-Masuku (passive, begins battle with Masukukaja).
+
+### 21.2 Recipe and acquisition evidence
+
+| Persona | Source-reported normal recipe count | Visible pair coverage | Easiest displayed pair | Minimum protagonist level |
+|---|---:|---|---|---:|
+| Skadi | 244 | 25 easiest pairs only | Hokuto Seikun + Thoth | 52 |
+| Lilith | 214 | 25 easiest pairs only | Hokuto Seikun + Mot | 53 |
+| Kin-Ki | 262 | 25 easiest pairs only | Gurr + Triglav | 54 |
+| Suzaku | 183 | 25 easiest pairs only | Narasimha + Kurama Tengu | 54 |
+
+The recipe totals are source-reported counts, not independently regenerated results. The pages state that the calculator lists all recipes but display only the 25 easiest for these high-count results. Do not treat the visible pairs as exhaustive. The stated minimum protagonist level matches each result's base level on these pages; this is a calculator-reported fusion gate, not a separately confirmed acquisition or dungeon-availability condition.
+
+### 21.3 Remaining checks and source limitations
+
+These four extractions do not establish the complete Shuffle Time/dungeon acquisition conditions, all ingredient-level restrictions or special locks, per-skill inheritance exceptions, first-acquisition route for every card, card price/rank/donor crosswalk, Tanaka availability, independent corroboration, or full normal recipe-pair lists. No fixed special-fusion method is asserted for these four based on this extraction. The profile pages are P4G-labelled, but they do not establish a Switch build or direct North American Switch capture.
+
+Sources checked directly on 2026-12-04, all already registered in SOURCES.md:
+- [Skadi — VelvetCalc P4G](https://velvetcalc.com/p4g/persona/skadi/)
+- [Lilith — VelvetCalc P4G](https://velvetcalc.com/p4g/persona/lilith/)
+- [Kin-Ki — VelvetCalc P4G](https://velvetcalc.com/p4g/persona/kin-ki/)
+- [Suzaku — VelvetCalc P4G](https://velvetcalc.com/p4g/persona/suzaku/)
+
+Tam Lin's previously recorded profile URL was also attempted, but was inaccessible in this retrieval pass. No missing field or recipe is inferred from that failure.
+
+**Completion effect: none.** The 49–70 batch remains 0/57 fully researched roster rows, 18 partially reviewed roster rows and 39 rows requiring full audits. Expanding the grouped evolution row still leaves 41 individual-form audits in the remaining workload. Overall Persona research coverage remains 113/205. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
