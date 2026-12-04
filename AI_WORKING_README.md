@@ -2867,7 +2867,7 @@ The registered English P4G inheritance matrix maps category eligibility for 37/3
 
 ## Persona acquisition-route checkpoint — 2026-12-04
 
-All 39 profiles now have roster-listed availability: 26 dungeon locations, 13 Fusion. Section 22 has recipe counts/easiest pairs and Trumpeter's fixed special fusion; Cybele's Lovers Rank 10 gate is noted. The roster source provides no floor-level detail. Do not invent floors; full recipe pairs and Switch validation remain open.
+All 39 profiles now have roster-listed availability: 26 dungeon locations, 13 Fusion. Section 22 has recipe counts/easiest pairs and Trumpeter's fixed special fusion; Cybele has no roster-listed Lovers Rank 10 gate; that note belongs to Ishtar (level 71), outside this batch. The roster source provides no floor-level detail. Do not invent floors; full recipe pairs and Switch validation remain open.
 
 
 ## Fusion recipe research file — 2026-12-04

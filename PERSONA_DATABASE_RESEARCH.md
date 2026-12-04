@@ -1910,7 +1910,7 @@ The registered English Megami Tensei Wiki page [Personas in Persona 4 Golden](ht
 | Chernobog | Magatsu Inaba; Hollow Forest |
 | Nebiros | Magatsu Inaba; Hollow Forest |
 | Siegfried | Magatsu Inaba; Hollow Forest |
-| Cybele | Fusion; Lovers Social Link Rank 10 |
+| Cybele | Fusion |
 | Barong | Magatsu Inaba; Hollow Forest |
 | Atropos | Fusion |
 | Thor | Magatsu Inaba; Hollow Forest |
@@ -1930,7 +1930,7 @@ The registered English Megami Tensei Wiki page [Personas in Persona 4 Golden](ht
 | Alilat | Fusion |
 | Hachiman | Magatsu Mandala; Hollow Forest; Yomotsu Hirasaka |
 
-**Availability summary:** 26 profiles have at least one roster-listed dungeon location; 13 are listed as Fusion. The roster page does not supply floor-level encounter details, so no floors are inferred. “Fusion” is not treated as “special fusion”: the section22 table shows normal recipe counts for 38 profiles, while Trumpeter alone is recorded as a fixed six-Persona special fusion. Cybele's roster note explicitly requires Lovers Rank 10. The exact normal recipe counts and easiest displayed pairs remain in section 22.
+**Availability summary:** 26 profiles have at least one roster-listed dungeon location; 13 are listed as Fusion. The roster page does not supply floor-level encounter details, so no floors are inferred. “Fusion” is not treated as “special fusion”: the section22 table shows normal recipe counts for 38 profiles, while Trumpeter alone is recorded as a fixed six-Persona special fusion. Cybele's roster row has no Social Link Rank 10 note; the Lovers Rank 10 note belongs to Ishtar (level 71), outside this batch. The exact normal recipe counts and easiest displayed pairs remain in section 22.
 
 This establishes a source-level acquisition route for all 39 profiles: dungeon availability or Fusion, plus the already-recorded normal recipe/easiest pair or fixed special recipe. It does not complete full recipe-pair enumeration, fusion-level gates, Shuffle Time rank details, or direct North American Switch validation. Keep dungeon names as metadata and respect the player's spoiler boundary in any player-facing surface.
 

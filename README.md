@@ -925,7 +925,7 @@ The English P4G inheritance matrix now maps category eligibility for 37/39 profi
 
 ## Persona acquisition-route update — 2026-12-04
 
-Roster-level availability is now recorded for all 39 level-56–70 profiles: 26 have dungeon locations, 13 are listed as Fusion. The existing research table records normal recipe counts/easiest pairs and Trumpeter's fixed special fusion; Cybele's Lovers Rank 10 gate is noted. The roster source has no floor-level encounter details, so none are inferred. See section 39.
+Roster-level availability is now recorded for all 39 level-56–70 profiles: 26 have dungeon locations, 13 are listed as Fusion. The existing research table records normal recipe counts/easiest pairs and Trumpeter's fixed special fusion; Cybele has no roster-listed Lovers Rank 10 gate; that note belongs to Ishtar (level 71), outside this batch. The roster source has no floor-level encounter details, so none are inferred. See section 39.
 
 
 ## Level-56–70 fusion recipe research — 2026-12-04
@@ -940,4 +940,4 @@ Roster-level availability is now recorded for all 56 standalone profiles across 
 
 ## Fusion recipe research — full 49–70 band (2026-12-04)
 
-The 49–55 file records all 2,331 normal-fusion pairs for 15 profiles plus Yatsufusa and Tam Lin's fixed special recipes and the three Fortune forms' non-normal-fusion status. The 56–70 file records all 5,847 normal-fusion pairs for 38 profiles plus Trumpeter's fixed special fusion. All source-reported counts match the derived lists; preserve the three ArcanaFuse/VevletCalc formula-edge alternative counts in the 56–70 file. No canonical fusion data changed.
+The 49–55 file records all 2,331 normal-fusion pairs for 15 profiles plus Yatsufusa and Tam Lin's fixed special recipes and the three Fortune forms' non-normal-fusion status. The 56–70 file records all 5,847 normal-fusion pairs for 38 profiles plus Trumpeter's fixed special fusion. All source-reported counts match the derived lists; preserve the three ArcanaFuse/VelvetCalc formula-edge alternative counts in the 56–70 file. No canonical fusion data changed.
