@@ -844,3 +844,8 @@ The active work is documentation-only Persona research for the grouped base-leve
 The latest continuation directly opened 38 standalone profile pages at levels 56–70 and recorded source-reported inheritance, fusion method/count and easiest displayed pair. This is partial evidence only. A discrepancy remains between the 38 distinct standalone roster identities visible at levels 56–70 and the established 39-row remaining-audit count; preserve the 57/59 denominator until that extra row is reconciled. Do not promote any profile based on calculator summaries or recipe counts alone. See sections 20–22 of `PERSONA_DATABASE_RESEARCH.md`.
 
 No canonical data, application code, UI, tests, save structures, PRs or deployments were changed. No tests were run. After 49–70 genuinely passes every profile checklist, the next new level band is 71–100; level 70 is already included in this batch and must not be duplicated.
+
+
+## Persona 49–70 evidence follow-up — special fusion and cross-check (2026-12-04)
+
+The registered VelvetCalc special-fusion guide confirms the fixed ingredient sets for Yatsufusa, Tam Lin and Trumpeter. Tam Lin's individual profile page remains inaccessible, but its special-fusion ingredient list is now documented; no other missing profile fields are inferred. Six explicit MTWildwood P4G profile sections (Shiki-Ouji, Taowu, Jinn, Surt, Hariti and Tzitzimitl) independently align with VelvetCalc for the inspected profile fields. MTWildwood's P4G dataset is Steam-based and is not direct Switch capture. These checks do not complete any Persona profile. Counts remain 0 complete / 18 partial / 39 roster-row audits remaining / 41 individual-form audits remaining; overall coverage remains 113/205.

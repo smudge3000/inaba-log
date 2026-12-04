@@ -1296,3 +1296,42 @@ All are pages within the already-registered VelvetCalc P4G source; no new source
 - [Surt](https://velvetcalc.com/p4g/persona/surt/), [Masakado](https://velvetcalc.com/p4g/persona/masakado/), [Yurlungur](https://velvetcalc.com/p4g/persona/yurlungur/), [Tzitzimitl](https://velvetcalc.com/p4g/persona/tzitzimitl/), [Alilat](https://velvetcalc.com/p4g/persona/alilat/), [Hachiman](https://velvetcalc.com/p4g/persona/hachiman/).
 
 **Completion effect: none.** The 49–70 batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after expanding the grouped evolution row. Overall research coverage remains **113/205**. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
+
+
+## 23. Special-fusion and independent profile cross-check — 2026-12-04
+
+### 23.1 Special-fusion ingredient confirmation
+
+The already-registered VelvetCalc P4G special-fusion guide was directly opened. It explicitly lists all ingredients for the three fixed special-fusion results within the active 49–70 batch:
+
+| Result | Base level | Source-listed ingredients | Checklist status |
+|---|---:|---|---|
+| Yatsufusa | 49 | Thoth + Orthrus + Makami + Narasimha + Mothman | Ingredient set confirmed from special-fusion guide; full profile still partial |
+| Tam Lin | 53 | Gdon + Phoenix + Yatagarasu + Narasimha | Ingredient set confirmed even though the individual profile page remains inaccessible |
+| Trumpeter | 67 | Matador + White Rider + Daisoujou + Pabilsag + Taotie + Taowu | Ingredient set confirmed from special-fusion guide; full profile still partial |
+
+The guide says special fusions bypass the normal fusion chart and require all ingredients in stock at once. It also calls out Social Link max-rank gates for several other special results, but does not list a rank gate beside these three entries. That omission is not treated as proof that no other acquisition or progression condition exists. Do not assign a normal two-Persona recipe count to any of these fixed special fusions.
+
+### 23.2 Independent P4G profile cross-checks
+
+Six pages on the already-registered MTWildwood Persona Wiki were directly inspected at their explicit **Persona 4 Golden** sections and compared with the corresponding VelvetCalc P4G profile pages:
+
+| Persona | Cross-checked fields | Result |
+|---|---|---|
+| Shiki-Ouji | Base level, Arcana, five stats, affinities, visible natural-skill levels | Values align |
+| Taowu | Base level, Arcana, five stats, affinities, visible natural-skill levels | Values align |
+| Jinn | Base level, Arcana, five stats, affinities, visible natural-skill levels | Values align |
+| Surt | Base level, Arcana, five stats, affinities, visible natural-skill levels | Values align |
+| Hariti | Base level, Arcana, five stats, affinities, visible natural-skill levels | Values align |
+| Tzitzimitl | Base level, Arcana, five stats, affinities, visible natural-skill levels | Values align |
+
+No disagreement was found in these six comparisons. This is limited independent corroboration, not a full source audit of the other 32 pages. MTWildwood pages can contain multiple game sections: the target P4G section must be selected explicitly. For example, the Surt page begins with Persona 2 material and Hariti begins with Persona 3 Portable material before their P4G sections; the non-P4G sections were excluded. MTWildwood's existing source note identifies its P4G dataset as Steam-based, so it is not direct North American Switch evidence.
+
+### 23.3 Sources and limitations
+
+- [VelvetCalc — Persona 4 Golden special fusions](https://velvetcalc.com/p4g/guides/special-fusions/): fixed ingredient lists for Yatsufusa, Tam Lin and Trumpeter.
+- [MTWildwood — Shiki-Ouji](https://persona.mtwildwood.net/personas/shiki-ouji/), [Taowu](https://persona.mtwildwood.net/personas/taowu/), [Jinn](https://persona.mtwildwood.net/personas/jinn/), [Surt](https://persona.mtwildwood.net/personas/surt/), [Hariti](https://persona.mtwildwood.net/personas/hariti/) and [Tzitzimitl](https://persona.mtwildwood.net/personas/tzitzimitl/): cross-checks use only each page's explicit Persona 4 Golden section.
+
+No new source site or source class was added. No video or creator-playthrough evidence was used. The cross-check does not establish complete individual skill-inheritance restrictions, full recipe matrices, complete Shuffle Time acquisition routes, all skill-card routes or direct Switch behavior. Tam Lin's special-fusion ingredients are now documented; its individual profile page remains inaccessible, so its other fields remain unknown.
+
+**Completion effect: none.** The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after the grouped evolution expansion. Overall coverage remains 113/205. The 38-versus-39 roster-row discrepancy remains open. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.

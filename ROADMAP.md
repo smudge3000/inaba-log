@@ -1862,3 +1862,8 @@ December 2011 is **CLOSED** and must not be reopened or repeated. The formal 351
 **Active phase:** documentation-only research for the grouped Persona 49–70 batch. Use only already-registered English-language sources. No new source discovery, videos or creator playthroughs. Keep all profile fields partial until every required checklist field has evidence. Preserve the current denominator (57 roster rows / 59 individual forms; 18 partially reviewed rows; 39 row-level audits and 41 individual-form audits remaining; 0 complete profiles). The latest direct source pass opened 38 distinct standalone 56–70 profile pages, but the roster's expected 39-row remainder still has one unresolved row-count discrepancy. Do not change the denominator until reconciled.
 
 Do not touch canonical Persona data, application code, UI, tests, save structures, PRs or deployments; do not run tests. After the full 49–70 batch is genuinely complete, proceed to the next band, 71–100, without repeating level 70 (already included in the current batch).
+
+
+## Persona 49–70 evidence follow-up — 2026-12-04
+
+The registered VelvetCalc special-fusion guide confirms ingredient sets for Yatsufusa, Tam Lin and Trumpeter. Six explicit MTWildwood P4G profile sections (Shiki-Ouji, Taowu, Jinn, Surt, Hariti, Tzitzimitl) align with VelvetCalc on the inspected fields. Use only explicit P4G sections when a MTWildwood page contains multiple game versions; its P4G dataset is Steam-based, not direct North American Switch evidence. These checks deepen partial evidence but do not complete a profile. Preserve the existing 57-row / 59-form denominator and the unresolved 38-visible-identities versus 39-remaining-row discrepancy.
