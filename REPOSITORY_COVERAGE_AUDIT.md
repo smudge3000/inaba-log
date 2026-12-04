@@ -1,3 +1,8 @@
+
+
+## Persona research checkpoint — grouped base levels 49–70 active
+
+The current research-only Persona coverage remains **113/205**, with **92 remaining**. This is separate from the calendar coverage totals and does not alter monthly closure classifications. The next grouped research unit covers base levels 49–70. Preliminary source review has begun, but no profile in that range is yet complete or added to the coverage total. The existing 90 detailed canonical records and all application data remain unchanged. Full skill-card, inheritance, acquisition, recipe-extraction and Social Link/evolution gate audits remain required before any of the 57 roster entries can be counted as fully researched.
 # Inaba Log — Repository Coverage Audit
 
 **Audit date:** 2026-12-03  
