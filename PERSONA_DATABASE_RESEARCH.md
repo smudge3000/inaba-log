@@ -1335,3 +1335,35 @@ No disagreement was found in these six comparisons. This is limited independent 
 No new source site or source class was added. No video or creator-playthrough evidence was used. The cross-check does not establish complete individual skill-inheritance restrictions, full recipe matrices, complete Shuffle Time acquisition routes, all skill-card routes or direct Switch behavior. Tam Lin's special-fusion ingredients are now documented; its individual profile page remains inaccessible, so its other fields remain unknown.
 
 **Completion effect: none.** The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after the grouped evolution expansion. Overall coverage remains 113/205. The 38-versus-39 roster-row discrepancy remains open. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
+
+
+## 24. Broad P4G profile cross-check and fusion-recipe retrieval limits — 2026-12-04
+
+### 24.1 Independent profile cross-check coverage
+
+The already-registered MTWildwood Persona Wiki pages were checked for an explicit Persona 4 Golden section. **37 of the 38 distinct standalone level-56–70 profiles** have an accessible P4G section. Their base level, Arcana, five base stats and seven elemental/physical affinities were compared against the matching VelvetCalc P4G profile pages; the inspected values align on all 37:
+
+Shiki-Ouji, Taowu, Jinn, Surt, Hariti, Tzitzimitl, Mother Harlot, Alilat, Barong, Daisoujou, Hachiman, Cybele, Uriel, Melchizedek, Nebiros, Ananta, Atropos, Siegfried, Hell Biker, White Rider, Belphegor, Belial, Mara, Masakado, Garuda, Kartikeya, Sui-Ki, Byakko, Yurlungur, Jatayu, Horus, Anubis, Trumpeter, Kingu, Chernobog, Seiten Taisei and Seth.
+
+**Lakshmi is the one exception:** the registered MTWildwood page URL could not be retrieved. Its VelvetCalc profile remains available, but there is no independent MTWildwood cross-check for Lakshmi in this pass. Do not infer agreement from adjacent Aeon profiles.
+
+This 37/38 result is independent confirmation of profile identity, level, Arcana, base stats and affinities, not a claim that every skill table or every other checklist field has been independently reconciled. Natural-skill tables have been inspected on both sources for a subset; complete row-by-row natural-skill reconciliation remains outstanding. The MTWildwood source is Steam-based and is not direct North American Switch capture.
+
+### 24.2 Full recipe lists are not text-accessible in the current retrieval path
+
+The VelvetCalc static profile pages display the full pair list only for small-count results; for many profiles they show the 25 easiest recipes and state that the calculator lists all recipes. The interactive calculator requires JavaScript. The MTWildwood “Every pair that makes [Persona]” links open a JavaScript-driven calculator with selection controls but no rendered pair list in the available text extraction. Therefore, the high-count profile recipe totals and sample pairs cannot be converted into a complete pair-by-pair evidence matrix from the accessible static pages alone. Record those as source-reported counts and samples, not complete recipe audits. Small-count static lists can be transcribed where every pair is actually displayed.
+
+### 24.3 Remaining checklist work
+
+The 37/38 cross-check does not resolve the 38-visible-identities versus 39-remaining-roster-rows discrepancy. It also does not establish:
+- complete normal fusion recipe pairs for high-count profiles;
+- ingredient acquisition routes and Shuffle Time encounter conditions;
+- special-fusion ingredient acquisition and any additional unlock conditions beyond the fixed ingredient list;
+- per-skill inheritance restrictions and complete skill-card availability / first-acquisition routes;
+- all Tanaka skill-card purchase dates, prices and ranks;
+- every Social Link or party-evolution requirement;
+- direct NA Switch verification.
+
+Keep every profile partial until all required checklist fields are evidenced. Do not use a recipe count, sample pair or profile summary as a substitute for the full checklist.
+
+**Completion effect: none.** The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after the grouped evolution expansion. Overall Persona coverage remains 113/205. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.

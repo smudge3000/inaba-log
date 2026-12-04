@@ -849,3 +849,10 @@ No canonical data, application code, UI, tests, save structures, PRs or deployme
 ## Persona 49–70 evidence follow-up — special fusion and cross-check (2026-12-04)
 
 The registered VelvetCalc special-fusion guide confirms the fixed ingredient sets for Yatsufusa, Tam Lin and Trumpeter. Tam Lin's individual profile page remains inaccessible, but its special-fusion ingredient list is now documented; no other missing profile fields are inferred. Six explicit MTWildwood P4G profile sections (Shiki-Ouji, Taowu, Jinn, Surt, Hariti and Tzitzimitl) independently align with VelvetCalc for the inspected profile fields. MTWildwood's P4G dataset is Steam-based and is not direct Switch capture. These checks do not complete any Persona profile. Counts remain 0 complete / 18 partial / 39 roster-row audits remaining / 41 individual-form audits remaining; overall coverage remains 113/205.
+
+
+## Persona 49–70 cross-check coverage — 2026-12-04
+
+The MTWildwood Persona Wiki has an explicit P4G section for **37/38** distinct standalone profiles in the 56–70 range. Base level, Arcana, five stats and seven affinities align with the corresponding VelvetCalc pages for all 37; Lakshmi's MTWildwood page was inaccessible and remains un-cross-checked. This is not Switch capture (MTWildwood's P4G dataset is Steam-based) and does not complete profile checklists.
+
+High-count recipe lists remain a retrieval limitation: static VelvetCalc pages show only the easiest 25, while the complete list requires JavaScript; MTWildwood pair links likewise open a JavaScript calculator that does not expose rendered pairs in text retrieval. Do not claim complete recipe audits from sample pairs or counts. See section 24 of PERSONA_DATABASE_RESEARCH.md. Counts remain unchanged: 0 complete, 18 partial roster rows, 39 row audits and 41 individual-form audits remaining; 113/205 overall.

@@ -1867,3 +1867,8 @@ Do not touch canonical Persona data, application code, UI, tests, save structure
 ## Persona 49–70 evidence follow-up — 2026-12-04
 
 The registered VelvetCalc special-fusion guide confirms ingredient sets for Yatsufusa, Tam Lin and Trumpeter. Six explicit MTWildwood P4G profile sections (Shiki-Ouji, Taowu, Jinn, Surt, Hariti, Tzitzimitl) align with VelvetCalc on the inspected fields. Use only explicit P4G sections when a MTWildwood page contains multiple game versions; its P4G dataset is Steam-based, not direct North American Switch evidence. These checks deepen partial evidence but do not complete a profile. Preserve the existing 57-row / 59-form denominator and the unresolved 38-visible-identities versus 39-remaining-row discrepancy.
+
+
+## Persona 49–70 source validation update — 2026-12-04
+
+MTWildwood explicit P4G sections independently corroborate base level, Arcana, five stats and seven affinities for 37/38 standalone level-56–70 profiles; Lakshmi's page was inaccessible. This source is Steam-based, not direct NA Switch evidence. Static source retrieval also cannot expose the complete high-count fusion pair lists: VelvetCalc and MTWildwood route full results through JavaScript calculators. Preserve this as a documented limitation, and do not treat sample recipes or counts as full recipe audits. Profile completion counts remain unchanged.

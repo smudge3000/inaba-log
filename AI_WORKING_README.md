@@ -2791,3 +2791,10 @@ The research log now includes a mandatory Social Link Persona crosswalk: 23 Arca
 ## Persona evidence addendum — special fusions and six cross-checks (2026-12-04)
 
 The registered VelvetCalc special-fusion guide now confirms fixed ingredient sets for Yatsufusa, Tam Lin and Trumpeter. Tam Lin's individual profile page remains inaccessible; only its fixed ingredient list is now known. Six explicit MTWildwood P4G profile sections (Shiki-Ouji, Taowu, Jinn, Surt, Hariti, Tzitzimitl) align with VelvetCalc for inspected stats, affinities and natural-skill progression. Do not use the Persona 2 Surt or Persona 3 Portable Hariti sections; select the explicit P4G section. MTWildwood P4G data is Steam-based, not Switch capture. No profile is complete.
+
+
+## Profile cross-check addendum — 2026-12-04
+
+MTWildwood explicit Persona 4 Golden sections corroborate base level, Arcana, five stats and seven affinities for 37/38 standalone level-56–70 profiles. Lakshmi's MTWildwood page was inaccessible; it is the sole profile in this interval without that independent cross-check. MTWildwood's P4G dataset is Steam-based, not Switch capture. Natural-skill row reconciliation remains partial.
+
+High-count recipe pairs are not fully text-accessible: static pages show samples (often 25 easiest), and full lists require JavaScript calculators that do not render in the available text retrieval. Do not mark recipe matrices complete based on counts or samples. Current completion counts remain unchanged: 0 complete, 18 partial roster rows, 39 roster-row audits and 41 individual-form audits remaining; overall 113/205.
