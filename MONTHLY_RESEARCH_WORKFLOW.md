@@ -2,13 +2,11 @@
 
 **Authority:** This document governs future month-by-month calendar research and supersedes older handoff instructions that imply reopening April/May or advancing after partial category passes.
 
-## Superseding current checkpoint — November closed; December Phase 2 active (2026-12-04)
+## Superseding current checkpoint — December Phase 2 active (2026-12-04)
 
-This checkpoint supersedes older statements below that November is OPEN or December is BLOCKED. November 2011 is CLOSED with documented evidence limits: 390/390 date/category classifications, central coverage reconciliation, player-facing readiness PASS and exact-head Actions verification recorded in its closure history. The closure record is data/november-13-category-month-closure-audit.js.
+November 2011 is CLOSED. December Phase 2 is the only active month. The 351 route-inclusive cells contain 92 `not_researched`, 38 `indexed_unverified`, 128 `verified_no_entry`, 56 `conditional_entry`, 1 `source_conflict`, 2 `save_dependent` and 34 `source_cross_checked`; 52 fixed skips remain separately not applicable. The remaining gaps are 11 eveningHangouts, 26 invitationTriggers, 23 optionalOutings, 5 missables, 16 fusionForecast and 11 jobShifts. Central coverage is 3,978 cells / 306 reachable dates: 563 not researched, 836 indexed/unverified, 1,750 verified no-entry, 348 conditional, 89 source conflicts, 20 save-dependent and 372 source-cross-checked.
 
-December 2011 Phase 2 is active. The 351 route-inclusive cells now contain 92 not_researched, 38 indexed_unverified, 128 verified_no_entry, 56 conditional_entry, 1 source_conflict, 2 save_dependent and 34 source_cross_checked classifications; the 52 fixed skips remain separately not applicable. The registered Quest Compendium Marie page (38/40 facts supported) adds a guide-reported daytime availability window and Rank 10-before-clear prerequisite, resolving 13 missables cells (Dec9–21) as conditional, not guaranteed. The remaining 92 gaps are 11 eveningHangouts, 26 invitationTriggers, 23 optionalOutings, 5 missables, 16 fusionForecast and 11 jobShifts.
-
-Central coverage is reconciled at 3,978 cells / 306 reachable dates: 563 not_researched, 836 indexed_unverified, 1,750 verified_no_entry, 348 conditional_entry, 89 source_conflict, 20 save_dependent and 372 source_cross_checked. The Daily Plan surfaces Marie's location/prerequisite and guide-labelled dungeon preparation; 44px disclosure/button targets, focus visibility and reminder wrapping have been improved. Player-facing readiness remains NOT PASSED: the datebook is partial, the full quest/story walkthrough and exhaustive NPC roster are incomplete, and manual browser/screen-reader QA remains outstanding. Preceding checkpoint Actions #2239 passed on acddc6c59f64065ca55a466303fee9ca4192f2ea; exact-head verification for this data update is reported in the handoff. Reuse only registered English-language websites; no new sources, videos or creator playthroughs. December remains OPEN. Preserve source/platform conflicts, metadata-only optional activities and the seven-day spoiler boundary. PR #87 remains untouched; no merge or deployment.
+The code/data checkpoint `bd12ce170c26d917550369e6bf24d3cf70c1287e` passed Actions #2265 (1,079/1,079). Documentation-only checkpoint `c3911246fbb381762e594d63d709fc2906680907` passed exact-head Actions #2266. The December 4 source recheck used only existing registered English-language references and produced no evidence-backed classification changes. Player-facing readiness remains NOT PASSED; manual browser/device/keyboard/screen-reader QA has not been performed. December remains OPEN until both closure gates genuinely pass. PR #87 remains untouched; no merge, deployment or publication.
 
 ## Permanent player-facing walkthrough quality gate — adopted 2026-12-03
 
@@ -88,8 +86,8 @@ Use a practical stopping rule: exhaust reasonable independent sources and direct
 
 1. Fetch the actual current branch head and latest Actions result. If the latest run failed, inspect the failure and record it accurately. Do not rerun it during the research phase.
 2. Read the four required files in the order defined by `AI_WORKING_README.md`, then read any additional governing standards and current-month audit/data files.
-3. Respect all protected month boundaries. For the current checkpoint, December Phase 1 is active; November is closed; April/May remain skipped and June–October remain closed.
-4. Continue evidence gathering and source reconciliation for November only. Reuse completed checks and keep optional activities metadata-only.
+3. Respect all protected month boundaries. December Phase 2 is the only active month; November is closed; April/May remain skipped and June–October remain closed.
+4. Continue December Phase 2 implementation, evidence reconciliation and verification only. Do not reopen closed months or advance beyond December. Reuse completed checks and keep optional activities metadata-only.
 5. Update source provenance and project-status documentation as findings change. Do not edit canonical gameplay data or coverage classifications during Phase 1.
 6. Historical November/December instructions above are superseded. Current work is December Phase 2 under the latest checkpoint.
 7. The user authorized December Phase 2 on 2026-12-04. Continue only within the current December scope and preserve all evidence, platform and spoiler constraints.

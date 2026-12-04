@@ -704,3 +704,20 @@ The pre-existing December 403-row review remains a source-scope baseline only, n
 Latest exact-head Actions [#2168](https://github.com/smudge3000/p0gger0n1/actions/runs/47256226134) ran against `322c72a2295f7e93d79bcdc003aef8737300ac24` and failed **1,054/1,055** on one stale README/ROADMAP expectation that November is active Phase 2 and December blocked. November remains closed. Do not repair or rerun during Phase 1; carry the assertion update to a separately authorized verification phase.
 
 **Next:** formal December date/category classification, central coverage reconciliation and the separate player-facing readiness gate remain future work. Phase 2 has not been started. PR #87 remains untouched; no merge or deployment.
+
+
+## Current December 2011 Phase 2 checkpoint — 2026-12-04 (supersedes the Phase 1 handoff below)
+
+**TL;DR:** December Phase 2 is active, but December is not closed. The formal research matrix and central coverage are reconciled; 92 applicable date/category rows still lack sufficient evidence, and the separate player-facing readiness gate remains NOT PASSED.
+
+- Branch: `research/full-game-database-foundation`; current documentation checkpoint before this note: `c3911246fbb381762e594d63d709fc2906680907`.
+- Documentation-only Actions **#2266** passed on that exact head. The preceding code/data checkpoint `bd12ce170c26d917550369e6bf24d3cf70c1287e` passed Actions **#2265**, 1,079/1,079.
+- December formal matrix: 351 applicable cells; 92 `not_researched`, 38 `indexed_unverified`, 128 `verified_no_entry`, 56 `conditional_entry`, 1 `source_conflict`, 2 `save_dependent`, 34 `source_cross_checked`. The 52 fixed-skip cells remain separately `not_applicable`.
+- Remaining research gaps: 11 evening hangouts, 26 invitation triggers, 23 optional outings, 5 missables, 16 Fusion Forecast dates and 11 job shifts. No omitted row is treated as proof of absence.
+- Central coverage: 3,978 cells across 306 reachable dates; 563 `not_researched`, 836 `indexed_unverified`, 1,750 `verified_no_entry`, 348 `conditional_entry`, 89 `source_conflict`, 20 `save_dependent`, 372 `source_cross_checked`.
+- A December 4 recheck reopened only already-registered English-language pages. It confirmed the existing Quest Compendium December (23/30 checked), Marie (38/40 supported) and Part-Time Jobs (13/21 checked) page snapshots; RPG Site, Megami Tensei Wiki and ibunroku were accessible; the registered XBSX GameFAQs December, Fusion Forecast and Social Activities pages and Neoseeker December remained inaccessible. No new source was added and no remaining cell gained evidence sufficient for reclassification.
+- The Dec22 recommended Christmas-event cutoff, unresolved Dec23/24 transition wording and Dec24 absolute dungeon deadline remain distinct. Marie's Dec8–23 daytime availability is a guide-reported conditional window, not guaranteed free time or direct Switch capture. Pub Dishwasher's stat gate remains disputed.
+- Daily Plan remains a partial December datebook. Complete daily candidate rosters, story/quest walkthrough coverage, item-acquisition routes, ordinary shop-stock snapshots, exact forecast effects and English-source-verified weather/time slots remain incomplete. Manual browser/device/touch/keyboard/screen-reader QA has not been performed.
+- PR #87 remains open and untouched. No merge, deployment, publication or UI-improvement phase is authorized until both December closure gates pass.
+
+See `ROADMAP.md`, `SOURCES.md`, `MONTHLY_RESEARCH_WORKFLOW.md` and `PLAYER_FACING_WALKTHROUGH_READINESS_AUDIT.md` for the detailed evidence and blockers.
