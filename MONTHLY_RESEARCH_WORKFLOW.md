@@ -2,6 +2,12 @@
 
 **Authority:** This document governs future month-by-month calendar research and supersedes older handoff instructions that imply reopening April/May or advancing after partial category passes.
 
+## Superseding current checkpoint — November closed; December Phase 1 active (2026-12-03)
+
+This checkpoint supersedes all older statements below that November is OPEN or December is BLOCKED. November 2011 is CLOSED with documented evidence limits: 390/390 date/category classifications, central coverage reconciliation, player-facing readiness PASS, and exact-head Actions run #2160 passed 1,055/1,055 on commit `c6c94301059b49b75df7f96947cf35d19094d29f`. The closure record is `data/november-13-category-month-closure-audit.js`.
+
+December 2011 Phase 1 is now active. Reuse only the existing English-language guide websites already registered in `SOURCES.md`; do not discover new guides or use videos/creator playthroughs. The existing December 403-row month-level review (351 route-inclusive, 52 fixed skips) is a source-scope baseline, not formal central-grid closure. Phase 1 is evidence/documentation only: no canonical data, formal classifications, central aggregates, UI, tests or save structures. Preserve source/platform conflicts, metadata-only optional activities and the seven-day spoiler boundary. December remains OPEN until its later closure gates pass.
+
 ## Permanent player-facing walkthrough quality gate — adopted 2026-12-03
 
 The [Player-Facing Walkthrough Completeness Standard](PLAYER_FACING_WALKTHROUGH_STANDARD.md) applies to June 2011 onward and supplements, rather than replaces, the 13-category research closure gate.
@@ -27,7 +33,7 @@ The daily view should prioritize critical missables/deadlines, exact answers and
 
 - April and May are strictly skipped by user request; do not research or alter them.
 - June and July remain closed; August's research closure and separate player-facing readiness gate are complete; September is closed at 390/390 with readiness PASS; October is formally closed at 403/403 with central coverage reconciliation and readiness PASS.
-- November 2011 is the active Phase 2 implementation/verification month. Its 390 date/category classifications now reconcile to the central grid; the separate player-facing readiness gate and exact-head passing smoke run remain open. December is BLOCKED until all November gates pass.
+- November 2011 is closed with all documented gates passed. December 2011 Phase 1 is active and remains OPEN pending its own evidence review and later closure gates.
 - The November source-scope review and subsequent source follow-ups are evidence inputs only. Formal 390-row date/category classification, central coverage reconciliation and the separate player-facing readiness gate remain pending.
 - The active work phase is research/documentation only. Do not begin implementation or smoke testing until the user explicitly authorizes the transition.
 
@@ -51,7 +57,7 @@ The user's current workflow supersedes the older instruction below that expected
 - Keep research/documentation commits distinct from implementation/test commits where practical.
 - Verify the exact final branch head and its matching Actions result before reporting a technical or monthly closure.
 
-A completed source review or a documentation checkpoint is not itself a formal month closure. November remains OPEN and December remains BLOCKED until both the monthly research gate and player-facing readiness gate pass.
+A completed source review or a documentation checkpoint is not itself a formal month closure. November is closed; December remains open until both the monthly research gate and player-facing readiness gate pass.
 
 ## One-month-per-chat completion rule
 
@@ -80,7 +86,7 @@ Use a practical stopping rule: exhaust reasonable independent sources and direct
 
 1. Fetch the actual current branch head and latest Actions result. If the latest run failed, inspect the failure and record it accurately. Do not rerun it during the research phase.
 2. Read the four required files in the order defined by `AI_WORKING_README.md`, then read any additional governing standards and current-month audit/data files.
-3. Respect all protected month boundaries. For the current checkpoint, November is active; April/May remain skipped and June–October remain closed.
+3. Respect all protected month boundaries. For the current checkpoint, December Phase 1 is active; November is closed; April/May remain skipped and June–October remain closed.
 4. Continue evidence gathering and source reconciliation for November only. Reuse completed checks and keep optional activities metadata-only.
 5. Update source provenance and project-status documentation as findings change. Do not edit canonical gameplay data or coverage classifications during Phase 1.
 6. Keep November OPEN and December BLOCKED. At handoff, list remaining evidence gaps and unresolved source conflicts.
