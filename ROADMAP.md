@@ -2,6 +2,15 @@
 
 ## Persona 49–70 current evidence gate — 2026-12-04
 
+## Persona 49–70 structured bulk cross-check — 2026-12-04
+
+The already-registered Megaten Fusion Tool data repository has now been extracted in one pass for all **57 standalone Personas** in this batch. It contains all 145 distinct natural skill names, with 17 Golden override rows applicable to the batch. The registered full Skill Cards catalogue shows 124 card rows and 21 no-row natural skills; the per-Persona no-card list and the 12 index-only skill definitions are recorded in section 52 of PERSONA_DATABASE_RESEARCH.md. The three fixed special recipes match the existing records.
+
+This is additional structured evidence, not direct Switch verification. The full 124-card price/rank/donor transcription, exact Loki triple-fusion combinations, exact dungeon floors, individual-skill inheritance evidence, three formula disagreements, Fortune-form limitations and the remaining per-form checklist are still open. Keep the batch at 0 complete / 19 partial roster rows / 39 full checklist audits outstanding / 41 individual-form audits outstanding; overall coverage 113/205. Do not regenerate the existing 8,178 normal recipe pairs, begin levels 71–100 or start UI/canonical data implementation.
+
+---
+
+
 The corrected denominator is **58 roster rows / 60 individual forms**. Current status remains **0 complete, 19 partial rows, 39 row audits not started and 41 individual-form audits not started**; overall coverage is **113/205**. Section 50 of PERSONA_DATABASE_RESEARCH.md reconciles Loki, the 23 Rank-10 rewards and seven party-member evolution chains without double-counting. Section 51 records the English-source limit on per-skill inheritance exceptions. Reuse existing profile, recipe, natural-skill and card evidence; continue only outstanding checklist fields. Do not begin levels 71–100 or UI work until this batch passes.
 
 ---

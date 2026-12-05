@@ -2228,3 +2228,143 @@ The already-registered Megami Tensei Wiki [Skill Inheritance](https://megatenwik
 The registered MTWildwood P4G skill index and individual skill pages supply skill categories, effects, costs, targets and progression references. They do not provide a complete per-skill/per-receiver inheritance exception table. The existing P4G profile pages likewise do not document a comprehensive exception list. No eligible source located in the already-registered English pool establishes that every skill in a category-eligible profile's natural progression is transferable.
 
 **Result:** category-level compatibility remains usable as a screening rule for the 54 standalone profiles whose inheritance types have a row in the English P4G matrix. It is not individual-skill proof. Abaddon, Nebiros and Yurlungur remain additionally unresolved because their Ailment inheritance type has no row. The general Die For Me!/Hassou Tobi examples must not be imported as P4G-specific exclusions or used to invent other exceptions. No profile is promoted to complete. Reopen only if an existing registered English source becomes accessible or a concrete profile/skill discrepancy is identified; do not discover new sources.
+
+
+## 52. Structured bulk profile, skill and card-presence cross-check — 2026-12-04
+
+This pass uses the already-registered [Megaten Fusion Tool — P4 data repository](https://github.com/aqiu384/megaten-fusion-tool/tree/master/src/app/p4/data) as a structured comparison source. The inspected upstream `master` head was `0b207612f6cdcff092e62af16f5c355271a1d892`. No new source site or source class was added. The data is secondary evidence, not automatic ground truth or direct North American Nintendo Switch verification.
+
+### 52.1 Bulk extraction coverage
+
+The seven requested structured files were retrieved from that repository snapshot:
+
+- `golden-demon-data.json`
+- `golden-party-data.json`
+- `golden-demon-unlocks.json`
+- `golden-skill-data.json`
+- `skill-data.json`
+- `special-recipes.json`
+- `golden-fusion-chart.json`
+
+**All 57 standalone Personas in the corrected 49–70 roster were found (57/57).** The extraction contains name, base level, Arcana, five base stats, raw resistance string, inheritance label, innate skills and naturally learned skills/levels. In the skill object, values below 1 (0.1, 0.2, 0.3, etc.) are the starting/innate sequence; integer values are learned levels. The complete 57-name roster is the standalone list in section 50.1; the three Fortune forms are not counted among these 57.
+
+The resistance strings contain eight positions. The upstream `comp-config.json` identifies their order as Physical, Fire, Ice, Electric, Wind, Light, Dark and Almighty. Preserve the eighth Almighty field separately; the profile checklist's seven Persona affinities are the first seven positions. The raw source codes are retained as source data and are not converted into new canonical affinity values by this documentation pass.
+
+### 52.2 Comparison and discrepancy report
+
+| Field | Result of this pass | Interpretation |
+|---|---|---|
+| Roster identity, level and Arcana | 57/57 records present; no roster omission found | Confirms the corrected standalone roster, including Loki |
+| Five base stats | All 57 source records extracted; all 16 profiles with already-transcribed stat tables match exactly on all five numeric values | The other profiles still require field-level comparison against their existing page evidence; extraction alone is not independent corroboration |
+| Affinities | Eight raw resistance positions extracted for all 57 | Existing direct profile tables remain the labelled comparison authority; do not treat the raw eighth Almighty position as an eighth standard Persona affinity |
+| Inheritance type | 57/57 labels present | Category eligibility still comes from the existing English P4G matrix; no individual-skill exception table is supplied |
+| Starting and natural skills | All 57 progression records extracted | The 39-entry level-56–70 progression table matches the structured source on every starting skill and learned skill/level; the 16 direct level-49–55 profile extractions and Loki record also show no natural-skill name/level discrepancy |
+| Skill mechanics | All 145 distinct natural skill names occur in the source's 467-row base skill database | The database supplies structured effect/cost/target parameters; this does not turn every index-only entry into an independently transcribed dedicated skill page |
+| Golden skill overrides | 53 Golden override rows exist; 17 apply to natural skills in this batch | These are Megidola, Megidolaon, Mahamaon, Samsara, Mamudoon, Evil Smile, Valiant Dance, Poison Mist, Old One, Foolish Whisper, Poison Arrow, Blight, Virus Wave, Seal Bomb, Mustard Bomb, Navas Nebula and Vile Assault |
+| Acquisition locations/floors | No dungeon, floor or encounter-pool fields in the standalone Persona data | No acquisition or floor gap is closed by this source |
+| Platform | Repository data is not a North American Switch capture | No Switch verification claim |
+
+**Source-dependency caveat:** VelvetCalc's Loki page states that its fusion data is based on the public-domain Megaten Fusion Tool project. Therefore a match between this dataset and VelvetCalc is not automatically independent corroboration. Retain the already-recorded ArcanaFuse and MTWildwood comparisons with their own provenance and platform labels; do not count the Fusion Tool and VelvetCalc as two independent witnesses merely because both pages agree. Tam Lin remains single-source in the existing ArcanaFuse-versus-VelvetCalc comparison because the VelvetCalc profile page is inaccessible.
+
+### 52.3 The 12 previously index-only skill definitions
+
+All 12 previously index-only names have structured rows in `skill-data.json`. The same extraction also confirms the separate Evade Physical value:
+
+| Skill | Fusion Tool structured effect |
+|---|---|
+| Arms Master | Passive; HP skill costs ×0.5 |
+| Auto-Masuku | Passive; begins battle with Masukukaja |
+| Auto-Mataru | Passive; begins battle with Matarukaja |
+| Elec Amp | Passive; Electric damage dealt ×1.5 |
+| Endure Dark | Passive; 100% chance to endure a Dark instant-kill |
+| Endure Light | Passive; 100% chance to endure a Light instant-kill |
+| Enduring Soul | Passive; restores 100% HP after a mortal blow once per battle |
+| Growth 3 | Passive; gains 100% of experience while not active |
+| Ice Amp | Passive; Ice damage dealt ×1.5 |
+| Invigorate 3 | Passive; restores 7 SP each turn |
+| Spell Master | Passive; SP skill costs ×0.5 |
+| Wind Amp | Passive; Wind damage dealt ×1.5 |
+
+These are source-structured definitions, not direct in-game measurements. None of these 12 names has a separate row in `golden-skill-data.json`; the Fusion Tool's P4G configuration therefore uses the base skill-data row for them. Do not infer that this alone proves the P4 and P4G effects are identical.
+
+**Evade Physical remains unresolved:** the Fusion Tool row gives Physical evasion ×1.4, agreeing with VelvetCalc and disagreeing with MTWildwood's ×3. VelvetCalc explicitly identifies the Fusion Tool project as the basis for its fusion data, so the Fusion Tool and VelvetCalc values are not independent corroboration. Keep both numerical claims and their source provenance; do not choose a winner.
+
+### 52.4 Natural-skill-to-Skill-Card presence crosswalk
+
+The complete registered [P4G Skill Cards catalogue](https://megatenwiki.com/wiki/Skill_Cards_in_Persona_4_Golden) contains 220 distinct card rows and explicitly says skills without cards are omitted. Comparing the 145 distinct natural skill names in the 57 standalone profiles against that catalogue gives:
+
+- **124/145 natural skills have a Skill Card row.**
+- **21/145 have no row in that catalogue.**
+- The Fusion Tool's base skill data carries a Chagall donor Persona for 121 of the 124 card-bearing natural skills.
+- The remaining three card-bearing skills without a Chagall donor are Null Poison, Absorb Physical and Rebellion; the registered catalogue marks their first acquisition as Shuffle-Time-only.
+- The catalogue supplies the price, Shuffle Time rank and Chagall donor/level fields where listed. The full 124-row price/rank/donor transcription has not yet been added here, so the detailed acquisition crosswalk is still incomplete. Existing donor matches in section 18 and Loki's separate crosswalk in section 49 remain reusable.
+
+**Per-Persona natural skills with no row in the registered card catalogue:**
+
+| Persona | Natural skill(s) with no card row |
+|---|---|
+| Throne | Resist Dark |
+| Pabilsag | Silence Boost |
+| Lachesis | Resist Exhaust |
+| Skadi | Repel Ice; Repel Fire |
+| Abaddon | Null Physical |
+| Shiki-Ouji | Null Physical |
+| Taowu | Null Enervate |
+| Garuda | Repel Wind |
+| Uriel | Null Dark |
+| Ananta | Null Exhaust |
+| Kingu | Null Confuse |
+| Daisoujou | Samsara |
+| Belphegor | Fear Boost; Enervate Boost |
+| Jatayu | Null Confuse; Repel Elec |
+| Jinn | Null Physical |
+| Nebiros | Null Light |
+| Thor | Null Physical; Thunder Reign |
+| Lakshmi | Null Dark |
+| Seth | Null Light |
+| Surt | Ragnarok; Null Ice |
+| Tzitzimitl | Silence Boost; Repel Elec |
+| Loki | Null Fire; Niflheim |
+
+These are catalogue-scoped no-row findings, not direct North American Switch observations. The list is a unique-skill crosswalk linked to the existing per-Persona natural progression tables; it does not confuse natural learning with being a Chagall donor.
+
+### 52.5 Fixed special recipes and Loki
+
+The structured `special-recipes.json` exactly matches the already-recorded fixed recipes:
+
+- **Yatsufusa:** Thoth + Orthrus + Makami + Narasimha + Mothman.
+- **Tam Lin:** Gdon + Phoenix + Yatagarasu + Narasimha.
+- **Trumpeter:** Matador + White Rider + Daisoujou + Pabilsag + Taotie + Taowu.
+
+This confirms the three existing ingredient lists as a structured-source cross-check. Keep them separate from the 8,178 derived normal-fusion pairs (2,331 for levels 49–55 and 5,847 for levels 56–70). No normal recipe list was regenerated.
+
+**Loki:** the structured profile and unlock file include base level 64, Fool Arcana and the Fool Rank 10 unlock. The registered VelvetCalc profile independently states the protagonist must be at least level 64 and that no two-Persona recipe produces Loki; it directs the user to a triple fusion. Neither the static profile nor the retrieved structured files supplies exact triple-fusion ingredient combinations. The Fusion Tool's special-recipe file has no Loki row. Do not infer ingredient combinations from normal two-Persona formulas or the 23×23 Arcana chart. Loki's exact triple-fusion combinations and any further unlock conditions remain open.
+
+### 52.6 Fortune evolution forms
+
+`golden-party-data.json` contains one grouped `Sukuna-Hikona` record, not three independently named profiles for Sukuna-Hikona, Yamato Takeru and Yamato Sumeragi. It includes a base stats vector, a separate `statsm` vector, and three resistance-string fields (`resists`, `sesists`, `sfsists`), alongside a combined skill object containing starting/natural progression and encoded Social Link/Bike rewards. The file does not independently label complete stat/affinity/skill profiles for the two evolved forms. Preserve those raw fields without inventing a mapping or treating them as three independent profile records.
+
+The existing section 27 remains the evidence authority for the three separate form audits and the separation of natural progression, Social Link rewards and Bike rewards. The structured record's base stats agree with the Megami Tensei Wiki values for Sukuna-Hikona, but this does not resolve the existing GameRiv stat disagreement because the Fusion Tool's independent provenance for that field is not established.
+
+### 52.7 Fusion-chart limitation and acquisition gaps
+
+The Golden chart contains **23 Arcana rows and 23 columns**. The normal-fusion research already uses the registered ArcanaFuse 24-Arcana chart. The Golden chart is not substituted into the existing formula or recipe files. Its different dimensions mean it does not settle the fallback interpretation for White Rider, Belial or Hachiman. Preserve both existing formula interpretations and the documented source limitations.
+
+The structured standalone Persona records contain no dungeon, floor, encounter-condition or acquisition-method fields. The existing 37 dungeon-listed / 19 Fusion-listed classifications for the 56 standalone Personas other than Loki remain unchanged. Exact floors and encounter conditions remain unverified; the Vita-labelled GameFAQs pool evidence remains platform-labelled and does not assign individual floors.
+
+### 52.8 Completion effect and remaining checklist
+
+**No profile is promoted to complete.** The corrected batch remains 58 roster rows / 60 individual forms, with 0 fully researched, 19 partially reviewed roster rows, 39 full checklist audits still outstanding and 41 individual-form audits outstanding; overall Persona coverage remains 113/205.
+
+The bulk extraction materially advances shared profile, natural-skill, card-presence and special-recipe evidence, but the complete profile checklist still requires the outstanding profile-by-profile acquisition/prerequisite fields, detailed card price/rank/donor transcription, individual-skill inheritance evidence, unresolved source conflicts, Fortune form evidence and platform limitations. In particular:
+
+1. Do not mark any of the 60 forms complete solely because a structured record exists.
+2. Finish the 124-row card price/rank/donor crosswalk, reusing section 18 and section 49 rather than duplicating their entries.
+3. Keep the three Ailment inheritance profiles unresolved and do not invent individual-skill exceptions.
+4. Keep the three normal-fusion fallback disagreements unresolved unless eligible evidence settles them.
+5. Keep Loki's exact triple-fusion ingredient combinations open.
+6. Keep exact dungeon floors and encounter conditions open.
+7. Keep Tam Lin single-source, the Fortune-form limitations, and the Sukuna-Hikona stat disagreement visible.
+8. Do not begin levels 71–100 or UI/canonical data implementation.
+
+No canonical Persona or skill data modules, application/UI code, tests, test fixtures, save structures, PRs or deployments were changed. No manual tests were run.

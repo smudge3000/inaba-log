@@ -32,6 +32,14 @@ Existing profile extraction, recipe derivation (2,331 + 5,847 pairs), skill prog
 ---
 
 
+## Persona 49–70 structured bulk cross-check — 2026-12-04
+
+A one-pass extraction from the already-registered Megaten Fusion Tool repository found all **57 standalone Personas** in the corrected 49–70 batch. The extraction contains all 145 distinct natural skill names; the registered full Skill Cards catalogue has 124 matching card rows and 21 natural skills with no row. The three existing fixed special-fusion ingredient sets also match the structured recipe file. The source-dependency caveat, 12 index-only skill details and per-Persona no-card list are documented in section 52 of PERSONA_DATABASE_RESEARCH.md.
+
+**The batch is not complete.** No profile is promoted: 0 complete, 19 partially reviewed roster rows, 39 full checklist audits outstanding and 41 individual-form audits outstanding; overall Persona coverage remains 113/205. The remaining work includes detailed card prices/ranks/donors, Loki's exact triple-fusion ingredients, acquisition floors, individual inheritance exceptions, unresolved formula/source conflicts and the Fortune-form evidence limits. No canonical data, application/UI code, tests, save structures, PRs or deployments were changed.
+
+---
+
 ## Research reuse and current-state index
 
 [RESEARCH_LEDGER.md](RESEARCH_LEDGER.md) is the authoritative navigation index for research status, completed work, unresolved gaps and reuse rules. Consult it before starting searches. Existing detailed research files remain the evidence authority; completed work must be reused rather than repeated unless a documented reason or explicit user request requires a targeted recheck.
