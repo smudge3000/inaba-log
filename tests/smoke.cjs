@@ -109,12 +109,14 @@ a.setTab('Accepted');a.setQuestQuery('q18');
 let questSearchWorks=false;try{questSearchWorks=typeof a.questPage()==='string'&&a.questPage().includes('Quest journal')}catch(e){}
 check('Quest journal search remains functional with spoiler-filtered rows',questSearchWorks);
 
+a.setDate('2011-06-24');
 check('quest item dependency map is attached to existing quest IDs',Object.keys(a.questItemDependencies).length>=40&&a.questItemDependencies[33].items.some(x=>x.name==='Silver Lump'&&x.role==='quest hand-in')&&a.questItemDependencies[33].items.some(x=>x.name==='Silver Lump'&&x.role==='equipment unlock'));
 check('quest item routes preserve separate hand-in and equipment quantities',a.questItemDependencies[46].items.find(x=>x.role==='quest hand-in')?.quantity===3&&a.questItemDependencies[46].items.find(x=>x.role==='equipment unlock')?.quantity===6);
 check('Guardian exchange chain identifies the Lady in White before the Pub exchange',a.questItemDependencies[67].items.find(x=>x.name==='Mondo Stone')?.route.includes('Lady in White')&&a.questItemDependencies[67].items.find(x=>x.name==='Magatsu Xandrite')?.location.includes('Shiroku Pub'));
 check('Quest Journal renders separate quest prerequisites, access gates and deadline uncertainty',a.questAccessSummaryHtml(a.quests.find(q=>q[0]===31)).includes('Separate access gates')&&a.questAccessSummaryHtml(a.quests.find(q=>q[0]===31)).includes('Deadline status'));
 check('Quest Journal can render linked item routes with quantity and source provenance',a.questItemDependencyHtml(a.quests.find(q=>q[0]===33)).includes('Silver Lump ×1')&&a.questItemDependencyHtml(a.quests.find(q=>q[0]===33)).includes('platform unspecified'));
 check('Inventory route renderer remains safe when no quest has been accepted',typeof a.questInventoryRoutes()==='string'&&typeof a.inv()==='string');
+a.setDate('2011-05-26');
 
 a.setQuestQuery('');a.setTab('Open');
 check('May 24 lunch prerequisite is documented',a.mayCalendarData['2011-05-24'].interactions.some(x=>x[0].includes('Sweet & Sour Pork')&&x[3].length>0));
