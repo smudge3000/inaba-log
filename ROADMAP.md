@@ -1,5 +1,11 @@
 # December 2011 closure — 2026-12-04
 
+## Persona 49–70 current evidence gate — 2026-12-04
+
+The corrected denominator is **58 roster rows / 60 individual forms**. Current status remains **0 complete, 19 partial rows, 39 row audits not started and 41 individual-form audits not started**; overall coverage is **113/205**. Section 50 of PERSONA_DATABASE_RESEARCH.md reconciles Loki, the 23 Rank-10 rewards and seven party-member evolution chains without double-counting. Section 51 records the English-source limit on per-skill inheritance exceptions. Reuse existing profile, recipe, natural-skill and card evidence; continue only outstanding checklist fields. Do not begin levels 71–100 or UI work until this batch passes.
+
+---
+
 ## Research efficiency and evidence reuse
 
 Use [RESEARCH_LEDGER.md](RESEARCH_LEDGER.md) as the starting index before every research task. Reuse completed evidence and source comparisons. Search only for recorded gaps; reopen completed work only for an explicit user request or a concrete, documented reason. Keep detailed evidence in its existing research files and update the ledger when progress materially changes.
