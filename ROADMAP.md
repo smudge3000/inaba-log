@@ -1961,7 +1961,7 @@ Full derived recipe pairs are now documented for 15 normal-fusion profiles at le
 
 ## ArcanaFuse cross-check — full 49–70 band (2026-12-04)
 
-The 39 level-56–70 ArcanaFuse profile pages were checked against VelvetCalc with no observed base-stat or listed-affinity discrepancies. Natural-skill progression was compared only for the subset explicitly documented in the research log; a complete row-by-row skill comparison remains open. All 38 normal targets' first-listed ArcanaFuse recipe pairs appear in the derived lists. Across levels 49–70, 55/56 standalone profiles have two-source base-stat/affinity data; Tam Lin remains single-source. Direct Switch validation and the three recipe-formula conflicts remain open.
+The 39 level-56–70 ArcanaFuse profile pages were checked against VelvetCalc with no observed base-stat, listed-affinity or visible natural-skill progression discrepancies. All 38 normal targets' first-listed ArcanaFuse recipe pairs appear in the derived lists. Across levels 49–70, 55/56 standalone profiles have two-source base-stat, affinity and visible natural-skill data; Tam Lin remains single-source. The separate MTWildwood comparison covers stats/affinities for 38/39 and natural-skill tables for a subset. Direct Switch validation and the three recipe-formula conflicts remain open.
 
 
 ## Persona 49–70 dungeon-pool cross-check — 2026-12-04
