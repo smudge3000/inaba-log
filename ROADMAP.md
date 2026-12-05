@@ -1,3 +1,14 @@
+## Required quest availability and dependency research — 2026-12-05
+
+**Mandatory before quest research can be considered complete:** audit all 69 existing quest records for earliest supported acceptance date, giver/location, quest prerequisites, other access conditions, item/quantity/acquisition requirements, deadline or acceptance window, and source uncertainty. The same information must ultimately be accessible from the existing site.
+
+- Reuse the completed 69-quest source review and existing `data/daily-life.js` records; do not restart the audit or duplicate the item catalogue.
+- Current field inventory: 69/69 have a date, giver/location and prerequisite-array slot; 39 have at least one explicit quest-ID prerequisite; only six have structured deadline dates; 43 have supplemental practical guidance. These are field-presence counts, not evidence-completion counts.
+- Reconcile first-listed dates against actual earliest-availability claims. Keep later route mentions, stock dates, acceptance cutoffs and completion deadlines separate.
+- Audit non-quest gates (story/dungeon/location progression, time, weather, stats/jobs) and explicitly classify unknown or disputed conditions.
+- Assess the existing Quest Journal and Daily Plan display. Document the required data relationships and presentation gaps before any UI implementation.
+- Current task uses only sources already registered in `SOURCES.md`. Research/documentation only; no canonical data, app/UI, tests or save changes.
+
 ## User-authorized item and acquisition research — 2026-12-05
 
 **Active bounded task:** map existing quest-required items and equipment-material chains before designing or implementing a catalogue. The initial repository audit is [ITEM_ACQUISITION_RESEARCH_AUDIT.md](ITEM_ACQUISITION_RESEARCH_AUDIT.md).

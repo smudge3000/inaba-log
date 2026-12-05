@@ -300,3 +300,88 @@ A targeted comparison against the already-registered `megaten-golden-calendar` a
 The calendar legend defines these as Social Link day/night availability entries. Its page warns that it is based on the Japanese P4G complete guidebook and that dates/availability can be inaccurate or conditional. Neoseeker remains inaccessible directly, and its December excerpt is indexed-only with platform/build and contributor attribution unestablished.
 
 **Disposition:** the two no-overlap cases against the pre-existing arrays now have positive corroboration from another registered reference: partial for December 17 and exact for December 21. This does not prove either list exhaustive, resolve the existing arrays' differences, establish universal availability, or justify changing canonical candidates or formal classifications. Preserve source-specific lists and do not treat omitted candidates as verified no-entry. No canonical data, central aggregates, UI, tests or save structures changed.
+
+## 6. Mandatory availability, prerequisite and deadline coverage audit — 2026-12-05
+
+This section reuses the completed 69-quest source review and inspects the existing quest owner and player-facing rendering. It is a coverage assessment, not a restart of the quest comparison and not a second quest database.
+
+### 6.1 Existing record coverage
+
+The existing `data/daily-life.js` `quests` array contains 69 records. Each record currently has:
+- a populated date slot (`q[2]`);
+- a populated giver/location slot (`q[3]`);
+- a prerequisite array (`q[6]), empty or populated);
+- a legacy deadline slot (`q[8]), populated for six quests;
+- a free-text note slot (`q[9]), populated for selected quests.
+
+Current field inventory:
+| Field | Existing coverage | What it establishes |
+|---|---:|---|
+| Dated entry | 69/69 | A working first-listed date exists; it is not automatically a verified earliest acceptance date |
+| Giver/location | 69/69 | A location/giver label exists; some entries still need more exact person/location wording |
+| Prerequisite array | 69/69 | A slot exists; 39 quests have at least one explicit quest-ID prerequisite |
+| Structured deadline date | 6/69 (Q5, Q30, Q35, Q36, Q43, Q52) | These records have a date value; each must retain its hard/recommended/disputed meaning |
+| Supplemental practical guidance | 43/69 | Step/caveat/source objects exist for these IDs; the other 26 still have core records and are not empty |
+
+The six deadline dates are not six confirmed hard expiries. Existing deadline guidance distinguishes recommended targets and disputed acceptance/completion windows. The remaining 63 blank deadline slots must not be interpreted as proof that no deadline exists.
+
+### 6.2 Existing site presentation
+
+Inspection of `index.html` confirms that the Quest Journal already renders the date, giver/location, objective, reward, explicit quest-ID prerequisites, deadline label when available, and practical steps/caveat/source link when a supplemental guidance object exists. Future quest details remain hidden until their date, and character-specific details remain gated by the existing encounter-confirmation/spoiler rules.
+
+The Daily Plan can show:
+- potential request-board checks within the next seven days, labelled as earliest listed dates rather than guaranteed appearances;
+- separate disputed acceptance-window checks when a structured `acceptanceDate` exists;
+- active accepted/collected request steps, prerequisites, rewards and timing notes.
+
+This is useful existing support, but it is not yet complete coverage of the new requirement. The site does not currently have a consistently populated, dedicated structured field for every quest's full availability conditions (story/dungeon/location access, time, weather, stat/job requirements), nor a complete explicit status for deadline unknown / no deadline found / disputed. Many such details remain in prose notes or are absent. A quest-ID prerequisite array does not represent every non-quest access gate. Supplemental step-by-step/source coverage is 43/69 rather than 69/69.
+
+### 6.3 Date, prerequisite and deadline claims that must remain distinct
+
+The current source audit already records material unresolved claims. Reuse these findings; do not repeat the full source comparison:
+- Q25: June 5 is the stronger working date, while RPG Site gives June 7 and a Gardening-start condition.
+- Q35: first availability is July 13; the stated availability-through-November-23 claim conflicts with the before-November-17 completion warning used for a conservative November 16 target.
+- Q41: September 2 is the stronger working date; AstraVoy/Final Weapon claim August 9 with Q34, which may be a copied prerequisite.
+- Q45: September 26 versus September 27.
+- Q46: September 28 versus September 29.
+- Q47: October 12 versus October 13; preserve its Power Castle drop lock with Q51.
+- Q48–50: October 8 versus October 12 date claims.
+- Q51: October 9 versus October 12/13; Q24 is the stronger Golden prerequisite, while “Quest 11” appears to be a numbering/version error in some sources.
+- Q52: October 9/12/13 and Q36-versus-Q28 prerequisite conflict; November 16 is a conservative completion target, not a universal hard expiry.
+- Q53: October 31 versus November 1; Q52 is supported as prerequisite, with Q43 added by one source family; do not inherit Q52's deadline.
+- Q54: November 1 is the strongest earliest-date claim; November 3 and uncertain November 6 mentions remain. Okina access is a separate gate; Rank 5 Understanding is reported for the multi-day interaction, not as a proven acceptance gate.
+- Q55: Q42 versus Q47 prerequisite conflict remains unresolved.
+- Q56: November 22 is supported by RPG Site/Final Weapon and a Vita-labelled guide; Neoseeker's December 8 “available today” mention is not proof of first availability.
+- Q57: preserve Assault Signal versus Fire Signal wording disagreement.
+- Q58: Q33 is the stronger Golden prerequisite; Vita-labelled sources list Q19.
+- Q60–64: January 10 is supported by RPG Site/Final Weapon; Neoseeker's December 12 “available today” claim remains an outlier. Q60 weather/time conditions remain disputed.
+- Q68: January 18 versus January 19.
+- Q5 and Q30/Q35/Q36/Q43/Q52: distinguish last date to accept from completion target and from an actual hard expiry. In particular, November 16 is a conservative target where the before-November-17 warning applies, not a Switch-confirmed universal expiry.
+
+These are source-specific evidence states, not canonical corrections. Existing records should retain the current working value plus the conflict note until an admissible source directly settles the exact claim. No new source is introduced by this section.
+
+### 6.4 Remaining research gaps
+
+1. Confirm which of the 69 existing dates are explicitly supported as earliest acceptance dates, rather than merely first-listed dates or later route mentions. Focus on the named conflict/outlier claims above and any rows whose source wording does not establish “first available.”
+2. Check all 69 giver/location labels for sufficient exactness. Expand only where the registered source identifies a specific NPC/place not captured by the existing label.
+3. Reconcile all non-quest access gates separately from quest-ID prerequisites. Do not infer that an empty `q[6]` means unrestricted availability.
+4. Classify each quest's deadline state explicitly: hard deadline, conservative target, disputed window, no deadline found in consulted sources, or not established. Do not turn blank `q[8]` into a no-deadline claim.
+5. Ensure completion requirements and acquisition chains are available for every quest, including the 26 without supplemental practical guidance, reusing their core objectives and the item-acquisition crosswalk.
+6. Record time-of-day, weather, calendar, location, stat/job and story/dungeon conditions where sources support them. Preserve unknowns and platform limitations.
+
+### 6.5 Required site-facing relationships
+
+The research should define, without implementing them in this phase, relationships between:
+- quest ID and first-supported availability date / availability window;
+- quest ID and giver plus exact acceptance location;
+- quest ID and prerequisite quest IDs;
+- quest ID and non-quest access conditions;
+- quest ID and required item/quantity;
+- required item and acquisition source, location/floor/enemy/shop/exchange;
+- quest ID and hand-in/reward lifecycle;
+- quest ID and deadline type/date, including acceptance cutoff versus completion target;
+- every claim and its source/platform/confidence/disagreement.
+
+The existing Quest Journal and Daily Plan should expose these facts in the existing product rather than creating a duplicate catalogue. Player-facing unknowns and disputes must be labelled, and future spoilers must continue to obey the existing reveal boundary.
+
+**Disposition:** the data and UI already expose a meaningful subset, but the mandatory availability/prerequisite/deadline research and site-visibility requirements are **not yet complete**. Continue from these gaps only. No canonical quest data, application code, UI, tests or save structures were changed.

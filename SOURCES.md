@@ -1,5 +1,20 @@
 # Game data provenance
 
+## Quest availability evidence handling — current user-directed pass (2026-12-05)
+
+For the current availability/dependency audit, use only the English-language sources already registered in this file; do not discover or add sources. The 2026-12-05 source-policy expansion remains historical context, but this task's narrower instruction governs the present pass.
+
+For each of the 69 quests, distinguish:
+- first-supported acceptance/availability date from a later walkthrough mention;
+- quest-giver location from the location where an item is acquired or handed in;
+- quest-ID prerequisites from story, dungeon, location, stat/job, time and weather gates;
+- last date to accept from last date to complete;
+- hard expiry from a conservative planning target or disputed source window;
+- item/shop stock date from quest availability.
+
+Preserve source-specific dates and wording, platform/build labels, source-family lineage, direct-access limitations and unresolved disagreements. A blank field or silent source is not proof of no deadline or no access condition. The site-facing research must retain evidence and uncertainty rather than flattening conflicting claims into a single unsupported answer.
+
+
 Inaba Log is an unofficial fan-made Persona 4 Golden companion. Data entries are factual game mechanics, short answer labels, and independently summarized activity descriptions; no guide prose or artwork is imported. External sites may reveal future story events.
 
 ## Quest-research source policy update — 2026-12-05

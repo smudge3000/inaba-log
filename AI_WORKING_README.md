@@ -80,6 +80,24 @@ If repository documents disagree, identify the conflict and use the newest expli
 - For large research logs, retrieve the relevant headings/sections rather than rereading or reproducing the entire file. Reuse exact existing citations and provenance; never promote search snippets or inaccessible pages into direct verification.
 - A new chat should read the four core governing files plus the ledger, then only the task-relevant specification and evidence sections. Do not require the user to restate documented context.
 
+## Mandatory quest availability, prerequisites and site visibility standard — 2026-12-05
+
+Quest availability and prerequisite research is a required part of the research foundation for all 69 Golden quest records. This requirement covers both the evidence and the eventual player-facing site outcome.
+
+For every quest, reuse existing research and establish where evidence supports it:
+- earliest supported acceptance/availability date, distinguished from later walkthrough mentions and from item/shop stock dates;
+- quest giver and exact location;
+- explicit quest-to-quest prerequisites and separate story, dungeon, location, job/stat, weather, time-of-day or other access conditions;
+- completion steps, required items and quantities, acquisition routes, hand-in and reward;
+- last date to accept versus last date to complete, with hard deadline, conservative target, disputed window, no deadline found in consulted sources, or not yet established kept as separate states;
+- source, platform/version label, claim scope, disagreement and uncertainty.
+
+An empty field, a missing guide entry or a source's silence is not proof that no condition or deadline exists. A first-listed date is not automatically a verified earliest acceptance date. Keep quest prerequisites distinct from item-acquisition prerequisites and keep acceptance, availability, completion, hand-in and reward as separate lifecycle stages.
+
+**Site requirement:** the existing site must ultimately let a player see each quest's availability date and conditions, giver/location, prerequisites, item/quantity requirements, acquisition locations, deadline/acceptance window, and evidence or uncertainty notes. Assess existing data and presentation first; document missing structured relationships and UI coverage. Do not create a duplicate catalogue. During the research phase, document and reconcile only; do not implement canonical data, app/UI, tests or save changes without explicit authorization.
+
+For the current user-directed pass, use only sources already registered in `SOURCES.md`; do not discover or add sources. Preserve historical source-policy notes, but follow the latest task-specific restriction.
+
 ## 5. GitHub workflow and change boundaries
 
 - Work in the user-specified repository and branch. Verify the current branch state before writing; never assume an old SHA is still current.

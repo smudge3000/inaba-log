@@ -423,3 +423,44 @@ The already-registered sources now allow a more exact route description and requ
 - Audited HEAD before this document: `4bc4068b2192310c873dc4a66984f4af542f7017`
 - Exact-head automatic Actions #2568 failed in the smoke-test step. Research phase does not authorize rerunning or repairing tests; retain the result as a known failure.
 - This audit is documentation-only. No canonical data, application code, UI, tests, save structures, PRs, merge or deployment changed.
+
+## 12. Mandatory quest availability and site visibility assessment — 2026-12-05
+
+Quest availability, prerequisites and deadlines are now required parts of this audit, not optional metadata. This section links the item/acquisition work to the completed 69-quest review without duplicating the quest catalogue.
+
+### 12.1 Current evidence and data inventory
+
+The existing `data/daily-life.js` quest owner contains 69 records. All 69 have a dated entry, giver/location field and prerequisite-array slot. Thirty-nine have one or more explicit quest-ID prerequisites. Six have a structured deadline date (Q5, Q30, Q35, Q36, Q43 and Q52), and 43 have supplemental practical guidance objects.
+
+These are implementation-presence counts, not research-completion counts:
+- the date slot is a first-listed/working date, not a universally verified earliest acceptance date;
+- the giver/location label may need more exact person/place detail;
+- the prerequisite array captures quest-ID dependencies, not every story, dungeon, location, time, weather, stat or job gate;
+- blank deadline fields do not prove that no deadline exists;
+- the six deadline dates include conservative or disputed timing, not six confirmed hard expiries;
+- the 26 quests without supplemental guidance still have core quest records and must be checked against those records rather than treated as blank.
+
+### 12.2 Site visibility: existing support and missing coverage
+
+The current Quest Journal in `index.html` already displays each visible quest's date, giver/location, objective, reward and explicit quest-ID prerequisites. It displays a deadline label when structured deadline guidance exists, and displays step-by-step practical instructions, caveats and a source link when a supplemental guidance object exists. Future quest details remain gated until the date and existing spoiler/encounter conditions are satisfied.
+
+The Daily Plan displays potential request-board checks for the next seven days, clearly labelled as earliest listed dates rather than guaranteed appearances. It separately renders disputed acceptance-window checks where a structured acceptance date exists, and active accepted/collected quest steps.
+
+The existing site is therefore a useful foundation, but the new requirement is not met yet. Availability conditions are not consistently represented as structured fields; non-quest gates often live in free-text notes or are missing. Deadline states are not explicit for all quests, and no blank deadline field should be shown to the player as “no deadline.” Practical steps and source/caveat coverage are 43/69, not 69/69. The future implementation should extend the existing quest presentation and relationships, not add a second catalogue.
+
+### 12.3 Required end-state for each quest
+
+A player must be able to find, within the existing site:
+1. Earliest supported date to check/accept the quest, with uncertainty and any acceptance window.
+2. Exact giver and location.
+3. Quest prerequisites and separate story/dungeon/location/stat/job/time/weather gates.
+4. Required items and quantities, with acquisition source and location.
+5. Completion/hand-in steps and reward.
+6. Last date to accept versus last date to complete, clearly distinguished.
+7. Evidence/source, platform caveat and disputed or unknown details.
+
+This requires a relationship map connecting quest → prerequisite/access gate → required item/quantity → acquisition source → hand-in → reward/deadline. Item shop-stock dates must remain separate from quest acceptance dates.
+
+### 12.4 Research status
+
+The item acquisition crosswalk remains partial. The 69-quest source review is complete as a review, but the claim-level availability audit is not: first-listed dates are not uniformly proven earliest acceptance dates; some giver/location labels and non-quest gates need refinement; deadline states and practical step/source coverage are incomplete. Continue only those targeted gaps using sources already registered in `SOURCES.md`. Do not repeat the 69-quest review, discover new sources, modify canonical data or UI, or close this audit prematurely.

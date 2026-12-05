@@ -1,3 +1,12 @@
+## Mandatory quest availability and site-visibility audit — 2026-12-05
+
+- **Requirement:** all 69 quests must be checked for earliest supported acceptance date, giver/location, quest-ID prerequisites and other access conditions, completion requirements, deadline/acceptance window, and evidence uncertainty.
+- **Current field inventory:** 69/69 have a date, giver/location and prerequisite-array slot in `data/daily-life.js`; 39 have one or more explicit quest-ID prerequisites; six have structured deadline dates; 43 have supplemental practical guidance. These counts do not mean the evidence is complete.
+- **Important distinction:** first-listed dates are working earliest-opportunity dates, not universally verified earliest acceptance dates. Empty prerequisite/deadline fields do not prove absence. Several dates, prerequisites, deadline windows and conditions remain disputed.
+- **Site:** the Quest Journal already displays dates, locations, objectives, rewards, explicit quest-ID prerequisites, structured deadline labels and available practical steps/source notes. The Daily Plan shows near-term request-board checks and active accepted/collected requests. Coverage is partial: non-quest access gates and uncertainty are often embedded in prose; only six structured deadline records and 43 supplemental practical records exist; explicit unknown/no-deadline states and complete acceptance windows are not represented consistently.
+- **Next:** complete a claim-level 69-quest availability/prerequisite/deadline reconciliation using only already-registered sources, then document structured data relationships and remaining site presentation gaps. Do not restart the completed quest review, duplicate the item catalogue, or implement UI/canonical data during this research pass.
+- **Detailed records:** [QUEST_RESEARCH_AUDIT.md](QUEST_RESEARCH_AUDIT.md), [ITEM_ACQUISITION_RESEARCH_AUDIT.md](ITEM_ACQUISITION_RESEARCH_AUDIT.md), [SOURCES.md](SOURCES.md).
+
 ## Item and acquisition research audit — 2026-12-05
 
 - **Detailed audit:** [ITEM_ACQUISITION_RESEARCH_AUDIT.md](ITEM_ACQUISITION_RESEARCH_AUDIT.md).
