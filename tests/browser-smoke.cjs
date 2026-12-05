@@ -47,7 +47,7 @@ async function go(page, name) {
     const calendarDebug = await page.evaluate(() => ({
       month: document.querySelector('#timelineMonth')?.value,
       gridCount: document.querySelectorAll('#main .month-grid').length,
-      dayCount: document.querySelectorAll('#main .month-day').length,
+      dayCount: document.querySelectorAll('#main .month-day:not(.month-day-empty)').length,
       heading: document.querySelector('#main h1')?.textContent,
       preview: document.querySelector('#main')?.innerText.slice(0, 700)
     }));
@@ -100,8 +100,8 @@ async function go(page, name) {
     await openApp(mobilePage);
     await go(mobilePage, 'Calendar');
     await mobilePage.locator('#main button[data-act="nextmonth"]').click();
-    await mobilePage.waitForFunction(() => document.querySelectorAll('#main .month-day').length === 9);
-    assert.equal(await mobilePage.locator('#main .month-day').count(), 9, 'mobile Calendar shows only the supported May 23–31 dates');
+    await mobilePage.waitForFunction(() => document.querySelectorAll('#main .month-day:not(.month-day-empty)').length === 9);
+    assert.equal(await mobilePage.locator('#main .month-day:not(.month-day-empty)').count(), 9, 'mobile Calendar shows only the supported May 23–31 dates');
     await mobilePage.screenshot({ path: path.join(output, 'mobile-calendar.png'), fullPage: true });
     await go(mobilePage, 'Combat');
     assert.equal(await mobilePage.locator('.combat-dock').isVisible(), true, 'mobile Combat dock is visible');
