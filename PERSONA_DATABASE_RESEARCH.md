@@ -2078,3 +2078,22 @@ The separate MTWildwood-versus-VelvetCalc result in section 24.1 is narrower: 38
 The grouped Fortune row is separate from the 56 standalone profiles. GameRiv supplies partial aggregate evidence for those three forms, with the Sukuna-Hikona base-stat conflict preserved in sections 27.5 and 46.
 
 **Completion effect: none.** The 55/56 cross-check remains valid for the fields and source pair specified above, but it does not complete the full profile checklist. Counts remain 0 complete, 18 partially reviewed roster rows, 39 row-level audits remaining, 41 individual-form audits remaining and 113/205 overall.
+
+
+## 48. Golden inheritance selection limits and exception-evidence boundary (2026-12-05)
+
+The already-registered English Megami Tensei Wiki [Skill Inheritance](https://megatenwiki.com/wiki/Skill_Inheritance) page was reopened at its explicit Persona 4 Golden section. It confirms that Golden allows the player to manually select inherited skills and sets the maximum selectable count from the number of distinct skills across all fusion ingredients:
+
+| Distinct skills across ingredients | Selectable inherited skills |
+|---:|---:|
+| 0–5 | 1 |
+| 6–8 | 2 |
+| 9–11 | 3 |
+| 12–23 | 4 |
+| 24+ | 5 |
+
+The same section says Almighty and Support Persona inheritance types functionally became the same in Golden, and supplies the category-eligibility matrix already transcribed in section 38. The English matrix still has no Ailment Persona-inheritance row. It therefore cannot resolve Nebiros, Yurlungur or Abaddon's category eligibility. The page does not provide a P4G per-skill exception list; its general introduction's examples of exclusive skills are not identified as P4G-specific and must not be applied to these profiles. The registered MTWildwood P4G skill index supplies categories and effects, not a per-Persona/per-skill inheritance exception table.
+
+**Audit consequence:** fusion-route checks must count distinct candidate skills across the complete ingredient set, apply the correct maximum selection count, and separately confirm that every proposed skill is eligible for the receiving Persona. Category eligibility alone is not proof that a specific skill can transfer. This clarifies a required fusion mechanic but does not close the outstanding individual-skill exception audit or promote any Persona profile.
+
+**Completion effect: none.** Overall Persona coverage remains 113/205; the 49–70 batch remains 0 complete, 18 partially reviewed roster rows, 39 row-level full audits and 41 individual-form audits outstanding. No canonical data or application code changed. No tests were run. No direct North American Nintendo Switch verification is claimed.
