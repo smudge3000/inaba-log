@@ -1,3 +1,15 @@
+## Current site usability checkpoint — 2026-12-05
+
+**TL;DR:** The research branch now has a compact clickable monthly calendar and a mobile one-hand Combat control dock. This is a branch candidate, not the live GitHub Pages release.
+
+- App version: **v0.8.29**; service-worker cache: `inaba-web-v0829-month-grid-combat-dock-1`.
+- Calendar months use a seven-column date grid with weekday labels, current/selected states and spoiler-safe date summaries. May remains a partial May 23–31 calendar; no earlier dates are invented.
+- Combat adds a mobile-only bottom control dock for dungeon selection and weakness filters. It reuses the existing filters and enemy data; the regular search and desktop controls remain.
+- No game data, research classifications, save schema, localStorage keys or existing player progress were changed. The service-worker cache was bumped with the app version.
+- GitHub Actions **#2652** passed **1116/1116** on exact HEAD `5cf68373727f03f0540f26ec9d92177495c77012`: https://github.com/smudge3000/p0gger0n1/actions/runs/47557329873
+- November and December research are **CLOSED**. This pass does not reopen either month, restart the 69-quest audit or create another item catalogue.
+- Published GitHub Pages remains **v0.8.25**. v0.8.29 is not deployed. PR #87 remains separate and untouched; no merge or Pages publication was made in this pass.
+
 # Rescue Tracker usability pass — 2026-12-05
 
 **TL;DR:** The guide now has a dedicated Rescue Tracker with date-based progress checklists, upcoming deadlines, a completed-rescue history and a small Today dashboard summary. The tracker has no missed/failed state. It keeps the seven-day future-detail boundary, reuses the existing deadline records, and preserves the legacy Kanji rescue flag and all existing save data.

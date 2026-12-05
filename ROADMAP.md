@@ -1,3 +1,18 @@
+## Current site usability checkpoint — 2026-12-05
+
+Branch: `research/full-game-database-foundation`  
+Exact HEAD: `5cf68373727f03f0540f26ec9d92177495c77012`  
+App/cache: **v0.8.29** / `inaba-web-v0829-month-grid-combat-dock-1`  
+Verification: GitHub Actions [#2652](https://github.com/smudge3000/p0gger0n1/actions/runs/47557329873) passed **1116/1116** on this exact HEAD.
+
+- Replaced the long monthly date list with a compact, clickable seven-column grid. May stays partial (May 23–31); date selection, current-date indication and seven-day spoiler gating remain.
+- Added a mobile-only, thumb-reachable Combat dock for dungeon and weakness filters. It uses existing filters/data and hides while the navigation drawer is open.
+- No save schema, localStorage key, game data, source classifications or player progress changed. The app and offline cache versions are synchronized.
+- November and December remain **CLOSED**. This UI pass does not reopen their research or restart quest/item work.
+- GitHub Pages is still **v0.8.25 live**. The v0.8.29 branch candidate is **not deployed**. PR #87 remains separate and untouched; no merge or publication was made.
+
+> The older December Phase 2 status snapshots below are historical. Their earlier OPEN/NOT PASSED labels are superseded by the December closure checkpoint and the current CLOSED status above.
+
 ## Rescue Tracker usability pass — 2026-12-05
 
 Implemented on the existing application and save system:
