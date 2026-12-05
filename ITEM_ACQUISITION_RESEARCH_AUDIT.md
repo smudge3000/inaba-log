@@ -525,3 +525,58 @@ Tanaka's dated offer and fishing are alternative acquisition routes where the gu
 ### Crosswalk outcome
 
 Q16–22 now have item roles and acquisition sources represented in the research notes. The unresolved floor and cat-count/reward conflicts remain open. No canonical data, item model or UI was changed.
+
+
+## 15. Remaining quest-item dependency crosswalk and item-role closure — Q32–69 (2026-12-05)
+
+This final crosswalk batch fills the material gaps left by sections 8–14. It reuses the existing core quest objectives and registered full guides, Daidara table, Shiroku Pub table and existing dungeon references. It is not a new item catalogue. “No item” means the quest is a quiz, dialogue, multi-location interaction or other task, not an omitted acquisition record.
+
+| Quest | Required item / task | Quantity / role | Acquisition and lifecycle | Remaining evidence caveat |
+|---|---|---:|---|---|
+| Q32 | Inaba Trout | 1 requested fish | Catch through fishing or use the Tanaka's Amazing Commodities offer dated June 5; hand to Daidara | Tanaka stock date is distinct from Q32's June 14 availability; exact stock quantity/repeatability not established |
+| Q33 | Silver Lump | 1 retained for hand-in; separate 4 sold to Daidara for Type-98 Gunto | Silver Dice, Marukyu Striptease; RPG Site says 8–10F, GameRiv 7–10F. Complete Q6, receive quest, retain one Lump for hand-in. Four additional Lumps are a separate optional equipment-unlock spend | Do not instruct player to sell the quest hand-in Lump. Drop rate/repeatability and exact floor disagreement remain |
+| Q34 | Thick Hide → Hard Boots | 5 sold to unlock; 1 purchased pair | Dancing Hand, Steamy Bathhouse; sell five Golden hides to Daidara, buy Hard Boots, hand to Avid Reader | Golden table distinguishes P4 ×10 from Golden ×5. Floor evidence differs; keep encounter index separate from item-drop floor |
+| Q35 | Flower Brooch | 1 requested drop | Soul Dancer, Marukyu Striptease 1–3F; return to the young girl at Samegawa Riverbank | Before-Nov-17 completion warning; no direct Switch drop-rate evidence |
+| Q36 | Leaf Pochette | 1 requested drop | Blind Cupid, Void Quest 3–4F; return to same girl after Q35 | Before-Nov-17 completion warning; no direct Switch drop-rate evidence |
+| Q37 | Gentleman's Tux | 1 equipment item | Rare/locked golden chest in Yukiko's Castle; show to woman in Okina | Alternate Daidara purchase claims are weaker; no matching Tux row in the re-opened Daidara table |
+| Q38 | Barrier Corn seedling → Tetracorn + Makaracorn | Seedling count/yield unresolved; 1 of each required crop | Buy seedling from Junes housewife, plant at Dojima Residence after garden access, harvest both corn types and deliver to Daidara; Q32 prerequisite | Guide growth estimates and exact seed count/yield are not proven; do not convert “about 8 days / 7 with book” into a guaranteed timer |
+| Q39 | Eternal Lamp | 1 requested drop | Amenti Raven, Void Quest 3–4F in GameRiv; RPG Site lists nearby floor alternatives; return to Samegawa Flood Plain old man | Keep floor claims source-specific |
+| Q40 | Fashionable Dishes | 3 requested materials | Sky Balance, Marukyu Striptease 9–10F; retain all three for Avid Reader; Q34 prerequisite | Materials can be sold to Daidara accidentally; QuestCompendium's conflicting alternate route remains excluded |
+| Q41 | No item; information relay | 0 | Ask Ms. Sofue about the movie/object, then report to the Okina Theatre-area giver | AstraVoy/Final Weapon Aug 9 + Q34 claim conflicts with RPG Site/GameRiv Sep 2 and no listed prerequisite |
+| Q42 | No item; quiz | 0 | Answer Funky Student's questions; Q1 prerequisite | No acquisition chain |
+| Q43 | No item; twin interaction | 0 | Visit the other twin and report back; Q30 prerequisite | Completion cutoff before Nov 17; no item acquisition chain |
+| Q44 | Culurium | 1 rare requested drop | Steel Machine, Void Quest; RPG Site says 9–10F, GameRiv 9–10F, other registered claims include nearby floors; Q17 prerequisite | Do not confuse Culurium with Tungsten used for Daidara's Great Sword |
+| Q45 | No item; quiz | 0 | Answer Avid Reader's literary questions; Q40 prerequisite | No acquisition chain |
+| Q46 | Proof of Passion | 3 retained quest items; separate 6 sold to unlock Divine Blouse | Furious Gigas, Secret Laboratory B4; retain three for Practice Building 2F student. Six additional units are the Daidara sale threshold for Divine Blouse | Conditional total is nine only if both goals are pursued and each use consumes its material |
+| Q47 | Power Rock → Invincible Mini | 8 sold to unlock; 1 purchased Mini | Power Castle, Secret Laboratory; sell eight to Daidara, buy Mini and hand/show to Okina woman | Finish Q47 before accepting Q51; Q51 changes the Power Castle drop state. Date and reward-label conflicts remain |
+| Q48 | Crystal Ball | 1 requested drop | Constancy Relic, Secret Laboratory B1–2F; return to Ms. Nakayama | Oct 8 vs Oct 12 date conflict |
+| Q49 | Training Shell | 1 requested drop | Wicked Turret, Secret Laboratory B7–8F; return to Principal | Oct 8 vs Oct 12 date conflict |
+| Q50 | High-Speed Gear | 1 requested drop | Mach Wheel, Secret Laboratory B5–6F; return to Classroom Building 1F student | Oct 8 vs Oct 12 date conflict |
+| Q51 | Fine Coal | 1 requested drop | Power Castle, Secret Laboratory; Q24 prerequisite; return to North Shopping District old man | Complete Q47 first; accepting Q51 blocks Q47's Power Rock drop |
+| Q52 | Branch Headband | 1 requested drop | Elegant Mother, Secret Laboratory B8; return to twin at Samegawa Riverbank | Q36 vs Q28 prerequisite conflict; before-Nov-17 completion cutoff; reward wording conflict |
+| Q53 | No item; multi-location dialogue | 0 | Shopping District South ↔ Samegawa Riverbank conversation sequence; Q52 prerequisite | Do not inherit Q52's deadline |
+| Q54 | Steak Skewer | 3 purchased feeding inputs | Souzai Daigaku; feed dog across separate days, then await return and report to Okina giver | “Consecutive” vs “successive” day wording and reported Understanding gate remain source-specific |
+| Q55 | No item; quiz | 0 | Funky Student quiz; Q42 versus Q47 prerequisite conflict | Keep prerequisite disagreement; no acquisition chain |
+| Q56 | Animal Guide | 1 requested drop | Prime Magus, Heaven 1–2F; give to male student in Classroom 2-2; RPG Site/GameRiv support Q2 prerequisite | Another registered/Vita-labelled guide lists Q1; December 8 Neoseeker mention is not first-availability proof |
+| Q57 | Classy Lumber | 1 requested material; reward label is disputed | Angry Table, Heaven 5–7F; return to Homely Student, Practice Building 2F | Fire Signal vs Assault Signal wording remains disputed; no floor/drop-rate guarantee |
+| Q58 | Old Ore | 1 requested drop | Revelation Pesce, Heaven; GameRiv lists 6–8F; return to Practice Building 1F boy | Q33 is stronger Golden prerequisite; Q19 comes from Vita-labelled references; preserve floor provenance |
+| Q59 | Modest Lamp | 1 requested drop | Phantom Lord, Heaven; RPG Site lists 3–6F, GameRiv 5–6F; return to Samegawa Flood Plain old man | Floor disagreement remains |
+| Q60 | Samegawa Guardian | 1 reported fish for Daidara | Catch at Samegawa using Inaba Jewel Beetle bait; present to Daidara | Weather/time/date requirements conflict; fish consumption and repeatability unresolved |
+| Q61 | Five distinct fish | 5 different fish across 5 days | Feed the riverbank cat on five separate days after Q54; return to Okina giver | Exact fish roster, purchase/catch alternatives and availability/repeatability are not fully reconciled |
+| Q62 | Orichalcum | 1 retained for quest; separate 4 sold for Triumph | Solemn Machine, Magatsu Mandala 6F; retain one for Ms. Sofue, optionally sell four more to unlock Triumph | Conditional combined total is five if both goals are pursued |
+| Q63 | Golden Chains | 3 retained for quest; separate 4 sold for Black Targe | Minotaur II, Magatsu Mandala 6F red shadows; retain three for Ms. Nakayama, optionally sell four more to unlock Black Targe | Conditional combined total is seven if both goals are pursued |
+| Q64 | No item; quiz | 0 | Answer Funky Student's question; Q55 prerequisite; reward is Soul Food ×3 | Uruguay is an answer, not an item requirement |
+| Q65 | No item; quiz | 0 | Answer Ms. Kashiwagi's quiz | No acquisition chain |
+| Q66 | Bloody Hide → Vidar's Boots → Animal Slippers | 8 hides; 1 purchased boots; 1 apprentice exchange output | Jotun of Blood, Heaven 8F per RPG Site / 8–9F per GameRiv; sell eight to Daidara, buy boots, trade to Practice Building 2F apprentice, hand slippers to Kashiwagi | Keep floor conflict; no drop rate/repeatability evidence |
+| Q67 | Guardian → Mondo Stone → Animal Paw | 1 Guardian + 1 Mondo Stone + 8 Magatsu Xandrite; 1 Animal Paw output | Trade Guardian to Lady in White near Shrine at night for Mondo Stone; trade Mondo Stone + eight Magatsu Xandrite at Shiroku Pub at night for Animal Paw; show to Kashiwagi | RPG Site reward column also lists Animal Paw, while GameRiv/Final Weapon treat it as hand-in output and Magical Armor as reward; Guardian consumption/repeatability unresolved |
+| Q68 | No item; quiz | 0 | Answer Kashiwagi's quiz after Q67 | Jan 18 vs Jan 19 date conflict |
+| Q69 | No item; quiz | 0 | Answer Principal's quiz | No acquisition chain |
+
+### Final item-chain disposition
+
+- The crosswalk now represents every item-bearing quest route identified in the current registered full-guide sources and existing core quest records, including the material-sale equipment chains, fishing/bait, gardening, shop exchange and multi-day feeding tasks.
+- Quests without item acquisition have been explicitly classified as quiz, dialogue, task-object or interaction cases in this crosswalk. They are not blank item records.
+- Conditional shared-material totals are not mandatory completion totals. Keep retained quest items separate from Daidara sale quantities, and preserve uncertainty about item consumption, repeatability, drop rates and shop stock limits.
+- The item crosswalk is research-complete enough for site relationship design, with the unresolved claims above carried forward as visible evidence limitations. No duplicate item catalogue, canonical data or UI has been created.
+
+Sources reused: the already-registered RPG Site and GameRiv quest guides; registered Daidara and Shiroku Pub tables; existing registered enemy/floor references. No source discovery or source-register addition occurred.
