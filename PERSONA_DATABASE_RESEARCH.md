@@ -2328,7 +2328,7 @@ The complete registered [P4G Skill Cards catalogue](https://megatenwiki.com/wiki
 
 These are catalogue-scoped no-row findings, not direct North American Switch observations. The list is a unique-skill crosswalk linked to the existing per-Persona natural progression tables; it does not confuse natural learning with being a Chagall donor.
 
-### 52.5 Fixed special recipes and Loki
+### 52.5 Fixed special recipes
 
 The structured `special-recipes.json` exactly matches the already-recorded fixed recipes:
 
@@ -2338,7 +2338,56 @@ The structured `special-recipes.json` exactly matches the already-recorded fixed
 
 This confirms the three existing ingredient lists as a structured-source cross-check. Keep them separate from the 8,178 derived normal-fusion pairs (2,331 for levels 49–55 and 5,847 for levels 56–70). No normal recipe list was regenerated.
 
-**Loki:** the structured profile and unlock file include base level 64, Fool Arcana and the Fool Rank 10 unlock. The registered VelvetCalc profile independently states the protagonist must be at least level 64 and that no two-Persona recipe produces Loki; it directs the user to a triple fusion. Neither the static profile nor the retrieved structured files supplies exact triple-fusion ingredient combinations. The Fusion Tool's special-recipe file has no Loki row. Do not infer ingredient combinations from normal two-Persona formulas or the 23×23 Arcana chart. Loki's exact triple-fusion combinations and any further unlock conditions remain open.
+### 52.5 Loki triple-fusion combinations derived from the P4G calculator implementation
+
+Loki's exact triple-fusion candidates can be derived without using normal two-Persona fusion formulas. The already-registered Fusion Tool repository's code establishes the relevant implementation:
+
+- The P4G compendium configuration sets `hasTripleFusion: true` in `src/app/p4/compendium.module.ts`.
+- The shared Persona `FusionDataService` sets `triFusionCalculator = P3_TRIPLE_FUSION_CALCULATOR` in `src/app/pq2/fusion-data.service.ts`.
+- That calculator uses the three functions in `src/app/compendium/fusions/per-triple-fusions.ts`.
+- `PersonaFusionChart` constructs a separate triangular chart from the supplied Golden chart and sets the triple-fusion level modifier to **4.25** in `src/app/pq2/models/per-fusion-chart.ts`.
+
+Pinned source-code references:
+- [P4 compendium configuration](https://github.com/aqiu384/megaten-fusion-tool/blob/0b207612f6cdcff092e62af16f5c355271a1d892/src/app/p4/compendium.module.ts)
+- [Persona FusionDataService](https://github.com/aqiu384/megaten-fusion-tool/blob/0b207612f6cdcff092e62af16f5c355271a1d892/src/app/pq2/fusion-data.service.ts)
+- [Triple-fusion algorithms](https://github.com/aqiu384/megaten-fusion-tool/blob/0b207612f6cdcff092e62af16f5c355271a1d892/src/app/compendium/fusions/per-triple-fusions.ts)
+- [Golden triple-chart construction and level modifier](https://github.com/aqiu384/megaten-fusion-tool/blob/0b207612f6cdcff092e62af16f5c355271a1d892/src/app/pq2/models/per-fusion-chart.ts)
+
+I reverse-searched the configured triple-fusion algorithm across the 205 standalone Golden Persona records, excluded party-evolution forms and element Personas from the ingredient pool, excluded Loki as an ingredient, applied the Golden chart and the source's level rules, and deduplicated ingredient sets. This produced **22,838 unique algorithm-derived ingredient combinations** for Loki. This is a derived candidate count from the registered source implementation, not a count published by ATLUS or an in-game Switch capture.
+
+**Lowest combined base-level totals found:**
+
+| Ingredients | Base levels | Combined level |
+|---|---:|---:|
+| Decarabia + Izanagi + Shiki-Ouji | 46 + 1 + 56 | 103 |
+| Decarabia + Shiki-Ouji + Yomotsu-Shikome | 46 + 56 + 7 | 109 |
+| Decarabia + Obariyon + Shiki-Ouji | 46 + 13 + 56 | 115 |
+| Decarabia + Legion + Shiki-Ouji | 46 + 21 + 56 | 123 |
+| Anubis + Shiki-Ouji + Sylph | 59 + 56 + 11 | 126 |
+| Barong + Sandman + Shiki-Ouji | 65 + 5 + 56 | 126 |
+| Cu Sith + Mother Harlot + Shiki-Ouji | 10 + 60 + 56 | 126 |
+| Cybele + Forneus + Shiki-Ouji | 64 + 6 + 56 | 126 |
+| Gabriel + Lamia + Shiki-Ouji | 44 + 26 + 56 | 126 |
+| Kusi Mitama + Leanan Sidhe + Shiki-Ouji | 28 + 42 + 56 | 126 |
+| Lilim + Mother Harlot + Shiki-Ouji | 10 + 60 + 56 | 126 |
+| Nozuchi + Shiki-Ouji + Triglav | 27 + 56 + 43 | 126 |
+| Shiki-Ouji + Succubus + Titania | 56 + 44 + 26 | 126 |
+| Apsaras + Shiki-Ouji + Trumpeter | 4 + 56 + 67 | 127 |
+| Belphegor + Cu Sith + Shiki-Ouji | 61 + 10 + 56 | 127 |
+| Clotho + Makami + Shiki-Ouji | 44 + 27 + 56 | 127 |
+| Gorgon + Pazuzu + Shiki-Ouji | 34 + 37 + 56 | 127 |
+| Hua Po + Mot + Shiki-Ouji | 25 + 46 + 56 | 127 |
+| Lilith + Shiki-Ouji + Yaksini | 53 + 56 + 18 | 127 |
+| Matador + Rangda + Shiki-Ouji | 24 + 47 + 56 | 127 |
+| Mother Harlot + Saki Mitama + Shiki-Ouji | 60 + 11 + 56 | 127 |
+| Nebiros + Shiki-Ouji + Valkyrie | 63 + 56 + 8 | 127 |
+| Raphael + Shiki-Ouji + Yaksini | 53 + 56 + 18 | 127 |
+| Shiki-Ouji + Skadi + Vetala | 56 + 52 + 19 | 127 |
+| Shiki-Ouji + Thoth + Titania | 56 + 45 + 26 | 127 |
+
+**Practical result:** Decarabia + Izanagi + Shiki-Ouji is the lowest combined-base-level candidate found by this algorithm. The protagonist must still be at least level 64 to fuse Loki, and the Fool Social Link must be Rank 10. The registered VelvetCalc and ArcanaFuse Loki pages agree on level 64 and the Fool Rank 10 gate; VelvetCalc says there is no two-Persona recipe and that a triple fusion is required.
+
+The Golden 23×23 chart is used here only because the registered P4G triple-fusion implementation explicitly builds its triangular triple chart from that Golden chart. It is **not** substituted for the 24-Arcana normal-fusion chart and does not resolve the White Rider, Belial or Hachiman normal-fusion fallback disagreements. The 22,838 candidates and 25 lowest-level examples remain fan-tool algorithm evidence, not direct North American Switch verification.
 
 ### 52.6 Fortune evolution forms
 
@@ -2362,7 +2411,7 @@ The bulk extraction materially advances shared profile, natural-skill, card-pres
 2. Finish the 124-row card price/rank/donor crosswalk, reusing section 18 and section 49 rather than duplicating their entries.
 3. Keep the three Ailment inheritance profiles unresolved and do not invent individual-skill exceptions.
 4. Keep the three normal-fusion fallback disagreements unresolved unless eligible evidence settles them.
-5. Keep Loki's exact triple-fusion ingredient combinations open.
+5. Reuse the 22,838 algorithm-derived Loki triple-fusion candidates and the 25 lowest-combined-level examples in section 52.5; direct Switch validation remains unavailable.
 6. Keep exact dungeon floors and encounter conditions open.
 7. Keep Tam Lin single-source, the Fortune-form limitations, and the Sukuna-Hikona stat disagreement visible.
 8. Do not begin levels 71–100 or UI/canonical data implementation.

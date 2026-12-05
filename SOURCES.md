@@ -3728,3 +3728,11 @@ The registered full P4G Skill Cards catalogue was cross-checked against those 14
 The structured special-recipe data matches the existing Yatsufusa, Tam Lin and Trumpeter ingredient lists. Loki's Fool Rank 10 gate is present, but the exact triple-fusion ingredient combinations are not. The Golden fusion chart is 23×23, unlike the 24-Arcana chart used by the existing recipe derivation, so it was not substituted. The party data contains one grouped Sukuna-Hikona record with evolution-related fields, not complete independent Yamato Takeru and Yamato Sumeragi records. No dungeon/floor acquisition fields are present.
 
 This is a secondary structured comparison, not direct North American Nintendo Switch evidence. VelvetCalc's Loki page explicitly states that its fusion data is based on the public-domain Megaten Fusion Tool project, so matching Fusion Tool/VelvetCalc values are not automatically independent corroboration. No new source site or source class was added; no code or artwork was copied. See section 52 of PERSONA_DATABASE_RESEARCH.md.
+
+### Loki triple-fusion implementation cross-check — 2026-12-04
+
+The registered Fusion Tool's P4G configuration enables triple fusion and routes it through `P3_TRIPLE_FUSION_CALCULATOR`. The configured algorithm is implemented in `src/app/compendium/fusions/per-triple-fusions.ts`; `src/app/pq2/models/per-fusion-chart.ts` builds the separate triangular Golden chart with a 4.25 level modifier. This is a distinct triple-fusion algorithm, not the normal two-Persona formula.
+
+Reverse-searching that exact implementation against the 205 Golden standalone Persona records produced **22,838 unique Loki ingredient triples** after excluding Loki itself, party-evolution forms and element Personas. The lowest combined-level candidate is **Decarabia (46) + Izanagi (1) + Shiki-Ouji (56)**. The 25 lowest combined-base-level candidates are recorded in section 52.5 of PERSONA_DATABASE_RESEARCH.md.
+
+Use the 23×23 Golden chart for this source-defined triple-fusion calculation only; do not replace the existing 24-Arcana normal-fusion chart or use this result to settle White Rider, Belial or Hachiman fallback disputes. The result remains fan-tool algorithm evidence, not direct Switch verification.
