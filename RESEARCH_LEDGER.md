@@ -58,11 +58,11 @@ Do not search broadly for information already present. Do not discover new sourc
 
 ## Active research register
 
-### Persona database — all 205
+### Persona database — 205 standalone records + 21 party forms
 
 - **Detailed evidence authority:** [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md), plus the linked category-specific recipe, skill and fusion research files.
 - **Research specification:** [PERSONA_RESEARCH_SPEC.md](PERSONA_RESEARCH_SPEC.md).
-- **Scope:** all 205 Persona 4 Golden roster entries, including the 23 Arcana Rank-10 reward Personas and seven party-member evolution chains as subsets of the same roster. Preserve grouped rows versus individual forms exactly as the detailed register defines them.
+- **Scope:** 205 standalone Golden Persona records plus 21 individual party evolution forms (seven three-form chains), for 226 individual forms total. The 23 Arcana Rank-10 reward Personas are a subset of the 205 standalone records; the party forms are additional. Preserve grouped rows versus individual forms exactly as the detailed register defines them.
 - **Current overall coverage:** 113/205.
 - **Active batch:** base levels 49–70.
 - **Current corrected batch denominator:** 58 roster rows / 60 individual forms.
@@ -100,7 +100,7 @@ A new chat should read the four core governing files and this ledger, then inspe
 ### Persona 49–70 latest reconciliation — 2026-12-04
 
 - The corrected denominator is **58 roster rows / 60 individual forms**. Section 50 of PERSONA_DATABASE_RESEARCH.md reconciles the 17 standalone level-49–55 forms, the grouped three-form Fortune row, and 40 standalone level-56–70 forms (including Loki).
-- The 23-entry Rank-10 reward crosswalk contributes only Loki to this band; the seven party-member evolution-chain crosswalk contributes only the three Fortune forms. These are subsets of the 60 forms, not additions to the denominator.
+- The 23-entry Rank-10 reward crosswalk contributes only Loki to this band; Loki is part of the 205 standalone records. The seven party-member evolution chains contribute 21 additional individual forms; this band contains the three Fortune forms, which are 3/21 party forms. The 60-form batch remains 57 standalone +3 party forms.
 - Current status remains **0 complete, 19 partially reviewed roster rows, 39 full row audits not started, 41 individual-form audits not started; overall coverage 113/205**. Historical 57/59 and 18-partial counts in earlier research sections are superseded by sections 49–50.
 - Reuse the 2,331 level-49–55 and 5,847 level-56–70 derived recipe pairs; do not regenerate them. Reuse the existing profile, natural-progression, card and source crosswalks.
 - Targeted inheritance audit (section 51): the registered English P4G matrix is category-level only; it supplies no P4G-specific individual-skill exception list. Abaddon, Nebiros and Yurlungur remain unresolved because the matrix has no Ailment inheritance row. Do not equate category eligibility with individual transfer proof.

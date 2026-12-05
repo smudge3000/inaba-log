@@ -82,7 +82,7 @@ The repository is currently a compact static application with factual datasets i
 - Previously reported full-grid snapshot (before the latest study/social-activity work): **1,786 / 219 / 1,393 / 158 / 94 / 12 / 316** in the standard status order. The preserved May–November baseline was previously reported as **1,324 / 134 / 717 / 71 / 85 / 9 / 156**. These snapshots are now in reconciliation: the current runtime summary differs, so neither should be treated as the final aggregate until category status derivation and regression assertions are reconciled.
 - The existing May–June and July audits, named candidate work, books, shop-stock, job-shift, invitation, outing and optional-evening research must be reused rather than restarted. PR #87 remains a separate open draft and is not modified by this research branch.
 - The existing detailed daybook runs May 23–November 30. Later schedule/slot references exist separately, including an August 2011–March 2012 compact schedule index; those are not equivalent to complete date-by-date event research.
-- The existing Persona Index makes all 205 canonical names searchable, but detailed profiles currently cover a 90-profile base-level 1–40 slice; the other 115 are summary-only. Existing normal-fusion and fixed-special recipe research also focuses on in-range results.
+- The existing Persona Index makes all 205 standalone canonical names searchable, but detailed profiles currently cover a 90-profile base-level 1–40 slice; the other 115 standalone entries are summary-only. The 21 party evolution forms are tracked separately. Existing normal-fusion and fixed-special recipe research also focuses on in-range results.
 - The current skill catalogue represents natural skill definitions/progression for the existing Persona slice. Skill-card acquisition, full inheritance edge cases and recipe-specific inherited-skill routes remain incomplete or deferred.
 - Social Link progression data contains selected answer, deadline, stat and level-pacing records. It is not a complete all-character, all-rank dialogue and event database.
 - The quest, classroom and exam records in `data/daily-life.js` are existing reusable sources, but full-catalogue completeness must be measured before it is claimed.
@@ -165,7 +165,7 @@ Each matrix row must distinguish positive evidence, source-scoped no-entry findi
 
 For every catalogue, first establish an expected denominator (for example, total Persona count, quest count, book count, skill count or enemy count) using the strongest available game-specific reference. Track records discovered, records with minimum fields, records source-reviewed, cross-checked records, conflicts and unresearched records separately.
 
-For the 205 Persona target, keep name/index coverage separate from full profile coverage, fusion coverage, skill coverage, acquisition coverage and platform verification. Do not report a complete 205-profile compendium merely because 205 names are searchable.
+For the 226 individual-form target (205 standalone +21 party), keep standalone index coverage separate from party-form coverage, full profile coverage, fusion coverage, skill coverage, acquisition coverage and platform verification. Do not report a complete 205-profile compendium merely because 205 names are searchable.
 
 ## 5. Research order and batch definition
 
@@ -915,7 +915,7 @@ The directly inspected registered Golden Calendar page provides December Schedul
 
 ## Persona Database research expansion — 2026-12-04
 
-Persona research now has a full-roster target: **all 205 Persona 4 Golden Personas, at every base level**. The original level-1–40 set remains the existing detailed-profile foundation, not the final stopping point.
+Persona research now has a full-form target: **226 individual Persona 4 Golden forms (205 standalone records plus 21 party evolution forms), through base level 100**. The original level-1–40 set remains the existing detailed-profile foundation, not the final stopping point.
 
 The repository currently contains 90 detailed Persona profiles and 115 summary-only entries. The natural-skill catalogue contains 183 definitions and 598 progression rows. The fusion database contains 6,160 normal recipes for 88 in-range results and two fixed special recipes. These remain the current canonical data counts; they have not been expanded by this documentation-only research pass.
 
@@ -935,17 +935,17 @@ Historical checkpoint from the earlier level-47 phase; superseded by the current
 
 ## Persona database research checkpoint — 2026-12-04
 
-All-205 Persona research is active and remains separate from the calendar research and canonical app data. Current coverage is **110/205** (90 canonical detailed profiles + 11 prior text-only profiles + nine new profiles at levels 45–47); 95 profiles remain. The level-47 batch contributes 26 natural progression rows, six additional missing natural-skill definitions, and 699 source-reported normal recipe pairs. Full recipe extraction, inheritance edge cases, skill-card acquisition normalization, and worked inherited-skill chains remain open. The research log now tracks 23 Arcana Rank-10 Social Link reward Personas and seven party-member Persona evolution chains as required subsets of the same 205-Persona target. Next: the three profiles at base level 48. No canonical data or application changes were made.
+Historical checkpoint: coverage was **110/205 standalone + 3/21 party forms = 113/226 individual forms** (90 canonical detailed standalone profiles + 11 prior text-only standalone profiles + nine new standalone profiles at levels 45–47, plus the three Fortune forms). The current profile-level research now covers all 226 forms; final acceptance gaps remain. The level-47 batch contributes 26 natural progression rows, six additional missing natural-skill definitions, and 699 source-reported normal recipe pairs. Full recipe extraction, inheritance edge cases, skill-card acquisition normalization, and worked inherited-skill chains remain open. The research log now tracks 23 Arcana Rank-10 Social Link reward Personas and seven party-member Persona evolution chains as required subsets of the same 205-Persona target. Next: the three profiles at base level 48. No canonical data or application changes were made.
 
 
 ## Persona database research checkpoint — 2026-12-04 (level 48 complete)
 
 This update concerns the reusable Persona reference track only; it does not change the calendar's 3,978-cell coverage totals or monthly closure classifications.
 
-- Full roster: 205 Personas indexed; **113/205 profile research covered, 92 remaining**.
+- Full roster: 205 standalone records indexed plus 21 party forms; historical profile coverage at this checkpoint was 110/205 standalone + 3/21 party =113/226 forms. Current profile-level reconciliation covers all 226 forms; final acceptance gaps remain.
 - Coverage consists of 90 existing canonical detailed profiles, 11 previously completed text-only profiles carried forward, and 12 new research-log profiles across base levels 45–48. The canonical Persona index remains at 90 records.
 - Level 48 adds 22 natural progression rows, five newly identified missing skill definitions, and 706 source-reported normal fusion pairs. Cumulative unique missing skill definitions: 18. Cumulative source-reported normal recipe pairs for levels 45–48: 2,058.
-- The 23 Arcana Rank-10 Social Link reward Personas and seven party-member evolution chains remain required subsets of the same roster. Profile-level coverage of their rank/story gates remains incomplete.
+- The 23 Arcana Rank-10 reward Personas are included in the 205 standalone records; the seven party-member evolution chains add 21 individual forms, tracked separately. Profile-level coverage of their rank/story gates remains incomplete.
 - Full recipe-pair extraction/validation, skill-card normalization, inheritance edge cases, worked inherited-skill chains and the separate fusion-mechanics audit remain open. No canonical data, app/UI, tests, save structures, PRs or deployments changed.
 - Detailed findings and source/platform caveats: [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md). Next ascending-level batch: base level 49.
 

@@ -1,7 +1,7 @@
 # Persona Database Research Log — All 226 Individual Forms
 
 **Status:** Active research; documentation-only.  
-**Target:** Every one of the 205 Persona 4 Golden Personas, at every base level. The former level-40 boundary is a historical first milestone, not a completion limit.  
+**Target:** 205 standalone Golden Persona records plus 21 individual party evolution forms (226 individual forms total), through base level 100. The former level-40 boundary is a historical first milestone, not a completion limit.  
 **Canonical data status:** Unchanged. This document records research findings and coverage; it does not itself add profiles, skills, fusion rows or skill-card records to the application's data modules.
 
 **Latest full-form checkpoint (2026-12-05):** the correct target is 226 individual forms: 205 standalone Golden demon records plus 21 party-member evolution forms. All 205 standalone records have profile-level structured reconciliation (sections 57–76); all 21 party forms have source-based profile notes (sections 69 and 78). This is not final full-profile acceptance. Remaining gaps: uninterpreted `statsm`, the Kamui Ice null-versus-drain conflict, individual-skill inheritance exceptions, exact encounter/floor evidence and direct North American Switch verification. Do not expand beyond base level 100.
@@ -10,7 +10,7 @@
 
 The existing repository foundation is retained:
 
-- 205 Persona names are indexed in the fusion ingredient reference.
+- 205 standalone Persona names are indexed in the fusion ingredient reference; the 21 party evolution forms are tracked separately.
 - 90 Personas have detailed profiles in the canonical Persona index.
 - 115 Persona entries remain summary-only.
 - The natural-skill catalogue contains 183 definitions and 598 progression rows.
@@ -18,7 +18,7 @@ The existing repository foundation is retained:
 - Higher-level normal-fusion result recipes, complete skill-card acquisition, inheritance edge cases and recipe-specific inherited-skill chains remain incomplete.
 - The current profile/skill/fusion modules remain scoped to the original level-1–40 implementation foundation. They are not evidence that the full 205-Persona research target is complete.
 
-The expanded work includes all 205 profiles, all natural skills and level-up progression, acquisition and prerequisites, all normal and fixed special recipes, skill-card details and acquisition, inheritance categories/restrictions/edge cases, worked inherited-skill chains, and a separately scoped review of remaining fusion mechanics.
+The expanded work includes all 205 standalone profiles and 21 party forms, all natural skills and level-up progression, acquisition and prerequisites, all normal and fixed special recipes, skill-card details and acquisition, inheritance categories/restrictions/edge cases, worked inherited-skill chains, and a separately scoped review of remaining fusion mechanics.
 
 ## 2. Previously completed text-only batch carried forward
 
@@ -896,12 +896,12 @@ MTWildwood's P4G pages and VelvetCalc agree on the three profiles' base levels, 
 
 ## 16. Next batch
 
-Continue with the grouped base-level 49–70 batch as one research unit, not one level per chat. Current overall coverage remains 113/205 (92 remaining) until individual profiles meet the complete research standard. Preliminary source review has begun, but no profile in this range is yet complete or credited toward coverage. Report fully researched, partially reviewed and not-yet-reviewed profiles separately. Keep the 23-entry Social Link reward crosswalk and seven party-member evolution chains within the same 205-profile scope.
+Continue with the grouped base-level 49–70 batch as one research unit, not one level per chat. Current overall coverage remains 113/226 (110/205 standalone + 3/21 party forms) (113 individual forms remaining at that historical checkpoint) until individual profiles meet the complete research standard. Preliminary source review has begun, but no profile in this range is yet complete or credited toward coverage. Report fully researched, partially reviewed and not-yet-reviewed profiles separately. Keep the 23-entry Social Link reward crosswalk and seven party-member evolution chains within the same 205-profile scope.
 
 
 ## 17. Expanded source audit — grouped base levels 49–70 (2026-12-04)
 
-This is a continuation checkpoint, not a completion claim. Overall coverage remains **113/205**. No profile in the 49–70 batch is promoted to fully researched in this checkpoint. The handoff denominator remains 57 entries: 18 preliminary and 39 requiring full profile audit.
+This is a continuation checkpoint, not a completion claim. Overall coverage remains **113/226 (110/205 standalone + 3/21 party forms)**. No profile in the 49–70 batch is promoted to fully researched in this checkpoint. The handoff denominator remains 57 entries: 18 preliminary and 39 requiring full profile audit.
 
 ### 17.1 Roster denominator reconciliation
 
@@ -961,7 +961,7 @@ The work still required for every one of the 57 scoped entries is:
 
 The current work has expanded source discovery within the already-registered pool only. No new source site, video, creator playthrough or unregistered reference was introduced. MTWildwood's P4G database is Steam-labelled; VelvetCalc's P4G calculator does not establish a Nintendo Switch build; the roster/card wiki is a Golden reference without direct North American Switch capture. No direct North American Switch verification is claimed.
 
-**Status:** 0/57 fully researched to the complete standard; 18/57 remain partially reviewed under the existing handoff classification; 39/57 remain requiring full profile audit. This checkpoint does not change the overall 113/205 profile coverage.
+**Status:** 0/57 fully researched to the complete standard; 18/57 remain partially reviewed under the existing handoff classification; 39/57 remain requiring full profile audit. This checkpoint does not change the overall 113/226 (110/205 standalone + 3/21 party forms) profile coverage.
 
 
 ## 18. Skill-card catalogue crosswalk for the 49–70 band (2026-12-04)
@@ -1020,7 +1020,7 @@ These are direct catalogue donor matches only. They do not establish that the na
 - The general P4G skill-card page describes Shuffle Time sword cards and Chagall Cafe as the two primary acquisition routes. The catalogue itself is based on Japanese guidebook data as recorded in its references; it is not direct North American Switch capture.
 - This crosswalk does not yet cover first acquisition for every card, donor skill-learn conditions, Tanaka's exact offer dates, or all skill-card entries that could be used to build inherited-skill chains.
 
-**Completion effect:** none. The batch remains 0/57 fully researched, 18 partially reviewed and 39 requiring full profile audit. Overall Persona coverage remains 113/205.
+**Completion effect:** none. The batch remains 0/57 fully researched, 18 partially reviewed and 39 requiring full profile audit. Overall Persona coverage remains 113/226 (110/205 standalone + 3/21 party forms).
 
 
 ## 19. Grouped 49–70 roster denominator reconciliation — 2026-12-04
@@ -1083,7 +1083,7 @@ The source pages generally expose only the 25 easiest pairs for high-count resul
 
 ### 19.4 Current status and no premature promotion
 
-The batch remains **0 fully researched** under the complete profile standard. Keep the original handoff progress visible as 18 partially reviewed roster rows and 39 rows requiring full audits; when counting distinct individual forms, state the 41-profile remaining audit workload caused by the grouped evolution row. The overall coverage remains **113/205** until profiles satisfy the complete standard. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed in this continuation. No tests were run.
+The batch remains **0 fully researched** under the complete profile standard. Keep the original handoff progress visible as 18 partially reviewed roster rows and 39 rows requiring full audits; when counting distinct individual forms, state the 41-profile remaining audit workload caused by the grouped evolution row. The overall coverage remains **113/226 (110/205 standalone + 3/21 party forms)** until profiles satisfy the complete standard. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed in this continuation. No tests were run.
 
 ### 19.5 Sources checked in this continuation
 
@@ -1174,7 +1174,7 @@ All nine profile pages are registered-source reuse within VelvetCalc's P4G calcu
 
 The calculator identifies the data as Persona 4 Golden. It does not establish a specific Switch build or direct North American Switch capture. No new site, source class or video was introduced.
 
-**Status remains unchanged:** 0 fully researched in the 49–70 batch; 18 partially reviewed roster rows; 39 roster rows still requiring full audits; 41 individual-form audits remain after expanding the grouped evolution row. The nine profiles above have deeper combat-field extraction but remain in the partial category. Overall coverage remains **113/205**. No canonical data, app/UI, tests, save structures, PRs or deployments were changed; no tests were run.
+**Status remains unchanged:** 0 fully researched in the 49–70 batch; 18 partially reviewed roster rows; 39 roster rows still requiring full audits; 41 individual-form audits remain after expanding the grouped evolution row. The nine profiles above have deeper combat-field extraction but remain in the partial category. Overall coverage remains **113/226 (110/205 standalone + 3/21 party forms)**. No canonical data, app/UI, tests, save structures, PRs or deployments were changed; no tests were run.
 
 
 ## 21. Direct combat-profile extraction — four additional 52–54 profiles (2026-12-04)
@@ -1223,7 +1223,7 @@ Sources checked directly on 2026-12-04, all already registered in SOURCES.md:
 
 Tam Lin's previously recorded VelvetCalc profile URL was attempted but remained inaccessible; subsequent retrieval of the registered ArcanaFuse individual profile page supplied stats, affinities and natural skills. See section 43.
 
-**Completion effect: none.** The 49–70 batch remains 0/57 fully researched roster rows, 18 partially reviewed roster rows and 39 rows requiring full audits. Expanding the grouped evolution row still leaves 41 individual-form audits in the remaining workload. Overall Persona research coverage remains 113/205. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
+**Completion effect: none.** The 49–70 batch remains 0/57 fully researched roster rows, 18 partially reviewed roster rows and 39 rows requiring full audits. Expanding the grouped evolution row still leaves 41 individual-form audits in the remaining workload. Overall Persona research coverage remains 113/226 (110/205 standalone + 3/21 party forms). No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
 
 
 ## 22. Expanded direct profile-page audit — grouped 49–70 continuation (2026-12-04)
@@ -1298,7 +1298,7 @@ All are pages within the already-registered VelvetCalc P4G source; no new source
 - [Melchizedek](https://velvetcalc.com/p4g/persona/melchizedek/), [Hell Biker](https://velvetcalc.com/p4g/persona/hell-biker/), [Kartikeya](https://velvetcalc.com/p4g/persona/kartikeya/), [Trumpeter](https://velvetcalc.com/p4g/persona/trumpeter/), [Belial](https://velvetcalc.com/p4g/persona/belial/), [Horus](https://velvetcalc.com/p4g/persona/horus/), [Seiten Taisei](https://velvetcalc.com/p4g/persona/seiten-taisei/), [Seth](https://velvetcalc.com/p4g/persona/seth/).
 - [Surt](https://velvetcalc.com/p4g/persona/surt/), [Masakado](https://velvetcalc.com/p4g/persona/masakado/), [Yurlungur](https://velvetcalc.com/p4g/persona/yurlungur/), [Tzitzimitl](https://velvetcalc.com/p4g/persona/tzitzimitl/), [Alilat](https://velvetcalc.com/p4g/persona/alilat/), [Hachiman](https://velvetcalc.com/p4g/persona/hachiman/), [Thor](https://velvetcalc.com/p4g/persona/thor/).
 
-**Completion effect: none.** The 49–70 batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after expanding the grouped evolution row. Overall research coverage remains **113/205**. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
+**Completion effect: none.** The 49–70 batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after expanding the grouped evolution row. Overall research coverage remains **113/226 (110/205 standalone + 3/21 party forms)**. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
 
 
 ## 23. Special-fusion and independent profile cross-check — 2026-12-04
@@ -1337,7 +1337,7 @@ No disagreement was found in these six comparisons. This is limited independent 
 
 No new source site or source class was added. No video or creator-playthrough evidence was used. The cross-check does not establish complete individual skill-inheritance restrictions, full recipe matrices, complete Shuffle Time acquisition routes, all skill-card routes or direct Switch behavior. Tam Lin's VelvetCalc page remains inaccessible; its ArcanaFuse profile page now supplies base stats, affinities and natural skills, but it is single-source and not Switch-verified.
 
-**Completion effect: none.** The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after the grouped evolution expansion. Overall coverage remains 113/205. The 38-versus-39 roster-row discrepancy is resolved by the Thor (level 65, Chariot) roster entry. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
+**Completion effect: none.** The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after the grouped evolution expansion. Overall coverage remains 113/226 (110/205 standalone + 3/21 party forms). The 38-versus-39 roster-row discrepancy is resolved by the Thor (level 65, Chariot) roster entry. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
 
 
 ## 24. Broad P4G profile cross-check and fusion-recipe retrieval limits — 2026-12-04
@@ -1369,7 +1369,7 @@ The former 38-versus-39 roster discrepancy is resolved: the missing 39th identit
 
 Keep every profile partial until all required checklist fields are evidenced. Do not use a recipe count, sample pair or profile summary as a substitute for the full checklist.
 
-**Completion effect: none.** The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after the grouped evolution expansion. Overall Persona coverage remains 113/205. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
+**Completion effect: none.** The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after the grouped evolution expansion. Overall Persona coverage remains 113/226 (110/205 standalone + 3/21 party forms). No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
 
 
 ## 25. Roster reconciliation — missing level-65 Thor added (2026-12-04)
@@ -1383,7 +1383,7 @@ The registered Megami Tensei Wiki roster table explicitly lists **Thor — Chari
 
 The 39-row roster denominator is now reconciled. **38/39** level-56–70 standalone profile pages have an accessible independent MTWildwood P4G section with matching base level, Arcana, five stats and seven affinities; Lakshmi remains the only inaccessible independent page. This does not mean the 39 profiles are complete: high-count recipe pairs, complete skill inheritance/card acquisition routes, ingredient acquisition conditions and Switch validation remain outstanding.
 
-**Updated batch status remains unchanged:** 0 fully researched profiles; 18 partially reviewed roster rows; 39 row-level full audits outstanding; 41 individual-form audits outstanding after expanding the grouped Fortune evolution row; overall coverage 113/205. The roster count is reconciled, but no profile is promoted to complete.
+**Updated batch status remains unchanged:** 0 fully researched profiles; 18 partially reviewed roster rows; 39 row-level full audits outstanding; 41 individual-form audits outstanding after expanding the grouped Fortune evolution row; overall coverage 113/226 (110/205 standalone + 3/21 party forms). The roster count is reconciled, but no profile is promoted to complete.
 
 
 ## 26. Remaining direct 49–55 combat profiles — Abaddon, Niddhoggr and Kumbhanda (2026-12-04)
@@ -1432,7 +1432,7 @@ These are Steam-based MTWildwood data, not direct North American Switch capture.
 
 Sixteen of the 17 standalone profiles at base levels 49–55 now have direct stat, affinity and natural-skill extraction in sections 20, 21 and 26. Tam Lin remains the exception to VelvetCalc page access: that page could not be retrieved, but the registered ArcanaFuse profile page now supplies its stats, affinities and natural skills (section 43). Those fields are single-source and still need independent/direct Switch corroboration. The three level-55 Fortune party-evolution forms remain three separate individual profile audits and have not been merged into Tam Lin or into one generic row.
 
-**Completion effect: none.** No profile is promoted to complete. The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after the grouped evolution expansion. Overall coverage remains 113/205. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
+**Completion effect: none.** No profile is promoted to complete. The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding after the grouped evolution expansion. Overall coverage remains 113/226 (110/205 standalone + 3/21 party forms). No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
 
 
 ## 27. Grouped Fortune party-evolution row — three separate level-55 forms (2026-12-04)
@@ -1497,7 +1497,7 @@ The source also lists these Bike skill rewards separately: rank 1 Bufudyne; rank
 
 The registered P4G pages establish the three forms' visible stats, affinities, initial/natural skills, Social Link skill rewards, Bike skills and progression labels. GameRiv adds partial aggregate corroboration, but its Sukuna-Hikona base stats conflict with the Megami Tensei Wiki values and it does not provide complete form skill/affinity profiles. No independent individual profile pages were accessible for these three forms; no direct North American Switch capture; the source's blank Skill Card field does not prove that every possible card route is impossible; no complete card-acquisition crosswalk or separate verification of all evolution prerequisites beyond the registered page's max-rank / winter labels. Keep the three forms partial until those remaining checklist requirements and the grouped-row count treatment are reconciled. The progression details remain internal research and must not be surfaced as plot/scene text in player-facing UI before the relevant encounter/progression boundary.
 
-**Completion effect: none.** The grouped row now has separate profile extraction for all three forms, but none is promoted to complete in this checkpoint. Preserve the established counts until the individual-form audit denominator is reconciled: 0 fully researched profiles in this batch, 18 partially reviewed roster rows, 39 row-level full audits and 41 individual-form audits outstanding; overall coverage 113/205.
+**Completion effect: none.** The grouped row now has separate profile extraction for all three forms, but none is promoted to complete in this checkpoint. Preserve the established counts until the individual-form audit denominator is reconciled: 0 fully researched profiles in this batch, 18 partially reviewed roster rows, 39 row-level full audits and 41 individual-form audits outstanding; overall coverage 113/226 (110/205 standalone + 3/21 party forms).
 
 
 ## 28. Full natural-skill progression index — all 39 level-56–70 profiles (2026-12-04)
@@ -1548,7 +1548,7 @@ The natural-skill tables on all 39 VelvetCalc P4G profile pages in the 56–70 b
 
 This index is transcribed from the profile pages and has not been independently checked line by line against the MTWildwood skill tables for all 39. The 38/39 MTWildwood comparison in section 24 covers base level, Arcana, five stats and seven affinities only. Skill definitions/effects, inheritance restrictions, skill-card routes, acquisition routes and full recipe lists remain separate checklist items. The index is a research extraction, not profile completion.
 
-**Completion effect: none.** The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding. Overall coverage remains 113/205.
+**Completion effect: none.** The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding. Overall coverage remains 113/226 (110/205 standalone + 3/21 party forms).
 
 
 ## 29. Natural-skill catalogue crosswalk — 63 missing definitions (2026-12-04)
@@ -1563,7 +1563,7 @@ This is a name-presence comparison only. It does not create or infer any missing
 
 **Scope respected:** `data/persona-skills.js` was read for audit only and was not modified. No canonical data, application code, UI, tests, save structures, PRs or deployments were changed; no tests were run.
 
-**Completion effect: none.** All 39 profiles remain partial. The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding; overall coverage remains 113/205.
+**Completion effect: none.** All 39 profiles remain partial. The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits outstanding and 41 individual-form audits outstanding; overall coverage remains 113/226 (110/205 standalone + 3/21 party forms).
 
 
 ## 30. First high-level skill-definition batch — 17 of 63 missing skills, plus Null Ice cross-check (2026-12-04)
@@ -1601,7 +1601,7 @@ The MTWildwood P4G skill page describes Evade Physical as tripling Physical evas
 
 ### 30.3 Progress
 
-18 of the 63 skill names absent from the current catalogue now have a dedicated registered-source definition page transcribed; 45 remain without this level of skill-definition research. All 63 are still absent from the canonical `data/persona-skills.js` file, which remains untouched. This does not complete the skill definitions, inheritance restrictions or any Persona profile checklist. The 39 level-56–70 profiles remain partial; batch completion counts remain unchanged at 0 complete, 18 partial roster rows, 39 row-level full audits, 41 individual-form audits and 113/205 overall.
+18 of the 63 skill names absent from the current catalogue now have a dedicated registered-source definition page transcribed; 45 remain without this level of skill-definition research. All 63 are still absent from the canonical `data/persona-skills.js` file, which remains untouched. This does not complete the skill definitions, inheritance restrictions or any Persona profile checklist. The 39 level-56–70 profiles remain partial; batch completion counts remain unchanged at 0 complete, 18 partial roster rows, 39 row-level full audits, 41 individual-form audits and 113/226 (110/205 standalone + 3/21 party forms) overall.
 
 
 ## 31. Complete source-index coverage for the 63 high-level skill gaps (2026-12-04)
@@ -1626,7 +1626,7 @@ The MTWildwood skill index and individual skill page both say Evade Physical tri
 
 The 63 index entries provide baseline effect/category/cost evidence, but they do not complete the full skill-definition checklist. Dedicated numeric details, card presence and acquisition routes, inheritance eligibility, source/platform cross-checks and profile-specific skill transfer restrictions remain open. The high-level Persona profiles therefore remain partial.
 
-**Completion effect: none.** The 63 skill definitions are source-indexed, but the canonical catalogue remains untouched. Persona batch counts remain 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits and 41 individual-form audits outstanding; overall coverage remains 113/205.
+**Completion effect: none.** The 63 skill definitions are source-indexed, but the canonical catalogue remains untouched. Persona batch counts remain 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits and 41 individual-form audits outstanding; overall coverage remains 113/226 (110/205 standalone + 3/21 party forms).
 
 
 ## 32. Dedicated skill-page availability map — 51 of 63 (2026-12-04)
@@ -1883,7 +1883,7 @@ The English P4G chart contains an Ailment skill-category column but no Ailment P
 
 For the 37 profiles whose inheritance type has a row in the English P4G chart, the category-level eligibility matrix is now source-mapped. The 63 missing skill definitions have their categories recorded in section 38.3, so the category-level rules can be applied without guessing. However, the matrix does not prove every individual skill has no exception, and the two Ailment-type profiles remain unresolved. Per-skill inheritance exceptions and direct NA Switch validation remain open.
 
-**Completion effect: none.** This does not mark any Persona profile complete. The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits, 41 individual-form audits and 113/205 overall.
+**Completion effect: none.** This does not mark any Persona profile complete. The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits, 41 individual-form audits and 113/226 (110/205 standalone + 3/21 party forms) overall.
 
 
 ## 39. Dungeon availability and acquisition-route crosswalk — all 39 profiles (2026-12-04)
@@ -1936,7 +1936,7 @@ The registered English Megami Tensei Wiki page [Personas in Persona 4 Golden](ht
 
 This establishes a source-level acquisition route for all 39 profiles: dungeon availability or Fusion, plus the already-recorded normal recipe/easiest pair or fixed special recipe. It does not complete full recipe-pair enumeration, fusion-level gates, Shuffle Time rank details, or direct North American Switch validation. Keep dungeon names as metadata and respect the player's spoiler boundary in any player-facing surface.
 
-**Completion effect: none.** The acquisition/availability field now has a source-level entry for all 39 profiles, but other checklist requirements remain open. The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits, 41 individual-form audits and 113/205 overall.
+**Completion effect: none.** The acquisition/availability field now has a source-level entry for all 39 profiles, but other checklist requirements remain open. The batch remains 0 fully researched, 18 partially reviewed roster rows, 39 row-level full audits, 41 individual-form audits and 113/226 (110/205 standalone + 3/21 party forms) overall.
 
 
 ## 40. Full fusion recipe derivation — separate research file (2026-12-04)
@@ -2036,7 +2036,7 @@ The section 39 roster table contains **27** dungeon-location profiles and **12**
 
 This cross-check improves source coverage but does not establish individual floor-level Shuffle Time conditions, encounter rates, guaranteed availability, or direct North American Nintendo Switch behavior. The Vita platform label remains explicit. The four omitted profiles and Seth disagreement remain open evidence items.
 
-**Completion effect: none.** No Persona profile is promoted to complete. Counts remain 0 complete, 18 partially reviewed roster rows, 39 row-level audits remaining, 41 individual-form audits remaining and 113/205 overall. No canonical data, application code, UI, tests or save structures changed.
+**Completion effect: none.** No Persona profile is promoted to complete. Counts remain 0 complete, 18 partially reviewed roster rows, 39 row-level audits remaining, 41 individual-form audits remaining and 113/226 (110/205 standalone + 3/21 party forms) overall. No canonical data, application code, UI, tests or save structures changed.
 
 
 ### 27.5 Partial aggregate cross-check — GameRiv (2026-12-04)
@@ -2045,7 +2045,7 @@ The already-registered [GameRiv Persona 4 Golden: All Personas and How to Get Th
 
 The Megami Tensei Wiki's explicit Golden sections list all three forms at level 55 with STR 32 / MAG 38 / END 32 / AGI 40 / LUK 31. This conflicts with GameRiv's Sukuna-Hikona base values (ST 38 / MA 32 / EN 38 / AG 40 / LU 31). The current section 27 table therefore remains the Megami Tensei Wiki transcription, but the alternate GameRiv values must remain visible as an unresolved source conflict. GameRiv's evolution modifiers are additional source evidence, not proof that the two pages' base-stat systems agree.
 
-GameRiv confirms that it treats the three Fortune forms as separate entries, but it does not provide their full seven affinities, complete initial/natural skill progression, Social Link reward skills or Bike skill progression. This is partial aggregate corroboration only; it does not replace the individual profile checklist or direct North American Switch validation. Do not alter the 205 Persona roster denominator based on GameRiv's article-wide claim of 226 recruitable forms.
+GameRiv confirms that it treats the three Fortune forms as separate entries, but it does not provide their full seven affinities, complete initial/natural skill progression, Social Link reward skills or Bike skill progression. This is partial aggregate corroboration only; it does not replace the individual profile checklist or direct North American Switch validation. The 205 denominator remains the standalone/fusionable record count. GameRiv's 226 recruitable-form count is consistent when the 21 party forms are added: 205 standalone + 21 party = 226 individual forms.
 
 **Completion effect: none.** The three forms remain separate and partial. The grouped Fortune row still contributes three individual-form audits; no completion count changes.
 
@@ -2066,9 +2066,9 @@ The already-registered [GameRiv Persona 4 Golden: All Personas and How to Get Th
 
 GameRiv separately lists Sukuna-Hikona, Yamato-Takeru and Yamato Sumeragi and provides the stat values/modifiers recorded in section 27.5. This is a second aggregate source for form identity and stat progression, but it conflicts with the Megami Tensei Wiki on Sukuna-Hikona's base stats and does not supply complete seven-affinity or skill-progression evidence. It does not complete any of the three individual form audits.
 
-The source's article-wide count of 226 recruitable forms is not substituted for the canonical 205 Persona roster denominator. The three Fortune forms remain separately tracked within their grouped row.
+The 205 standalone-record denominator remains unchanged. GameRiv's 226 count is the total recruitable-form count when the 21 party forms are added. The three Fortune forms are party forms outside the 205 standalone denominator and count as three of the 21 party forms.
 
-**Completion effect: none.** No profile is promoted to complete. Counts remain 0 complete, 18 partially reviewed roster rows, 39 row-level audits remaining, 41 individual-form audits remaining and 113/205 overall. No canonical data, application code, UI, tests or save structures changed.
+**Completion effect: none.** No profile is promoted to complete. Counts remain 0 complete, 18 partially reviewed roster rows, 39 row-level audits remaining, 41 individual-form audits remaining and 113/226 (110/205 standalone + 3/21 party forms) overall. No canonical data, application code, UI, tests or save structures changed.
 
 
 ## 47. Distinguish the two independent profile cross-checks (2026-12-04)
@@ -2079,7 +2079,7 @@ The separate MTWildwood-versus-VelvetCalc result in section 24.1 is narrower: 38
 
 The grouped Fortune row is separate from the 56 standalone profiles. GameRiv supplies partial aggregate evidence for those three forms, with the Sukuna-Hikona base-stat conflict preserved in sections 27.5 and 46.
 
-**Completion effect: none.** The 55/56 cross-check remains valid for the fields and source pair specified above, but it does not complete the full profile checklist. Counts remain 0 complete, 18 partially reviewed roster rows, 39 row-level audits remaining, 41 individual-form audits remaining and 113/205 overall.
+**Completion effect: none.** The 55/56 cross-check remains valid for the fields and source pair specified above, but it does not complete the full profile checklist. Counts remain 0 complete, 18 partially reviewed roster rows, 39 row-level audits remaining, 41 individual-form audits remaining and 113/226 (110/205 standalone + 3/21 party forms) overall.
 
 
 ## 48. Golden inheritance selection limits and exception-evidence boundary (2026-12-05)
@@ -2098,14 +2098,14 @@ The same section says Almighty and Support Persona inheritance types functionall
 
 **Audit consequence:** fusion-route checks must count distinct candidate skills across the complete ingredient set, apply the correct maximum selection count, and separately confirm that every proposed skill is eligible for the receiving Persona. Category eligibility alone is not proof that a specific skill can transfer. This clarifies a required fusion mechanic but does not close the outstanding individual-skill exception audit or promote any Persona profile.
 
-**Completion effect: none.** Overall Persona coverage remains 113/205; the 49–70 batch remains 0 complete, 18 partially reviewed roster rows, 39 row-level full audits and 41 individual-form audits outstanding. No canonical data or application code changed. No tests were run. No direct North American Nintendo Switch verification is claimed.
+**Completion effect: none.** Overall Persona coverage remains 113/226 (110/205 standalone + 3/21 party forms); the 49–70 batch remains 0 complete, 18 partially reviewed roster rows, 39 row-level full audits and 41 individual-form audits outstanding. No canonical data or application code changed. No tests were run. No direct North American Nintendo Switch verification is claimed.
 
 
 ## 49. Rank-10 roster crosswalk correction and Loki partial profile audit (2026-12-05)
 
-A fresh cross-check of the already-registered Golden Persona roster against the 23-entry Rank-10 reward crosswalk in section 9.1 found one omitted level-56–70 reward Persona: **Loki (Fool, base level 64)**. The roster explicitly lists Loki as the Fool Rank-10 reward, while the earlier 39-profile level-56–70 table in section 22 omitted it. This is a real roster crosswalk omission, not a new source or a change to the 205-Persona game denominator.
+A fresh cross-check of the already-registered Golden Persona roster against the 23-entry Rank-10 reward crosswalk in section 9.1 found one omitted level-56–70 reward Persona: **Loki (Fool, base level 64)**. The roster explicitly lists Loki as the Fool Rank-10 reward, while the earlier 39-profile level-56–70 table in section 22 omitted it. This is a real roster crosswalk omission, not a new source or a change to the 205 standalone-record denominator.
 
-**Corrected 49–70 batch denominator:** 58 roster rows / 60 individual forms. The existing 18 partially reviewed rows become 19 after adding Loki as a newly partially reviewed row; the 39 previously unstarted full-audit rows remain 39. The grouped Fortune row still represents three individual forms. The not-yet-started individual-form audit workload therefore remains 41 (39 standalone audits plus the two additional Fortune forms). The batch remains 0 fully researched, and overall research coverage remains 113/205. Loki is not credited as complete.
+**Corrected 49–70 batch denominator:** 58 roster rows / 60 individual forms. The existing 18 partially reviewed rows become 19 after adding Loki as a newly partially reviewed row; the 39 previously unstarted full-audit rows remain 39. The grouped Fortune row still represents three individual forms. The not-yet-started individual-form audit workload therefore remains 41 (39 standalone audits plus the two additional Fortune forms). The batch remains 0 fully researched, and overall research coverage remains 113/226 (110/205 standalone + 3/21 party forms). Loki is not credited as complete.
 
 ### Loki — source-level profile findings
 
@@ -2141,7 +2141,7 @@ The catalogue states that skills without cards are omitted, so the two no-row fi
 
 **Remaining Loki gaps:** exact triple-fusion routes and unlock/availability conditions beyond the Fool Rank-10 and protagonist-level gates; per-skill inheritance exception evidence; any remaining skill-mechanic detail not present in the profile/index sources; direct NA Switch validation; and independent verification of the card catalogue's acquisition semantics. Loki remains partial.
 
-**Completion effect:** the 49–70 denominator is corrected from 57 rows / 59 forms to **58 rows / 60 forms** because the 23-entry Rank-10 subset is part of the all-205 target and Loki's level falls inside this batch. Current status is **0 complete, 19 partially reviewed rows, 39 rows awaiting full audit, and 41 not-yet-started individual-form audits**. Overall coverage remains **113/205**. No canonical data, application code, UI, tests, save structures, PRs or deployments changed; no tests were run.
+**Completion effect:** the 49–70 denominator is corrected from 57 rows / 59 forms to **58 rows / 60 forms** because Loki is one of the 205 standalone records and its level falls inside this batch. Current status is **0 complete, 19 partially reviewed rows, 39 rows awaiting full audit, and 41 not-yet-started individual-form audits**. Overall coverage remains **113/226 (110/205 standalone + 3/21 party forms)**. No canonical data, application code, UI, tests, save structures, PRs or deployments changed; no tests were run.
 
 
 ## 50. Corrected 49–70 individual-form reconciliation and checklist evidence map (2026-12-04)
@@ -2163,7 +2163,7 @@ Crosswalk against the two required progression subsets:
 - **23 Arcana Rank-10 reward Personas:** Loki (Fool, level 64) is the only reward Persona in this 49–70 batch. The other 22 reward Personas remain outside this base-level interval. Loki is included once among the 40 level-56–70 standalone forms and carries a Fool Rank-10 prerequisite; it is not an ordinary unrestricted two-Persona result.
 - **Seven party-member evolution chains:** only the Fortune chain is represented in this batch: Sukuna-Hikona → Yamato Takeru → Yamato Sumeragi. These are the three forms in the one grouped row. The other six party-member chains remain outside this batch's level interval. The Fortune chain is not part of the 23 Rank-10 reward count.
 
-The subsets do not add extra roster identities to the 60-form denominator. This reconciles the batch against the full reward/chain registers without omitting or double-counting grouped forms.
+The 23 Rank-10 reward Personas are a subset of the 205 standalone records. The seven party chains are separate and represent 21 additional individual forms; the Fortune chain contributes three of those 21 to this 60-form batch. This reconciles the batch without double-counting grouped forms.
 
 
 
@@ -2182,7 +2182,7 @@ The list contains 60 unique form names across 58 roster rows. Loki is the sole m
 - 19 partially reviewed roster rows: 17 standalone level-49–55 rows, the grouped Fortune row, and Loki.
 - 39 row-level full audits not yet started: the remaining level-56–70 rows.
 - 41 individual-form audits not yet started: those 39 standalone forms plus the two additional Fortune forms beyond the first form represented by the grouped partial row.
-- Overall Persona research coverage remains **113/205**.
+- Overall Persona research coverage remains **113/226 (110/205 standalone + 3/21 party forms)**.
 
 Sections 19–48 contain earlier checkpoint counts (57/59 and 18 partial rows). Those counts are historical and are superseded by the correction in section 49 and this reconciliation. Preserve the earlier history; use 58/60 and 19/39/41 as the current batch counts.
 
@@ -2582,7 +2582,7 @@ The structured standalone Persona records contain no dungeon, floor, encounter-c
 
 ### 52.8 Completion effect and remaining checklist
 
-**No profile is promoted to complete.** The corrected batch remains 58 roster rows / 60 individual forms, with 0 fully researched, 19 partially reviewed roster rows, 39 full checklist audits still outstanding and 41 individual-form audits outstanding; overall Persona coverage remains 113/205.
+**No profile is promoted to complete.** The corrected batch remains 58 roster rows / 60 individual forms, with 0 fully researched, 19 partially reviewed roster rows, 39 full checklist audits still outstanding and 41 individual-form audits outstanding; overall Persona coverage remains 113/226 (110/205 standalone + 3/21 party forms).
 
 The bulk extraction materially advances shared profile, natural-skill, card-presence and special-recipe evidence. The normalized 124-row card price/rank/donor crosswalk is complete. The full profile checklist still requires outstanding profile-by-profile acquisition/prerequisite fields, individual-skill inheritance evidence, unresolved source conflicts, Fortune form evidence and platform limitations. In particular:
 
@@ -2670,7 +2670,7 @@ The completed normalized 145-skill catalogue crosswalk in section 52.4 was joine
 - This joins the 57 standalone Persona natural progression records, including Loki, to the existing card catalogue. It does not add the three Fortune party-evolution forms to the 57-record standalone dataset. Their source profiles separately show blank/— Skill Card fields; retain that as source-reported metadata, not proof that every possible card route is impossible.
 - This closes the card-presence mapping field for the 57 standalone profiles. It does **not** close all per-profile acquisition/prerequisite fields, individual inheritance exceptions, profile provenance gaps, direct Switch verification or the overall completion checklist.
 
-**Completion effect:** no profile is promoted to complete. The 49–70 batch remains 58 roster rows / 60 forms, 0 complete, 19 partially reviewed roster rows, 39 full row audits outstanding and 41 individual-form audits outstanding; overall Persona coverage remains 113/205.
+**Completion effect:** no profile is promoted to complete. The 49–70 batch remains 58 roster rows / 60 forms, 0 complete, 19 partially reviewed roster rows, 39 full row audits outstanding and 41 individual-form audits outstanding; overall Persona coverage remains 113/226 (110/205 standalone + 3/21 party forms).
 
 
 ## 54. Per-Persona natural-skill inheritance-category screening — 2026-12-05
@@ -2835,7 +2835,7 @@ This is a profile-by-profile evidence and blocker reconciliation, not a completi
 - Category screening is complete for all 57 standalone profiles where the English matrix permits it: 54 profiles / 363 skill occurrences screened, 345 category-compatible and 18 category-incompatible; 20 skill occurrences on the three Ailment profiles remain unresolved.
 - The existing profile, progression, recipe, acquisition, card and source evidence has been indexed against the same 60 forms rather than treated as disconnected bulk work.
 
-**Completion effect:** this closes the coverage-map/triage step, not the full research acceptance standard. No form is promoted to complete. Keep the batch at 0 fully researched. The prior 19 partially reviewed roster rows and 39 outstanding full row audits remain the formal completion counts; this section makes the evidence and blockers for the other rows explicit but does not claim their full checklist fields are complete. Overall coverage remains 113/205.
+**Completion effect:** this closes the coverage-map/triage step, not the full research acceptance standard. No form is promoted to complete. Keep the batch at 0 fully researched. The prior 19 partially reviewed roster rows and 39 outstanding full row audits remain the formal completion counts; this section makes the evidence and blockers for the other rows explicit but does not claim their full checklist fields are complete. Overall coverage remains 113/226 (110/205 standalone + 3/21 party forms).
 
 
 ## 56. Pinned Aqiu384 Golden data baseline and importer decoding (2026-12-04)
@@ -3064,7 +3064,7 @@ The pinned base and Golden demon records are identical for all 187 shared names,
 - **Growth values:** sourced from the pinned `steps` fields only; no independent profile-page growth table was found.
 - **Skill-card routes:** the card table's donor/price/rank data is a catalogue crosswalk, not proof of all first-acquisition or repeat-purchase conditions.
 
-**Audit disposition:** this pass independently rechecks the first four 49–50 standalone profiles against the pinned structured baseline and the registered English profile pages. It adds no new Persona identities, no new source site, and no recipe regeneration. It does not promote Throne, Yatsufusa, Kali or Ganesha to fully researched status because the shared evidence limitations above remain explicit. The formal batch counts therefore remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding, and 113/205 overall coverage.
+**Audit disposition:** this pass independently rechecks the first four 49–50 standalone profiles against the pinned structured baseline and the registered English profile pages. It adds no new Persona identities, no new source site, and no recipe regeneration. It does not promote Throne, Yatsufusa, Kali or Ganesha to fully researched status because the shared evidence limitations above remain explicit. The formal batch counts therefore remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding, and 113/226 (110/205 standalone + 3/21 party forms) overall coverage.
 
 **Next exact profile range:** continue the same checklist reconciliation with the level-51–52 profiles Pabilsag, Lachesis, Quetzalcoatl, Skadi and Cerberus. Preserve Yatsufusa's level conflict and all shared limitations; do not start the level-71+ range until the 49–70 batch is actually closed.
 
@@ -3147,7 +3147,7 @@ Pabilsag's blocked Foolish Whisper result follows from the published category ma
 
 No new profile-specific source disagreement was found in this pass. The shared limitations remain: no direct North American Switch validation; no exact dungeon floors/encounter conditions; no complete P4G individual-skill inheritance exception list; and no independent source for the structured growth-step vectors. VelvetCalc's fusion data shares provenance with the Fusion Tool; MTWildwood remains the separate profile-page corroboration.
 
-**Audit disposition:** all five profiles have been reconciled against the pinned structured data, profile pages, card crosswalk, category screen, fusion count/recipe evidence and roster acquisition classification. This is not a full completion promotion because the shared evidence limitations remain open. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
+**Audit disposition:** all five profiles have been reconciled against the pinned structured data, profile pages, card crosswalk, category screen, fusion count/recipe evidence and roster acquisition classification. This is not a full completion promotion because the shared evidence limitations remain open. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/226 (110/205 standalone + 3/21 party forms) overall coverage.
 
 **Next exact profile range:** continue with the level-53–54 profiles Raphael, Lilith, Tam Lin, Kin-Ki and Suzaku. Preserve the existing Tam Lin single-source limitation and all shared evidence boundaries.
 
@@ -3228,7 +3228,7 @@ The roster labels are dungeon-name metadata only. They do not establish individu
 
 Category compatibility is not proof that an individual skill will be offered in a particular fusion. Preserve Tam Lin's blocked Ziodyne result separately from its profile-source limitation.
 
-**Audit disposition:** Raphael, Lilith, Kin-Ki and Suzaku have profile-page corroboration for stats, affinities and skill progression against the pinned baseline. Tam Lin has profile-page corroboration for stats/affinities and a structured-source-only extra skill. All five have their card and fusion crosswalks reconciled. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
+**Audit disposition:** Raphael, Lilith, Kin-Ki and Suzaku have profile-page corroboration for stats, affinities and skill progression against the pinned baseline. Tam Lin has profile-page corroboration for stats/affinities and a structured-source-only extra skill. All five have their card and fusion crosswalks reconciled. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/226 (110/205 standalone + 3/21 party forms) overall coverage.
 
 **Next exact profile range:** continue in ascending base-level order with Abaddon, Kumbhanda and Niddhoggr (level 55), followed by Shiki-Ouji and Taowu (level 56). Sui-Ki is level 57 and Yurlungur is level 69 in the pinned Golden roster; do not pull them into this batch. Preserve Tam Lin's source limitation and the shared evidence boundaries.
 
@@ -3314,7 +3314,7 @@ The dungeon-pool labels do not establish individual floors, encounter rates or g
 
 **Shiki-Ouji — recipe dependency:** its only normal recipe is Decarabia + Loki. Loki's Fool Rank-10 reward unlock is an ingredient dependency; it is not evidence that Shiki-Ouji itself is a Rank-10 reward.
 
-**Audit disposition:** Kumbhanda and Niddhoggr have matching profile-page and VelvetCalc evidence for stats, affinities and skill progression. Abaddon has the same profile corroboration but its inheritance type remains unclassifiable in the approved matrix. Shiki-Ouji has one page-coverage difference for Null Physical. Taowu has the Evade Physical effect disagreement. All five have card and fusion crosswalks reconciled. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
+**Audit disposition:** Kumbhanda and Niddhoggr have matching profile-page and VelvetCalc evidence for stats, affinities and skill progression. Abaddon has the same profile corroboration but its inheritance type remains unclassifiable in the approved matrix. Shiki-Ouji has one page-coverage difference for Null Physical. Taowu has the Evade Physical effect disagreement. All five have card and fusion crosswalks reconciled. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/226 (110/205 standalone + 3/21 party forms) overall coverage.
 
 **Next exact profile range:** continue in ascending order with Garuda and Sui-Ki (level 57), followed by Ananta, Kingu, Uriel and White Rider (level 58). Preserve Abaddon's Ailment-inheritance gap, Shiki-Ouji's one-pair dependency, Taowu's effect conflict and the shared evidence boundaries.
 
@@ -3399,7 +3399,7 @@ Kingu is a Golden-added Persona, but remains a normal-fusion result in the Golde
 
 Category-level compatibility is not proof that an individual skill will be offered in a particular fusion. Preserve the blocked skills in the profile record; do not treat them as errors in the natural skill progression.
 
-**Audit disposition:** all six profiles have profile-page corroboration for base stats, affinities and natural skill progression, with Kingu's Null Confuse/Null Panic label difference preserved. White Rider's fusion count remains explicitly method-sensitive. Card rows and category screens are reconciled. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
+**Audit disposition:** all six profiles have profile-page corroboration for base stats, affinities and natural skill progression, with Kingu's Null Confuse/Null Panic label difference preserved. White Rider's fusion count remains explicitly method-sensitive. Card rows and category screens are reconciled. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/226 (110/205 standalone + 3/21 party forms) overall coverage.
 
 **Next exact profile range:** continue with Anubis and Hariti (level 59), followed by Daisoujou and Mother Harlot (level 60). Preserve Kingu's naming discrepancy, White Rider's fallback count distinction and the shared evidence boundaries.
 
@@ -3481,7 +3481,7 @@ Category compatibility is not proof that an individual skill will be offered in 
 
 The IGN tie-breaker was not available in the existing-source retrieval pass. Do not begin a new source-discovery exercise or claim these route conflicts are resolved. Dungeon labels do not establish exact floors, encounter rates or guaranteed encounter conditions.
 
-**Audit disposition:** all four profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression. Card and fusion crosswalks are reconciled. The two dungeon-route conflicts remain open; growth values remain structured-source-only; and the shared direct-Switch, exact-floor and individual-skill inheritance limits remain. None is promoted to fully researched status. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
+**Audit disposition:** all four profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression. Card and fusion crosswalks are reconciled. The two dungeon-route conflicts remain open; growth values remain structured-source-only; and the shared direct-Switch, exact-floor and individual-skill inheritance limits remain. None is promoted to fully researched status. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/226 (110/205 standalone + 3/21 party forms) overall coverage.
 
 **Next exact profile range:** continue in ascending order with Belphegor (level 61), then Jatayu (level 61), Byakko (level 62), Chernobog (level 62), Jinn (level 62) and Mara (level 62). Preserve Hariti and Mother Harlot's dungeon-route conflicts and the shared evidence boundaries.
 
@@ -3570,7 +3570,7 @@ Dungeon labels do not establish exact floors, encounter rates or guaranteed enco
 
 Category compatibility is not proof that an individual skill will be offered in a particular fusion. Preserve Jatayu's Null Confuse/Null Panic naming difference separately from the category result.
 
-**Audit disposition:** all six profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression, with Jatayu's naming difference retained. Card and fusion crosswalks are reconciled. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
+**Audit disposition:** all six profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression, with Jatayu's naming difference retained. Card and fusion crosswalks are reconciled. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/226 (110/205 standalone + 3/21 party forms) overall coverage.
 
 **Next exact profile range:** continue in ascending base-level order with Nebiros and Siegfried (level 63), followed by Cybele and Loki (level 64). This sequence is taken from the pinned Golden roster, not from skill-card donor levels. Preserve the shared evidence boundaries and Loki's Fool Rank-10/triple-fusion restrictions.
 
@@ -3644,7 +3644,7 @@ Nebiros is omitted from the registered GameFAQs Vita Shuffle Time pool list. Tha
 
 Category compatibility is not proof that an individual skill will be offered in a particular fusion. Nebiros's missing Ailment row is a shared matrix gap, not evidence that its skills cannot be inherited.
 
-**Audit disposition:** all four profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression. Card and fusion records are reconciled. Nebiros remains unclassifiable in the category matrix; Cybele's two blocked skills remain category-level exclusions; Loki retains its algorithm-only triple-fusion evidence. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
+**Audit disposition:** all four profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression. Card and fusion records are reconciled. Nebiros remains unclassifiable in the category matrix; Cybele's two blocked skills remain category-level exclusions; Loki retains its algorithm-only triple-fusion evidence. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/226 (110/205 standalone + 3/21 party forms) overall coverage.
 
 **Next exact profile range:** continue with Atropos and Barong (level 65), followed by Hell Biker and Melchizedek (level 66). Preserve Loki's unlock/algorithm limitations and Nebiros's Ailment matrix gap.
 
@@ -3719,7 +3719,7 @@ The full derived normal recipe pairs are already recorded in the project recipe 
 
 Category compatibility is not proof that an individual skill will be offered in a particular fusion. Preserve the blocked skills separately from the natural skill progression.
 
-**Audit disposition:** all four profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression. Card and fusion records are reconciled. Atropos's Norn ingredient dependency and Evade Fire ×3/×1.4 disagreement remain explicit; Barong and Melchizedek have category-level inheritance exclusions. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
+**Audit disposition:** all four profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression. Card and fusion records are reconciled. Atropos's Norn ingredient dependency and Evade Fire ×3/×1.4 disagreement remain explicit; Barong and Melchizedek have category-level inheritance exclusions. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/226 (110/205 standalone + 3/21 party forms) overall coverage.
 
 **Next exact profile range:** continue with Lakshmi and Thor (level 65), then Kartikeya and Trumpeter (level 67). After those, the pinned roster's remaining level-68 entries are Belial, Horus, Seiten Taisei and Seth, followed by Masakado, Surt and Yurlungur (level 69), then Alilat, Hachiman and Tzitzimitl (level 70). Use the pinned roster to verify the order; do not pull higher-level skill-card donors into the Persona queue.
 
@@ -3794,7 +3794,7 @@ No other separate Social Link unlock requirement is identified for Thor or Karti
 
 Category compatibility is not proof that an individual skill will be offered in a particular fusion. Preserve the shared individual-skill inheritance limitation.
 
-**Audit disposition:** Thor, Kartikeya and Trumpeter have matching structured data and two registered profile-page sources for identity, stats, affinities and natural progression. Lakshmi has matching pinned data and VelvetCalc evidence, but the MTWildwood page was inaccessible in this pass. All four have card and fusion requirements reconciled. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
+**Audit disposition:** Thor, Kartikeya and Trumpeter have matching structured data and two registered profile-page sources for identity, stats, affinities and natural progression. Lakshmi has matching pinned data and VelvetCalc evidence, but the MTWildwood page was inaccessible in this pass. All four have card and fusion requirements reconciled. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/226 (110/205 standalone + 3/21 party forms) overall coverage.
 
 **Next exact profile range:** continue with Belial and Horus (level 68), followed by Seiten Taisei and Seth (level 68), then Masakado, Surt and Yurlungur (level 69), followed by Alilat, Hachiman and Tzitzimitl (level 70). Use the pinned roster for order and keep party-form audits separate.
 
@@ -3866,7 +3866,7 @@ Seth has a source/platform acquisition conflict: the registered Golden roster cl
 
 Category compatibility is not proof that an individual skill will be offered in a particular fusion. Preserve Seth's Null Light no-card status separately from its category result.
 
-**Audit disposition:** all four profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression. Card and fusion records are reconciled. Belial's fallback count, Seiten Taisei's Magatsu-Izanagi ingredient dependency and Seth's Vita-versus-Golden acquisition classification remain explicit. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
+**Audit disposition:** all four profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression. Card and fusion records are reconciled. Belial's fallback count, Seiten Taisei's Magatsu-Izanagi ingredient dependency and Seth's Vita-versus-Golden acquisition classification remain explicit. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/226 (110/205 standalone + 3/21 party forms) overall coverage.
 
 **Next exact profile range:** continue in ascending base-level order with Masakado, Surt and Yurlungur (level 69), followed by Alilat, Hachiman and Tzitzimitl (level 70). The pinned Golden roster places Ishtar and Vasuki at level 71, outside this 49–70 batch; do not pull them into this closure pass.
 

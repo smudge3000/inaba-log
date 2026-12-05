@@ -12,11 +12,11 @@ The profile-level structured reconciliation covers all 205 standalone records (s
 **Game scope:** Persona 4 Golden only  
 **Existing detailed datebook coverage starts:** May 23, 2011 (historical partial slice; full-game retrospective research is now in scope)  
 **First complete Persona indexing milestone:** Base levels 1–40 inclusive  
-**Database ambition:** All 205 Persona 4 Golden Personas  
+**Database ambition:** All 226 individual Persona 4 Golden forms (205 standalone +21 party forms)  
 **Fusion scope:** Normal two-Persona fusion and fixed special fusion  
 **Spoiler policy:** Generic Persona combat/fusion reference fields visible; acquisition, route, provenance and major story details remain encounter-gated
 
-This document defines the agreed scope and data requirements. Section 11 records the current implementation and verification status; the all-205 Persona compendium remains a longer-term target.
+This document defines the agreed scope and data requirements. Section 11 records the current implementation and verification status; the full 226-form Persona compendium remains the longer-term target.
 
 **Current display-policy override (2026-11-30):** This supersedes older broad instructions below that required all Persona details to remain hidden until encounter confirmation. Generic Persona combat and fusion data is reference information and should be visible for every full profile. Keep acquisition, story/route prerequisites, Shuffle Time locations and provenance protected. Do not change the 90 full-profile / 115 summary-only data boundary, save schema or personal-progress safeguards.
 
@@ -30,11 +30,11 @@ Inaba Log's Persona area has two connected purposes:
 1. **Reference database:** searchable catalogue of every Persona in Persona 4 Golden, with detailed profiles.
 2. **Progression companion:** practical, balanced recommendations that connect Persona profiles, skills, affinities, fusion recipes and the player's current story progress.
 
-The catalogue ambition remains all 205 Golden Personas. The existing 90 full-profile records and 115 summary-only ingredient records are a measured starting state, not the final coverage denominator for every other Persona-related domain. See [REPOSITORY_COVERAGE_AUDIT.md](REPOSITORY_COVERAGE_AUDIT.md) for the current repository inventory. The first complete Persona indexing milestone is every Persona with a compendium/fusion **base level from 1 through 40 inclusive**. This supersedes the earlier 22–30 starter slice. The full-game calendar now includes retrospective dates before May 23; the former May 23 starting boundary is superseded by the 2026-12-02 full-game research scope override.
+The full catalogue ambition is all 226 individual Golden forms: 205 standalone records plus 21 party-member evolution forms. The existing 90 full-profile records and 115 summary-only ingredient records are a measured starting state, not the final coverage denominator for every other Persona-related domain. See [REPOSITORY_COVERAGE_AUDIT.md](REPOSITORY_COVERAGE_AUDIT.md) for the current repository inventory. The first complete Persona indexing milestone is every Persona with a compendium/fusion **base level from 1 through 40 inclusive**. This supersedes the earlier 22–30 starter slice. The full-game calendar now includes retrospective dates before May 23; the former May 23 starting boundary is superseded by the 2026-12-02 full-game research scope override.
 
 ### Persona Index search behavior
 
-The published v0.8.9 Persona Index supports responsive lookup across all 205 canonical Persona names with browser-native suggestions, relevance-ranked partial/prefix matching and conservative tolerance for small spelling errors. The v0.8.10 candidate retains this search behavior and exposes generic reference fields for the 90 full profiles without encounter confirmation: base stats, affinities, natural skills, inheritance rules and fusion ingredients. Acquisition methods, story/route prerequisites, Shuffle Time locations, source disagreements and provenance remain encounter-gated. The other 115 ingredient records remain summary-only. Suggestions do not count as encounter confirmation. Keep story-specific and future narrative content protected.
+The published v0.8.9 Persona Index supports responsive lookup across all 205 standalone Persona names (the 21 party forms are separately tracked) with browser-native suggestions, relevance-ranked partial/prefix matching and conservative tolerance for small spelling errors. The v0.8.10 candidate retains this search behavior and exposes generic reference fields for the 90 full profiles without encounter confirmation: base stats, affinities, natural skills, inheritance rules and fusion ingredients. Acquisition methods, story/route prerequisites, Shuffle Time locations, source disagreements and provenance remain encounter-gated. The other 115 ingredient records remain summary-only. Suggestions do not count as encounter confirmation. Keep story-specific and future narrative content protected.
 
 ## 2. Player-specific progress and privacy
 
@@ -46,7 +46,7 @@ Owned-only fusion and availability recommendations require the actual local rost
 
 ### Included
 - Persona 4 Golden data only; do not mix in original Persona 4, Persona 4 Revival, Persona 5 or other games.
-- All 205 Personas in the Golden compendium as the long-term catalogue target.
+- All 226 individual forms in the Golden compendium, including the 21 party-member evolution forms.
 - Complete profile coverage for every Persona whose base level is 1–40 inclusive as the first Persona indexing milestone.
 - Base level, Arcana, five base stats and seven affinity categories (Physical, Fire, Ice, Electric, Wind, Light, Dark).
 - Initial skills and natural level-up skills.
@@ -275,8 +275,8 @@ Do not overwrite the working curated recommendations or personal roster. Keep re
 ## 12. Phased work plan
 
 1. **Audit and schema:** reconcile current arrays, stable IDs, save fields and existing recipes; finalize a normalized, provenance-aware format without changing the local save schema.
-2. **Canonical all-205 roster:** identify every one of the 205 P4G Personas at every base level, cross-check the expected roster/count and record omissions or source conflicts.
-3. **Complete profiles:** verify all five stats, seven affinities, starting skills, every natural level-up skill and learn level, skill mechanics, inheritance categories/restrictions and source confidence for every one of the 205 Personas.
+2. **Canonical 205-standalone roster plus 21 party forms:** identify all 205 standalone P4G Personas plus all 21 individual party forms at every applicable base level, cross-check the expected roster/count and record omissions or source conflicts.
+3. **Complete profiles:** verify all five stats, seven affinities, starting skills, every natural level-up skill and learn level, skill mechanics, inheritance categories/restrictions and source confidence for every one of the 226 individual forms.
 4. **Acquisition and spoiler metadata:** record fusion/access method, locations where relevant, level/Social Link/story gates, availability confidence and conservative spoiler tiers.
 5. **Normal/special fusion matrix:** calculate and cross-check every valid normal recipe and fixed special recipe producing an in-range result; validate ingredients, restrictions, unlocks and inheritance. Triangle Spread remains deferred.
 6. **Editorial recommendations:** explain practical roles and trade-offs without assuming the user's roster, inventory, route or progress.
