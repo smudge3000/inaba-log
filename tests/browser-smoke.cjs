@@ -14,16 +14,16 @@ fs.mkdirSync(output, { recursive: true });
 async function wait(ms) { return new Promise(resolve => setTimeout(resolve, ms)); }
 async function openApp(page) {
   let lastError;
-  for (let attempt = 0; attempt < 8; attempt++) {
+  for (let attempt = 0; attempt < 3; attempt++) {
     try {
-      await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 });
-      await page.waitForFunction(() => document.body && !document.body.classList.contains('not-ready'), null, { timeout: 30000 });
+      await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 20000 });
+      await page.waitForFunction(() => document.body && !document.body.classList.contains('not-ready'), null, { timeout: 15000 });
       const version = await page.locator('.version').innerText();
       assert.equal(version, expectedVersion, 'the candidate preview shows the expected app version');
       return;
     } catch (error) {
       lastError = error;
-      await wait(4000);
+      if (attempt < 2) await wait(1000);
     }
   }
   throw lastError || new Error('Could not open the candidate preview');
@@ -55,6 +55,8 @@ async function goMobile(page, name) {
     // Desktop navigation and core reference pages.
     const desktop = await browser.newContext({ viewport: { width: 1440, height: 1000 }, serviceWorkers: 'allow' });
     const page = await desktop.newPage();
+    page.setDefaultTimeout(15000);
+    page.setDefaultNavigationTimeout(20000);
     page.on('dialog', dialog => dialog.accept());
     page.on('pageerror', error => errors.push('desktop: ' + error.message));
     await openApp(page);
@@ -141,6 +143,8 @@ async function goMobile(page, name) {
     // Mobile layout, one-handed Combat dock, and mobile Calendar.
     const mobile = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true, serviceWorkers: 'allow' });
     const mobilePage = await mobile.newPage();
+    mobilePage.setDefaultTimeout(15000);
+    mobilePage.setDefaultNavigationTimeout(20000);
     mobilePage.on('dialog', dialog => dialog.accept());
     mobilePage.on('pageerror', error => errors.push('mobile: ' + error.message));
     await openApp(mobilePage);
