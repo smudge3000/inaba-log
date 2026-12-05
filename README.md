@@ -23,6 +23,15 @@ This closes December's current research/readiness work with its evidence limitat
 
 # Inaba Log
 
+## Persona 49–70 evidence reconciliation — 2026-12-04
+
+The corrected batch contains **58 roster rows / 60 individual forms**: 17 standalone level-49–55 forms, one grouped Fortune row representing three forms, and 40 standalone level-56–70 forms including Loki. The 23 Rank-10 reward crosswalk contributes Loki only; the seven party-member evolution chains contribute the three Fortune forms only. These are subsets of the roster, not additions. Current status remains **0 complete, 19 partially reviewed rows, 39 row audits not started and 41 individual-form audits not started**; overall Persona coverage remains **113/205**.
+
+Existing profile extraction, recipe derivation (2,331 + 5,847 pairs), skill progression and card crosswalks are reused. The targeted inheritance review confirms that the registered English P4G matrix is category-level only and does not establish individual-skill transfer exceptions. Abaddon, Nebiros and Yurlungur also lack an Ailment inheritance row. Other outstanding gaps and evidence limits are in sections 50–51 of [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md). No profile is marked complete.
+
+---
+
+
 ## Research reuse and current-state index
 
 [RESEARCH_LEDGER.md](RESEARCH_LEDGER.md) is the authoritative navigation index for research status, completed work, unresolved gaps and reuse rules. Consult it before starting searches. Existing detailed research files remain the evidence authority; completed work must be reused rather than repeated unless a documented reason or explicit user request requires a targeted recheck.
