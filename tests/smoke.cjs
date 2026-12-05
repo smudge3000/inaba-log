@@ -1623,7 +1623,7 @@ check("Today dashboard links to the dedicated Rescue Tracker",a.rescueDashboardC
 
 const juneMonthGrid=a.monthlyCalendarOverview("June",a.juneCalendarData);
 check("June calendar uses a compact seven-column month grid with all 30 date buttons",juneMonthGrid.includes('class="month-grid"')&&juneMonthGrid.includes('class="month-weekdays"')&&(juneMonthGrid.match(/data-act="calendarDate"/g)||[]).length===30&&juneMonthGrid.includes('data-date="2011-06-04"'));
-const mayMonthGrid=a.mayCalendarOverview();
+a.setDate("2011-05-23");const mayMonthGrid=a.calendar();
 check("Partial May calendar uses the same compact grid without inventing dates before May 23",(mayMonthGrid.match(/data-act="calendarDate"/g)||[]).length===9&&mayMonthGrid.includes('data-date="2011-05-23"')&&!mayMonthGrid.includes('data-date="2011-05-22"'));
 check("Month-grid dates retain current-date and preview accessibility states",juneMonthGrid.includes('aria-label="')&&juneMonthGrid.includes('aria-pressed="false"')&&juneMonthGrid.includes('month-day-number'));
 a.setDate("2011-06-01");a.go("Combat");
