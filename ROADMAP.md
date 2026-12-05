@@ -2055,3 +2055,8 @@ The existing 69 Golden quest records have been reviewed against the already-appr
 - No new sources added; no direct North American Switch capture.
 - **Next action:** wait for direct Switch evidence or explicit source-policy change before reopening unresolved claims. Do not restart the same source comparisons.
 - No canonical data, app/UI, tests, save structures, PRs, merges or deployments changed.
+
+
+## Quest research handoff — 2026-12-05
+
+The expanded English-written-source pass has completed its fourth targeted comparison. All 69 quest IDs have been reviewed, and the priority unresolved claims plus Q61–Q69 routes/dates/prerequisites now have a second full-list comparison. The result is **evidence-reconciled, not fully verified**: no direct North American Switch capture exists, and the named date/prerequisite/reward/floor/weather conflicts remain documented. Do not begin canonical data or UI implementation under this research-only authorization. The next project phase remains governed by the separate December closure and player-facing readiness gates; after those pass, the queued player-informed UI/content pass is next, followed later by remaining full-game research. No PR, merge or deployment is authorized.
