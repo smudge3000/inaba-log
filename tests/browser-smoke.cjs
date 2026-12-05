@@ -104,6 +104,8 @@ async function goMobile(page, name) {
     assert.equal(await sourceDisclosure.evaluate(el => el.open), true, 'schedule source opens on user interaction');
     await sourceDisclosure.locator('summary').click();
     assert.equal(await page.locator('details.daily-plan-more-details').first().evaluate(el => el.open), false, 'secondary datebook reference material starts collapsed');
+    assert.ok(await page.locator('details.daily-plan-priorities').count() > 0, 'suggested checks remain available in a disclosure');
+    assert.equal(await page.locator('details.daily-plan-priorities').first().evaluate(el => el.open), false, 'suggested checks start collapsed');
     assert.equal(await page.locator('details.daily-plan-secondary').first().evaluate(el => el.open), false, 'long-term progress/reference material starts collapsed');
     await page.screenshot({ path: path.join(output, 'desktop-daily-plan.png'), fullPage: true });
     await page.locator('#date').fill('2011-06-01');
