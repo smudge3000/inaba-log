@@ -308,3 +308,6 @@ A new chat should read the four core governing files and this ledger, then inspe
 - Added an additive, date-keyed `rescueProgress` save field for preparation, dungeon exploration, final-objective and rescue-confirmation state. The legacy `state.rescued` flag remains compatible with the first indexed rescue.
 - No missed/failed status is modelled. Future dungeon/objective detail remains behind the seven-day boundary while deadline dates remain visible.
 - This is a UI/save-compatibility implementation, not new rescue research or a claim of direct Switch verification. No deployment was performed.
+
+
+**Verification:** GitHub Actions #2640 passed **1110/1110** on the exact implementation commit `b455694656e7d2fd9c993cac985c7638c22a959c`. A documentation-only follow-up will be checked on its own exact branch head. No deployment was performed.

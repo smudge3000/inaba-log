@@ -1127,3 +1127,6 @@ The current research-only quest follow-up reuses the existing 69-quest review an
 
 
 A second targeted batch adds Q16–22 availability and item-dependency notes. The cat-feeding counts and one reward label remain source-conflicted, and fish/Guardian reuse is not assumed. See the quest and item audit files for the evidence and limitations.
+
+
+**Verification:** GitHub Actions #2640 passed **1110/1110** on the exact implementation commit `b455694656e7d2fd9c993cac985c7638c22a959c`. A documentation-only follow-up will be checked on its own exact branch head. No deployment was performed.
