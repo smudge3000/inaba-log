@@ -1620,6 +1620,21 @@ check("Rescue progress saves additively under its own date-keyed field",(()=>{co
 check("Legacy Kanji rescue completion remains compatible with the first rescue record",(()=>{const old=a.state.rescued,oldProgress=JSON.stringify(a.state.rescueProgress||{});a.state.rescued=true;const compatible=a.rescueProgressFor("2011-06-04").rescued;a.saveRescueStage("2011-06-04","rescued",false);const canUntick=!a.rescueProgressFor("2011-06-04").rescued;a.state.rescued=old;a.state.rescueProgress=JSON.parse(oldProgress);return compatible&&canUntick})());
 check("Today dashboard links to the dedicated Rescue Tracker",a.rescueDashboardCard().includes('data-go="Rescue Tracker"'));
 
+
+const juneMonthGrid=a.monthlyCalendarOverview("June",a.juneCalendarData);
+check("June calendar uses a compact seven-column month grid with all 30 date buttons",juneMonthGrid.includes('class="month-grid"')&&juneMonthGrid.includes('class="month-weekdays"')&&(juneMonthGrid.match(/data-act="calendarDate"/g)||[]).length===30&&juneMonthGrid.includes('data-date="2011-06-04"'));
+const mayMonthGrid=a.mayCalendarOverview();
+check("Partial May calendar uses the same compact grid without inventing dates before May 23",(mayMonthGrid.match(/data-act="calendarDate"/g)||[]).length===9&&mayMonthGrid.includes('data-date="2011-05-23"')&&!mayMonthGrid.includes('data-date="2011-05-22"'));
+check("Month-grid dates retain current-date and preview accessibility states",juneMonthGrid.includes('aria-label="')&&juneMonthGrid.includes('aria-pressed="false"')&&juneMonthGrid.includes('month-day-number'));
+a.setDate("2011-06-01");a.go("Combat");
+const combatDockInitial=a.combat();
+check("Combat page provides a thumb-reachable mobile area selector and weakness quick filters",combatDockInitial.includes('class="combat-dock"')&&combatDockInitial.includes('id="combatDungeonQuick"')&&combatDockInitial.includes('data-weakness="Ice"')&&combatDockInitial.includes('data-weakness="all"'));
+handlers.click({target:{closest(){return {dataset:{weakness:"Ice"}}}}});
+check("One-hand weakness chips update the same combat filter as the desktop selector",a.combat().includes('data-weakness="Ice" class="active"')&&a.combat().includes('id="weak"'));
+handlers.change({target:{id:"combatDungeonQuick",value:"Castle"}});
+check("One-hand area selector updates the active dungeon without changing saved progress",a.combat().includes('<option value="Castle" selected>Yukiko’s Castle</option>')&&a.state.date==="2011-06-01");
+a.go("Calendar");
+
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
