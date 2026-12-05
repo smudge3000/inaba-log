@@ -375,3 +375,13 @@ A new chat should read the four core governing files and this ledger, then inspe
 - Main publication push Actions #2714 (run `47566850425`) was still in progress at the time of this note. Its result must be checked before claiming main-push smoke verification.
 - Next implementation direction is information hierarchy and practical interaction: next recommended action, deadlines, prerequisites/blockers, activity slots, check-off, planning views and progress visualizations. Avoid a wholesale visual redesign or decorative duplicate dashboards.
 - Physical-device/touch, keyboard-only and screen-reader QA remain outstanding, including focus visibility/order, touch targets, contrast and reduced-motion checks.
+
+ 
+## v0.8.30 player-informed usability review — first implementation pass (2026-12-05)
+
+- Baseline: published side-by-side preview `https://smudge3000.github.io/p0gger0n1/preview/v0.8.30/`; research candidate baseline HEAD `239c8f31682db028e2385549331c058718058890`; Actions #2713 passed 1,126/1,126 with desktop/mobile browser QA. Publication push Actions #2714 also passed.
+- Review finding: next-action and deadline data existed, but the Today overview gave the rescue card first and the briefing used a flatter list. The Daily Plan hid its primary candidate checklists behind collapsed disclosures and showed checked counts without a visual/accessible denominator. Mobile bottom navigation did not offer a direct Plan destination.
+- Implemented on the research branch: next-action-first overview with reason and direct action; visible secondary urgent reminders; progressively disclosed non-urgent suggestions; accessible rescue progress meter; expanded current-day activity checklists with per-slot progress meters; expanded current-date suggested checks; direct mobile Plan navigation with accessible selected state; reduced-motion support.
+- Preserved: all existing date-keyed activity and rescue progress, localStorage key, save schema, six rescue deadlines, December 22 recommendation versus December 24 absolute deadline, seven-day detail boundary, source/provenance disclosures, optional-event metadata-only rules, canonical gameplay data, platform/source uncertainty and spoiler safeguards.
+- No new source discovery, canonical research/data edits, PR #87 changes, merge, production-root changes or deployment.
+- **Verification:** pending for this implementation. Continue by checking exact-head GitHub Actions and desktop/mobile browser QA; then assess upcoming deadline/action grouping and manually review keyboard focus/order, screen-reader names/status announcements, touch targets, muted-text contrast and reduced-motion behaviour.
