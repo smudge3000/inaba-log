@@ -181,7 +181,7 @@ a.setDate('2011-05-23');a.go('Calendar');check('May daybook overview shown',outp
 check('May 31 details spoiler-gated',!output().includes('Yakiniku Bento'));
 handlers.change({target:{id:'timelineReveal',checked:true}});check('May future details reveal works',output().includes('Yakiniku Bento'));
 handlers.click({target:{closest(sel){return sel==='button'?{dataset:{act:'calendarDate',date:'2011-05-31'}}:null}}});check('selected May date shows day/night index',output().includes('Daytime Social Link candidates')&&output().includes('Nighttime Social Link candidates')&&output().includes('Optional evening hangouts')&&output().includes('Use soy sauce'));handlers.click({target:{closest(sel){return sel==='button'?{dataset:{act:'closePreview'}}:null}}});
-handlers.change({target:{id:'timelineReveal',checked:false}});a.setDate('2011-05-26');a.go('Calendar');check('calendar date navigation',output().includes('data-date="2011-05-01"'));
+handlers.change({target:{id:'timelineReveal',checked:false}});a.setDate('2011-05-26');a.go('Calendar');check('calendar date navigation',output().includes('data-date="2011-05-23"')&&!/data-date="2011-05-(?:0[1-9]|1[0-9]|2[0-2])"/.test(output()));
 a.setDate('2011-09-01');check('September calendar',output().includes('data-date="2011-09-30"'));
 a.setDate('2012-03-20');check('March calendar',output().includes('data-date="2012-03-20"'));
 a.go('Today');check('later date does not retain the earlier date selection',a.state.date==='2012-03-20'&&output().includes('Today at a glance'));
