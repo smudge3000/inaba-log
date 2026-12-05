@@ -2011,3 +2011,8 @@ The 49–70 evidence log now joins all 383 natural-skill occurrences across the 
 ## Persona research update — 2026-12-05 (inheritance-category screen)
 
 The existing English P4G inheritance matrix has now been applied to all 383 natural-skill occurrences across the 57 standalone profiles. It maps 54 profiles, with 345 category-compatible and 18 category-incompatible occurrences. The 20 occurrences on the three Ailment-inheritance profiles remain unresolved because the English matrix has no Ailment row. Individual-skill exceptions remain unsupported by the registered source pool. See section 54 of PERSONA_DATABASE_RESEARCH.md. The batch remains 0 complete / 19 partial rows / 39 row audits / 41 individual-form audits outstanding.
+
+
+## Persona research update — 2026-12-05 (60-form coverage map)
+
+Section 55 of PERSONA_DATABASE_RESEARCH.md now provides a row for every one of the 60 forms in the 49–70 batch, joining existing profile, progression, card, inheritance, acquisition and recipe evidence to the named remaining blockers. This is an evidence-gap map, not a completion claim. The batch remains 0 complete / 19 partial roster rows / 39 full row audits outstanding / 41 individual-form audits outstanding.

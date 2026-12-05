@@ -997,3 +997,8 @@ The 124-entry Skill Card price/rank/donor crosswalk is complete, and all 383 nat
 ## Persona 49–70 inheritance-category screening — 2026-12-05
 
 The existing English P4G inheritance matrix has been applied to every natural-skill occurrence in the 57 standalone profiles: 345 of 363 occurrences across the 54 profiles with a matrix row pass category screening; 18 are category-incompatible. The remaining 20 occurrences across Abaddon, Nebiros and Yurlungur are unresolved because the English matrix has no Ailment row. This is not a per-skill exception list or proof of transfer. No profile completion count changes. See section 54 of PERSONA_DATABASE_RESEARCH.md.
+
+
+## Persona 49–70 full form coverage map — 2026-12-05
+
+The research log now contains a row for all 60 individual forms, including the 57 standalone Personas and three separate Fortune evolution forms. Each row maps existing profile/progression evidence, Skill Card coverage, inheritance-category screening, acquisition classification and named conflicts. This makes the remaining gaps explicit without falsely marking profiles complete. The batch remains 0 fully researched, with 19 partially reviewed roster rows, 39 full row audits and 41 individual-form audits outstanding. See section 55 of PERSONA_DATABASE_RESEARCH.md.

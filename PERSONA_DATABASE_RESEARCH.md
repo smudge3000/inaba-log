@@ -2747,3 +2747,92 @@ The existing English P4G category matrix in section 38.2 was applied to every na
 **How to use this table:** a category-compatible result is only a candidate that passes the published category screen. It is not proof that the individual skill has no P4G-specific exception or that the game will offer it in a particular fusion. A category-incompatible result is excluded by the published matrix row. The English source does not publish a complete individual-skill exception list, so no positive per-skill transfer guarantee can be made. The 20 Ailment-type skill occurrences remain wholly unresolved at category level. Golden's manual-selection caps by distinct ingredient-skill count remain in section 48 and must be applied separately to a concrete fusion route.
 
 **Completion effect:** this adds a reproducible category-level screen for 54/57 standalone profiles, but does not close the individual-skill exception audit. No profile is promoted to complete; the 49–70 batch remains 58 roster rows / 60 forms, 0 complete, 19 partially reviewed rows, 39 full row audits outstanding and 41 individual-form audits outstanding. Direct North American Switch validation remains unavailable.
+
+
+## 55. Full 60-form profile-checklist coverage and named-gap audit — 2026-12-05
+
+This is a profile-by-profile evidence and blocker reconciliation, not a completion promotion. It consolidates the existing source-page extracts (sections 20–28), roster and acquisition crosswalks (sections 39 and 41), recipe files, Skill Card join (section 53), inheritance-category screen (section 54), independent-source comparisons and the corrected roster (section 50). The pinned structured data snapshot is reused only as a secondary structured source; it is not counted as independent of VelvetCalc where the provenance dependency is documented.
+
+**All 60 forms are now explicitly represented in this checklist coverage map:** 57 standalone profiles plus the three Fortune party-evolution forms. For standalone profiles, the card column is the per-profile join of natural-skill entries to the shared 145-skill card table. The inheritance column is category screening only, not a claim that every individual skill transfers. The route column is the registered roster-level route classification, not a floor/encounter guarantee.
+
+| Persona/form | Level / Arcana | Registered acquisition classification | Natural-skill entries | Card-listed / no-card | Inheritance-category screen | Named profile-specific open item |
+|---|---|---|---:|---|---|---|
+| Throne | 49 / Justice | Dungeon pool | 7 | 6/1: Resist Dark | 7/7 category-pass | No additional named conflict; shared limits below |
+| Yatsufusa | 49 / Hanged | Fixed special fusion | 8 | 8/0 | 8/8 category-pass | Level conflict: GameRiv 40 vs three registered profile sources 49 |
+| Kali | 50 / Strength | Dungeon pool | 6 | 6/0 | 6/6 category-pass | No additional named conflict; shared limits below |
+| Ganesha | 50 / Star | Dungeon pool | 7 | 7/0 | 7/7 category-pass | No additional named conflict; shared limits below |
+| Pabilsag | 51 / Emperor | Dungeon pool | 6 | 5/1: Silence Boost | 5/6 category-pass; blocked: Foolish Whisper | No additional named conflict; shared limits below |
+| Lachesis | 51 / Fortune | Normal fusion | 7 | 6/1: Resist Exhaust | 7/7 category-pass | No additional named conflict; shared limits below |
+| Quetzalcoatl | 51 / Aeon | Normal fusion | 7 | 7/0 | 7/7 category-pass | No additional named conflict; shared limits below |
+| Skadi | 52 / Empress | Dungeon pool | 7 | 5/2: Repel Ice; Repel Fire | 7/7 category-pass | No additional named conflict; shared limits below |
+| Cerberus | 52 / Hierophant | Dungeon pool | 7 | 7/0 | 7/7 category-pass | No additional named conflict; shared limits below |
+| Raphael | 53 / Lovers | Normal fusion | 6 | 6/0 | 6/6 category-pass | No additional named conflict; shared limits below |
+| Lilith | 53 / Devil | Dungeon pool | 6 | 6/0 | 6/6 category-pass | No additional named conflict; shared limits below |
+| Tam Lin | 53 / Sun | Fixed special fusion | 8 | 8/0 | 7/8 category-pass; blocked: Ziodyne | Single-source combat/natural-skill profile; VelvetCalc page inaccessible |
+| Kin-Ki | 54 / Chariot | Dungeon pool | 6 | 6/0 | 6/6 category-pass | No additional named conflict; shared limits below |
+| Suzaku | 54 / Temperance | Dungeon pool | 7 | 7/0 | 7/7 category-pass | No additional named conflict; shared limits below |
+| Abaddon | 55 / Tower | Normal fusion | 7 | 6/1: Null Physical | Ailment unresolved | Ailment inheritance row absent; Null Physical has no card row |
+| Niddhoggr | 55 / Hermit | Dungeon pool | 7 | 7/0 | 7/7 category-pass | No additional named conflict; shared limits below |
+| Kumbhanda | 55 / Jester | Normal fusion | 7 | 7/0 | 7/7 category-pass | No additional named conflict; shared limits below |
+| Shiki-Ouji | 56 / Fool | Dungeon pool | 6 | 5/1: Null Physical | 6/6 category-pass | No additional named conflict; shared limits below |
+| Taowu | 56 / Hanged | Dungeon pool | 7 | 6/1: Null Enervate | 6/7 category-pass; blocked: Aeon Rain | Evade Physical ×3 vs ×1.4 source conflict |
+| Garuda | 57 / Star | Dungeon pool | 7 | 6/1: Repel Wind | 6/7 category-pass; blocked: Arrow Rain | No additional named conflict; shared limits below |
+| Sui-Ki | 57 / Moon | Dungeon pool | 6 | 6/0 | 6/6 category-pass | No additional named conflict; shared limits below |
+| Uriel | 58 / Justice | Dungeon pool | 7 | 6/1: Null Dark | 7/7 category-pass | No additional named conflict; shared limits below |
+| Ananta | 58 / Fortune | Normal fusion | 7 | 6/1: Null Exhaust | 5/7 category-pass; blocked: Mabufula; Bufudyne | No additional named conflict; shared limits below |
+| White Rider | 58 / Death | Dungeon pool | 8 | 8/0 | 6/8 category-pass; blocked: Hamaon; Mahamaon | Normal-fusion count: fallback 526 vs no-fallback 296 |
+| Kingu | 58 / Aeon | Normal fusion | 7 | 6/1: Null Confuse | 6/7 category-pass; blocked: Vicious Strike | No additional named conflict; shared limits below |
+| Hariti | 59 / Priestess | Dungeon pool | 6 | 6/0 | 5/6 category-pass; blocked: Arrow Rain | GameRiv acquisition route conflicts with Golden roster/GameFAQs |
+| Anubis | 59 / Judgement | Normal fusion | 8 | 8/0 | 7/8 category-pass; blocked: Mudoon | No additional named conflict; shared limits below |
+| Mother Harlot | 60 / Empress | Dungeon pool | 6 | 6/0 | 6/6 category-pass | GameRiv dungeon label conflicts with Golden roster |
+| Daisoujou | 60 / Hierophant | Dungeon pool | 8 | 7/1: Samsara | 8/8 category-pass | No additional named conflict; shared limits below |
+| Belphegor | 61 / Devil | Dungeon pool | 7 | 5/2: Fear Boost; Enervate Boost | 7/7 category-pass | No additional named conflict; shared limits below |
+| Jatayu | 61 / Sun | Dungeon pool | 6 | 4/2: Null Confuse; Repel Elec | 6/6 category-pass | No additional named conflict; shared limits below |
+| Jinn | 62 / Magician | Dungeon pool | 6 | 5/1: Null Physical | 6/6 category-pass | No additional named conflict; shared limits below |
+| Mara | 62 / Tower | Normal fusion | 6 | 6/0 | 6/6 category-pass | No additional named conflict; shared limits below |
+| Byakko | 62 / Temperance | Dungeon pool | 7 | 7/0 | 7/7 category-pass | No additional named conflict; shared limits below |
+| Chernobog | 62 / Jester | Dungeon pool | 7 | 7/0 | 7/7 category-pass | No additional named conflict; shared limits below |
+| Nebiros | 63 / Hermit | Dungeon pool | 7 | 6/1: Null Light | Ailment unresolved | Ailment inheritance row absent; omitted from Vita pool list (not negative evidence) |
+| Siegfried | 63 / Strength | Dungeon pool | 7 | 7/0 | 7/7 category-pass | No additional named conflict; shared limits below |
+| Cybele | 64 / Lovers | Normal fusion | 6 | 6/0 | 4/6 category-pass; blocked: Vicious Strike; Myriad Arrows | Do not misapply Ishtar's Lovers Rank-10 gate to this profile |
+| Barong | 65 / Emperor | Dungeon pool | 7 | 7/0 | 4/7 category-pass; blocked: Ziodyne; Poison Mist; Maziodyne | No additional named conflict; shared limits below |
+| Atropos | 65 / Fortune | Normal fusion | 6 | 6/0 | 6/6 category-pass | No additional named conflict; shared limits below |
+| Thor | 65 / Chariot | Dungeon pool | 7 | 5/2: Null Physical; Thunder Reign | 7/7 category-pass | No additional named conflict; shared limits below |
+| Lakshmi | 65 / Aeon | Normal fusion | 6 | 5/1: Null Dark | 6/6 category-pass | No additional named conflict; shared limits below |
+| Melchizedek | 66 / Justice | Dungeon pool | 6 | 6/0 | 4/6 category-pass; blocked: Akasha Arts; God's Hand | No additional named conflict; shared limits below |
+| Hell Biker | 66 / Hanged | Dungeon pool | 7 | 7/0 | 7/7 category-pass | No additional named conflict; shared limits below |
+| Kartikeya | 67 / Star | Dungeon pool | 6 | 6/0 | 6/6 category-pass | No additional named conflict; shared limits below |
+| Trumpeter | 67 / Judgement | Fixed special fusion | 8 | 8/0 | 8/8 category-pass | No additional named conflict; shared limits below |
+| Belial | 68 / Devil | Dungeon pool | 6 | 6/0 | 6/6 category-pass | Normal-fusion count: fallback 163 vs no-fallback 94 |
+| Horus | 68 / Sun | Dungeon pool | 6 | 6/0 | 6/6 category-pass | No additional named conflict; shared limits below |
+| Seiten Taisei | 68 / Jester | Normal fusion | 7 | 7/0 | 7/7 category-pass | No additional named conflict; shared limits below |
+| Seth | 68 / Moon | Normal fusion | 6 | 5/1: Null Light | 6/6 category-pass | Vita GameFAQs Shuffle Time list conflicts with Golden roster's Fusion classification |
+| Surt | 69 / Magician | Dungeon pool | 7 | 5/2: Ragnarok; Null Ice | 7/7 category-pass | No additional named conflict; shared limits below |
+| Masakado | 69 / Tower | Normal fusion | 6 | 6/0 | 6/6 category-pass | No additional named conflict; shared limits below |
+| Yurlungur | 69 / Temperance | Dungeon pool | 6 | 6/0 | Ailment unresolved | Ailment inheritance row absent; omitted from Vita pool list (not negative evidence) |
+| Tzitzimitl | 70 / Priestess | Dungeon pool | 8 | 6/2: Silence Boost; Repel Elec | 8/8 category-pass | GameRiv acquisition route conflicts with Golden roster; Vita pool omission is not negative evidence |
+| Alilat | 70 / Empress | Normal fusion | 6 | 6/0 | 6/6 category-pass | GameRiv acquisition route conflicts with Golden roster |
+| Hachiman | 70 / Hierophant | Dungeon pool | 6 | 6/0 | 6/6 category-pass | Normal-fusion count: fallback 187 vs no-fallback 124 |
+| Loki | 64 / Fool | Fool Rank 10 / triple fusion | 8 | 6/2: Null Fire; Niflheim | 8/8 category-pass | Fool Rank 10 + protagonist level 64; triple-fusion candidates are algorithm-derived, not Switch-verified |
+| Sukuna-Hikona | 55 / Fortune | Initial party form | 16 (initial + natural) | Blank/— in source profile | Party evolution; ordinary fusion matrix not applied | GameRiv base-stat conflict; independent profile source unavailable |
+| Yamato Takeru | 55 / Fortune | Social Link evolution | 16 (initial + natural) | Blank/— in source profile | Party evolution; ordinary fusion matrix not applied | GameRiv provides stat modifiers only; full independent skill/affinity profile unavailable |
+| Yamato Sumeragi | 55 / Fortune | Winter progression form | 16 (initial + natural) | Blank/— in source profile | Party evolution; ordinary fusion matrix not applied | GameRiv provides stat modifiers only; full independent skill/affinity profile unavailable |
+
+### 55.1 Shared blockers applying across the batch
+
+1. **Direct platform verification:** no profile in this batch has been directly verified in the user's North American Nintendo Switch build. VelvetCalc, ArcanaFuse, MTWildwood and the Fusion Tool retain their own platform/provenance labels.
+2. **Exact dungeon encounter details:** the registered roster supplies dungeon names/pools, and the Vita GameFAQs guide supplies dungeon-wide Shuffle Time lists. Neither establishes individual floors, encounter rates or guaranteed availability. GameFAQs omissions are not negative evidence.
+3. **Individual-skill inheritance exceptions:** the registered English P4G inheritance page supplies category eligibility and Golden selection-count caps, but no P4G-specific per-skill/per-recipient exception list. Section 54 is only the category screen. Do not convert category-pass into a guarantee.
+4. **Formula-derived normal recipes:** 8,178 pairs across 53 normal-fusion results are documented. Their counts match VelvetCalc; full in-game verification is not available. White Rider, Belial and Hachiman retain the fallback-rule disagreement.
+5. **Skill-definition limitations:** 12 skills remain index-only in MTWildwood despite structured effect rows in the pinned Fusion Tool data. Evade Physical's ×3 / ×1.4 disagreement remains unresolved.
+6. **Fortune form corroboration:** all three forms have separate source-page extracts, but no independent full profile source was accessible. GameRiv supplies partial stat modifiers and conflicts with the Sukuna-Hikona base stats.
+7. **Loki triple fusion:** the 22,838 candidates and lowest-level examples are derived from the registered fan-tool algorithm. They are not direct Switch validation; additional unlock/availability evidence remains unavailable.
+
+### 55.2 What this audit changes
+
+- The 60-form denominator is reconciled and each form now has an explicit evidence row and named/shared gap record.
+- The natural-skill card-presence join is complete for all 57 standalone profiles: 383 occurrences, 354 card-listed and 29 no-card; zero unmapped names.
+- Category screening is complete for all 57 standalone profiles where the English matrix permits it: 54 profiles / 363 skill occurrences screened, 345 category-compatible and 18 category-incompatible; 20 skill occurrences on the three Ailment profiles remain unresolved.
+- The existing profile, progression, recipe, acquisition, card and source evidence has been indexed against the same 60 forms rather than treated as disconnected bulk work.
+
+**Completion effect:** this closes the coverage-map/triage step, not the full research acceptance standard. No form is promoted to complete. Keep the batch at 0 fully researched. The prior 19 partially reviewed roster rows and 39 outstanding full row audits remain the formal completion counts; this section makes the evidence and blockers for the other rows explicit but does not claim their full checklist fields are complete. Overall coverage remains 113/205.

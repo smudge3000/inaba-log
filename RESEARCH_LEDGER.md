@@ -113,3 +113,6 @@ A new chat should read the four core governing files and this ledger, then inspe
 
 
 - **Per-profile inheritance screening:** section 54 applies the registered English P4G category matrix to all 383 natural-skill occurrences across 57 standalone profiles. 54 profiles are mapped (345 category-compatible, 18 category-incompatible); the 20 skill occurrences on Abaddon, Nebiros and Yurlungur remain unresolved because the English matrix has no Ailment inheritance row. This is a screening result, not an individual-skill exception list or transfer guarantee.
+
+
+- **Full form coverage map:** section 55 now indexes evidence and named/shared blockers for all 60 forms (57 standalone plus three Fortune forms). It is a checklist triage map, not completion. Formal status remains 0 complete / 19 partially reviewed roster rows / 39 full row audits outstanding / 41 individual-form audits outstanding / 113 of 205 overall.
