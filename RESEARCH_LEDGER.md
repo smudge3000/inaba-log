@@ -363,3 +363,15 @@ A new chat should read the four core governing files and this ledger, then inspe
 
 
 **Latest exact-head verification:** GitHub Actions #2712 [run 47565749224](https://github.com/smudge3000/p0gger0n1/actions/runs/47565749224) passed on candidate/docs HEAD `96b34cf7fad5dba425a0ae9379743e3637c0c1a9`: smoke **1126/1126**, preview integrity **24 scripts / 30 offline assets**, and desktop/mobile browser QA succeeded. The run includes the final mobile activity and collapsed-candidate checks.
+
+
+### v0.8.30 side-by-side preview publication — 2026-12-05
+
+- Published the isolated candidate from research HEAD `239c8f31682db028e2385549331c058718058890` to `main` as commit `235d8b80cdb2b483f3f631b8f3b9240b2a4ab697`.
+- Only 30 candidate files plus `.nojekyll` were added under `preview/v0.8.30/`; no root application files were changed.
+- GitHub Pages deployment #147 (run `47566848977`) completed successfully. Preview URL: https://smudge3000.github.io/p0gger0n1/preview/v0.8.30/
+- Production root remains v0.8.25; root service-worker cache remains v0.8.25. PR #87 remains open/draft/untouched; no merge of the research branch.
+- Candidate QA remains Actions #2713 (run `47565923065`) on exact HEAD `239c8f31682db028e2385549331c058718058890`: smoke 1126/1126, preview integrity 24 scripts / 30 offline assets, desktop and mobile browser QA passed.
+- Main publication push Actions #2714 (run `47566850425`) was still in progress at the time of this note. Its result must be checked before claiming main-push smoke verification.
+- Next implementation direction is information hierarchy and practical interaction: next recommended action, deadlines, prerequisites/blockers, activity slots, check-off, planning views and progress visualizations. Avoid a wholesale visual redesign or decorative duplicate dashboards.
+- Physical-device/touch, keyboard-only and screen-reader QA remain outstanding, including focus visibility/order, touch targets, contrast and reduced-motion checks.
