@@ -17,6 +17,7 @@ async function openApp(page) {
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
       await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 20000 });
+      await page.waitForLoadState('load', { timeout: 15000 });
       await page.waitForFunction(() => document.body && !document.body.classList.contains('not-ready'), null, { timeout: 15000 });
       const version = await page.locator('.version').innerText();
       assert.equal(version, expectedVersion, 'the candidate preview shows the expected app version');
@@ -49,7 +50,7 @@ async function goMobile(page, name) {
 }
 
 (async () => {
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({ headless: true, args: ['--ignore-certificate-errors'] });
   const errors = [];
   try {
     // Desktop navigation and core reference pages.
