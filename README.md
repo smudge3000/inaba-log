@@ -1,3 +1,9 @@
+## Practical guide research readiness — 2026-12-05
+
+The consolidated research audit is in [PRACTICAL_GUIDE_RESEARCH_READINESS.md](PRACTICAL_GUIDE_RESEARCH_READINESS.md). December remains formally closed with documented limitations; all 69 quests have core records and have been reviewed, while unresolved quest evidence claims remain visible; the Persona database has 226 profile-level records but 0 fully accepted forms. This is a research-status summary, not authorization for UI work or a change to formal closure records.
+
+---
+
 ## Quest audit source expansion — 2026-12-05
 
 **Source-lineage note:** English-language community pages that may derive from Japanese guidebooks are eligible only as labelled derivative evidence. Pages from the same source family are not independent corroboration; raw Japanese-language sources and videos remain excluded.
