@@ -9,7 +9,7 @@ Verification: GitHub Actions [#2652](https://github.com/smudge3000/p0gger0n1/act
 - Added a mobile-only, thumb-reachable Combat dock for dungeon and weakness filters. It uses existing filters/data and hides while the navigation drawer is open.
 - No save schema, localStorage key, game data, source classifications or player progress changed. The app and offline cache versions are synchronized.
 - November and December remain **CLOSED**. This UI pass does not reopen their research or restart quest/item work.
-- GitHub Pages is still **v0.8.25 live**. The v0.8.29 branch candidate is **not deployed**. PR #87 remains separate and untouched; no merge or publication was made.
+- The production root remains **v0.8.25**. v0.8.29 is available as a side-by-side preview at https://smudge3000.github.io/p0gger0n1/preview/v0.8.29/. Preview PR #89 merged as `78b41eb34a22c186ff9d969e376de2652bdf6f5b`; GitHub Pages deployment #136 [run 47558400996](https://github.com/smudge3000/p0gger0n1/actions/runs/47558400996) succeeded. The research branch remains separate; PR #87 is untouched.
 
 > The older December Phase 2 status snapshots below are historical. Their earlier OPEN/NOT PASSED labels are superseded by the December closure checkpoint and the current CLOSED status above.
 

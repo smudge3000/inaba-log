@@ -2,7 +2,7 @@
 
 The existing UI now presents monthly date records in a compact seven-column grid and provides a mobile one-hand Combat dock for area and weakness filters. The May view remains a partial May 23–31 grid. The implementation reuses existing calendar records, combat data and filter state; it introduces no new game claims, sources or research classifications. No save schema/localStorage migration was made. The app/cache version is v0.8.29.
 
-**Verification:** GitHub Actions #2652 passed 1116/1116 on implementation commit `5cf68373727f03f0540f26ec9d92177495c77012`; documentation checkpoint #2653 also passed 1116/1116 on exact docs commit `5d3a64e834a31426c964480710f1a5f116e5a06c`. November and December remain closed. The candidate is not deployed; GitHub Pages remains v0.8.25 live. PR #87 was not changed.
+**Verification:** GitHub Actions #2652 passed 1116/1116 on implementation commit `5cf68373727f03f0540f26ec9d92177495c77012`; documentation checkpoint #2653 also passed 1116/1116 on exact docs commit `5d3a64e834a31426c964480710f1a5f116e5a06c`. November and December remain closed. v0.8.29 is published as a side-by-side preview at https://smudge3000.github.io/p0gger0n1/preview/v0.8.29/; the production root remains v0.8.25. Preview PR #89 merged as `78b41eb34a22c186ff9d969e376de2652bdf6f5b`, and GitHub Pages deployment #136 [run 47558400996](https://github.com/smudge3000/p0gger0n1/actions/runs/47558400996) succeeded. PR #87 was not changed.
 
 
 ## Daily Plan / Quest Journal usability follow-up — 2026-12-05
