@@ -1,4 +1,17 @@
 
+## Quest site implementation checkpoint — 2026-12-05
+
+The user authorized Phase 2. The first implementation reuses the 69 quest records and the completed quest/item research rather than reopening the audit.
+
+- `data/daily-life.js`: `questItemDependencies` now covers all 69 quest IDs. It records 76 linked item/acquisition edges and explicit no-retained-item classifications for quiz, dialogue and interaction-only requests. Separate material quantities remain separate edges (for example, quest hand-in versus optional Daidara unlock); uncertain quantities remain labelled unknown. Equipment purchases and exchange outputs are attached to their originating quest IDs.
+- `index.html`: the existing Quest Journal displays availability, quest prerequisites, separate access gates, deadline evidence status, item quantities/routes, hand-in and reward context, sources and caveats. The Daily Plan shows structured item routes for accepted/collected requests. Inventory displays the quest-linked acquisition route view.
+- `tests/smoke.cjs`: added regression assertions for all-69 relationship coverage, separate quantities, exchange order, deadline/access presentation and safe inventory rendering.
+- `README.md` and `ROADMAP.md`: updated to record the authorized implementation phase and first integration.
+- No new sources were added. Platform labels remain guide-reported and platform-unspecified where appropriate; this is not direct North American Switch verification. Seven-day spoiler protection remains in place.
+
+Next: verify the matching GitHub Actions run against the exact latest branch head, fix any failing regression, and review the rendered journal, daily plan and inventory. Do not restart the research audit or create a duplicate item catalogue.
+
+
 
 ## Quest research handoff — 2026-12-05
 
