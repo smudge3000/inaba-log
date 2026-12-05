@@ -1,12 +1,16 @@
-## Persona Database research checkpoint — 2026-12-05
+## Persona Database research checkpoint — 2026-12-04
 
-**Scope:** every applicable individual Persona form through base level 100. The correct full-form target is **226**: 205 standalone records in the Golden demon dataset plus 21 party-member forms represented by seven three-form chains. Do not expand beyond level 100 without approval.
+**Scope:** every applicable individual form through base level 100. The full target is **226 individual forms**: 205 standalone Golden records plus 21 party-member evolution forms. The pinned standalone roster reaches base level 93; there are no additional standalone records at levels 94–100 in that snapshot.
 
-**Current result:** all **205/205 standalone records** have profile-level structured reconciliation in sections 57–76. All **21/21 party forms** have source-based profile notes in section 69 (Fortune) and section 78 (the other six chains). Therefore all 226 individual forms have a profile-level research record. This is not final full-profile acceptance.
+**Current profile-level coverage:** **205/205 standalone + 21/21 party forms = 226/226 individual forms** have profile-level research records. This is not final full-profile acceptance and does not mean the database is complete.
 
-**Remaining gaps:** `statsm` remains uninterpreted because the pinned importer does not consume it; the Kamui Ice affinity is null in the pinned JSON but drain on the approved P4G profile page; individual-skill inheritance exceptions remain incomplete; exact encounter/floor evidence is not established for all standalone Personas; and direct North American Switch verification is unavailable.
+**Final shared-gap audit:** section 79 of PERSONA_DATABASE_RESEARCH.md has now investigated and dispositioned statsm, Kamui's Ice null-versus-drain conflict, the missing Golden Ailment inheritance row, individual-skill inheritance exceptions, dungeon/floor evidence, fusion-formula disagreements, skill-effect disagreements and platform limits.
 
-**Next exact task:** conduct a final all-226 gap audit. Investigate `statsm` only through approved source evidence or pinned model code; seek approved corroboration for the Kamui Ice disagreement; disposition the inheritance, encounter/floor and platform gaps. If no approved evidence resolves a field, leave it explicitly unresolved. Do not restart completed profile research or regenerate the 8,178 completed normal-fusion pairs. Do not modify canonical data, app/UI, tests, save structures, PRs or deployments.
+**Remaining limitations:** statsm has no decoder in the pinned importer; Kamui Ice remains disputed; the Golden inheritance matrix does not provide an Ailment row or a P4G individual-skill exception list; exact floor evidence remains incomplete for higher-level Shuffle Time pools; White Rider/Belial/Hachiman fallback counts remain disputed; Evade Physical, Evade Fire and Power Charge effects remain disputed; and direct North American Switch verification is unavailable. No profile is promoted to fully complete.
+
+**Next exact task:** do not repeat the shared gap audit. Reopen only a named unresolved claim if an already-approved source becomes newly accessible, a concrete contradiction is identified, or direct North American Switch evidence is supplied/authorized. Do not restart profile research or regenerate the 8,178 completed normal-fusion pairs. Do not modify canonical data, app/UI, tests, save structures, PRs or deployments.
+
+---
 
 ---
 
@@ -58,18 +62,17 @@ Do not search broadly for information already present. Do not discover new sourc
 
 ## Active research register
 
-### Persona database — 205 standalone records + 21 party forms
+### Persona database — 205 standalone records + 21 party forms (current status)
 
 - **Detailed evidence authority:** [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md), plus the linked category-specific recipe, skill and fusion research files.
 - **Research specification:** [PERSONA_RESEARCH_SPEC.md](PERSONA_RESEARCH_SPEC.md).
 - **Scope:** 205 standalone Golden Persona records plus 21 individual party evolution forms (seven three-form chains), for 226 individual forms total. The 23 Arcana Rank-10 reward Personas are a subset of the 205 standalone records; the party forms are additional. Preserve grouped rows versus individual forms exactly as the detailed register defines them.
-- **Current overall coverage:** historical 113/226 (110/205 standalone + 3/21 party forms).
-- **Active batch:** base levels 49–70.
-- **Current corrected batch denominator:** 58 roster rows / 60 individual forms.
-- **Current batch status:** 0 fully researched; 19 partially reviewed roster rows; 39 full row audits not yet started; 41 individual-form audits not yet started, including the two additional Fortune evolution forms.
+- **Current overall profile-level coverage:** 226/226 individual forms (205 standalone +21 party forms). This is not final acceptance.
+- **Active batch:** no new Persona range remains to extract; the current work is targeted disposition of unresolved evidence only.
+- **Current acceptance status:** no profile is promoted to fully complete; see section 79 of PERSONA_DATABASE_RESEARCH.md for the final shared-gap audit.
 - **Roster correction:** Loki is included as a partial row. Do not revert to the superseded 57-row / 59-form count.
 - **Existing work to reuse:** completed profile extraction, recipe derivation, skill crosswalks and source comparisons already recorded in the research log and linked research files. In particular, the existing 49–70 ArcanaFuse/VelvetCalc comparisons, recipe-list derivations, registered-roster crosswalks, source pool checks and inheritance-selection research are not fresh search tasks.
-- **Known unresolved work:** per-skill inheritance evidence and individual exceptions; profile-specific acquisition requirements and prerequisites; incomplete skill-definition details; remaining profile checklist fields; exact reconciliation of all 60 forms against the roster, 23 Rank-10 rewards and seven evolution chains. Consult the latest detailed sections before treating any item as open; this list is a topic index, not permission to redo completed subchecks.
+- **Known unresolved work:** raw party statsm semantics; Kamui Ice affinity; individual-skill inheritance exceptions and the missing Golden Ailment row; exact floor-level acquisition evidence where not supplied by approved sources; White Rider/Belial/Hachiman fallback counts; Evade Physical/Evade Fire/Power Charge effects; profile-specific source conflicts; and direct North American Switch verification. Reuse the final audit in section 79; do not repeat it without new evidence.
 - **Completion rule:** no profile is complete until every required checklist item is supported or explicitly resolved under the project evidence standard. Category eligibility is not proof that an individual skill transfers.
 
 ### Monthly calendar research
@@ -97,7 +100,7 @@ For each material new or revisited finding, record:
 A new chat should read the four core governing files and this ledger, then inspect only the relevant specification and evidence sections for the requested task. Do not dump or reread a large research log in full when section-level retrieval is sufficient. Search the repository's existing research notes first; use narrow section reads and targeted source checks. The user should not need to restate known project state or authorize reuse of already documented evidence.
 
 
-### Persona 49–70 latest reconciliation — 2026-12-04
+### Historical Persona 49–70 latest reconciliation — superseded 2026-12-05
 
 - The corrected denominator is **58 roster rows / 60 individual forms**. Section 50 of PERSONA_DATABASE_RESEARCH.md reconciles the 17 standalone level-49–55 forms, the grouped three-form Fortune row, and 40 standalone level-56–70 forms (including Loki).
 - The 23-entry Rank-10 reward crosswalk contributes only Loki to this band; Loki is part of the 205 standalone records. The seven party-member evolution chains contribute 21 additional individual forms; this band contains the three Fortune forms, which are 3/21 party forms. The 60-form batch remains 57 standalone +3 party forms.
@@ -108,7 +111,7 @@ A new chat should read the four core governing files and this ledger, then inspe
 - Next action: continue with Asura (level 86), then Helel (87), followed by Ardha and Zaou-Gongen (90), Izanagi-no-Okami (91) and Lucifer (93), following section 75's reconciliation pass. Reuse pinned Golden data and crosswalks; do not repeat completed level-49–84 profiles or regenerate completed normal fusion pairs. Preserve the documented source disagreements, Rank-10 gates, special-fusion ingredients and Magatsu-Izanagi triple-fusion gap. After these six remaining level-86–93 standalone records, audit the six remaining party evolution chains listed in section 70.2. Do not exceed level 100.
 
 
-### Persona 49–70 structured bulk cross-check — 2026-12-04
+### Historical Persona 49–70 structured bulk cross-check — superseded 2026-12-05
 
 - **New shared evidence:** section 52 of PERSONA_DATABASE_RESEARCH.md records a bulk extraction of all 57 standalone profiles from the already-registered Megaten Fusion Tool data repository, using upstream `master` head `0b207612f6cdcff092e62af16f5c355271a1d892`.
 - **Extracted fields:** identity, level, Arcana, five stats, eight raw resistance positions (seven standard affinities plus Almighty), inheritance label, starting skills and natural learn levels. All 57 records exist. All 145 distinct natural skill names occur in the structured base skill database; 17 have Golden override rows.
@@ -128,3 +131,6 @@ A new chat should read the four core governing files and this ledger, then inspe
 
 
 - **Full form coverage map:** section 55 now indexes evidence and named/shared blockers for all 60 forms (57 standalone plus three Fortune forms). It is a checklist triage map, not completion. Formal status remains 0 complete / 19 partially reviewed roster rows / 39 full row audits outstanding / 41 individual-form audits outstanding / 113 of 205 overall.
+
+
+**Historical-note warning:** The dated 49–70 entries below preserve research history and counts at the time they were written. Their old batch status and next-persona instructions are superseded by the current 226-form checkpoint and section 79. Do not follow those historical next actions.

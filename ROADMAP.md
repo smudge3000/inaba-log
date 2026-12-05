@@ -1,12 +1,12 @@
-## Current Persona Database research track — 2026-12-05
+## Current Persona Database research track — 2026-12-04
 
-The authorized target is **226 individual Persona forms**: 205 standalone Golden demon records plus 21 party-member evolution forms. The 205 standalone profiles are reconciled in sections 57–76; all 21 party forms have source-based profile notes in sections 69 and 78. This is profile-level reconciliation, not final full-profile acceptance.
+The authorized target is **226 individual Persona forms**: 205 standalone Golden demon records plus 21 party-member evolution forms. All 205 standalone profiles have structured profile-level reconciliation in sections 57–76; all 21 party forms have source-based profile notes in sections 69 and 78. This is profile-level research, not final full-profile acceptance.
 
 The pinned Golden roster reaches base level 93; no additional standalone records exist at levels 94–100. All party forms are also below level 100. Do not expand the level scope beyond 100.
 
-The next active task is a final all-226 gap audit: investigate `statsm` only through approved source evidence or pinned model code; seek approved corroboration for the Kamui Ice null-versus-drain conflict; disposition individual-skill inheritance exceptions, encounter/floor evidence and platform limitations. Preserve unresolved values where evidence is unavailable.
+**Final shared-gap audit: section 79 is complete as a disposition pass.** It confirms that statsm has no decoder in the pinned importer; Kamui Ice remains null-versus-drain; the Golden inheritance matrix has no Ailment row and no P4G per-skill exception list; exact floor evidence remains incomplete for higher-level Shuffle Time pools; White Rider/Belial/Hachiman fallback counts remain disputed; Evade Physical, Evade Fire and Power Charge effects remain disputed; and direct North American Switch verification is unavailable.
 
-Reuse section 56's pinned Aqiu384 baseline, sections 76–78 and existing card/fusion research. Do not restart profile research, regenerate the 8,178 completed normal-fusion pairs, or touch canonical data, application/UI, tests, save structures, PRs or deployments.
+Do not restart profile research, repeat the shared audit without new evidence, regenerate the 8,178 completed normal-fusion pairs, or touch canonical data, application/UI, tests, save structures, PRs or deployments. Reopen only a named issue if an already-approved source becomes newly accessible, a concrete contradiction is identified, or direct North American Switch evidence is supplied/authorized.
 
 ---
 

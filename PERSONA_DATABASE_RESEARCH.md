@@ -4825,3 +4825,86 @@ All 18 forms are party-specific records, not ordinary fusion Personas. The profi
 The six remaining party chains now have form names, Arcana/level, five displayed stats, form-specific affinity mapping, natural skill progression, Social Link reward skills, bike-skill metadata and party-only availability recorded. This is a substantial source-based form audit, but it does **not** complete the Persona Database: `statsm` is still uninterpreted; the Kamui Ice affinity conflicts; direct Switch verification is unavailable; and shared standalone gaps remain for individual-skill inheritance exceptions and exact encounter/floor evidence.
 
 Next exact task: investigate `statsm` only through existing approved source evidence or model code at the pinned revision; seek an approved corroborating P4G source for Kamui's Ice affinity; then run a final all-record audit that explicitly dispositions every unresolved field. If no approved evidence resolves a field, leave it marked unresolved. Do not claim completion by filling gaps with inference.
+
+
+## 79. Final all-226 shared evidence-gap audit — 2026-12-04
+
+This is a targeted disposition pass over the shared blockers identified after sections 76–78. It reuses the pinned Golden baseline and registered English-language sources only. No profile extraction, normal-fusion pair generation, new source discovery or direct Switch testing was repeated. The audit distinguishes a field that can be documented from a field whose underlying game value has been independently established.
+
+### 79.1 Party statsm: no supported decoder
+
+The pinned party importer/model path is conclusive about its own limits: the compendium model consumes the ordinary stats, steps, resists, skills, fusion, prereq and inherits fields, but does not read statsm, sesists or sfsists. The pinned display components do not construct alternate-form stat objects from those fields. No statsm decoder exists in the pinned revision; this supersedes older handoffs that proposed finding one in the importer.
+
+The approved P4G profile pages provide displayed stats for the individual forms, and GameRiv supplies relative stat modifiers for some evolved forms. Neither source maps those values back to the raw statsm vector or defines its semantics. The raw vector therefore remains preserved as structured source data with **unknown meaning**. Do not label it growth, maximum stats, a per-form stat array or a modifier table. The user-visible form stats remain sourced from the profile-page crosswalk in section 78, not inferred from statsm.
+
+**Disposition:** investigated and explicitly unresolved; no further importer-code search is warranted at the pinned revision.
+
+### 79.2 Kamui Ice affinity: disagreement remains
+
+The pinned Golden party record's sesists value for the Teddie chain is retained in section 77.4. Under the existing resistance-code crosswalk used in section 78, the Kamui form is read as Ice null. The approved [Megami Tensei Wiki Kamui page](https://megatenwiki.com/wiki/Kamui), in its explicit Persona 4 Golden subsection, lists Ice drain. The same page lists Electricity as weak and describes the other relevant affinities; its Ice value is a direct contrary claim, not an empty field.
+
+The already-approved [GameRiv P4G compendium](https://gameriv.com/persona-4-golden-all-personas/) lists Electricity as Kamui's weakness but does not provide an Ice resistance value for Kamui. That omission is not corroboration for either null or drain. No other eligible independent source in the registered English pool settles the conflict.
+
+**Disposition:** retain both values (pinned structured-field crosswalk: Ice null; P4G profile page: Ice drain). Do not silently choose one. No direct North American Switch verification exists.
+
+### 79.3 Inheritance: category screening is not individual-skill proof
+
+The registered [Megami Tensei Wiki Skill Inheritance page](https://megatenwiki.com/wiki/Skill_Inheritance) separates its Persona 4 and Persona 4 Golden matrices. The preceding Persona 4 matrix includes an Ailment row; the Persona 4 Golden matrix does not. Do not copy the Persona 4 row into Golden or treat the missing Golden row as an established zero-eligibility rule.
+
+The existing category screen in section 54 remains the correct limited result for the 57 standalone profiles it covers: 54 have a published Golden inheritance row, with 345 natural-skill occurrences category-compatible and 18 category-incompatible. Abaddon (7 occurrences), Nebiros (7) and Yurlungur (6) account for 20 Ailment-type occurrences whose category eligibility cannot be screened from that matrix.
+
+The same registered source does not enumerate P4G-specific individual-skill exclusions or receiver-specific exceptions. Its general exclusive-skill examples are not labelled as P4G rules. MTWildwood's P4G skill index and individual skill pages give categories/effects/progression, not a complete inheritance-exception list. A category-compatible result is therefore only a candidate, not proof of transfer.
+
+**Disposition:** the Ailment-row gap and the absence of a P4G per-skill exception list are explicitly documented limitations. Do not invent exceptions or promote category-compatible skills to guaranteed transferable skills.
+
+### 79.4 Dungeon and acquisition evidence: correct the floor-level scope
+
+The already-registered [GameFAQs Persona 4 Golden 100% Guide (Vita), Dungeons page](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/dungeons) is more granular than a dungeon-name index in one limited respect: its Yukiko's Castle Shuffle Time Persona pool is divided into 1–2F and 3–7F groups. This is a floor-band claim for that dungeon's Persona pools and should be retained where relevant to the early roster.
+
+For the higher-level profile audit, the same page's Heaven, Magatsu Inaba, Hollow Forest and Yomotsu Hirasaka Shuffle Time Persona sections provide dungeon-level pools without assigning each listed Persona to an individual floor or floor band. Its enemy table has separate enemy-floor entries; those enemy floors must not be transferred to the Shuffle Time Persona list. GameRiv and the registered Golden Persona roster provide dungeon/acquisition labels, not exact Persona floor locations. The pinned Aqiu384 Persona JSON has no dungeon/floor or encounter-rate fields.
+
+The GameFAQs guide is explicitly Vita-labelled (version 1.00, updated 2024-09-02). Its pool/floor claims are supplementary cross-platform Golden evidence, not direct North American Switch observation. Omitted Persona names are not proof of unavailability. Encounter rates and guaranteed appearance are not established.
+
+**Disposition:** preserve any supported dungeon-level pool and the limited Yukiko's Castle floor bands with their source scope. Exact floor/floor-band acquisition for the remaining higher-level dungeon-listed Personas is still unresolved; do not invent floors from enemy tables or other guides' dungeon names.
+
+### 79.5 Normal-fusion formula disagreement: keep the existing 8,178 pairs
+
+The existing recipe files remain unchanged. The 2,331 level-49–55 and 5,847 level-56–70 derived pairs use the documented strongest-available fallback when the calculated result level exceeds every normal Persona in the result Arcana. This interpretation matches all 38 published VelvetCalc counts in the 56–70 batch and reproduces the 88 existing in-repository recipe sets.
+
+The registered ArcanaFuse calculator wording instead treats a pairing as invalid when no result Persona of the target Arcana is in range. Under that no-fallback reading, the alternate counts remain:
+
+| Persona | VelvetCalc strongest-available fallback | ArcanaFuse no-fallback |
+|---|---:|---:|
+| White Rider | 526 | 296 |
+| Belial | 163 | 94 |
+| Hachiman | 187 | 124 |
+
+The existing IGN tie-breaker lookup was blocked, so the practical conflict has not been settled under the user's source policy. VelvetCalc explicitly says its fusion data is based on the Megaten Fusion Tool project; matching VelvetCalc and pinned-tool outputs are not independent witnesses. The chosen fallback is a reproducible working interpretation, not a direct Switch-verified formula.
+
+**Disposition:** retain the current 8,178 pairs and both formula interpretations/counts. Do not regenerate the pair sets or describe the fallback dispute as resolved.
+
+### 79.6 Skill-effect disagreements retained
+
+| Skill / profile context | Registered source claims | Disposition |
+|---|---|---|
+| Evade Physical | MTWildwood: Physical evasion ×3. VelvetCalc and the pinned Fusion Tool skill row: ×1.4. The Megami Tensei Wiki Kamui P4G page also describes the skill as tripling Physical evasion. | Preserve ×3 versus ×1.4. VelvetCalc and Fusion Tool share data ancestry; the additional Megami Tensei Wiki wording supports the ×3 side but does not provide direct Switch verification. |
+| Evade Fire (Atropos) | MTWildwood: Fire evasion ×3. VelvetCalc: ×1.4. | Preserve ×3 versus ×1.4; no permitted tie-breaker or direct Switch observation resolves it. |
+| Power Charge | MTWildwood: doubles the next Physical attack. VelvetCalc: ×2.5. | Preserve ×2 versus ×2.5; do not normalize the descriptions. |
+
+The registered IGN tie-breaker was not accessible for these claims in the previous checks. Do not treat an inaccessible page as support for either value. These effect disagreements remain separate from the Golden skill-row override comparisons in sections 52.3.1 and 76.4.
+
+### 79.7 Platform and profile-specific limitations
+
+No direct North American Nintendo Switch capture or reproducible Switch test has been supplied for these Persona records. The evidence pool has mixed provenance: the pinned Fusion Tool is structured third-party data; MTWildwood identifies its P4G dataset as Steam-based; GameFAQs is Vita-labelled; GameRiv is not platform-labelled; and the Megami Tensei Wiki profile pages are English P4G reference pages rather than Switch capture. Broad Switch-port parity reviews do not establish each profile field.
+
+Continue to preserve the already-recorded profile-specific disagreements and limitations in sections 57–78, including Tam Lin's single-source skill progression, Sukuna-Hikona's competing base stats, Ardha and Zaou-Gongen affinity disagreements, Yatsufusa's level discrepancy, acquisition-route conflicts, skill-name/page-coverage omissions, and special-fusion/fusion-formula caveats. This shared audit does not overwrite or collapse those individual records.
+
+### 79.8 Final audit disposition
+
+- **226/226 individual forms:** profile-level research records exist (205 standalone plus 21 party evolution forms).
+- **Pinned data foundation:** revision and file/importer SHAs remain reproducible under section 56; party import/display limitations are established under section 77.
+- **Shared evidence gaps:** each requested gap has now been investigated and explicitly dispositioned, but several underlying values remain unresolved.
+- **No completion promotion:** no claim is made that all 226 profiles satisfy every required field with independently corroborated gameplay evidence. The Persona Database remains **research-incomplete** under the current standard.
+- **Work boundaries:** no canonical gameplay data, application/UI, tests, fixtures, save structures, PRs, merges or deployments were changed. No normal fusion pairs were regenerated. No new source site, language or video source was introduced.
+
+**Next exact task:** do not repeat this shared audit. Reopen only a named unresolved claim if an already-approved source becomes newly accessible, a concrete source contradiction is found, or direct North American Switch evidence is supplied/authorized. Otherwise preserve the unresolved statuses and wait for the user to authorize any source-policy change or later implementation phase.

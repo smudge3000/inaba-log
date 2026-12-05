@@ -4,7 +4,7 @@
 
 The Persona research scope covers every applicable individual form through base level 100, including normal fusion, fixed special fusion, Social Link reward unlocks and party-member alternate/evolution forms. The pinned Golden standalone dataset contains 205 records; seven party-data records represent 21 additional individual forms. The full target is therefore 226 individual forms. The highest standalone base level is 93 and all party forms are below level 100; do not invent records for levels 94–100 or expand beyond level 100 without explicit approval.
 
-The profile-level structured reconciliation covers all 205 standalone records (sections 57–76) and all 21 party forms across seven evolution chains (sections 69 and 78). This is not final full-profile acceptance. The pinned importer does not decode `statsm`; preserve it as unresolved and retain the Kamui Ice affinity conflict. Preserve unresolved individual-skill inheritance, encounter/floor, platform and source-conflict limitations. No canonical data, application/UI, tests, save structures, PRs or deployments are authorized by this research-only scope.
+The profile-level structured reconciliation covers all 205 standalone records (sections 57–76) and all 21 party forms across seven evolution chains (sections 69 and 78). Section 79 records the final shared-gap audit. This is not final full-profile acceptance: statsm, Kamui Ice, individual-skill inheritance, higher-level encounter/floor evidence, fusion/skill conflicts and direct Switch verification remain unresolved where the approved sources cannot establish them. No canonical data, application/UI, tests, save structures, PRs or deployments are authorized by this research-only scope.
 
 
 

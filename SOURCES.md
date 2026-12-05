@@ -3790,3 +3790,17 @@ The already-approved [GameRiv all-Personas table](https://gameriv.com/persona-4-
 ## Roster denominator reconciliation — 2026-12-05
 
 The pinned Golden demon dataset contains 205 standalone records. The separate party dataset contains seven chain records, each representing three individual forms (21 total). The full research target is therefore 226 individual forms. This agrees with the already-approved [GameRiv P4G compendium count](https://gameriv.com/persona-4-golden-all-personas/), which reports 226 recruitable Personas. Keep the 205 standalone-record denominator separate from the 21 party-form denominator; never count a three-form chain as one individual form or add the seven JSON rows as though each were one form.
+
+
+## Final Persona shared-gap source audit — 2026-12-04
+
+This is a claim-level recheck of sources already registered above. No source site, language or source class was added.
+
+- **Party importer / statsm:** section 77's pinned Aqiu384 model path confirms that the importer does not consume statsm, sesists or sfsists. The already-approved GameRiv P4G compendium supplies some relative evolved-form stat modifiers but does not define or map the raw vector. Keep statsm uninterpreted.
+- **Kamui Ice:** the [Megami Tensei Wiki Kamui page](https://megatenwiki.com/wiki/Kamui) has an explicit Persona 4 Golden section and lists Ice drain. The pinned Golden party-field crosswalk in section 78 reads Kamui Ice as null. GameRiv lists Electricity as weak but does not state Kamui's Ice affinity. This does not resolve the null/drain conflict; the GameRiv omission is not corroboration.
+- **Inheritance:** the [Megami Tensei Wiki Skill Inheritance page](https://megatenwiki.com/wiki/Skill_Inheritance) shows separate Persona 4 and Persona 4 Golden matrices. The Persona 4 table has an Ailment row; the Golden table does not. The Golden section documents manual selection, skill-count thresholds and category eligibility, but not a P4G individual-skill/receiver exception list. Keep the 20 Ailment-type occurrences on Abaddon, Nebiros and Yurlungur unresolved at category level.
+- **Dungeon floors:** the [GameFAQs Vita Dungeons page](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/dungeons) contains floor-band Shuffle Time Persona pools for Yukiko's Castle (1–2F and 3–7F). Its higher-level Heaven, Magatsu Inaba, Hollow Forest and Yomotsu Hirasaka Persona pools are dungeon-level lists without individual Persona floor bands. Do not confuse the page's enemy-floor table with its Shuffle Time Persona lists. The guide is Vita-labelled, not direct North American Switch evidence.
+- **Fusion formula:** the existing ArcanaFuse-versus-VelvetCalc fallback disagreement remains as recorded in the two recipe research files. White Rider: 296 versus 526; Belial: 94 versus 163; Hachiman: 124 versus 187. IGN access remains blocked; no count or pair set was changed.
+- **Skill effects:** the existing MTWildwood-versus-VelvetCalc conflicts remain: Evade Physical ×3 versus ×1.4, Evade Fire ×3 versus ×1.4, and Power Charge ×2 versus ×2.5. The Megami Tensei Wiki Kamui P4G page also describes Evade Physical as tripling evasion, supporting the ×3 source side but not providing direct Switch capture.
+
+All claims retain their source-platform limitations. No direct North American Nintendo Switch capture was established.

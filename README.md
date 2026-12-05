@@ -1,16 +1,16 @@
-## Persona Database research — current checkpoint (2026-12-05)
+## Persona Database research — current checkpoint (2026-12-04)
 
-**TL;DR:** The full roster target is **226 individual forms**: 205 standalone Golden Persona records plus 21 party-member evolution forms. The 205 standalone records are reconciled, and all 21 party forms now have source-based profile notes. The database is not yet fully complete because shared evidence gaps and two party-data issues remain.
+**TL;DR:** All 226 individual Persona forms now have profile-level research records. We have also audited the shared evidence gaps. Some facts still cannot be confirmed from the approved sources, so the database is **not complete yet**.
 
 - Standalone structured profiles: **205/205** (research sections 57–76).
 - Party forms: **21/21** across seven three-form chains (Fortune in section 69; the other six chains in section 78).
 - Full individual-form scope: **226/226 profile-level reconciliations**. This is not a full acceptance/completion claim.
 - The pinned Golden dataset's highest standalone base level is 93; all party forms are also below level 100. No records need to be invented for levels 94–100, and no scope beyond level 100 is authorized.
-- Aqiu384 Golden data is pinned at commit `0b207612f6cdcff092e62af16f5c355271a1d892`; file and importer SHAs are in section 56 and section 77.
-- Remaining gaps: `statsm` meaning unresolved; Kamui Ice null-versus-drain conflict; individual-skill inheritance exceptions; exact encounter/floor evidence; direct North American Switch verification.
+- Aqiu384 Golden data is pinned at commit 0b207612f6cdcff092e62af16f5c355271a1d892; file and importer SHAs are in section 56 and section 77.
+- Section 79 records the final shared-gap audit. Remaining unresolved matters include statsm, Kamui Ice, individual inheritance exceptions, incomplete floor-level acquisition evidence, three fusion fallback counts, skill-effect disagreements and direct North American Switch verification.
 - Do not regenerate the 8,178 completed normal-fusion pairs. Do not change canonical data, app/UI, tests, save structures, PRs or deployments.
 
-See [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md) sections 56–78 and [RESEARCH_LEDGER.md](RESEARCH_LEDGER.md) for provenance and the next exact audit.
+See [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md) sections 56–79 and [RESEARCH_LEDGER.md](RESEARCH_LEDGER.md) for provenance and the next exact task.
 
 ---
 
@@ -30,7 +30,7 @@ See [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md) sections 56–7
 
 This closes December's current research/readiness work with its evidence limitations visible. It does not authorize the separate player-informed UI/content phase; wait for the user's explicit task/authorization before starting that work.
 
-> **Status precedence (2026-12-04):** December 2011 is CLOSED under the closure summary above, with documented evidence limitations. Older December Phase 2 checkpoints retained below are historical snapshots and are superseded by that closure record. Do not treat their stale OPEN / NOT PASSED wording or old gap counts as current. Manual accessibility/browser QA remains a separate outstanding follow-up; it does not reopen December. The active workstream is the all-205 Persona database research described below.
+> **Status precedence (2026-12-04):** December 2011 is CLOSED under the closure summary above, with documented evidence limitations. Older December Phase 2 checkpoints retained below are historical snapshots and are superseded by that closure record. Do not treat their stale OPEN / NOT PASSED wording or old gap counts as current. Manual accessibility/browser QA remains a separate outstanding follow-up; it does not reopen December. The active workstream is the all-226 Persona database research described below.
 
 ---
 
@@ -62,11 +62,11 @@ A one-pass extraction from the already-registered Megaten Fusion Tool repository
 
 ## Active Persona Database Research — current state (2026-12-05)
 
-The research target is all **205 standalone Persona 4 Golden records** through base level 100. The pinned Golden dataset contains 205 records and reaches base level 93; there are no additional standalone records at levels 94–100 in that snapshot. Do not expand beyond level 100 without approval.
+The research target is **226 individual forms**: 205 standalone Golden records plus 21 party evolution forms, through base level 100. The pinned standalone dataset reaches level 93; no records need to be invented for levels 94–100.
 
-**Profile-level structured reconciliation: 205/205.** Sections 57–76 of [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md) preserve the completed work for levels 1–84 and reconcile the final six level-86–93 records. This is not a final full-profile acceptance claim. Shared gaps remain for individual-skill inheritance exceptions, exact encounter/floor evidence, direct North American Switch verification and source disagreements.
+**Profile-level research records: 226/226.** Sections 57–76 cover the 205 standalone records; sections 69 and 78 cover all 21 party forms. Sections 77–79 document importer limits and the final shared-gap audit. This is not final full-profile acceptance. See section 79 for unresolved evidence and the rule against repeating the completed audit.
 
-Six party-member evolution chains remain to be audited separately from the 205 standalone count; the Fortune chain is already covered. The next task is to decode the pinned Golden party-data fields using the actual importer/model path, then audit every form in the six remaining chains. See section 56.6 and the exact handoff in section 76 of the research log.
+No further Persona range extraction is pending. Reopen a named issue only if an already-approved source becomes newly accessible, a concrete contradiction is found, or direct North American Switch evidence is supplied/authorized. Keep the research-only restrictions in force.
 
 Reuse the pinned Aqiu384 data revision and all existing profile, skill-card and fusion research. Do not regenerate the 8,178 completed normal-fusion pairs. No canonical data, application/UI, tests, save structures, PRs or deployments are authorized.
 
