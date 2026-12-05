@@ -2,7 +2,7 @@
 
 The full 205-record standalone Persona roster has now received profile-level structured reconciliation through the authorized base-level-100 ceiling. The pinned Golden dataset's maximum base level is 93, so levels 94–100 contain no additional standalone records in this snapshot. This is not final full-profile acceptance: individual-skill inheritance exceptions, exact encounter/floor evidence, direct North American Switch verification and source disagreements remain visible.
 
-The Aqiu384 data revision, all file/importer SHAs and compact-field decoding rules are recorded in section 56 of `PERSONA_DATABASE_RESEARCH.md`. Sections 57–76 contain the reconciled profile work. The six remaining party-member evolution chains are a separate next audit; their party-specific fields must be decoded from the actual importer/model path rather than inferred. Reuse existing recipes and crosswalks; do not regenerate the 8,178 completed normal-fusion pairs.
+The Aqiu384 data revision, all file/importer SHAs and compact-field decoding rules are recorded in section 56 of `PERSONA_DATABASE_RESEARCH.md`. Sections 57–76 contain the reconciled profile work. The six remaining party-member evolution chains are a separate next audit; the pinned importer/model does not decode the extra party fields; use already-approved English P4G profile sources to map forms without guessing. Reuse existing recipes and crosswalks; do not regenerate the 8,178 completed normal-fusion pairs.
 
 ---
 

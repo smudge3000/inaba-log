@@ -2,7 +2,7 @@
 
 The standalone Persona profile reconciliation has reached **205/205** through the authorized base-level-100 ceiling. The pinned Golden roster's highest base level is 93; there are no additional standalone records at levels 94–100. This is a profile-level reconciliation checkpoint, not a full database-completion claim.
 
-The next active task is the six remaining party-member evolution chains, separate from the 205 standalone denominator. First inspect the pinned party-data importer/model path and decode `statsm`, `sesists`, `sfsists` and the party-specific skill encodings. Then audit all individual forms for stats, affinities, skills, Social Link reward skills and progression prerequisites. Preserve the already-completed Fortune chain.
+The next active task is the six remaining party-member evolution chains, separate from the 205 standalone denominator. The pinned importer/model audit is complete: it does not decode `statsm`, `sesists`, `sfsists` or the gameplay meaning of B/S skill codes. Use already-approved English P4G profile sources to map each form and compare raw fields only where evidence supports it. Then audit all individual forms for stats, affinities, skills, Social Link reward skills and progression prerequisites. Preserve the already-completed Fortune chain.
 
 Reuse section 56's pinned Aqiu384 baseline, section 76's final standalone reconciliation and the existing card/fusion work. Do not restart levels 1–84, regenerate the 8,178 completed normal-fusion pairs, or touch canonical data, application/UI, tests, save structures, PRs or deployments. Do not exceed level 100.
 

@@ -5,7 +5,7 @@
 - Standalone profile-level reconciliation: **205/205** (sections 57–76 of `PERSONA_DATABASE_RESEARCH.md`).
 - Levels 1–48 are preserved; levels 49–70 are reconciled in sections 57–69; levels 71–84 in sections 71–75; the final six level-86–93 records in section 76.
 - Aqiu384 Golden data is pinned at commit `0b207612f6cdcff092e62af16f5c355271a1d892`; file and importer SHAs plus decoding rules are in section 56.
-- Six remaining party evolution chains are outside the 205 standalone count. Their party-specific stat/resistance/skill encodings remain unresolved pending importer-path research.
+- Six remaining party evolution chains are outside the 205 standalone count. The pinned importer/model has been audited and does not decode the extra party fields; the next task is source-based form mapping without guessing.
 - Remaining shared limitations: individual-skill inheritance exceptions, exact encounter floors/conditions, direct North American Switch verification and named source disagreements.
 - Do not regenerate the 8,178 completed normal-fusion pairs. Do not change canonical data, app/UI, tests, save structures, PRs or deployments.
 

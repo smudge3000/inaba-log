@@ -2934,24 +2934,42 @@ Additional importer rules:
 - A target of `-` is rendered as Self.
 - A third `c` value other than `-` is imported as a card donor. This is the Chagall donor field, not a complete statement of every acquisition route or first-acquisition method.
 
-### 56.6 Party-only fields that remain unresolved
+### 56.6 Party-only fields and the actual importer/model path
 
-The Golden party records include fields such as `statsm`, `sesists`, `sfsists`, and skill values such as `5118` and `3417`. The inspected generic Persona import path consumes `stats`, `steps`, `resists`, and the `skills` map; it does not decode `statsm`, `sesists`, or `sfsists` into separate form profiles. The generic skill path preserves the supplied numeric skill value rather than explaining party-specific high-number encodings.
+The pinned party-data layer is now checked against the complete P4G import/display path. The exact file and code SHAs are recorded in section 77.
 
-Therefore:
+- `compendium.module.ts` loads base party data and, for P4G Golden, appends `GOLDEN_PARTY_DATA_JSON` after the base demon and Golden demon maps.
+- The shared `Compendium` model iterates each map in order and assigns each record by name, so the Golden party record replaces the same-name base party record in the resulting compendium.
+- The model explicitly reads `stats`, `steps`, `resists`, `skills`, `fusion`, `prereq` and `inherits`. It does **not** read `statsm`, `sesists` or `sfsists`.
+- `DemonEntryComponent` passes the generic `stats`, `growths`, `resists` and `skills` fields to the display components. The stats component renders the supplied growth array; the resistance component renders the single decoded `resists` array. No separate evolved-form stat/resistance display path is present in this importer.
+- The skill map is passed through as a name-to-number map. The skill list assigns that number directly to `skill.level`; the `SkillLevelToStringPipe` only formats it for display.
 
-- Do not infer which stat/resistance arrays belong to which evolved form from field names alone.
-- Do not treat party-specific high-number skill values as natural level-up levels.
-- Keep the existing section 27 source-derived form notes separate.
-- Decode party-specific progression only after the relevant code path and field semantics are explicitly established. Until then, mark those fields unresolved rather than filling them by analogy.
+The pinned `SkillLevelToStringPipe` implements this exact rule: values below 2 display as `Innate`; values below 120 display as the literal number; values of 120 or more display as two characters calculated from `String.fromCharCode(floor(value / 100) + 32)` and `String.fromCharCode(value % 100 + 32)`. Thus the party markers format as follows:
+
+| Raw value | Display code |
+|---:|---|
+| 3417–3421 | B1–B5 |
+| 5118–5122 | S2–S6 |
+| 5124 | S8 |
+| 5188 | Sx |
+| 5189 | Sy |
+
+This is a display-format decoder only. The pinned code does not define what the B/S groups mean in game terms, so do not label them as Social Link ranks, bike ranks, form ranks or skill levels without independent source evidence.
+
+Consequences:
+
+- `statsm`, `sesists` and `sfsists` remain raw structured fields with unknown semantics in the pinned importer. Do not infer their meanings from field names.
+- The base `resists` field is decoded by the generic model. The later-form strings are not.
+- The Golden `skills` map contains both natural-level entries and encoded marker entries. The display code exposes marker labels, not their gameplay source/category.
+- Use the registered P4G profile pages to map individual forms and named skills where explicit evidence exists. Keep the raw JSON values alongside any source-based mapping; do not pretend that the upstream tool itself performs that mapping.
 
 ### 56.7 Research consequence and next work
 
-The structured baseline is now pinned and its relevant standalone Persona, skill, resistance and fusion fields are decoded from the actual importer/model code. Reuse it for extraction and targeted comparison; do not manually transcribe those same structured facts again.
+The standalone Persona extraction baseline is pinned and decoded. All 205 standalone records now have profile-level structured reconciliation through the authorized level-100 ceiling (the highest base level in the pinned roster is 93). This is not final full-profile acceptance.
 
-This does **not** complete the active 49–70 batch. The current reconciled status remains 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding, and 113/205 overall coverage. The next work is to close only the remaining profile checklist fields and named evidence gaps in the existing 49–70 batch. In particular, the structured JSON does not supply dungeon floors, encounter conditions, independent Switch verification, a complete individual-skill inheritance exception list, or full normal recipe-pair evidence for high-count results.
+The six remaining party-member evolution chains require source-based form audits. The upstream importer does not define the extra party fields, so the next task is to cross-reference each individual form against already-approved English P4G sources, compare its stats/affinities/natural progression/Social Link reward skills and preserve disagreements. Do not infer form mappings from `statsm`, `sesists`, `sfsists` or B/S display codes. The Fortune chain is already audited in section 69. Keep optional activities metadata-only and do not include scene/dialogue/action/outcome details.
 
-After the 49–70 batch satisfies the full profile checklist, continue in ascending base-level order through the requested level-100 ceiling. Do not begin a new level band by skipping the unfinished 49–70 work. Preserve the existing 1–48 research, all 49–70 evidence, the 23-entry Rank-10 reward crosswalk, and the seven party evolution chains. No canonical data, app/UI, tests, save structures, PRs or deployments are authorized by this research update.
+No canonical data, app/UI, tests, save structures, PRs or deployments are authorized by this research update.
 
 
 ## 57. Level 49–50 profile reconciliation — Throne, Yatsufusa, Kali and Ganesha (2026-12-04)
@@ -4647,3 +4665,89 @@ The six remaining party-member evolution chains are a separate audit track outsi
 - Kintoki-Douji → Kamui → Kamui-Moshiri
 
 The next exact task is to audit those six chains against the pinned `golden-party-data.json` and the relevant importer/model path. Section 56.6 explicitly leaves `statsm`, `sesists`, `sfsists` and party-specific high-number skill encodings unresolved; do not infer their meaning from field names. Determine the actual decoding path first, then reconcile each individual form's stats, affinities, natural progression, Social Link reward skills and acquisition/progression metadata. Keep the six chains separate from the 205 standalone denominator and preserve the no-scene/dialogue/action/outcome spoiler boundary.
+
+
+## 77. Party-data importer audit and six remaining evolution chains — 2026-12-05
+
+This section records the actual pinned upstream code path for party records and the resulting limits on what can be decoded. It supersedes any older handoff that says the next step is to find an importer decoder for `statsm`, `sesists` or `sfsists`: no such decoder exists in the pinned revision.
+
+### 77.1 Pinned files and model/display code
+
+Upstream repository: `aqiu384/megaten-fusion-tool`  
+Pinned commit: `0b207612f6cdcff092e62af16f5c355271a1d892`
+
+| File | Blob SHA |
+|---|---|
+| `src/app/p4/data/party-data.json` | `cf07b6db9645b8d88d7759c186726892efc76e86` |
+| `src/app/p4/data/golden-party-data.json` | `3a710bf14bc4807a1f6fcb31c400d34655a98bb2` |
+| `src/app/p4/compendium.module.ts` | `f3dbebb07bdfffa5f919c9667418b472c25a61bd` |
+| `src/app/pq2/models/compendium.ts` | `21598aa0ed1bc72d11a0f18116192ef55999f0cb` |
+| `src/app/pq2/models.ts` | `9d0f8d6b225b1424c2ae61a4b7806e9b055c51be` |
+| `src/app/pq2/models/skill-importer.ts` | `9760965d148c28fa351cbe83dc21dee6d3b237a8` |
+| `src/app/pq2/components/demon-entry.component.ts` | `9a7ae6774b1a762f20a400a0d9da1ad8062109c9` |
+| `src/app/compendium/components/demon-stats.component.ts` | `00d4e5866fd8d30537284eb2d546dfa4441108c6` |
+| `src/app/compendium/components/demon-resists.component.ts` | `03bd42a7da8810025e38da3feaad4f2bfc6c34ea` |
+| `src/app/compendium/components/demon-skills.component.ts` | `a21e80652ce0b22a3c781e0871a26c577f752d4f` |
+| `src/app/compendium/components/demon-inherits.component.ts` | `2d3204bbe38ee5c55333e08c57bdc72ff94c8e4d` |
+| `src/app/compendium/components/smt-skill-list.component.ts` | `94e79877d5563b48bbffdda5a60534db6d748608` |
+| `src/app/compendium/pipes.ts` | `0da4c3fe2791cab6b81c983a64fc84bd44f52dac` |
+
+### 77.2 What the code actually consumes
+
+The P4G module's Golden compendium data array is ordered as base demon data, Golden demon data, then Golden party data. The shared model iterates these maps and assigns each Persona by name; the later Golden party entry therefore replaces the same-name base party entry.
+
+The shared model reads the ordinary `stats`, `resists`, `skills`, `fusion`, `prereq` and inheritance fields. It stores `steps` as growths for ordinary demons. It does not read `statsm`, `sesists` or `sfsists`. The UI receives the resulting generic `stats`, `growths`, `resists` and `skills`; no alternate-form profile objects are constructed from the extra party fields.
+
+The resistance decoder processes only `resists` (and a separate `ailments` field when present). The later-form resistance strings are not parsed by this code path. The model also has no party-form-specific stat component that consumes `statsm`.
+
+### 77.3 Special party skill-number formatting
+
+The shared skill list copies each number in the Persona's `skills` map directly to `skill.level`. The `SkillLevelToStringPipe` formats values as:
+
+- `0.1` through values below 2: `Innate`.
+- Values 2–119: literal numeric level.
+- Values 120 and above: a two-character code from the exact character arithmetic documented in section 56.6.
+
+Observed Golden party marker values therefore display as B1–B5, S2–S6, S8, Sx and Sy. The pinned code establishes this display encoding only. It does not define the gameplay meaning of the code families. Keep the raw values and formatted labels; do not infer that they identify Social Link, bike, evolution, or other reward categories without a separate approved source.
+
+### 77.4 Seven party records and raw extra fields
+
+The pinned party datasets contain seven named party records, not one separate JSON record per evolved form. The Fortune record is covered in section 69. The other six are the remaining chain audit.
+
+| Initial party record / chain | Golden level and base stats (St/Ma/En/Ag/Lu) | Raw `statsm` | Raw `resists` | Raw `sesists` | Raw `sfsists` |
+|---|---|---|---|---|---|
+| Himiko → Kanzeon → Kouzeon | 34; 15/25/20/21/24 | 15/25/20/21/24 | `--------` | `--------` | `--------` |
+| Jiraiya → Susano-o → Takehaya Susano-o | 3; 4/3/2/4/4 | 69/68/67/68/33 | `---ws---` | `-s-wn---` | `-n-wd---` |
+| Kintoki-Douji → Kamui → Kamui-Moshiri | 35; 24/25/20/22/16 | 60/74/54/62/49 | `--sw----` | `--nws-s-` | `--dwn-n-` |
+| Konohana Sakuya → Amaterasu → Sumeo-Okami | 15; 8/15/11/8/10 | 38/89/60/58/59 | `-sw-----` | `-nws----` | `-dwn----` |
+| Sukuna-Hikona → Yamato Takeru → Yamato Sumeragi | 55; 32/38/32/40/31 | 66/70/46/72/51 | `-----ss-` | `-s---nn-` | `-n---rr-` |
+| Take-Mikazuchi → Rokuten Maoh → Takeji Zaiten | 25; 20/11/17/15/14 | 93/33/80/58/35 | `---sw---` | `---nw---` | `s--dw---` |
+| Tomoe → Suzuka Gongen → Haraedo-no-Okami | 4; 4/4/4/2/3 | 71/57/51/69/53 | `-ws-----` | `-wn--s--` | `-wd--n--` |
+
+The stat order is defined by the pinned configuration. The raw fields above are transcribed without assigning a form meaning. Section 69 contains the Fortune chain's independent profile-page mapping; do not generalize that mapping to the other six chains without matching form-specific source evidence.
+
+### 77.5 Base-versus-Golden party-record differences
+
+All seven party records have a same-name base and Golden record, and all seven differ in their skill maps. Golden party data adds `sfsists` for every record. Across the seven records:
+
+- Jiraiya: Golden level changes 4 → 3 and base stats change 5/3/3/5/4 → 4/3/2/4/4. Its `statsm`, `resists` and `sesists` remain unchanged.
+- Tomoe: Golden level changes 6 → 4 and base stats change 5/5/6/3/4 → 4/4/4/2/3. Its `statsm`, `resists` and `sesists` remain unchanged.
+- Konohana Sakuya: base level and base stats remain unchanged; the Luck value in `statsm` changes 58 → 59.
+- Himiko: base level and base stats remain unchanged; Golden `statsm` changes from 44/73/52/64/67 to 15/25/20/21/24.
+- Kintoki-Douji, Take-Mikazuchi and Sukuna-Hikona: base level, base stats and `statsm` remain unchanged, but their Golden skill maps differ from base.
+- For all seven, `resists` and `sesists` are the same between base and Golden records; `sfsists` is supplied by Golden data.
+
+These differences are direct structured-record comparisons, not explanations of why a particular game form has those values. Do not interpret the changed `statsm` values as growth, maximum stats or an evolved-form stat array without independent evidence.
+
+### 77.6 Next exact research task
+
+The upstream importer/model audit is complete: it does not decode the extra party fields. The next work is therefore **source-based form reconciliation**, not further guessing at the JSON names:
+
+1. Reuse only approved English-language sources already in `SOURCES.md` to inspect each of the six remaining party chains, form by form.
+2. Record each form's name, Arcana, displayed level, five stats, affinities, natural skill progression and any Social Link reward skills as separate evidence categories.
+3. Compare the source-reported forms with the raw `resists`, `sesists`, `sfsists` and `statsm` values. Map a field to a form only when the profile sources actually support the match.
+4. Preserve any disagreement in base stats, form modifiers, resistance rows or progression levels. Do not extrapolate the Fortune mapping to another chain.
+5. Keep the special B/S skill codes raw unless an approved source explains their meaning. Use named profile-page evidence for the natural and reward skill lists.
+6. Keep optional activities metadata-only and do not include scene/dialogue/action/outcome details. No exact Switch verification is available unless a source explicitly establishes it.
+
+The Fortune chain remains audited in section 69. The six chains in section 77.4 are the exact remaining party-form scope. Do not claim the Persona Database is complete until those forms and the shared standalone evidence gaps have been audited.
