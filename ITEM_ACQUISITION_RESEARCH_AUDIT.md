@@ -82,7 +82,7 @@ These are examples of already documented practical chains, not a claim that the 
 | Q60 — Samegawa Guardian | Use an Inaba Jewel Beetle as bait at Samegawa River, catch the Guardian and show it to Daidara. | Weather/time reports conflict or are omitted by some guides. Date claims also conflict. |
 | Q61 — Pet request continuation | Collect five different fish and feed the cat across five separate days. | Keep this five-day collection route separate from Q60's Guardian hand-in and from other Guardian exchanges. |
 | Q66 — Animal Slippers | Sell eight Bloody Hides to Daidara to unlock Vidar's Boots; buy the boots; trade them to the Practice Building apprentice for Animal Slippers; hand in the slippers. | The requested item, shop unlock, purchase, apprentice exchange and quest reward (Fighter Armor) are separate stages. |
-| Q67 — Animal Paw | Trade a Samegawa Guardian at Shiroku Pub for a Mondo Stone; use the Mondo Stone with eight Magatsu Xandrites in the Pub exchange to obtain Animal Paw; hand in Animal Paw. | Animal Paw is the requested/hand-in item; Magical Armor is the quest reward. The core reward field currently says “Magical Armor + Animal Paw”, so the field semantics need reconciliation. |
+| Q67 — Animal Paw | Trade a Samegawa Guardian to the Lady in White near Tatsuhime Shrine at night for Mondo Stone; take Mondo Stone + 8 Magatsu Xandrite to Shiroku Pub at night for Animal Paw. | Animal Paw is obtained through the Pub exchange and shown to Kashiwagi; RPG Site lists both Magical Armor and Animal Paw in its reward summary, while GameRiv/Final Weapon list Magical Armor only. Preserve the source/field disagreement. |
 
 ### Other important item findings
 
@@ -241,7 +241,7 @@ This crosswalk reuses only sources already registered in SOURCES.md. RPG Site an
 
 ### 8.7 Remaining crosswalk work and classification
 
-**Research gaps:** exact item-drop floors/conditions and repeatability where sources are silent; Q34's five-versus-ten Thick Hide requirement; Q60 Guardian weather/time/consumption and Q15/Q60/Q67 combined count; Q66 Jotun of Blood floor conflict (RPG Site Heaven 8F; GameRiv Heaven 8–9F); Q67 exchange repeatability and stock/access conditions; Q38 seedling quantity/yield; item-drop floors for Daidara materials not covered by existing sources; Guardian alias/consumption/repeatability; Pub availability for rows marked '?'; and remaining item-bearing quest claims not yet transcribed into this crosswalk.
+**Research gaps:** exact item-drop floors/conditions and repeatability where sources are silent; Q34's five-versus-ten Thick Hide requirement; Q60 Guardian weather/time/consumption and Q15/Q60/Q67 combined count; Q66 Jotun of Blood floor conflict (RPG Site Heaven 8F; GameRiv Heaven 8–9F); Q67 exchange repeatability and stock/access conditions; Q38 seedling quantity/yield; item-drop floors for Daidara materials not covered by existing sources; Guardian consumption/reuse/repeatability and Q60 weather/time conflict; Pub availability for rows marked '?'; and remaining item-bearing quest claims not yet transcribed into this crosswalk.
 
 **Data-integration gaps:** stable item identity/alias links; shared-item dependency edges across quests and equipment; separation of requested item, intermediate exchange input/output, sale-to-unlock material, purchased equipment, hand-in and final reward; and explicit state/order constraints for Q47/Q51 and Q60/Q67. These facts exist in prose but not as a complete relationship model.
 
