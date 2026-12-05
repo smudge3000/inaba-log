@@ -1181,3 +1181,18 @@ The published side-by-side preview remains v0.8.29; production root remains v0.8
 
 
 **Latest exact-head verification:** GitHub Actions #2712 [run 47565749224](https://github.com/smudge3000/p0gger0n1/actions/runs/47565749224) passed on candidate/docs HEAD `96b34cf7fad5dba425a0ae9379743e3637c0c1a9`: smoke **1126/1126**, preview integrity **24 scripts / 30 offline assets**, and desktop/mobile browser QA succeeded. The run includes the final mobile activity and collapsed-candidate checks.
+
+
+## v0.8.30 published preview and next usability direction — 2026-12-05
+
+**TL;DR:** v0.8.30 is now published as a separate GitHub Pages preview for hands-on review. The production root remains v0.8.25.
+
+- Preview: https://smudge3000.github.io/p0gger0n1/preview/v0.8.30/
+- Main publication commit: `235d8b80cdb2b483f3f631b8f3b9240b2a4ab697`; Pages deployment #147 (run `47566848977`) succeeded.
+- Only `preview/v0.8.30/` was added to main. The root `index.html` remains v0.8.25 and the root service-worker cache remains `inaba-web-v0825-daily-walkthrough-priority-1`.
+- Candidate verification remains Actions #2713 (run `47565923065`) on research HEAD `239c8f31682db028e2385549331c058718058890`: 1126/1126 smoke checks, preview integrity 24 scripts / 30 offline assets, desktop and mobile browser QA passed.
+- PR #87 remains open, draft and untouched. The research branch was not merged.
+
+**Next usability direction:** prioritize information hierarchy and decision support over visual redesign. Put the next recommended action, time-sensitive deadlines, prerequisites/blockers and current progress first. Let players check off and rearrange/plan activities intuitively, while preserving source notes and optional detail behind progressive disclosure. Use compact tables, timelines, calendar sheets and small charts only where they clarify priorities, dependencies or progress. Do not add decorative dashboards that duplicate the same information.
+
+**Accessibility follow-up remains open:** physical-device/touch testing, keyboard-only traversal, visible focus and sticky-navigation behaviour, screen-reader labels/landmarks/status announcements, touch-target sizing, muted-text contrast and reduced-motion behaviour. Automated browser QA does not close these checks.
