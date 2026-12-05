@@ -2142,3 +2142,79 @@ The catalogue states that skills without cards are omitted, so the two no-row fi
 **Remaining Loki gaps:** exact triple-fusion routes and unlock/availability conditions beyond the Fool Rank-10 and protagonist-level gates; per-skill inheritance exception evidence; any remaining skill-mechanic detail not present in the profile/index sources; direct NA Switch validation; and independent verification of the card catalogue's acquisition semantics. Loki remains partial.
 
 **Completion effect:** the 49–70 denominator is corrected from 57 rows / 59 forms to **58 rows / 60 forms** because the 23-entry Rank-10 subset is part of the all-205 target and Loki's level falls inside this batch. Current status is **0 complete, 19 partially reviewed rows, 39 rows awaiting full audit, and 41 not-yet-started individual-form audits**. Overall coverage remains **113/205**. No canonical data, application code, UI, tests, save structures, PRs or deployments changed; no tests were run.
+
+
+## 50. Corrected 49–70 individual-form reconciliation and checklist evidence map (2026-12-04)
+
+This section consolidates existing evidence after the Loki roster correction. It does not restart profile extraction or promote any profile to complete.
+
+### 50.1 Exact roster, form and crosswalk reconciliation
+
+The corrected batch contains **58 roster rows representing 60 individual forms**:
+
+- **17 standalone forms** at base levels 49–55.
+- **One grouped Fortune roster row** at level 55, representing three individual forms: Sukuna-Hikona, Yamato Takeru and Yamato Sumeragi.
+- **40 roster rows / standalone forms** at base levels 56–70, comprising the 39 identities already listed in section 22 plus Loki, added in section 49.
+
+Therefore 17 + 1 + 40 = **58 roster rows**, while 17 + 3 + 40 = **60 individual forms**. Do not count the grouped Fortune row as one form, or add the same three forms again as separate roster rows.
+
+Crosswalk against the two required progression subsets:
+
+- **23 Arcana Rank-10 reward Personas:** Loki (Fool, level 64) is the only reward Persona in this 49–70 batch. The other 22 reward Personas remain outside this base-level interval. Loki is included once among the 40 level-56–70 standalone forms and carries a Fool Rank-10 prerequisite; it is not an ordinary unrestricted two-Persona result.
+- **Seven party-member evolution chains:** only the Fortune chain is represented in this batch: Sukuna-Hikona → Yamato Takeru → Yamato Sumeragi. These are the three forms in the one grouped row. The other six party-member chains remain outside this batch's level interval. The Fortune chain is not part of the 23 Rank-10 reward count.
+
+The subsets do not add extra roster identities to the 60-form denominator. This reconciles the batch against the full reward/chain registers without omitting or double-counting grouped forms.
+
+### 50.2 Current audit workload after the correction
+
+- 58 roster rows / 60 individual forms.
+- 0 fully researched profiles/forms.
+- 19 partially reviewed roster rows: 17 standalone level-49–55 rows, the grouped Fortune row, and Loki.
+- 39 row-level full audits not yet started: the remaining level-56–70 rows.
+- 41 individual-form audits not yet started: those 39 standalone forms plus the two additional Fortune forms beyond the first form represented by the grouped partial row.
+- Overall Persona research coverage remains **113/205**.
+
+Sections 19–48 contain earlier checkpoint counts (57/59 and 18 partial rows). Those counts are historical and are superseded by the correction in section 49 and this reconciliation. Preserve the earlier history; use 58/60 and 19/39/41 as the current batch counts.
+
+### 50.3 Reuse map for profile and recipe evidence
+
+The following work is already present and must not be repeated:
+
+- **Combat profile extraction:** sections 20–27 and 49. The 56 ordinary standalone profiles other than Tam Lin have matching VelvetCalc/ArcanaFuse values for the inspected base stats, seven affinities and visible natural-skill progression. Tam Lin remains the single-source ArcanaFuse exception because its VelvetCalc profile page is inaccessible. The three Fortune forms have their own MTWiki profiles and partial GameRiv aggregate corroboration; Sukuna-Hikona's base-stat conflict remains unresolved.
+- **Independent MTWildwood profile comparison:** 38/39 of the level-56–70 standalone profiles have matching explicit P4G stats/affinities; Lakshmi's page is inaccessible. The three Fortune forms have no accessible independent MTWildwood profile pages. Do not describe this narrower comparison as covering every natural-skill table.
+- **Natural progression:** sections 20, 21, 26, 27, 28 and 49 already separate innate skills, learned levels, and Fortune Social Link/Bike rewards. The level-56–70 progression index covers the 39 pre-Loki profiles; Loki's progression is separately recorded in section 49. Do not merge Fortune Social Link or Bike rewards into natural Persona level-up skills.
+- **Normal recipes:** PERSONA_FUSION_RECIPE_RESEARCH_49_55.md contains 2,331 derived pairs for 15 normal-fusion results; PERSONA_FUSION_RECIPE_RESEARCH_56_70.md contains 5,847 derived pairs for 38 normal-fusion results. These are formula-derived lists with source-count reconciliation, not direct Switch observations. The 56–70 no-fallback/fallback formula disagreement remains unresolved for White Rider, Belial and Hachiman; IGN was inaccessible for the tie-breaker.
+- **Fixed special methods:** Yatsufusa (five ingredients), Tam Lin (four ingredients) and Trumpeter (six ingredients) are separately documented. Loki is a distinct triple-fusion case: the source-level method and level/Social Link gates are known, but its exact triple-fusion ingredient combinations were not transcribed. The Fortune forms are party-evolution forms, not normal-fusion results.
+- **Skill-card catalogue:** section 37 crosswalks all 63 skill names missing from the canonical skill catalogue: 55 have a card row and eight do not in the registered comprehensive P4G list. This later crosswalk supplies card-presence evidence for the 12 index-only skill definitions as well; the earlier section 36 statement that their card status was unknown is superseded for card presence. First-acquisition source semantics and platform limitations remain those recorded in section 37. Section 18 contains profile-named Chagall donor matches, not a complete per-profile card audit for every natural skill.
+
+### 50.4 Acquisition and prerequisite evidence currently established
+
+- The 56 standalone profiles other than Loki have roster-level acquisition classifications covering **37 dungeon-listed profiles and 19 Fusion-listed profiles** across the 49–70 band (sections 39 and 41). The dungeon names are candidate-pool metadata only; exact floors, encounter rates and guaranteed availability are not established. The GameFAQs cross-check is Vita-labelled and its omissions are not negative evidence; preserve the Seth disagreement.
+- The 53 normal-fusion results in the two recipe files use the target Persona's base level as the minimum protagonist level in the documented derivation. Treat that as the calculator/derived-recipe gate, not as independent in-game Switch confirmation.
+- Yatsufusa, Tam Lin and Trumpeter require their listed fixed ingredient sets; the source records the target-level gate and ingredient availability. No additional Social Link/story unlock is claimed unless separately evidenced.
+- Loki requires Fool Social Link Rank 10 and protagonist level 64 or higher; the exact triple-fusion ingredient routes and further unlock conditions remain open.
+- The Fortune chain is source-listed as an initial party form, a first transfiguration after maxing the associated Social Link, and a further winter progression form. The detailed rank/winter progression labels and separate Social Link/Bike skill rewards are in section 27. Exact trigger dates and any finer story gates are not established beyond those source statements.
+
+### 50.5 Profile checklist status: evidence is substantial but not complete
+
+The existing evidence covers identity, base level, Arcana, stats/affinities, natural progression, source-reported recipe counts, substantial recipe derivation, broad acquisition classification, card-catalogue crosswalks and some explicit progression gates. It still does not satisfy the all-fields completion standard for any profile. In particular:
+
+1. The full 60-form profile-by-profile checklist has not been completed for all 39 not-yet-started row audits and the two additional Fortune forms.
+2. The per-profile natural-skill-to-card crosswalk is not complete for every natural skill; section 18 is a donor-match crosswalk and section 37 is the 63-skill catalogue crosswalk, not a substitute for a completed profile checklist.
+3. Individual-skill inheritance exceptions are not documented by an eligible P4G-specific source. Category-level compatibility cannot be promoted to proof that each individual skill transfers.
+4. Three standalone profiles use Ailment inheritance (Abaddon, Nebiros and Yurlungur), for which the registered English P4G matrix has no Persona-inheritance row. Their category eligibility remains unresolved.
+5. Twelve missing skill definitions remain index-only rather than dedicated-page definitions. The single Evade Physical numeric disagreement (MTWildwood ×3 versus VelvetCalc ×1.4) remains unresolved.
+6. Tam Lin's profile remains single-source for its combat/natural-skill fields; the Fortune forms retain limited independent corroboration and a Sukuna-Hikona stat conflict.
+7. Three normal-recipe formula counts remain disputed under the ArcanaFuse versus VelvetCalc fallback interpretation; high-count recipe lists remain formula-derived rather than directly verified in-game.
+8. Loki's triple-fusion combinations and further unlock details remain untranscribed. Dungeon-level encounter conditions remain unverified for the roster-listed pool entries.
+9. Direct North American Nintendo Switch verification is not established.
+
+**Disposition:** keep the batch at **0 complete / 19 partially reviewed rows / 39 row audits not started / 41 individual-form audits not started**. These are evidence gaps, not permission to infer or fill unsupported values. Do not begin levels 71–100 or UI work.
+
+## 51. Per-skill inheritance exception audit — registered English-source limit (2026-12-04)
+
+The already-registered Megami Tensei Wiki [Skill Inheritance](https://megatenwiki.com/wiki/Skill_Inheritance) page was inspected at its general overview and explicit Persona 4 Golden section. Its general introduction says some skills are exclusive to particular Demons/Personas and gives Die For Me! and Hassou Tobi as examples, but those examples are not labelled as P4G-specific. The P4G section at lines 389–425 gives the manual-selection rule, inherited-skill count thresholds and category-eligibility matrix; it does **not** provide a list of individual P4G skills that are excluded from inheritance or exceptions for particular receiving Personas. The page itself describes the mechanics article as a stub needing more game-specific detail.
+
+The registered MTWildwood P4G skill index and individual skill pages supply skill categories, effects, costs, targets and progression references. They do not provide a complete per-skill/per-receiver inheritance exception table. The existing P4G profile pages likewise do not document a comprehensive exception list. No eligible source located in the already-registered English pool establishes that every skill in a category-eligible profile's natural progression is transferable.
+
+**Result:** category-level compatibility remains usable as a screening rule for the 54 standalone profiles whose inheritance types have a row in the English P4G matrix. It is not individual-skill proof. Abaddon, Nebiros and Yurlungur remain additionally unresolved because their Ailment inheritance type has no row. The general Die For Me!/Hassou Tobi examples must not be imported as P4G-specific exclusions or used to invent other exceptions. No profile is promoted to complete. Reopen only if an existing registered English source becomes accessible or a concrete profile/skill discrepancy is identified; do not discover new sources.
