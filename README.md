@@ -1,3 +1,18 @@
+## Persona Database research — current checkpoint (2026-12-05)
+
+**TL;DR:** The structured research now covers all 205 standalone Personas through the level-100 ceiling. The pinned roster's highest base level is 93. Six party-member evolution chains still need their separate form-by-form audit, and shared evidence gaps mean the database must not yet be called fully complete.
+
+- Standalone profile-level reconciliation: **205/205** (sections 57–76 of `PERSONA_DATABASE_RESEARCH.md`).
+- Levels 1–48 are preserved; levels 49–70 are reconciled in sections 57–69; levels 71–84 in sections 71–75; the final six level-86–93 records in section 76.
+- Aqiu384 Golden data is pinned at commit `0b207612f6cdcff092e62af16f5c355271a1d892`; file and importer SHAs plus decoding rules are in section 56.
+- Six remaining party evolution chains are outside the 205 standalone count. Their party-specific stat/resistance/skill encodings remain unresolved pending importer-path research.
+- Remaining shared limitations: individual-skill inheritance exceptions, exact encounter floors/conditions, direct North American Switch verification and named source disagreements.
+- Do not regenerate the 8,178 completed normal-fusion pairs. Do not change canonical data, app/UI, tests, save structures, PRs or deployments.
+
+See [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md) section 76 and [RESEARCH_LEDGER.md](RESEARCH_LEDGER.md) for the next exact task.
+
+---
+
 # December 2011 closure — 2026-12-04
 
 **December is CLOSED for current research purposes, with documented evidence limitations.** The formal research gate and player-facing content-readiness gate are **PASS WITH DOCUMENTED LIMITATIONS**. This is not a claim that every game fact is independently verified on North American Nintendo Switch.

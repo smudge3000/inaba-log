@@ -1,22 +1,16 @@
 # PERMANENT AI WORKING INSTRUCTIONS — READ THIS FIRST
 
-## Current Persona Database Research Directive — 2026-12-04
+## Current Persona Database Research Directive — 2026-12-05
 
-The active Persona research target is the **complete 205-Persona Persona 4 Golden roster at every base level**. The original level-1–40 scope is a completed historical foundation, not a cap or final acceptance boundary.
+The active Persona Database target is every applicable standalone Persona through base level 100, including fixed special fusions and applicable alternate/forms. The pinned Golden standalone dataset contains 205 records with a maximum base level of 93; there are no additional standalone records at levels 94–100 in that snapshot. Do not expand beyond level 100 without explicit user approval.
 
-**Authorized level ceiling:** continue the all-roster research only through base level 100. Do not expand beyond level 100 without explicit user approval. The pinned structured baseline documented in `PERSONA_DATABASE_RESEARCH.md` section 56 contains 205 Golden standalone demon records (maximum base level 93) plus seven separate Golden party-data records for the seven party evolution chains. Treat these as distinct source layers and reconcile them against the project's roster/form crosswalk; do not silently change the project denominator or double-count alternate forms.
-
-- Preserve the existing 90 detailed profile records and 115 summary-only index entries.
-- Carry forward the 11 profiles researched in the previous text-only batch at base levels 41–44; do not repeat them.
-- The base-level 48 batch is complete. The active grouped profile research batch covers base levels 49–70; continue it as one research unit and do not repeat the completed 41–48 profiles. Current detailed research notes and coverage are in [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md).
-- The all-205 scope explicitly includes the 23 Arcana Rank-10 Social Link reward Personas and seven party-member Persona evolution chains. Track their profiles, skills, acquisition, fusion and rank/story prerequisites in the same research log.
-- Keep detailed Persona names, stats, abilities, acquisition routes and other game spoilers out of ordinary chat progress updates. Give the user plain-language progress, coverage, gaps and the next continuation prompt.
-- Use only the English-language sources already registered in SOURCES.md. Do not add sources, use videos or creator playthroughs, or claim direct North American Nintendo Switch verification without evidence.
-- Research all natural skills and progression, acquisition/prerequisites, normal and fixed special fusion recipes, skill cards and acquisition, inheritance categories/restrictions/edge cases, worked inherited-skill chains, and remaining fusion mechanics as a separately scoped workstream.
-- Documentation-only research notes and readme/spec/roadmap updates are authorized. Do not modify canonical data modules, app/UI code, tests, save structures, PRs or deployments unless the user separately authorizes implementation.
-
-This directive supersedes older handoff language that described base levels 1–40 as the complete Persona research target.
-
+- Preserve all completed research for levels 1–84. The profile-level structured reconciliation now covers **205/205 standalone records** in sections 57–76 of `PERSONA_DATABASE_RESEARCH.md`.
+- The Aqiu384 Golden data baseline is pinned at commit `0b207612f6cdcff092e62af16f5c355271a1d892`. File and importer/model SHAs, merge semantics and compact-array decoding rules are in section 56. Do not silently follow upstream `master`.
+- Six party-member evolution chains remain to be audited separately from the 205 standalone denominator. The Fortune chain is already covered. Decode the actual party-data importer/model path before interpreting `statsm`, `sesists`, `sfsists` or high-number skill encodings.
+- Do not claim the Persona Database is complete until every applicable standalone and party form has been audited against the research requirements. Preserve individual-skill inheritance uncertainty, exact encounter/floor gaps, platform caveats and all source disagreements.
+- Use only English-language sources already registered in `SOURCES.md`, plus the pinned Aqiu384 structured extraction aid. No videos or creator playthroughs. Do not claim direct North American Switch verification without evidence.
+- Keep detailed Persona names, stats, abilities and acquisition spoilers out of ordinary chat progress updates. Give the user simple progress, gaps and the next task.
+- Documentation/research updates only. Do not change canonical data, application/UI code, tests, save structures, PRs or deployments unless separately authorized.
 
 These are the standing instructions for all future Inaba Log work. This section takes priority over older historical handoffs elsewhere in this file. Update this file only when the user changes a permanent preference or working rule; do not rewrite it for ordinary progress updates.
 
@@ -2935,6 +2929,6 @@ All 39 individual ArcanaFuse pages for levels 56–70 were opened and compared w
 
 ### Next action
 
-Continue the **49–70 batch only**, using existing registered English-language sources and the remaining profile checklist gaps above. Do not repeat completed profile checks. Do not start the next band until every 49–70 profile checklist requirement has evidence and the batch is genuinely complete. Level 70 belongs to the current band, so the next new range begins at **71–100** (not a duplicate level-70 pass). December remains closed.
+Continue with the six remaining party-member evolution chains after the 205/205 standalone profile-level reconciliation. Decode the pinned Golden party-data fields through the actual importer/model path before recording alternate-form stats, affinities or skills. Preserve shared evidence gaps and do not claim full completion prematurely.
 
 Documentation-only work is authorized. Do not change canonical data, application code, UI, tests, save structures, PRs or deployments. Do not run tests.

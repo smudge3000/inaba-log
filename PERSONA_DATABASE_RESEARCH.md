@@ -4531,3 +4531,119 @@ Category compatibility is not proof that an individual skill will be offered in 
 **Audit disposition:** all five profiles have matching structured data and registered profile-page evidence for identity, stats and natural progression. Attis's Light-resistance disagreement is preserved. Card crosswalks, fixed special-fusion ingredients, normal-fusion counts and Rank-10 unlocks are reconciled. No exact dungeon availability is claimed. None is promoted to fully researched status because shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain.
 
 **Next exact profile range:** continue with Asura (level 86), then Helel (87), followed by Ardha and Zaou-Gongen (90), Izanagi-no-Okami (91) and Lucifer (93). Keep special fusions separate from normal fusion and do not exceed level 100.
+
+
+## 76. Final six standalone profiles — level 86–93 structured reconciliation (2026-12-05)
+
+This section completes the profile-level structured-data reconciliation of the 205 standalone Golden demon records. It follows sections 71–75 and uses only the pinned Aqiu384 revision in section 56 plus already-registered English profile sources. The six records below are the only standalone records remaining after the level-71–84 work. The pinned Golden standalone dataset has a maximum base level of 93; there are no additional standalone records at levels 94–100 in that snapshot. Do not invent records to fill those levels.
+
+### 76.1 Golden JSON extraction and base-versus-Golden comparison
+
+All six Persona records exist in both `demon-data.json` and `golden-demon-data.json` at the pinned commit. Their identity, inheritance, level, race/Arcana, resistance string, skill map, base stats and growth-step arrays are byte-for-byte equal between the base and Golden demon records in this snapshot. This does **not** mean the skill effects are identical: the separate Golden skill file overrides several skill rows, listed in 76.4.
+
+| Persona | Arcana / level | Inheritance | Base stats (St/Ma/En/Ag/Lu) | Growth steps (St/Ma/En/Ag/Lu) | Raw resistance string |
+|---|---|---|---|---|---|
+| Asura | Sun / 86 | Fire | 59 / 57 / 51 / 50 / 48 | 20 / 20 / 20 / 20 / 20 | `-ns-wnS-` |
+| Helel | Star / 87 | Almighty | 56 / 57 / 56 / 49 / 50 | 20 / 20 / 20 / 20 / 20 | `sn--wnn-` |
+| Ardha | Judgement / 90 | Almighty | 62 / 52 / 64 / 41 / 58 | 20 / 15 / 15 / 10 / 20 | `s-nn-SS-` |
+| Zaou-Gongen | Strength / 90 | Fire | 61 / 48 / 71 / 47 / 50 | 15 / 15 / 20 / 10 / 15 | `-r-w-SS-` |
+| Izanagi-no-Okami | World / 91 | Almighty | 80 / 80 / 80 / 80 / 80 | 10 / 10 / 10 / 10 / 10 | `sssssSS-` |
+| Lucifer | Judgement / 93 | Ice | 62 / 69 / 61 / 52 / 51 | 20 / 20 / 20 / 10 / 10 | `s----wn-` |
+
+The five-stat order, growth-step interpretation and eight resistance positions follow section 56.4. The eight positions are Physical, Fire, Ice, Electric, Wind, Light, Dark and Almighty. Growth steps are the pinned source values; they are not learned-skill levels or a claim of direct Switch stat-growth measurement.
+
+### 76.2 Affinity comparison and disagreements
+
+| Persona | Physical | Fire | Ice | Electric | Wind | Light | Dark | Almighty |
+|---|---|---|---|---|---|---|---|---|
+| Asura | Normal | Null | Resist | Normal | Weak | Null | Resist | Normal |
+| Helel | Resist | Null | Normal | Normal | Weak | Null | Null | Normal |
+| Ardha | Resist | Normal | Null | Null | Normal | **Disputed** | **Disputed** | Normal |
+| Zaou-Gongen | Normal | Repel | Normal | Weak | Normal | **Disputed** | **Disputed** | Normal |
+| Izanagi-no-Okami | Resist | Resist | Resist | Resist | Resist | Resist | Resist | Normal |
+| Lucifer | Resist | Normal | Normal | Normal | Normal | Weak | Null | Normal |
+
+The pinned JSON and VelvetCalc agree on Ardha's Light/Dark resistance and Zaou-Gongen's Light/Dark resistance. The explicit P4G sections on MTWildwood show those four affinities as normal. Preserve the disagreements; do not silently select one source. The other listed affinity fields agree between the pinned data and the opened profile pages.
+
+### 76.3 Natural skill progression
+
+The initial skill values below are the source's fractional ordering values (0.1, 0.2, etc.), not learned levels. Later values are the exact natural learn levels.
+
+| Persona | Starting skills | Naturally learned skills |
+|---|---|---|
+| Asura | Maragidyne; Primal Force; Marakukaja | 88 Mahamaon; 89 High Counter; 90 Spell Master; 92 Unshaken Will |
+| Helel | Megidolaon; Maragidyne; God's Hand | 88 Salvation; 90 Insta-Heal; 91 Repel Wind; 92 Arms Master; 94 Morning Star |
+| Ardha | Primal Force; God's Hand | 91 Megidolaon; 92 Null Dizzy; 93 Auto-Rakukaja; 94 Mediarahan; 95 Angelic Grace; 96 Null Physical |
+| Zaou-Gongen | Maragidyne; Power Charge; God's Hand | 92 Anima Freeze; 93 Evade Physical; 94 Enduring Soul; 95 Fire Amp; 96 Vorpal Blade |
+| Izanagi-no-Okami | Megidolaon; Victory Cry; Angelic Grace; Mind Charge | 92 Agidyne; 93 Bufudyne; 94 Ziodyne; 95 Garudyne; 96 Fire Amp; 97 Ice Amp; 98 Elec Amp; 99 Wind Amp |
+| Lucifer | Bufudyne; Brave Blade; Mind Charge | 94 Ice Amp; 95 Spell Master; 96 Repel Light; 98 Absorb Elec; 99 Victory Cry |
+
+VelvetCalc and the explicit P4G sections of MTWildwood agree on the visible progression for these records, except that the Helel MTWildwood table stops at Arms Master (level 92) while VelvetCalc and the pinned JSON additionally list Morning Star at level 94. Treat this as a source-page coverage omission, not evidence that the skill is absent.
+
+### 76.4 Golden skill-row overrides
+
+The six Persona records themselves have no base-versus-Golden field differences. The separate skill datasets do contain relevant Golden overrides for skills naturally learned by these Personas:
+
+| Skill | Base P4 row | Golden row | Affected profile(s) |
+|---|---|---|---|
+| Mahamaon | 40% instant-kill chance | 60% | Asura |
+| Megidolaon | 60 SP | 38 SP | Helel, Ardha, Izanagi-no-Okami |
+| Morning Star | 220 power | 230 power | Helel |
+| Anima Freeze | 30% Exhaustion chance | 50% | Zaou-Gongen |
+
+These values are decoded from the pinned base and Golden skill arrays using the importer semantics in section 56.5. Do not read the compact encoded cost integer as a literal SP cost. No other skill in the six listed natural progressions has a matching Golden skill-row override in the pinned Golden skill file.
+
+### 76.5 Skill Card crosswalk
+
+The following prices, Shuffle Time ranks and Chagall donor fields reuse the registered comprehensive card catalogue and the already-recorded global crosswalk. Donor levels are catalogue labels and must not be silently reinterpreted as the donor Persona's base level.
+
+| Persona | Card-listed natural skills (price / rank / donor) | No row in the registered card catalogue |
+|---|---|---|
+| Asura | Maragidyne ¥60,000 / R7 / Surt; Primal Force ¥150,000 / R10 / Beelzebub; Marakukaja ¥25,000 / R4 / Parvati; Mahamaon ¥60,000 / R7 / Anubis; High Counter ¥50,000 / R6 / Uriel; Spell Master ¥120,000 / R9 / Shiva | Unshaken Will |
+| Helel | Megidolaon ¥120,000 / R10 / Metatron; Maragidyne ¥60,000 / R7 / Surt; God's Hand ¥150,000 / R10 / Ardha; Arms Master ¥120,000 / R9 / Futsunushi | Salvation; Insta-Heal; Repel Wind; Morning Star |
+| Ardha | Primal Force ¥150,000 / R10 / Beelzebub; God's Hand ¥150,000 / R10 / Ardha; Megidolaon ¥120,000 / R10 / Metatron; Null Dizzy ¥25,000 / R4 / Raphael; Mediarahan ¥100,000 / R9 / Ishtar | Auto-Rakukaja; Angelic Grace; Null Physical |
+| Zaou-Gongen | Maragidyne ¥60,000 / R7 / Surt; Power Charge ¥90,000 / R8 / Yoshitsune; God's Hand ¥150,000 / R10 / Ardha; Evade Physical ¥50,000 / R5 / Alilat; Enduring Soul ¥90,000 / R8 / Attis; Fire Amp ¥80,000 / R7 / Black Frost; Vorpal Blade ¥150,000 / R10 / Zaou-Gongen | Anima Freeze |
+| Izanagi-no-Okami | Megidolaon ¥120,000 / R10 / Metatron; Mind Charge ¥90,000 / R8 / Alice; Agidyne ¥50,000 / R6 / Mara; Bufudyne ¥50,000 / R6 / Hariti; Ziodyne ¥50,000 / R6 / Tam Lin; Garudyne ¥50,000 / R6 / Garuda; Fire Amp ¥80,000 / R7 / Black Frost; Ice Amp ¥80,000 / R7 / Skadi; Elec Amp ¥80,000 / R7 / Suparna; Wind Amp ¥80,000 / R7 / Odin | Victory Cry; Angelic Grace |
+| Lucifer | Bufudyne ¥50,000 / R6 / Hariti; Brave Blade ¥80,000 / R8 / Atavaka; Mind Charge ¥90,000 / R8 / Alice; Ice Amp ¥80,000 / R7 / Skadi; Spell Master ¥120,000 / R9 / Shiva; Repel Light ¥80,000 / R8 / Yurlungur | Absorb Elec; Victory Cry |
+
+A missing row means only that the registered catalogue has no corresponding row; it is not direct in-game proof that a card cannot exist. The card crosswalk is not a first-acquisition route audit.
+
+### 76.6 Fusion, special ingredients and unlocks
+
+| Persona | Fusion classification | Recipe evidence | Unlock / restriction |
+|---|---|---|---|
+| Asura | Normal fusion | 19 two-Persona pairs; easiest displayed pair Satan + Scathach | Sun Rank 10 |
+| Helel | Normal fusion | 24 two-Persona pairs; easiest displayed pair Arahabaki + Metatron | Star Rank 10 |
+| Ardha | Fixed special fusion | Shiva + Parvati | No separate Rank-10 unlock row in the pinned Golden unlock map |
+| Zaou-Gongen | Normal fusion | 159 two-Persona pairs; easiest displayed pair Jatayu + Thor | Strength Rank 10 |
+| Izanagi-no-Okami | Fixed special fusion | Izanagi + Sandman + Nata Taishi + Girimehkala + Norn + Okuninushi + Orthrus + Kartikeya + Mithra + Tzitzimitl + Cu Chulainn + Legion | Story-progression unlock: Clear True Ending; retain its separate World / New Game Plus treatment |
+| Lucifer | Fixed special fusion | Ananta + Satan + Anubis + Metatron + Trumpeter + Michael | Judgement Rank 10 |
+
+The pinned `special-recipes.json` and `golden-demon-unlocks.json` directly support the special ingredients and unlock rows. MTWildwood and VelvetCalc independently display the same ingredient sets for the three special-fusion profiles; the Izanagi-no-Okami page uses the spelling “Oukuninushi” while the pinned recipe uses “Okuninushi”, a spelling variant for the same ingredient, not an extra Persona. Ingredient ordering differs on the Lucifer pages but the six-member set is the same.
+
+For normal fusion, the displayed easiest pairs and source-reported counts are profile-page evidence, not a regeneration of the complete pair matrix. Do not regenerate the completed 8,178 recipe pairs. The high-count results remain subject to the previously documented static-page sample limitation.
+
+### 76.7 Inheritance, encounter and platform limitations
+
+The inheritance label is extracted from the pinned Golden record. The registered inheritance matrix is category-level, not an individual-skill transfer guarantee. Zaou-Gongen's Anima Freeze is an Ailment skill, and the English P4G matrix still has no Ailment row. Do not claim that any specific skill will be offered for inheritance from category compatibility alone. Preserve the known Ailment-row gap and the absence of a complete individual-skill exception list.
+
+The Evade Physical effect conflict is directly relevant to Zaou-Gongen: MTWildwood describes triple Physical evasion, while VelvetCalc and the pinned Fusion Tool skill row describe ×1.4. Keep both values visible; do not resolve the conflict by treating VelvetCalc and the pinned Fusion Tool as independent sources.
+
+No exact dungeon floor, individual Shuffle Time floor, encounter rate or guaranteed acquisition route is established for these six by the opened profile pages or the structured JSON. The profile pages are P4G-labelled; MTWildwood's P4G data is Steam-based, not direct North American Switch capture. No direct North American Switch verification has been performed.
+
+### 76.8 Audit disposition and next task
+
+All six remaining standalone records now have a structured identity/stat/growth/affinity/skill extraction, base-versus-Golden record comparison, profile-page cross-check, skill-card catalogue crosswalk, fusion classification and unlock/special-recipe reconciliation. This completes the profile-level reconciliation of **205/205 standalone Golden records** through the authorized level-100 ceiling (the highest record in the pinned roster is level 93).
+
+This is **not** a claim that the complete Persona Database has passed every research requirement. No profile is promoted to fully audited solely by this section. Remaining shared limits include individual-skill inheritance exceptions, exact encounter/floor evidence, platform-specific Switch verification and the named source disagreements above.
+
+The six remaining party-member evolution chains are a separate audit track outside the 205 standalone-record count:
+
+- Jiraiya → Susano-o → Takehaya Susano-o
+- Tomoe → Suzuka Gongen → Haraedo-no-Okami
+- Konohana Sakuya → Amaterasu → Sumeo-Okami
+- Take-Mikazuchi → Rokuten Maoh → Takeji Zaiten
+- Himiko → Kanzeon → Kouzeon
+- Kintoki-Douji → Kamui → Kamui-Moshiri
+
+The next exact task is to audit those six chains against the pinned `golden-party-data.json` and the relevant importer/model path. Section 56.6 explicitly leaves `statsm`, `sesists`, `sfsists` and party-specific high-number skill encodings unresolved; do not infer their meaning from field names. Determine the actual decoding path first, then reconcile each individual form's stats, affinities, natural progression, Social Link reward skills and acquisition/progression metadata. Keep the six chains separate from the 205 standalone denominator and preserve the no-scene/dialogue/action/outcome spoiler boundary.

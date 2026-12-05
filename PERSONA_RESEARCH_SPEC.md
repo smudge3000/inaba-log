@@ -1,5 +1,13 @@
 # Inaba Log — Persona Research Specification
 
+## Full Persona Database scope and current research handoff override — 2026-12-05
+
+The Persona research scope covers every applicable standalone Persona through base level 100, including normal fusion, fixed special fusion, Social Link reward unlocks and applicable alternate/forms. The pinned Golden standalone dataset contains 205 records and reaches base level 93; do not invent records for levels 94–100 or expand beyond level 100 without explicit approval.
+
+The profile-level structured reconciliation now covers all 205 standalone records (sections 57–76 of `PERSONA_DATABASE_RESEARCH.md`). This is not final full-profile acceptance. Six party-member evolution chains remain to be audited separately; the Fortune chain is already covered. Decode party-specific data through the pinned importer/model path before interpreting alternate-form fields. Preserve unresolved individual-skill inheritance, encounter/floor, platform and source-conflict limitations. No canonical data, application/UI, tests, save structures, PRs or deployments are authorized by this research-only scope.
+
+
+
 **Status:** Approved research and implementation brief  
 **Game scope:** Persona 4 Golden only  
 **Existing detailed datebook coverage starts:** May 23, 2011 (historical partial slice; full-game retrospective research is now in scope)  

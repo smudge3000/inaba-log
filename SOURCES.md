@@ -3761,3 +3761,13 @@ The existing English P4G inheritance matrix was applied to the 383 natural-skill
 ### Persona 49–70 full 60-form evidence and gap map — 2026-12-05
 
 Section 55 of PERSONA_DATABASE_RESEARCH.md now consolidates the existing evidence against all 60 individual forms: 57 standalone profiles plus the three Fortune evolution forms. It joins the 57 standalone natural-skill lists to card-presence and inheritance-category screening, records roster-level acquisition classifications, and lists profile-specific source conflicts and shared evidence limits. This is a triage/coverage map only; no profile is marked complete and the registered source pool still cannot establish exact dungeon floors, all individual-skill inheritance exceptions or direct North American Switch verification.
+
+
+## Final standalone Persona profile source checks — levels 86–93 (2026-12-05)
+
+The already-registered MTWildwood Persona Wiki and VelvetCalc P4G compendium were reused for the final six standalone profiles. These are page-level checks within existing approved sources, not new source discovery. VelvetCalc pages expose P4G base level, inheritance, stats, affinities, natural progression, fusion counts/easiest displayed pairs and special-fusion recipes. MTWildwood explicit P4G sections supply a second profile check for stats, affinities and visible progression. MTWildwood's P4G dataset is Steam-based, not direct North American Switch capture.
+
+- MTWildwood: [Asura](https://persona.mtwildwood.net/personas/asura/), [Helel](https://persona.mtwildwood.net/personas/helel/), [Ardha](https://persona.mtwildwood.net/personas/ardha/), [Zaou-Gongen](https://persona.mtwildwood.net/personas/zaou-gongen/), [Izanagi-no-Okami](https://persona.mtwildwood.net/personas/izanagi-no-okami/), [Lucifer](https://persona.mtwildwood.net/personas/lucifer/).
+- VelvetCalc: [Asura](https://velvetcalc.com/p4g/persona/asura/), [Helel](https://velvetcalc.com/p4g/persona/helel/), [Ardha](https://velvetcalc.com/p4g/persona/ardha/), [Zaou-Gongen](https://velvetcalc.com/p4g/persona/zaou-gongen/), [Izanagi-no-Okami](https://velvetcalc.com/p4g/persona/izanagi-no-okami/), [Lucifer](https://velvetcalc.com/p4g/persona/lucifer/).
+
+The pinned Golden JSON is the structured extraction authority for the exact growth vectors and raw resistance strings. Preserve Ardha and Zaou-Gongen Light/Dark affinity disagreements between MTWildwood and VelvetCalc/Fusion Tool, and preserve the Evade Physical ×3 versus ×1.4 disagreement. VelvetCalc identifies the Fusion Tool project as its fusion-data basis, so those matching values are not independent witnesses.

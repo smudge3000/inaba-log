@@ -1,3 +1,13 @@
+## Current Persona Database research track — 2026-12-05
+
+The standalone Persona profile reconciliation has reached **205/205** through the authorized base-level-100 ceiling. The pinned Golden roster's highest base level is 93; there are no additional standalone records at levels 94–100. This is a profile-level reconciliation checkpoint, not a full database-completion claim.
+
+The next active task is the six remaining party-member evolution chains, separate from the 205 standalone denominator. First inspect the pinned party-data importer/model path and decode `statsm`, `sesists`, `sfsists` and the party-specific skill encodings. Then audit all individual forms for stats, affinities, skills, Social Link reward skills and progression prerequisites. Preserve the already-completed Fortune chain.
+
+Reuse section 56's pinned Aqiu384 baseline, section 76's final standalone reconciliation and the existing card/fusion work. Do not restart levels 1–84, regenerate the 8,178 completed normal-fusion pairs, or touch canonical data, application/UI, tests, save structures, PRs or deployments. Do not exceed level 100.
+
+---
+
 # December 2011 closure — 2026-12-04
 
 ## Persona 49–70 current evidence gate — 2026-12-04
@@ -6,7 +16,7 @@
 
 The already-registered Megaten Fusion Tool data repository has now been extracted in one pass for all **57 standalone Personas** in this batch. It contains all 145 distinct natural skill names, with 17 Golden override rows applicable to the batch. The registered full Skill Cards catalogue shows 124 card rows and 21 no-row natural skills; the per-Persona no-card list and the 12 index-only skill definitions are recorded in section 52 of PERSONA_DATABASE_RESEARCH.md. The three fixed special recipes match the existing records.
 
-This is additional structured evidence, not direct Switch verification. The normalized 124-card price/rank/donor transcription is complete. Exact dungeon floors, individual-skill inheritance evidence, three formula disagreements, Fortune-form limitations and the remaining per-form checklist are still open. Loki's triple-fusion candidates have now been derived from the registered P4G calculator implementation; direct Switch validation is still absent. Keep the batch at 0 complete / 19 partial roster rows / 39 full checklist audits outstanding / 41 individual-form audits outstanding; overall coverage 113/205. Do not regenerate the existing 8,178 normal recipe pairs, begin levels 71–100 or start UI/canonical data implementation.
+This is additional structured evidence, not direct Switch verification. The normalized 124-card price/rank/donor transcription is complete. Exact dungeon floors, individual-skill inheritance evidence, three formula disagreements, Fortune-form limitations and the remaining per-form checklist are still open. Loki's triple-fusion candidates have now been derived from the registered P4G calculator implementation; direct Switch validation is still absent. Keep the batch at 0 complete / 19 partial roster rows / 39 full checklist audits outstanding / 41 individual-form audits outstanding; overall coverage 113/205. Do not regenerate the existing 8,178 normal recipe pairs; levels 71–93 have since been reconciled in sections 71–76. Continue with the six remaining party evolution chains and the shared evidence gaps.
 
 ---
 

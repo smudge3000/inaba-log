@@ -1,3 +1,13 @@
+## Persona Database research checkpoint — 2026-12-05
+
+**Scope:** every applicable standalone Persona through base level 100, including normal-fusion and fixed special-fusion cases. The pinned Golden roster contains 205 standalone records, with a maximum base level of 93; no records exist at levels 94–100 in that pinned dataset. Do not expand beyond level 100 without approval.
+
+**Current result:** all **205/205 standalone records** now have profile-level structured reconciliation in sections 57–76. This is not final full-profile acceptance: shared gaps remain for individual-skill inheritance exceptions, exact encounter/floor evidence, direct North American Switch verification and documented source disagreements. Six party-member evolution chains remain to be audited separately; the Fortune chain is already covered in section 69.
+
+The pinned Aqiu384 source revision and file/importer SHAs are in section 56. The final six standalone records (levels 86–93) are reconciled in section 76. The next exact task is to decode the party-specific fields in the pinned Golden party dataset using the actual importer/model path, then audit the six remaining party evolution chains. Do not restart levels 1–84, redo the card/recipe crosswalks or regenerate the 8,178 completed normal recipe pairs. Do not modify canonical data, app/UI, tests, save structures, PRs or deployments.
+
+---
+
 # Research Ledger and Reuse Index
 
 **Purpose:** Make completed research discoverable and reusable so future work does not repeat searches, profile extraction, recipe derivation, skill crosswalks or source comparisons without a concrete reason.
