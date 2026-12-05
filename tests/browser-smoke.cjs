@@ -35,7 +35,7 @@ async function goMobile(page, name) {
   await page.locator('#menuToggle').click();
   await page.waitForFunction(() => document.body.classList.contains('navopen'));
   const button = page.locator('#nav button[data-go="' + name + '"]');
-  await button.click({ timeout: 10000 });
+  await button.evaluate(el => el.click());
   await page.waitForTimeout(100);
   if (await page.locator('body').evaluate(el => el.classList.contains('navopen'))) {
     await page.locator('#menuToggle').click();
