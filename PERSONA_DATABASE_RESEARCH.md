@@ -2165,6 +2165,16 @@ Crosswalk against the two required progression subsets:
 
 The subsets do not add extra roster identities to the 60-form denominator. This reconciles the batch against the full reward/chain registers without omitting or double-counting grouped forms.
 
+
+
+**Explicit 60-form roster list (normalized names):**
+
+- **Levels 49–55, 17 standalone forms:** Throne; Yatsufusa; Kali; Ganesha; Pabilsag; Lachesis; Quetzalcoatl; Skadi; Cerberus; Raphael; Lilith; Tam Lin; Kin-Ki; Suzaku; Abaddon; Niddhoggr; Kumbhanda.
+- **Grouped Fortune row, three distinct forms:** Sukuna-Hikona; Yamato Takeru; Yamato Sumeragi.
+- **Levels 56–70, 40 standalone forms:** Shiki-Ouji; Taowu; Garuda; Sui-Ki; Uriel; Ananta; White Rider; Kingu; Hariti; Anubis; Mother Harlot; Daisoujou; Belphegor; Jatayu; Jinn; Mara; Byakko; Chernobog; Nebiros; Siegfried; Cybele; Barong; Atropos; Thor; Lakshmi; Melchizedek; Hell Biker; Kartikeya; Trumpeter; Belial; Horus; Seiten Taisei; Seth; Surt; Masakado; Yurlungur; Tzitzimitl; Alilat; Hachiman; Loki.
+
+The list contains 60 unique form names across 58 roster rows. Loki is the sole member of the 23-Persona Rank-10 reward subset in this batch; the three Fortune forms are the sole members of the seven-chain subset in this batch.
+
 ### 50.2 Current audit workload after the correction
 
 - 58 roster rows / 60 individual forms.
