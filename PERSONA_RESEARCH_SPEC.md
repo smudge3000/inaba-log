@@ -493,7 +493,7 @@ Date-specific Social Link Study markers and special school/homework events are i
 
 ## 14. Full compendium completion scope — 2026-12-04
 
-**This section supersedes any earlier active wording that treats base levels 1–40 as the final Persona research target.** The level-1–40 profile set is a completed historical foundation. The current completion target is every one of the **205 Persona 4 Golden Personas at every base level**.
+**This section supersedes any earlier active wording that treats base levels 1–40 as the final Persona research target.** The level-1–40 profile set is a completed historical foundation. The current completion target is all **226 individual forms** (205 standalone records plus 21 party evolution forms) through base level 100.
 
 The existing foundation must be preserved: 90 detailed profiles, 115 summary-only Persona index entries, 183 natural-skill definitions, 598 natural progression rows, 6,160 normal recipes for 88 in-range results, and two fixed special recipes. These counts describe the current canonical data, not the expanded research completion state.
 

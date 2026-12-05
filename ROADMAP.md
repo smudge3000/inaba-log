@@ -18,7 +18,7 @@ Reuse section 56's pinned Aqiu384 baseline, sections 76–78 and existing card/f
 
 The already-registered Megaten Fusion Tool data repository has now been extracted in one pass for all **57 standalone Personas** in this batch. It contains all 145 distinct natural skill names, with 17 Golden override rows applicable to the batch. The registered full Skill Cards catalogue shows 124 card rows and 21 no-row natural skills; the per-Persona no-card list and the 12 index-only skill definitions are recorded in section 52 of PERSONA_DATABASE_RESEARCH.md. The three fixed special recipes match the existing records.
 
-This is additional structured evidence, not direct Switch verification. The normalized 124-card price/rank/donor transcription is complete. Exact dungeon floors, individual-skill inheritance evidence, three formula disagreements, Fortune-form limitations and the remaining per-form checklist are still open. Loki's triple-fusion candidates have now been derived from the registered P4G calculator implementation; direct Switch validation is still absent. Keep the batch at 0 complete / 19 partial roster rows / 39 full checklist audits outstanding / 41 individual-form audits outstanding; overall coverage historical 113/226 (110/205 standalone + 3/21 party forms). Do not regenerate the existing 8,178 normal recipe pairs; levels 71–93 have since been reconciled in sections 71–76. Continue with the six remaining party evolution chains and the shared evidence gaps.
+Historical 49–70 checkpoint: this was additional structured evidence, not direct Switch verification. The normalized 124-card price/rank/donor transcription was complete, while exact floors, inheritance exceptions and formula disagreements remained open. The 0 complete / 19 partial / 39 row-audit / 41 form-audit counts and historical 113/226 coverage belong to that earlier checkpoint; use the current 226-form status at the top of this roadmap. Levels 71–93 and all party forms have since received profile-level reconciliation. Continue with the final all-226 gap audit.
 
 ---
 
@@ -37,7 +37,7 @@ The research target is all **205 standalone Persona 4 Golden records** through b
 
 **Profile-level structured reconciliation: 205/205.** Sections 57–76 of `PERSONA_DATABASE_RESEARCH.md` contain the reconciled standalone profiles. This is not final full-profile acceptance: individual-skill inheritance exceptions, exact encounter/floor evidence, direct North American Switch verification and source disagreements remain open.
 
-The next research task is the six remaining party-member evolution chains, separately from the 205 standalone records. Decode `statsm`, `sesists`, `sfsists` and the party-specific skill encodings from the actual pinned importer/model path before interpreting them. Then audit each individual form's stats, affinities, natural skills, Social Link reward skills and progression prerequisites. The Fortune chain is already covered.
+The six remaining party-member evolution chains have now received form-by-form source reconciliation in section 78. The next research task is the final all-226 gap audit: investigate `statsm` through approved evidence, seek corroboration for the Kamui Ice disagreement, and disposition inheritance, encounter/floor and platform gaps.
 
 Reuse the pinned Aqiu384 baseline, existing source crosswalks and completed fusion recipes. Do not restart levels 1–84, regenerate the 8,178 completed normal-fusion pairs, change canonical data or app/UI, or alter tests, save structures, PRs or deployments. Do not exceed level 100.
 
@@ -2003,7 +2003,7 @@ The 55/56 ArcanaFuse-versus-VelvetCalc comparison covers base stats, listed affi
 
 ## Persona research checkpoint — 2026-12-05
 
-A registered English P4G inheritance reference was rechecked and the Golden inherited-skill selection limits were recorded in section 48 of PERSONA_DATABASE_RESEARCH.md: 1/2/3/4/5 selectable skills for 0–5/6–8/9–11/12–23/24+ distinct ingredient skills. This clarifies the mechanics needed for worked fusion audits but does not resolve per-skill exceptions or the missing English Ailment inheritance row. No Persona profile is promoted. Historical instruction superseded by the current handoff at the top of this roadmap: levels 71–93 have since been reconciled. Continue with the six remaining party evolution chains.
+A registered English P4G inheritance reference was rechecked and the Golden inherited-skill selection limits were recorded in section 48 of PERSONA_DATABASE_RESEARCH.md: 1/2/3/4/5 selectable skills for 0–5/6–8/9–11/12–23/24+ distinct ingredient skills. This clarifies the mechanics needed for worked fusion audits but does not resolve per-skill exceptions or the missing English Ailment inheritance row. No Persona profile is promoted. Historical instruction superseded by the current handoff at the top of this roadmap: levels 71–93 and all 21 party forms have since received profile-level reconciliation. Continue with the final all-226 gap audit.
 
 
 ## Persona research update — 2026-12-05 (profile-level card crosswalk)
