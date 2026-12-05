@@ -6,6 +6,9 @@ on:
     branches: [main, "feat/**", "research/**"]
 permissions:
   contents: read
+concurrency:
+  group: inaba-log-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   smoke:
     runs-on: ubuntu-latest
