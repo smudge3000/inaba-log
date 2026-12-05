@@ -2210,3 +2210,18 @@ The targeted Q1–15 follow-up is documented in QUEST_RESEARCH_AUDIT.md and ITEM
 
 
 **Final verification:** GitHub Actions #2641 passed **1110/1110** on the exact final branch HEAD `b9e9f10ee4c0de8094ba44073fd8d91a620f1a39`. The implementation commit also passed as Actions #2640. No deployment was performed.
+
+
+## v0.8.30 candidate UI and browser QA — 2026-12-05
+
+**Completed on the research branch; not published.**
+
+- Calendar: primary May 23–31 grid; earlier-May date-index presentation removed from the visible Calendar.
+- Rescue Tracker: compact top-of-page rescue total synchronized with the six indexed rescues, without missed/failed states.
+- Quest Journal: item and acquisition descriptions render as safe formatted text.
+- Daily Plan: date-specific activities are surfaced; placeholder no-entry rows are filtered; optional suggested checks, candidate lists, schedule provenance and secondary reference/progress sections are collapsed by default.
+- Version labels and the v0.8.30 service-worker cache are synchronized.
+
+**Automated verification:** Actions #2710 [run 47565401565](https://github.com/smudge3000/p0gger0n1/actions/runs/47565401565) passed 1126/1126 smoke checks, preview integrity (24 scripts / 30 offline assets), and desktop/mobile browser QA including navigation, Calendar, Combat, Daily Plan, Quest Journal, Inventory, Rescue Tracker, save persistence and offline reload.
+
+**Remaining before any release decision:** manual physical-device/touch review, full keyboard traversal and screen-reader review. The candidate `preview/v0.8.30/` exists only on this research branch. The published preview is still v0.8.29 and production root is v0.8.25. Do not merge the research branch wholesale or deploy without separate user authorization. PR #87 remains untouched.

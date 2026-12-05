@@ -341,3 +341,19 @@ A new chat should read the four core governing files and this ledger, then inspe
 - Screenshot artifact: https://github.com/smudge3000/p0gger0n1/actions/runs/47562168284/artifacts/15950950575.
 - Visual note: Calendar still stacks its datebook index and full daily timeline beneath the compact month grid. Consider collapsible secondary sections in a future usability pass.
 - PR #87 remains untouched; the research branch remains separate from main.
+
+
+## v0.8.30 presentation and preview QA — 2026-12-05
+
+**Authorization and scope:** The user explicitly authorized the requested application/UI and browser-test changes for this pass. This is a presentation and QA update, not new gameplay research.
+
+- Calendar presentation now prioritizes the supported May 23–31 month grid and omits the misleading earlier-May date index from the visible view. Existing date/source records were not rewritten.
+- The top mini rescue count is derived from the same six indexed rescue milestones as the full Rescue Tracker. No missed/failed state was introduced.
+- Quest Journal item/acquisition descriptions are rendered as formatted text rather than raw HTML strings.
+- Daily Plan highlights actual indexed date-specific activities, filters placeholder “Daily notes” rows from activity highlights, and collapses empty fallback daybook text.
+- Suggested checks, optional Afternoon/Evening candidate lists, schedule-source provenance, datebook references and longer-range progress sections are collapsed by default. Their content remains accessible through disclosures.
+- v0.8.30 version labels and the candidate service-worker cache are synchronized.
+
+**Verification:** Actions #2710 [run 47565401565](https://github.com/smudge3000/p0gger0n1/actions/runs/47565401565) passed on code/test HEAD `15ddaae6d815f32af9052f79ea28c6ab1c25b1cd`: smoke **1126/1126**, preview integrity **24 scripts / 30 offline assets**, and desktop/mobile browser QA passed. Browser coverage included real navigation clicks, Calendar, Combat, Daily Plan activity and disclosure behaviour on mobile/desktop, Quest Journal, Inventory, Rescue Tracker, save persistence, service-worker cache and offline reload. Screenshot artifact: [run 47565401565](https://github.com/smudge3000/p0gger0n1/actions/runs/47565401565/artifacts/15951936914).
+
+**Limitations and boundaries:** Automated responsive-browser screenshots were visually reviewed. Physical-device/touch, keyboard-only and screen-reader QA remain outstanding. No source discovery, canonical game-data edits, save-schema changes, PR edits, merge or deployment occurred. The v0.8.30 candidate folder is on the research branch only; published preview remains v0.8.29 and production root remains v0.8.25. PR #87 remains untouched.

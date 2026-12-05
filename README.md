@@ -1157,3 +1157,21 @@ A second targeted batch adds Q16–22 availability and item-dependency notes. Th
 
 
 **Final verification:** GitHub Actions #2641 passed **1110/1110** on the exact final branch HEAD `b9e9f10ee4c0de8094ba44073fd8d91a620f1a39`. The implementation commit also passed as Actions #2640. No deployment was performed.
+
+
+## v0.8.30 candidate UI QA — 2026-12-05
+
+The user-authorized presentation pass is complete on `research/full-game-database-foundation`. The candidate bundle is in `preview/v0.8.30/` on this branch only; it has **not** been published to GitHub Pages.
+
+- The compact Calendar grid is now the primary May view and exposes only the supported May 23–31 range. The earlier-May date-index presentation is not surfaced.
+- The mini rescue summary uses the same six-rescue total as the full Rescue Tracker. No missed/failed rescue state was added.
+- Quest Journal item/acquisition descriptions render as formatted text rather than literal HTML.
+- Daily Plan highlights actual indexed date-specific activities. Placeholder “no activity indexed” rows are not presented as real activities.
+- Daily Plan clutter is reduced: Suggested checks, optional candidate lists, schedule-source notes, datebook references, progress and longer-range panels start collapsed. The schedule-source disclosures remain interactive.
+- All visible app version labels are synchronized to v0.8.30. The candidate service-worker cache is versioned separately.
+
+**Verification:** GitHub Actions #2710 [run 47565401565](https://github.com/smudge3000/p0gger0n1/actions/runs/47565401565) passed on candidate code HEAD `15ddaae6d815f32af9052f79ea28c6ab1c25b1cd`. Node smoke tests passed **1126/1126**; preview integrity passed for **24 scripts and 30 offline assets**; desktop/mobile browser QA passed Calendar, Combat, Daily Plan (including a date-specific activity on mobile), Quest Journal, Inventory, Rescue Tracker, real navigation clicks, save persistence, service-worker cache and offline reload. Screenshot artifact: [v0.8.30 browser QA](https://github.com/smudge3000/p0gger0n1/actions/runs/47565401565/artifacts/15951936914).
+
+**Still outstanding:** physical-device/touch review, keyboard-only traversal and screen-reader QA. These are not represented as completed by the automated browser checks.
+
+The published side-by-side preview remains v0.8.29; production root remains v0.8.25. No deployment, merge or promotion was performed. PR #87 remains untouched. No source discovery, canonical game-data changes or save-schema changes were made in this presentation pass.
