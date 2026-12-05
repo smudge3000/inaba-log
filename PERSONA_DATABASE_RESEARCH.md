@@ -4257,4 +4257,4 @@ Category compatibility is not proof that an individual skill will be offered in 
 
 **Audit disposition:** all seven profiles have matching structured data and registered profile-page evidence for identity, stats and natural progression. Four affinity disagreements are preserved. Card crosswalks, normal/special fusion classification, special ingredients and four Rank-10 unlocks are reconciled. No exact dungeon availability is claimed. None is promoted to fully researched status because shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain.
 
-**Next exact profile range:** continue in ascending base-level order with Satan and Scathach (levels 76–79), then Shiva and Suparna (levels 80–81). Use the pinned Golden roster to verify the exact order and include special fusions/forms where applicable.
+**Next exact profile range:** continue with Kohryu and Satan (level 76), then Baal Zebul, Magatsu-Izanagi and Suparna (level 77), followed by Mada and Mahakala (level 78). This order is taken from the pinned Golden roster; preserve fixed special-fusion recipes and Social Link unlocks as separate classifications.
