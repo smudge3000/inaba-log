@@ -240,7 +240,7 @@ function dailyPlanSlotEditor(d,slot,record){
  const visibleCandidates=futureHidden||unavailable?[]:candidates.filter(x=>identityCandidateVisible(x,d));
  const checkedCount=visibleCandidates.filter(x=>!!state.dailyActivities?.[d]?.[slot]?.[String(x[0]||'')+'|'+String(x[1]||'')]).length;
  const countPill=visibleCandidates.length?'<span class="pill">'+checkedCount+'/'+visibleCandidates.length+' done</span>':'';
- const sourceNote=record?.availabilitySource?'<p class="small daily-plan-source-note"><b>Schedule source:</b> '+dailyPlanDetailText(record.availabilitySource,d)+(record.availabilityNotes?' · '+dailyPlanDetailText(record.availabilityNotes,d):'')+'</p>':'';
+ const sourceNote=!futureHidden&&record?.availabilitySource?'<p class="small daily-plan-source-note"><b>Schedule source:</b> '+dailyPlanDetailText(record.availabilitySource,d)+(record.availabilityNotes?' · '+dailyPlanDetailText(record.availabilityNotes,d):'')+'</p>':'';
  const candidateHtml=futureHidden?spoilerNotice('Date-specific activity candidates remain hidden beyond the seven-day future-detail boundary.'):unavailable?'<p class="small">No player-selected activity is available in this time period because the schedule is marked unavailable.</p>':'<details class="daily-plan-accordion daily-plan-candidate-accordion" open><summary>Available activity / Social Link candidates'+(visibleCandidates.length?' · '+visibleCandidates.length:'')+'</summary><div class="daily-plan-candidates">'+dailyPlanCandidateRows(candidates,record?'No date-specific candidates indexed.':'Exact date-specific candidates are not indexed; check the general schedule.',d,slot)+'</div></details>';
  return '<section class="daily-plan-slot"><div class="daily-plan-slot-head"><div><h3>'+slot+'</h3><p class="small">'+(isDay?'After school · daytime activities':'Evening · nighttime activities')+'</p></div><div class="daily-plan-slot-status"><span class="pill">'+esc(status)+'</span>'+countPill+'</div></div>'+candidateHtml+sourceNote+'<label class="check daily-plan-done"><input type="checkbox" data-field="'+field+'.done" '+(saved.done?'checked':'')+'>Mark this time slot complete</label><label class="small" for="plan-'+(isDay?'afternoon':'evening')+'">My plan / notes</label><input id="plan-'+(isDay?'afternoon':'evening')+'" class="plan-input" aria-label="'+slot+' plan" data-field="'+field+'.task" placeholder="Optional note (you can tick activities above instead)" value="'+esc(saved.task||'')+'"></section>';
 }
@@ -1114,12 +1114,12 @@ function safeIdentityText(value,fallback='Character-specific details hidden unti
 }
 function safeIdentitySegments(value,fallback=''){
  const parts=String(value||'').split(/\s*[·;]\s*/).filter(Boolean);
- const safe=parts.filter(part=>!hasUnconfirmedCharacterReference(part));
+ const safe=parts.filter(part=>!spoilerIdentityCatalog().some(entry=>entry.type==='major_reveal'&&!identityIsConfirmed(entry)&&identityTokenInText(part,entry.name)));
  return safe.join(' · ')||(parts.length?fallback:'');
 }
 function identityCandidateVisible(item,date){
  const text=Array.isArray(item)?item.join(' '):String(item||'');
- return !hasUnconfirmedCharacterReference(text);
+ return !spoilerIdentityCatalog().some(entry=>entry.type==='major_reveal'&&!identityIsConfirmed(entry)&&identityTokenInText(text,entry.name));
 }
 function questIdentityVisible(q){
  return Array.isArray(q);

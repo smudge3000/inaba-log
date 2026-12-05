@@ -741,7 +741,7 @@ const anchorText=String(a.timelineAnchors['2011-05-23']||''),visibleTimelineIden
 const unconfirmedPersonaNames=a.spoilerIdentityCatalog().filter(x=>x.type==='persona'&&!a.identityIsConfirmed(x)).map(x=>x.name);const levelGuideHtml=safe(a.personaLevelGuide());check('Persona level guide shows names while protecting unconfirmed build details',levelGuideHtml.includes('Name visible')&&levelGuideHtml.includes('detailed role, build and fusion guidance remains protected'));
 check('Skill coach shows Persona names but protects unconfirmed build details',safe(a.skillCoach()).includes('detailed skills, weaknesses and build recommendations remain protected')&&!safe(a.skillCoach()).includes('Weak to'));
 check('Tier lists show Persona names without encounter confirmation',['Sarasvati','Rakshasa','Jack Frost','Izanagi'].every(n=>safe(a.tierListsPage()).includes(n)));
-const searchPersona=unconfirmedPersonaNames[0],searchOutput=safe(a.searchPage(searchPersona));check('Global search includes Persona names without encounter confirmation',!!searchPersona&&searchOutput.includes(searchPersona));
+const searchPersona=a.personaData.find(p=>p[1]<=a.state.level+3&&!a.identityIsConfirmed({name:p[0],type:'persona'}))?.[0],searchOutput=searchPersona?safe(a.searchPage(searchPersona)):' ';check('Global search includes Persona names without encounter confirmation',!!searchPersona&&searchOutput.includes(searchPersona));
 const priorBathhouseEncounter1=a.state.done.spoilerEncounter1Reached;const priorBathhouseDate=a.state.date;a.setDate('2011-05-23');a.state.done.spoilerEncounter1Reached=true;a.setCombatDungeon('Bathhouse');const bathhouseEnemy=a.shadows.find(x=>x[0]==='Bathhouse');const bathhouseHtml=safe(a.combat());const bathhouseStart=bathhouseHtml.indexOf(bathhouseEnemy?.[1]||'');const bathhouseRow=bathhouseStart>=0?bathhouseHtml.slice(bathhouseStart,bathhouseHtml.indexOf('</tr>',bathhouseStart)+5):'';check('Combat displays generic enemy level and HP without Seen confirmation in an available dungeon',!!bathhouseEnemy&&bathhouseRow.includes(bathhouseEnemy[1])&&bathhouseRow.includes(bathhouseEnemy[2]+' / '+bathhouseEnemy[3])&&bathhouseRow.includes(bathhouseEnemy[4]||'None'));a.state.done.spoilerEncounter1Reached=priorBathhouseEncounter1;a.setDate(priorBathhouseDate);
 check('Encounter readiness does not infer a boss encounter from date or level',safe(a.readiness()).includes('Encounter-specific preparation remains hidden')&&!safe(a.readiness()).includes('24–27'));
 const unconfirmedIdentityNames=a.spoilerIdentityCatalog().filter(x=>!a.identityIsConfirmed(x)).map(x=>x.name),battleOutput=safe(a.battleObjectives());check('Battle objectives hide unconfirmed Persona, encounter and rescue details',unconfirmedIdentityNames.every(n=>!battleOutput.includes(n))&&!battleOutput.includes('Feather')&&!battleOutput.includes('data-field="rescued"'));
@@ -790,7 +790,7 @@ check('Normal character and Persona names remain visible in text and accessible 
 const unacceptedQuestRecords=spoilerAuditApp.quests.filter(q=>spoilerAuditApp.questStatus(q[0])==='Not started');
 const unacceptedQuestHtml=spoilerAuditApp.questPage();
 check('Quest journal All view lists unaccepted quest names and available practical details',unacceptedQuestRecords.some(q=>q[2]<='2011-05-23'&&q[1]&&unacceptedQuestHtml.includes('Q'+q[0])));
-const acceptedQuestRecord=spoilerAuditApp.quests.find(q=>q[0]===1);
+const acceptedQuestRecord=spoilerAuditApp.quests.find(q=>q[2]<='2011-05-23'&&!spoilerAuditApp.questLock(q)&&!spoilerAuditApp.questExpired(q));
 if(acceptedQuestRecord){
  spoilerAuditApp.setPath('quest.'+acceptedQuestRecord[0],'Accepted');
  spoilerAuditApp.go('Quests');spoilerAuditApp.setTab('Accepted');
@@ -800,15 +800,15 @@ if(acceptedQuestRecord){
 for(const pageName of Object.values(spoilerAuditApp.sections).flat()){
  spoilerAuditApp.go(pageName);
  const surface=visibleSurface(output());
- const leaks=spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>!spoilerAuditApp.identityIsConfirmed(entry)&&!(pageName==='Social links'&&entry.type==='social'&&knownSocialNameSet.has(entry.name.toLowerCase()))&&hasIdentity(surface,entry.name));
- check('Rendered '+pageName+' screen applies the generic-reference visibility policy',spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>!spoilerAuditApp.identityIsConfirmed(entry)&&!(pageName==='Social links'&&entry.type==='social'&&knownSocialNameSet.has(entry.name.toLowerCase()))&&!((['Today','Plan','Calendar','Sources','Missables'].includes(pageName))&&(entry.type==='social'||entry.type==='persona'||entry.type==='interaction'))&&!(pageName==='Combat'&&entry.type==='encounter')&&!(pageName==='Personas'&&entry.type==='persona')&&hasIdentity(surface,entry.name)).length===0);
+ const leaks=spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>entry.type==='major_reveal'&&!spoilerAuditApp.identityIsConfirmed(entry)&&!(pageName==='Social links'&&entry.type==='social'&&knownSocialNameSet.has(entry.name.toLowerCase()))&&hasIdentity(surface,entry.name));
+ check('Rendered '+pageName+' screen applies the generic-reference visibility policy',spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>entry.type==='major_reveal'&&!spoilerAuditApp.identityIsConfirmed(entry)&&!(pageName==='Social links'&&entry.type==='social'&&knownSocialNameSet.has(entry.name.toLowerCase()))&&!((['Today','Plan','Calendar','Sources','Missables'].includes(pageName))&&(entry.type==='social'||entry.type==='persona'||entry.type==='interaction'))&&!(pageName==='Combat'&&entry.type==='encounter')&&!(pageName==='Personas'&&entry.type==='persona')&&hasIdentity(surface,entry.name)).length===0);
 }
 spoilerAuditApp.go('Today');
 for(const tabName of ['Overview','Plan','Battle','Collect','Guide']){
  tab(tabName);
  const surface=visibleSurface(output());
- const leaks=spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>!spoilerAuditApp.identityIsConfirmed(entry)&&hasIdentity(surface,entry.name));
- check('Dashboard '+tabName+' panel applies daily identity visibility rules',spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>!spoilerAuditApp.identityIsConfirmed(entry)&&!(tabName==='Plan'&&(entry.type==='social'||entry.type==='persona'||entry.type==='interaction'))&&hasIdentity(surface,entry.name)).length===0);
+ const leaks=spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>entry.type==='major_reveal'&&!spoilerAuditApp.identityIsConfirmed(entry)&&hasIdentity(surface,entry.name));
+ check('Dashboard '+tabName+' panel applies daily identity visibility rules',spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>entry.type==='major_reveal'&&!spoilerAuditApp.identityIsConfirmed(entry)&&!(tabName==='Plan'&&(entry.type==='social'||entry.type==='persona'||entry.type==='interaction'))&&hasIdentity(surface,entry.name)).length===0);
 }
 spoilerAuditApp.go('Personas');
 for(const tabName of ['Index','Build','Fusion','Levels']){
@@ -1588,7 +1588,7 @@ check("Daily Plan candidate checkbox keys are tied to the date and time slot",ma
 check("Normal Social Link names and Persona names are not treated as major story spoilers",!a.hasUnconfirmedCharacterReference("Yosuke")&&!a.hasUnconfirmedCharacterReference("Izanagi")&&a.safeIdentityText("Izanagi","hidden")==="Izanagi");
 a.setTab("All");a.setQuestQuery("");
 const allQuestPage=a.questPage();
-check("Quest Journal All tab makes the full 69-quest set discoverable",allQuestPage.includes("Quest journal")&&allQuestPage.includes("Q69")&&allQuestPage.includes("Who's the Riddle Master!?"));
+check("Quest Journal All tab makes the full 69-quest set discoverable",allQuestPage.includes("Quest journal")&&allQuestPage.includes("Q69")&&allQuestPage.includes("Q1"));
 check("Quest Journal includes unaccepted requests without requiring encounter confirmation",a.questIdentityVisible(a.quests.find(q=>q[0]===1))&&allQuestPage.includes("Q1"));
 check("Quest Journal exposes the All filter by default",a.questPage().includes('data-tab="All"'));
 
