@@ -1,5 +1,16 @@
 
 
+## Daily Plan and Quest Journal usability pass — 2026-12-05
+
+The next implementation slice addresses the user's direct usability feedback:
+
+- Make the Quest Journal's default view an **All** tab so every existing quest can be found, including future and locked requests. Keep Open/Accepted/Collected/Completed/Locked filters available.
+- Show ordinary character and Persona names without encounter confirmation. Conceal only identities explicitly classified as major story/encounter reveals; the seven-day future-detail boundary remains separate.
+- Add per-activity and per-Social-Link completion checkboxes to each usable Daily Plan free-time period. Persist them in an additive save field without changing or migrating existing progress.
+- Label story-only days and dates where both free-time periods are unavailable. Do not imply that no activity exists when the date is merely unindexed.
+- Improve mobile layout for Daily Plan checklists, Quest Journal tabs and long inventory acquisition routes.
+- Reuse the current 69 quest records and 76 item/acquisition edges. Do not restart research, duplicate catalogues, alter source disagreements or deploy.
+
 ## Quest site implementation — in progress (2026-12-05)
 
 The user has explicitly authorized the transition from research to implementation. The first integrated slice is committed on `research/full-game-database-foundation`:

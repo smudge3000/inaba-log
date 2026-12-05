@@ -1,3 +1,9 @@
+# Daily Plan and Quest Journal usability pass — 2026-12-05
+
+**TL;DR:** The Quest Journal now opens on an all-quests view instead of hiding unaccepted requests, and the Daily Plan now provides individual activity and Social Link checkboxes that save with existing progress. Normal character and Persona names remain visible; only major story-reveal identities stay protected. The seven-day future-detail boundary and existing save format remain intact.
+
+This pass builds on the existing 69 quest records and 76 quest-linked acquisition relationships. It does not restart the quest audit or create a second item catalogue.
+
 # Quest implementation checkpoint — 2026-12-05
 
 **TL;DR:** The first site implementation now connects all 69 existing quest records to structured item/acquisition relationships and surfaces the information in the existing Quest Journal, Daily Plan and Inventory. This extends the existing records; it does not create a second quest or item catalogue.

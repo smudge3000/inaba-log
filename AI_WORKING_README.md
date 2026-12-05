@@ -57,6 +57,14 @@ If repository documents disagree, identify the conflict and use the newest expli
 - Do not infer the user's save state, inventory, route, relationships, accepted quests or completed activities. Keep personal progress separate from general game facts.
 - Do not put private or sensitive user information into repository files, commits, public issues or prompts.
 
+### Player-facing name visibility and Daily Plan interaction — 2026-12-05
+
+- Show ordinary character names and Persona names throughout the site. Do not require encounter confirmation for normal Social Link identities or Persona names.
+- Keep name concealment only for identities specifically tagged as major story/encounter reveals. This is separate from the seven-day boundary for future date-specific activity details.
+- The Daily Plan should present individual, save-persistent checkboxes for available Social Link and activity candidates in each usable free-time period. Users should not need to type the activity name to track completion.
+- Explicitly label fixed story skips and dates where both free-time periods are unavailable. Do not imply that no activity exists when the date or schedule is merely unindexed.
+- The Quest Journal must provide an all-quests view, including locked and future requests with their names visible unless the name itself is a major reveal. Keep access gates, deadlines, evidence and uncertainty separate.
+
 ## 4. Research and evidence standards
 
 - Treat North American Nintendo Switch as the target platform. Label every source's actual platform, version, date and retrieval limits accurately. Supplementary Vita, PS4, XBSX, PC, Japanese-guidebook-derived and community sources are not direct Switch capture.

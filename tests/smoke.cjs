@@ -1584,6 +1584,18 @@ check("Daily Plan reminder rows and badges wrap instead of forcing fixed-width o
 a.setDate(decemberSavedDate);
 check("October's Privespa chronology is registered as supplementary Japanese date/slot evidence",sources.includes("| `privespaOctober` |")&&a.octoberMonthClosureAudit.sourceIds.includes("privespaOctober"));
 
+
+a.setDate("2011-05-23");
+const may23PlanSlot=a.dailyPlanSlotEditor("2011-05-23","Afternoon",a.mayCalendarData["2011-05-23"]);
+check("Daily Plan exposes individual activity completion checkboxes and normal character names",may23PlanSlot.includes('data-plan-check="true"')&&may23PlanSlot.includes("Yosuke")&&may23PlanSlot.includes("Chie"));
+check("Daily Plan candidate checkbox keys are tied to the date and time slot",may23PlanSlot.includes('data-plan-date="2011-05-23"')&&may23PlanSlot.includes('data-plan-slot="Afternoon"'));
+check("Normal Social Link names and Persona names are not treated as major story spoilers",!a.hasUnconfirmedCharacterReference("Yosuke")&&!a.hasUnconfirmedCharacterReference("Izanagi")&&a.safeIdentityText("Izanagi","hidden")==="Izanagi");
+a.setTab("All");a.setQuestQuery("");
+const allQuestPage=a.questPage();
+check("Quest Journal All tab makes the full 69-quest set discoverable",allQuestPage.includes("Quest journal")&&allQuestPage.includes("Q69")&&allQuestPage.includes("Who's the Riddle Master!?"));
+check("Quest Journal includes unaccepted requests without requiring encounter confirmation",a.questIdentityVisible(a.quests.find(q=>q[0]===1))&&allQuestPage.includes("Q1"));
+check("Quest Journal exposes the All filter by default",a.questPage().includes('data-tab="All"'));
+
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
