@@ -1,3 +1,9 @@
+## Item and acquisition audit — 2026-12-05
+
+The user has authorized a new research-only practical audit. See [ITEM_ACQUISITION_RESEARCH_AUDIT.md](ITEM_ACQUISITION_RESEARCH_AUDIT.md). The repository has all 69 core quest records and 43 supplemental practical-guidance entries, but no complete connected item/equipment catalogue. Existing item routes are distributed across quest records, enemy references, shop notes and `index.html`. The first audit identified important chains (including material-sale equipment unlocks, the Q47/Q51 drop lock and the late Pub exchange route), unresolved quantities/floors, and two quest-field consistency issues. This is research/documentation only: no canonical data, application/UI, tests, save structures, PRs, merges or deployment changed. Next: build a quest-item dependency crosswalk from existing evidence before proposing any data integration.
+
+---
+
 ## Practical guide research readiness — 2026-12-05
 
 The consolidated research audit is in [PRACTICAL_GUIDE_RESEARCH_READINESS.md](PRACTICAL_GUIDE_RESEARCH_READINESS.md). December remains formally closed with documented limitations; all 69 quests have core records and have been reviewed, while unresolved quest evidence claims remain visible; the Persona database has 226 profile-level records but 0 fully accepted forms. This is a research-status summary, not authorization for UI work or a change to formal closure records.
