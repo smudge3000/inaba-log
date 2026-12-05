@@ -18,3 +18,5 @@ jobs:
           node-version: 22
       - name: Run smoke tests
         run: node tests/smoke.cjs
+      - name: Verify isolated v0.8.29 Pages preview
+        run: node tests/preview-smoke.cjs

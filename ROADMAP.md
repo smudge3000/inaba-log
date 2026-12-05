@@ -1,3 +1,12 @@
+## GitHub Pages preview checkpoint — 2026-12-05
+
+- A side-by-side preview of v0.8.29 is published at https://smudge3000.github.io/p0gger0n1/preview/v0.8.29/.
+- Preview source: research branch commit `9805ed2d63b649d9c901eef2968af5ff290635db`, previously verified by Actions #2654 (1116/1116).
+- The root site remains v0.8.25. This preview is isolated under `preview/v0.8.29/`; it does not replace the production root.
+- A dedicated smoke check verifies the preview's local script references, offline service-worker assets, manifest icons, v0.8.29 cache key, and unchanged production root.
+- The preview shares the existing `inaba-log-v01` local browser save key with the production URL. No save migration, research-data rewrite, or source change is part of this preview copy.
+- PR #87 remains untouched. Do not promote the preview to the root URL until mobile and desktop visual review is complete.
+
 # Inaba Log — development roadmap
 
 Unofficial, spoiler-conscious Persona 4 Golden companion. One responsive codebase for desktop and mobile. Prioritize usability, accurate game data, and preservation of the user's existing local saves.
