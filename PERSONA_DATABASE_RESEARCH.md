@@ -4739,15 +4739,89 @@ All seven party records have a same-name base and Golden record, and all seven d
 
 These differences are direct structured-record comparisons, not explanations of why a particular game form has those values. Do not interpret the changed `statsm` values as growth, maximum stats or an evolved-form stat array without independent evidence.
 
-### 77.6 Next exact research task
+### 77.6 Source-based form audit and remaining gaps
 
-The upstream importer/model audit is complete: it does not decode the extra party fields. The next work is therefore **source-based form reconciliation**, not further guessing at the JSON names:
+The six remaining party chains have now received a first form-by-form audit against the already-approved P4G Persona profile pages. The form mapping, natural progression, Social Link reward skills, bike-skill metadata, resistance crosswalk and source disagreements are recorded in section 78. The upstream importer/model still does not decode `statsm`; retain those raw vectors without assigning them to a form.
 
-1. Reuse only approved English-language sources already in `SOURCES.md` to inspect each of the six remaining party chains, form by form.
-2. Record each form's name, Arcana, displayed level, five stats, affinities, natural skill progression and any Social Link reward skills as separate evidence categories.
-3. Compare the source-reported forms with the raw `resists`, `sesists`, `sfsists` and `statsm` values. Map a field to a form only when the profile sources actually support the match.
-4. Preserve any disagreement in base stats, form modifiers, resistance rows or progression levels. Do not extrapolate the Fortune mapping to another chain.
-5. Keep the special B/S skill codes raw unless an approved source explains their meaning. Use named profile-page evidence for the natural and reward skill lists.
-6. Keep optional activities metadata-only and do not include scene/dialogue/action/outcome details. No exact Switch verification is available unless a source explicitly establishes it.
+The remaining acceptance work is narrower: investigate whether an approved source explains `statsm`; preserve and, if possible, independently corroborate the Kamui Ice-affinity disagreement; retain the GameRiv base-P4 versus Golden-specific party-level/stat caveat; complete the final shared inheritance/encounter/platform evidence audit. No direct North American Switch verification has been performed. Do not claim full Persona Database completion until those gaps have an explicit disposition.
 
-The Fortune chain remains audited in section 69. The six chains in section 77.4 are the exact remaining party-form scope. Do not claim the Persona Database is complete until those forms and the shared standalone evidence gaps have been audited.
+
+
+## 78. Six party evolution chains — P4G profile-page reconciliation (2026-12-05)
+
+This is a metadata-only research record. It contains Persona names, stats, affinities and skill names/ranks, but no optional scene, dialogue, action or outcome descriptions. It uses the already-approved Megami Tensei Wiki P4G profile pages and the pinned Golden party JSON. It does not treat the wiki as direct North American Switch verification.
+
+### 78.1 Form mapping, stats and raw resistance-field reconciliation
+
+The P4G profile pages show the following form chains. Within each chain, the profile pages repeat the same five base stats across the three forms; the affinity rows change by form. The party JSON's `statsm` vectors do not match those displayed stat lines and remain uninterpreted.
+
+| Party member | Form 1 → Form 2 → Form 3 | Arcana / displayed level | Five stats (St/Ma/En/Ag/Lu) |
+|---|---|---|---|
+| Yosuke | Jiraiya → Susano-O → Takehaya Susano-o | Magician / 3 | 4 / 3 / 2 / 4 / 4 |
+| Chie | Tomoe → Suzuka Gongen → Haraedo-no-Okami | Chariot / 4 | 4 / 4 / 4 / 2 / 3 |
+| Yukiko | Konohana Sakuya → Amaterasu → Sumeo-Okami | Priestess / 15 | 8 / 15 / 11 / 8 / 10 |
+| Kanji | Take-Mikazuchi → Rokuten Maoh → Takeji Zaiten | Emperor / 25 | 20 / 11 / 17 / 15 / 14 |
+| Rise | Himiko → Kanzeon → Kouzeon | Lovers / 34 | 15 / 25 / 20 / 21 / 24 |
+| Teddie | Kintoki-Douji → Kamui → Kamui-Moshiri | Star / 35 | 24 / 25 / 20 / 22 / 16 |
+
+The form-to-field mapping is supported by matching the raw JSON strings against the form-specific P4G resistance tables:
+
+| Chain | Form 1 `resists` | Form 2 `sesists` | Form 3 `sfsists` | Result |
+|---|---|---|---|---|
+| Yosuke | Electricity weak; Wind resist | Fire resist; Electricity weak; Wind null | Fire null; Electricity weak; Wind drain | All three match the P4G profile pages |
+| Chie | Fire weak; Ice resist | Fire weak; Ice null; Light resist | Fire weak; Ice drain; Light null | All three match the P4G profile pages |
+| Yukiko | Fire resist; Ice weak | Fire null; Ice weak; Electricity resist | Fire drain; Ice weak; Electricity null | All three match the P4G profile pages |
+| Kanji | Electricity resist; Wind weak | Electricity null; Wind weak | Physical resist; Electricity drain; Wind weak | All three match the P4G profile pages |
+| Rise | All neutral | All neutral | All neutral | All three match the P4G profile pages |
+| Teddie | Ice resist; Electricity weak | JSON: Ice null; Electricity weak; Wind resist; Dark resist | Ice drain; Electricity weak; Wind null; Dark null | Form 1 and 3 match; Form 2 has an Ice conflict |
+
+**Teddie / Kamui conflict:** the pinned Golden party JSON's `sesists` string decodes to Ice null, while the approved P4G Kamui profile page lists Ice drain. The remaining Kamui affinities match. Keep both values visible; do not overwrite the JSON or silently prefer the page. The Kamui-Moshiri third-form resistance row matches `sfsists`.
+
+### 78.2 Natural skills and exact learned levels
+
+The following natural progression is extracted from the pinned Golden party skill maps (values below 2 are innate; values 2–119 are ordinary learned levels) and cross-checked against the P4G profile pages.
+
+| Chain | Starting skills | Natural learned skills |
+|---|---|---|
+| Yosuke | Bash; Garu; Dia | 6 Sukukaja; 10 Makajam; 14 Sonic Punch; 18 Magaru; 23 Tentarafoo; 29 Garula; 34 Power Slash; 40 Magarula; 44 Wind Boost; 49 Wind Break; 53 Garudyne; 60 Masukukaja; 64 Magarudyne; 69 Brave Blade; 73 Wind Amp |
+| Chie | Skewer; Tarukaja | 6 Bufu; 11 Skull Cracker; 14 Mabufu; 20 Rampage; 22 Assault Dive; 24 Counter; 29 Gale Slash; 33 Apt Pupil; 36 Auto-Tarukaja; 38 Black Spot; 43 Counterstrike; 46 Heat Wave; 52 Power Charge; 61 High Counter; 67 Rainy Death; 70 God's Hand; 74 Agneyastra |
+| Yukiko | Dia; Agi; Me Patra; Maragi | 16 Media; 21 Agilao; 26 Recarm; 30 Fire Break; 33 Diarama; 39 Maragion; 43 Mediarama; 45 Fire Boost; 51 Agidyne; 55 Diarahan; 59 Samarecarm; 65 Mediarahan; 68 Maragidyne; 74 Salvation; 76 Fire Amp |
+| Kanji | Mazio; Zionga; Rakukaja; Kill Rush; Regenerate 1 | 27 Elec Boost; 34 Fatal End; 38 Cruel Attack; 40 Mazionga; 44 Torrent Shot; 48 Elec Break; 54 Ziodyne; 58 Vile Assault; 60 Matarukaja; 67 Maziodyne; 73 Primal Force; 75 Elec Amp |
+| Rise | Analyze | 43 Treasure Radar; 52 Enemy Radar; 61 Relaxing Wave; 70 Certain Escape; 79 Vigor Song |
+| Teddie | Mediarama; Bufula; Energy Shower; Poison Skewer; Re Patra | 36 Traesto; 38 Mabufula; 40 Ice Boost; 42 Matarukaja; 44 Ice Break; 49 Diarahan; 54 Bufudyne; 58 Marakukaja; 61 Amrita; 63 Gigantic Fist; 67 Mabufudyne; 70 Mediarahan; 72 Ice Amp |
+
+The Golden party JSON and P4G profile pages agree on these natural skill names and levels. The base-versus-Golden changes already recorded in section 77.5 remain visible: Jiraiya and Tomoe have Golden-specific base level/stat changes; the other four retain their base level/stat line, with the previously documented `statsm` changes for Himiko and Konohana Sakuya.
+
+### 78.3 Social Link reward skills and bike-skill metadata
+
+The P4G profile pages separate Social Link skills from Bike Skills. This source-based mapping explains the party skill marker codes without pretending the importer itself knows their meaning. The marker values in section 77.3 remain the raw source; the names and categories below come from the profile-page crosswalk.
+
+| Chain | Social Link skill rewards | Bike skills |
+|---|---|---|
+| Yosuke | Rank 2 Trafuri; 4 Dekaja; 6 Auto-Sukukaja; 8 Diarama; max Evade Elec; second transfiguration Youthful Wind | 1 Panic Boost; 2 Megido; 3 Green Wall; 4 Makara Break; 5 Diarahan |
+| Chie | Rank 2 Rebellion; 4 Ice Boost; 6 Revolution; 8 Bufula; max Evade Fire; second transfiguration Dragon Hustle | 1 Hama; 2 Mind Slice; 3 Hamaon; 4 Tetra Break; 5 Bufudyne |
+| Yukiko | Rank 2 Mudo; 4 Divine Grace; 6 Amrita; 8 Mudoon; max Evade Ice; second transfiguration Burning Petals | 1 Valiant Dance; 2 Matarunda; 3 Red Wall; 4 Spirit Drain; 5 Mind Charge |
+| Kanji | Rank 2 Dizzy Boost; 4 Masukunda; 6 Power Charge; 8 Regenerate 3; max Evade Wind; second transfiguration The Man's Way | 1 Media; 2 Atom Smasher; 3 Blue Wall; 4 Fast Heal; 5 Mediarama |
+| Rise | Rank 2 Weakness Scan; 3 Full Analysis; 4 Third Eye; 5 Healing Wave; 8 Stamina Song; max Complete Analysis | All-Out Boost at bike ranks 1–5 |
+| Teddie | Rank 2 Auto-Rakukaja; 4 Recarm; 6 Marakunda; 8 Samarecarm; max Evade Elec; second transfiguration Kamui Miracle | 1 Dekunda; 2 Life Drain; 3 Mustard Bomb; 4 White Wall; 5 Evade Physical |
+
+This confirms the display-code families through profile evidence: B1–B5 correspond to the five Bike Skill slots; S2/S3/S4/S5/S6/S8 correspond to the displayed Social Link reward ranks where present; Sx is the first-form max-rank reward where present; Sy is the second-form reward. Rise's available rank set differs from the other five and must not be normalized to their sequence. The code still does not supply the skill names by itself; the names are joined from the profile-page tables.
+
+These are metadata-only records of optional bike content: no ride scenes, dialogue, actions or outcomes are recorded.
+
+### 78.4 Party-only availability and acquisition metadata
+
+All 18 forms are party-specific records, not ordinary fusion Personas. The profile pages show no Shuffle Time availability and no Skill Card for these forms. The first evolved form is linked to maxing the relevant Social Link; the third form is a further winter transfiguration. Do not treat any of the forms as ordinary fusion recipes or assign dungeon floors/encounter rates.
+
+### 78.5 Source disagreements and provenance limits
+
+- The P4G-specific Megami Tensei Wiki pages show Golden levels/stats for Jiraiya and Tomoe that match the pinned Golden party JSON. GameRiv's all-Personas table lists the older Persona 4 base values for those two initial forms (Jiraiya level 4 with 5/3/3/5/4; Tomoe level 6 with 5/5/6/3/4). Treat this as a game-version/source-scope discrepancy, not as evidence that the Golden JSON is wrong. Do not use the GameRiv base-game values to overwrite P4G values.
+- GameRiv lists inherited stat modifiers for some second forms, while the P4G profile pages repeat the same five displayed stats across forms. These modifiers do not decode the party JSON's `statsm` vector. Leave `statsm` unresolved.
+- The Teddie/Kamui Ice null-versus-drain conflict in 78.1 remains open.
+- The party profile pages are not direct North American Switch capture. No Switch-specific verification has been established for these forms.
+
+### 78.6 Audit disposition and next task
+
+The six remaining party chains now have form names, Arcana/level, five displayed stats, form-specific affinity mapping, natural skill progression, Social Link reward skills, bike-skill metadata and party-only availability recorded. This is a substantial source-based form audit, but it does **not** complete the Persona Database: `statsm` is still uninterpreted; the Kamui Ice affinity conflicts; direct Switch verification is unavailable; and shared standalone gaps remain for individual-skill inheritance exceptions and exact encounter/floor evidence.
+
+Next exact task: investigate `statsm` only through existing approved source evidence or model code at the pinned revision; seek an approved corroborating P4G source for Kamui's Ice affinity; then run a final all-record audit that explicitly dispositions every unresolved field. If no approved evidence resolves a field, leave it marked unresolved. Do not claim completion by filling gaps with inference.

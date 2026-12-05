@@ -3771,3 +3771,17 @@ The already-registered MTWildwood Persona Wiki and VelvetCalc P4G compendium wer
 - VelvetCalc: [Asura](https://velvetcalc.com/p4g/persona/asura/), [Helel](https://velvetcalc.com/p4g/persona/helel/), [Ardha](https://velvetcalc.com/p4g/persona/ardha/), [Zaou-Gongen](https://velvetcalc.com/p4g/persona/zaou-gongen/), [Izanagi-no-Okami](https://velvetcalc.com/p4g/persona/izanagi-no-okami/), [Lucifer](https://velvetcalc.com/p4g/persona/lucifer/).
 
 The pinned Golden JSON is the structured extraction authority for the exact growth vectors and raw resistance strings. Preserve Ardha and Zaou-Gongen Light/Dark affinity disagreements between MTWildwood and VelvetCalc/Fusion Tool, and preserve the Evade Physical ×3 versus ×1.4 disagreement. VelvetCalc identifies the Fusion Tool project as its fusion-data basis, so those matching values are not independent witnesses.
+
+
+## Party Persona form crosswalk — 2026-12-05
+
+The existing approved Megami Tensei Wiki P4G profile source was used for the six remaining party chains. These are subpages of the already-approved profile source, not new source discovery:
+
+- Yosuke: [Jiraiya](https://megatenwiki.com/wiki/Jiraiya_%28Persona%29), [Susano-O](https://megatenwiki.com/wiki/Susano-O_%28Persona_4%29), [Takehaya Susano-o](https://megatenwiki.com/wiki/Takehaya_Susano-o).
+- Chie: [Tomoe](https://megatenwiki.com/wiki/Tomoe), [Suzuka Gongen](https://megatenwiki.com/wiki/Suzuka_Gongen), [Haraedo-no-Okami](https://megatenwiki.com/wiki/Haraedo-no-Okami).
+- Yukiko: [Konohana Sakuya](https://megatenwiki.com/wiki/Konohana_Sakuya_%28Persona%29), [Amaterasu](https://megatenwiki.com/wiki/Amaterasu_%28Persona%29), [Sumeo-Okami](https://megatenwiki.com/wiki/Sumeo-Okami).
+- Kanji: [Take-Mikazuchi](https://megatenwiki.com/wiki/Take-Mikazuchi_%28Persona%29), [Rokuten Maoh](https://megatenwiki.com/wiki/Rokuten_Maoh), [Takeji Zaiten](https://megatenwiki.com/wiki/Takeji_Zaiten).
+- Rise: [Himiko](https://megatenwiki.com/wiki/Himiko), [Kanzeon](https://megatenwiki.com/wiki/Kanzeon), [Kouzeon](https://megatenwiki.com/wiki/Kouzeon).
+- Teddie: [Kintoki-Douji](https://megatenwiki.com/wiki/Kintoki-Douji), [Kamui](https://megatenwiki.com/wiki/Kamui), [Kamui-Moshiri](https://megatenwiki.com/wiki/Kamui-Moshiri).
+
+The already-approved [GameRiv all-Personas table](https://gameriv.com/persona-4-golden-all-personas/) was also compared for the initial party forms. Its Jiraiya and Tomoe level/stat rows reflect the older Persona 4 base values rather than the P4G-specific values in the pinned Golden JSON and P4G-specific profile sections. Preserve that version-scope discrepancy; do not use the GameRiv values to overwrite Golden records.
