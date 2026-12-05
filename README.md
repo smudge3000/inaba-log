@@ -1196,3 +1196,16 @@ The published side-by-side preview remains v0.8.29; production root remains v0.8
 **Next usability direction:** prioritize information hierarchy and decision support over visual redesign. Put the next recommended action, time-sensitive deadlines, prerequisites/blockers and current progress first. Let players check off and rearrange/plan activities intuitively, while preserving source notes and optional detail behind progressive disclosure. Use compact tables, timelines, calendar sheets and small charts only where they clarify priorities, dependencies or progress. Do not add decorative dashboards that duplicate the same information.
 
 **Accessibility follow-up remains open:** physical-device/touch testing, keyboard-only traversal, visible focus and sticky-navigation behaviour, screen-reader labels/landmarks/status announcements, touch-target sizing, muted-text contrast and reduced-motion behaviour. Automated browser QA does not close these checks.
+
+ 
+## v0.8.30 player-informed usability review — first implementation pass
+
+This pass improves the path from “what matters now?” to “what can I do next?” without a wholesale redesign.
+
+- Today now leads with one save-informed next action, its reason and a direct destination. Additional urgent reminders remain visible; secondary recommendations are progressively disclosed.
+- The rescue summary includes an accessible completion meter beside the next indexed deadline. No missed/failed state or invented target date is added.
+- Afternoon and Evening activity checklists are expanded by default in the Daily Plan. Each available candidate has a visible completion control and a labelled progress meter. Current-date suggested checks are expanded; source/provenance notes remain available through disclosures.
+- Mobile quick navigation now includes a direct Plan destination. The selected Plan tab is exposed with pressed state, and page destinations expose current-page state.
+- Reduced-motion preferences are respected. Existing date-keyed activity and rescue progress, the localStorage key, save structure, canonical gameplay data and research/source records are unchanged.
+
+Verification for this implementation is pending. The baseline candidate passed Actions #2713 on research HEAD `239c8f31682db028e2385549331c058718058890` (1,126/1,126 plus desktop/mobile browser QA); publication push Actions #2714 also passed. The published preview remains v0.8.30 and production root remains v0.8.25. Physical touch, keyboard-only and screen-reader QA remain separate open checks.
