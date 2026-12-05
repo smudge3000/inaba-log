@@ -3821,3 +3821,35 @@ Key practical finding: complete Quest 47's Power Rock collection, shop unlock/pu
 The audit also records the under-documented Q7–15 Fox quest steps; new discrepancies involving Q21's reward, Q22's feeding count, Q35/Q40/Q41 reward labels, Q54's repeated feeding count, Q60 fishing conditions, Q67 intermediate-item/reward semantics and Q68's date; and the already-known Q47/Q52/Q53/Q55–58 disagreements.
 
 No new source was discovered or added. No direct North American Switch capture was established. Remaining conflicts require direct reproducible Switch evidence or explicit authorization to change the source policy. Do not change canonical quest data/UI during this research-only checkpoint.
+
+
+## Expanded quest-audit source register and claim log — 2026-12-05
+
+The user-authorized quest-only source expansion permits new English-language written evidence. These sources were directly inspected where noted; none establishes direct North American Nintendo Switch capture.
+
+| Source ID | Reference | Platform, access and use |
+|---|---|---|
+| `megatenQuest47` | [Megami Tensei Wiki — Find Me Something to Wear](https://megatenwiki.com/wiki/Find_Me_Something_to_Wear) | English community-wiki quest page; Golden-specific. Directly accessible. Gives Q47 giver/location, Oct 13 availability, Q37/Okina trigger, Power Rock-to-Daidara-to-Invincible Mini route and Q51 drop lock. Platform/build not stated. |
+| `megatenPowerCastleGolden` | [Megami Tensei Wiki — Power Castle](https://megatenwiki.com/wiki/Power_Castle) | English community-wiki enemy page with separate Persona 4 Golden section. Directly accessible. Lists Secret Laboratory B3, B4, B6 and B7, and says Fine Coal drops after accepting Q51 until hand-in. Platform/build not stated. |
+| `megatenQuest21` | [Megami Tensei Wiki — Feed the Cat](https://megatenwiki.com/wiki/Feed_the_Cat) | English community-wiki Golden quest page. Directly accessible. Lists Antibiotic Gel and Q20 as predecessor; the detailed quest section is a stub. Platform/build not stated. |
+| `megatenQuest22` | [Megami Tensei Wiki — Cat Needs Food Badly](https://megatenwiki.com/wiki/Cat_Needs_Food_Badly) | English community-wiki Golden quest page. Directly accessible. Says first fish starts the quest, then 19 more fish are required; Guardian counts as five. Platform/build not stated. |
+| `megatenQuest52` | [Megami Tensei Wiki — A Twin's Independence](https://megatenwiki.com/wiki/A_Twin%27s_Independence) | English community-wiki Golden quest page. Directly accessible. Lists Oct 13, younger twin at Samegawa Riverbank, Q36 predecessor, Branch Headband from Elegant Mothers and Bead Chain reward. Platform/build not stated. |
+| `megatenQuest55` | [Megami Tensei Wiki — Revenge of Riddle Senpai!](https://megatenwiki.com/wiki/Revenge_of_Riddle_Senpai%21) | English community-wiki Golden quest page. Directly accessible. Lists Nov 12, Funky Student at Classroom Building 3F, Q42 predecessor and Chewing Soul reward. Platform/build not stated. |
+| `megatenQuest57` | [Megami Tensei Wiki — Desk Refurbishing Part 4](https://www.megatenwiki.com/wiki/Desk_Refurbishing_Part_4) | English community-wiki Golden quest page. Directly accessible. Lists Nov 22, Practice Building 2F, Q46 predecessor, Classy Lumber and Assault Signal x3. Platform/build not stated. |
+| `megatenQuest60` | [Megami Tensei Wiki — Acquire Samegawa's Guardian](https://www.megatenwiki.com/wiki/Acquire_Samegawa%27s_Guardian) | English community-wiki Golden quest page. Directly accessible. Lists Jan 10, Daidara Metalworks, Inaba Jewel Beetle bait at Samegawa and Guardian weapon reward. No weather requirement is stated; silence is not evidence that weather is unrestricted. Platform/build not stated. |
+| `gamefaqs-uruhara-questguide-vita` | [Uruhara, Persona 4 Golden Quest Guide v1.3](https://gamefaqs.gamespot.com/ps4/370927-persona-4-golden/faqs/67176) | GameFAQs catalogue is under PS4, but the guide body explicitly labels itself “Quest Guide (VITA)”; updated 2013-06-11. Treat as Vita evidence. Adds Antibiotic Gel for Q21, Q36/Oct 13/Bead Chain for Q52, and detailed quest steps including Q47's eight Power Rocks from Secret Lab B6 and Disco Fan reward. |
+| `gamefaqs-returnal-questguide-vita` | [returnal/seihantai, Persona 4 Golden Quest Guide](https://gamefaqs.gamespot.com/ps4/370927-persona-4-golden/faqs/68730) | GameFAQs catalogue is under PS4, but the guide body explicitly labels itself “Quest Guide (VITA)”; updated 2014-02-19. Adds Q36/Oct 13/Bead Chain for Q52 and Q47 as a prerequisite for Q55. |
+| `gameplaytips-p4g-questguide` | [Gameplay.tips — Persona 4 Golden Complete Quest Guide](https://gameplay.tips/guides/7863-persona-4-golden.html) | English written walkthrough dated 2020-06-14; platform/build not stated. Adds Q37 completion context for the Q47 formalwear chain, Q47 Oct 12/Secret Lab B3–7/8 Power Rocks/Juli Fan claims, and other quest route detail. |
+| `steam-wildcloud-all-quests` | [Steam Community — All Quests Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=2131536579) | English user-contributed guide by Wild Cloud and one collaborator; posted 2020-06-15, updated 2020-07-30. Steam hosting does not prove PC capture or a specific build. Adds Q21 Heal Jelly, Q22 19-fish wording, Q47-before-Q51 practical warning, Q55 Q47 prerequisite, Q60 rainy-day/Inaba Jewel Beetle claim and Q61 five-day feeding sequence. |
+
+### New-source claim reconciliation
+
+- **Q21:** Antibiotic Gel is supported by the Megami Tensei Wiki and Uruhara's Vita-labelled guide; Heal Jelly is supported by RPG Site, GameRiv and the Steam guide. Keep the reward disputed.
+- **Q22:** Megami Tensei Wiki says one initial trigger feed plus 19 additional fish, with a Guardian counting as five. Steam says 19 fish and four or five Guardian feeds; RPG Site says seven feedings. Preserve exact source wording and unresolved total-count semantics.
+- **Q47/Q51:** Megami Tensei Wiki says Q47's eight Power Rocks are sold to Daidara to unlock the Invincible Mini and that accepting Q51 before entering the TV changes Power Castle drops to Fine Coal. Its Golden enemy page lists B3/B4/B6/B7. GameFAQs Vita gives B6; Gameplay.tips gives B3–7. Q47 date Oct 12 versus Oct 13 and reward Juli Fan versus Disco Fan remain disputed.
+- **Q52:** Megami Tensei Wiki and both inspected GameFAQs Vita guides support Q36, Oct 13 and Bead Chain. RPG Site's Q28/Oct 9/Chain Bead claim remains a recorded outlier.
+- **Q55:** Megami Tensei Wiki adds Q42 as a prerequisite; Steam and the inspected GameFAQs Vita guide say Q47. Do not settle the conflict by source count alone.
+- **Q57:** Megami Tensei Wiki supports Assault Signal x3; GameRiv's Fire Signal label remains an unresolved outlier.
+- **Q60:** Megami Tensei Wiki confirms the giver, fish, bait and hand-in route. It does not state a weather condition, so the existing rain-condition conflict remains open.
+
+Search-result-only Fandom content and the inaccessible Fandom quest index were not used as evidence. No video or Japanese-language claim was used.
