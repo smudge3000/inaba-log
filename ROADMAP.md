@@ -1,5 +1,9 @@
 # December 2011 closure — 2026-12-04
 
+## Research efficiency and evidence reuse
+
+Use [RESEARCH_LEDGER.md](RESEARCH_LEDGER.md) as the starting index before every research task. Reuse completed evidence and source comparisons. Search only for recorded gaps; reopen completed work only for an explicit user request or a concrete, documented reason. Keep detailed evidence in its existing research files and update the ledger when progress materially changes.
+
 ## Active next research track — complete Persona Database
 
 The next research track is the **full 205-Persona compendium**, not a level-1–40-only milestone. The existing 90 detailed profiles and 115 summary-only entries are retained. The 11 profiles from the prior text-only batch at base levels 41–44 are carried forward as complete and must not be repeated. Current research coverage is **113/205**, with **92 remaining**; 12 additional profiles across levels 45–48 have been researched in the log.
