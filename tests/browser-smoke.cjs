@@ -132,7 +132,7 @@ async function goMobile(page, name) {
     await page.waitForFunction(() => {
       try { return !!JSON.parse(localStorage.getItem('inaba-log-v01') || '{}').rescueProgress?.['2011-06-04']?.preparation; }
       catch (_) { return false; }
-    }, { timeout: 10000 });
+    }, null, { timeout: 10000 });
     await page.reload({ waitUntil: 'domcontentloaded' });
     await page.waitForFunction(() => document.body && !document.body.classList.contains('not-ready'), null, { timeout: 15000 });
     await go(page, 'Rescue Tracker');
