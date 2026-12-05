@@ -10,10 +10,10 @@ function socialPlanMilestoneVisible(m){
 }
 function socialPlanMilestoneLabel(m){
  const identityArcana=m.identityArcana;
- if(identityArcana&&!socialPlanArcanaConfirmed(identityArcana))return m.genericLabel||'Encounter-specific link gate · details hidden';
+ if(identityArcana&&!socialPlanArcanaConfirmed(identityArcana)){const link=(linkDirectory||[]).find(row=>row[0]===identityArcana);return (link?link[1]+' · ':'')+(m.genericLabel||'Encounter-specific link gate · details hidden');}
  if(m.identityArcanas?.length){
   const known=m.identityArcanas.filter(socialPlanArcanaConfirmed);
-  if(!known.length)return m.genericLabel||'Dialogue or access milestone · encounter details hidden';
+  if(!known.length){const names=(m.identityArcanas||[]).map(arc=>(linkDirectory||[]).find(row=>row[0]===arc)?.[1]).filter(Boolean);return (names.length?names.join(' / ')+' · ':'')+(m.genericLabel||'Dialogue or access milestone · encounter details hidden');}
   return m.affects.filter(x=>!x.arcana||known.includes(x.arcana)).map(x=>x.label).join(' · ')||m.genericLabel;
  }
  return m.affects?.map(x=>typeof x==='string'?x:x.label).join(' · ')||m.genericLabel||'Progression target';
@@ -68,7 +68,7 @@ function socialPlanDeadlineGuide(){
  const rows=socialProgressionDeadlineData.map(r=>{
   const confirmed=r.arcana?socialPlanArcanaConfirmed(r.arcana):true;
   const link=(linkDirectory||[]).find(row=>row[0]===r.arcana);
-  const title=confirmed&&link?link[1]+' · '+r.arcana+' Arcana':r.arcana?r.arcana+' Arcana priority':'General Social Link window';
+  const title=link?link[1]+' · '+r.arcana+' Arcana':r.arcana?r.arcana+' Arcana priority':'General Social Link window';
   const kind=({'hard-cutoff':'Hard continuation cutoff','temporary-story-lockout':'Temporary story lockout','conservative-target':'Conservative recommended target','general-availability-window':'General final availability window'})[r.kind]||'Reference';
   const hidden=!!r.arcana&&!confirmed;
   const body=hidden?'Character-specific deadline and reward details remain hidden until encounter confirmation.':socialPlanDeadlineDescription(r);

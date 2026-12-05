@@ -189,13 +189,17 @@ function dailyPlanSlotStatus(d,slot,record=dailyPlanRecord(d)){
  const code=slotStatus(d,slot);
  return code?slotLabels[code]||'Conditional':'Not indexed';
 }
+function hasUnconfirmedMajorRevealIdentity(value){
+ const text=String(value||'');
+ return spoilerIdentityCatalog().some(entry=>['story','encounter'].includes(entry.type)&&!identityIsConfirmed(entry)&&identityTokenInText(text,entry.name));
+}
 function dailyPlanReferenceText(value,date){
  const text=String(value||'');
- return esc(safeIdentityText(text));
+ return spoilerFar(date)||hasUnconfirmedMajorRevealIdentity(text)?esc(safeIdentityText(text)):'<span data-visible-identity-name="true">'+esc(text)+'</span>';
 }
 function dailyPlanDetailText(value,date){
  const text=String(value||'');
- return esc(safeIdentityText(text));
+ return spoilerFar(date)||hasUnconfirmedMajorRevealIdentity(text)?esc(safeIdentityText(text)):'<span data-visible-identity-name="true">'+esc(text)+'</span>';
 }
 function dailyPlanCandidateRows(items,emptyText='No candidates indexed for this time slot.',date=state.date,slot=''){
  const rows=Array.isArray(items)?items:[],visible=rows.filter(x=>identityCandidateVisible(x,date));
@@ -204,6 +208,12 @@ function dailyPlanCandidateRows(items,emptyText='No candidates indexed for this 
   const key=String(x[0]||'')+'|'+String(x[1]||''),checked=!!state.dailyActivities?.[date]?.[slot]?.[key];
   const control=slot?'<label class="check daily-plan-activity-check"><input type="checkbox" data-plan-check="true" data-plan-date="'+esc(date)+'" data-plan-slot="'+esc(slot)+'" data-plan-key="'+esc(key)+'" '+(checked?'checked':'')+'><span>Done</span></label>':'';
   return '<article class="daily-plan-entry'+(checked?' is-done':'')+'"><div class="row"><b>'+dailyPlanReferenceText(x[0],date)+'</b><span class="pill">'+esc(dailyPlanCandidateStatusLabel(x,date))+'</span>'+control+'</div>'+(x[1]?'<p class="small"><b>Location / timing:</b> '+dailyPlanReferenceText(x[1],date)+'</p>':'')+(x[2]?'<p><b>Conditions / guide note:</b> '+dailyPlanDetailText(x[2],date)+'</p>':'')+'</article>';
+ }).join('');
+}
+function dailyPlanJobShiftCandidateRows(items,date=state.date){
+ return (items||[]).map(item=>{
+  const when=String(item?.[1]||''),slot=/evening|night/i.test(when)?'Evening':'Afternoon';
+  return dailyPlanCandidateRows([item],'No potential job shifts indexed for this date.',date,slot);
  }).join('');
 }
 function dailyPlanEventRows(items,date=state.date){
@@ -278,7 +288,7 @@ function dailyPlanDatebookContent(d){
  const dateContextLabel=d<state.date?'Past date · reference only':d>state.date?'Upcoming · within seven days':'Today';
  const audit=record.verification||{},dateNote=audit.dateNotes?.[d]||{},events=Array.isArray(record.interactions)?record.interactions:[],coverageAudit=calendarCoverageForDate(d);
  const studyVisible=Array.isArray(record.studyActivities)?record.studyActivities.filter(x=>identityCandidateVisible(x,d)):[];
- const studyHtml=studyVisible.length?'<details class="daily-plan-accordion"><summary>Study opportunities · '+studyVisible.length+'</summary><div class="daily-plan-subsection">'+dailyPlanCandidateRows(record.studyActivities,'No study opportunities indexed for this date.',d)+'</div></details>':'';
+ const studyHtml=studyVisible.length?'<details class="daily-plan-accordion"><summary>Study opportunities · '+studyVisible.length+'</summary><div class="daily-plan-subsection">'+dailyPlanCandidateRows(record.studyActivities,'No study opportunities indexed for this date.',d,'Afternoon')+'</div></details>':'';
  const extras=[
   ['Optional evening hangouts',record.eveningHangouts],
   ['Phone invitations',record.phoneInvitations],
@@ -289,7 +299,7 @@ function dailyPlanDatebookContent(d){
  const extrasVisible=extras.reduce((n,[,items])=>n+items.filter(x=>identityCandidateVisible(x,d)).length,0);
  const extrasHtml=extras.length?'<details class="daily-plan-accordion"><summary>Invitations and optional activities'+(extrasVisible?' · '+extrasVisible:'')+'</summary>'+extras.map(([label,items])=>'<div class="daily-plan-subsection"><h4>'+esc(label)+'</h4>'+(items.some(x=>Array.isArray(x)&&x.length>3)?dailyPlanEventRows(items,d):dailyPlanCandidateRows(items,'No entries indexed for this date.',d))+'</div>').join('')+'</details>':'';
  const jobShiftAudit=coverageAudit.categories.find(x=>x.key==='jobShifts'),jobShiftRows=Array.isArray(jobShiftAudit?.value)?jobShiftAudit.value:[];
- const jobShiftHtml=jobShiftRows.length?'<details class="daily-plan-accordion"><summary>Potential part-time job shifts · '+jobShiftRows.length+'</summary>'+dailyPlanCandidateRows(jobShiftRows,'No potential job shifts indexed for this date.',d)+'<p class="small">These are possible schedule slots, not confirmation that a job was accepted or worked. Check the job requirement, Dojima\'s night permission and story-time restrictions.</p></details>':'';
+ const jobShiftHtml=jobShiftRows.length?'<details class="daily-plan-accordion"><summary>Potential part-time job shifts · '+jobShiftRows.length+'</summary>'+dailyPlanJobShiftCandidateRows(jobShiftRows,d)+'<p class="small">These are possible schedule slots, not confirmation that a job was accepted or worked. Check the job requirement, Dojima\'s night permission and story-time restrictions.</p></details>':'';
  const booksToday=books.filter(b=>b[0]===d);
  const deadlineDate=q=>questDeadlineDate(q);
  const questDeadlines=quests.filter(q=>{const date=deadlineDate(q);return date&&date>=d&&days(d,date)<=7&&['Accepted','Collected'].includes(questStatus(q[0]))&&questIdentityVisible(q)});
@@ -356,7 +366,7 @@ function dailyPlanner(){
  const overview='<section class="daily-plan-overview"><div><span class="eyebrow">'+esc(weekday)+' · INABA DATEBOOK</span><h2>Your day at a glance</h2><p class="small">Weather and time availability are general game references. Your own save, rank, route and prerequisites can change what is possible.</p></div><div class="daily-plan-weather">'+weatherHtml+'</div><div class="daily-plan-free-time"><div><span class="small">Afternoon</span><b>'+esc(dayStatus)+'</b></div><div><span class="small">Evening</span><b>'+esc(nightStatus)+'</b></div></div></section>';
  const slotsHtml=fixedSkip?'<div class="notice"><b>No free-time slots on this date.</b><p>Fixed story progression replaces the normal activity schedule.</p></div>':'<div class="daily-plan-slots">'+slots.map(slot=>dailyPlanSlotEditor(d,slot,record)).join('')+'</div>';
  const activityDone=slots.reduce((n,slot)=>n+Object.values(state.dailyActivities?.[d]?.[slot]||{}).filter(Boolean).length,0);
- return card('My daily plan',dateNav+dateActions+overview+storyModeNotice+priorityHtml+'<div class="daily-plan-schedule-head"><div><h3>Activities you can do today</h3><p class="small">Tick off individual Social Links and other schedule candidates as you complete them. Your choices save automatically.</p></div><span class="pill">'+activityDone+' checked</span></div>'+slotsHtml+'<p class="small">A guide candidate is not a guaranteed appearance or rank-up. Conditional candidates still depend on your save, rank, route and in-game schedule.</p>'+dailyPlanDatebookContent(d)+dailyPlanProgressContent(d,day)+socialPlanProgressionPanels(),'full');
+ return card('My daily plan',dateNav+dateActions+overview+storyModeNotice+priorityHtml+'<div class="daily-plan-schedule-head"><div><h3>Plan your two free-time periods</h3><p class="small">Tick off individual Social Links and other activities as you complete them. Your choices save automatically; optional notes are still available.</p></div><span class="pill">'+activityDone+' checked</span></div>'+slotsHtml+'<p class="small">A guide candidate is not a guaranteed appearance or rank-up. Conditional candidates still depend on your save, rank, route and in-game schedule.</p>'+dailyPlanDatebookContent(d)+dailyPlanProgressContent(d,day)+socialPlanProgressionPanels(),'full');
 }
 let answerFilter='All',answerQuery='',answerFuture=false,answerMode='Through today',answerReveal=false;
 const answerRows=d=>schoolAnswers.filter(x=>x[0]===d);
@@ -459,7 +469,7 @@ function mayActivityRows(rows,date=state.date){
 function monthlyCandidateRows(d,slot){
  const record=juneCalendarData?.[d]||julyCalendarData?.[d]||augustCalendarData?.[d]||septemberCalendarData?.[d]||octoberCalendarData?.[d]||novemberCalendarData?.[d];
  const rows=record?.availabilitySource?(record[slot==='day'?'dayLinks':'nightLinks']||[]):dayLinkRows(d).filter(([l,s])=>{
-  if(spoilerFar(d)&&!identityIsConfirmed({name:l[1],type:'social',arcana:l[0]}))return false;
+  if(spoilerFar(d)&&!timelineReveal)return false;
   if(l[3]==='Special')return slot==='day'?/afternoon|daytime/i.test(s):/evening|night/i.test(s);
   return slot==='day'?l[3]==='Day':l[3]==='Night'||l[3]==='Variable night';
  }).map(([l,s])=>[l[0]+' Arcana',l[6],s]);
@@ -883,17 +893,18 @@ const levelPicks=[["Slime",2,"Defense","Learn Resist Physical and pass it to ano
 let pickBracket=null,showFuturePicks=false;
 function personaLevelGuide(){
  const lv=Math.max(1,Math.min(99,Number(state.level)||1)),current=Math.floor(lv/10)*10;
- const confirmedPicks=levelPicks.filter(p=>identityIsConfirmed({name:p[0],type:'persona'}));
+ const confirmedPicks=levelPicks;
  const selected=pickBracket===null||(!showFuturePicks&&pickBracket>current)?current:pickBracket;
  const bands=Array.from({length:10},(_,i)=>i*10).filter(n=>showFuturePicks||n<=current),label=n=>n===0?'1–9':n+'–'+(n+9);
  const matches=confirmedPicks.filter(p=>Math.floor(p[1]/10)*10===selected).sort((a,b)=>a[1]-b[1]);
  const list=matches.map(p=>{
-  const [name,base,role,why,arcana,date]=p,own=state.roster.find(x=>String(x.name).trim().toLowerCase()===name.toLowerCase());
+  const [name,base,role,why,arcana,date]=p,confirmed=identityIsConfirmed({name,type:'persona'}),own=state.roster.find(x=>String(x.name).trim().toLowerCase()===name.toLowerCase());
+  if(!confirmed&&!own)return '<div class="fusion-recipe"><div class="row"><b>'+esc(name)+' · Lv '+base+'</b><span class="small">Name visible</span></div><p class="small">Persona name is visible; detailed role, build and fusion guidance remains protected until you confirm encountering it.</p></div>';
   const requirements=[...(lv<base?['Reach player Lv '+base]:[]),...(arcana&&Number(state.links[arcana]||0)<10?[arcana+' Rank 10']:[]),...(date&&state.date<date?['Special fusion unlock (date varies by source)']:[])];
   const status=own?'Owned · Lv '+esc(own.level):requirements.length?'Target · '+requirements.map(esc).join(' · '):'Level requirement met';
   return '<div class="fusion-recipe"><div class="row"><b>'+esc(name)+' <span class="small">· Lv '+base+'</span></b><span class="'+(own?'weak':'small')+'">'+esc(role)+'</span></div><p>'+esc(why)+'</p><p class="'+(own?'weak':requirements.length?'danger':'small')+'">'+status+(own?.favorite?' ★ Favorite':'')+'</p>'+(Object.hasOwn(fusionRecipes,name)?'<button data-act="pickrecipe" data-target="'+esc(name)+'">Find ingredients →</button>':'<a target="_blank" rel="noopener noreferrer" href="https://velvetcalc.com/p4g/persona/'+encodeURIComponent(name.toLowerCase().replace(/ /g,'-'))+'/">External recipe &amp; skills ↗</a>')+'</div>';
  }).join('');
- return (showFuturePicks?spoilerNotice('All level brackets are shown, but only encounter-confirmed Persona details appear.'):'')+card('Best Personas by level','<p>Curated role-based picks, not a mandatory tier list. Your tracked player level: <b>'+lv+'</b>. Older builds can remain strong with inherited skills and cards.</p><div class="bar"><label for="pickBracket">Level bracket</label><select id="pickBracket">'+bands.map(n=>'<option value="'+n+'" '+(n===selected?'selected':'')+'>'+label(n)+(n===current?' · your level':'')+'</option>').join('')+'</select><label class="check"><input id="showFuturePicks" type="checkbox" '+(showFuturePicks?'checked':'')+'>Show all level brackets (confirmed Personas only)</label></div><p class="small">Only Persona details from encounters you have explicitly confirmed are displayed. Level alone does not establish that you have met or obtained a Persona.</p>'+(list||'<p class="small">No encounter-confirmed Persona recommendations in this bracket yet. Confirm an encounter or add the Persona to your roster to reveal its details.</p>')+(matches.length?'<p class="small">Sources: <a href="https://megatenwiki.com/wiki/Personas_in_Persona_4_Golden" target="_blank" rel="noopener noreferrer">Golden compendium</a> · <a href="https://samurai-gamers.com/persona-4-golden/p4g-recommended-personas/" target="_blank" rel="noopener noreferrer">Recommended builds</a> · <a href="https://bainz.ca/persona-4-golden-builds/" target="_blank" rel="noopener noreferrer">Build reference</a>. External pages may contain spoilers.</p>':''));
+ return (showFuturePicks?spoilerNotice('All level brackets are shown, but only encounter-confirmed Persona details appear.'):'')+card('Best Personas by level','<p>Curated role-based picks, not a mandatory tier list. Your tracked player level: <b>'+lv+'</b>. Older builds can remain strong with inherited skills and cards.</p><div class="bar"><label for="pickBracket">Level bracket</label><select id="pickBracket">'+bands.map(n=>'<option value="'+n+'" '+(n===selected?'selected':'')+'>'+label(n)+(n===current?' · your level':'')+'</option>').join('')+'</select><label class="check"><input id="showFuturePicks" type="checkbox" '+(showFuturePicks?'checked':'')+'>Show all level brackets</label></div><p class="small">Only Persona details from encounters you have explicitly confirmed are displayed. Level alone does not establish that you have met or obtained a Persona.</p>'+(list||'<p class="small">No encounter-confirmed Persona recommendations in this bracket yet. Confirm an encounter or add the Persona to your roster to reveal its details.</p>')+(matches.length?'<p class="small">Sources: <a href="https://megatenwiki.com/wiki/Personas_in_Persona_4_Golden" target="_blank" rel="noopener noreferrer">Golden compendium</a> · <a href="https://samurai-gamers.com/persona-4-golden/p4g-recommended-personas/" target="_blank" rel="noopener noreferrer">Recommended builds</a> · <a href="https://bainz.ca/persona-4-golden-builds/" target="_blank" rel="noopener noreferrer">Build reference</a>. External pages may contain spoilers.</p>':''));
 }
 
 const skillProfiles={"Izanagi":["Electric","Wind",["Zio","Cleave","Rakukaja"],[[3,"Rakunda"],[5,"Tarukaja"]],["Tarunda","Resist Wind","Invigorate 2"],"Keep as a flexible favorite; use cards to upgrade damage and cover Wind."],"Sarasvati":["Recovery","Wind",["Media","Mabufu","Patra"],[[19,"Invigorate 2"],[20,"Resist Rage"],[21,"Dekaja"]],["Tarunda","Rakunda","Resist Wind","Agilao"],"SP battery and healer. Switch to her for recovery turns; preserve Invigorate 2."],"Jack Frost":["Ice","Fire",["Mabufu","Ice Break","Me Patra"],[[18,"Ice Boost"],[19,"Bufula"],[20,"Dodge Fire"],[25,"Mind Charge"]],["Tarunda","Invigorate 2","Resist Fire","Zio"],"Keep Ice Boost and Bufula; Mind Charge at 25 is a valuable long-term donor skill."],"King Frost":["Ice","Fire",["Bufula","Mabufu","Ice Break"],[[23,"Rakukaja"],[24,"Dodge Fire"],[26,"Ice Boost"]],["Invigorate 2","Mind Charge","Resist Fire","Tarunda"],"Ice specialist. Jack Frost already fills this role, so upgrade only if the build is worthwhile."],"Ippon-Datara":["Dark","Light",["Mudo","Maragi"],[[19,"Mamudo"],[20,"Agilao"],[21,"Rampage"],[22,"Mudo Boost"]],["Tarunda","Rakunda","Resist Light"],"Fire coverage and physical attack at 21; Mudo is for eligible normal enemies, not bosses."],"Rakshasa":["Physical","Ice",["Kill Rush","Brain Shake","Counter"],[[25,"Gale Slash"],[26,"Auto-Tarukaja"],[27,"Dodge Physical"],[28,"Power Charge"]],["Tarunda","Rakunda","Resist Ice","Regenerate 1"],"Physical boss attacker. Keep a strong attack, Power Charge and defense coverage. Do not waste fusion choices on blocked elemental attacks."]};
@@ -903,126 +914,15 @@ let coachTarget='Sarasvati',coachSkill='Tarunda';
 function skillType(n){return Object.keys(skillCategories).find(k=>skillCategories[k].some(x=>x.toLowerCase()===n.toLowerCase()))}
 function trackedSkills(p){return String(p.skillNotes||'').split(/[,\n]/).map(x=>x.trim().toLowerCase()).filter(Boolean)}
 function skillCoach(){
- const available=Object.keys(skillProfiles).filter(name=>identityIsConfirmed({name,type:'persona'}));
- if(!available.length)return card('Skill coach · build & inheritance','<p>No encounter-confirmed Persona profiles are available yet. Record an in-game encounter or add a confirmed Persona to your roster before viewing its skills, weaknesses or build recommendations.</p>');
+ const available=Object.keys(skillProfiles);
+ if(!available.length)return card('Skill coach · build & inheritance','<p>No Persona skill profiles are indexed yet.</p>');
  if(!available.includes(coachTarget))coachTarget=available[0];
+ const selectedConfirmed=identityIsConfirmed({name:coachTarget,type:'persona'});
+ if(!selectedConfirmed){
+  return card('Skill coach · build & inheritance','<p><b>'+esc(coachTarget)+'</b> is listed by name. Its detailed skills, weaknesses and build recommendations remain protected until you confirm encountering this Persona.</p><div class="bar"><label for="coachTarget">Persona</label><select id="coachTarget">'+opt(available,coachTarget)+'</select></div>');
+ }
  const target=skillProfiles[coachTarget],[type,weak,innate,learn,aim,tip]=target,known=state.roster.find(p=>p.name.toLowerCase()===coachTarget.toLowerCase()),own=known?trackedSkills(known):[],cat=skillType(coachSkill),compatible=cat&&!blockedSkills[type].includes(cat),natural=innate.includes(coachSkill)?'Innate':learn.find(x=>x[1]===coachSkill)?.[0],donors=state.roster.filter(p=>trackedSkills(p).includes(coachSkill.toLowerCase())),skillRecord=personaSkillCatalog.find(x=>x.name===coachSkill||(x.sourceNameVariants||[]).includes(coachSkill)),termNote=skillRecord?.sourceNameVariants?.length?'<p class="small">Terminology disagreement: '+esc(skillRecord.name)+' is also listed as '+esc(skillRecord.sourceNameVariants.join(', '))+'. '+esc(skillRecord.terminologyNote||'Keep both source labels visible until the terminology is resolved.')+'</p>':'';
- return card('Skill coach · build & inheritance','<p>Pick an encounter-confirmed Persona to see its natural skills, recommended upgrades and fusion restrictions. Record actual skills in your roster; unentered skills are unknown.</p><div class="bar"><label for="coachTarget">Persona</label><select id="coachTarget">'+opt(available,coachTarget)+'</select></div><p><b>'+esc(type)+' inheritance</b> · Weak to '+esc(weak)+(known?' · Your Lv '+esc(known.level):'')+'</p><p>'+esc(tip)+'</p><h3>Natural skills</h3>'+tbl(['Skill','Acquisition'],[...innate.map(n=>[esc(n),'Innate']),...learn.map(([lv,n])=>[esc(n),'Persona Lv '+lv+(known&&Number(known.level)>=lv?' · level reached':'')])])+'<h3>Suggested additions</h3>'+aim.map(n=>'<div class="row"><span>'+esc(n)+'</span><span class="small">'+(own.includes(n.toLowerCase())?'Recorded':blockedSkills[type].includes(skillType(n))?'Skill card route':'Inherit or use card')+'</span></div>').join('')+'<h3>Can I inherit this?</h3><div class="bar"><select id="coachSkill">'+opt(Object.values(skillCategories).flat().sort(),coachSkill)+'</select></div><p class="'+(compatible?'weak':'danger')+'">'+(natural?'Natural skill · '+(natural==='Innate'?'already innate':'learns at Lv '+natural):compatible?'Category allowed during fusion':'Category blocked during normal fusion; check skill card availability')+'</p>'+termNote+'<p>'+(donors.length?'Recorded donors: '+donors.map(p=>esc(p.name)+(p.favorite?' ★':'')).join(', '):'No recorded roster donor. Check the ingredients’ actual skill lists.')+'</p><p class="small">A compatible category is not a guaranteed transfer. A selected fusion ingredient must know the skill, it must be transferable, and a slot must be available. Eight total skill slots per Persona. Skill-card routes are not yet fully indexed. Register valuable builds before fusion.</p><p><a href="https://megatenwiki.com/wiki/Skill_Inheritance" target="_blank" rel="noopener noreferrer">Golden inheritance rules ↗</a> · <a href="https://velvetcalc.com/p4g/persona/'+encodeURIComponent(coachTarget.toLowerCase().replace(/ /g,'-'))+'/" target="_blank" rel="noopener noreferrer">Full Persona details ↗</a></p>');
-}
-
-function personaIndexPage(){
- const fullProfiles=Array.isArray(personaIndexData)?personaIndexData:[];
- const ingredientRows=Object.values(personaFusionIngredientIndex||{});
- const all=ingredientRows.length?ingredientRows.map(item=>{
-  const profile=fullProfiles.find(p=>p.id===item.id)||fullProfiles.find(p=>String(p.name||'').toLowerCase()===String(item.name||'').toLowerCase());
-  return profile?{...item,...profile,fullProfile:true}:{...item,canonicalName:item.name,fullProfile:false};
- }):fullProfiles.map(p=>({...p,fullProfile:true}));
- const confirmed=p=>!!p.fullProfile&&identityIsConfirmed({name:p.name,type:'persona'});
- const fullProfilesAvailable=all.filter(p=>!!p.fullProfile);
- const normalizeSearch=value=>String(value||'').toLowerCase().trim();
- const editDistance=(a,b)=>{
-  if(Math.abs(a.length-b.length)>2)return 99;
-  let previous=Array.from({length:b.length+1},(_,i)=>i);
-  for(let i=1;i<=a.length;i++){
-   const current=[i];let rowMin=i;
-   for(let j=1;j<=b.length;j++){const cost=a[i-1]===b[j-1]?0:1;current[j]=Math.min(current[j-1]+1,previous[j]+1,previous[j-1]+cost);rowMin=Math.min(rowMin,current[j]);}
-   if(rowMin>2)return 99;
-   previous=current;
-  }
-  return previous[b.length];
- };
- const fieldScore=(value,query)=>{
-  const text=normalizeSearch(value);
-  if(!text)return 99;
-  if(text===query)return 0;
-  if(text.startsWith(query))return 1;
-  const words=text.split(/[^a-z0-9]+/).filter(Boolean);
-  if(words.some(word=>word.startsWith(query)))return 2;
-  if(text.includes(query))return 3;
-  if(query.length>=3){
-   let qi=0;for(const char of text){if(char===query[qi])qi++;if(qi===query.length)return 4;}
-  }
-  if(query.length>=4){
-   const limit=query.length>=7?2:1;
-   const distance=Math.min(...words.map(word=>editDistance(query,word)));
-   if(distance<=limit)return 5+distance;
-  }
-  return 99;
- };
- const query=normalizeSearch(personaIndexQuery);
- const filtered=all.map(p=>{
-  const base=[p.name,p.canonicalName,p.arcana,...(p.aliases||[])];
-  const details=p.fullProfile?[(p.skillProgression||[]).map(x=>x.skill),...Object.entries(p.aff||{}).map(([k,v])=>k+' '+v)].flat():[];
-  const score=query?Math.min(...[...base,...details].map(value=>fieldScore(value,query))):0;
-  return {persona:p,score};
- }).filter(x=>x.score<99&&(personaIndexArcana==='All'||x.persona.arcana===personaIndexArcana)&&(personaIndexLevel==='All'||String(x.persona.level)===personaIndexLevel))
-  .sort((a,b)=>a.score-b.score||a.persona.level-b.persona.level||String(a.persona.canonicalName||a.persona.name).localeCompare(String(b.persona.canonicalName||b.persona.name)))
-  .map(x=>x.persona);
- const personaSuggestions=all.map(p=>p.canonicalName||p.name).filter(Boolean).sort((a,b)=>a.localeCompare(b));
- const requested=all.find(p=>p.id===personaIndexSelected);
- const selected=requested||fullProfilesAvailable[0]||null;
- const selectedConfirmed=!!(selected&&confirmed(selected));
- const selectedHasProfile=!!(selected&&selected.fullProfile);
- const skillById=Object.fromEntries((personaSkillCatalog||[]).map(x=>[x.id,x]));
- const affNames=['Physical','Fire','Ice','Electric','Wind','Light','Dark'];
- const affLabel=v=>({weak:'Weak',resist:'Resist',null:'Null',repel:'Repel',drain:'Drain'}[v]||'Normal');
- let detail='<div class="notice">All 205 Persona names are searchable. Generic combat and fusion reference details are visible for the 90 researched profiles; acquisition routes, story prerequisites and provenance remain encounter-gated. The other 115 records are summary-only.</div>';
- if(selected&&!selected.fullProfile)detail='<div class="notice"><b><span data-visible-identity-name="true">'+esc(selected.name)+'</span></b> is present in the 205-entry fusion ingredient index as a summary-only record. Its full profile is outside the current level 1–40 research scope and has not been completed. Ingredient name visibility does not reveal acquisition or story details.</div>';
- if(selectedHasProfile){
-  const affinities=selected.affinities||selected.aff||{};
-  const skillCards=(selected.skillProgression||[]).map(x=>{
-   const skill=skillById[x.skillId]||{};
-   const category=skill.category||'Unknown';
-   const primary=(selected.inheritanceEligibleCategories||[]).includes(category);
-   const alternatives=(selected.inheritanceAlternatives||[]).flatMap(a=>a.eligibleCategories||[]);
-   let inheritanceText;
-   if(skill.unique)inheritanceText='Unique skill; cannot be inherited.';
-   else if(selected.inheritanceStatus==='source_disagreement'){
-    const alternate=alternatives.includes(category);
-    inheritanceText=primary===alternate?(primary?'Eligible under both recorded interpretations.':'Not listed as eligible under either recorded interpretation.'):'Guide disagreement for this category; verify in-game.';
-   }else if(selected.inheritanceStatus==='provisional_single_source')inheritanceText=primary?'Provisional: listed as eligible by one P4G inheritance source.':'Not listed in the provisional P4G inheritance chart.';
-   else inheritanceText=primary?'Eligible for this inheritance type.':'Not eligible for this inheritance type.';
-   const learned=x.starting?'Starting':'Lv '+esc(x.level);
-   const target=skill.target&&skill.target!=='-'?skill.target:'Not specified / passive as applicable';
-   return '<div class="fusion-recipe"><div class="row"><b>'+esc(x.skill)+'</b><span>'+learned+'</span></div><p class="small">'+esc(category)+' · '+esc(target)+' · '+esc(skill.cost?.display||'Cost not indexed')+'</p><p class="small">Effect: '+esc(skill.effect?.summary||'Effect not indexed')+'</p><p class="small">Inheritance: '+esc(inheritanceText)+'</p></div>';
-  }).join('');
-  const provenanceRows=selectedConfirmed?Object.entries(selected.provenance||{}).map(([field,record])=>[esc(field),esc(record.status||record.verification||'not recorded'),esc(safeIdentityText((record.sourceIds||record.sources||[]).join(', '),'Source identifiers hidden until their referenced identities are confirmed.'))]):[];
-  const specialIngredients=(selected.specialIngredients||[]).map(id=>{
-   const item=personaFusionIngredientIndex?.[id];
-   if(!item)return 'Ingredient not indexed';
-   return '<span data-visible-identity-name="true">'+esc(item.name)+'</span>';
-  });
-  const fusionStatus=selected.specialFusionOnly?'Fixed special-fusion-only result':selected.normalFusionMode==='same_arcana_only'?'Normal fusion eligible · same-Arcana pairs only':'Normal two-Persona fusion eligible';
-  const shuffle=selected.shuffleTimeDungeons?.length?safeIdentityText((selected.shuffleTimeStatus==='source_disagreement'?'Disputed candidate pools: ':'Source-listed pools: ')+selected.shuffleTimeDungeons.join('; '),'Additional pool details hidden until the relevant area is confirmed.'):(selected.shuffleTimeNote||'No Shuffle Time pool listed in the consulted dungeon tables.');
-  const conflictNotes=selectedConfirmed?[...(selected.disagreements||[]),...(selected.sourceConflicts||[])].map(x=>'<p class="small">'+esc(x.field||'Source note')+': '+esc(x.field==='unlockConditions.date'?'Published guides disagree on the unlock date; check the Velvet Room in-game.':safeIdentityText(x.note||x.status||'Documented source disagreement'))+'</p>').join(''):'';
-  const socialGate=selected.socialLinkRequirementNote||'No Persona-specific Social Link gate was identified in the consulted sources for this level band.';
-  const storyGate=selected.storyPrerequisitesNote||'Story and route access conditions are not fully verified; do not infer them from date or level.';
-  const unlockText=(selected.unlockConditions||[]).length?selected.unlockConditions.map(u=>u.spread+' · mandatory special-fusion option; menu and recipe availability are separate milestones, check in-game.').join('; '):(selected.unlockConditionsNote||'No additional individual unlock condition identified.');
-  const inheritanceNotice=selected.inheritanceStatus==='source_disagreement'||selected.inheritanceStatus==='provisional_single_source'?'<div class="notice">'+esc(safeIdentityText(selected.inheritanceNote||'Inheritance source disagreement; see Sources for both interpretations.','Inheritance note hidden until its referenced identities are confirmed.'))+'</div>':'';
-  const fusionButton='<button data-act="pickrecipe" data-target="'+esc(selected.id)+'">Open complete fusion recipes →</button>';
-  detail=card('<span data-visible-identity-name="true">'+esc(selected.canonicalName||selected.name)+'</span> · Lv '+selected.level,
-   '<p><b>'+esc(selected.arcana)+' Arcana</b> · '+esc(fusionStatus)+'</p>'+
-   '<p class="small">Fusion result level gate: protagonist level '+selected.protagonistLevelGate+'.</p>'+
-   '<h3>Base stats</h3>'+tbl(['Strength','Magic','Endurance','Agility','Luck'],[[...selected.stats]])+
-   '<h3>Affinities</h3>'+tbl(affNames,[[...affNames.map(k=>'<span class="'+(affinities[k]==='weak'?'danger':affinities[k]&&affinities[k]!=='resist'?'weak':'')+'">'+affLabel(affinities[k])+'</span>')]])+
-   '<h3>Natural skill progression and mechanics</h3><p class="small">Starting skills and every natural learn level are listed. Effects, targets, costs and inheritance status come from the linked P4G skill records.</p>'+
-   (skillCards||'<p>No natural skill records are indexed.</p>')+
-   '<h3>Inheritance</h3><p><b>Type:</b> '+esc(selected.inheritanceType||'Not recorded')+'</p><p><b>Eligible skill categories:</b> '+esc((selected.inheritanceEligibleCategories||[]).join(', ')||'Not verified')+'</p>'+inheritanceNotice+
-   '<h3>Fusion coverage</h3><p>'+esc(fusionStatus)+' · '+(selected.normalFusionRecipeCount||0)+' valid normal recipes recorded.</p>'+
-   (specialIngredients.length?'<p><b>Fixed special ingredients:</b> '+specialIngredients.join(' + ')+'</p>':'')+
-   (selected.normalFusionEligible||selected.specialFusionOnly?fusionButton:'')+
-   (selectedConfirmed?'<details class="daily-plan-accordion"><summary>Acquisition, route and source details</summary><p><b>Social Link requirement:</b> '+esc(safeIdentityText(socialGate))+'</p><p><b>Story / route access:</b> '+esc(safeIdentityText(storyGate))+'</p><p><b>Additional unlock condition:</b> '+esc(safeIdentityText(unlockText))+'</p><p><b>Access methods:</b> '+esc((selected.acquisitionMethods||[]).join(', '))+'</p><p><b>Source-listed / disputed Shuffle Time pools:</b> '+esc(safeIdentityText(shuffle))+'</p><p class="small">Missing pools are explicitly classified as not applicable or source-disputed where supported; no dungeon is inferred from an incomplete source.</p>'+(conflictNotes?'<h3>Source disagreements</h3>'+conflictNotes:'')+'<h3>Field-level provenance</h3>'+tbl(['Field group','Status','Source IDs'],provenanceRows)+'<p class="small">Last checked: '+esc(selected.lastChecked||'Not recorded')+' · <a target="_blank" rel="noopener noreferrer" href="'+esc(selected.profileUrl||selected.skillUrl||'https://persona.mtwildwood.net/p4g/personas/')+'">Open P4G reference profile ↗</a></p></details>':'<p class="small">Acquisition routes, story prerequisites, Shuffle Time locations and source provenance remain behind encounter confirmation.</p>'),'full');
- }else if(selected?.fullProfile)detail='<div class="notice">This Persona has a name-only/summary entry; its complete profile is not indexed in the current research scope.</div>';
- const rows=filtered.map(p=>{
-  const name='<button class="searchhit" data-act="personaIndexSelect" data-id="'+esc(p.id)+'"><b><span data-visible-identity-name="true">'+esc(p.canonicalName||p.name)+'</span></b></button>';
-  if(!p.fullProfile)return [name,'Lv '+p.level,esc(p.arcana),'<span class="small">Summary-only ingredient</span>','—'];
-  return [name,'Lv '+p.level,esc(p.arcana),'<span class="small">Full generic profile</span>',(p.skillProgression||[]).length+' natural skills'];
- });
- const rowContent=rows.length?tbl(['Persona','Base level','Arcana','Reference coverage','Natural skills'],rows):'<div class="notice">No Persona names match these filters.</div>';
- return card('Persona reference index',
-  '<p>The fusion ingredient index contains '+all.length+' Persona names. '+fullProfiles.length+' have full research profiles in the current base-level 1–40 scope; the remaining '+(all.length-fullProfiles.length)+' are summary-only ingredient records, not complete profiles. All names, base levels and Arcana are searchable. Generic stats, affinities, natural skills, inheritance and fusion ingredients are visible for full profiles; acquisition routes, story prerequisites and provenance remain encounter-gated.</p>'+
-  '<div class="bar"><input id="personaIndexQuery" type="search" list="personaIndexSuggestions" aria-label="Search the Persona index" aria-autocomplete="list" placeholder="Search Persona names, Arcana, skills or affinities…" value="'+esc(personaIndexQuery)+'"><datalist id="personaIndexSuggestions">'+personaSuggestions.map(name=>'<option value="'+esc(name)+'"></option>').join('')+'</datalist><select id="personaIndexArcana">'+opt(['All',...Array.from(new Set(all.map(p=>p.arcana))).sort()],personaIndexArcana)+'</select><select id="personaIndexLevel">'+opt(['All',...Array.from(new Set(all.map(p=>String(p.level)))).sort((a,b)=>Number(a)-Number(b))],personaIndexLevel)+'</select></div><p class="small">Type a few starting letters, part of a name, or a close spelling. Suggestions cover all 205 Persona names; matches are ranked by relevance.</p>'+
-  '<p class="small">'+fullProfilesAvailable.length+' full profiles available. Generic reference fields do not require encounter confirmation; acquisition, route and provenance details remain gated.</p>'+rowContent+detail,'full');
+ return card('Skill coach · build & inheritance','<p>Pick an encounter-confirmed Persona to see its natural skills, recommended upgrades and fusion restrictions. Record actual skills in your roster; unentered skills are unknown.</p><div class="bar"><label for="coachTarget">Persona</label><select id="coachTarget">'+opt(available,coachTarget)+'</select></div><p><b>'+esc(type)+' inheritance</b> · Weak to '+esc(weak)+(known?' · Your Lv '+esc(known.level):'')+'</p><p>'+esc(tip)+'</p><h3>Natural skills</h3>'+tbl(['Skill','Acquisition'],[...innate.map(n=>[esc(n),'Innate']),...learn.map(([lv,n])=>[esc(n),'Persona Lv '+lv+(known&&Number(known.level)>=lv?' · level reached':'')])])+'<h3>Suggested additions</h3>'+aim.map(n=>'<div class="row"><span>'+esc(n)+'</span><span class="small">'+(own.includes(n.toLowerCase())?'Recorded':blockedSkills[type].includes(skillType(n))?'Skill card route':'Inherit or use card')+'</span></div>').join('')+'<h3>Can I inherit this?</h3><div class="bar"><select id="coachSkill">'+opt(Object.values(skillCategories).flat().sort(),coachSkill)+'</select></div>'+termNote);
 }
 function personas(){let content;if(personaTab==='Index')content=personaIndexPage();else if(personaTab==='Build')content=skillCoach();else if(personaTab==='Fusion')content=fusionFinder();else if(personaTab==='Levels')content=personaLevelGuide();else content=card('Your roster',tbl(['Persona','Level','Recorded skills (comma-separated)','Favorite'],state.roster.map((x,i)=>[esc(x.name),input('roster.'+i+'.level',x.level,'number'),`<input aria-label="Skills for ${esc(x.name)}" data-field="roster.${i}.skillNotes" placeholder="Zio, Tarunda…" value="${esc(x.skillNotes||'')}">`,`<input type="checkbox" aria-label="Favorite ${esc(x.name)}" data-field="roster.${i}.favorite" ${x.favorite?'checked':''}>`]))+`<div class="bar"><input id="newpersona" placeholder="Add Persona name"><button data-act="addpersona">Add</button></div>`)+strategistCoverageCard();return heading('Velvet Room','Personas','Roster, skills, fusion and level recommendations.')+panelTabs(personaTabs,personaTab,'personaTab')+'<div class="grid dashboard-grid">'+content+'</div>'}
 function inv(){return heading('TV World','Inventory','Track essentials and follow quest-linked acquisition routes.')+`<div class="grid">${card('Quick inventory',tbl(['Item','Have','Aim'],[['Goho-M',3],['Revival Bead',3],['SP items',8],['HP items',10],['Thick Hide',5]].map(x=>[x[0],`<input type="number" min="0" max="999" style="width:75px" data-field="inventory.${x[0]}" value="${state.inventory[x[0]]??''}" placeholder="?">`,x[1]])))}${card('Item tier list',tbl(['Tier','Item','Use'],items.filter(x=>!hasUnconfirmedCharacterReference(x.join(' '))).map(x=>x.map(esc))))}</div>`+questInventoryRoutes()}
@@ -1173,15 +1073,15 @@ function searchPage(q){
  quests.filter(x=>questVisible(x)&&after(x[2])&&questIdentityVisible(x)).forEach(x=>push('Quests','#'+x[0]+' '+x[1],x[4]));
  schoolAnswers.filter(x=>x[0]<=state.date&&!hasUnconfirmedCharacterReference(x.join(' '))).forEach(x=>push('Answers',x[0]+' · '+x[1]+' · '+x[5],x[4]));
  skills.forEach(x=>push('Skills',x[1],x[2]));
- personaData.filter(x=>x[1]<=state.level+3&&identityIsConfirmed({name:x[0],type:'persona'})).forEach(x=>push('Personas',x[0],x[3]));
+ personaData.filter(x=>x[1]<=state.level+3).forEach(x=>push('Personas',x[0],x[3]));
  books.filter(x=>after(x[0])&&!hasUnconfirmedCharacterReference(x.join(' '))).forEach(x=>push('Books & jobs',x[1],x[2]));
  items.filter(x=>!hasUnconfirmedCharacterReference(x.join(' '))).forEach(x=>push('Inventory',x[1],x[2]));
- return heading('Quick search','Search results',hits.length+' matches · confirmed identities only')+hits.map(x=>'<button class="searchhit" data-hit="'+esc(x[0])+'" data-term="'+esc(x[1])+'"><b>'+esc(x[1])+'</b> <span class="pill">'+esc(x[0])+'</span><br><span class="small">'+esc(x[2])+'</span></button>').join('')+(hits.length?'':'<p class="small">No matching confirmed or non-character reference entries.</p>');
+ return heading('Quick search','Search results',hits.length+' matches · normal character and Persona names visible')+hits.map(x=>'<button class="searchhit" data-hit="'+esc(x[0])+'" data-term="'+esc(x[1])+'"><b>'+esc(x[1])+'</b> <span class="pill">'+esc(x[0])+'</span><br><span class="small">'+esc(x[2])+'</span></button>').join('')+(hits.length?'':'<p class="small">No matching confirmed or non-character reference entries.</p>');
 }
 function tierListsPage(){
- const picks=[['S','Sarasvati','SP sustain'],['A','Rakshasa','Physical'],['A','Jack Frost','Ice'],['A','Izanagi','Favorite build, not raw power']].filter(p=>identityIsConfirmed({name:p[1],type:'persona'}));
+ const picks=[['S','Sarasvati','SP sustain'],['A','Rakshasa','Physical'],['A','Jack Frost','Ice'],['A','Izanagi','Favorite build, not raw power']];
  const daily=[['S','Confirmed deadlines and accepted requests'],['S','Missable invitations (confirmed characters only)'],['S','Ready rank-ups (confirmed links only)'],['A','Rainy-day shopping and shrine errands'],['A','Jobs with confirmed links'],['B','Extra grinding']];
- return heading('Reference','Tier lists','Context-dependent recommendations · only encounter-confirmed Persona details appear.')+'<div class="grid">'+card('Personas',picks.length?tbl(['Tier','Persona','Reason'],picks):'<p>No encounter-confirmed Persona recommendations yet.</p>')+card('Daily priorities',tbl(['Tier','Activity'],daily))+card('Skills',tbl(['Tier','Skill','Effect'],skills.filter(x=>!hasUnconfirmedCharacterReference(x.join(' '))).map(x=>x.slice(0,3).map(esc))))+card('Items',tbl(['Tier','Item','Use'],items.filter(x=>!hasUnconfirmedCharacterReference(x.join(' '))).map(x=>x.map(esc))))+'</div>';
+ return heading('Reference','Tier lists','Context-dependent recommendations · Persona names are visible; major story reveals remain protected.')+'<div class="grid">'+card('Personas',picks.length?tbl(['Tier','Persona','Reason'],picks):'<p>No encounter-confirmed Persona recommendations yet.</p>')+card('Daily priorities',tbl(['Tier','Activity'],daily))+card('Skills',tbl(['Tier','Skill','Effect'],skills.filter(x=>!hasUnconfirmedCharacterReference(x.join(' '))).map(x=>x.slice(0,3).map(esc))))+card('Items',tbl(['Tier','Item','Use'],items.filter(x=>!hasUnconfirmedCharacterReference(x.join(' '))).map(x=>x.map(esc))))+'</div>';
 }
 
 function render(){document.body.classList.toggle('dark',!!state.dark);$('#date').value=state.date;$('#nav').innerHTML=Object.entries(sections).map(([g,ps])=>`<small>${g}</small>`+ps.map(p=>`<button data-go="${p}" class="${page===p?'active':''}">${p}</button>`).join('')).join('');const bottom=$('#bottomnav');if(bottom){bottom.querySelectorAll('button').forEach(btn=>btn.classList.toggle('active',btn.dataset.go===page));}let content;switch(page){case'Today':content=today();break;case'Quick Reference':content=quickReferencePage();break;case'Preparation':content=strategistPrep();break;case'My journey':content=strategistJournal();break;case'Calendar':content=calendar();break;case'Coverage':content=coveragePage();break;case'Answers':content=answerPage();break;case'Missables':content=heading('Daily life','Missable radar','Distant future details are hidden.')+spoilerNotice('Dates beyond your next 7 days have generic reminders only.')+card('Upcoming',tbl(['Date','Type','Opportunity','Instructions','Days'],deadlineRows()));break;case'Combat':content=combat();break;case'Bosses':content=bosses()+thirdBossCard();break;case'Social Link answers':content=socialProgressionPage();break;case'Social links':content=links();break;case'Attributes':content=attrs();break;case'Quests':content=questPage();break;case'Books & jobs':content=bookPage();break;case'Locations':content=locationPage();break;case'Personas':content=personas();break;case'Skills':content=heading('Velvet Room','Skills','Early-game priorities; later skills shown only as general targets.')+card('Skill reference',tbl(['Tier','Skill','Effect','Use / source'],skills.filter(x=>!hasUnconfirmedCharacterReference(x.join(' '))).map(x=>x.map(esc))));break;case'Inventory':content=inv();break;case'Tier lists':content=tierListsPage();break;case'My save':content=settings();break;case'Sources':content=heading('Reference','Sources & coverage','External sources may contain major spoilers.')+card('References',sources.map(x=>`<div class="row"><a target="_blank" rel="noopener noreferrer" href="${x[1]}">${esc(x[0])}</a><span class="small">External · spoilers possible</span></div>`).join(''))+card('Daily calendar walkthroughs','<p><b>Neoseeker</b> · default route-oriented day-by-day guide. <a href="https://www.neoseeker.com/p4golden/May" target="_blank" rel="noopener noreferrer">May</a> · <a href="https://www.neoseeker.com/p4golden/June" target="_blank" rel="noopener noreferrer">June</a> · <a href="https://www.neoseeker.com/p4golden/July" target="_blank" rel="noopener noreferrer">July</a> · <a href="https://www.neoseeker.com/p4golden/August" target="_blank" rel="noopener noreferrer">August</a> · <a href="https://www.neoseeker.com/p4golden/September" target="_blank" rel="noopener noreferrer">September</a> · <a href="https://www.neoseeker.com/p4golden/October" target="_blank" rel="noopener noreferrer">October</a> · <a href="https://www.neoseeker.com/p4golden/November" target="_blank" rel="noopener noreferrer">November</a></p><p><b>Zoel / GameFAQs</b> · second opinion for chronological details and alternate availability. <a href="https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/64387" target="_blank" rel="noopener noreferrer">Persona 4 Golden walkthrough</a></p><p class="small">Neither guide is universally authoritative. Their candidate lists are kept separate; other references support weather, fixed events and conditional availability. External walkthroughs may reveal future story information.</p>')+card('Coverage v0.8.28','<p>69 quests indexed; 51 classroom, 42 exam and 23 cooking and 2 homework answers; full-year date navigation; detailed May 23–November 30 day/night calendar records; later time-slot and weather references remain partial; 23-link directory with conditional schedule estimates; 12 tracked next-rank states (nine dialogue, one story, one quest, one story-gated); three collapsed Daily Plan progression references; 25 third-dungeon enemy entries. Partial Persona, book, dialogue and fusion coverage. Manual saves only. See SOURCES.md in the repository for data provenance.</p>');break;case'Search':content=searchPage($('#global').value);break}const qbar=`<div class="quickbar mobile"><div class="bar"><button data-go="Today">Today</button><button data-go="Combat">Combat</button><button data-go="Bosses">Bosses</button><button data-go="Quests">Quests</button><button data-go="Social links">Links</button><button data-go="Attributes">Stats</button></div></div>`;$('#main').innerHTML=spoilerSafeHtml(content+'<footer>INABA LOG · Unofficial fan companion · v0.8.28 · '+(storageOK?'Local save active':'Export to preserve progress')+'</footer>')}
