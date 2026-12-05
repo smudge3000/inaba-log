@@ -1,5 +1,5 @@
-// INABA LOG — research-only early calendar datebook, April 11–30 and May 1–22, 2011.
-// Not loaded by the application. Reuses quest, answer, Persona, book and job facts from their canonical owners.
+// INABA LOG — early datebook reference, April 11–30 and May 1–22, 2011.
+// Loaded by the Calendar view as a partial, source-labelled presentation of existing research. Reuses canonical quest, answer, Persona, book and job facts.
 // Candidate meetings are source-indexed possibilities, not guaranteed appearances or player-save facts.
 const earlyCalendarResearchDates = {
 "2011-04-11":{weekday:"Monday",weather:["Rain","Cloudy","Rain"],dayState:"opening_story",freeTime:{day:"restricted",night:"restricted"},fox:"limited south Central Shopping District only",events:["Opening arrival and limited South Shopping District exploration","Evening at Dojima residence; wrapped fried rice is an interaction, not a normal activity slot"],nightLinks:[],dayLinks:[],sources:["goldenCalendar","samuraiApril","gamefaqsApril"],categoryApplicability:{studyActivities:"restricted",eveningHangouts:"restricted",phoneInvitations:"not_applicable",dayOffInvites:"not_applicable",invitationTriggers:"not_applicable",optionalOutings:"not_applicable",missables:"not_applicable",classroomCooking:"not_applicable",books:"not_applicable",fusionForecast:"not_applicable",walkthroughReferences:"available",shopStock:"unknown",jobShifts:"not_applicable"}},

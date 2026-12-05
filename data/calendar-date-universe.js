@@ -1,5 +1,5 @@
 // Research-only calendar date-universe definition for Persona 4 Golden.
-// This file is intentionally NOT loaded by index.html; it does not alter Daily Plan behavior.
+// Loaded as a dependency for the late-calendar research datebook; it does not alter date progression or player save data.
 // Calendar labels, actual date progression, route-dependent skips and activity-slot availability are separate concepts.
 const calendarDateUniverse = {
   id: "p4g-calendar-date-universe-2011-04-11-to-2012-03-20",

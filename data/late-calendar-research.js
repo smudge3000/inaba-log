@@ -1,7 +1,7 @@
 // INABA LOG — research-only late-game calendar evidence index.
 // Target: North American Switch Persona 4 Golden; cross-platform guides are supplementary.
 // This file records source-scoped findings, not guaranteed save-specific appearances.
-// It is intentionally not loaded by the application or written to player save data.
+// The Calendar view reads these records for presentation only; classifications and player save data are not changed.
 
 const lateCalendarResearchDates = {};
 function lateCalendarResearchSet(date,key,cell) {
