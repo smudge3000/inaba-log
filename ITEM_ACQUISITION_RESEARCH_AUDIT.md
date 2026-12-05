@@ -168,6 +168,87 @@ Once the crosswalk establishes which facts are already represented and which are
 
 **Decision rule:** if the fact is absent from research, it is a research gap. If the fact exists only as prose and needs a stable relationship to other records, it is a data-integration gap. If the structured fact already exists but the player cannot reach it through the site, it is a UI/presentation gap.
 
+## 8. Quest-item dependency crosswalk — first evidence batch (2026-12-05)
+
+This pass converts existing quest prose into explicit dependency relationships. It is **not** a new canonical catalogue and does not change the quest records. Quantities below are source-reported planning requirements, not direct North American Switch measurements. Where a source does not establish repeatability, drop rate or exact quantity, that field remains unresolved.
+
+### 8.1 Early and middle-game item-bearing requests
+
+| Quest | Item / role | Quantity | Acquisition and conditions | Lifecycle / dependency | Evidence status |
+|---|---|---:|---|---|---|
+| Q23 | Old Key; requested hand-in | 1 | Bribed Fuzz, Steamy Bathhouse 1–2F | Return to the Floodplain giver; reward is Knowledge + Courage | Core objective gives enemy/floor; no drop-rate or repeatability evidence recorded |
+| Q24 | Coal; requested hand-in | 1 | Selfish Basalt, Steamy Bathhouse 5–6F | Return to North Shopping District giver for ¥15,000; Q24 is prerequisite for Q51 | Core objective gives enemy/floor; no repeatability evidence recorded |
+| Q25 | Hiranya Cabbage; garden produce | 3 | Grow through the home garden after Gardening access | Deliver all three to Junes housewife for Sharp Shovel; June 5 versus June 7 availability claim remains | Existing date conflict retained; crop yield/seed quantity not independently established |
+| Q26 | Crooked Cross; requested drop | 1 | Tranquil Idol, Steamy Bathhouse 7–8F | Q4 prerequisite; hand in for 3 Ointment | Core route present; no extra acquisition claim added |
+| Q27 | Charmed Veil; requested drop | 1 | Liberating Idol, Marukyu Striptease 5–10F | Q26 prerequisite; hand in for 5 Chest Keys | Core route and prerequisite present; no repeatability claim |
+| Q28 | Reflecting Board; requested drop | 1 | Crying Table, Steamy Bathhouse 9–10F | Q16 prerequisite; hand in for 2 Snuff Soul; later Q46 also has a separate material request | Core route present; no shared item identity established |
+| Q29 | Grand Horn; requested drop | 1 | Grave Beetle, Steamy Bathhouse 9–10F | Return to South Shopping District housewife for ¥18,000 | Core route present; no prerequisite/deadline listed |
+| Q31 | Golden Cloth; Daidara unlock material | 6 | Phantom Mage, Yukiko's Castle 5–7F | Sell all six to Daidara to unlock Iai Katana; buy one katana; trade it to the Practice Building 2F artisan apprentice for Cleaning Mop. Separately buy Cleaning Uniform at Croco Fur after Okina access and Hospital Janitor job conditions; hand in Mop + Uniform for Bamboo Broom | Cleaning Uniform stock timing conflicts: Vita-labelled GameFAQs entries place it June 19 after Janitor work/visit; TenSquare3 is XBSX-labelled and places it June 11 after accepting the job. Dialogue mention is not proof of purchasable stock. No direct Switch confirmation |
+| Q34 | Thick Hide; Daidara unlock material | 5 or 10 | Dancing Hand, Steamy Bathhouse; current core route says 5–8F | Sell hides to Daidara to unlock Hard Boots; buy one pair and hand in to Avid Reader for Guide to Pests + ¥5,000. Requires Q20 | Quantity conflict: RPG Site/Neoseeker and GameRiv support five; hXcHector says ten. Floor descriptions also differ. Keep both quantities visible; five is only the current working value |
+| Q37 | Gentleman's Tux; requested item | 1 | Rare Golden chest in Yukiko's Castle; AstraVoy's registered quest reference lists chest floors 3–4F and 7F | Show it to the woman outside Croco Fur in Okina for 3 Royal Jelly | Chest route is better supported; alternate Daidara-purchase claims remain secondary/source-specific. Chest repeatability and exact drop chance not established |
+| Q38 | Barrier Corn Seedling; input; Tetracorn + Makaracorn; outputs | Seedling count unresolved; 1 of each crop | Buy seedling from Junes housewife, plant at Dojima Residence after Garden access; guide-reported growth about 8 days, or 7 with Home Gardening read | Requires Q32; deliver both crops to Daidara for Grilled Corn | Do not convert guide growth estimates into a guaranteed Switch timer. The record does not explicitly settle seedling count/yield or whether a second planting is needed |
+| Q39 | Eternal Lamp; requested drop | 1 | Amenti Raven, Void Quest 3–4F | Retain until returned to Samegawa Flood Plain old man for ¥30,000 | Core record distinguishes acquisition from hand-in; no repeatability/drop-rate evidence |
+| Q40 | Fashionable Dishes; requested drops | 3 | Sky Balance, Marukyu Striptease 9–10F | Requires Q34; retain all three and return to Avid Reader for Picross Rules! + ¥10,000 | Do not sell before hand-in. RPG Site and Golden-specific sources support this route; GameRiv and QuestCompendium contain conflicting item/reward claims. QuestCompendium's alternate route remains excluded |
+| Q44 | Culurium; rare requested drop | 1 | Steel Machine, Void Quest; reported floors 8–9F, 9–10F or 10F | Requires Q17; return to Ms. Sofue for 2 Mystical Scarab | Distinguish rare Culurium from Steel Machine's ordinary Tungsten. Floor band remains disputed |
+| Q46 | Proof of Passion; requested materials | 3 | Furious Gigas, Secret Laboratory; RPG Site identifies B4, other sources use nearby/broader floors | Requires Q28; return all three to Practice Building 2F student for Bead | Retain all three; sources explicitly warn they can be sold accidentally. Do not collapse floor claims |
+
+### 8.2 Secret Laboratory and linked quest dependencies
+
+| Quest | Item / role | Quantity | Acquisition and conditions | Lifecycle / dependency | Evidence status |
+|---|---|---:|---|---|---|
+| Q47 | Power Rock; Daidara unlock material | 8 | Power Castle, Secret Laboratory; RPG Site says floors 4–7, SteamSolo says B3–7 | Sell all eight to Daidara to unlock Invincible Mini; buy one and show it to the Okina housewife. Q37 completion/leave-and-re-enter Okina is reported as the activation sequence | **Complete Q47 collection, purchase and hand-in before accepting Q51.** RPG Site says Q51 acceptance blocks Power Rock drops while active. Reward label differs: Disco Fan (RPG Site) vs Juli Fan (SteamSolo/GameRiv). No direct Switch verification |
+| Q48 | Crystal Ball; requested drop | 1 | Constancy Relic, Secret Laboratory 1–2F | Return to Ms. Nakayama for ¥35,000 | RPG Site's October 8 date differs from October 12 Golden-calendar/selected-route listings; no deadline stated |
+| Q49 | Training Shell; requested drop | 1 | Wicked Turret, Secret Laboratory 7–8F | Return to principal for Diligence + Understanding | Date listings differ (October 8 vs October 12); no deadline stated |
+| Q50 | High-Speed Gear; requested drop | 1 | Mach Wheel, Secret Laboratory 5–6F | Return to Classroom Building 1F student for 3 Physical Mirrors | Date listings differ (October 8 vs October 12); no deadline stated |
+| Q51 | Fine Coal; requested drop | 1 | Power Castle, Secret Laboratory; RPG Site says 4–8F, other quest references say 3–7F | Requires Q24; return to North Shopping District old man for ¥40,000 | Shares the Power Castle enemy/drop-state lock with Q47. Do not accept Q51 until Q47 has been fully handed in. Floor band remains disputed |
+| Q52 | Branch Headband; requested drop | 1 | Elegant Mother, Secret Laboratory B8 | Return to younger twin at Samegawa Riverbank; conservative November 16 completion target | Prerequisite Q36 versus Q28 conflict; October 9/12/13 date conflict; Chain Bead vs Bead Chain reward wording. Keep RPG Site's before-November-17 warning source-scoped |
+
+### 8.3 Pet, fishing and later equipment chains
+
+| Quest | Item / role | Quantity | Acquisition and conditions | Lifecycle / dependency | Evidence status |
+|---|---|---:|---|---|---|
+| Q54 | Steak Skewer; purchased feeding input | 3 | Buy from Souzai Daigaku; feed the Okina dog on successive/separate days, then wait for its return | Return to worried woman in Okina for Haikara Shirt; Q61 depends on Q54 | Three purchases/visits are supported, but guide wording differs between three consecutive days and successive-day feeding. Preserve the reported Rank 5 Understanding gate as source-specific, not Switch-confirmed |
+| Q58 | Old Ore; requested drop | 1 | Revelation Pesce, Heaven 6–7F | Return to Practice Building 1F boy for Spirit Radio | Prerequisite Q33 versus Q19 conflict; floor detail remains source-scoped |
+| Q59 | Modest Lamp; requested drop | 1 | Phantom Lord, Heaven; RPG Site says 3–6F, GameRiv 5–6F | Requires Q39; return to Floodplain old man for ¥45,000 | Preserve the two floor bands; no repeatability/drop-rate evidence |
+| Q60 | Samegawa Guardian; fish shown/handed to Daidara | 1 reported | Catch at Samegawa River using Inaba Jewel Beetle bait; RPG Site gives more restrictive weather/time/date conditions than GameRiv's rainy-day summary | Show/deliver to Daidara for Guardian weapon | Exact weather/time and date claims conflict. Whether the fish is consumed, whether it can be reused for Q67, and repeatable catch quantity are unresolved |
+| Q61 | Five different fish; feeding inputs | 5 distinct fish across 5 days | Catch/obtain five different fish and feed the riverbank cat across five separate days | Requires Q54; return after the five-day sequence for Haikara Shirt | Keep separate from Q60 Guardian and Q67 exchange. Exact fish roster, acquisition sources and repeatability are not established in the current crosswalk |
+| Q62 | Orichalcum; retained material | 1 | Solemn Machine, Magatsu Mandala 6F | Requires Q44; retain for Ms. Sofue; reward Silver Tray | Core record says retain one. This is a later quest chain and does not reopen December's closed date/category audit |
+| Q63 | Golden Chain; retained materials | 3 | Minotaur II, Magatsu Mandala 6F | Requires Q48; retain all three for Ms. Nakayama; reward ¥65,000 | Core record says retain three; no repeatability/drop-rate evidence |
+| Q64 | Uruguay; quiz answer, not an acquisition item; Soul Food is reward | 3 Soul Food reward | Answer the quiz; no item collection route is established | Requires Q55; reward is three Soul Food | Supplemental guidance's “Uruguay / Soul Food x3 item set” conflicts with the core objective/reward fields. Do not treat Uruguay as an item or Soul Food as a requested item |
+| Q66 | Bloody Hide; Daidara unlock material; Vidar's Boots; apprentice exchange; Animal Slippers | 8 hides; 1 boots; 1 slippers | Sell eight Bloody Hides to Daidara to unlock Vidar's Boots; buy the boots; trade to Practice Building apprentice for Animal Slippers | Requires Q65; return Animal Slippers to Kashiwagi for Fighter Armor | The material-to-equipment-to-trade-to-hand-in chain is established, but the current core record does not identify the Bloody Hide enemy/floor, price, or repeatability. Do not invent those fields |
+| Q67 | Samegawa Guardian → Mondo Stone → Animal Paw; Magical Armor is reward | 1 Guardian + 8 Magatsu Xandrite → 1 Mondo Stone + 1 Animal Paw | Trade a Guardian at Shiroku Pub for Mondo Stone; exchange Mondo Stone with eight Magatsu Xandrite for Animal Paw | Requires Q66; hand in Animal Paw to Kashiwagi; Magical Armor is the quest reward | Animal Paw is not a second reward. Whether Q60's Guardian can serve this exchange or a second fish is needed remains unresolved; do not assume reuse. Exchange repeatability and stock/access conditions need further evidence |
+
+### 8.4 Shared item and quantity ledger
+
+- **Samegawa Guardian:** Q60's Daidara presentation and Q67's Pub trade are distinct actions. Until consumption/reuse is established, plan them as separate dependencies. A two-Guardian requirement is a conditional planning scenario, not a verified total.
+- **Magatsu Xandrite:** Q67 needs eight for the Animal Paw exchange. The separate Pub standing-stock table lists other exchanges using this jewel; do not count those as Q67 requirements or assume a single jewel stack is sufficient for multiple purchases.
+- **Power Castle drops:** Q47's eight Power Rocks and Q51's Fine Coal are state-dependent, not freely farmable in any order. The hand-in of Q47 is the safe boundary before Q51 acceptance.
+- **Daidara unlock materials:** Golden Cloth ×6, Thick Hide ×5 or ×10, Power Rock ×8 and Bloody Hide ×8 are not quest hand-in items. They are sold to unlock separate equipment, which must then be purchased and sometimes exchanged before the quest hand-in.
+- **Retained quest materials:** Proof of Passion ×3, Fashionable Dishes ×3, Orichalcum ×1 and Golden Chains ×3 must remain in inventory through their hand-ins. Do not mark these as sale-to-unlock materials.
+- **Garden inputs/outputs:** Barrier Corn Seedling is a purchased input; Tetracorn and Makaracorn are separate harvested outputs. The exact seed count/yield is unresolved.
+
+### 8.5 Equipment and shop evidence reconciliation
+
+**Daidara Metalworks:** The material-sale unlock mechanic is demonstrated by Q31 (6 Golden Cloth → Iai Katana), Q34 (Thick Hides → Hard Boots), Q47 (8 Power Rocks → Invincible Mini) and Q66 (8 Bloody Hides → Vidar's Boots). These are quest-linked examples, not a full equipment catalogue. The registered megatenDaidaraGolden page was unavailable/offline at the last check. Current evidence does not establish every equipment material, quantity, price, stock state or unlock trigger. No full inventory should be inferred from these examples.
+
+**Shiroku Pub:** The registered megatenShirokuGolden table includes six April 18 exchange options and their jewel requirements; later notes include June 6 exchanges and a June 10 stock-date marker whose item-level inventory remains unresolved. Q67 adds the Guardian → Mondo Stone → Animal Paw route and an eight-Magatsu-Xandrite input. Keep Pub bug-trade evidence (April 19) separate from the jewel-exchange availability claim (April 20). The current evidence is a partial exchange catalogue, not a complete dated inventory or repeatability audit.
+
+**Other shops:** Croco Fur's Cleaning Uniform date/requirement claims remain platform-conflicted; Souzai Daigaku supplies Q54's three Steak Skewers; Junes supplies the Barrier Corn Seedling for Q38; Tanaka's Amazing Commodities lists Inaba Trout offers on June 5 and September 11, with one-set-per-offer rules. These are item-specific examples, not a reconciled full stock/price history. Missing date rows do not prove a shop had no stock.
+
+### 8.6 Provenance and platform handling
+
+This crosswalk reuses only sources already registered in SOURCES.md. RPG Site and GameRiv are Golden-specific written guides with platform/build unstated; hXcHector and the GameFAQs activity/item guides retain their Vita labels where stated; TenSquare3 retains its XBSX label; Steam-hosted quest material is platform-unspecified unless the guide body states otherwise; Neoseeker's platform/build remains unspecified where not declared; AstraVoy is an English written reference with platform/build unstated; Megami Tensei Wiki pages are English community-maintained, Japanese-guidebook-derived secondary references. Pages in one source family are not independent corroboration. No direct North American Switch capture is claimed. IGN remains the practical tie-breaker only where its already-registered relevant page directly addresses the same item claim; silence or inaccessibility does not resolve a conflict.
+
+### 8.7 Remaining crosswalk work and classification
+
+**Research gaps:** exact item-drop floors/conditions and repeatability where sources are silent; Q34's five-versus-ten Thick Hide requirement; Q60 Guardian weather/time/consumption and Q60/Q67 combined count; Q66 Bloody Hide enemy/floor; Q67 exchange repeatability and stock/access conditions; Q38 seedling quantity/yield; full Daidara equipment materials/prices; complete Pub exchange inputs/outputs; and remaining item-bearing quest claims not yet transcribed into this crosswalk.
+
+**Data-integration gaps:** stable item identity/alias links; shared-item dependency edges across quests and equipment; separation of requested item, intermediate exchange input/output, sale-to-unlock material, purchased equipment, hand-in and final reward; and explicit state/order constraints for Q47/Q51 and Q60/Q67. These facts exist in prose but not as a complete relationship model.
+
+**Presentation gaps:** the current Quest Journal and Daily Plan already surface some practical steps, but do not offer a connected item-to-quest/equipment lookup. The ten-row Inventory checklist is not a searchable catalogue. Do not redesign either surface until research and ownership reconciliation are complete.
+
+**Next bounded batch:** transcribe the remaining item-bearing Q1–22 and Q35–36/Q41–43/Q45/Q48–50/Q53/Q55–57/Q65/Q68–69 records as needed, cross-check item names and acquisition roles against the already-registered enemy references, then reconcile all remaining Pub/shop rows. Treat baseline-only quest records as existing evidence, not empty records. Do not reopen any closed month or repeat the 69-quest review.
+
 ## Repository checkpoint
 
 - Branch: `research/full-game-database-foundation`
