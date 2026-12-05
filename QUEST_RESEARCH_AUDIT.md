@@ -230,3 +230,31 @@ A new English-language structured reference, [AstraVoy's Persona 4 Golden Quests
 ### Important source-quality warning
 
 AstraVoy has no visible author, platform/build label or primary-source bibliography on this page. Its Q41 August 9/Q34 and Q51 October 9/Q11 claims conflict with better-labelled Golden guides and may reflect indexing or version-numbering errors. The site is useful for identifying missing fields and candidate routes, but its claims are not accepted automatically. No canonical data, UI, tests or save structures were changed.
+
+
+## Fourth targeted reconciliation — Final Weapon guide (2026-12-05)
+
+The English-language Final Weapon guide by Payne Grist (published 2023-01-18; platform/build unstated) was directly inspected. It provides a second publisher-page comparison against AstraVoy for Q41 and Q61–Q69, and new evidence for Q47/Q51/Q52/Q55/Q57/Q60. It does not provide a primary-source bibliography or platform/build label; treat it as secondary, platform-unspecified evidence. Do not assume independent primary capture or direct Switch verification.
+
+### Disposition of the priority conflicts
+
+- **Q41:** Final Weapon and AstraVoy say Aug 9 + Q34; GameRiv, RPG Site, GameFAQs Vita, SteamSolo and Megami Tensei Wiki say Sep 2. Sep 2 remains the stronger working earliest date across the larger Golden guide set. The Q34 prerequisite may be copied from Q40; it is not established by the Sep 2 guides. Preserve both date/prerequisite claims. Mystical Scarab is positively supported by Final Weapon, AstraVoy and Megami Tensei Wiki.
+- **Q47/Q51:** Oct 12 is the stronger Q47 date; Oct 13 remains the Megami Tensei Wiki outlier. Q47 reward should distinguish the requested Invincible Mini from the quest reward Disco Fan; Juli Fan is a recipient/name appearing in some descriptions. The Power Castle floor bands differ. Q51's “Complete Quest 11” on Final Weapon and AstraVoy is likely a numbering error because Golden Q11 is not Acquire Coal; Golden Q24 is supported by the other Golden-specific sources. Q51 date and floor remain conflicted. Preserve the Q47-before-Q51 drop-lock warning.
+- **Q52:** Q36 is the stronger prerequisite. Date remains Oct 9 vs Oct 13; Final Weapon's printed “0/9” is malformed and is not silently corrected. Preserve Q28 as an outlier and keep the before-Nov-17 planning cutoff distinct from first availability.
+- **Q55:** Q42 is supported by Final Weapon, AstraVoy and Megami Tensei Wiki; Q47 remains in RPG Site, GameRiv, SteamSolo and Vita-labelled guides. Keep unresolved.
+- **Q57:** Assault Signal x3 has support from Final Weapon, AstraVoy and Neoseeker; Fire Signal x3 remains in RPG Site, GameRiv and hXcHector. Keep unresolved.
+- **Q60:** Rain is explicit in GameFAQs Vita, Neoseeker and Gameplay.tips; RPG Site lists broader seasonal/weather conditions. Final Weapon, AstraVoy and Megami Tensei Wiki do not specify weather. Their silence does not negate the explicit rain reports.
+
+### January Q61–Q69 reconciliation
+
+Final Weapon agrees with AstraVoy on Q61's five different fish over five days; Q62 after Q44 and Solemn Machine; Q63 after Q48 and three Golden Chains; Q64 after Q55 with Uruguay/Soul Food x3; Q65's Jan 16 quiz and Coronet Armor; Q66's Jan 17 Vidar's Boots → Animal Slippers exchange and Fighter Armor; Q67's Jan 18 Magatsu Xandrite + Guardian/Mondo Stone → Animal Paw route and Magical Armor reward; Q68's Jan 18/after Q67 quiz; and Q69's Jan 23 quiz and Victory Fan.
+
+Do not flatten the Q62/Q63 floor discrepancies: Final Weapon specifies 6F while AstraVoy gives 5–6F and 3–6F respectively. Q68's Jan 18 listing conflicts with GameRiv's Jan 19. Q69's second answer appears as “Upper, Middle, and Lower” in Final Weapon/AstraVoy and is shortened to “Upper” in some guides.
+
+### IGN limitation
+
+The relevant IGN pages could not be retrieved in this pass because access was blocked. No claim has been attributed to IGN and no tie-breaker has been invented. If the page remains inaccessible, retain the conflict rather than using a remembered or inferred IGN answer.
+
+### Research status
+
+The 69-quest roster has been audited and the priority unresolved claims now have targeted comparison notes. The research can be considered **evidence-reconciled for this source pass**, but not fully verified: there is no direct North American Switch capture, and the named disagreements remain source conflicts. Do not change canonical quest records or mark disputed fields as verified. Any future closure should mean that all 69 entries have complete practical lifecycle documentation with uncertainty clearly represented, not that every source conflict has disappeared.
