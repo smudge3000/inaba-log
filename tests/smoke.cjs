@@ -199,7 +199,7 @@ check('daybook coverage audited',coverage.includes('May 23–31 day/night activi
 a.setDate('2011-08-28');a.go('Today');check('homework displayed',output().includes('Platypus venom')&&output().includes('Male'));
 a.setDate('2011-06-08');a.go('Today');check('June answer displayed',output().includes('Balance beam'));
 a.setDate('2011-05-26');a.go('Today');
-check('morning briefing visible',output().includes('Good morning, Inaba.'));
+check('next-action briefing visible',output().includes('Next recommended action')&&output().includes('next-action-primary'));
 check('compact activity shortcuts',output().includes('What are you doing?')&&output().includes('data-go="Preparation"'));
 check('briefing uses current answer',a.strategistBrief().recommended.some(r=>r[0]==='Answers for today'));
 a.strategistFillPlan();check('existing completed plan preserved',a.state.slots['2011-05-26'].Afternoon.task==='Test'&&a.state.slots['2011-05-26'].Afternoon.done);
