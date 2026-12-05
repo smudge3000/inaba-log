@@ -14,6 +14,19 @@ The active Persona Database target is every applicable individual form through b
 
 These are the standing instructions for all future Inaba Log work. This section takes priority over older historical handoffs elsewhere in this file. Update this file only when the user changes a permanent preference or working rule; do not rewrite it for ordinary progress updates.
 
+## Superseding quest-research source policy — 2026-12-05
+
+The user has explicitly authorized a source-policy expansion for the **69-quest research audit only**. This overrides the earlier quest-audit instruction to use only sources already registered in SOURCES.md. It does not change the separate Persona database source restrictions.
+
+- New English-language written sources may be discovered and added when they provide claim-level P4G quest evidence. Eligible classes include independent walkthroughs, community-maintained game wikis/reference databases, user-contributed guides and platform-specific written guides.
+- No video, video description, creator playthrough, stream, or video-derived claim is eligible. Japanese-language sources and Japanese-guidebook-derived claims remain excluded from this quest pass unless the user explicitly changes that separate restriction.
+- Preserve the actual game/version/platform label stated by each source. A GameFAQs game-page label does not override the guide body's own platform label. Steam hosting does not prove PC capture; platform-unspecified remains platform-unspecified.
+- Treat wiki pages and community guides as secondary claims, not direct observation. Track page-level provenance, last-edited/retrieval dates when visible, and whether multiple pages belong to one source family. Repeated copies or shared text are not independent corroboration.
+- Use new evidence to reopen only the named quest claims it directly addresses. Do not repeat completed comparisons outside those affected claims.
+- Keep the existing IGN practical-reference/tie-breaker rule where its relevant page directly addresses the same claim and is accessible. If IGN is silent, inaccessible or not comparable, preserve the conflict.
+- No direct North American Switch verification may be claimed without reproducible Switch evidence. Preserve disagreements, uncertainty and the distinction between availability, prerequisite, acceptance, item acquisition, hand-in and reward.
+- This is still research/documentation only. It does not authorize canonical quest-data, UI, test, save-structure, PR, merge or deployment changes.
+
 ## 1. Required startup reading
 
 At the start of every new Inaba Log chat, read the latest versions from the active Git branch, in this order:
