@@ -42,11 +42,7 @@ async function go(page, name) {
     page.on('pageerror', error => errors.push('desktop: ' + error.message));
     await openApp(page);
     await go(page, 'Calendar');
-    await page.locator('#timelineMonth').evaluate(el => {
-      el.value = '2011-05';
-      el.dispatchEvent(new Event('change', { bubbles: true }));
-    });
-    await page.waitForFunction(() => document.querySelector('#timelineMonth')?.value === '2011-05');
+    await page.locator('#main button[data-act="nextmonth"]').click();
     await page.waitForFunction(() => document.querySelectorAll('#main .month-day').length === 9);
     assert.equal(await page.locator('#main .month-day').count(), 9, 'desktop Calendar shows only the supported May 23–31 dates');
     await page.screenshot({ path: path.join(output, 'desktop-calendar.png') });
@@ -95,11 +91,7 @@ async function go(page, name) {
     mobilePage.on('pageerror', error => errors.push('mobile: ' + error.message));
     await openApp(mobilePage);
     await go(mobilePage, 'Calendar');
-    await mobilePage.locator('#timelineMonth').evaluate(el => {
-      el.value = '2011-05';
-      el.dispatchEvent(new Event('change', { bubbles: true }));
-    });
-    await mobilePage.waitForFunction(() => document.querySelector('#timelineMonth')?.value === '2011-05');
+    await mobilePage.locator('#main button[data-act="nextmonth"]').click();
     await mobilePage.waitForFunction(() => document.querySelectorAll('#main .month-day').length === 9);
     assert.equal(await mobilePage.locator('#main .month-day').count(), 9, 'mobile Calendar shows only the supported May 23–31 dates');
     await mobilePage.screenshot({ path: path.join(output, 'mobile-calendar.png'), fullPage: true });
