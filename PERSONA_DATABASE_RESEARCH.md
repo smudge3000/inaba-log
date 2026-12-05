@@ -4,6 +4,8 @@
 **Target:** Every one of the 205 Persona 4 Golden Personas, at every base level. The former level-40 boundary is a historical first milestone, not a completion limit.  
 **Canonical data status:** Unchanged. This document records research findings and coverage; it does not itself add profiles, skills, fusion rows or skill-card records to the application's data modules.
 
+**Latest active batch correction (2026-12-05):** section 49 supersedes the earlier 57-row / 59-form count. The 49–70 denominator is now 58 roster rows / 60 individual forms after adding Loki (Fool Rank 10, level 64), which was present in the registered roster and 23-reward crosswalk but omitted from the earlier level-band table. Status: 0 complete, 19 partially reviewed rows, 39 rows awaiting full audit, 41 not-yet-started individual-form audits; overall coverage remains 113/205.
+
 ## 1. Starting inventory and scope
 
 The existing repository foundation is retained:
@@ -2097,3 +2099,46 @@ The same section says Almighty and Support Persona inheritance types functionall
 **Audit consequence:** fusion-route checks must count distinct candidate skills across the complete ingredient set, apply the correct maximum selection count, and separately confirm that every proposed skill is eligible for the receiving Persona. Category eligibility alone is not proof that a specific skill can transfer. This clarifies a required fusion mechanic but does not close the outstanding individual-skill exception audit or promote any Persona profile.
 
 **Completion effect: none.** Overall Persona coverage remains 113/205; the 49–70 batch remains 0 complete, 18 partially reviewed roster rows, 39 row-level full audits and 41 individual-form audits outstanding. No canonical data or application code changed. No tests were run. No direct North American Nintendo Switch verification is claimed.
+
+
+## 49. Rank-10 roster crosswalk correction and Loki partial profile audit (2026-12-05)
+
+A fresh cross-check of the already-registered Golden Persona roster against the 23-entry Rank-10 reward crosswalk in section 9.1 found one omitted level-56–70 reward Persona: **Loki (Fool, base level 64)**. The roster explicitly lists Loki as the Fool Rank-10 reward, while the earlier 39-profile level-56–70 table in section 22 omitted it. This is a real roster crosswalk omission, not a new source or a change to the 205-Persona game denominator.
+
+**Corrected 49–70 batch denominator:** 58 roster rows / 60 individual forms. The existing 18 partially reviewed rows become 19 after adding Loki as a newly partially reviewed row; the 39 previously unstarted full-audit rows remain 39. The grouped Fortune row still represents three individual forms. The not-yet-started individual-form audit workload therefore remains 41 (39 standalone audits plus the two additional Fortune forms). The batch remains 0 fully researched, and overall research coverage remains 113/205. Loki is not credited as complete.
+
+### Loki — source-level profile findings
+
+| Field | Finding |
+|---|---|
+| Arcana / base level | Fool / 64 |
+| Inheritance type | Ice |
+| Base stats | Strength 48; Magic 50; Endurance 31; Agility 47; Luck 23 |
+| Seven affinities | Physical normal; Fire weak; Ice absorb; Electric normal; Wind normal; Light resist; Dark null |
+| Acquisition | Fool Social Link Rank 10 required; protagonist must be at least level 64 to fuse |
+| Fusion method | No normal two-Persona recipe; VelvetCalc says to use a triple fusion. Exact triple-fusion ingredient combinations were not transcribed in this pass; Triangle Spread remains a separately deferred mechanic |
+
+VelvetCalc and ArcanaFuse agree on the identity, level, Ice inheritance, five stats, seven affinities, three innate skills and five learned skills. ArcanaFuse labels its profile data last checked 2026-08-09. This is source-level agreement, not direct North American Nintendo Switch validation.
+
+**Natural progression:** innate Bufudyne, Rakukaja and Sharp Student; Ice Amp at 66; High Counter at 67; Mabufudyne at 68; Null Fire at 69; Niflheim at 70. The sources' visible skill data agrees. The skill-category crosswalk is Ice (Bufudyne, Mabufudyne, Niflheim), Support (Rakukaja) and Passive (Sharp Student, Ice Amp, High Counter, Null Fire). Under the registered Golden category matrix, an Ice-inheritance Persona may inherit Ice, Support and Passive categories. This does not resolve any unlisted individual-skill exception; neither profile page supplies a complete per-skill exception list.
+
+### Loki natural-skill card crosswalk
+
+The registered P4G Skill Cards catalogue lists the following:
+
+| Natural skill | Velvet Room price | Shuffle Time rank | Chagall donor (catalogue level) |
+|---|---:|---:|---|
+| Bufudyne | ¥50,000 | 6 | Hariti (59) |
+| Rakukaja | ¥5,000 | 1 | Shiisaa (22) |
+| Sharp Student | ¥5,000 | 1 | Loki (64) |
+| Ice Amp | ¥80,000 | 7 | Skadi (56) |
+| High Counter | ¥50,000 | 6 | Uriel (60) |
+| Mabufudyne | ¥60,000 | 7 | Byakko (68) |
+| Null Fire | No row in the catalogue | — | — |
+| Niflheim | No row in the catalogue | — | — |
+
+The catalogue states that skills without cards are omitted, so the two no-row findings are scoped to that registered comprehensive card list, not direct in-game Switch verification. The listed Velvet Room prices are not conflated with first-acquisition routes or Marie repeat-purchase details. The Chagall level is retained as the catalogue labels it.
+
+**Remaining Loki gaps:** exact triple-fusion routes and unlock/availability conditions beyond the Fool Rank-10 and protagonist-level gates; per-skill inheritance exception evidence; any remaining skill-mechanic detail not present in the profile/index sources; direct NA Switch validation; and independent verification of the card catalogue's acquisition semantics. Loki remains partial.
+
+**Completion effect:** the 49–70 denominator is corrected from 57 rows / 59 forms to **58 rows / 60 forms** because the 23-entry Rank-10 subset is part of the all-205 target and Loki's level falls inside this batch. Current status is **0 complete, 19 partially reviewed rows, 39 rows awaiting full audit, and 41 not-yet-started individual-form audits**. Overall coverage remains **113/205**. No canonical data, application code, UI, tests, save structures, PRs or deployments changed; no tests were run.
