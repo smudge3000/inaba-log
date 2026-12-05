@@ -185,7 +185,10 @@ async function goMobile(page, name) {
 
     // The deployed service worker caches its complete allow-list and serves the app offline.
     const swInfo = await mobilePage.evaluate(async (cacheName) => {
-      const registration = await navigator.serviceWorker.ready;
+      const registration = await Promise.race([
+        navigator.serviceWorker.ready,
+        new Promise((_, reject) => setTimeout(() => reject(new Error('Service worker readiness timed out')), 15000))
+      ]);
       const keys = await caches.keys();
       const cache = await caches.open(cacheName);
       return { scope: registration.scope, keys, cached: (await cache.keys()).length };
@@ -193,7 +196,6 @@ async function goMobile(page, name) {
     assert.ok(swInfo.scope.endsWith(expectedScope), 'service worker scope is isolated to the candidate preview folder');
     assert.ok(swInfo.keys.includes(cacheName), 'candidate offline cache is installed');
     assert.ok(swInfo.cached >= 25, 'the offline cache contains the preview app and runtime assets');
-    await mobilePage.evaluate(async () => { await navigator.serviceWorker.ready; });
     await mobilePage.reload({ waitUntil: 'domcontentloaded' });
     await mobilePage.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 15000 });
     await mobile.setOffline(true);
