@@ -154,7 +154,7 @@ function deadlineRows(all=false){
   .filter(x=>!(state.rescued&&x[0]==='2011-06-04'))
   .map(x=>{
    const far=spoilerFar(x[0]),hidden=far;
-   return [far?'Beyond next 7 days':esc(dateLabel(x[0])),far?'Future reminder':dailyPlanReferenceText(x[1],x[0]),hidden?'Future opportunity hidden':dailyPlanReferenceText(x[2],x[0]),hidden?'Future details hidden until within seven days.':dailyPlanReferenceText(x[3],x[0]),far?'Later':days(state.date,x[0])+'d'];
+   return [far?'Beyond next 7 days':esc(dateLabel(x[0])),far?'Future reminder':dailyPlanReferenceText(x[1],x[0]),hidden?'Future opportunity hidden':dailyPlanReferenceText(x[2],x[0]),hidden?'Details hidden until within seven days.':dailyPlanReferenceText(x[3],x[0]),far?'Later':days(state.date,x[0])+'d'];
   });
 }
 
@@ -236,7 +236,7 @@ function dailyPlanRecord(d){
  return mayCalendarData?.[d]||juneCalendarData?.[d]||julyCalendarData?.[d]||augustCalendarData?.[d]||septemberCalendarData?.[d]||octoberCalendarData?.[d]||novemberCalendarData?.[d]||dailyPlanDecemberRecord(d)||null;
 }
 function dailyPlanSlotStatus(d,slot,record=dailyPlanRecord(d)){
- if(spoilerFar(d))return 'Future details hidden';
+ if(spoilerFar(d))return 'Details hidden';
  const key=slot==='Afternoon'?'day':'night',saved=record?.freeTime?.[key];
  if(saved)return safeIdentityText(saved);
  const code=slotStatus(d,slot);
@@ -677,7 +677,7 @@ function researchCalendarOverview(month){
  const rows=dates.map(({date,record})=>{
   const hidden=spoilerFar(date)&&!timelineReveal;
   let summary='Source-indexed date record';
-  if(hidden)summary='Future details hidden';
+  if(hidden)summary='Details hidden';
   else if(record?.events?.length)summary=safeIdentitySegments(record.events.slice(0,2).join(' · '))||'Date-specific event notes';
   else if(record?.categories){
    const important=['missables','invitationTriggers','fusionForecast','shopStock','jobShifts'].filter(k=>record.categories[k]&&record.categories[k].status!=='verified_no_entry'&&record.categories[k].status!=='not_researched'&&record.categories[k].value&&(!Array.isArray(record.categories[k].value)||record.categories[k].value.length));
