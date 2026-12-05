@@ -3779,3 +3779,75 @@ Category compatibility is not proof that an individual skill will be offered in 
 **Audit disposition:** Thor, Kartikeya and Trumpeter have matching structured data and two registered profile-page sources for identity, stats, affinities and natural progression. Lakshmi has matching pinned data and VelvetCalc evidence, but the MTWildwood page was inaccessible in this pass. All four have card and fusion requirements reconciled. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
 
 **Next exact profile range:** continue with Belial and Horus (level 68), followed by Seiten Taisei and Seth (level 68), then Masakado, Surt and Yurlungur (level 69), followed by Alilat, Hachiman and Tzitzimitl (level 70). Use the pinned roster for order and keep party-form audits separate.
+
+
+## 67. Level 68 profile reconciliation — Belial, Horus, Seiten Taisei and Seth (2026-12-04)
+
+This pass continues in ascending base-level order using the pinned Golden records, registered MTWildwood/VelvetCalc profile pages, and the existing card, recipe, unlock, inheritance and acquisition crosswalks.
+
+### 67.1 Identity, stats, growth and affinities
+
+| Persona | Arcana / level | Inheritance | Base stats (St/Ma/En/Ag/Lu) | Growth steps (St/Ma/En/Ag/Lu) | Eight raw resistance positions |
+|---|---|---|---|---|---|
+| Belial | Devil / 68 | Dark | 51 / 31 / 48 / 40 / 41 | 20 / 10 / 15 / 15 / 10 | `-----Sr-` |
+| Horus | Sun / 68 | Recovery | 45 / 48 / 35 / 45 / 38 | 20 / 20 / 10 / 15 / 15 | `-w-n-rS-` |
+| Seiten Taisei | Jester / 68 | Physical | 47 / 34 / 40 / 48 / 42 | 20 / 10 / 15 / 10 / 10 | `sw--s---` |
+| Seth | Moon / 68 | Wind | 46 / 51 / 40 / 39 / 35 | 20 / 20 / 15 / 10 / 15 | `--rw-SS-` |
+
+The pinned Golden records, MTWildwood P4G sections and VelvetCalc P4G pages agree on base stats, level, Arcana and seven gameplay affinities. Growth-step vectors are extracted from the pinned `steps` arrays and are not independently corroborated by the profile pages. The eighth raw resistance position is Almighty and remains separate from the seven ordinary affinities.
+
+### 67.2 Natural skill progression and Golden-specific changes
+
+| Persona | Initial skills | Natural learned skills |
+|---|---|---|
+| Belial | Mudoon; Myriad Arrows | 69 Agidyne; 71 Endure Light; 72 Fire Amp; 73 Maragidyne |
+| Horus | Diarahan; Mahamaon; Magarudyne | 70 Wind Amp; 71 Matarukaja; 73 Absorb Wind |
+| Seiten Taisei | Brave Blade; Rebellion; Evade Elec | 69 High Counter; 71 Arms Master; 74 Regenerate 3; 76 Vorpal Blade |
+| Seth | Magarudyne; Garudyne | 71 Wind Break; 72 Null Light; 73 Wind Amp; 74 Evade Elec |
+
+Golden-specific natural-skill change in this group:
+
+- **Horus — Mahamaon:** Light instant-kill chance changes from 40% in base P4 to 60% in Golden.
+
+No natural skill in Belial, Seiten Taisei or Seth's listed progression appears in the 17-skill Golden override list.
+
+### 67.3 Skill Card crosswalk
+
+This reuses section 52.4. Shuffle Time-only rows and Chagall-only rows are labelled separately.
+
+| Persona | Card-listed natural skills (price / rank / Chagall donor) |
+|---|---|
+| Belial | Mudoon ¥50,000/R6/Loa 40; Myriad Arrows ¥70,000/R8/Mahakala 78; Agidyne ¥50,000/R6/Mara 62; Endure Light ¥50,000/R6/Belial 71; Fire Amp ¥80,000/R7/Black Frost 42; Maragidyne ¥60,000/R7/Surt 71 |
+| Horus | Diarahan ¥70,000/R6/Kikuri-Hime 52; Mahamaon ¥60,000/R7/Anubis 64; Magarudyne ¥60,000/R7/Jatayu 66; Wind Amp ¥80,000/R7/Odin 76; Matarukaja ¥25,000/R4/Kushinada-Hime 44; Absorb Wind ¥300,000/R10/Horus 73 |
+| Seiten Taisei | Brave Blade ¥80,000/R8/Atavaka 74; Rebellion ¥10,000/R2/Shuffle Time only; Evade Elec ¥50,000/R5/Seiten Taisei 68; High Counter ¥50,000/R6/Uriel 60; Arms Master ¥120,000/R9/Futsunushi 85; Regenerate 3 ¥90,000/R8/Vishnu 75; Vorpal Blade ¥150,000/R10/Zaou-Gongen 96 |
+| Seth | Magarudyne ¥60,000/R7/Jatayu 66; Garudyne ¥50,000/R6/Garuda 57; Wind Break ¥15,000/R3/Seth 72; Wind Amp ¥80,000/R7/Odin 76; Evade Elec ¥50,000/R5/Seiten Taisei 68 | Null Light: no card row |
+
+### 67.4 Fusion, unlock and roster availability
+
+| Persona | Fusion classification | Recipe evidence | Registered roster availability |
+|---|---|---|---|
+| Belial | Normal fusion | 163 pairs with fallback; 94 without fallback; easiest displayed pair Daisoujou + Jinn; protagonist level 68 minimum | Magatsu Mandala; Hollow Forest; Yomotsu Hirasaka |
+| Horus | Normal fusion | 83 two-Persona pairs; easiest displayed pair Belphegor + Jinn; protagonist level 68 minimum | Magatsu Mandala; Hollow Forest; Yomotsu Hirasaka |
+| Seiten Taisei | Normal fusion; added in Golden | 1 two-Persona pair: Chernobog + Magatsu-Izanagi; protagonist level 68 minimum | Fusion |
+| Seth | Normal fusion | 174 two-Persona pairs; easiest displayed pair Garuda + Uriel; protagonist level 68 minimum | Fusion |
+
+Belial's **163 fallback versus 94 no-fallback** pair counts are method-sensitive. Keep the algorithm mode attached; do not describe the fallback-expanded set as independently Switch-verified.
+
+Seiten Taisei is a normal-fusion result, not a fixed special fusion. Its only recipe uses Magatsu-Izanagi, which the pinned Golden unlock map identifies as a Jester Rank-10 reward. This creates an indirect Jester Rank-10 ingredient dependency; do not misclassify Seiten Taisei itself as a Social Link reward.
+
+Seth has a source/platform acquisition conflict: the registered Golden roster classifies it as Fusion, while the registered GameFAQs Vita Shuffle Time list includes Seth. Preserve the disagreement; do not silently replace the Golden roster classification with the Vita listing.
+
+### 67.5 Inheritance-category screen and remaining evidence gaps
+
+| Persona | Category-screen result | Interpretation |
+|---|---|---|
+| Belial | 6/6 category-compatible | Category result only |
+| Horus | 6/6 category-compatible | Category result only |
+| Seiten Taisei | 7/7 category-compatible | Category result only |
+| Seth | 6/6 category-compatible | Category result only |
+
+Category compatibility is not proof that an individual skill will be offered in a particular fusion. Preserve Seth's Null Light no-card status separately from its category result.
+
+**Audit disposition:** all four profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression. Card and fusion records are reconciled. Belial's fallback count, Seiten Taisei's Magatsu-Izanagi ingredient dependency and Seth's Vita-versus-Golden acquisition classification remain explicit. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
+
+**Next exact profile range:** continue in ascending order with Masakado and Surt (level 69), followed by Yurlungur and Tzitzimitl (level 69), then Alilat, Hachiman and the remaining level-70 roster entries. Use the pinned roster rather than skill-card donor levels to establish the final order.
