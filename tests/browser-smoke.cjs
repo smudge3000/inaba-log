@@ -43,9 +43,17 @@ async function go(page, name) {
     await openApp(page);
     await go(page, 'Calendar');
     await page.locator('#main button[data-act="nextmonth"]').click();
-    await page.waitForFunction(() => document.querySelectorAll('#main .month-day').length === 9);
-    assert.equal(await page.locator('#main .month-day').count(), 9, 'desktop Calendar shows only the supported May 23–31 dates');
-    await page.screenshot({ path: path.join(output, 'desktop-calendar.png') });
+    await page.waitForTimeout(500);
+    const calendarDebug = await page.evaluate(() => ({
+      month: document.querySelector('#timelineMonth')?.value,
+      gridCount: document.querySelectorAll('#main .month-grid').length,
+      dayCount: document.querySelectorAll('#main .month-day').length,
+      heading: document.querySelector('#main h1')?.textContent,
+      preview: document.querySelector('#main')?.innerText.slice(0, 700)
+    }));
+    console.log('Desktop Calendar debug:', JSON.stringify(calendarDebug));
+    await page.screenshot({ path: path.join(output, 'desktop-calendar.png'), fullPage: true });
+    assert.equal(calendarDebug.dayCount, 9, 'desktop Calendar shows only the supported May 23–31 dates');
     await go(page, 'Combat');
     assert.equal(await page.locator('.combat-dock').isVisible(), false, 'the mobile Combat dock stays hidden on desktop');
     assert.ok(await page.locator('#enemyq').isVisible(), 'desktop Combat search remains available');
