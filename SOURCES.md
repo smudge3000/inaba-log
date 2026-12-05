@@ -3853,3 +3853,28 @@ The user-authorized quest-only source expansion permits new English-language wri
 - **Q60:** Megami Tensei Wiki confirms the giver, fish, bait and hand-in route. It does not state a weather condition, so the existing rain-condition conflict remains open.
 
 Search-result-only Fandom content and the inaccessible Fandom quest index were not used as evidence. No video or Japanese-language claim was used.
+
+
+### Additional Megami Tensei Wiki quest pages inspected — 2026-12-05
+
+These are additional English-language page-level references from the same community-wiki source family. They are not independent sources from one another and do not establish direct Switch capture.
+
+| Source ID | Reference | Claim scope |
+|---|---|---|
+| `megatenQuest35` | [Carbon Copy](https://www.megatenwiki.com/wiki/Carbon_Copy) | Q35 giver/riverbank location, Q30 prerequisite, Flower Brooch from Soul Dancers, Value Medicine x3 reward; page states availability July 13 through November 23 (its page has a visible “November 23nd” typo). |
+| `megatenQuest37` | [Pining For Stylish Formalwear](https://www.megatenwiki.com/wiki/Pining_For_Stylish_Formalwear) | Q37 giver in front of Croco Fur, July 16 availability, Gentleman's Tux from the TV World, Royal Jelly x3; identifies Q47 as next quest. |
+| `megatenQuest41` | [What Was That in the Movie?](https://megatenwiki.com/wiki/What_Was_That_in_the_Movie%3F) | Q41 September 2 availability, Film Buff Girl near 30 frame in Okina, Ms. Sofue in Classroom Building 2F, Mystical Scarab reward. |
+| `megatenQuest51` | [Acquire Fine Coal](https://www.megatenwiki.com/wiki/Acquire_Fine_Coal) | Q51 October 13 availability, Loud Old Man in front of Tatsuhime Shrine, Q24 prerequisite, Power Castle drop, ¥40,000 reward. |
+| `megatenQuest54` | [Find My Pet](https://megatenwiki.com/wiki/Find_My_Pet) | Q54 November 1 availability, giver outside Okina police station, dog outside Souzai Daigaku, Rank 5 Understanding requirement for the wait interaction, Steak Skewer from Souzai Daigaku, three feeding visits, final report and Haikara Shirt reward. |
+
+The already-registered `megatenQuest40` page was also directly opened in this pass: it states Q34 prerequisite, Avid Reader outside Yomenaido, three Fashionable Dishes from Sky Balances, and Picross Rules! plus ¥10,000. This reinforces the existing working route; it is not a newly discovered source site.
+
+### Second targeted claim reconciliation
+
+- **Q35:** the new page gives Q30 prerequisite, Flower Brooch from Soul Dancers and Value Medicine x3, supporting one side of the Value Medicine/Emergency Kit reward conflict. Its stated availability through November 23 conflicts with the conservative before-November-17 target used for the twin chain. Preserve both as source-specific claims; do not move the practical planning target without corroboration.
+- **Q37/Q47:** Q37 requires the Gentleman's Tux, obtainable in the TV World, and is the preceding formalwear request. The Q47 page says Q37 completion plus leaving and re-entering Okina triggers Q47. This adds a more precise chain/activation explanation, not proof of a universal date on every platform.
+- **Q40:** direct page text supports three Fashionable Dishes from Sky Balances and Picross Rules! plus ¥10,000 after Q34. The competing Riddlemania / alternate-item outlier remains recorded.
+- **Q41:** the new page explicitly lists Mystical Scarab as reward and gives the Film Buff Girl → Ms. Sofue → Film Buff Girl route. This strengthens the current Mystical Scarab entry against RPG Site's omitted reward and GameRiv's N/A.
+- **Q51:** the new page gives the giver's location in front of Tatsuhime Shrine, October 13 availability, Q24 prerequisite and Power Castle acquisition. Keep the shared Q47/Q51 drop lock distinct from the separate question of which quest was first accepted.
+- **Q54:** the new page adds Rank 5 Understanding for the wait interaction, the dog location outside Souzai Daigaku, Steak Skewer as the feeding item, three total feeding visits on separate days, and the final Okina report. Preserve the exact multi-day sequence and do not reduce it to a generic “feed the dog” objective.
+
