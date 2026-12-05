@@ -9,7 +9,7 @@ Current progress and detailed notes: [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATA
 Research order:
 1. Continue the active grouped profile research batch covering base levels 49–70. Do not split it into one-level-per-chat tasks or credit partially reviewed profiles as complete.
 
-Latest partial-review update (2026-12-04): direct combat-profile details have been extracted for four additional profiles in this band. They remain partial; overall coverage remains 113/205 and the batch remains 0/57 fully researched roster rows.
+Latest audit correction (2026-12-05): the registered 23-entry Rank-10 reward crosswalk identifies Loki at base level 64, omitted from the earlier 56–70 table. The active batch is now 58 roster rows / 60 individual forms: 0 complete, 19 partially reviewed rows, 39 full audits still to start and 41 not-yet-started individual-form audits. Overall coverage remains 113/205. Loki's partial profile and Fool Rank-10 gate are documented in section 49 of PERSONA_DATABASE_RESEARCH.md.
 2. Capture all stats, affinities, natural skills/learn levels, inheritance type/categories, acquisition and prerequisites.
 3. Expand the natural-skill catalogue and record every skill-card acquisition route, price/rank/donor evidence and source-level semantics.
 4. Complete normal and fixed special recipes for every eligible result across the full 205-Persona roster.
