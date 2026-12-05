@@ -1,3 +1,7 @@
+## Persona Database evidence update — 2026-12-04
+
+The already-approved MTWildwood Tam Lin page is now accessible and its explicit P4G section independently lists the level-59 Enduring Soul progression entry. Section 80.6 records this narrow evidence improvement. Tam Lin's level-59 entry is no longer single-profile-source, but this is Steam-based reference data, not Switch capture. The remaining shared evidence gaps and the overall **0/226 fully accepted** status are unchanged.
+
 ## Persona Database research — current checkpoint (2026-12-04)
 
 **TL;DR:** All 226 individual Persona forms now have profile-level research records. We have also audited the shared evidence gaps. Some facts still cannot be confirmed from the approved sources, so the database is **not complete yet**.
