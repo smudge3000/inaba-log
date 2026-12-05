@@ -200,3 +200,8 @@ Additional Megami Tensei Wiki Golden quest pages were inspected after the first 
 | Q54 | November 1; woman outside Okina police station; dog outside Souzai Daigaku; Rank 5 Understanding for the wait interaction; Steak Skewer from Souzai Daigaku; three feeding visits, then report to the woman; Haikara Shirt reward. | Adds the previously missing social-stat gate, exact item source and multi-day lifecycle. |
 
 This second retrieval materially improves Q35, Q37/Q47, Q40, Q41, Q51 and Q54. It does not settle the Q35 deadline conflict or justify changing any canonical quest record. No UI, canonical data, tests or save structures were changed.
+
+
+### Source-lineage caveat
+
+The Megami Tensei Wiki's general [Quests in Persona 4 index](https://www.megatenwiki.com/wiki/Quests_in_Persona_4) cites the Japanese Dengeki Persona 4 Golden complete guidebook for quest walkthrough material. The individual English quest pages inspected here do not consistently identify their own exact source lineage. Treat those pages as one community-wiki source family with possible shared guidebook lineage, not as independent corroboration from multiple pages. Their English-language text is eligible under the revised policy, but the derivative status and lack of direct Switch capture remain visible. No raw Japanese-language guidebook text was used.
