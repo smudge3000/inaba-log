@@ -3947,3 +3947,84 @@ The IGN tie-breaker was not available in the existing-source retrieval pass. Do 
 **Audit disposition:** all six profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression. Card and fusion crosswalks are reconciled. Yurlungur's Ailment inheritance, Alilat/Tzitzimitl's route conflicts, Alilat's Evade Physical multiplier and Hachiman's fallback count remain explicit. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain.
 
 **Next exact task:** the 57 standalone Persona records in the 49–70 band now all have profile-reconciliation sections (57–68). Complete the three Fortune party-form audits — Sukuna-Hikona, Yamato Takeru and Yamato Sumeragi — using the existing section 27/55 notes and party-data fields. Do not treat the three forms as ordinary fusion Personas or apply the standalone inheritance/fusion checklist to them.
+
+
+## 69. Fortune party Persona form audit — Sukuna-Hikona, Yamato Takeru and Yamato Sumeragi (2026-12-04)
+
+This closes the three Fortune forms grouped with the 49–70 standalone batch. These are three forms of one party Persona chain, not three ordinary fusion Personas and not three additional standalone compendium identities.
+
+### 69.1 Identity and progression
+
+| Form | Arcana / level | Form role | Availability / progression gate |
+|---|---|---|---|
+| Sukuna-Hikona | Fortune / 55 | Initial form | Party-only initial Persona |
+| Yamato Takeru | Fortune / 55 | Second form | Social Link Rank 10 / first transfiguration |
+| Yamato Sumeragi | Fortune / 55 | Third form | Later second transfiguration; retain timing as progression metadata only |
+
+The three forms share the same base level and are grouped under the single Sukuna-Hikona party record in the pinned party data. The registered Megami Tensei Wiki P4G pages describe each form separately. MTWildwood URLs were inaccessible in this retrieval pass; no MTWildwood corroboration is claimed.
+
+### 69.2 Stats and the unresolved source conflict
+
+| Source | Sukuna-Hikona Strength / Magic / Endurance / Agility / Luck | Yamato Takeru modifiers | Yamato Sumeragi modifiers |
+|---|---|---|---|
+| Pinned Golden party JSON | 32 / 38 / 32 / 40 / 31 | No separate stat array | No separate stat array |
+| Megami Tensei Wiki P4G pages | 32 / 38 / 32 / 40 / 31 | Page repeats the same five stats | Page repeats the same five stats |
+| GameRiv all-Personas table | 38 / 32 / 38 / 40 / 31 | Strength +0, Magic −1, Endurance +1, Agility +0, Luck +1 | Strength +0, Magic +0, Endurance +0, Agility +0, Luck +0 |
+
+The pinned JSON agrees with the Megami Tensei Wiki P4G base stat line and disagrees with GameRiv's Sukuna-Hikona stat line. GameRiv supplies relative stat modifiers for the two later forms, while the Megami Tensei Wiki pages repeat the initial stat line for all three. Do not apply GameRiv's modifiers to either competing base stat line to create supposedly verified absolute stats. Keep the conflict open.
+
+The party JSON also contains `statsm: [66, 70, 46, 72, 51]`. The pinned importer/model does not define or consume `statsm`; its meaning is unresolved. Do not label it maximum stats, growth or a form stat array without source documentation.
+
+### 69.3 Resistance fields and form mapping
+
+The pinned Golden party record contains three raw resistance strings:
+
+| Raw field | Raw value | Matching P4G profile-page form | Profile-page affinities |
+|---|---|---|---|
+| `resists` | `-----ss-` | Sukuna-Hikona | Light and Dark are Strong; other displayed affinities are neutral |
+| `sesists` | `-s---nn-` | Yamato Takeru | Fire is Strong; Light and Dark are Null; other displayed affinities are neutral |
+| `sfsists` | `-n---rr-` | Yamato Sumeragi | Fire is Null; Light and Dark are Repel; other displayed affinities are neutral |
+
+The order in `comp-config.json` is `phy, fir, ice, ele, win, lig, dar, alm`. The raw strings can therefore be matched to the three Megami Tensei Wiki P4G resistance rows. The generic model parses `resists` for the base record but does not consume `sesists` or `sfsists`; the form mapping above is a cross-source reconciliation, not an importer-defined transformation.
+
+### 69.4 Natural skills, Social Link skills and bike skills
+
+The Megami Tensei Wiki P4G pages give the following shared natural progression for the three forms:
+
+| Category | Skills and levels |
+|---|---|
+| Initial skills | Tempest Slash; Agidyne; Garudyne; Mudoon; Hamaon; Megidola; Deathbound |
+| Natural learned skills | 56 Tetrakarn; 58 Blight; 60 Mudo Boost; 62 Hama Boost; 64 Makarakarn; 68 Mamudoon; 70 Mahamaon; 73 Vorpal Blade; 75 Megidolaon |
+| Social Link skills | Rank 2 Invigorate 1; Rank 4 Mind Charge; Rank 6 Invigorate 2; Rank 8 Heat Riser; max-rank Invigorate 3; Shield of Justice at the second transfiguration |
+| Bike skills | Rank 1 Bufudyne; Rank 2 Ziodyne; Rank 3 Tetraja; Rank 4 Myriad Arrows; Rank 5 Angelic Grace |
+
+Keep natural progression, Social Link reward skills and bike skills as separate categories. These are skill metadata only; do not include optional scene, dialogue or action/outcome details.
+
+### 69.5 Pinned party-data comparison and importer/model findings
+
+The pinned upstream revision contains one `Sukuna-Hikona` key in both `party-data.json` and `golden-party-data.json`; neither file contains separate Yamato Takeru or Yamato Sumeragi records.
+
+- Base and Golden records share `fusion`, `inherits`, `lvl`, `race`, `resists`, `sesists`, `stats` and `statsm`.
+- Golden adds `sfsists`.
+- Golden changes the `skills` map: the initial skill set grows from five to seven entries; Golden natural skills include Tetrakarn at 56, Blight at 58, Mudo Boost at 60, Hama Boost at 62 and Makarakarn at 64; the later level-68/70/73/75 skills remain represented.
+- Golden adds the Social Link and bike skill names to the same `skills` object.
+
+Importer/model inspection at the pinned revision:
+
+1. `compendium.module.ts` merges base party data and Golden party data into the shared compendium data input; it does not create separate Yamato form records.
+2. The shared `Compendium` model consumes `stats`, `resists`, `skills`, `steps` and `inherit`. It does not define or consume `statsm`, `sesists` or `sfsists`.
+3. The generic skill model passes numeric `skills` values through to the skill-level display; no decoder for the party-specific values is present.
+4. Values such as `0.1`–`0.7` and `5118`, `5120`, `5122`, `5124`, `5188`, `5189`, and `3417`–`3421` must not be interpreted as literal in-game skill levels. Use the registered P4G profile page for the named natural, Social Link and bike skill levels; preserve the JSON values as raw structured data.
+
+The `skills` map is therefore not a fully decoded progression table. The exact semantics of `statsm` and the special numeric skill markers remain undocumented by the pinned importer/model.
+
+### 69.6 Fusion and skill-card classification
+
+- All three are party-only forms; they are not normal fusion results.
+- The P4G profile pages show no Shuffle Time or Skill Card availability for these forms.
+- Do not add three separate standalone Persona identities or include them in the 205 standalone denominator.
+- The chain is tracked as one grouped party record with three named forms, consistent with the registered roster.
+
+**Audit disposition:** the three Fortune forms now have profile-level notes for identity, level, form progression, stats, affinities, natural skills, Social Link skills, bike skills, fusion/card classification and JSON provenance. The resistance strings can be matched to the three forms by the registered profile pages. The stat conflict remains unresolved; `statsm` and the party-specific skill markers remain undecoded because the pinned importer/model supplies no semantics. No direct North American Switch verification is claimed.
+
+**49–70 standalone/form batch status:** 57/57 standalone profiles have reconciliation sections (57–68), and all three Fortune forms have a separate grouped-form audit (section 69). This closes the profile-reconciliation coverage for the 60-form 49–70 inventory, not the full acceptance audit and not the overall level-100 research project. The six other party-member evolution chains listed in section 9.2 remain a separate party-form research task; do not assume their individual progression details are complete.
