@@ -17,7 +17,7 @@ async function openApp(page) {
   for (let attempt = 0; attempt < 8; attempt++) {
     try {
       await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 });
-      await page.waitForFunction(() => document.body && !document.body.classList.contains('not-ready'), { timeout: 30000 });
+      await page.waitForFunction(() => document.body && !document.body.classList.contains('not-ready'), null, { timeout: 30000 });
       const version = await page.locator('.version').innerText();
       assert.equal(version, expectedVersion, 'the candidate preview shows the expected app version');
       return;
@@ -37,7 +37,7 @@ async function go(page, name) {
 }
 async function goMobile(page, name) {
   await page.locator('#menuToggle').click();
-  await page.waitForFunction(() => document.body.classList.contains('navopen'));
+  await page.waitForFunction(() => document.body.classList.contains('navopen'), null, { timeout: 10000 });
   const button = page.locator('#nav button[data-go="' + name + '"]');
   await button.scrollIntoViewIfNeeded();
   await button.click();
@@ -93,7 +93,7 @@ async function goMobile(page, name) {
     assert.match(await page.locator('.dash-stats').innerText(), /Rescues\s+0\/6/, 'the mini rescue tracker summarizes all six rescues');
     await page.locator('#date').fill('2011-08-23');
     await page.locator('#date').press('Tab');
-    await page.waitForFunction(() => document.querySelector('#main .daily-plan-day-activities')?.innerText.includes('Beach outing and homework choice'), { timeout: 10000 });
+    await page.waitForFunction(() => document.querySelector('#main .daily-plan-day-activities')?.innerText.includes('Beach outing and homework choice'), null, { timeout: 10000 });
     assert.ok(await page.locator('#main .daily-plan-day-activities').isVisible(), 'date-specific activities are surfaced above secondary reference material');
     const sourceDisclosure = page.locator('details.daily-plan-source-note').first();
     assert.ok(await sourceDisclosure.count() > 0, 'Afternoon/Evening schedule source disclosure renders');
@@ -124,7 +124,7 @@ async function goMobile(page, name) {
     await page.waitForFunction(() => {
       try { return JSON.parse(localStorage.getItem('inaba-log-v01') || '{}').date === '2011-05-30'; }
       catch (_) { return false; }
-    }, { timeout: 10000 });
+    }, null, { timeout: 10000 });
     await go(page, 'Rescue Tracker');
     const rescueCheck = page.locator('[data-rescue-stage="preparation"]').first();
     await rescueCheck.waitFor({ state: 'visible', timeout: 10000 });
@@ -134,7 +134,7 @@ async function goMobile(page, name) {
       catch (_) { return false; }
     }, { timeout: 10000 });
     await page.reload({ waitUntil: 'domcontentloaded' });
-    await page.waitForFunction(() => document.body && !document.body.classList.contains('not-ready'));
+    await page.waitForFunction(() => document.body && !document.body.classList.contains('not-ready'), null, { timeout: 15000 });
     await go(page, 'Rescue Tracker');
     assert.equal(await page.locator('[data-rescue-stage="preparation"]').first().isChecked(), true, 'rescue checklist persists after reload');
 
@@ -146,7 +146,7 @@ async function goMobile(page, name) {
     await openApp(mobilePage);
     await goMobile(mobilePage, 'Calendar');
     await mobilePage.locator('#main button[data-act="nextmonth"]').click();
-    await mobilePage.waitForFunction(() => document.querySelectorAll('#main .month-day:not(.month-day-empty)').length === 9);
+    await mobilePage.waitForFunction(() => document.querySelectorAll('#main .month-day:not(.month-day-empty)').length === 9, null, { timeout: 10000 });
     assert.equal(await mobilePage.locator('#main .month-day:not(.month-day-empty)').count(), 9, 'mobile Calendar shows only the supported May 23–31 dates');
     const mobileCalendarDebug = await mobilePage.evaluate(() => {
       const text = document.querySelector('#main')?.innerText || '';
@@ -191,10 +191,10 @@ async function goMobile(page, name) {
     assert.ok(swInfo.cached >= 25, 'the offline cache contains the preview app and runtime assets');
     await mobilePage.evaluate(async () => { await navigator.serviceWorker.ready; });
     await mobilePage.reload({ waitUntil: 'domcontentloaded' });
-    await mobilePage.waitForFunction(() => !!navigator.serviceWorker.controller, { timeout: 15000 });
+    await mobilePage.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 15000 });
     await mobile.setOffline(true);
     await mobilePage.reload({ waitUntil: 'domcontentloaded', timeout: 30000 });
-    await mobilePage.waitForFunction(() => document.body && !document.body.classList.contains('not-ready'), { timeout: 15000 });
+    await mobilePage.waitForFunction(() => document.body && !document.body.classList.contains('not-ready'), null, { timeout: 15000 });
     assert.equal(await mobilePage.locator('.version').innerText(), expectedVersion, 'the preview app reloads while offline');
     await mobile.setOffline(false);
 
