@@ -1,12 +1,18 @@
 
 
-## Quest research handoff — site phase can begin after user authorization (2026-12-05)
+## Quest site implementation — in progress (2026-12-05)
 
-The existing 69-quest review has been reused and the targeted availability, prerequisite, deadline and item-dependency documentation has been extended through the full list. Q1–22 are covered in the early availability and item crosswalk sections; Q23–69 now have a consolidated availability/access/deadline table and the remaining item-bearing routes are represented in the item audit.
+The user has explicitly authorized the transition from research to implementation. The first integrated slice is committed on `research/full-game-database-foundation`:
 
-**Status: research handoff ready with documented limitations.** This is not a claim of direct North American Switch verification or conflict-free facts. The remaining disputes are explicitly listed in QUEST_RESEARCH_AUDIT.md and ITEM_ACQUISITION_RESEARCH_AUDIT.md. The two full quest guides are already registered sources; no new source was discovered or added.
+- `data/daily-life.js` now attaches structured item/acquisition edges to all 69 existing quest IDs. The current relationship map contains 76 item, equipment, hand-in and exchange edges, plus explicit no-retained-item classifications for interaction/quiz requests. This remains quest-owned relationship data, not a duplicate item catalogue.
+- `index.html` extends the existing Quest Journal, Daily Plan and Inventory. It displays earliest listed dates as guide-reported opportunities, separates quest-ID prerequisites from other access gates, keeps deadline unknowns distinct from confirmed/recommended/disputed states, and surfaces item quantities, acquisition routes, hand-in dependencies, sources, platform caveats and uncertainty.
+- `tests/smoke.cjs` adds regression checks for quest-linked data ownership, separate material quantities, exchange order, evidence presentation and inventory rendering.
+- Preserve the seven-day future-detail boundary and all unresolved source/platform conflicts. Do not imply direct North American Switch verification.
+- Next: validate the implementation against the existing smoke suite, correct any regressions, then inspect the rendered Quest Journal, Daily Plan and Inventory behavior for layout/accessibility issues. Keep changes limited to this integration unless a concrete dependency requires a broader change.
 
-Next authorized work, when the user asks to switch phases: implement these relationships in the existing Quest Journal, Daily Plan and Inventory. Prioritize visible availability dates/windows, exact giver/location, quest and non-quest prerequisites, item quantities and acquisition routes, hand-in/reward lifecycle, deadline state and source/platform/confidence. Extend existing surfaces rather than create a duplicate catalogue. Preserve the seven-day spoiler boundary and expose uncertainty rather than hiding it. Do not treat an empty deadline field as “no deadline.”
+The research audits remain the evidence authority. Reuse completed research and do not restart the 69-quest review or create a second quest/item catalogue. GitHub Pages remains the only hosting target.
+
+
 ## Required quest availability and dependency research — 2026-12-05
 
 **Mandatory before quest research can be considered complete:** audit all 69 existing quest records for earliest supported acceptance date, giver/location, quest prerequisites, other access conditions, item/quantity/acquisition requirements, deadline or acceptance window, and source uncertainty. The same information must ultimately be accessible from the existing site.
