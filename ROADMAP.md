@@ -2120,3 +2120,11 @@ The targeted Q1–15 follow-up is documented in QUEST_RESEARCH_AUDIT.md and ITEM
 - Item routes now have a first-pass dependency crosswalk for Q1–15, including stickers, fish, bait, fishing rod exchange and location pickups.
 - Remaining: continue the existing crosswalk through the other item-bearing quest records, reconcile non-quest access gates and exact first-availability claims, and classify deadline status without interpreting blanks as “no deadline.”
 - No canonical data, app/UI, tests, save structures, PRs, merge or deployment changed.
+
+
+### Q16–22 quest and item follow-up — 2026-12-05
+
+- Added availability and access notes for Q16–22. Q20–22 form a sequential chain even though the listed date is shared; Q19 separately requires Okina scooter access.
+- Added item routes for Fitting Board, Suspicious Pole, Peach Seed, tissues and fish-feeding inputs.
+- Remaining conflicts: Q16–17 floor bands, Q21 reward label, Q21–22 fish counts, and whether Guardian catches are consumed/reusable across different quest actions.
+- Continue the existing item crosswalk from its remaining named gaps. Preserve source/platform uncertainty; do not change canonical records or UI.

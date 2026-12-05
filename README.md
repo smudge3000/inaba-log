@@ -1090,3 +1090,6 @@ A narrow comparison of already-registered sources found that the Neoseeker FAQ's
 ### Quest and item research follow-up
 
 The current research-only quest follow-up reuses the existing 69-quest review and registered sources. Q1–15 now have a targeted availability and item-dependency supplement in the quest and item audit files. This is not a complete quest lifecycle or item catalogue, and no canonical data or site UI has been changed.
+
+
+A second targeted batch adds Q16–22 availability and item-dependency notes. The cat-feeding counts and one reward label remain source-conflicted, and fish/Guardian reuse is not assumed. See the quest and item audit files for the evidence and limitations.

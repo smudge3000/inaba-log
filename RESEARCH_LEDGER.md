@@ -258,3 +258,13 @@ A new chat should read the four core governing files and this ledger, then inspe
 - Q4–6 enemy floors remain source-disputed (GameRiv 6–7F; RPG Site around 7F; existing core notes 5–7F). No canonical values changed.
 - Reuse the recorded Q7–15 chain; next item batch should continue only the remaining item-bearing quests, with priority on the records listed in ITEM_ACQUISITION_RESEARCH_AUDIT.md section 9.5.
 - Research/documentation only. No canonical data, application code, UI, tests, save structures, PRs, merges or deployments changed.
+
+
+### Q16–22 quest availability and item crosswalk — 2026-12-05
+
+- Added source-scoped availability/giver/prerequisite notes for Q16–22 using only registered RPG Site and GameRiv guides.
+- Recorded Q19's scooter/Okina access gate separately from quest-ID prerequisites, and Q20–22's sequential chain despite their shared June 3 date.
+- Added the Fitting Board, Suspicious Pole, Peach Seed, tissue-distribution and fish-feeding dependency edges.
+- Kept Q16–17 floor discrepancies, Q21 reward mismatch and Q21–22 feeding-count disagreement unresolved.
+- Guardian/fish reuse and consumption remain unproven across Q15/Q20–22/Q60/Q67. No combined mandatory catch total is claimed.
+- Continue from the remaining item-bearing records in ITEM_ACQUISITION_RESEARCH_AUDIT.md section 9.5; no new source discovery or implementation work.

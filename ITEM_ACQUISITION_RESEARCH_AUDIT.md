@@ -502,3 +502,26 @@ The two insect types also appear in the registered Shiroku/Akihiko insect-feedin
 ### Crosswalk outcome
 
 This batch adds explicit acquisition relationships for the first item-bearing requests and confirms which Fox tasks are not item pickups. It does not resolve the Q4–6 floor disagreement, prove drop rates/repeatability, or establish direct North American Switch behavior. Continue with the remaining item-bearing records already identified in section 9.5; do not repeat this batch without new evidence.
+
+
+## 14. Cat, school and early dungeon item crosswalk — Q16–22 (2026-12-05)
+
+| Quest | Item / role | Quantity | Acquisition route | Lifecycle / dependency | Evidence caveat |
+|---|---|---:|---|---|---|
+| Q16 | Fitting Board; requested enemy drop | 1 | Laughing Table, Yukiko's Castle 6–7F | Return to Homely Student in Practice Building 2F; reward 5 Royal Jelly | RPG Site gives floors 6–7; GameRiv gives 6–7F; core note currently says 5–7F. Keep the core's broader range as a source discrepancy. |
+| Q17 | Suspicious Pole; requested enemy drop | 1 | Trance Twins, Yukiko's Castle | Return to Ms. Sofue in Classroom Building 2F; reward 2 Pulsating Stone | RPG Site says around 4F; GameRiv says 3–5F; core note says 3–5F. |
+| Q18 | Peach Seed; requested hand-in | 1 | Loot from dungeon treasure chests | Give to Avid Reader in South Shopping District; reward The Gentle Way | Sources describe chest loot, not a fixed floor or guaranteed chest. |
+| Q19 | Tissues; distribution task supplies | One distribution task | Receive the tissues from the man in front of the Theatre, Okina City | Distribute around the plaza and report back for ¥5,000 | Scooter access to Okina is a separate gate. Do not model the tissues as a quest reward or ordinary shop item. |
+| Q20 | Fish; cat-feeding input | At least one feeding; exact total not stated in these guides | Fish caught in the river or bought from Tanaka's Amazing Commodities | Feed the cat at Samegawa Flood Plain and return to the Avid Reader; Q18 prerequisite | Do not infer a fixed number from the short guide instruction. |
+| Q21 | Fish; repeated cat-feeding input | Repeated feeds; count disputed | River fishing or Tanaka's Amazing Commodities | Feed the cat after Q20; reward label conflicts: Antibiotic Gel vs Heal Jelly | GameRiv gives seven feeds for Q21; RPG Site only says feed the cat. Keep reward and count source-specific. |
+| Q22 | Fish; repeated cat-feeding input | Count disputed | River fishing or Tanaka's Amazing Commodities; Guardian fish may reduce feed count in GameRiv's description | Feed the cat after Q21; reward Soma | RPG Site says seven feeds for Q22; GameRiv says 19 fish, reduced to 4–5 when Guardian fish are used. Do not collapse these into a single count. |
+
+### Shared fish and Guardian dependency
+
+Q20–22 create a multi-stage fish demand, while Q15, Q60 and Q67 also involve Guardian fish for other purposes. The current sources do not prove whether a Guardian used for feeding, showing or exchange is consumed, reusable, or obtainable in a repeatable quantity under all relevant conditions. Keep these as separate conditional dependency edges; do not calculate a single mandatory total or assume one catch satisfies multiple quests.
+
+Tanaka's dated offer and fishing are alternative acquisition routes where the guides state them. A Tanaka stock date is not the quest acceptance date. Do not infer unlimited stock or repeatability from the existence of an offer.
+
+### Crosswalk outcome
+
+Q16–22 now have item roles and acquisition sources represented in the research notes. The unresolved floor and cat-count/reward conflicts remain open. No canonical data, item model or UI was changed.

@@ -415,3 +415,24 @@ This is a claim-specific extension of the completed 69-quest review, using only 
 The two full guides support the dates and locations above, but they are English-language secondary walkthroughs with no direct North American Switch capture. The fixed May 6 start of the Fox chain must not be copied as the individual earliest acceptance date for Q8–15. Preserve the sequential prerequisite state and any separate location/time/weather gate.
 
 Sources rechecked: RPG Site, https://www.rpgsite.net/feature/9890-persona-4-golden-quests-guide-complete-quest-walkthroughs-and-rewards (published 2020-06-17); GameRiv, https://gameriv.com/persona-4-golden-all-side-quests/ (published 2023-01-26, updated 2023-11-23). Both were already registered in SOURCES.md and directly accessible on 2026-12-05.
+
+
+## Targeted availability follow-up — Q16–22 (2026-12-05)
+
+Using only the already-registered RPG Site and GameRiv guides, the following dates and gates are supported as source-reported working values:
+
+| Quest | Listed date | Giver / location | Prerequisite or access gate | Availability interpretation |
+|---|---|---|---|---|
+| Q16 | May 18 onward | Homely Student, Practice Building 2F | No quest-ID prerequisite stated in the two guides | “Onward” is retained from RPG Site; not a one-day-only claim. |
+| Q17 | May 18 | Ms. Sofue, Classroom Building 2F | No quest-ID prerequisite stated | GameRiv describes the staircase location; RPG Site says Classroom Building 2F. |
+| Q18 | May 23 onward | Avid Reader, South Shopping District | No quest-ID prerequisite stated | “Onward” is retained from RPG Site. |
+| Q19 | June 11 | Man in front of the Theatre, Okina City | Scooter access to Okina | The access condition is explicit in RPG Site and GameRiv. |
+| Q20 | June 3 | Avid Reader, South Shopping District | Complete Q18 | Date precedes Q19 despite its later quest number; do not sort availability by quest ID. |
+| Q21 | June 3 | Cat, Samegawa Flood Plain | Complete Q20 | Unlocks after Q20; cat-feeding count and reward label remain disputed. |
+| Q22 | June 3 | Cat, Samegawa Flood Plain | Complete Q21 | Unlocks after Q21; preserve the competing feeding-count claims. |
+
+The Q20–22 chain is sequential even though all three guides place the requests on June 3. This is not evidence that all three can be accepted simultaneously or that the player can complete the chain in one visit. Q19's Okina access is a separate area gate, not a quest-ID prerequisite.
+
+**Open claim issues:** Q21's reward remains Antibiotic Gel in the core record and some registered evidence versus Heal Jelly in RPG Site/GameRiv; Q22's fish/feeding count differs between the full guides. Keep these conflicts visible. The sources do not establish direct North American Switch behavior.
+
+Sources rechecked: RPG Site (2020-06-17) and GameRiv (published 2023-01-26, updated 2023-11-23), both already registered in SOURCES.md and directly accessible 2026-12-05.
