@@ -31,6 +31,23 @@ This closes December's current research/readiness work with its evidence limitat
 
 Sources must support the actual player action being presented, not merely a date association. For dialogue, retain prompt wording, answer wording and point/effect basis; for quests, distinguish unlock, acceptance, item acquisition, hand-in and reward; for Marie poems/mini-events, verify the trigger rather than copying a calendar date; for Persona recommendations, cite the relevant encounter mechanics and acquisition/fusion feasibility. Keep source platform and confidence visible. The walkthrough quality standard is documented in [PLAYER_FACING_WALKTHROUGH_STANDARD.md](PLAYER_FACING_WALKTHROUGH_STANDARD.md); it does not change the evidence classifications or source provenance rules below.
 
+
+## Item and equipment dependency crosswalk provenance — 2026-12-05
+
+The item/acquisition audit reuses the existing registered source pool only; no source was discovered or added for this workstream. Claim-level provenance is recorded in ITEM_ACQUISITION_RESEARCH_AUDIT.md. Relevant registered source families include:
+
+- **RPG Site Golden quest guide:** platform/build unstated; practical evidence for material-sale unlock chains, the Q47/Q51 mutually exclusive Power Castle drops, Q54 feeding sequence and Q60 fishing conditions. Guide evidence, not direct Switch capture.
+- **GameRiv Golden quest guide:** platform/build unstated; cross-checks quest items, rewards and Q54/Q60 practical claims. Preserve differences from RPG Site.
+- **hXcHector and GameFAQs guides:** retain the platform label stated in each guide body (including Vita-labelled material). hXcHector's ten-Thick-Hide claim remains in conflict with five-Hide claims.
+- **SteamSolo / Steam Community quest guide:** Steam hosting alone does not establish PC capture. Preserve its Quest 47 Juli Fan reward label and B3–7 Power Castle floor claim separately from RPG Site.
+- **Neoseeker:** platform/build unspecified where the guide does not state one; use only already-registered quest/floor claims and preserve direct-access limitations.
+- **AstraVoy:** English written quest reference, platform/build unstated; its Quest 37 chest-floor details and January quest-route material remain secondary evidence.
+- **Megami Tensei Wiki shop/equipment pages:** English community-maintained, Japanese-guidebook-derived secondary evidence. The Shiroku Pub page provides partial exchange and jewel requirements; the Daidara page was unavailable/offline at the last check and does not establish a full equipment inventory.
+- **TenSquare3:** XBSX-labelled shared Golden evidence; retain its Cleaning Uniform stock timing as XBSX evidence, not Switch capture.
+
+The crosswalk distinguishes requested/hand-in items, sale-to-unlock materials, purchased equipment, apprentice exchanges, bait, fish, garden inputs/outputs and final rewards. Source-family dependence is not independent corroboration. No direct North American Nintendo Switch observation is claimed. No omission from an incomplete or inaccessible source is treated as proof of item/shop absence.
+
+
 ## Full-game calendar date-universe research — 2026-12-02
 
 The canonical research-only definition is `data/calendar-date-universe.js`. The calendar-label envelope is April 11, 2011 through March 20, 2012 inclusive (345 labels). This is not equivalent to 345 independent free-time days: story transitions and automatic time jumps can bypass dates, and daily slots vary by story progress, dungeon clear state, route and other prerequisites.
