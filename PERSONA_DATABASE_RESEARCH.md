@@ -4444,3 +4444,90 @@ Category compatibility is not proof that an individual skill will be offered in 
 **Audit disposition:** all four profiles have matching structured data and registered profile-page evidence for identity, stats and natural progression. Four Light/Dark resistance disagreements are preserved. Card crosswalks, special-fusion ingredients and Rank-10 unlocks are reconciled. No exact dungeon availability is claimed. None is promoted to fully researched status because shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain.
 
 **Next exact profile range:** continue with Beelzebub (level 81), then Attis and Ongyo-Ki (level 82), followed by Metatron (83) and Sandalphon (84). Use the pinned Golden roster to verify the exact order and keep fixed special fusions distinct from normal fusion.
+
+
+## 75. Level 81–84 profile reconciliation — Beelzebub, Attis, Ongyo-Ki, Metatron and Sandalphon (2026-12-04)
+
+This pass continues the pinned Golden roster in ascending level order. It separates fixed special fusions from normal-fusion Personas that have their own Social Link unlock gates.
+
+### 75.1 Identity, stats, growth and affinities
+
+| Persona | Arcana / level | Inheritance | Base stats (St/Ma/En/Ag/Lu) | Growth steps (St/Ma/En/Ag/Lu) | Eight raw resistance positions |
+|---|---|---|---|---|---|
+| Beelzebub | Devil / 81 | Fire | 51 / 57 / 48 / 50 / 44 | 15 / 20 / 10 / 20 / 10 | `-dnr-wr-` |
+| Attis | Hanged / 82 | Fire | 51 / 56 / 56 / 50 / 40 | 20 / 15 / 20 / 15 / 10 | `-n--rSw-` |
+| Ongyo-Ki | Hermit / 82 | Physical | 59 / 64 / 59 / 47 / 24 | 20 / 15 / 20 / 15 / 10 | `---ndwn-` |
+| Metatron | Judgement / 83 | Light | 54 / 55 / 53 / 46 / 48 | 20 / 20 / 10 / 10 / 10 | `-n---rw-` |
+| Sandalphon | Moon / 84 | Light | 56 / 61 / 46 / 47 / 49 | 20 / 20 / 20 / 20 / 20 | `----nrw-` |
+
+The pinned Golden records, VelvetCalc P4G pages and MTWildwood P4G sections agree on base stats, level, Arcana and natural skill progression.
+
+**Affinity disagreement — preserve both sources:**
+
+- **Attis:** pinned JSON and VelvetCalc show Light resistance; MTWildwood shows Light as neutral. Fire Null, Wind Repel and Dark Weak agree.
+
+The other displayed affinities agree. Do not silently select one source. The pinned JSON and VelvetCalc share the same upstream structured-data lineage and should not be counted as two independent corroborating sources. Growth-step vectors are extracted from the pinned `steps` arrays and are not independently corroborated by profile pages.
+
+### 75.2 Natural skill progression and Golden-specific changes
+
+| Persona | Initial skills | Natural learned skills |
+|---|---|---|
+| Beelzebub | Agidyne; Mabufudyne; Mind Charge | 83 Primal Force; 84 Mamudoon; 85 Endure Light; 86 Mudo Boost; 87 Megidolaon |
+| Attis | Agidyne; Amrita; Marakukaja | 84 Enduring Soul; 86 Samarecarm; 87 Maragidyne; 88 Mamudoon |
+| Ongyo-Ki | Foolish Whisper; Ziodyne; Masukukaja | 84 Ailment Boost; 85 Elec Amp; 86 Revolution; 87 Firm Stance |
+| Metatron | Mahamaon; Heaven's Blade | 86 Megidolaon; 87 Repel Ice; 88 Repel Elec; 89 Repel Fire |
+| Sandalphon | Mahamaon; Samarecarm; Amrita | 87 Angelic Grace; 88 Agneyastra; 89 Endure Dark; 90 Repel Dark |
+
+Golden-specific natural-skill changes already documented in section 52.3.1:
+
+- **Beelzebub — Mamudoon:** instant-kill chance changes from 40% in base P4 to 60% in Golden.
+- **Beelzebub — Megidolaon:** SP cost changes from 60 to 38.
+- **Attis — Mamudoon:** instant-kill chance changes from 40% to 60%.
+- **Ongyo-Ki — Foolish Whisper:** Silence chance changes from 30% to 40%.
+- **Metatron — Mahamaon:** Light instant-kill chance changes from 40% to 60%.
+- **Metatron — Megidolaon:** SP cost changes from 60 to 38.
+- **Sandalphon — Mahamaon:** Light instant-kill chance changes from 40% to 60%.
+
+### 75.3 Skill Card crosswalk
+
+This reuses section 52.4.
+
+| Persona | Card-listed natural skills (price / rank / Chagall donor) | No-card rows |
+|---|---|---|
+| Beelzebub | Agidyne ¥50,000/R6/Mara 62; Mabufudyne ¥60,000/R7/Byakko 68; Mind Charge ¥90,000/R8/Alice 77; Primal Force ¥150,000/R10/Beelzebub 83; Mamudoon ¥60,000/R7/Nebiros 63; Endure Light ¥50,000/R6/Belial 71; Mudo Boost ¥50,000/R6/Mot 50; Megidolaon ¥120,000/R10/Metatron 86 | None |
+| Attis | Agidyne ¥50,000/R6/Mara 62; Amrita ¥40,000/R5/Scathach 81; Marakukaja ¥25,000/R4/Parvati 40; Enduring Soul ¥90,000/R8/Attis 84; Samarecarm ¥60,000/R6/Kohryu 76; Maragidyne ¥60,000/R7/Surt 71; Mamudoon ¥60,000/R7/Nebiros 63 | None |
+| Ongyo-Ki | Foolish Whisper ¥15,000/R3/Mada 78; Ziodyne ¥50,000/R6/Tam Lin 53; Masukukaja ¥25,000/R4/Quetzalcoatl 51; Ailment Boost ¥60,000/R7/Nozuchi 27; Elec Amp ¥80,000/R7/Suparna 83; Revolution ¥25,000/R4/Kali 53 | Firm Stance: no card row |
+| Metatron | Mahamaon ¥60,000/R7/Anubis 64; Megidolaon ¥120,000/R10/Metatron 86 | Heaven's Blade; Repel Ice; Repel Elec; Repel Fire: no card rows |
+| Sandalphon | Mahamaon ¥60,000/R7/Anubis 64; Samarecarm ¥60,000/R6/Kohryu 76; Amrita ¥40,000/R5/Scathach 81; Endure Dark ¥50,000/R6/Daisoujou 63 | Angelic Grace; Agneyastra; Repel Dark: no card rows |
+
+“No-card” means no row in the registered comprehensive card catalogue, not direct North American Switch observation.
+
+### 75.4 Fusion, unlock and roster availability
+
+| Persona | Fusion classification | Recipe evidence | Unlock / availability |
+|---|---|---|---|
+| Beelzebub | Fixed six-Persona special fusion | Pazuzu + Baal Zebul + Belial + Belphegor + Mot + Seth; protagonist level 81 minimum | Devil Rank 10 required |
+| Attis | Normal fusion | 81 two-Persona pairs; easiest displayed pair Masakado + Saturnus; protagonist level 82 minimum | Hanged Rank 10 required |
+| Ongyo-Ki | Fixed four-Persona special fusion | Kin-Ki + Sui-Ki + Fuu-Ki + Oni; protagonist level 82 minimum | Hermit Rank 10 required |
+| Metatron | Normal fusion | 4 two-Persona pairs; easiest displayed pair Satan + Ardha; protagonist level 83 minimum | No separate Social Link gate identified |
+| Sandalphon | Normal fusion | 14 two-Persona pairs; easiest displayed pair Arahabaki + Attis; protagonist level 84 minimum | Moon Rank 10 required |
+
+The pinned special-recipe data confirms Beelzebub and Ongyo-Ki's fixed ingredients. The pinned unlock map confirms Beelzebub (Devil), Attis (Hanged), Ongyo-Ki (Hermit) and Sandalphon (Moon) as Rank-10 unlocks. Metatron remains a normal-fusion Persona with no separate Rank-10 gate in the pinned unlock map.
+
+No exact dungeon floor, Shuffle Time floor or guaranteed encounter route is established in this pass. Do not infer absence from the incomplete high-level acquisition map.
+
+### 75.5 Inheritance-category screen
+
+| Persona | Category-screen result | Interpretation |
+|---|---|---|
+| Beelzebub | 8/8 category-compatible | Category result only |
+| Attis | 7/7 category-compatible | Category result only |
+| Ongyo-Ki | 5/7 category-compatible; Foolish Whisper and Ziodyne are blocked by the Physical row | Category result only |
+| Metatron | 6/6 category-compatible | Category result only |
+| Sandalphon | 7/7 category-compatible | Category result only |
+
+Category compatibility is not proof that an individual skill will be offered in a particular fusion. Preserve Ongyo-Ki's Ailment and Electric exclusions separately from its natural progression.
+
+**Audit disposition:** all five profiles have matching structured data and registered profile-page evidence for identity, stats and natural progression. Attis's Light-resistance disagreement is preserved. Card crosswalks, fixed special-fusion ingredients, normal-fusion counts and Rank-10 unlocks are reconciled. No exact dungeon availability is claimed. None is promoted to fully researched status because shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain.
+
+**Next exact profile range:** continue with Asura (level 86), then Helel (87), followed by Ardha and Zaou-Gongen (90), Izanagi-no-Okami (91) and Lucifer (93). Keep special fusions separate from normal fusion and do not exceed level 100.
