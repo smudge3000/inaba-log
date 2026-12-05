@@ -3299,3 +3299,88 @@ The dungeon-pool labels do not establish individual floors, encounter rates or g
 **Audit disposition:** Kumbhanda and Niddhoggr have matching profile-page and VelvetCalc evidence for stats, affinities and skill progression. Abaddon has the same profile corroboration but its inheritance type remains unclassifiable in the approved matrix. Shiki-Ouji has one page-coverage difference for Null Physical. Taowu has the Evade Physical effect disagreement. All five have card and fusion crosswalks reconciled. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
 
 **Next exact profile range:** continue in ascending order with Garuda and Sui-Ki (level 57), followed by Ananta, Kingu, Uriel and White Rider (level 58). Preserve Abaddon's Ailment-inheritance gap, Shiki-Ouji's one-pair dependency, Taowu's effect conflict and the shared evidence boundaries.
+
+
+## 61. Level 57–58 profile reconciliation — Garuda, Sui-Ki, Ananta, Kingu, Uriel and White Rider (2026-12-04)
+
+This pass follows the pinned Golden roster in ascending base-level order. It reuses the registered MTWildwood and VelvetCalc profile pages, card crosswalk, recipe research, roster availability map and inheritance screen.
+
+### 61.1 Identity, stats, growth and affinities
+
+| Persona | Arcana / level | Inheritance | Base stats (St/Ma/En/Ag/Lu) | Growth steps (St/Ma/En/Ag/Lu) | Eight raw resistance positions |
+|---|---|---|---|---|---|
+| Garuda | Star / 57 | Recovery | 39 / 33 / 28 / 47 / 31 | 15 / 10 / 10 / 20 / 10 | `---wrrS-` |
+| Sui-Ki | Moon / 57 | Ice | 42 / 49 / 43 / 33 / 17 | 20 / 20 / 20 / 15 / 10 | `-wdr-SS-` |
+| Ananta | Fortune / 58 | Physical | 43 / 42 / 45 / 28 / 23 | 15 / 20 / 20 / 10 / 10 | `s-dw-SS-` |
+| Kingu | Aeon / 58 | Recovery | 38 / 44 / 38 / 30 / 31 | 15 / 15 / 10 / 10 / 15 | `-w-s--s-` |
+| Uriel | Justice / 58 | Fire | 35 / 42 / 37 / 36 / 31 | 15 / 20 / 15 / 15 / 10 | `-r---nw-` |
+| White Rider | Death / 58 | Dark | 49 / 31 / 37 / 40 / 24 | 20 / 10 / 10 / 15 / 10 | `-nw--nr-` |
+
+The pinned Golden records, MTWildwood P4G profile pages and VelvetCalc P4G pages agree on the six base-stat arrays, levels, Arcana and seven gameplay affinities. Growth-step vectors are extracted from the pinned `steps` arrays and are not independently corroborated by the profile pages. The eighth raw resistance position is Almighty and remains separate from the seven ordinary affinities.
+
+### 61.2 Natural skill progression and Golden-specific changes
+
+| Persona | Initial skills | Natural learned skills |
+|---|---|---|
+| Garuda | Diarama; Garudyne; Arrow Rain | 60 Amrita; 61 High Counter; 62 Repel Wind; 63 Auto-Sukukaja |
+| Sui-Ki | Bufudyne; Power Charge; Vicious Strike | 59 Regenerate 2; 60 Tetra Break; 62 Enduring Soul |
+| Ananta | Mabufula; White Wall | 59 Marakukaja; 61 Bufudyne; 62 Green Wall; 63 Invigorate 3; 64 Null Exhaust |
+| Kingu | Mediarama; Evade Fire; Auto-Masuku | 59 Null Confuse*; 60 Null Poison; 62 Vicious Strike; 63 Endure |
+| Uriel | Maragion; Hamaon | 60 High Counter; 61 Agidyne; 62 Endure Dark; 63 Fire Amp; 64 Null Dark |
+| White Rider | Mudoon; Hamaon | 60 Agidyne; 62 Evade Ice; 63 Mahamaon; 65 Mamudoon; 66 Hama Boost; 67 Mudo Boost |
+
+Golden-specific natural-skill changes already documented in section 52.3.1:
+
+- **White Rider — Mahamaon:** Light instant-kill chance changes from 40% in base P4 to 60% in Golden.
+- **White Rider — Mamudoon:** Dark instant-kill chance changes from 40% to 60%.
+
+No other natural skill in these six profiles appears in the 17-skill Golden override list.
+
+**Kingu naming discrepancy:** the pinned `golden-demon-data.json`, the base `skill-data.json` skill-name list and VelvetCalc call the level-59 skill **Null Confuse**. MTWildwood calls it **Null Panic**. The pinned base skill catalogue contains a `Null Confuse` row and no `Null Panic` row. Preserve the naming difference; do not silently rename the canonical extracted skill or claim the external page uses the same label.
+
+### 61.3 Skill Card crosswalk
+
+This reuses section 52.4. A Chagall donor is not necessarily the first acquisition route.
+
+| Persona | Card-listed natural skills (price / rank / Chagall donor) | No-card / special acquisition rows |
+|---|---|---|
+| Garuda | Diarama ¥40,000/R4/Nigi Mitama 23; Garudyne ¥50,000/R6/Garuda 57; Arrow Rain ¥60,000/R7/Abaddon 55; Amrita ¥40,000/R5/Scathach 81; High Counter ¥50,000/R6/Uriel 60; Auto-Sukukaja ¥60,000/R7/Makami 29 | Repel Wind: no card row |
+| Sui-Ki | Bufudyne ¥50,000/R6/Hariti 59; Power Charge ¥90,000/R8/Yoshitsune 75; Vicious Strike ¥50,000/R6/Cybele 64; Regenerate 2 ¥60,000/R6/Titania 31; Tetra Break ¥70,000/R8/Sui-Ki 60; Enduring Soul ¥90,000/R8/Attis 84 | None |
+| Ananta | Mabufula ¥40,000/R5/Genbu 40; White Wall ¥20,000/R4/Cu Chulainn 49; Marakukaja ¥25,000/R4/Parvati 40; Bufudyne ¥50,000/R6/Hariti 59; Green Wall ¥20,000/R4/Ananta 62; Invigorate 3 ¥90,000/R8/Satan 78 | Null Exhaust: no card row |
+| Kingu | Mediarama ¥70,000/R6/Undine 36; Evade Fire ¥50,000/R5/Atropos 69; Auto-Masuku ¥80,000/R9/Kingu 58; Null Poison ¥25,000/R4/Shuffle Time only; Vicious Strike ¥50,000/R6/Cybele 64; Endure ¥70,000/R7/Ganesha 55 | Null Confuse: no card row |
+| Uriel | Maragion ¥40,000/R5/Pyro Jack 36; Hamaon ¥50,000/R6/Throne 49; High Counter ¥50,000/R6/Uriel 60; Agidyne ¥50,000/R6/Mara 62; Endure Dark ¥50,000/R6/Daisoujou 63; Fire Amp ¥80,000/R7/Black Frost 42 | Null Dark: no card row |
+| White Rider | Mudoon ¥50,000/R6/Loa 40; Hamaon ¥50,000/R6/Throne 49; Agidyne ¥50,000/R6/Mara 62; Evade Ice ¥50,000/R5/White Rider 62; Mahamaon ¥60,000/R7/Anubis 64; Mamudoon ¥60,000/R7/Nebiros 63; Hama Boost ¥50,000/R6/Angel 9; Mudo Boost ¥50,000/R6/Mot 50 | None |
+
+“No card row” is scoped to the registered comprehensive card catalogue, not direct Switch observation. Kingu's Null Poison has a Shuffle Time acquisition row but no Chagall donor; it is not a missing skill-card entry. Keep this distinction in the card crosswalk.
+
+### 61.4 Fusion, unlock and roster availability
+
+| Persona | Fusion classification | Recipe evidence | Registered roster availability |
+|---|---|---|---|
+| Garuda | Normal fusion | 128 two-Persona pairs; easiest displayed pair Kali + Lachesis; protagonist level 57 minimum | Heaven; Magatsu Inaba |
+| Sui-Ki | Normal fusion | 212 two-Persona pairs; easiest displayed pair Narasimha + Ganesha; protagonist level 57 minimum | Heaven; Magatsu Inaba |
+| Ananta | Normal fusion | 4 two-Persona pairs; easiest displayed pair Lachesis + Atropos; protagonist level 58 minimum | Fusion |
+| Kingu | Normal fusion; added in Golden | 4 two-Persona pairs; easiest displayed pair Quetzalcoatl + Lakshmi; protagonist level 58 minimum | Fusion |
+| Uriel | Normal fusion | 207 two-Persona pairs; easiest displayed pair Girimehkala + Kali; protagonist level 58 minimum | Heaven; Magatsu Inaba |
+| White Rider | Normal fusion | VelvetCalc lists 526 pairs and easiest pair Baphomet + Seiryu; protagonist level 58 minimum. The project's algorithm reports 296 without fallback and 526 with fallback. | Heaven; Magatsu Inaba |
+
+The existing derived recipe set remains authoritative for what the algorithm generated. **White Rider's 296-versus-526 count is a method-sensitive result:** the 526 count includes fallback candidates and matches VelvetCalc's displayed count; the 296 no-fallback result is not interchangeable with it. Keep the algorithm mode and evidence label attached to the count. Do not describe all 526 as independently Switch-verified recipe pairs.
+
+Kingu is a Golden-added Persona, but remains a normal-fusion result in the Golden chart. The pinned unlock map does not identify a separate Social Link reward gate for these six. Dungeon labels do not establish exact floors, encounter rates or guaranteed encounter conditions.
+
+### 61.5 Inheritance-category screen and remaining source limits
+
+| Persona | Category-screen result | Interpretation |
+|---|---|---|
+| Garuda | 6/7 category-compatible; Arrow Rain is blocked by the Recovery row | Category result only |
+| Sui-Ki | 6/6 category-compatible | Category result only |
+| Ananta | 5/7 category-compatible; Mabufula and Bufudyne are blocked by the Physical row | Category result only |
+| Kingu | 6/7 category-compatible; Vicious Strike is blocked by the Recovery row | Category result only |
+| Uriel | 7/7 category-compatible | Category result only |
+| White Rider | 6/8 category-compatible; Hamaon and Mahamaon are blocked by the Dark row | Category result only |
+
+Category-level compatibility is not proof that an individual skill will be offered in a particular fusion. Preserve the blocked skills in the profile record; do not treat them as errors in the natural skill progression.
+
+**Audit disposition:** all six profiles have profile-page corroboration for base stats, affinities and natural skill progression, with Kingu's Null Confuse/Null Panic label difference preserved. White Rider's fusion count remains explicitly method-sensitive. Card rows and category screens are reconciled. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
+
+**Next exact profile range:** continue with Anubis and Hariti (level 59), followed by Daisoujou and Mother Harlot (level 60). Preserve Kingu's naming discrepancy, White Rider's fallback count distinction and the shared evidence boundaries.
