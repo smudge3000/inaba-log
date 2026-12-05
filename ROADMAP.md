@@ -1,3 +1,12 @@
+
+
+## Quest research handoff — site phase can begin after user authorization (2026-12-05)
+
+The existing 69-quest review has been reused and the targeted availability, prerequisite, deadline and item-dependency documentation has been extended through the full list. Q1–22 are covered in the early availability and item crosswalk sections; Q23–69 now have a consolidated availability/access/deadline table and the remaining item-bearing routes are represented in the item audit.
+
+**Status: research handoff ready with documented limitations.** This is not a claim of direct North American Switch verification or conflict-free facts. The remaining disputes are explicitly listed in QUEST_RESEARCH_AUDIT.md and ITEM_ACQUISITION_RESEARCH_AUDIT.md. The two full quest guides are already registered sources; no new source was discovered or added.
+
+Next authorized work, when the user asks to switch phases: implement these relationships in the existing Quest Journal, Daily Plan and Inventory. Prioritize visible availability dates/windows, exact giver/location, quest and non-quest prerequisites, item quantities and acquisition routes, hand-in/reward lifecycle, deadline state and source/platform/confidence. Extend existing surfaces rather than create a duplicate catalogue. Preserve the seven-day spoiler boundary and expose uncertainty rather than hiding it. Do not treat an empty deadline field as “no deadline.”
 ## Required quest availability and dependency research — 2026-12-05
 
 **Mandatory before quest research can be considered complete:** audit all 69 existing quest records for earliest supported acceptance date, giver/location, quest prerequisites, other access conditions, item/quantity/acquisition requirements, deadline or acceptance window, and source uncertainty. The same information must ultimately be accessible from the existing site.
