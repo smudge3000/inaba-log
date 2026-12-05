@@ -83,3 +83,14 @@ For each material new or revisited finding, record:
 ## Continuation efficiency rule
 
 A new chat should read the four core governing files and this ledger, then inspect only the relevant specification and evidence sections for the requested task. Do not dump or reread a large research log in full when section-level retrieval is sufficient. Search the repository's existing research notes first; use narrow section reads and targeted source checks. The user should not need to restate known project state or authorize reuse of already documented evidence.
+
+
+### Persona 49–70 latest reconciliation — 2026-12-04
+
+- The corrected denominator is **58 roster rows / 60 individual forms**. Section 50 of PERSONA_DATABASE_RESEARCH.md reconciles the 17 standalone level-49–55 forms, the grouped three-form Fortune row, and 40 standalone level-56–70 forms (including Loki).
+- The 23-entry Rank-10 reward crosswalk contributes only Loki to this band; the seven party-member evolution-chain crosswalk contributes only the three Fortune forms. These are subsets of the 60 forms, not additions to the denominator.
+- Current status remains **0 complete, 19 partially reviewed roster rows, 39 full row audits not started, 41 individual-form audits not started; overall coverage 113/205**. Historical 57/59 and 18-partial counts in earlier research sections are superseded by sections 49–50.
+- Reuse the 2,331 level-49–55 and 5,847 level-56–70 derived recipe pairs; do not regenerate them. Reuse the existing profile, natural-progression, card and source crosswalks.
+- Targeted inheritance audit (section 51): the registered English P4G matrix is category-level only; it supplies no P4G-specific individual-skill exception list. Abaddon, Nebiros and Yurlungur remain unresolved because the matrix has no Ailment inheritance row. Do not equate category eligibility with individual transfer proof.
+- Other named gaps remain: 12 skill definitions are index-only; Evade Physical has an unresolved ×3 / ×1.4 conflict; Tam Lin is single-source; Fortune form corroboration is limited and Sukuna-Hikona has a stat conflict; three recipe counts retain a formula disagreement; Loki's exact triple-fusion ingredient routes and dungeon floor conditions are unverified; no direct North American Switch validation.
+- Next action: continue only the named outstanding profile checklist fields, starting with the 19 partial rows and then the 39 unstarted row audits. Do not restart completed profile extraction, recipe derivation, card crosswalks or source comparisons. Do not begin levels 71–100 or UI work.
