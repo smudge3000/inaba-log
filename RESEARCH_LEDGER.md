@@ -1,3 +1,11 @@
+## Persona Database material-evidence follow-up — 2026-12-04
+
+- Re-opened the already-registered MTWildwood Tam Lin profile page. Its explicit Persona 4 Golden section now loads and directly lists Enduring Soul at level 59, after Evade Physical at level 58.
+- This is a material update to section 80: the level-59 progression entry now has two registered profile-page witnesses (ArcanaFuse and MTWildwood). Do not continue calling this specific entry single-profile-source.
+- MTWildwood labels its P4G dataset Steam-based. This is not North American Nintendo Switch capture. The registered VelvetCalc Tam Lin profile remains inaccessible in the recorded check.
+- Other Tam Lin concerns and all shared acceptance blockers remain. This does not promote the profile or any of the 226 forms to full acceptance.
+- No new sources, extraction, recipes, crosswalks or shared audit were performed. Documentation only.
+
 ## Persona Database final individual acceptance checkpoint — 2026-12-05
 
 **Branch:** research/full-game-database-foundation  
