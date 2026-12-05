@@ -1049,3 +1049,8 @@ The 226 individual forms now all have profile-level research records: 205 standa
 - Remaining conflicts include reward labels, prerequisites, earliest dates, enemy floors/drop details and late-quest item/reward semantics.
 - Existing English sources only; no new source discovery. No direct North American Switch capture.
 - Research/documentation only. No canonical data, application/UI, tests, save structures, PRs, merges or deployments changed.
+
+
+## Quest research checkpoint — 2026-12-05
+
+The 69-quest research audit has completed its fourth targeted written-source comparison. Final Weapon's 2023 English guide adds claim-level evidence for the priority conflicts and a second full-list comparison for Q61–Q69. The evidence is now reconciled as far as the eligible written sources allow, but it is not direct North American Switch verification. Q41, Q47/Q51, Q52, Q55, Q57 and Q60 retain source-specific disagreements. See [QUEST_RESEARCH_AUDIT.md](QUEST_RESEARCH_AUDIT.md) and [SOURCES.md](SOURCES.md). No canonical quest data or application files were changed.
