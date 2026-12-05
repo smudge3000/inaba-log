@@ -1,3 +1,11 @@
+## December evidence follow-up — 2026-12-05
+
+The user explicitly requested a narrow continuation of December after its December 4 closure. Reuse of the already-registered Neoseeker FAQ/Walkthrough v1.20 surfaced indexed-only day/night candidate lists for December 8–22 and date mentions for Q56 (Dec8) and Q60–64 (Dec12). The direct page remains inaccessible; the guide's platform/build is unspecified. Candidate-list differences and quest-date conflicts are recorded in SOURCES.md and QUEST_RESEARCH_AUDIT.md.
+
+**Disposition:** this is a targeted evidence supplement, not a retroactive change to December's formal closure. The December research and player-facing content-readiness gates remain **PASS WITH DOCUMENTED LIMITATIONS** under the December 4 closeout. Manual mobile/tablet, keyboard and screen-reader QA remains outstanding. No canonical data, classifications, aggregates, UI, tests or save structures changed. Continue only claim-specific follow-up against existing registered sources; do not start the player-informed UI/content phase without explicit authorization.
+
+---
+
 ## Quest audit source expansion — 2026-12-05
 
 **Source-lineage note:** English-language community pages that may derive from Japanese guidebooks are eligible only as labelled derivative evidence. Pages from the same source family are not independent corroboration; raw Japanese-language sources and videos remain excluded.

@@ -258,3 +258,22 @@ The relevant IGN pages could not be retrieved in this pass because access was bl
 ### Research status
 
 The 69-quest roster has been audited and the priority unresolved claims now have targeted comparison notes. The research can be considered **evidence-reconciled for this source pass**, but not fully verified: there is no direct North American Switch capture, and the named disagreements remain source conflicts. Do not change canonical quest records or mark disputed fields as verified. Any future closure should mean that all 69 entries have complete practical lifecycle documentation with uncertainty clearly represented, not that every source conflict has disappeared.
+
+
+## Fifth targeted source reuse — 2026-12-05
+
+This is a targeted reuse of the already-registered [Neoseeker Persona 4: Golden FAQ/Walkthrough v1.20](https://www.neoseeker.com/p4golden/faqs/271373-persona-4-golden-c.html), not a new source discovery or a restart of the 69-quest audit. Its December sections were recovered through indexed excerpts; direct page retrieval remains unavailable. Platform/build and December contributor attribution are not established. Treat the evidence as platform-unspecified, guide-reported claims, not direct Switch verification.
+
+### December quest-date mentions
+
+- **Q56:** the FAQ says Quest 56 is available on December 8. Existing source notes place Q56–59 in a November 22 availability cluster. The FAQ does not explicitly say December 8 is the first day the request can be accepted. Preserve the date mention as a source-specific route/availability claim, not a settled earliest-start date.
+- **Q60–64:** the FAQ says these five quests are available on December 12. Final Weapon and AstraVoy report January 10 for the corresponding late quest group. The FAQ wording is a positive availability mention, not an explicit earliest-availability statement. Keep the December 12 and January 10 claims distinct; do not infer that one is a typo or silently change the current working dates.
+- These claims reopen only the named date questions. The previously completed prerequisite, reward and item-route comparisons are not repeated here.
+
+### December date-specific candidate lists
+
+The same FAQ provides day and night Arcana candidate lists for December 8–22. Comparison with the existing December arrays in `data/late-calendar-research.js` covered 30 date/slot sets. Seven sets match exactly; 28 have at least one shared Arcana; December 17 night and December 21 night have no shared candidate. The exact matches are December 8 night, December 10 night, December 11 day/night, December 12 night, December 13 night and December 14 night.
+
+The differences are material, but the FAQ's route-specific “People you can talk to” and “Night Encounters” lists do not establish an exhaustive roster. They cannot be used to turn omissions into verified no-entry or to replace the existing candidate lists wholesale. The excerpt provides no ordinary day/night roster for December 23–24. Keep seasonal events separate and preserve the metadata-only boundary.
+
+**Disposition:** add the source-specific candidate and quest-date claims to the evidence record; retain all uncertainty. No canonical quest data, formal December classifications, central aggregates, UI, tests or save structures changed. The 69-quest audit remains evidence-reconciled with these newly surfaced Q56/Q60–64 date questions unresolved.

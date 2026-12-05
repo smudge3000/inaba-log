@@ -25,6 +25,14 @@ See [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md) sections 56–7
 
 ---
 
+## December evidence follow-up — 2026-12-05
+
+At the user's request, a narrow post-closure follow-up reused the already-registered Neoseeker FAQ/Walkthrough v1.20 for December 8–22 day/night candidate metadata and two quest-date mentions (Q56 on Dec8; Q60–64 on Dec12). The direct page remains inaccessible, the claims are indexed-only, and platform/build is unspecified. The candidate lists differ materially from existing December lists and are not exhaustive. The quest-date mentions do not establish first availability and remain unresolved against other source dates.
+
+This follow-up does **not** change December's December 4 formal closure result, date/category classifications, central coverage totals or the separate player-facing readiness disposition. Manual mobile, keyboard and screen-reader QA remains outstanding. No canonical data, UI, tests, save structures, PRs, merge or deployment changed. See [SOURCES.md](SOURCES.md), [QUEST_RESEARCH_AUDIT.md](QUEST_RESEARCH_AUDIT.md) and [RESEARCH_LEDGER.md](RESEARCH_LEDGER.md).
+
+---
+
 # December 2011 closure — 2026-12-04
 
 **December is CLOSED for current research purposes, with documented evidence limitations.** The formal research gate and player-facing content-readiness gate are **PASS WITH DOCUMENTED LIMITATIONS**. This is not a claim that every game fact is independently verified on North American Nintendo Switch.

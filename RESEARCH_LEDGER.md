@@ -184,3 +184,12 @@ A new chat should read the four core governing files and this ledger, then inspe
 - Q47 Oct 12 and Q52 Q36 gain further support. Q41 date/prerequisite, Q47/Q51 floors and dates, Q52 date, Q55 prerequisite, Q57 reward and Q60 weather remain explicitly conflicted.
 - Q61–Q69 now have a second full-list comparison for their routes, dates and prerequisites. Q62/Q63 floor bands, Q68 date and Q69 answer wording remain source-specific.
 - **Disposition:** all 69 quest IDs have now been reviewed; the priority claims received targeted comparison. Evidence reconciliation for this source pass is complete, but the audit is not direct-Switch verified and the named conflicts remain open. No canonical quest data, UI, tests or save structures changed.
+
+
+### December 2011 targeted evidence follow-up — 2026-12-05
+
+- At the user's explicit request, a narrow follow-up reused the already-registered Neoseeker FAQ/Walkthrough v1.20 for its December date sections. No new website or source ID was added.
+- The indexed-only excerpt adds day/night candidate-list comparisons for December 8–22 and source-specific date mentions for Q56 (December 8) and Q60–64 (December 12). The page remains inaccessible directly; platform/build and December contributor attribution are not established.
+- The candidate comparison is not exhaustive and does not justify changing formal date/category statuses. The quest-date mentions are not explicit earliest-availability claims and conflict with other existing route dates; retain them as unresolved source-specific evidence.
+- **December status precedence:** the December 4 closure record remains in force (formal research and player-facing content-readiness gates passed with documented limitations). This user-requested evidence follow-up does not silently reopen the formal closure, alter classifications or authorize UI/content implementation. Manual device/accessibility QA remains outstanding as a separate follow-up.
+- **Next:** continue only claim-specific evidence work against existing registered sources where a concrete gap remains. Do not restart the 69-quest comparison, convert candidate omissions to no-entry, or change canonical data/UI/tests/save structures.
