@@ -2584,7 +2584,7 @@ The structured standalone Persona records contain no dungeon, floor, encounter-c
 
 **No profile is promoted to complete.** The corrected batch remains 58 roster rows / 60 individual forms, with 0 fully researched, 19 partially reviewed roster rows, 39 full checklist audits still outstanding and 41 individual-form audits outstanding; overall Persona coverage remains 113/205.
 
-The bulk extraction materially advances shared profile, natural-skill, card-presence and special-recipe evidence, but the complete profile checklist still requires the outstanding profile-by-profile acquisition/prerequisite fields, detailed card price/rank/donor transcription, individual-skill inheritance evidence, unresolved source conflicts, Fortune form evidence and platform limitations. In particular:
+The bulk extraction materially advances shared profile, natural-skill, card-presence and special-recipe evidence. The normalized 124-row card price/rank/donor crosswalk is complete. The full profile checklist still requires outstanding profile-by-profile acquisition/prerequisite fields, individual-skill inheritance evidence, unresolved source conflicts, Fortune form evidence and platform limitations. In particular:
 
 1. Do not mark any of the 60 forms complete solely because a structured record exists.
 2. Reuse the completed normalized 145-skill card crosswalk in section 52.4; do not duplicate card price/rank/donor rows in individual profile records.
