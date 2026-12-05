@@ -1,0 +1,149 @@
+# Persona 4 Golden quest research audit
+
+**Checkpoint:** 2026-12-05  
+**Branch:** `research/full-game-database-foundation`  
+**Baseline HEAD reviewed:** `7721674e720d763c520280bda34a707098bf421b`
+
+## TL;DR
+
+All **69 Golden quest IDs (1–69)** are already present in `data/daily-life.js`. This audit reuses the approved English-language sources already listed in `SOURCES.md` and identifies which quest details are well supported, which are incomplete in the current records, and which remain genuinely disputed.
+
+The existing-source review improves the practical quest evidence, but it does **not** justify claiming that every field is verified. Several important disagreements cannot be settled without new admissible evidence or direct North American Switch observation. No new source was discovered or added.
+
+## Scope and boundaries
+
+This is a research/documentation audit of all 69 quest records. It does not change canonical quest data, application code, UI, tests, save structures, PRs, merges or deployments. Do not treat this document as personal quest-progress state.
+
+For each quest, the evidence standard separates:
+
+1. Earliest reported availability from actual eligibility, location access, request appearance and acceptance.
+2. Prerequisites from route recommendations or selected-guide order.
+3. Required-item acquisition from the quest's hand-in step.
+4. Materials needed to unlock a shop item from the item ultimately handed to the quest giver.
+5. The quest reward from any intermediate item, weapon or equipment obtained while completing the request.
+6. A documented deadline from a conservative planning target or a speculative missables warning.
+7. Source-reviewed claims from direct North American Nintendo Switch confirmation.
+
+A blank optional note in `data/daily-life.js` is not, by itself, evidence of a missing fact. Conversely, a short objective or an indexed quest title is not proof that the full lifecycle is documented.
+
+## Existing source pool reviewed
+
+Only already-registered English-language sources were used:
+
+- [RPG Site — Persona 4 Golden Quests guide](https://www.rpgsite.net/feature/9890-persona-4-golden-quests-guide-complete-quest-walkthroughs-and-rewards). Directly accessible; Golden-specific; console/build not stated.
+- [GameRiv — Persona 4 Golden: All Side Quests](https://gameriv.com/persona-4-golden-all-side-quests/). Directly accessible; Golden-specific; platform/build not stated.
+- [hXcHector — Quests](https://www.hxchector.com/persona-4-golden-walkthrough/quests/). Registered Golden quest reference. Some sections were accessible in this retrieval; later direct page navigation was blocked. Do not describe inaccessible sections as newly verified.
+- [GameFAQs — 100% Guide, Activities](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/activities). Explicitly Vita-labelled; supplementary, not direct Switch evidence.
+- [Steam Community — Persona 4 Golden achievement walkthrough](https://steamcommunity.com/sharedfiles/filedetails/?id=2671023876). English community guide; Steam hosting does not prove the platform/build used for every claim.
+- Existing Neoseeker quest and monthly walkthrough references, with indexed-only/access limitations already recorded in `SOURCES.md`.
+- Existing SteamSolo quest reference and other source comparisons already recorded in `SOURCES.md`.
+
+The active policy remains unchanged: no new websites, guides, creators, videos or Japanese-language/Japanese-guidebook-derived evidence. Preserve each reference's real platform and access limitations. There is no direct North American Switch capture in this audit.
+
+## Coverage review
+
+The current quest data contains all IDs 1–69. The full scope was reviewed in groups:
+
+- **Q1–6:** initial school, shopping-district and dungeon-item requests.
+- **Q7–15:** nine sequential Fox/Hermit requests.
+- **Q16–18:** school requests and the book exchange.
+- **Q19–22:** Okina distribution and the three-stage cat sequence.
+- **Q23–29:** Bathhouse and early item requests, plus the gardening/cross-request chain.
+- **Q30–46:** twin requests, item exchanges, dungeon drops, book rewards and prerequisites.
+- **Q47–53:** the Secret Laboratory Power Castle conflict and the later twin chain.
+- **Q54–59:** Okina pet request, late school requests and Heaven-dungeon drops.
+- **Q60–69:** winter fishing, item exchanges, late equipment requests and school quizzes.
+
+RPG Site and GameRiv each present a full 69-quest guide. Their coverage supports the roster count, but their disagreements show why the list cannot be treated as a single fully verified answer key.
+
+## Findings that can be reused
+
+### Fox quest chain: Q7–15
+
+GameRiv describes nine consecutive Fox requests, Q7 through Q15, as the Hermit progression route. The current quest data identifies these entries only with the short note `Fox`; their objectives do not preserve the full step-by-step lifecycle. This is a real documentation gap.
+
+The registered GameRiv guide provides these source-specific steps:
+
+- **Q7:** accept the ema, speak to the student in the Classroom Building 1F lobby, return the next day to Classroom Building 2F and report that the letter was read, then complete the final report to the Fox.
+- **Q8:** obtain Meat Gum from Chie and deliver it to the woman in the South Shopping District.
+- **Q9:** interact with the dog at Samegawa, return on a later day to Shopping District North, use the gentle interaction, and continue the later dog interactions with a Beef Skewer. The guide notes a rainy-day restriction.
+- **Q10:** speak with the boy at Samegawa, choose the response declining payment, then provide the Prize Sticker and Tankiriman Sticker from their respective sources.
+- **Q11:** complete the man's unfinished model at home across the required evenings.
+- **Q12:** speak to the rooftop girl, choose the two listed teaching responses, then return on the next day for the follow-up response.
+- **Q13:** speak to the man about cats, bring the cat from Dojima Residence, return the next day, then provide a Red Goldfish and complete the later conversation.
+- **Q14:** find the Round Wallet by the riverbank stairs, return it to the woman, then find the Square Wallet by the shrine entrance lamp post and return it.
+- **Q15:** requires the preceding Fox request and access to Shichiri Beach. Catch a River Guardian with night-caught Inaba Jewel Beetle bait, exchange it with the old man for the Sea Rod, then catch the Sea Guardian at the beach with night-caught Genji Beetle bait.
+
+These are guide-reported steps, not direct Switch observations. The Fox reports consume a time slot; do not describe all nine requests as entirely time-free. Preserve the user's metadata-only boundary for optional Social Link hangouts: this quest documentation contains practical task steps only, not optional scene/dialogue content.
+
+Source: GameRiv, quest table and Fox chain, especially https://gameriv.com/persona-4-golden-all-side-quests/ (accessed 2026-12-05).
+
+### High-impact shared dependencies
+
+- **Q47 before Q51:** RPG Site explicitly says Power Rocks for Q47 and Fine Coal for Q51 come from Power Castle, and the two requested drops cannot be farmed simultaneously. Accepting Q51 blocks the Q47 Power Rock drop. The practical safe order is to finish Q47's Power Rock collection, shop purchase and hand-in before accepting Q51. This is a high-priority missable-prevention instruction.
+- **Twin chain:** the documented working chain is Q30 → Q35 → Q36 → Q52 → Q53, with Q43 as a separate Q30 branch. Quests 30, 35, 36, 43 and 52 have a conservative November 16 completion target based on sources that say before November 17. Do not apply that cutoff to Q53 without direct evidence.
+- **Q53 sequence:** RPG Site describes the message being carried between the South Shopping District twin and the Samegawa twin, then returning to the other twin for the final step. Keep the exact giver/recipient and return sequence distinct.
+- **Q60 and Q67:** Q60 is not just a generic fish hand-in. RPG Site describes the Samegawa Guardian, Inaba Jewel Beetle bait and weather/time conditions. Q67's route includes obtaining a Mondo Stone by trading a Samegawa Guardian and exchanging that with Magatsu Xandrite at Shiroku Pub. Separate these intermediate acquisitions from the final quest reward.
+- **Q61:** the registered sources describe five separate days of cat-feeding with five different fish after Q54. Do not compress this into a one-time fish delivery.
+- **Q66:** the equipment chain is eight Bloody Hides → Vidar's Boots unlocked at Daidara → trade with the Practice Building apprentice for Animal Slippers → return to Kashiwagi. Keep the material count, shop unlock, trade and hand-in separate.
+
+Sources: RPG Site quest guide; GameRiv full quest table; source-specific claims and limitations remain recorded in `SOURCES.md`.
+
+## Disagreement and gap register
+
+| Quest(s) | Issue | Current evidence position |
+|---|---|---|
+| Q2 | Rainy-day availability | GameRiv says the rooftop girl is absent on rainy days. Preserve as a guide-reported condition, not Switch-confirmed. |
+| Q5 | Expiry | hXcHector says complete before Aug 31; the registered Golden quest page reports an earlier July 26 availability limit. Keep acceptance window and post-acceptance completion deadline separate; unresolved. |
+| Q21 | Reward label | Current data says **Antibiotic Gel**; RPG Site and GameRiv say **Heal Jelly**. This is a newly surfaced material mismatch requiring item-level evidence. |
+| Q22 | Cat-feeding count | RPG Site says feed the cat seven times; GameRiv says nineteen fish, with fewer feeds when Guardian fish are used. Do not merge these into a single settled count. |
+| Q25 | First availability | Existing sources split June 5 versus June 7; the current record uses June 5 and preserves June 7 as the RPG Site alternative. |
+| Q32 | First availability | Current record/RPG Site use June 14; hXcHector lists June 19. Fishing and Tanaka acquisition are separate item routes. |
+| Q33 | Silver Lump floor | Existing sources disagree between Marukyu Striptease 6–8F and 8–10F. Keep the floor band disputed. |
+| Q34 | Thick Hide quantity/floors | RPG Site and GameRiv use five; hXcHector uses ten. Floor descriptions also differ. Do not promote one quantity to verified Switch fact. |
+| Q35 | Reward label | RPG Site lists Value Medicines x3; GameRiv lists Emergency Kit x3. Current data follows RPG Site. Preserve the conflict. |
+| Q40 | Reward/item route | RPG Site and the stronger Golden-specific references support Fashionable Dishes → Picross Rules!/¥10,000. GameRiv calls the reward Riddlemania; QuestCompendium's registered entry lists a different item set and is already excluded from the canonical route. Keep those outliers visible. |
+| Q41 | Reward | Current data says Mystical Scarab; RPG Site lists no reward and GameRiv says N/A. Needs item-level evidence. |
+| Q44 | Culurium floor | Sources vary around Void Quest 8–9F, 9–10F or 10F. Keep the range unresolved. |
+| Q45 | First availability | RPG Site and book catalogue references support September 26; the Golden calendar/selected route lists September 27. |
+| Q46 | Proof of Passion floor | RPG Site identifies B4; other sources give nearby or broader Secret Laboratory bands. The material is required in a quantity of three and can be sold. |
+| Q47 | Date, floor and reward | October 12 versus October 13 reports; Power Castle floor bands differ; RPG Site says Disco Fan while GameRiv/SteamSolo say Juli Fan. Reward remains unresolved. |
+| Q48–50 | First availability | RPG Site/GameFAQs Activities support October 8; the Golden calendar groups them on October 12. Preserve the separate source dates. |
+| Q51 | Fine Coal floor | RPG Site says Secret Laboratory 4–8F; other registered quest references say 3–7F. The Q47/Q51 drop lock is independently explicit in RPG Site. |
+| Q52 | Prerequisite/date/reward/deadline | RPG Site says Q28, October 9, Chain Bead and before Nov 17; other English Golden references support Q36 and dates Oct 12/13, with Bead Chain wording. Q36 is the current working prerequisite, not settled fact. |
+| Q53 | First availability/extra prerequisite | RPG Site and GameRiv list October 31; SteamSolo lists November 1; Neoseeker's November 7 mention is later route evidence. RPG Site requires Q52; the Golden quest page adds Q43. No separate expiry is established by the checked English quest guides. |
+| Q54 | Multi-day progress | RPG Site says feed the dog on successive days until it returns; GameRiv describes three consecutive days. Keep the repeated visits and final report distinct. November 1 is the strongest earliest listing; later Nov 3/Nov 6 route mentions do not supersede it. |
+| Q55 | Prerequisite | RPG Site/GameRiv say Q47; SteamSolo/hXcHector and some Vita-labelled references say Q42. Unresolved. |
+| Q56 | Prerequisite | RPG Site says Q1; GameRiv and other registered references support Q2. Q2 is the stronger working value, but retain the outlier. |
+| Q57 | Reward label | English sources disagree between Assault Signal x3 and Fire Signal x3. Do not assume the names are equivalent. The current working label remains provisional. |
+| Q58 | Prerequisite/floor | Golden guides support Q33; Vita-labelled references say Q19. Floor ranges also differ. Q33 is the stronger working value, not direct Switch confirmation. |
+| Q59 | Phantom Lord floor | RPG Site says Heaven 3–6F; GameRiv lists 5–6F. Preserve the overlap and source-specific bands. |
+| Q60 | Fishing conditions | RPG Site gives rainy/December/snow/January-night conditions and Inaba Jewel Beetle bait; GameRiv reduces this to rainy day. Keep source-specific conditions visible. |
+| Q67 | Intermediate item versus reward | Animal Paw is obtained through the Shiroku Pub exchange and shown to Kashiwagi; Magical Armor is the quest reward in GameRiv. Do not list the intermediate weapon as a second quest reward without clarifying the field semantics. |
+| Q68 | First availability | RPG Site lists January 18; GameRiv lists January 19. |
+| Q69 | Quiz wording | RPG Site gives “Upper, middle and lower”; GameRiv shortens the second answer to “Upper”. Preserve the wording difference pending direct prompt capture. |
+
+This table is a gap register, not a new authoritative answer key. Existing historical claim-by-claim notes in `SOURCES.md` remain in force and take precedence where they contain more detailed provenance.
+
+## What is resolved enough for practical guidance
+
+- The full 69-quest roster exists and the two full Golden guides agree on the overall count.
+- The Q47-before-Q51 ordering is strongly supported and should be surfaced as a practical warning.
+- The Q30/Q35/Q36/Q43/Q52 conservative November 16 target is supported as a planning precaution; it is not proof of a universal Switch expiry date.
+- Q53 has a documented return sequence and should not inherit Q52's cutoff by assumption.
+- Q7–15 now have source-reported step-by-step routes recorded here rather than the current one-word `Fox` note being mistaken for complete lifecycle research.
+- The late-game Q60/Q61/Q66/Q67 chains have important item, time and intermediate-exchange stages that must remain separate from final rewards.
+
+## What remains impossible to close under the current evidence rules
+
+The existing approved sources do not settle the named reward/prerequisite/date conflicts above, and none establishes direct North American Nintendo Switch capture. Exact drop rates, guaranteed drop conditions and some floor-band disagreements also remain unsupported.
+
+To close those claims, the project would need either:
+- direct, reproducible North American Switch observations/captures of the relevant request, item, floor, hand-in or reward; or
+- an explicit user change to the source policy allowing additional evidence sources.
+
+Until then, keep the affected claims source-conflicted or provisional. Do not fill the gaps with guesses, infer no-entry from source silence, or mark the entire quest database fully verified.
+
+## Research outcome
+
+**The existing-source quest review is complete for this pass; full evidence acceptance is not.** All 69 IDs have been reviewed against the repository records and the already-approved quest references. The remaining gaps are now named and actionable. No new sources were added, and no canonical data or application files were changed.
