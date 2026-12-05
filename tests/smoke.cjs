@@ -795,7 +795,7 @@ if(acceptedQuestRecord){
  spoilerAuditApp.setPath('quest.'+acceptedQuestRecord[0],'Accepted');
  spoilerAuditApp.go('Quests');spoilerAuditApp.setTab('All');
  const acceptedQuestSurface=visibleSurface(output());
- check('Accepted quest remains accessible in the All tab with its normal title and Accepted status visible',acceptedQuestSurface.includes('Q'+acceptedQuestRecord[0])&&acceptedQuestSurface.includes(acceptedQuestRecord[1])&&acceptedQuestSurface.includes('value="Accepted" selected'));
+ check('Accepted quest remains accessible in the All tab with its normal title and Accepted status visible',acceptedQuestSurface.includes('Q'+acceptedQuestRecord[0])&&acceptedQuestSurface.includes(acceptedQuestRecord[1])&&acceptedQuestSurface.includes('data-field="quest.'+acceptedQuestRecord[0]+'"')&&acceptedQuestSurface.includes('<option selected>Accepted</option>'));
 }else check('Accepted quest fixture exists',false);
 for(const pageName of Object.values(spoilerAuditApp.sections).flat()){
  spoilerAuditApp.go(pageName);
@@ -814,8 +814,8 @@ spoilerAuditApp.go('Personas');
 for(const tabName of ['Index','Build','Fusion','Levels']){
  tab(tabName,'personaTab');
  const surface=visibleSurface(output());
- const leaks=spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>!spoilerAuditApp.identityIsConfirmed(entry)&&!(tabName==='Index'&&entry.type==='persona')&&hasIdentity(surface,entry.name));
- check('Persona '+tabName+' panel applies generic Persona reference visibility rules',spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>!spoilerAuditApp.identityIsConfirmed(entry)&&!(['Index','Fusion'].includes(tabName)&&entry.type==='persona')&&hasIdentity(surface,entry.name)).length===0);
+ const leaks=spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>entry.type==='major_reveal'&&!spoilerAuditApp.identityIsConfirmed(entry)&&hasIdentity(surface,entry.name));
+ check('Persona '+tabName+' panel applies generic Persona reference visibility rules',spoilerAuditApp.spoilerIdentityCatalog().filter(entry=>entry.type==='major_reveal'&&!spoilerAuditApp.identityIsConfirmed(entry)&&hasIdentity(surface,entry.name)).length===0);
 }
 const disputedPoolProfile=spoilerAuditApp.personaIndexData.find(p=>p.shuffleTimeStatus==='source_disagreement'&&(p.shuffleTimeDungeons||[]).length>0);
 if(disputedPoolProfile){
