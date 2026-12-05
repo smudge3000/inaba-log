@@ -2250,3 +2250,16 @@ The targeted Q1–15 follow-up is documented in QUEST_RESEARCH_AUDIT.md and ITEM
 5. **Keep detail available:** source/provenance, conditional cases and uncertainty remain accessible but secondary; no false certainty from empty indexes or candidate lists.
 
 Accessibility QA is still outstanding for physical touch, keyboard-only use, screen readers, focus order/visibility, target sizes, contrast and reduced motion. Do not treat screenshot review or automated browser checks as a pass for those items.
+
+ 
+## v0.8.30 player-informed usability review — active
+
+First focused hierarchy pass implemented on the research branch:
+
+1. Put one save-informed next action, its reason and destination first on Today; keep additional urgent reminders visible and secondary suggestions behind disclosure.
+2. Add a labelled rescue completion meter beside the next indexed deadline.
+3. Expand Afternoon/Evening activity checklists by default and show per-slot completion progress with accessible progressbar semantics.
+4. Open current-date suggested checks by default while leaving source/provenance notes available as disclosures.
+5. Add a direct mobile Plan destination, expose selected navigation state to assistive technology, and respect reduced-motion preferences.
+
+No new research, source discovery, canonical gameplay data, localStorage key or save-schema changes. Exact-head Actions verification is pending. Next: inspect the resulting desktop/mobile browser QA, then continue with deadline/action ordering and manual keyboard/touch/screen-reader checks. Do not publish or change the production root.
