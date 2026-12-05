@@ -3884,3 +3884,31 @@ The already-registered `megatenQuest40` page was also directly opened in this pa
 - **Q51:** the new page gives the giver's location in front of Tatsuhime Shrine, October 13 availability, Q24 prerequisite and Power Castle acquisition. Keep the shared Q47/Q51 drop lock distinct from the separate question of which quest was first accepted.
 - **Q54:** the new page adds Rank 5 Understanding for the wait interaction, the dog location outside Souzai Daigaku, Steak Skewer as the feeding item, three total feeding visits on separate days, and the final Okina report. Preserve the exact multi-day sequence and do not reduce it to a generic “feed the dog” objective.
 
+
+
+## New structured quest reference — AstraVoy — 2026-12-05
+
+**[AstraVoy — Persona 4 Golden Quests](https://astravoy.net/persona-4-golden/quests)**
+
+- English-language, web-based reference page covering all 69 Golden quests, including Fox requests and town quests.
+- Page explicitly separates “first available” from other requirements and provides quest giver/location, prerequisites, item acquisition route, floor bands, dates and rewards.
+- Accessed 2026-12-05. Page footer identifies AstraVoy as an unofficial fan site; no author, primary-source bibliography, game build or platform is stated on the quest page. Treat as a structured secondary reference, not direct Switch evidence.
+- No video or raw Japanese-language content was used. The page's own sourcing/methodology is not documented, so claims must be checked against existing source conflicts and not accepted merely because the table is structured.
+
+### Claim-level findings and source limits
+
+- **Q21/Q22:** Q21 lists Antibiotic Gel and fish once daily for seven days. Q22 lists 20 different days, or four different days if feeding a Guardian each time. This supports the “one initial fish plus 19 more” interpretation recorded from the Megami Tensei Wiki. Antibiotic Gel gains another English-language source claim, but Heal Jelly remains in RPG Site, GameRiv and Steam guide claims.
+- **Q35:** Value Medicine x3; first available July 13. This supports the Value Medicine side of the reward disagreement. The page does not state a last-available date, so it neither confirms nor disproves the separate Megami Tensei Wiki claim of availability through November 23.
+- **Q37:** Gentleman's Tux can be obtained from a locked chest in Yukiko's Castle (3F–4F, 7F); reward Royal Jelly x3. Adds a concrete acquisition route for the prerequisite to Q47.
+- **Q40:** Q34 prerequisite; three Fashionable Dishes from Sky Balance in Marukyu Striptease (9F–10F); reward Picross Rules! and ¥10,000. Reinforces the Picross Rules side of the reward conflict.
+- **Q41:** Lists August 9 and Q34 prerequisite, with Mystical Scarab reward and the Ms. Sofue route. This conflicts with the Megami Tensei Wiki page's September 2 date and other existing date records. Preserve the date disagreement; do not promote August 9 as verified.
+- **Q47:** Lists October 12, Disco Fan reward and Power Rocks from Power Castle (B3–4, B6–7), eight sold to Daidara to obtain the Invincible Mini. Its target/completion field also begins with “Juli Fan,” so distinguish the row's reward label from the ambiguous detail field; do not use it to settle the Disco Fan/Juli Fan dispute.
+- **Q51:** Lists October 9, prerequisite “Complete #11,” and Power Castle on B3–4/B6–7. This conflicts with other Golden guides listing October 13 and Quest 24. Because #11 is the original Persona 4 quest number for Acquire Coal, flag possible cross-version numbering rather than silently mapping it to Golden #24.
+- **Q52:** Lists October 9, Q36 prerequisite, Bead Chain, and Elegant Mother in Secret Laboratory B7–8. Supports Q36 and Bead Chain; its date conflicts with October 13 sources.
+- **Q54:** Three separate feeding visits using Steak Skewers from the shop outside which the dog is found; consistent with the newly inspected Megami Tensei Wiki route. It does not state the Rank 5 Understanding gate, so retain that as a separate single-source claim.
+- **Q55:** Lists November 12 and Q42 prerequisite, adding another claim for Q42 against the Q47 prerequisite sources.
+- **Q57:** Lists November 22, Q46 prerequisite, Classy Lumber from Angry Table (Heaven 5F–7F), and Assault Signal x3. Supports the Assault Signal side of the Fire Signal disagreement.
+- **Q60:** Lists January 10, Master Daidara and catching the Guardian from the river. No weather condition is stated; this is not evidence that rain is unnecessary.
+- **Q61–Q69:** Adds January 10–23 availability/prerequisite details and routes: Q61 after Q54 with five fish over five days; Q62 after Q44 with Solemn Machine (Magatsu Mandala 5F–6F); Q63 after Q48 with Minotaur II (Magatsu Mandala 3F–6F); Q64 after Q55; Q65 January 16; Q66 January 17 after Q65 with Vidar's Boots → Animal Slippers; Q67 January 18 after Q66 with eight Magatsu Xandrite plus a Mondo Stone traded through the Shrine/Shiroku Pub route; Q68 January 18 after Q67; Q69 January 23. Treat these as new secondary claims to reconcile with the existing item, date and deadline evidence, not as verified Switch facts.
+
+AstraVoy's structured coverage is valuable for gap-finding, but its unexplained Q41/Q51 numbering/date claims demonstrate why the page cannot be treated as a sole authority. Preserve every source-specific discrepancy.
