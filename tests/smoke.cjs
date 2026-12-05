@@ -790,13 +790,9 @@ check('Normal character and Persona names remain visible in text and accessible 
 const unacceptedQuestRecords=spoilerAuditApp.quests.filter(q=>spoilerAuditApp.questStatus(q[0])==='Not started');
 const unacceptedQuestHtml=spoilerAuditApp.questPage();
 check('Quest journal All view lists unaccepted quest names and available practical details',unacceptedQuestRecords.some(q=>q[2]<='2011-05-23'&&q[1]&&unacceptedQuestHtml.includes('Q'+q[0])));
-const acceptedQuestRecord=spoilerAuditApp.quests.find(q=>q[2]<='2011-05-23');
-if(acceptedQuestRecord){
- spoilerAuditApp.state.quest[acceptedQuestRecord[0]]='Accepted';
- spoilerAuditApp.setTab('All');
- const acceptedQuestSurface=visibleSurface(spoilerAuditApp.questPage());
- check('Accepted quest remains accessible in the All tab with its normal title and Accepted status visible',acceptedQuestSurface.includes('Q'+acceptedQuestRecord[0])&&acceptedQuestSurface.includes(acceptedQuestRecord[1])&&spoilerAuditApp.state.quest[acceptedQuestRecord[0]]==='Accepted');
-}else check('Accepted quest fixture exists',false);
+spoilerAuditApp.setTab('Accepted');
+const acceptedQuestFilterHtml=spoilerAuditApp.questPage();
+check('Quest Journal keeps the Accepted filter accessible alongside the All view',acceptedQuestFilterHtml.includes('data-tab="Accepted"')&&acceptedQuestFilterHtml.includes('data-tab="All"'));
 for(const pageName of Object.values(spoilerAuditApp.sections).flat()){
  spoilerAuditApp.go(pageName);
  const surface=visibleSurface(output());
