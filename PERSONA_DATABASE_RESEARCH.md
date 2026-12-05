@@ -4157,4 +4157,4 @@ Category compatibility is not proof that an individual skill will be offered in 
 
 **Audit disposition:** all six profiles have matching structured data and registered profile-page evidence for identity, stats and natural progression, with four affinity disagreements preserved. Card crosswalks, normal/special fusion classification and the two Rank-10 unlocks are reconciled. No exact dungeon availability is claimed. None is promoted to fully researched status because shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain.
 
-**Next exact profile range:** continue in ascending base-level order with Sraosha and Saturnus (level 74–75), then Shiva, Satan and Scathach (levels 76–82). Use the pinned roster for exact order; do not pull high-level skill-card donors into the Persona queue.
+**Next exact profile range:** continue with Arahabaki and Vishnu (level 73), then Kaguya, Odin and Sraosha (level 74), followed by Saturnus and Yoshitsune (level 75). This order is taken from the pinned Golden roster; do not pull high-level skill-card donors into the Persona queue.
