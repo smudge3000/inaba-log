@@ -2888,3 +2888,40 @@ All 56 standalone Persona profiles across levels 49–70 now have roster-listed 
 ## ArcanaFuse cross-check — full 49–70 band (2026-12-04)
 
 All 39 individual ArcanaFuse pages for levels 56–70 were opened and compared with VelvetCalc; no discrepancy was observed in base stats, affinities or natural-skill progression. The 38 normal targets' first-listed ArcanaFuse recipe pairs are present in the full derived lists. Combined with the 49–55 cross-check, 55/56 standalone profiles have two-source combat data; Tam Lin is ArcanaFuse-only because its VelvetCalc page is inaccessible. See sections 43–44 and both fusion recipe research files. Keep all profiles partial.
+
+
+## 2026-12-04 — Persona 49–70 evidence update and continuation state
+
+**Pre-update branch head:** `dc9deb9c0c413fba731d6af30cd31a4ba9b79631`. The matching automatic Actions run #2418 (ID `47458266798`) was still in progress at the last check; verify the exact final head and matching run before relying on a pass result. December 2011 remains CLOSED and must not be reopened.
+
+### Research added since the previous checkpoint
+
+- Corrected the 56–70 roster availability count to **27 dungeon-location / 12 Fusion-listed** profiles. Combined with the 49–55 band, the 56 standalone profiles across levels 49–70 now classify as **37 dungeon-location / 19 Fusion-listed**. The three Fortune evolution forms remain separate non-normal-fusion profiles.
+- Cross-checked the already-registered GameFAQs Vita 100% Guide dungeon pools: all ten 49–55 dungeon-location profiles appear in its Heaven list; 23 of 27 56–70 roster dungeon-location profiles appear in the Heaven/Magatsu Inaba pools. Seth is listed by GameFAQs as a Magatsu Inaba Shuffle Time Persona while the Megami Tensei Wiki roster classifies it as Fusion. Byakko, Chernobog, Yurlungur and Tzitzimitl are absent from those pools; do not treat omissions as negative evidence. The page is Vita-labelled and does not provide individual Persona floors.
+- Reopened the already-registered GameRiv all-Personas guide. Preserve its Yatsufusa level 40 claim against level 49 in ArcanaFuse, VelvetCalc and MTWildwood; its Sukuna-Hikona base-stat discrepancy against the Megami Tensei Wiki; and its acquisition differences for Hariti, Mother Harlot, Tzitzimitl and Alilat. GameRiv provides partial aggregate stat-modifier evidence for the three Fortune forms, but not full skill/affinity profiles.
+- Clarified source coverage: the **55/56 ArcanaFuse-versus-VelvetCalc** comparison covers base stats, listed affinities and visible natural-skill progression (16/17 in levels 49–55 plus 39/39 in levels 56–70). The separate MTWildwood-versus-VelvetCalc comparison covers base stats/affinities for 38/39 high-level profiles and natural skills only for a subset. Tam Lin remains the single-source exception for the standalone 49–70 combat/skill profile comparison.
+- Updated sections 45–47 of `PERSONA_DATABASE_RESEARCH.md`, `SOURCES.md`, `README.md` and `ROADMAP.md` with the source comparisons, count correction and conflict provenance.
+
+### Current progress — do not promote profiles
+
+- Overall Persona coverage: **113/205**.
+- Grouped batch: **57 roster rows / 59 individual forms**.
+- **0 complete** profiles.
+- **18 partially reviewed** roster rows.
+- **39 row-level full audits** remain.
+- **41 individual-form audits** remain after expanding the grouped Fortune row.
+
+### Outstanding evidence blockers
+
+- The English P4G inheritance chart has no Ailment Persona-inheritance row; Nebiros and Yurlungur remain unresolved. Category-level inheritance is not a per-skill exception matrix.
+- Three normal-fusion formula disagreements remain: White Rider, Belial and Hachiman (ArcanaFuse no-fallback interpretation versus VelvetCalc strongest-available fallback).
+- Preserve the Yatsufusa level discrepancy; Fortune/Sukuna-Hikona stat disagreement; Seth's Fusion-versus-Shuffle-Time disagreement; and the Hariti, Mother Harlot, Tzitzimitl and Alilat acquisition disagreements.
+- Tam Lin remains single-source because its VelvetCalc page is inaccessible. The Fortune forms have partial GameRiv evidence but conflicting Sukuna-Hikona base stats and incomplete second-source skill/affinity evidence.
+- Dungeon-wide pools do not establish individual floor-level Shuffle Time conditions, encounter rates or guaranteed acquisition. Special-fusion ingredient acquisition and all unlock prerequisites are not fully evidenced.
+- No direct North American Nintendo Switch capture has been made. Preserve platform labels and do not invent missing facts.
+
+### Next action
+
+Continue the **49–70 batch only**, using existing registered English-language sources and the remaining profile checklist gaps above. Do not repeat completed profile checks. Do not start the next band until every 49–70 profile checklist requirement has evidence and the batch is genuinely complete. Level 70 belongs to the current band, so the next new range begins at **71–100** (not a duplicate level-70 pass). December remains closed.
+
+Documentation-only work is authorized. Do not change canonical data, application code, UI, tests, save structures, PRs or deployments. Do not run tests.
