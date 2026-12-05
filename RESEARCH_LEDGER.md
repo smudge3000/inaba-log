@@ -175,3 +175,12 @@ A new chat should read the four core governing files and this ledger, then inspe
 - **Newly surfaced discrepancies:** Q21 reward (Antibiotic Gel vs Heal Jelly), Q22 feeding count, Q35/Q40/Q41 reward wording, Q54 feeding duration, Q60 fishing conditions, Q67 intermediate weapon versus quest reward, and Q68 date. Full list and source claims are in the audit.
 - **Source policy:** user-authorized expansion to new English-language written sources for quest research only. Videos and Japanese-language/Japanese-guidebook-derived claims remain excluded. Preserve actual platform labels and do not claim direct North American Switch capture.
 - **Next action:** continue only targeted new-source checks for unresolved quest claims. Do not repeat completed comparisons or change canonical data/UI/tests/save structures during this research-only phase.
+
+
+### Fourth quest-source pass — 2026-12-05
+
+- Inspected Final Weapon's English 69-quest guide (Payne Grist, 2023-01-18; platform/build unstated). Detailed claim reconciliation is appended to SOURCES.md and QUEST_RESEARCH_AUDIT.md.
+- New comparison strengthens Q42 as Q55's prerequisite and Assault Signal as one Q57 reward claim; it also repeats AstraVoy's Q41 Aug 9/Q34 and Q51 Oct 9/#11 claims. Q51 #11 is treated as a likely numbering error; Golden Q24 remains the stronger working prerequisite.
+- Q47 Oct 12 and Q52 Q36 gain further support. Q41 date/prerequisite, Q47/Q51 floors and dates, Q52 date, Q55 prerequisite, Q57 reward and Q60 weather remain explicitly conflicted.
+- Q61–Q69 now have a second full-list comparison for their routes, dates and prerequisites. Q62/Q63 floor bands, Q68 date and Q69 answer wording remain source-specific.
+- **Disposition:** all 69 quest IDs have now been reviewed; the priority claims received targeted comparison. Evidence reconciliation for this source pass is complete, but the audit is not direct-Switch verified and the named conflicts remain open. No canonical quest data, UI, tests or save structures changed.
