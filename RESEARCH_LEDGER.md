@@ -100,6 +100,8 @@ For each material new or revisited finding, record:
 A new chat should read the four core governing files and this ledger, then inspect only the relevant specification and evidence sections for the requested task. Do not dump or reread a large research log in full when section-level retrieval is sufficient. Search the repository's existing research notes first; use narrow section reads and targeted source checks. The user should not need to restate known project state or authorize reuse of already documented evidence.
 
 
+**Historical-note warning:** The dated 49–70 entries below preserve research history and counts at the time they were written. Their old batch status and next-Persona instructions are superseded by the current 226-form checkpoint and the final audit in section 79. Do not follow historical next actions.
+
 ### Historical Persona 49–70 latest reconciliation — superseded 2026-12-05
 
 - The corrected denominator is **58 roster rows / 60 individual forms**. Section 50 of PERSONA_DATABASE_RESEARCH.md reconciles the 17 standalone level-49–55 forms, the grouped three-form Fortune row, and 40 standalone level-56–70 forms (including Loki).
