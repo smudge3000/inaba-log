@@ -1674,6 +1674,21 @@ activityRecord.interactions=oldInteractions;
 const compactPlanHtml=a.dailyPlanner();
 check("Secondary progress and long-term reference blocks are tucked into a collapsed Daily Plan section",compactPlanHtml.includes("<summary>My progress and longer-term planning</summary>")&&compactPlanHtml.includes("<summary>More for this date · reminders, quests and reference notes</summary>"));
 
+
+\n// v0.8.30 player-informed usability: action priority, visible checklists and accessible progress.
+a.setDate("2011-05-23");
+const overviewAction=a.today();
+check("Overview leads with a save-informed next action and reason",overviewAction.includes("Next recommended action")&&overviewAction.includes("next-action-primary")&&overviewAction.includes("data-go="));
+const activitySlotHtml=a.dailyPlanSlotEditor("2011-05-23","Afternoon",a.mayCalendarData["2011-05-23"]);
+check("Daily Plan exposes the activity checklist by default",activitySlotHtml.includes('class="daily-plan-accordion daily-plan-candidate-accordion" open')&&activitySlotHtml.includes("Activity checklist"));
+check("Activity checklist progress has accessible progressbar semantics",activitySlotHtml.includes('role="progressbar"')&&activitySlotHtml.includes('aria-label="Afternoon activity checklist progress"')&&activitySlotHtml.includes("completed"));
+a.setDate("2011-06-01");
+const rescueDashboard=a.rescueDashboardCard();
+check("Rescue summary includes a labelled progress meter beside its deadline",rescueDashboard.includes('role="progressbar"')&&rescueDashboard.includes('aria-label="Confirmed rescue progress"')&&rescueDashboard.includes("Next deadline"));
+check("Today overview places the next action before the rescue summary",a.today().indexOf("Next recommended action")<a.today().indexOf("Rescue progress"));
+check("Mobile quick navigation provides direct Plan access and selected-state semantics",html.includes('data-act="homeTab" data-tab="Plan" aria-pressed="false"')&&html.includes("btn.setAttribute('aria-pressed',String(tabActive))"));
+check("Reduced-motion preferences are respected",html.includes("@media(prefers-reduced-motion:reduce)"));
+
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
