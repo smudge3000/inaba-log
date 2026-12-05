@@ -181,6 +181,11 @@ async function goMobile(page, name) {
     assert.equal(await mobilePage.locator('#main h3').filter({ hasText: 'What is happening' }).count(), 0, 'mobile Daily Plan does not show an empty datebook placeholder');
     assert.equal(await mobilePage.locator('details.daily-plan-secondary').first().evaluate(el => el.open), false, 'mobile secondary planning details start collapsed');
     assert.equal(await mobilePage.locator('details.daily-plan-candidate-accordion').evaluateAll(els => els.some(el => el.open)), false, 'mobile Afternoon and Evening candidate lists start collapsed');
+    await mobilePage.locator('#date').fill('2011-08-23');
+    await mobilePage.locator('#date').press('Tab');
+    await mobilePage.waitForFunction(() => document.querySelector('#main .daily-plan-day-activities')?.innerText.includes('Beach outing and homework choice'), null, { timeout: 10000 });
+    assert.ok(await mobilePage.locator('#main .daily-plan-day-activities').isVisible(), 'mobile Daily Plan displays a real date-specific activity when indexed');
+    assert.equal(await mobilePage.locator('details.daily-plan-source-note').first().evaluate(el => el.open), false, 'mobile Afternoon/Evening schedule source starts collapsed');
     assert.ok(await mobilePage.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), 'mobile Daily Plan has no horizontal overflow');
     await mobilePage.screenshot({ path: path.join(output, 'mobile-daily-plan.png'), fullPage: true });
     await goMobile(mobilePage, 'Quests');
