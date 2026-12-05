@@ -113,9 +113,12 @@ async function goMobile(page, name) {
     assert.equal(await page.locator('details.daily-plan-more-details').first().evaluate(el => el.open), false, 'secondary datebook reference material starts collapsed');
     assert.ok(await page.locator('details.daily-plan-priorities').count() > 0, 'suggested checks remain available in a disclosure');
     assert.equal(await page.locator('details.daily-plan-priorities').first().evaluate(el => el.open), true, 'current-date suggested checks start expanded');
+    await page.locator('#date').fill('2011-05-23');
+    await page.locator('#date').press('Tab');
+    await page.waitForTimeout(250);
     assert.ok(await page.locator('details.daily-plan-candidate-accordion').count() >= 2, 'Afternoon and Evening candidate lists remain available');
     assert.equal(await page.locator('details.daily-plan-candidate-accordion').evaluateAll(els => els.every(el => el.open)), true, 'Afternoon and Evening activity checklists start expanded');
-    assert.ok(await page.locator('[role="progressbar"][aria-label$="activity checklist progress"]').count() > 0, 'activity checklists expose accessible completion progress');
+    assert.ok(await page.locator('[role="progressbar"][aria-label$="activity checklist progress"]').count() > 0, 'activity checklists expose accessible completion progress when candidates are indexed');
     const activityCheckboxLabel = await page.locator('[data-plan-check="true"]').first().getAttribute('aria-label');
     assert.match(activityCheckboxLabel || '', /^Mark .+ complete for .+ \(Afternoon\)$/, 'activity checkboxes identify the activity they complete to assistive technology');
     assert.equal(await page.locator('details.daily-plan-secondary').first().evaluate(el => el.open), false, 'long-term progress/reference material starts collapsed');
@@ -193,6 +196,12 @@ async function goMobile(page, name) {
     assert.equal(await mobilePage.locator('#main h3').filter({ hasText: 'What is happening' }).count(), 0, 'mobile Daily Plan does not show an empty datebook placeholder');
     assert.equal(await mobilePage.locator('details.daily-plan-secondary').first().evaluate(el => el.open), false, 'mobile secondary planning details start collapsed');
     assert.equal(await mobilePage.locator('details.daily-plan-candidate-accordion').evaluateAll(els => els.every(el => el.open)), true, 'mobile Afternoon and Evening activity checklists start expanded');
+    await mobilePage.locator('#date').fill('2011-05-23');
+    await mobilePage.locator('#date').press('Tab');
+    await mobilePage.waitForTimeout(250);
+    assert.ok(await mobilePage.locator('[role="progressbar"][aria-label$="activity checklist progress"]').count() > 0, 'mobile activity checklists expose accessible progress when candidates are indexed');
+    const mobileActivityCheckboxLabel = await mobilePage.locator('[data-plan-check="true"]').first().getAttribute('aria-label');
+    assert.match(mobileActivityCheckboxLabel || '', /^Mark .+ complete for .+ \(Afternoon\)$/, 'mobile activity checkboxes have item-specific accessible names');
     await mobilePage.locator('#date').fill('2011-08-23');
     await mobilePage.locator('#date').press('Tab');
     await mobilePage.waitForFunction(() => document.querySelector('#main .daily-plan-day-activities')?.innerText.includes('Beach outing and homework choice'), null, { timeout: 10000 });
