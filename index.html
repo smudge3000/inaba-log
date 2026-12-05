@@ -157,7 +157,7 @@ function deadlineRows(all=false){
 
 function rescueMilestones(){
  const dates=['2011-06-04','2011-07-09','2011-08-12','2011-10-05','2011-11-20','2011-12-24'];
- return dates.map((date,index)=>({date,index:index+1,recommended:date==='2011-12-24'?'2011-12-22':null,dungeon:date==='2011-06-04'?'Steamy Bathhouse':null}));
+ return dates.map((date,index)=>({date,index:index+1,recommended:date==='2011-12-24'?'2011-12-22':null,dungeon:date==='2011-06-04'?'Steamy Bathhouse':null,character:date==='2011-06-04'?'Kanji':null}));
 }
 function rescueProgressFor(date){
  const saved=state.rescueProgress?.[date]||{};
@@ -169,7 +169,7 @@ function rescueChecklistRow(date,key,label,checked){return '<label class="check 
 function rescueCard(item){
  const date=item.date,p=rescueProgressFor(date),status=rescueStatus(p),locked=spoilerFar(date),dungeon=item.dungeon&&!locked?item.dungeon:null;
  const deadline=esc(dateLabel(date)),count=days(state.date,date),when=count>0?count+' days remaining':count===0?'Deadline is today':Math.abs(count)+' days ago';
- const title=dungeon||('Rescue deadline · '+deadline);
+ const title=dungeon?(item.character?item.character+' rescue · '+dungeon:dungeon):('Rescue deadline · '+deadline);
  const recommendation=item.recommended?(locked?'<p><b>Recommended clear:</b> Timing details appear within seven in-game days.</p>':'<p><b>Recommended clear:</b> '+esc(dateLabel(item.recommended))+' <span class="small">(conservative Christmas-event target, not the absolute deadline)</span></p>'):'<p><b>Recommended clear:</b> Aim to finish before the deadline. No separate earlier fixed date is indexed for this rescue.</p>';
  const steps=locked?spoilerNotice('Dungeon and objective details appear when this date is within seven in-game days. The deadline date remains visible for planning.'):[rescueChecklistRow(date,'preparation','Preparation completed',p.preparation),rescueChecklistRow(date,'dungeonProgress','Dungeon exploration completed',p.dungeonProgress),rescueChecklistRow(date,'finalObjective','Final objective reached',p.finalObjective),rescueChecklistRow(date,'rescued','Rescue confirmed',p.rescued)].join('');
  const note=date==='2011-12-24'?'<p class="small">The December 22 recommendation and December 24 absolute deadline are separate. The earlier date is not a universal hard deadline.</p>':'<p class="small">The listed date is the documented rescue deadline. Clear earlier when convenient; do not treat an unindexed earlier target as a verified deadline.</p>';
