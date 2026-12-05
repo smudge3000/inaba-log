@@ -1,3 +1,7 @@
+## New user-authorized practical research task — item acquisition
+
+A separate item/equipment acquisition audit is now active by explicit user direction. It does not reopen December or any closed month. The initial repository inventory is documented in [ITEM_ACQUISITION_RESEARCH_AUDIT.md](ITEM_ACQUISITION_RESEARCH_AUDIT.md): 69 quest records and 43 supplemental guidance entries already exist, but item and equipment facts remain distributed across quest text, enemy references, shop notes and the application. There is no complete connected item/equipment catalogue. The next task is a quest-item dependency crosswalk using existing evidence, followed by a targeted review of registered shop/equipment sources. This is research/documentation only; no canonical data, application/UI, tests or save structures are authorized.
+
 # Practical Guide Research Readiness Audit — 2026-12-05
 
 ## Plain-English status
