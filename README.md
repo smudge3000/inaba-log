@@ -961,3 +961,8 @@ The already-registered GameRiv all-Personas article adds partial aggregate evide
 ## Profile cross-check source distinction — 2026-12-04
 
 The 55/56 ArcanaFuse-versus-VelvetCalc comparison covers base stats, listed affinities and visible natural-skill progression across the 56 standalone profiles in levels 49–70. The narrower 38/39 MTWildwood-versus-VelvetCalc comparison covers base stats/affinities, with natural-skill tables compared only for a subset. These are separate source checks. Neither completes the full profile checklist; see section 47 of PERSONA_DATABASE_RESEARCH.md.
+
+
+## Persona research update — 2026-12-05
+
+The registered English P4G inheritance reference confirms Golden's selectable-skill limits by distinct ingredient-skill count: 0–5 → 1; 6–8 → 2; 9–11 → 3; 12–23 → 4; 24+ → 5. This is a fusion-route rule, not a per-skill eligibility list. The English matrix still omits an Ailment Persona-inheritance row, and no profile completion count changes. The active 49–70 batch remains 0 complete, with 41 individual-form audits outstanding. See section 48 of PERSONA_DATABASE_RESEARCH.md.
