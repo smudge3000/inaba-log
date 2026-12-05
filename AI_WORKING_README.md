@@ -749,7 +749,7 @@ Data quality principles:
 Before any Persona, fusion, skill, or progression-guide work, read `PERSONA_RESEARCH_SPEC.md` in full.
 
 That specification governs:
-- Persona 4 Golden only, with a long-term target of all 205 Personas.
+- Persona 4 Golden only, with a long-term target of 226 individual forms (205 standalone +21 party forms).
 - Normal two-Persona fusion and fixed special fusion in the initial scope; Triangle Spread is deferred.
 - Searchable profiles, stats, affinities, skills, inheritance, availability, source provenance, and verification.
 - First complete Persona indexing milestone: every Persona with P4G base level 1–40 inclusive, with full profiles and normal/special fusion coverage for in-range results. The older 22–30 slice is superseded.
@@ -1531,7 +1531,7 @@ This addendum supersedes older forward-looking Persona ranges, research prioriti
 - Keep general reference data separate from the user's personal roster, inventory, level, Social Link ranks and progress. Never infer current eligibility from the May 23 checkpoint or expected route.
 - Do not guess missing values. Preserve source disagreements and mark unknown/unverified fields explicitly. Use P4G-specific sources and independent cross-checks; record source roles and access dates in `SOURCES.md`. Do not copy guide prose or artwork.
 - Maintain strict spoiler protection across search, autocomplete, visible text, accessible labels, tooltips, previews, links and recommendations. Do not expose unconfirmed identities or story associations. The seven-day calendar boundary remains independent.
-- The current `data/persona-index.js` contains 90 base-level 1–40 records. This is a structured first pass only. Do not describe the 1–40 milestone, or all 205 Personas, as complete.
+- The current `data/persona-index.js` contains 90 base-level 1–40 records. This is a structured first pass only. Do not describe the 1–40 milestone, the 205 standalone records alone, or all 226 individual forms as fully complete until the full checklist passes.
 - Work in subphases: canonical roster/count; complete profiles and skills/affinities/inheritance; acquisition/spoiler metadata; full in-range-result fusion matrix; UI integration and regression tests. The overall 1–40 milestone is not complete until all are done.
 
 ### Current repository and release state
@@ -2786,13 +2786,13 @@ The research log now includes a mandatory Social Link Persona crosswalk: 23 Arca
 
 **Active task:** finish grouped Persona base levels 49–70, documentation/research only. Read the six governing docs before work: this file, README.md, ROADMAP.md, SOURCES.md, PERSONA_RESEARCH_SPEC.md and PERSONA_DATABASE_RESEARCH.md. Use only existing registered English-language sources. Do not repeat completed checks. Preserve source and platform caveats, inaccessible pages, source disagreements and all unknown fields. Never mark a profile complete until every required profile checklist item has evidence.
 
-**Latest Persona counts:** overall 113/205; grouped batch 57 roster rows / 59 individual forms; 18 partially reviewed rows; 39 row-level full audits remaining; 41 individual-form audits remaining after expanding the grouped Fortune evolution row; 0 complete profiles. The latest continuation opened 38 standalone level-56–70 profile pages and transcribed source-reported summary fields. This is not full profile completion. The registered roster yields 38 distinct standalone level-56–70 identities while the handoff expects 39 remaining rows; keep the established denominator and reconcile the extra row before changing counts.
+**Latest Persona counts:** overall historical 113/226 (110/205 standalone + 3/21 party forms); grouped batch 57 roster rows / 59 individual forms; 18 partially reviewed rows; 39 row-level full audits remaining; 41 individual-form audits remaining after expanding the grouped Fortune evolution row; 0 complete profiles. The latest continuation opened 38 standalone level-56–70 profile pages and transcribed source-reported summary fields. This is not full profile completion. The registered roster yields 38 distinct standalone level-56–70 identities while the handoff expects 39 remaining rows; keep the established denominator and reconcile the extra row before changing counts.
 
 **Next after genuine 49–70 completion:** start the 70–100 band, with level 70 excluded from duplicate work because it belongs to 49–70; begin new profile work at level 71. Do not start that band early.
 
 **Protected scope:** documentation-only changes are authorized. Do not edit canonical data, application code, UI, tests, save structures, PRs or deployments. Do not run tests. Do not use Netlify. No merge or deployment. Keep spoilers out of ordinary user-facing status updates.
 
-**Last continuation added:** section 22 of PERSONA_DATABASE_RESEARCH.md records 38 direct profile-page checks, source-reported normal recipe counts/easiest pairs and the unresolved 38-versus-39 row discrepancy. SOURCES.md, README.md and ROADMAP.md record the same status. No profile was promoted; overall coverage remains 113/205.
+**Last continuation added:** section 22 of PERSONA_DATABASE_RESEARCH.md records 38 direct profile-page checks, source-reported normal recipe counts/easiest pairs and the unresolved 38-versus-39 row discrepancy. SOURCES.md, README.md and ROADMAP.md record the same status. No profile was promoted; overall coverage remains historical 113/226 (110/205 standalone + 3/21 party forms).
 
 
 ## Persona evidence addendum — special fusions and six cross-checks (2026-12-04)
@@ -2804,17 +2804,17 @@ The registered VelvetCalc special-fusion guide now confirms fixed ingredient set
 
 MTWildwood explicit Persona 4 Golden sections corroborate base level, Arcana, five stats and seven affinities for 37/38 standalone level-56–70 profiles. Lakshmi's MTWildwood page was inaccessible; it is the sole profile in this interval without that independent cross-check. MTWildwood's P4G dataset is Steam-based, not Switch capture. Natural-skill row reconciliation remains partial.
 
-High-count recipe pairs are not fully text-accessible: static pages show samples (often 25 easiest), and full lists require JavaScript calculators that do not render in the available text retrieval. Do not mark recipe matrices complete based on counts or samples. Current completion counts remain unchanged: 0 complete, 18 partial roster rows, 39 roster-row audits and 41 individual-form audits remaining; overall 113/205.
+High-count recipe pairs are not fully text-accessible: static pages show samples (often 25 easiest), and full lists require JavaScript calculators that do not render in the available text retrieval. Do not mark recipe matrices complete based on counts or samples. Current completion counts remain unchanged: 0 complete, 18 partial roster rows, 39 roster-row audits and 41 individual-form audits remaining; overall historical 113/226 (110/205 standalone + 3/21 party forms).
 
 
 ## Roster-count correction — Thor is the missing 39th profile (2026-12-04)
 
-The registered Megami Tensei Wiki roster explicitly lists Thor (Chariot, level 65), resolving the earlier 38-versus-39 discrepancy. Thor's VelvetCalc and MTWildwood P4G pages were opened; base level, Arcana, stats, affinities and visible natural skill progression align. The corrected 56–70 band contains 39 standalone profiles. MTWildwood P4G sections corroborate 38/39 profiles; Lakshmi's page remains inaccessible. The existing 57-row / 59-form denominator and completion counts remain unchanged: 0 complete, 18 partial rows, 39 row-level audits and 41 individual-form audits remaining; 113/205 overall.
+The registered Megami Tensei Wiki roster explicitly lists Thor (Chariot, level 65), resolving the earlier 38-versus-39 discrepancy. Thor's VelvetCalc and MTWildwood P4G pages were opened; base level, Arcana, stats, affinities and visible natural skill progression align. The corrected 56–70 band contains 39 standalone profiles. MTWildwood P4G sections corroborate 38/39 profiles; Lakshmi's page remains inaccessible. The existing 57-row / 59-form denominator and completion counts remain unchanged: 0 complete, 18 partial rows, 39 row-level audits and 41 individual-form audits remaining; historical 113/226 (110/205 standalone + 3/21 party forms) overall.
 
 
 ## Level-55 profile extraction addendum — 2026-12-04
 
-Abaddon, Niddhoggr and Kumbhanda now have direct stat, affinity and natural-skill extraction and MTWildwood P4G cross-checks. All 17 standalone 49–55 profiles now have source-level combat fields; 16 align between VelvetCalc and ArcanaFuse, while Tam Lin is currently ArcanaFuse-only. Keep the three level-55 Fortune party-evolution forms separate. No profile is complete. Existing counts remain 0 complete, 18 partial roster rows, 39 row audits, 41 individual-form audits, 113/205 overall.
+Abaddon, Niddhoggr and Kumbhanda now have direct stat, affinity and natural-skill extraction and MTWildwood P4G cross-checks. All 17 standalone 49–55 profiles now have source-level combat fields; 16 align between VelvetCalc and ArcanaFuse, while Tam Lin is currently ArcanaFuse-only. Keep the three level-55 Fortune party-evolution forms separate. No profile is complete. Existing counts remain 0 complete, 18 partial roster rows, 39 row audits, 41 individual-form audits, historical 113/226 (110/205 standalone + 3/21 party forms) overall.
 
 
 ## Grouped Fortune evolution profile addendum — 2026-12-04
@@ -2911,7 +2911,7 @@ All 39 individual ArcanaFuse pages for levels 56–70 were opened and compared w
 
 ### Current progress — do not promote profiles
 
-- Overall Persona coverage: **113/205**.
+- Overall Persona coverage: **historical 113/226 (110/205 standalone + 3/21 party forms)**.
 - Grouped batch: **57 roster rows / 59 individual forms**.
 - **0 complete** profiles.
 - **18 partially reviewed** roster rows.
