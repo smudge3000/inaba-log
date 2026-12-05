@@ -1,3 +1,7 @@
+## Quest audit source expansion — 2026-12-05
+
+The user authorized new English-language written sources for the 69-quest audit. The first targeted pass adds claim-level evidence for Q21, Q22, Q47, Q52, Q55, Q57 and Q60. It strengthens the Q47-before-Q51 warning and adds practical item/giver/acquisition details, but leaves reward, prerequisite, date and floor conflicts visible. No quest data or UI was changed. See [QUEST_RESEARCH_AUDIT.md](QUEST_RESEARCH_AUDIT.md) and [SOURCES.md](SOURCES.md). This source-policy expansion applies to quest research only; video and Japanese-language evidence remain excluded.
+
 ## Persona Database evidence update — 2026-12-04
 
 The already-approved MTWildwood Tam Lin page is now accessible and its explicit P4G section independently lists the level-59 Enduring Soul progression entry. Section 80.6 records this narrow evidence improvement. Tam Lin's level-59 entry is no longer single-profile-source, but this is Steam-based reference data, not Switch capture. The remaining shared evidence gaps and the overall **0/226 fully accepted** status are unchanged.
