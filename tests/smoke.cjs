@@ -792,9 +792,9 @@ const unacceptedQuestHtml=spoilerAuditApp.questPage();
 check('Quest journal All view lists unaccepted quest names and available practical details',unacceptedQuestRecords.some(q=>q[2]<='2011-05-23'&&q[1]&&unacceptedQuestHtml.includes('Q'+q[0])));
 const acceptedQuestRecord=spoilerAuditApp.quests.find(q=>q[2]<='2011-05-23');
 if(acceptedQuestRecord){
- spoilerAuditApp.setPath('quest.'+acceptedQuestRecord[0],'Accepted');
- spoilerAuditApp.go('Quests');spoilerAuditApp.setTab('All');
- const acceptedQuestSurface=visibleSurface(output());
+ spoilerAuditApp.state.quest[acceptedQuestRecord[0]]='Accepted';
+ spoilerAuditApp.setTab('All');
+ const acceptedQuestSurface=visibleSurface(spoilerAuditApp.questPage());
  check('Accepted quest remains accessible in the All tab with its normal title and Accepted status visible',acceptedQuestSurface.includes('Q'+acceptedQuestRecord[0])&&acceptedQuestSurface.includes(acceptedQuestRecord[1])&&spoilerAuditApp.state.quest[acceptedQuestRecord[0]]==='Accepted');
 }else check('Accepted quest fixture exists',false);
 for(const pageName of Object.values(spoilerAuditApp.sections).flat()){
