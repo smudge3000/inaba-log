@@ -2033,3 +2033,18 @@ Section 55 of PERSONA_DATABASE_RESEARCH.md now provides a row for every one of t
 - **Open evidence:** individual-skill inheritance exceptions; exact floor/encounter/acquisition evidence for dungeon-listed profiles; profile-specific affinity, skill-effect, acquisition and fusion disagreements; party statsm; and direct North American Switch verification.
 - **Next action:** continue only when material evidence is available from an already-approved source or direct Switch evidence is supplied. No new source discovery.
 - **Boundary:** documentation/research only. No canonical data, application/UI, tests, save structures, PRs, merges or deployments.
+
+
+## Quest research — full 69-quest review (2026-12-05)
+
+The existing 69 Golden quest records have been reviewed against the already-approved English-language source pool. See [QUEST_RESEARCH_AUDIT.md](QUEST_RESEARCH_AUDIT.md) for the complete review, reusable practical findings and remaining claim-level gaps.
+
+**Status:** existing-source review complete for this pass; full evidence acceptance remains OPEN.
+
+- Reuse `data/daily-life.js`; all 69 IDs already exist.
+- Preserve the Q47-before-Q51 Power Castle drop restriction as a high-priority practical warning.
+- The Q7–15 Fox chain needed fuller lifecycle documentation; source-reported steps are now recorded in the audit.
+- Retain unresolved reward/prerequisite/date/floor disagreements rather than choosing an unsupported answer.
+- No new sources added; no direct North American Switch capture.
+- **Next action:** wait for direct Switch evidence or explicit source-policy change before reopening unresolved claims. Do not restart the same source comparisons.
+- No canonical data, app/UI, tests, save structures, PRs, merges or deployments changed.
