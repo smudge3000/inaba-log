@@ -2355,153 +2355,153 @@ The complete registered [P4G Skill Cards catalogue](https://megatenwiki.com/wiki
 
 **Normalized unique-skill crosswalk (145 skills):** each Persona's natural-skill list in sections 20–28 and 49 joins to this table by skill name. This avoids duplicating the same price/rank/donor record on every Persona while still resolving card availability for every natural skill in the batch.
 
-| Natural skill | Card row? | Velvet Room price | Shuffle Time | Chagall donor (level) | Additional route/limitation |
+| Natural skill | Card row? | Velvet Room price (in-game units) | Shuffle Time | Chagall donor (level) | Additional route/limitation |
 |---|---|---:|---|---|---|
-| Absorb Fire | Yes | $300,000 | Rank 10 | Hell Biker (71) |  |
-| Absorb Physical | Yes | $300,000 | Rank 10 | — | Shuffle Time only |
-| Absorb Wind | Yes | $300,000 | Rank 10 | Horus (73) |  |
-| Aeon Rain | Yes | $50,000 | Rank 6 | Taowu (56) |  |
-| Agidyne | Yes | $50,000 | Rank 6 | Mara (62) |  |
-| Ailment Boost | Yes | $60,000 | Rank 7 | Nozuchi (27) |  |
-| Akasha Arts | Yes | $80,000 | Rank 9 | Melchizedek (66) |  |
-| Alertness | Yes | $10,000 | Rank 2 | Saki Mitama (13) |  |
-| Amrita | Yes | $40,000 | Rank 5 | Scathach (81) |  |
-| Apt Pupil | Yes | $15,000 | Rank 3 | Okuninushi (45) |  |
-| Arms Master | Yes | $120,000 | Rank 9 | Futsunushi (85) |  |
-| Arrow Rain | Yes | $60,000 | Rank 7 | Abaddon (55) |  |
-| Auto-Maraku | Yes | $80,000 | Rank 9 | Setanta (39) |  |
-| Auto-Masuku | Yes | $80,000 | Rank 9 | Kingu (58) |  |
-| Auto-Mataru | Yes | $80,000 | Rank 9 | Narasimha (53) | Tanaka Sunday TV |
-| Auto-Sukukaja | Yes | $60,000 | Rank 7 | Makami (29) |  |
-| Blight | Yes | $70,000 | Rank 8 | Pabilsag (51) |  |
-| Brave Blade | Yes | $80,000 | Rank 8 | Atavaka (74) |  |
-| Bufudyne | Yes | $50,000 | Rank 6 | Hariti (59) |  |
-| Cool Breeze | Yes | $70,000 | Rank 6 | Yatagarasu (46) |  |
-| Deathbound | Yes | $60,000 | Rank 7 | Thor (65) |  |
-| Debilitate | Yes | $200,000 | — | Trumpeter (73) | Chagall only |
-| Dekaja | Yes | $25,000 | Rank 4 | Mokoi (14) |  |
-| Dekunda | Yes | $25,000 | Rank 4 | Senri (10) |  |
-| Diarahan | Yes | $70,000 | Rank 6 | Kikuri-Hime (52) |  |
-| Diarama | Yes | $40,000 | Rank 4 | Nigi Mitama (23) |  |
-| Dodge Physical | Yes | $15,000 | Rank 3 | Baphomet (50) |  |
-| Elec Amp | Yes | $80,000 | Rank 7 | Suparna (83) |  |
-| Elec Break | Yes | $15,000 | Rank 3 | Hachiman (71) |  |
-| Endure | Yes | $70,000 | Rank 7 | Ganesha (55) |  |
-| Endure Dark | Yes | $50,000 | Rank 6 | Daisoujou (63) |  |
-| Endure Light | Yes | $50,000 | Rank 6 | Belial (71) |  |
-| Enduring Soul | Yes | $90,000 | Rank 8 | Attis (84) |  |
-| Energy Shower | Yes | $50,000 | Rank 6 | Sati (31) |  |
+| Absorb Fire | Yes | 300,000 | Rank 10 | Hell Biker (71) |  |
+| Absorb Physical | Yes | 300,000 | Rank 10 | — | Shuffle Time only |
+| Absorb Wind | Yes | 300,000 | Rank 10 | Horus (73) |  |
+| Aeon Rain | Yes | 50,000 | Rank 6 | Taowu (56) |  |
+| Agidyne | Yes | 50,000 | Rank 6 | Mara (62) |  |
+| Ailment Boost | Yes | 60,000 | Rank 7 | Nozuchi (27) |  |
+| Akasha Arts | Yes | 80,000 | Rank 9 | Melchizedek (66) |  |
+| Alertness | Yes | 10,000 | Rank 2 | Saki Mitama (13) |  |
+| Amrita | Yes | 40,000 | Rank 5 | Scathach (81) |  |
+| Apt Pupil | Yes | 15,000 | Rank 3 | Okuninushi (45) |  |
+| Arms Master | Yes | 120,000 | Rank 9 | Futsunushi (85) |  |
+| Arrow Rain | Yes | 60,000 | Rank 7 | Abaddon (55) |  |
+| Auto-Maraku | Yes | 80,000 | Rank 9 | Setanta (39) |  |
+| Auto-Masuku | Yes | 80,000 | Rank 9 | Kingu (58) |  |
+| Auto-Mataru | Yes | 80,000 | Rank 9 | Narasimha (53) | Tanaka Sunday TV |
+| Auto-Sukukaja | Yes | 60,000 | Rank 7 | Makami (29) |  |
+| Blight | Yes | 70,000 | Rank 8 | Pabilsag (51) |  |
+| Brave Blade | Yes | 80,000 | Rank 8 | Atavaka (74) |  |
+| Bufudyne | Yes | 50,000 | Rank 6 | Hariti (59) |  |
+| Cool Breeze | Yes | 70,000 | Rank 6 | Yatagarasu (46) |  |
+| Deathbound | Yes | 60,000 | Rank 7 | Thor (65) |  |
+| Debilitate | Yes | 200,000 | — | Trumpeter (73) | Chagall only |
+| Dekaja | Yes | 25,000 | Rank 4 | Mokoi (14) |  |
+| Dekunda | Yes | 25,000 | Rank 4 | Senri (10) |  |
+| Diarahan | Yes | 70,000 | Rank 6 | Kikuri-Hime (52) |  |
+| Diarama | Yes | 40,000 | Rank 4 | Nigi Mitama (23) |  |
+| Dodge Physical | Yes | 15,000 | Rank 3 | Baphomet (50) |  |
+| Elec Amp | Yes | 80,000 | Rank 7 | Suparna (83) |  |
+| Elec Break | Yes | 15,000 | Rank 3 | Hachiman (71) |  |
+| Endure | Yes | 70,000 | Rank 7 | Ganesha (55) |  |
+| Endure Dark | Yes | 50,000 | Rank 6 | Daisoujou (63) |  |
+| Endure Light | Yes | 50,000 | Rank 6 | Belial (71) |  |
+| Enduring Soul | Yes | 90,000 | Rank 8 | Attis (84) |  |
+| Energy Shower | Yes | 50,000 | Rank 6 | Sati (31) |  |
 | Enervate Boost | No | — | — | — | No row in registered catalogue |
-| Evade Elec | Yes | $50,000 | Rank 5 | Seiten Taisei (68) |  |
-| Evade Fire | Yes | $50,000 | Rank 5 | Atropos (69) |  |
-| Evade Ice | Yes | $50,000 | Rank 5 | White Rider (62) |  |
-| Evade Physical | Yes | $50,000 | Rank 5 | Alilat (73) |  |
-| Evil Smile | Yes | $15,000 | Rank 3 | Incubus (28) |  |
+| Evade Elec | Yes | 50,000 | Rank 5 | Seiten Taisei (68) |  |
+| Evade Fire | Yes | 50,000 | Rank 5 | Atropos (69) |  |
+| Evade Ice | Yes | 50,000 | Rank 5 | White Rider (62) |  |
+| Evade Physical | Yes | 50,000 | Rank 5 | Alilat (73) |  |
+| Evil Smile | Yes | 15,000 | Rank 3 | Incubus (28) |  |
 | Fear Boost | No | — | — | — | No row in registered catalogue |
-| Fire Amp | Yes | $80,000 | Rank 7 | Black Frost (42) |  |
-| Fire Boost | Yes | $18,000 | Rank 3 | Hua Po (30) |  |
-| Foolish Whisper | Yes | $15,000 | Rank 3 | Mada (78) |  |
-| Garudyne | Yes | $50,000 | Rank 6 | Garuda (57) |  |
-| Ghastly Wail | Yes | $60,000 | Rank 7 | Niddhoggr (57) |  |
-| Gigantic Fist | Yes | $60,000 | Rank 7 | Cerberus (52) |  |
-| God's Hand | Yes | $150,000 | Rank 10 | Ardha (90) |  |
-| Green Wall | Yes | $20,000 | Rank 4 | Ananta (62) |  |
-| Growth 2 | Yes | $40,000 | Rank 5 | Shiki-Ouji (59) | Tanaka Sunday TV |
-| Growth 3 | Yes | $70,000 | Rank 8 | Saturnus (79) |  |
-| Hama Boost | Yes | $50,000 | Rank 6 | Angel (9) |  |
-| Hamaon | Yes | $50,000 | Rank 6 | Throne (49) |  |
-| Heat Riser | Yes | $200,000 | — | Magatsu-Izanagi (84) | Chagall only |
-| Heat Wave | Yes | $40,000 | Rank 5 | Yatsufusa (51) |  |
-| High Counter | Yes | $50,000 | Rank 6 | Uriel (60) |  |
-| Ice Amp | Yes | $80,000 | Rank 7 | Skadi (56) |  |
-| Ice Boost | Yes | $18,000 | Rank 3 | King Frost (26) |  |
-| Ice Break | Yes | $15,000 | Rank 3 | Lakshmi (66) |  |
-| Invigorate 2 | Yes | $60,000 | Rank 6 | Barong (69) |  |
-| Invigorate 3 | Yes | $90,000 | Rank 8 | Satan (78) |  |
-| Mabufudyne | Yes | $60,000 | Rank 7 | Byakko (68) |  |
-| Mabufula | Yes | $40,000 | Rank 5 | Genbu (40) |  |
-| Magarudyne | Yes | $60,000 | Rank 7 | Jatayu (66) |  |
-| Magarula | Yes | $40,000 | Rank 5 | Clotho (44) |  |
-| Mahamaon | Yes | $60,000 | Rank 7 | Anubis (64) |  |
-| Makara Break | Yes | $70,000 | Rank 8 | Lachesis (54) |  |
-| Makarakarn | Yes | $80,000 | Rank 9 | Lilith (53) |  |
-| Mamudoon | Yes | $60,000 | Rank 7 | Nebiros (63) |  |
-| Maragidyne | Yes | $60,000 | Rank 7 | Surt (71) |  |
-| Maragion | Yes | $40,000 | Rank 5 | Pyro Jack (36) |  |
-| Marakukaja | Yes | $25,000 | Rank 4 | Parvati (40) |  |
-| Marakunda | Yes | $25,000 | Rank 4 | Belphegor (63) |  |
-| Masukukaja | Yes | $25,000 | Rank 4 | Quetzalcoatl (51) |  |
-| Matarukaja | Yes | $25,000 | Rank 4 | Kushinada-Hime (44) |  |
-| Matarunda | Yes | $25,000 | Rank 4 | Seiryu (47) |  |
-| Maziodyne | Yes | $60,000 | Rank 7 | Kartikeya (67) |  |
-| Me Patra | Yes | $15,000 | Rank 3 | Apsaras (6) |  |
-| Mediarahan | Yes | $100,000 | Rank 9 | Ishtar (71) |  |
-| Mediarama | Yes | $70,000 | Rank 6 | Undine (36) |  |
-| Megidola | Yes | $70,000 | Rank 8 | Decarabia (50) |  |
-| Megidolaon | Yes | $120,000 | Rank 10 | Metatron (86) |  |
-| Mind Charge | Yes | $90,000 | Rank 8 | Alice (77) |  |
-| Mudo Boost | Yes | $50,000 | Rank 6 | Mot (50) |  |
-| Mudoon | Yes | $50,000 | Rank 6 | Loa (40) |  |
-| Mustard Bomb | Yes | $50,000 | Rank 6 | Rangda (51) |  |
-| Myriad Arrows | Yes | $70,000 | Rank 8 | Mahakala (78) |  |
-| Navas Nebula | Yes | $50,000 | Rank 6 | Pazuzu (41) |  |
+| Fire Amp | Yes | 80,000 | Rank 7 | Black Frost (42) |  |
+| Fire Boost | Yes | 18,000 | Rank 3 | Hua Po (30) |  |
+| Foolish Whisper | Yes | 15,000 | Rank 3 | Mada (78) |  |
+| Garudyne | Yes | 50,000 | Rank 6 | Garuda (57) |  |
+| Ghastly Wail | Yes | 60,000 | Rank 7 | Niddhoggr (57) |  |
+| Gigantic Fist | Yes | 60,000 | Rank 7 | Cerberus (52) |  |
+| God's Hand | Yes | 150,000 | Rank 10 | Ardha (90) |  |
+| Green Wall | Yes | 20,000 | Rank 4 | Ananta (62) |  |
+| Growth 2 | Yes | 40,000 | Rank 5 | Shiki-Ouji (59) | Tanaka Sunday TV |
+| Growth 3 | Yes | 70,000 | Rank 8 | Saturnus (79) |  |
+| Hama Boost | Yes | 50,000 | Rank 6 | Angel (9) |  |
+| Hamaon | Yes | 50,000 | Rank 6 | Throne (49) |  |
+| Heat Riser | Yes | 200,000 | — | Magatsu-Izanagi (84) | Chagall only |
+| Heat Wave | Yes | 40,000 | Rank 5 | Yatsufusa (51) |  |
+| High Counter | Yes | 50,000 | Rank 6 | Uriel (60) |  |
+| Ice Amp | Yes | 80,000 | Rank 7 | Skadi (56) |  |
+| Ice Boost | Yes | 18,000 | Rank 3 | King Frost (26) |  |
+| Ice Break | Yes | 15,000 | Rank 3 | Lakshmi (66) |  |
+| Invigorate 2 | Yes | 60,000 | Rank 6 | Barong (69) |  |
+| Invigorate 3 | Yes | 90,000 | Rank 8 | Satan (78) |  |
+| Mabufudyne | Yes | 60,000 | Rank 7 | Byakko (68) |  |
+| Mabufula | Yes | 40,000 | Rank 5 | Genbu (40) |  |
+| Magarudyne | Yes | 60,000 | Rank 7 | Jatayu (66) |  |
+| Magarula | Yes | 40,000 | Rank 5 | Clotho (44) |  |
+| Mahamaon | Yes | 60,000 | Rank 7 | Anubis (64) |  |
+| Makara Break | Yes | 70,000 | Rank 8 | Lachesis (54) |  |
+| Makarakarn | Yes | 80,000 | Rank 9 | Lilith (53) |  |
+| Mamudoon | Yes | 60,000 | Rank 7 | Nebiros (63) |  |
+| Maragidyne | Yes | 60,000 | Rank 7 | Surt (71) |  |
+| Maragion | Yes | 40,000 | Rank 5 | Pyro Jack (36) |  |
+| Marakukaja | Yes | 25,000 | Rank 4 | Parvati (40) |  |
+| Marakunda | Yes | 25,000 | Rank 4 | Belphegor (63) |  |
+| Masukukaja | Yes | 25,000 | Rank 4 | Quetzalcoatl (51) |  |
+| Matarukaja | Yes | 25,000 | Rank 4 | Kushinada-Hime (44) |  |
+| Matarunda | Yes | 25,000 | Rank 4 | Seiryu (47) |  |
+| Maziodyne | Yes | 60,000 | Rank 7 | Kartikeya (67) |  |
+| Me Patra | Yes | 15,000 | Rank 3 | Apsaras (6) |  |
+| Mediarahan | Yes | 100,000 | Rank 9 | Ishtar (71) |  |
+| Mediarama | Yes | 70,000 | Rank 6 | Undine (36) |  |
+| Megidola | Yes | 70,000 | Rank 8 | Decarabia (50) |  |
+| Megidolaon | Yes | 120,000 | Rank 10 | Metatron (86) |  |
+| Mind Charge | Yes | 90,000 | Rank 8 | Alice (77) |  |
+| Mudo Boost | Yes | 50,000 | Rank 6 | Mot (50) |  |
+| Mudoon | Yes | 50,000 | Rank 6 | Loa (40) |  |
+| Mustard Bomb | Yes | 50,000 | Rank 6 | Rangda (51) |  |
+| Myriad Arrows | Yes | 70,000 | Rank 8 | Mahakala (78) |  |
+| Navas Nebula | Yes | 50,000 | Rank 6 | Pazuzu (41) |  |
 | Niflheim | No | — | — | — | No row in registered catalogue |
 | Null Confuse | No | — | — | — | No row in registered catalogue |
 | Null Dark | No | — | — | — | No row in registered catalogue |
-| Null Dizzy | Yes | $25,000 | Rank 4 | Raphael (57) |  |
+| Null Dizzy | Yes | 25,000 | Rank 4 | Raphael (57) |  |
 | Null Enervate | No | — | — | — | No row in registered catalogue |
 | Null Exhaust | No | — | — | — | No row in registered catalogue |
 | Null Fire | No | — | — | — | No row in registered catalogue |
 | Null Ice | No | — | — | — | No row in registered catalogue |
 | Null Light | No | — | — | — | No row in registered catalogue |
 | Null Physical | No | — | — | — | No row in registered catalogue |
-| Null Poison | Yes | $25,000 | Rank 4 | — | Shuffle Time only |
-| Old One | Yes | $15,000 | Rank 3 | Alraune (41) |  |
-| Poison Arrow | Yes | $50,000 | Rank 6 | Hitokoto-Nushi (41) |  |
-| Poison Mist | Yes | $15,000 | Rank 3 | Omoikane (8) |  |
-| Power Charge | Yes | $90,000 | Rank 8 | Yoshitsune (75) |  |
-| Primal Force | Yes | $150,000 | Rank 10 | Beelzebub (83) |  |
+| Null Poison | Yes | 25,000 | Rank 4 | — | Shuffle Time only |
+| Old One | Yes | 15,000 | Rank 3 | Alraune (41) |  |
+| Poison Arrow | Yes | 50,000 | Rank 6 | Hitokoto-Nushi (41) |  |
+| Poison Mist | Yes | 15,000 | Rank 3 | Omoikane (8) |  |
+| Power Charge | Yes | 90,000 | Rank 8 | Yoshitsune (75) |  |
+| Primal Force | Yes | 150,000 | Rank 10 | Beelzebub (83) |  |
 | Ragnarok | No | — | — | — | No row in registered catalogue |
-| Rainy Death | Yes | $70,000 | Rank 8 | Siegfried (68) |  |
-| Rakukaja | Yes | $5,000 | Rank 1 | Shiisaa (22) |  |
-| Rebellion | Yes | $10,000 | Rank 2 | — | Shuffle Time only |
-| Recarm | Yes | $20,000 | Rank 3 | Queen Mab (26) |  |
-| Red Wall | Yes | $20,000 | Rank 4 | Yamata-no-Orochi (34) |  |
-| Regenerate 2 | Yes | $60,000 | Rank 6 | Titania (31) |  |
-| Regenerate 3 | Yes | $90,000 | Rank 8 | Vishnu (75) |  |
+| Rainy Death | Yes | 70,000 | Rank 8 | Siegfried (68) |  |
+| Rakukaja | Yes | 5,000 | Rank 1 | Shiisaa (22) |  |
+| Rebellion | Yes | 10,000 | Rank 2 | — | Shuffle Time only |
+| Recarm | Yes | 20,000 | Rank 3 | Queen Mab (26) |  |
+| Red Wall | Yes | 20,000 | Rank 4 | Yamata-no-Orochi (34) |  |
+| Regenerate 2 | Yes | 60,000 | Rank 6 | Titania (31) |  |
+| Regenerate 3 | Yes | 90,000 | Rank 8 | Vishnu (75) |  |
 | Repel Elec | No | — | — | — | No row in registered catalogue |
 | Repel Fire | No | — | — | — | No row in registered catalogue |
 | Repel Ice | No | — | — | — | No row in registered catalogue |
-| Repel Light | Yes | $80,000 | Rank 8 | Yurlungur (75) |  |
+| Repel Light | Yes | 80,000 | Rank 8 | Yurlungur (75) |  |
 | Repel Wind | No | — | — | — | No row in registered catalogue |
 | Resist Dark | No | — | — | — | No row in registered catalogue |
-| Resist Elec | Yes | $50,000 | Rank 5 | Kumbhanda (59) |  |
+| Resist Elec | Yes | 50,000 | Rank 5 | Kumbhanda (59) |  |
 | Resist Exhaust | No | — | — | — | No row in registered catalogue |
-| Resist Fire | Yes | $50,000 | Rank 5 | Mother Harlot (64) |  |
-| Resist Ice | Yes | $50,000 | Rank 5 | Suzaku (58) |  |
-| Resist Physical | Yes | $70,000 | Rank 6 | Jinn (65) |  |
-| Resist Wind | Yes | $50,000 | Rank 5 | Chernobog (66) |  |
-| Revolution | Yes | $25,000 | Rank 4 | Kali (53) |  |
-| Samarecarm | Yes | $60,000 | Rank 6 | Kohryu (76) |  |
+| Resist Fire | Yes | 50,000 | Rank 5 | Mother Harlot (64) |  |
+| Resist Ice | Yes | 50,000 | Rank 5 | Suzaku (58) |  |
+| Resist Physical | Yes | 70,000 | Rank 6 | Jinn (65) |  |
+| Resist Wind | Yes | 50,000 | Rank 5 | Chernobog (66) |  |
+| Revolution | Yes | 25,000 | Rank 4 | Kali (53) |  |
+| Samarecarm | Yes | 60,000 | Rank 6 | Kohryu (76) |  |
 | Samsara | No | — | — | — | No row in registered catalogue |
-| Seal Bomb | Yes | $25,000 | Rank 4 | Mithra (31) |  |
-| Sharp Student | Yes | $5,000 | Rank 1 | Loki (64) |  |
+| Seal Bomb | Yes | 25,000 | Rank 4 | Mithra (31) |  |
+| Sharp Student | Yes | 5,000 | Rank 1 | Loki (64) |  |
 | Silence Boost | No | — | — | — | No row in registered catalogue |
-| Spell Master | Yes | $120,000 | Rank 9 | Shiva (83) |  |
-| Stagnant Air | Yes | $25,000 | Rank 4 | Baal Zebul (82) |  |
-| Tempest Slash | Yes | $60,000 | Rank 7 | Masakado (69) |  |
-| Tetra Break | Yes | $70,000 | Rank 8 | Sui-Ki (60) |  |
+| Spell Master | Yes | 120,000 | Rank 9 | Shiva (83) |  |
+| Stagnant Air | Yes | 25,000 | Rank 4 | Baal Zebul (82) |  |
+| Tempest Slash | Yes | 60,000 | Rank 7 | Masakado (69) |  |
+| Tetra Break | Yes | 70,000 | Rank 8 | Sui-Ki (60) |  |
 | Thunder Reign | No | — | — | — | No row in registered catalogue |
-| Valiant Dance | Yes | $15,000 | Rank 3 | Mothman (33) |  |
-| Vicious Strike | Yes | $50,000 | Rank 6 | Cybele (64) |  |
-| Vile Assault | Yes | $70,000 | Rank 8 | Kin-Ki (54) |  |
-| Virus Wave | Yes | $60,000 | Rank 7 | Tzitzimitl (70) |  |
-| Vorpal Blade | Yes | $150,000 | Rank 10 | Zaou-Gongen (96) |  |
-| White Wall | Yes | $20,000 | Rank 4 | Cu Chulainn (49) |  |
-| Wind Amp | Yes | $80,000 | Rank 7 | Odin (76) |  |
-| Wind Boost | Yes | $18,000 | Rank 3 | Fortuna (41) |  |
-| Wind Break | Yes | $15,000 | Rank 3 | Seth (72) |  |
-| Ziodyne | Yes | $50,000 | Rank 6 | Tam Lin (53) |  |
+| Valiant Dance | Yes | 15,000 | Rank 3 | Mothman (33) |  |
+| Vicious Strike | Yes | 50,000 | Rank 6 | Cybele (64) |  |
+| Vile Assault | Yes | 70,000 | Rank 8 | Kin-Ki (54) |  |
+| Virus Wave | Yes | 60,000 | Rank 7 | Tzitzimitl (70) |  |
+| Vorpal Blade | Yes | 150,000 | Rank 10 | Zaou-Gongen (96) |  |
+| White Wall | Yes | 20,000 | Rank 4 | Cu Chulainn (49) |  |
+| Wind Amp | Yes | 80,000 | Rank 7 | Odin (76) |  |
+| Wind Boost | Yes | 18,000 | Rank 3 | Fortuna (41) |  |
+| Wind Break | Yes | 15,000 | Rank 3 | Seth (72) |  |
+| Ziodyne | Yes | 50,000 | Rank 6 | Tam Lin (53) |  |
 
 The three card rows with no Chagall donor (Absorb Physical, Null Poison and Rebellion) are Shuffle-Time-only first-acquisition routes. Debilitate and Heat Riser are Chagall-only (no Shuffle Time rank). Growth 2 and Auto-Mataru can additionally be purchased through Tanaka's Sunday TV shopping program. This crosswalk is a normalized mapping for all 145 distinct natural skills, not a claim that every Persona naturally learns every listed skill.
 
