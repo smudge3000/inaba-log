@@ -184,3 +184,19 @@ The user explicitly changed the quest-audit source policy after the original app
 ### Research disposition
 
 The expanded source policy has produced material evidence for Q21, Q22, Q47, Q52, Q55, Q57 and Q60. This is a targeted supplement, not a new complete 69-quest comparison. The remaining quest claims must be researched only where the new written-source pool can add genuinely distinct evidence. Preserve source-family dependence, platform labels and unresolved fields. No canonical quest data, UI, tests or save structures were changed.
+
+
+### Second targeted page retrieval — 2026-12-05
+
+Additional Megami Tensei Wiki Golden quest pages were inspected after the first supplement. The source is one community-wiki family, so these pages add claim detail but do not count as independent corroboration from separate publishers.
+
+| Quest | New claim-level detail | Disposition |
+|---|---|---|
+| Q35 | Q30 prerequisite; giver is younger twin at Samegawa Riverbank; Flower Brooch from Soul Dancers; reward Value Medicine x3. Page says available July 13 through November 23 (with a visible date typo “November 23nd”). | Adds support for Value Medicine x3 against Emergency Kit x3. The stated Nov 23 availability end conflicts with the conservative before-Nov17 planning target; retain both claims. |
+| Q37/Q47 | Q37 is given by a woman near Croco Fur from July 16; show her a Gentleman's Tux from the TV World. Q47 is the next quest; its page says Q37 completion plus leaving and re-entering Okina triggers Q47. | Adds a concrete formalwear chain and Q47 activation condition. |
+| Q40 | Q34 prerequisite; Avid Reader outside Yomenaido; three Fashionable Dishes from Sky Balances; reward Picross Rules! plus ¥10,000. | Reinforces the existing Picross Rules route; Riddlemania/alternate-item outlier remains unresolved. |
+| Q41 | September 2; Film Buff Girl near 30 frame in Okina; consult Ms. Sofue on Classroom Building 2F, then report back; reward Mystical Scarab. | Adds direct support for Mystical Scarab against source omissions/N/A. |
+| Q51 | October 13; Loud Old Man in front of Tatsuhime Shrine; Q24 prerequisite; Power Castle drop; ¥40,000. | Adds giver-location and prerequisite detail. |
+| Q54 | November 1; woman outside Okina police station; dog outside Souzai Daigaku; Rank 5 Understanding for the wait interaction; Steak Skewer from Souzai Daigaku; three feeding visits, then report to the woman; Haikara Shirt reward. | Adds the previously missing social-stat gate, exact item source and multi-day lifecycle. |
+
+This second retrieval materially improves Q35, Q37/Q47, Q40, Q41, Q51 and Q54. It does not settle the Q35 deadline conflict or justify changing any canonical quest record. No UI, canonical data, tests or save structures were changed.
