@@ -5,7 +5,7 @@
 - Reuse the 69 quest core records, 43 supplemental guidance entries, enemy/floor references and existing shop research.
 - First crosswalk batch documented: Q23–29, Q31, Q34, Q37–40, Q44, Q46–52, Q54, Q58–64 and Q66–67. See the item audit for per-item roles, quantities, routes, hand-ins, dependencies, source conflicts and repeatability gaps.
 - Do not interpret the 26 quests without supplemental objects as empty; many already have route details in their core records.
-- Preserve the Q47-before-Q51 acquisition lock, Q34 five-versus-ten Thick Hide conflict, Q15/Q60/Q67 Guardian consumption/reuse, Q38 seedling-count uncertainty, Q66 Jotun of Blood floor conflict, Q64 answer/reward mismatch and Q67 requested-item/reward mismatch.
+- Preserve the Q47-before-Q51 acquisition lock, Q34 five-versus-ten Thick Hide conflict, Q15/Q60/Q67 Guardian consumption/reuse, Q60 weather/time conflict, Q38 seedling-count uncertainty, Q66 Jotun of Blood floor conflict, Q64 answer/reward mismatch and Q67 requested-item/reward mismatch.
 - The registered Daidara equipment table re-opened on Dec 5 and now supplies quest-linked Golden material thresholds and prices; the Shiroku Pub table lists 34 exchange outputs and inputs. See section 10 of the item audit. Integrate only quest-linked dependencies first; preserve unknown Pub dates and platform caveats.
 - The Hard Boots quantity is now five for Golden in the Daidara table (Persona 4 is ten); keep the conflicting hXcHector claim visible rather than erasing its provenance.
 - Use only the existing registered source pool for this item/equipment pass; the separate expanded quest-audit source permission is not a general source-policy expansion.
