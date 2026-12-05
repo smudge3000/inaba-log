@@ -265,7 +265,7 @@ function dailyPlanCandidateRows(items,emptyText='No candidates indexed for this 
  if(!visible.length)return '<p class="small">'+(rows.length?'Candidate details are hidden beyond the seven-day future-detail boundary.':emptyText)+'</p>';
  return visible.map(x=>{
   const key=String(x[0]||'')+'|'+String(x[1]||''),checked=!!state.dailyActivities?.[date]?.[slot]?.[key];
-  const control=slot?'<label class="check daily-plan-activity-check"><input type="checkbox" data-plan-check="true" data-plan-date="'+esc(date)+'" data-plan-slot="'+esc(slot)+'" data-plan-key="'+esc(key)+'" '+(checked?'checked':'')+'><span>Done</span></label>':'';
+  const control=slot?'<label class="check daily-plan-activity-check"><input type="checkbox" aria-label="Mark '+esc(String(x[0]||'activity'))+' complete for '+esc(dateLabel(date))+' ('+esc(slot)+')" data-plan-check="true" data-plan-date="'+esc(date)+'" data-plan-slot="'+esc(slot)+'" data-plan-key="'+esc(key)+'" '+(checked?'checked':'')+'><span>Done</span></label>':'';
   return '<article class="daily-plan-entry'+(checked?' is-done':'')+'"><div class="row"><b>'+dailyPlanReferenceText(x[0],date)+'</b><span class="pill">'+esc(dailyPlanCandidateStatusLabel(x,date))+'</span>'+control+'</div>'+(x[1]?'<p class="small"><b>Location / timing:</b> '+dailyPlanReferenceText(x[1],date)+'</p>':'')+(x[2]?'<p><b>Conditions / guide note:</b> '+dailyPlanDetailText(x[2],date)+'</p>':'')+'</article>';
  }).join('');
 }
