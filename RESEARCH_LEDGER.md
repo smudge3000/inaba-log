@@ -1,3 +1,14 @@
+
+
+## Quest research handoff — 2026-12-05
+
+The 69-quest review is reused, not restarted. The availability/prerequisite/deadline handoff now has a source-normalized Q23–69 summary in QUEST_RESEARCH_AUDIT.md, complementing the earlier Q1–22 targeted work. The item dependency crosswalk now includes the remaining item-bearing records and explicitly marks quiz/dialogue/task-only quests as no-item cases in ITEM_ACQUISITION_RESEARCH_AUDIT.md. RPG Site and GameRiv are already registered; no new source was discovered or added.
+
+**Research disposition: READY FOR SITE IMPLEMENTATION WITH DOCUMENTED EVIDENCE LIMITS.** This means the site can now be designed to display the supported relationships and unresolved states without waiting for another broad research pass. It does not mean all claims are direct Switch verified or all conflicts are resolved.
+
+Carry forward as visible limitations: Q25 date, Q41 date/prerequisite, Q47–52 dates/prerequisites/deadline semantics, Q54 conditions, Q55/Q56/Q58 prerequisites, Q57 reward wording, Q60 Guardian conditions/consumption, Q66 floor band, Q67 reward classification and Guardian reuse, Q68 date; item floor/drop/repeatability and shared-quantity uncertainty; and the absence of direct North American Switch capture. Treat guide silence as “not stated in consulted sources,” not proof of no condition or no deadline.
+
+Next phase, only after user authorization: extend the existing Quest Journal, Daily Plan and Inventory with stable quest → prerequisite/access gate → required item/quantity → acquisition source/location → hand-in/reward/deadline relationships. Do not build a second quest or item catalogue. Show source/platform/confidence and unresolved claims; preserve the seven-day spoiler boundary. No new broad quest research pass is required before starting this implementation phase.
 ## Mandatory quest availability and site-visibility audit — 2026-12-05
 
 - **Requirement:** all 69 quests must be checked for earliest supported acceptance date, giver/location, quest-ID prerequisites and other access conditions, completion requirements, deadline/acceptance window, and evidence uncertainty.
