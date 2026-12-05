@@ -2,7 +2,7 @@
 
 **TL;DR:** The Quest Journal now opens on an all-quests view instead of hiding unaccepted requests, and the Daily Plan now provides individual activity and Social Link checkboxes that save with existing progress. Normal character and Persona names remain visible; only identities explicitly tagged as major plot reveals are eligible for concealment. The seven-day future-detail boundary and existing save format remain intact.
 
-**Verification:** final branch HEAD `fe4ef80f5b34034469a843c801717b1dd0ce5d18`; GitHub Actions #2634 passed **1099/1099**. No deployment was performed.
+**Verification:** GitHub Actions passed the smoke suite **1099/1099** during the completed UI pass. The latest continuation checkpoint records the exact branch head and matching run. No deployment was performed.
 
 This pass builds on the existing 69 quest records and 76 quest-linked acquisition relationships. It does not restart the quest audit or create a second item catalogue.
 

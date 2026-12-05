@@ -11,7 +11,7 @@ Completed in the 2026-12-05 UI usability pass:
 - Mobile layout now handles Daily Plan checklists, Quest Journal tabs and long inventory acquisition routes.
 - The current 69 quest records and 76 item/acquisition edges were reused. No audit restart, duplicate catalogue, source-disagreement change or deployment was performed.
 
-**Verification:** HEAD `fe4ef80f5b34034469a843c801717b1dd0ce5d18`; GitHub Actions #2634 passed **1099/1099**.
+**Verification:** GitHub Actions passed the smoke suite **1099/1099**; no deployment was performed.
 
 ## Quest site implementation — completed (2026-12-05)
 
