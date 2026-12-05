@@ -3741,3 +3741,8 @@ Use the 23×23 Golden chart for this source-defined triple-fusion calculation on
 ### P4G Skill Card price/rank/donor transcription — 2026-12-04
 
 The full registered Megami Tensei Wiki Skill Cards catalogue was transcribed against the 145 distinct natural skill names found across the 57 standalone level-49–70 Personas. All **124 matching card rows** now have their Velvet Room price, Shuffle Time rank where available, Chagall donor and donor level recorded in the normalized crosswalk in section 52.4 of PERSONA_DATABASE_RESEARCH.md. The remaining 21 natural skills have no row in that catalogue (which explicitly omits skills without cards). Three card-bearing skills are Shuffle-Time-only; Debilitate and Heat Riser are Chagall-only; Growth 2 and Auto-Mataru have the additional Tanaka TV route. No new source was added.
+
+
+### Natural skill P4-versus-Golden comparison — 2026-12-04
+
+The base `skill-data.json` (467 rows) and `golden-skill-data.json` (53 override rows) were compared by ID. Of the 145 distinct natural skills in the 49–70 standalone batch, 17 have Golden override rows. Section 52.3.1 of PERSONA_DATABASE_RESEARCH.md records every changed field: Megidola and Megidolaon SP costs; Light/Dark instant-kill chances; ailment infliction chances; and Vile Assault accuracy. The other 128 natural skills have no Golden override row in this dataset; this is not proof of no version difference. The 12 index-only definitions have structured base rows and no Golden override rows.

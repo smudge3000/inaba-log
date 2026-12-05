@@ -2285,9 +2285,35 @@ All 12 previously index-only names have structured rows in `skill-data.json`. Th
 | Spell Master | Passive; SP skill costs ×0.5 |
 | Wind Amp | Passive; Wind damage dealt ×1.5 |
 
-These are source-structured definitions, not direct in-game measurements. None of these 12 names has a separate row in `golden-skill-data.json`; the Fusion Tool's P4G configuration therefore uses the base skill-data row for them. Do not infer that this alone proves the P4 and P4G effects are identical.
+These are source-structured definitions, not direct in-game measurements. None of these 12 names has a separate row in `golden-skill-data.json`; the Fusion Tool's P4G configuration therefore uses the base skill-data row for them. Do not infer that this alone proves the P4 and P4G effects are identical. The separate 17-skill Golden override comparison is recorded in section 52.3.1.
 
 **Evade Physical remains unresolved:** the Fusion Tool row gives Physical evasion ×1.4, agreeing with VelvetCalc and disagreeing with MTWildwood's ×3. VelvetCalc explicitly identifies the Fusion Tool project as the basis for its fusion data, so the Fusion Tool and VelvetCalc values are not independent corroboration. Keep both numerical claims and their source provenance; do not choose a winner.
+
+### 52.3.1 P4 base data versus Golden overrides for natural skills
+
+The 467-row base skill database and 53-row Golden override file were compared by skill ID. **17 of the 145 natural skill names in this batch have Golden override records.** For those 17, the following are the exact changed fields recorded by the source. Costs below are the decoded skill costs (SP for Almighty/Ailment skills; HP for Physical skills).
+
+| Natural skill | P4 base value | Golden override | Other profile fields |
+|---|---|---|---|
+| Megidola | 32 SP | 24 SP | All-foes target, 180 power, rank and accuracy unchanged |
+| Megidolaon | 60 SP | 38 SP | All-foes target, 210 power, rank and accuracy unchanged |
+| Mahamaon | 40% Light instant-kill chance | 60% | All-foes target and cost unchanged |
+| Samsara | 50% Light instant-kill chance | 70% | All-foes target and cost unchanged |
+| Mamudoon | 40% Dark instant-kill chance | 60% | All-foes target and cost unchanged |
+| Evil Smile | 30% Fear chance | 40% | All-foes target and cost unchanged |
+| Valiant Dance | 30% Rage chance | 40% | All-foes target and cost unchanged |
+| Poison Mist | 30% Poison chance | 50% | All-foes target and cost unchanged |
+| Old One | 30% Enervation chance | 50% | All-foes target and cost unchanged |
+| Foolish Whisper | 30% Silence chance | 40% | All-foes target and cost unchanged |
+| Poison Arrow | 25% Poison chance | 45% | Single-foe target, 130 power and HP cost unchanged |
+| Blight | 15% Poison chance | 30% | All-foes target, 130 power and HP cost unchanged |
+| Virus Wave | 25% Poison chance | 55% | All-foes target, 90 power and HP cost unchanged |
+| Seal Bomb | 15% Silence chance | 25% | All-foes target, 90 power and HP cost unchanged |
+| Mustard Bomb | 15% Enervation chance | 25% | All-foes target, 110 power and HP cost unchanged |
+| Navas Nebula | 15% Exhaustion chance | 25% | All-foes target, 110 power and HP cost unchanged |
+| Vile Assault | 80% accuracy | 90% | Single-foe target, 350 power and ×1.5 damage against Downed foes unchanged |
+
+No other fields in these 17 rows change between the base and Golden records. The remaining 128 natural skill names have no Golden override row in this dataset; record that as **no override present in this source**, not proof that no game-version difference exists. The 12 previously index-only skills also have no Golden override row. This is structured source comparison, not direct Switch measurement.
 
 ### 52.4 Natural-skill-to-Skill-Card presence crosswalk
 
