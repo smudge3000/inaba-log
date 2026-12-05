@@ -2963,11 +2963,13 @@ Consequences:
 - The Golden `skills` map contains both natural-level entries and encoded marker entries. The display code exposes marker labels, not their gameplay source/category.
 - Use the registered P4G profile pages to map individual forms and named skills where explicit evidence exists. Keep the raw JSON values alongside any source-based mapping; do not pretend that the upstream tool itself performs that mapping.
 
-### 56.7 Research consequence and next work
+### 56.7 Research consequence and next work (historical handoff; superseded by sections 77–79)
 
 The standalone Persona extraction baseline is pinned and decoded. All 205 standalone records now have profile-level structured reconciliation through the authorized level-100 ceiling (the highest base level in the pinned roster is 93). This is not final full-profile acceptance.
 
-The six remaining party-member evolution chains require source-based form audits. The upstream importer does not define the extra party fields, so the next task is to cross-reference each individual form against already-approved English P4G sources, compare its stats/affinities/natural progression/Social Link reward skills and preserve disagreements. Do not infer form mappings from `statsm`, `sesists`, `sfsists` or B/S display codes. The Fortune chain is already audited in section 69. Keep optional activities metadata-only and do not include scene/dialogue/action/outcome details.
+**Historical next-work note:** at the time this section was written, the six remaining party-member evolution chains still required source-based form audits. Those audits were completed in sections 77–78. The final shared evidence-gap disposition is now recorded in section 79. Do not follow the old instruction to start the six chain audits again.
+
+The upstream importer does not define the extra party fields. Do not infer form mappings from `statsm`, `sesists`, `sfsists` or B/S display codes. Keep optional activities metadata-only and do not include scene/dialogue/action/outcome details.
 
 No canonical data, app/UI, tests, save structures, PRs or deployments are authorized by this research update.
 
