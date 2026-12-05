@@ -247,7 +247,68 @@ This crosswalk reuses only sources already registered in SOURCES.md. RPG Site an
 
 **Presentation gaps:** the current Quest Journal and Daily Plan already surface some practical steps, but do not offer a connected item-to-quest/equipment lookup. The ten-row Inventory checklist is not a searchable catalogue. Do not redesign either surface until research and ownership reconciliation are complete.
 
-**Next bounded batch:** transcribe the remaining item-bearing Q1–22 and Q35–36/Q41–43/Q45/Q48–50/Q53/Q55–57/Q65/Q68–69 records as needed, cross-check item names and acquisition roles against the already-registered enemy references, then reconcile all remaining Pub/shop rows. Treat baseline-only quest records as existing evidence, not empty records. Do not reopen any closed month or repeat the 69-quest review.
+**Next bounded batch:** transcribe the remaining item-bearing Q1–14 and Q35–36/Q41–43/Q45/Q53/Q55–57/Q65/Q68–69 records as needed, cross-check item names and acquisition roles against the already-registered enemy references, then reconcile all remaining Pub/shop rows. Treat baseline-only quest records as existing evidence, not empty records. Do not reopen any closed month or repeat the 69-quest review.
+
+## 9. Supplementary early-item, enemy-index and shop cross-checks — 2026-12-05
+
+### 9.1 Earlier quest-item and fishing dependencies
+
+| Quest | Item / role | Quantity | Existing route and dependency | Open points |
+|---|---|---:|---|---|
+| Q15 | Inaba Jewel Beetle (bait) → River Guardian → Sea Rod → Genji Beetle (bait) → Sea Guardian | One of each route input/output is implied by the guide sequence; exact stock/backup quantity not stated | Catch River Guardian at Samegawa River with night-caught Inaba Jewel Beetle; trade it with the riverbank old man for Sea Rod; use night-caught Genji Beetle as bait at Shichiri Beach for Sea Guardian; Q14 prerequisite and Beach access gate | Whether River Guardian here is the same item named Samegawa Guardian in Q60/Q67 is a candidate alias only. Do not canonicalize without source-level name equivalence. Beetle repeatability and Guardian catch repeatability are not established |
+| Q16 | Fitting Board; requested drop | 1 | Laughing Table, Yukiko's Castle 5–7F; hand in for 5 Royal Jelly | Q28 depends on Q16. No drop rate/repeatability evidence |
+| Q17 | Suspicious Pole; requested drop | 1 | Trance Twins, Yukiko's Castle 3–5F; hand in for 2 Pulsating Stone | Q44 depends on Q17. No drop rate/repeatability evidence |
+| Q18 | Peach Seed; requested item | 1 | Existing core objective says dungeon chest; the embedded Inventory checklist explicitly says to keep one for Q18 | Exact chest/dungeon/floor and repeatability are not established in the item crosswalk. Reward is The Gentle Way |
+| Q20 | Fish; feeding input | 1 reported | Feed the Samegawa Flood Plain cat, then report to the South Shopping District reader; Q18 prerequisite | Fish species, acquisition route and whether any fish is accepted are not normalized. Reward is The Punk's Way |
+| Q21 | Fish; repeated feeding input | Count unresolved | Continue feeding the cat until satisfied; Q20 prerequisite | Reward name conflict: current record says Antibiotic Gel; RPG Site/GameRiv say Heal Jelly. Do not silently rename the reward |
+| Q22 | Fish; repeated feeding input | Count unresolved | Continue feeding the cat; larger fish may contribute more; Q21 prerequisite | RPG Site reports seven feeds; GameRiv describes nineteen fish with Guardian equivalence; AstraVoy describes 20 different days or four Guardian feeds. These are not a settled common quantity. Reward is Soma |
+
+The Q15 River Guardian / Q60 Samegawa Guardian / Q67 Pub Guardian naming relationship is a high-priority identity check. The same river location and quest chain suggest a possible shared fish item, but the currently inspected records do not prove that the English labels are aliases or establish whether one caught fish can be shown, traded and reused across multiple requests. Until resolved, keep separate dependency edges and a conditional multi-Guardian planning scenario.
+
+### 9.2 Existing Steamy Bathhouse encounter-index comparison
+
+The existing ten-floor encounter/chest index in data/bathhouse.js points to the already-registered Persona 4 Golden Wiki Steamy Bathhouse reference. It lists enemy presence, rainy encounters and chest contents; it does **not** list quest-item drops. It can therefore cross-check encounter presence, but cannot independently prove that an enemy drops a named quest item on a given floor.
+
+| Quest item source | Quest-record item floor claim | Existing encounter-index observation | Disposition |
+|---|---|---|---|
+| Q23 Old Key / Bribed Fuzz | 1–2F | Bribed Fuzz listed on 1F and 2F | Encounter presence aligns; item drop remains separately guide-reported |
+| Q24 Coal / Selfish Basalt | 5–6F | Selfish Basalt listed on 5F–10F | Encounter index is broader; it does not identify the Coal drop floor |
+| Q26 Crooked Cross / Tranquil Idol | 7–8F | Tranquil Idol listed on 3F–8F | Encounter presence aligns with the claimed upper-floor band; lower encounters do not prove lower-floor item drops |
+| Q28 Reflecting Board / Crying Table | 9–10F | Crying Table listed on 8F–10F | Encounter index is broader; retain the item-floor claim as source-specific |
+| Q29 Grand Horn / Grave Beetle | 9–10F | Grave Beetle listed on 8F–10F | Encounter index is broader; retain the item-floor claim as source-specific |
+| Q34 Thick Hide / Dancing Hand | 5–8F in current quest route | Dancing Hand listed on 1F, 2F and 5F–7F; no 8F entry in this index | Floor-8 discrepancy requires source review. The index omission is not proof that Dancing Hand or Thick Hide is unavailable on 8F |
+
+Do not confuse an enemy encounter floor with a quest-item drop floor, chest floor, rainy-only spawn or Shuffle Time Persona floor. These are different evidence types. The Bathhouse index also does not resolve the five-versus-ten Thick Hide quantity conflict.
+
+### 9.3 Shiroku Pub exchange evidence itemized
+
+The existing registered Shiroku Pub page provides the following **partial** exchange inventory. These are inputs for Pub exchange, not quest hand-ins unless a separate quest chain explicitly uses the resulting item.
+
+| Stock update | Exchange output | Required inputs | Evidence boundary |
+|---|---|---|---|
+| April 18 | Spring Boots | 8 Magatsu Xandrite + 1 Kaiou Stone | Golden-specific community table; Japanese-guidebook-derived secondary evidence |
+| April 18 | Inline Skates | 5 Blue Quartz | Same |
+| April 18 | Loose Socks | 5 Blue Quartz + 1 Kingyou Stone | Same |
+| April 18 | Foot-Maces | 5 Blue Quartz + 2 Takou Stone | Same |
+| April 18 | Steel Slippers | 5 Milky Quartz + 1 Ryugu Stone | Same |
+| April 18 | Red-Leaf Gusoku | 5 Angelite + 1 Ryugu Stone | Same |
+| June 6 | Christmas Wreath | 8 Magatsu Xandrite + 1 Kaiou Stone | Itemized in registered equipment/Pub tables; date-specific inventory is single-source |
+| June 6 | Half-Sized Tatami | 5 Fluorite | Same |
+| June 6 | Bodyboard | 5 Lepidolite + 2 Gyosen Stone | Same |
+| June 6 | Bath Lid | 5 Howlite + 1 Ryugu Stone | Same |
+| June 6 | Big Cymbal | 5 Aurora Quartz + 2 Meguro Stone | Same |
+| June 10 | Not itemized | Not established | Date marker is cross-checked; do not copy June 6 items onto June 10 |
+| January Q67 route | Animal Paw | 1 Samegawa/River Guardian traded for 1 Mondo Stone, plus 8 Magatsu Xandrite | Quest-specific exchange route; consumption/repeatability and any stock/access gate remain unresolved |
+
+The April 18 standing stock list is six exchanges; the June 6 list is five itemized exchanges. Neither is a complete all-date Pub catalogue. The April 19 hXcHector visit is a bug trade (Tatsuhime Ladybug → Bread Crumbs/Fishhook), not a jewel-for-equipment exchange. The separate April 20 jewel-access claim remains secondary and unresolved. Keep stock date, Pub access, jewel acquisition, sufficient inventory, exchange action and acquired output distinct.
+
+### 9.4 Embedded Inventory checklist reconciliation
+
+The existing index.html Inventory quick-reference is a ten-row preparation checklist, not an item catalogue. It includes Thick Hide with the instruction “Sell 5 for Hard Boots” and Peach Seed with “Keep one for Q18,” which corroborates the current practical planning values in those two specific cases. It does not include a complete Daidara inventory, all quest item identities, item IDs, acquisition routes, prices or shared dependencies. The Thick Hide checklist value of five does not erase hXcHector's ten-hide conflict; keep five as the current practical value with the conflict attached.
+
+### 9.5 Updated next batch
+
+Continue with item-bearing Q1–14 and the remaining Q35–36/Q41–43/Q45/Q53/Q55–57/Q65/Q68–69 records, then reconcile all remaining enemy/drop references and shop evidence. Reuse core quest objectives even when no supplemental guidance exists. No source discovery, canonical data change, UI work, test work or save-structure change is authorized.
 
 ## Repository checkpoint
 
