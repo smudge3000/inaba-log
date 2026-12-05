@@ -1,3 +1,16 @@
+## Item and acquisition research audit — 2026-12-05
+
+- **Detailed audit:** [ITEM_ACQUISITION_RESEARCH_AUDIT.md](ITEM_ACQUISITION_RESEARCH_AUDIT.md).
+- **Current status:** initial repository inventory and evidence-reuse pass completed; full quest-item dependency crosswalk remains open.
+- **Existing foundations:** 69 quest core records in `data/daily-life.js`; 43 supplemental `questPracticalGuidance` entries; enemy/floor references; embedded 10-row Inventory quick-reference; shop/datebook research in `SOURCES.md` and `FULL_GAME_RESEARCH_DATABASE.md`.
+- **Important interpretation:** the 26 quests without supplemental guidance are not automatically missing; many have practical acquisition details in their core objective/note fields.
+- **No complete connected item/equipment catalogue exists.** Do not create a duplicate catalogue before reconciling embedded records and canonical ownership.
+- **Named issues:** Q47/Q51 Power Castle drop lock; Q34 Thick Hide quantity conflict; Q60/Q67 Samegawa Guardian reuse/count question; Q64 answer/reward versus supposed item-set wording mismatch; Q67 Animal Paw hand-in versus Magical Armor reward-field mismatch; Daidara's registered full inventory reference was inaccessible in the last recorded check.
+- **Next task:** build a quest-item dependency crosswalk from existing evidence, then audit registered Daidara/Shiroku shop and equipment evidence. No new source discovery for this item/equipment pass.
+- **Change boundary:** research/documentation only. No canonical data, application/UI, tests, save structures, PRs, merges or deployment changed.
+
+---
+
 ## Practical guide research readiness audit — 2026-12-05
 
 - **Consolidated status:** [PRACTICAL_GUIDE_RESEARCH_READINESS.md](PRACTICAL_GUIDE_RESEARCH_READINESS.md).
