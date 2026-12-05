@@ -3384,3 +3384,85 @@ Category-level compatibility is not proof that an individual skill will be offer
 **Audit disposition:** all six profiles have profile-page corroboration for base stats, affinities and natural skill progression, with Kingu's Null Confuse/Null Panic label difference preserved. White Rider's fusion count remains explicitly method-sensitive. Card rows and category screens are reconciled. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
 
 **Next exact profile range:** continue with Anubis and Hariti (level 59), followed by Daisoujou and Mother Harlot (level 60). Preserve Kingu's naming discrepancy, White Rider's fallback count distinction and the shared evidence boundaries.
+
+
+## 62. Level 59–60 profile reconciliation — Anubis, Hariti, Daisoujou and Mother Harlot (2026-12-04)
+
+This pass continues in ascending base-level order using the pinned Golden data, approved MTWildwood/VelvetCalc P4G profile pages, and the existing card, fusion, inheritance and acquisition crosswalks. The known GameRiv dungeon-route disagreements for Hariti and Mother Harlot remain unresolved.
+
+### 62.1 Identity, stats, growth and affinities
+
+| Persona | Arcana / level | Inheritance | Base stats (St/Ma/En/Ag/Lu) | Growth steps (St/Ma/En/Ag/Lu) | Eight raw resistance positions |
+|---|---|---|---|---|---|
+| Anubis | Judgement / 59 | Light | 38 / 41 / 37 / 37 / 31 | 15 / 20 / 15 / 15 / 10 | `-----nS-` |
+| Hariti | Priestess / 59 | Recovery | 31 / 47 / 33 / 34 / 39 | 10 / 20 / 20 / 15 / 10 | `--nwsSS-` |
+| Daisoujou | Hierophant / 60 | Light | 34 / 45 / 40 / 30 / 41 | 15 / 20 / 20 / 15 / 20 | `-n---nw-` |
+| Mother Harlot | Empress / 60 | Electricity | 38 / 47 / 37 / 29 / 36 | 20 / 20 / 20 / 10 / 20 | `--srwwn-` |
+
+The pinned Golden records, MTWildwood P4G sections and VelvetCalc P4G pages agree on base stats, level, Arcana and seven gameplay affinities for all four. Growth-step vectors are extracted from the pinned `steps` arrays and are not independently corroborated by the profile pages. The eighth raw resistance position is Almighty and remains separate from the seven ordinary affinities.
+
+### 62.2 Natural skill progression and Golden-specific changes
+
+| Persona | Initial skills | Natural learned skills |
+|---|---|---|
+| Anubis | Hamaon; Makarakarn; Mudoon | 60 Poison Arrow; 61 Mustard Bomb; 62 Megidola; 64 Mahamaon; 65 Hama Boost |
+| Hariti | Diarahan; Bufudyne; Marakukaja | 61 Mediarahan; 62 Arrow Rain; 64 Samarecarm |
+| Daisoujou | Hamaon; Diarahan; Makarakarn | 62 Agidyne; 63 Endure Dark; 64 Mahamaon; 65 Hama Boost; 67 Samsara |
+| Mother Harlot | Maziodyne; Mamudoon | 62 Mudo Boost; 63 Foolish Whisper; 64 Resist Fire; 65 Ailment Boost |
+
+Golden-specific natural-skill changes already documented in section 52.3.1:
+
+- **Anubis — Poison Arrow:** Poison chance changes from 25% in base P4 to 45% in Golden.
+- **Anubis — Mustard Bomb:** Enervation chance changes from 15% to 25%.
+- **Anubis — Megidola:** SP cost changes from 32 to 24.
+- **Daisoujou — Mahamaon:** Light instant-kill chance changes from 40% to 60%.
+- **Daisoujou — Samsara:** Light instant-kill chance changes from 50% to 70%.
+- **Mother Harlot — Mamudoon:** Dark instant-kill chance changes from 40% to 60%.
+- **Mother Harlot — Foolish Whisper:** Silence chance changes from 30% to 40%.
+
+No natural skill in Hariti's listed progression appears in the 17-skill Golden override list.
+
+### 62.3 Skill Card crosswalk
+
+This reuses section 52.4. A Chagall donor is not necessarily the first acquisition route.
+
+| Persona | Card-listed natural skills (price / rank / Chagall donor) | No-card row |
+|---|---|---|
+| Anubis | Hamaon ¥50,000/R6/Throne 49; Makarakarn ¥80,000/R9/Lilith 53; Mudoon ¥50,000/R6/Loa 40; Poison Arrow ¥50,000/R6/Hitokoto-Nushi 41; Mustard Bomb ¥50,000/R6/Rangda 51; Megidola ¥70,000/R8/Decarabia 50; Mahamaon ¥60,000/R7/Anubis 64; Hama Boost ¥50,000/R6/Angel 9 | None |
+| Hariti | Diarahan ¥70,000/R6/Kikuri-Hime 52; Bufudyne ¥50,000/R6/Hariti 59; Marakukaja ¥25,000/R4/Parvati 40; Mediarahan ¥100,000/R9/Ishtar 71; Arrow Rain ¥60,000/R7/Abaddon 55; Samarecarm ¥60,000/R6/Kohryu 76 | None |
+| Daisoujou | Hamaon ¥50,000/R6/Throne 49; Diarahan ¥70,000/R6/Kikuri-Hime 52; Makarakarn ¥80,000/R9/Lilith 53; Agidyne ¥50,000/R6/Mara 62; Endure Dark ¥50,000/R6/Daisoujou 63; Mahamaon ¥60,000/R7/Anubis 64; Hama Boost ¥50,000/R6/Angel 9 | Samsara |
+| Mother Harlot | Maziodyne ¥60,000/R7/Kartikeya 67; Mamudoon ¥60,000/R7/Nebiros 63; Mudo Boost ¥50,000/R6/Mot 50; Foolish Whisper ¥15,000/R3/Mada 78; Resist Fire ¥50,000/R5/Mother Harlot 64; Ailment Boost ¥60,000/R7/Nozuchi 27 | None |
+
+“No-card” means no row in the registered comprehensive card catalogue, not direct North American Switch observation.
+
+### 62.4 Fusion, unlock and roster availability
+
+| Persona | Fusion classification | Recipe evidence | Registered roster availability |
+|---|---|---|---|
+| Anubis | Normal fusion | 2 two-Persona pairs: Michael + Satan; Trumpeter + Michael; protagonist level 59 minimum | Fusion |
+| Hariti | Normal fusion | 294 two-Persona pairs; easiest displayed pair Hokuto Seikun + Lachesis; protagonist level 59 minimum | Heaven; Magatsu Inaba |
+| Daisoujou | Normal fusion | 162 two-Persona pairs; easiest displayed pair Lilith + Raphael; protagonist level 60 minimum | Heaven; Magatsu Inaba |
+| Mother Harlot | Normal fusion | 195 two-Persona pairs; easiest displayed pair Quetzalcoatl + Suzaku; protagonist level 60 minimum | Heaven; Magatsu Inaba |
+
+The complete derived 49–55 normal recipe set is already recorded in `PERSONA_FUSION_RECIPE_RESEARCH_49_55.md`; the counts above are retained from the registered VelvetCalc and project recipe research. No recipe pairs were regenerated. The pinned Golden unlock map does not list a separate Social Link reward gate for these four.
+
+### 62.5 Inheritance-category screen and source disagreements
+
+| Persona | Category-screen result | Interpretation |
+|---|---|---|
+| Anubis | 7/8 category-compatible; Mudoon is blocked by the Light row | Category result only |
+| Hariti | 5/6 category-compatible; Arrow Rain is blocked by the Recovery row | Category result only |
+| Daisoujou | 8/8 category-compatible | Category result only |
+| Mother Harlot | 6/6 category-compatible | Category result only |
+
+Category compatibility is not proof that an individual skill will be offered in a particular fusion. Preserve the blocked skills in the profile record.
+
+**Hariti availability conflict:** GameRiv lists Magatsu Inaba only. The registered Golden roster and GameFAQs Vita dungeon pool list both Heaven and Magatsu Inaba. The GameFAQs pool directly corroborates the earlier Heaven entry. Retain GameRiv's narrower claim as a source discrepancy.
+
+**Mother Harlot availability conflict:** GameRiv lists Heaven and Magatsu Mandala; the registered Golden roster and GameFAQs Vita dungeon pool list Heaven and Magatsu Inaba. Preserve the Magatsu dungeon-name disagreement; do not silently normalize Magatsu Mandala to Magatsu Inaba.
+
+The IGN tie-breaker was not available in the existing-source retrieval pass. Do not begin a new source-discovery exercise or claim these route conflicts are resolved. Dungeon labels do not establish exact floors, encounter rates or guaranteed encounter conditions.
+
+**Audit disposition:** all four profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression. Card and fusion crosswalks are reconciled. The two dungeon-route conflicts remain open; growth values remain structured-source-only; and the shared direct-Switch, exact-floor and individual-skill inheritance limits remain. None is promoted to fully researched status. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
+
+**Next exact profile range:** continue in ascending order with Belphegor (level 61), then Jatayu (level 61), Byakko (level 62), Chernobog (level 62), Jinn (level 62) and Mara (level 62). Preserve Hariti and Mother Harlot's dungeon-route conflicts and the shared evidence boundaries.
