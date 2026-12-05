@@ -1,3 +1,17 @@
+## Rescue Tracker usability pass — 2026-12-05
+
+Implemented on the existing application and save system:
+
+- Added a dedicated Rescue Tracker page and Today/Daily Plan summary.
+- Reused the six existing rescue deadline dates from the calendar milestone data; no additional deadlines were invented.
+- Kept the December 22 conservative clear recommendation distinct from the December 24 absolute deadline.
+- Added save-persistent preparation, dungeon-progress, final-objective and rescue-confirmation checkboxes in an additive `rescueProgress` field.
+- Added upcoming/active and completed sections. There is deliberately no missed/failed status because the user expects to complete every rescue.
+- Preserved the seven-day future-detail boundary and legacy `state.rescued` compatibility.
+- Added smoke coverage for dates, deadline distinction, progress persistence, spoiler boundary and dashboard link.
+
+No new research source, quest/item catalogue or deployment was created.
+
 
 
 ## Daily Plan and Quest Journal usability pass — 2026-12-05

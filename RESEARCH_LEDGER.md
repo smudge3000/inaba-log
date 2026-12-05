@@ -298,3 +298,13 @@ A new chat should read the four core governing files and this ledger, then inspe
 - Kept Q16–17 floor discrepancies, Q21 reward mismatch and Q21–22 feeding-count disagreement unresolved.
 - Guardian/fish reuse and consumption remain unproven across Q15/Q20–22/Q60/Q67. No combined mandatory catch total is claimed.
 - Continue from the remaining item-bearing records in ITEM_ACQUISITION_RESEARCH_AUDIT.md section 9.5; no new source discovery or implementation work.
+
+
+### Rescue Tracker implementation — 2026-12-05
+
+- Reused the already-indexed rescue deadlines: June 4, July 9, August 12, October 5, November 20 and December 24.
+- Preserved December 22 as a conservative recommended dungeon-clear target for the December 24 absolute deadline, not a second hard deadline.
+- Other rescues have no earlier fixed recommended date recorded in the current milestone evidence; the UI advises clearing before the deadline without inventing a date.
+- Added an additive, date-keyed `rescueProgress` save field for preparation, dungeon exploration, final-objective and rescue-confirmation state. The legacy `state.rescued` flag remains compatible with the first indexed rescue.
+- No missed/failed status is modelled. Future dungeon/objective detail remains behind the seven-day boundary while deadline dates remain visible.
+- This is a UI/save-compatibility implementation, not new rescue research or a claim of direct Switch verification. No deployment was performed.

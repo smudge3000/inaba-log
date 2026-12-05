@@ -1,3 +1,14 @@
+# Rescue Tracker usability pass — 2026-12-05
+
+**TL;DR:** The guide now has a dedicated Rescue Tracker with date-based progress checklists, upcoming deadlines, a completed-rescue history and a small Today dashboard summary. The tracker has no missed/failed state. It keeps the seven-day future-detail boundary, reuses the existing deadline records, and preserves the legacy Kanji rescue flag and all existing save data.
+
+- Six already-indexed rescue deadlines are surfaced: June 4, July 9, August 12, October 5, November 20 and December 24.
+- December 22 is shown separately as the conservative recommended clear date for the December 24 absolute deadline. No unsupported earlier recommended dates are invented for other rescues.
+- Preparation, dungeon exploration, final-objective and rescue-confirmation checkboxes save in additive `rescueProgress` data.
+- Future dungeon/objective detail stays hidden until the date is within seven in-game days; deadline dates remain visible for planning.
+- The existing `state.rescued` flag remains compatible with the first indexed rescue. Existing quest/item records and other saved progress are unchanged.
+- No quest/item research was restarted and no deployment was performed.
+
 # Daily Plan and Quest Journal usability pass — 2026-12-05
 
 **TL;DR:** The Quest Journal now opens on an all-quests view instead of hiding unaccepted requests, and the Daily Plan now provides individual activity and Social Link checkboxes that save with existing progress. Normal character and Persona names remain visible; only identities explicitly tagged as major plot reveals are eligible for concealment. The seven-day future-detail boundary and existing save format remain intact.
