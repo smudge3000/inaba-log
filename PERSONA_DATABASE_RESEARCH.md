@@ -2836,3 +2836,119 @@ This is a profile-by-profile evidence and blocker reconciliation, not a completi
 - The existing profile, progression, recipe, acquisition, card and source evidence has been indexed against the same 60 forms rather than treated as disconnected bulk work.
 
 **Completion effect:** this closes the coverage-map/triage step, not the full research acceptance standard. No form is promoted to complete. Keep the batch at 0 fully researched. The prior 19 partially reviewed roster rows and 39 outstanding full row audits remain the formal completion counts; this section makes the evidence and blockers for the other rows explicit but does not claim their full checklist fields are complete. Overall coverage remains 113/205.
+
+
+## 56. Pinned Aqiu384 Golden data baseline and importer decoding (2026-12-04)
+
+This section formalizes the structured extraction source already used in section 52. It pins the exact upstream revision and blob SHAs, records the relevant importer/model behavior, and clarifies which compact fields can and cannot be interpreted safely. It is a documentation-only provenance update; it does not modify canonical app data.
+
+### 56.1 Pinned upstream revision and file manifest
+
+**Repository:** https://github.com/aqiu384/megaten-fusion-tool  
+**Upstream ref inspected:** `master`  
+**Pinned commit:** `0b207612f6cdcff092e62af16f5c355271a1d892`  
+**Data directory:** `src/app/p4/data/`
+
+Do not follow later changes to upstream `master` automatically. The commit above is the reproducible baseline for the existing structured cross-check unless a later revision is explicitly reviewed and recorded.
+
+| File | Blob SHA at pinned commit |
+|---|---|
+| `comp-config.json` | `f199eeb580e06752905d85aeda3f407b86f3e08a` |
+| `inheritance-types.json` | `7ec3b46dd36c3b1889a0caf79a9081648922b110` |
+| `demon-data.json` | `ee5af334e4f1043b89267b870bf37950d69370ae` |
+| `golden-demon-data.json` | `b2bafa36549a16f2a03ad25a0dbd520d2528d7c7` |
+| `party-data.json` | `cf07b6db9645b8d88d7759c186726892efc76e86` |
+| `golden-party-data.json` | `3a710bf14bc4807a1f6fcb31c400d34655a98bb2` |
+| `skill-data.json` | `7adb7a2c79ffb8213bbf57d494c274a282a9b1b1` |
+| `golden-skill-data.json` | `31fd86c3fa4bf2125c6451bd0ee7c66fa1730e76` |
+| `fusion-chart.json` | `b47aadd34f15d4ed4f46ad0526a031ca3d5a4202` |
+| `golden-fusion-chart.json` | `41d37cd8329ac98c7cc71ba78cf2fa480e5c0cf7` |
+| `special-recipes.json` | `917385a3edc38c53265160736f19d06cbc5bd6ee` |
+| `enemy-data.json` | `780b0bc63287b5cef7e8371a2d05e7c7681e10a8` |
+| `golden-enemy-data.json` | `05c028a7041783164120f0e71566520a410a1df9` |
+| `demon-unlocks.json` | `7a30e7986c5c4cd6e8f55e6d14c42ba84b47f050` |
+| `golden-demon-unlocks.json` | `e8359bdb1b26a2b47dfe748db9d4f9418e10d667` |
+
+### 56.2 Importer and model code pinned for interpretation
+
+The following code was inspected at the same upstream commit. Blob SHAs are recorded so the decoding notes can be reproduced independently.
+
+| File | Blob SHA |
+|---|---|
+| `src/app/p4/compendium.module.ts` | `f3dbebb07bdfffa5f919c9667418b472c25a61bd` |
+| `src/app/pq2/models/skill-importer.ts` | `9760965d148c28fa351cbe83dc21dee6d3b237a8` |
+| `src/app/compendium/data/skill-effects.json` | `8e512bf64a6a89bfbd01532bd65f5711ca31122a` |
+| `src/app/pq2/models.ts` | `9d0f8d6b225b1424c2ae61a4b7806e9b055c51be` |
+| `src/app/pq2/models/compendium.ts` | `21598aa0ed1bc72d11a0f18116192ef55999f0cb` |
+| `src/app/pq2/fusion-data.service.ts` | `c6c951aaadba622ac485cdb3ad82955d97a5be49` |
+| `src/app/compendium/bases/configurable-fusion-data.service.ts` | `d917cfefa79da79c4b99939dbbbfb6610708f526` |
+| `src/app/compendium/models/fusion-settings.ts` | `9addd559cb32b21cceb84f7c103ff346e8992c2f` |
+| `src/app/pq2/components/demon-entry.component.ts` | `9a7ae6774b1a762f20a400a0d9da1ad8062109c9` |
+| `src/app/compendium/components/demon-skills.component.ts` | `a21e80652ce0b22a3c781e0871a26c577f752d4f` |
+| `src/app/compendium/components/demon-stats.component.ts` | `00d4e5866fd8d30537284eb2d546dfa4441108c6` |
+| `src/app/compendium/components/demon-resists.component.ts` | `03bd42a7da8810025e38da3feaad4f2bfc6c34ea` |
+| `src/app/compendium/components/demon-inherits.component.ts` | `2d3204bbe38ee5c55333e08c57bdc72ff94c8e4d` |
+
+### 56.3 How the P4G compendium combines the files
+
+The P4G branch of `createCompConfig()` in `compendium.module.ts` establishes this assembly:
+
+- Persona records are supplied in order as base `demon-data.json`, Golden `golden-demon-data.json`, then Golden `golden-party-data.json`. The compendium model iterates those maps in order and assigns by Persona name; a later same-name record replaces an earlier record, while a new name is added.
+- Base P4 party records are used for the P4 configuration, not the P4G configuration. `golden-party-data.json` is the party dataset selected for P4G.
+- Skill records are built from `skill-data.json` and then `golden-skill-data.json`. The compendium model assigns by skill name in that order, so Golden rows replace matching base skill rows.
+- Enemy records are assembled from base enemy data followed by Golden enemy data.
+- P4G uses `golden-demon-unlocks.json`, not the base unlock list.
+- P4G uses `golden-fusion-chart.json`, not the base fusion chart.
+- `special-recipes.json`, `comp-config.json`, and `inheritance-types.json` are shared by the P4 and P4G configurations in this module.
+- The P4G configuration explicitly enables triple fusion, manual inheritance and Skill Cards, and sets the maximum skill slots to eight.
+
+The pinned files contain 187 base demon records and 205 Golden demon records. All 187 base names are present in the Golden map; the 187 matching records have no field differences in this snapshot, and Golden adds 18 names. The Golden demon map's maximum base level is 93, so every one of its 205 records falls within the requested level-100 ceiling.
+
+The party maps each contain seven named records. All seven Golden party records differ from their base-party counterpart in at least one field. These party records are a separate data layer, not additional keys inside the 205-record Golden demon map. Do not add them to or subtract them from the 205-record count without reconciling the project's roster definition. The seven records represent the party evolution-chain data and must remain crosswalked against the existing project roster and form notes; do not assume that the data file's record count is the count of individual forms.
+
+The Golden skill file contains 53 rows. All 53 names also occur in the 467-row base skill file, and all 53 differ in the compact `b` array. This is a structured base-versus-Golden override, not 53 additional skill names. The 17 natural skills in the active 49–70 batch with relevant Golden overrides remain enumerated in section 52.3.1.
+
+### 56.4 Compact Persona and resistance fields
+
+The importer/model code supports the following interpretations:
+
+- `stats` is the five-value base-stat array, ordered by `comp-config.json`'s `baseStats`: St, Ma, En, Ag, Lu.
+- `steps` is passed through as the Persona's `growths` array. The stats component displays each growth value with a percent sign. Do not treat `steps` as learned-skill levels.
+- `resists` is a positional string. Its eight positions follow `comp-config.json`'s `resistElems`: Physical, Fire, Ice, Electric, Wind, Light, Dark, Almighty. The model converts each character using the `resistCodes` map. The first seven are the ordinary Persona affinities used by the profile checklist; preserve Almighty separately.
+- `inheritance-types.json` maps each named inheritance type in `inherits` to a numeric ratio row. Its `elems` array supplies the column order. The compendium model turns those ratios into the inheritance/affinity vector. This is category-level compatibility data, not proof of individual-skill transfer.
+- In a Persona's `skills` object, each key is a skill name and its value is passed through as the skill's level/order value. The model marks values below 2 as initial for its internal skill-code calculation; the UI sorts and displays the original value. In the standalone demon records, the initial skills use fractional order values and naturally learned skills use their listed level. Retain the exact source value rather than guessing or normalizing it.
+
+### 56.5 Compact skill-row arrays
+
+The actual `importSkillRow()` and `skillRowToEffect()` functions define the positions. Do not interpret these arrays by guesswork.
+
+- `a`: `[skill name, element/category code, target]`.
+- `b`: `[rank, encoded cost, power, minimum hits, maximum hits, accuracy, critical rate, effect modifier]`.
+- `c`: `[effect label, effect-condition/template key, Chagall card donor]`.
+
+Additional importer rules:
+
+- A zero/empty rank is defaulted to 99 by `compendium.module.ts`; ranks above 89 are marked unique by the skill importer.
+- The cost field is encoded. The importer combines it with one of three `costTypes` constants; do not treat the raw second `b` value as a directly readable SP/HP amount.
+- The `FMT...` condition key is resolved through `skill-effects.json`. The effect modifier is then substituted into the selected template. Power, hit count, accuracy, critical rate and modifier are formatted by the importer.
+- A target of `-` is rendered as Self.
+- A third `c` value other than `-` is imported as a card donor. This is the Chagall donor field, not a complete statement of every acquisition route or first-acquisition method.
+
+### 56.6 Party-only fields that remain unresolved
+
+The Golden party records include fields such as `statsm`, `sesists`, `sfsists`, and skill values such as `5118` and `3417`. The inspected generic Persona import path consumes `stats`, `steps`, `resists`, and the `skills` map; it does not decode `statsm`, `sesists`, or `sfsists` into separate form profiles. The generic skill path preserves the supplied numeric skill value rather than explaining party-specific high-number encodings.
+
+Therefore:
+
+- Do not infer which stat/resistance arrays belong to which evolved form from field names alone.
+- Do not treat party-specific high-number skill values as natural level-up levels.
+- Keep the existing section 27 source-derived form notes separate.
+- Decode party-specific progression only after the relevant code path and field semantics are explicitly established. Until then, mark those fields unresolved rather than filling them by analogy.
+
+### 56.7 Research consequence and next work
+
+The structured baseline is now pinned and its relevant standalone Persona, skill, resistance and fusion fields are decoded from the actual importer/model code. Reuse it for extraction and targeted comparison; do not manually transcribe those same structured facts again.
+
+This does **not** complete the active 49–70 batch. The current reconciled status remains 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding, and 113/205 overall coverage. The next work is to close only the remaining profile checklist fields and named evidence gaps in the existing 49–70 batch. In particular, the structured JSON does not supply dungeon floors, encounter conditions, independent Switch verification, a complete individual-skill inheritance exception list, or full normal recipe-pair evidence for high-count results.
+
+After the 49–70 batch satisfies the full profile checklist, continue in ascending base-level order through the requested level-100 ceiling. Do not begin a new level band by skipping the unfinished 49–70 work. Preserve the existing 1–48 research, all 49–70 evidence, the 23-entry Rank-10 reward crosswalk, and the seven party evolution chains. No canonical data, app/UI, tests, save structures, PRs or deployments are authorized by this research update.
