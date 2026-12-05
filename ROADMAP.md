@@ -1,9 +1,9 @@
 ## Current site usability checkpoint — 2026-12-05
 
 Branch: `research/full-game-database-foundation`  
-Exact HEAD: `5cf68373727f03f0540f26ec9d92177495c77012`  
+Implementation commit: `5cf68373727f03f0540f26ec9d92177495c77012`  
 App/cache: **v0.8.29** / `inaba-web-v0829-month-grid-combat-dock-1`  
-Verification: GitHub Actions [#2652](https://github.com/smudge3000/p0gger0n1/actions/runs/47557329873) passed **1116/1116** on this exact HEAD.
+Verification: GitHub Actions [#2652](https://github.com/smudge3000/p0gger0n1/actions/runs/47557329873) passed **1116/1116** on the implementation commit; documentation checkpoint [#2653](https://github.com/smudge3000/p0gger0n1/actions/runs/47557401002) also passed **1116/1116** on exact docs commit `5d3a64e834a31426c964480710f1a5f116e5a06c`.
 
 - Replaced the long monthly date list with a compact, clickable seven-column grid. May stays partial (May 23–31); date selection, current-date indication and seven-day spoiler gating remain.
 - Added a mobile-only, thumb-reachable Combat dock for dungeon and weakness filters. It uses existing filters/data and hides while the navigation drawer is open.

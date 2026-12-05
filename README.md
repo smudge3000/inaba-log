@@ -6,7 +6,7 @@
 - Calendar months use a seven-column date grid with weekday labels, current/selected states and spoiler-safe date summaries. May remains a partial May 23–31 calendar; no earlier dates are invented.
 - Combat adds a mobile-only bottom control dock for dungeon selection and weakness filters. It reuses the existing filters and enemy data; the regular search and desktop controls remain.
 - No game data, research classifications, save schema, localStorage keys or existing player progress were changed. The service-worker cache was bumped with the app version.
-- GitHub Actions **#2652** passed **1116/1116** on exact HEAD `5cf68373727f03f0540f26ec9d92177495c77012`: https://github.com/smudge3000/p0gger0n1/actions/runs/47557329873
+- GitHub Actions **#2652** passed **1116/1116** on the implementation commit `5cf68373727f03f0540f26ec9d92177495c77012`; the follow-up documentation checkpoint was also verified by **#2653**, passing **1116/1116** on exact docs commit `5d3a64e834a31426c964480710f1a5f116e5a06c`: https://github.com/smudge3000/p0gger0n1/actions/runs/47557401002.
 - November and December research are **CLOSED**. This pass does not reopen either month, restart the 69-quest audit or create another item catalogue.
 - Published GitHub Pages remains **v0.8.25**. v0.8.29 is not deployed. PR #87 remains separate and untouched; no merge or Pages publication was made in this pass.
 
