@@ -288,3 +288,15 @@ A targeted follow-up compared the FAQ's indexed-only positive date mentions agai
 The Neoseeker FAQ itself remains inaccessible directly, and its excerpt does not establish platform/build or contributor attribution. RPG Site and Final Weapon are directly inspected secondary English guides with platform/build unstated; the additional GameFAQs corroboration for Q56 is explicitly Vita-labelled. None is direct North American Switch evidence.
 
 **Disposition:** this resolves how to weight the date claims for practical research notes, not a formal Switch verification. Preserve the conflicting Neoseeker excerpt in provenance; do not modify canonical quest records, formal December classifications or closure status.
+
+
+### December 17 / December 21 night-candidate cross-check — 2026-12-05
+
+A targeted comparison against the already-registered `megaten-golden-calendar` availability matrix adds a second source for the two Neoseeker night lists that had no overlap with the existing candidate arrays:
+
+- **December 17:** Neoseeker's indexed-only FAQ excerpt lists Tower and Fortune at night. The directly inspected calendar marks Tower, Fortune and Hanged Man at night. Both Neoseeker candidates are supported; the calendar includes one additional candidate.
+- **December 21:** Neoseeker's indexed-only FAQ excerpt lists Devil, Fortune and Chariot at night. The calendar marks the same three at night, an exact match.
+
+The calendar legend defines these as Social Link day/night availability entries. Its page warns that it is based on the Japanese P4G complete guidebook and that dates/availability can be inaccurate or conditional. Neoseeker remains inaccessible directly, and its December excerpt is indexed-only with platform/build and contributor attribution unestablished.
+
+**Disposition:** the two no-overlap cases against the pre-existing arrays now have positive corroboration from another registered reference: partial for December 17 and exact for December 21. This does not prove either list exhaustive, resolve the existing arrays' differences, establish universal availability, or justify changing canonical candidates or formal classifications. Preserve source-specific lists and do not treat omitted candidates as verified no-entry. No canonical data, central aggregates, UI, tests or save structures changed.
