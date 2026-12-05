@@ -1,3 +1,17 @@
+# Current quest research checkpoint — 2026-12-05
+
+**TL;DR:** The 69-quest research is now documented well enough to begin the site phase after the user authorizes that switch. The work did not turn source disagreements into false certainty: dates, prerequisites, deadlines, item routes and platform limits that remain disputed are listed as such.
+
+- Availability and access summary: Q1–22 in the early follow-ups; Q23–69 in the full-list handoff table in [QUEST_RESEARCH_AUDIT.md](QUEST_RESEARCH_AUDIT.md).
+- Item dependencies: all item-bearing quest routes identified in the current registered sources are crosswalked in [ITEM_ACQUISITION_RESEARCH_AUDIT.md](ITEM_ACQUISITION_RESEARCH_AUDIT.md); quiz/dialogue/task-only quests are explicitly marked as no-item cases.
+- Site direction: extend the existing Quest Journal, Daily Plan and Inventory. Do not create a duplicate quest or item catalogue.
+- Evidence limits remain visible: there is no direct North American Switch capture for the full quest guide claims, and named date/prerequisite/reward/floor/consumption disagreements remain unresolved.
+- No new sources were discovered or added. No canonical data, application code, UI, tests, save structures, PRs, merge or deployment changed in this research pass.
+
+The next phase is site implementation only when the user explicitly authorizes the transition. Research files are the evidence authority; use them rather than repeating the 69-quest review.
+
+---
+
 ## Required quest availability and site visibility audit — 2026-12-05
 
 Quest research is not complete until all 69 quests have been checked for earliest supported acceptance date, giver/location, quest prerequisites and non-quest access conditions, completion requirements, deadline/acceptance window, and source uncertainty. The same information must ultimately be visible in the existing site. See [QUEST_RESEARCH_AUDIT.md](QUEST_RESEARCH_AUDIT.md) and [ITEM_ACQUISITION_RESEARCH_AUDIT.md](ITEM_ACQUISITION_RESEARCH_AUDIT.md) for the coverage inventory and remaining gaps.
