@@ -3466,3 +3466,92 @@ The IGN tie-breaker was not available in the existing-source retrieval pass. Do 
 **Audit disposition:** all four profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression. Card and fusion crosswalks are reconciled. The two dungeon-route conflicts remain open; growth values remain structured-source-only; and the shared direct-Switch, exact-floor and individual-skill inheritance limits remain. None is promoted to fully researched status. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
 
 **Next exact profile range:** continue in ascending order with Belphegor (level 61), then Jatayu (level 61), Byakko (level 62), Chernobog (level 62), Jinn (level 62) and Mara (level 62). Preserve Hariti and Mother Harlot's dungeon-route conflicts and the shared evidence boundaries.
+
+
+## 63. Level 61–62 profile reconciliation — Belphegor, Jatayu, Byakko, Chernobog, Jinn and Mara (2026-12-04)
+
+This pass continues the ascending 49–70 profile audit using the pinned Golden data, registered MTWildwood/VelvetCalc P4G pages, and existing card/fusion/inheritance/acquisition crosswalks.
+
+### 63.1 Identity, stats, growth and affinities
+
+| Persona | Arcana / level | Inheritance | Base stats (St/Ma/En/Ag/Lu) | Growth steps (St/Ma/En/Ag/Lu) | Eight raw resistance positions |
+|---|---|---|---|---|---|
+| Belphegor | Devil / 61 | Electricity | 40 / 48 / 42 / 39 / 21 | 15 / 20 / 15 / 15 / 10 | `---d-wr-` |
+| Jatayu | Sun / 61 | Wind | 38 / 44 / 35 / 48 / 25 | 10 / 15 / 10 / 20 / 15 | `---wdSS-` |
+| Byakko | Temperance / 62 | Ice | 47 / 32 / 35 / 49 / 30 | 20 / 10 / 10 / 20 / 10 | `-wdn-nS-` |
+| Chernobog | Jester / 62 | Dark | 46 / 47 / 32 / 35 / 33 | 15 / 15 / 10 / 10 / 10 | `s---w-n-` |
+| Jinn | Magician / 62 | Fire | 37 / 51 / 38 / 39 / 28 | 15 / 20 / 15 / 15 / 15 | `-d-w-SS-` |
+| Mara | Tower / 62 | Fire | 44 / 35 / 48 / 36 / 30 | 20 / 15 / 15 / 10 / 15 | `-d--swr-` |
+
+The pinned Golden records, MTWildwood P4G sections and VelvetCalc P4G pages agree on base stats, level, Arcana and seven gameplay affinities. Growth-step vectors are extracted from the pinned `steps` arrays and are not independently corroborated by the profile pages. The eighth raw resistance position is Almighty and remains separate from the seven ordinary affinities.
+
+### 63.2 Natural skill progression and Golden-specific changes
+
+| Persona | Initial skills | Natural learned skills |
+|---|---|---|
+| Belphegor | Maziodyne; Evil Smile | 63 Marakunda; 64 Fear Boost; 65 Old One; 66 Enervate Boost; 67 Elec Amp |
+| Jatayu | Garudyne; Null Confuse* | 62 Amrita; 64 Growth 3; 65 Repel Elec; 66 Magarudyne |
+| Byakko | Bufudyne; Deathbound; High Counter | 64 Auto-Sukukaja; 66 Amrita; 67 Ice Amp; 68 Mabufudyne |
+| Chernobog | Mamudoon; Rainy Death; Tetra Break | 64 Myriad Arrows; 66 Resist Wind; 68 Megidola; 69 Invigorate 3 |
+| Jinn | Agidyne; Foolish Whisper | 65 Resist Physical; 66 Fire Boost; 67 Null Physical; 68 Valiant Dance |
+| Mara | Agidyne; Blight | 63 Power Charge; 64 Makarakarn; 66 Absorb Physical; 67 Fire Amp |
+
+Golden-specific natural-skill changes already enumerated in section 52.3.1:
+
+- **Belphegor — Evil Smile:** Fear chance changes from 30% in base P4 to 40% in Golden.
+- **Belphegor — Old One:** Enervation chance changes from 30% to 50%.
+- **Chernobog — Megidola:** SP cost changes from 32 to 24.
+- **Jinn — Foolish Whisper:** Silence chance changes from 30% to 40%.
+- **Jinn — Valiant Dance:** Rage chance changes from 30% to 40%.
+- **Mara — Blight:** Poison chance changes from 15% to 30%.
+
+No natural skill in Jatayu or Byakko's listed progression appears in the 17-skill Golden override list.
+
+**Jatayu naming discrepancy:** the pinned Golden record and VelvetCalc call the level-61 skill **Null Confuse**; MTWildwood calls it **Null Panic**. The pinned skill-name catalogue contains Null Confuse and no Null Panic row. Preserve the naming difference rather than silently renaming the structured entry.
+
+### 63.3 Skill Card crosswalk
+
+This reuses section 52.4. A Chagall donor is not necessarily the first acquisition route.
+
+| Persona | Card-listed natural skills (price / rank / Chagall donor) | No-card row |
+|---|---|---|
+| Belphegor | Maziodyne ¥60,000/R7/Kartikeya 67; Evil Smile ¥15,000/R3/Incubus 28; Marakunda ¥25,000/R4/Belphegor 63; Old One ¥15,000/R3/Alraune 41; Elec Amp ¥80,000/R7/Suparna 83 | Fear Boost; Enervate Boost |
+| Jatayu | Garudyne ¥50,000/R6/Garuda 57; Amrita ¥40,000/R5/Scathach 81; Growth 3 ¥70,000/R8/Saturnus 79; Magarudyne ¥60,000/R7/Jatayu 66 | Null Confuse; Repel Elec |
+| Byakko | Bufudyne ¥50,000/R6/Hariti 59; Deathbound ¥60,000/R7/Thor 65; High Counter ¥50,000/R6/Uriel 60; Auto-Sukukaja ¥60,000/R7/Makami 29; Amrita ¥40,000/R5/Scathach 81; Ice Amp ¥80,000/R7/Skadi 56; Mabufudyne ¥60,000/R7/Byakko 68 | None |
+| Chernobog | Mamudoon ¥60,000/R7/Nebiros 63; Rainy Death ¥70,000/R8/Siegfried 68; Tetra Break ¥70,000/R8/Sui-Ki 60; Myriad Arrows ¥70,000/R8/Mahakala 78; Resist Wind ¥50,000/R5/Chernobog 66; Megidola ¥70,000/R8/Decarabia 50; Invigorate 3 ¥90,000/R8/Satan 78 | None |
+| Jinn | Agidyne ¥50,000/R6/Mara 62; Foolish Whisper ¥15,000/R3/Mada 78; Resist Physical ¥70,000/R6/Jinn 65; Fire Boost ¥18,000/R3/Hua Po 30; Valiant Dance ¥15,000/R3/Mothman 33 | Null Physical |
+| Mara | Agidyne ¥50,000/R6/Mara 62; Blight ¥70,000/R8/Pabilsag 51; Power Charge ¥90,000/R8/Yoshitsune 75; Makarakarn ¥80,000/R9/Lilith 53; Absorb Physical ¥300,000/R10/Shuffle Time only; Fire Amp ¥80,000/R7/Black Frost 42 | None |
+
+“No-card” means no row in the registered comprehensive card catalogue, not direct North American Switch observation. Absorb Physical has a Shuffle Time card entry but no Chagall donor; keep it distinct from a no-card skill.
+
+### 63.4 Fusion, unlock and roster availability
+
+| Persona | Fusion classification | Recipe evidence | Registered roster availability |
+|---|---|---|---|
+| Belphegor | Normal fusion | 159 two-Persona pairs; easiest displayed pair Skadi + Suzaku; protagonist level 61 minimum | Heaven; Magatsu Inaba |
+| Jatayu | Normal fusion | 281 two-Persona pairs; easiest displayed pair Mot + Kurama Tengu; protagonist level 61 minimum | Heaven; Magatsu Inaba |
+| Byakko | Normal fusion | 161 two-Persona pairs; easiest displayed pair Skadi + Taowu; protagonist level 62 minimum | Magatsu Inaba |
+| Chernobog | Normal fusion; added in Golden | 4 two-Persona pairs; easiest displayed pair Kumbhanda + Seiten Taisei; protagonist level 62 minimum | Magatsu Inaba; Hollow Forest |
+| Jinn | Normal fusion | 380 two-Persona pairs; easiest displayed pair Cu Chulainn + Kikuri-Hime; protagonist level 62 minimum | Magatsu Inaba |
+| Mara | Normal fusion | 6 two-Persona pairs; easiest displayed pair Abaddon + Masakado; protagonist level 62 minimum | Fusion |
+
+The full derived 49–55 recipe set is already recorded in `PERSONA_FUSION_RECIPE_RESEARCH_49_55.md`; no recipe pairs were regenerated. Chernobog is a Golden-added Jester Persona but remains a normal-fusion result, not a fixed special fusion. The pinned Golden unlock map does not list a separate Social Link reward gate for these six.
+
+Dungeon labels do not establish exact floors, encounter rates or guaranteed encounter conditions.
+
+### 63.5 Inheritance-category screen and remaining evidence gaps
+
+| Persona | Category-screen result | Interpretation |
+|---|---|---|
+| Belphegor | 7/7 category-compatible | Category result only |
+| Jatayu | 6/6 category-compatible | Category result only |
+| Byakko | 7/7 category-compatible | Category result only |
+| Chernobog | 7/7 category-compatible | Category result only |
+| Jinn | 6/6 category-compatible | Category result only |
+| Mara | 6/6 category-compatible | Category result only |
+
+Category compatibility is not proof that an individual skill will be offered in a particular fusion. Preserve Jatayu's Null Confuse/Null Panic naming difference separately from the category result.
+
+**Audit disposition:** all six profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression, with Jatayu's naming difference retained. Card and fusion crosswalks are reconciled. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
+
+**Next exact profile range:** continue with White Rider's later form? No — White Rider is already covered at level 58. Continue in ascending base-level order with the remaining level-63–64 profiles: Yurlungur (69 is not in this range), then the actual roster entries at levels 63–64 after checking the pinned roster; do not infer the next range from skill-card donor levels.
