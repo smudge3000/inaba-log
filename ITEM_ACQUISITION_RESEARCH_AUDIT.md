@@ -52,7 +52,7 @@ Enemy/floor information is embedded in the application and existing dungeon refe
 
 Existing source notes cover portions of Shiroku Store/Pub, Yomenaido, Croco Fur, Tanaka's Amazing Commodities and Daidara. These are not equivalent to a complete dated inventory.
 
-The registered Daidara Metalworks reference was recorded as unavailable/offline when checked on 2026-12-03. Its absence cannot be used to infer missing stock or to complete an item-by-item equipment inventory.
+Historical note: the registered Daidara Metalworks reference was unavailable/offline on 2026-12-03; it re-opened successfully on 2026-12-05. See section 10 for the now-accessible equipment/material/price table and current crosswalk.
 
 ### Structural conclusion
 
@@ -110,7 +110,7 @@ These are repository-level inconsistencies to investigate before any canonical d
 
 The existing evidence establishes the important mechanic that selling specific materials can unlock equipment. Quest chains Q31, Q34, Q47 and Q66 provide practical examples.
 
-**Not yet established as a complete reference:** every weapon/armor item, its material requirements, quantities, unlock trigger, purchase price, stock state and any special route. The registered Daidara page was inaccessible in the last recorded check. Do not invent a full inventory from the quest examples.
+**Not yet established as a complete reference:** a source-level equipment/material/price catalogue is now available from the registered Daidara page (re-opened 2026-12-05). Quest-linked rows are reconciled in section 10; full item-by-item integration, independent corroboration and direct Switch verification remain outstanding.
 
 ### Shiroku Pub and Store
 
@@ -132,7 +132,7 @@ Croco Fur has dated item additions and platform/source conflicts. Souzai Daigaku
 | Quest item acquisition routes | Present for many quests in core objectives and 43 supplemental guidance entries | Partially researched |
 | Quest item to enemy/floor cross-reference | Embedded in text and enemy records; not comprehensively linked | Research + data integration |
 | Multi-step exchange chains | Several detailed examples exist (Q31, Q47, Q66, Q67) | Partially researched + data integration |
-| Daidara equipment catalogue | Material-unlock mechanic and selected quest examples exist; full inventory source was inaccessible in last check | Research gap |
+| Daidara equipment catalogue | Registered equipment/material/price table now accessible; quest-linked rows reconciled, full item integration remains | Research gap |
 | Shiroku Pub exchange catalogue | Selected exchanges and quest-specific routes exist | Research/reconciliation gap |
 | Croco Fur, Souzai and other shop inventories | Selected dates/items exist; no complete reconciled catalogue | Research gap |
 | Item identity and aliases | Some names appear in source-specific conflicting forms | Research/data-normalization gap |
@@ -158,7 +158,7 @@ For each quest-linked item, record:
 
 Start with the cross-system chains Q31, Q34, Q37–38, Q47/Q51, Q54, Q60–61 and Q66–67, then reconcile the remaining item-bearing quests. This is a bounded crosswalk of existing evidence, not a restart of all 69 quest research.
 
-After that, audit the registered Daidara and Shiroku shop evidence for complete equipment/exchange dependencies. If a required registered page remains inaccessible, record the exact limitation and do not replace it with newly discovered sources under this pass's source policy.
+The registered Daidara and Shiroku pages have now re-opened; continue by linking all quest-shared materials to their equipment/exchange rows and preserving unknown availability/repeatability. Do not replace these registered sources with newly discovered sources under this pass's source policy.
 
 ## 7. Implementation boundary
 
@@ -216,11 +216,11 @@ This pass converts existing quest prose into explicit dependency relationships. 
 | Q63 | Golden Chain; retained materials | 3 | Minotaur II, Magatsu Mandala 6F | Requires Q48; retain all three for Ms. Nakayama; reward ¥65,000 | Core record says retain three; no repeatability/drop-rate evidence |
 | Q64 | Uruguay; quiz answer, not an acquisition item; Soul Food is reward | 3 Soul Food reward | Answer the quiz; no item collection route is established | Requires Q55; reward is three Soul Food | Supplemental guidance's “Uruguay / Soul Food x3 item set” conflicts with the core objective/reward fields. Do not treat Uruguay as an item or Soul Food as a requested item |
 | Q66 | Bloody Hide; Daidara unlock material; Vidar's Boots; apprentice exchange; Animal Slippers | 8 hides; 1 boots; 1 slippers | Sell eight Bloody Hides to Daidara to unlock Vidar's Boots; buy the boots; trade to Practice Building apprentice for Animal Slippers | Requires Q65; return Animal Slippers to Kashiwagi for Fighter Armor | The material-to-equipment-to-trade-to-hand-in chain is established, but the current core record does not identify the Bloody Hide enemy/floor, price, or repeatability. Do not invent those fields |
-| Q67 | Samegawa Guardian → Mondo Stone → Animal Paw; Magical Armor is reward | 1 Guardian + 8 Magatsu Xandrite → 1 Mondo Stone + 1 Animal Paw | Trade a Guardian at Shiroku Pub for Mondo Stone; exchange Mondo Stone with eight Magatsu Xandrite for Animal Paw | Requires Q66; hand in Animal Paw to Kashiwagi; Magical Armor is the quest reward | Animal Paw is not a second reward. Whether Q60's Guardian can serve this exchange or a second fish is needed remains unresolved; do not assume reuse. Exchange repeatability and stock/access conditions need further evidence |
+| Q67 | Samegawa Guardian → Mondo Stone → Animal Paw; Magical Armor is reward | 1 Guardian + 8 Magatsu Xandrite → 1 Mondo Stone + 1 Animal Paw | Trade the Samegawa Guardian to the Lady in White at Tatsuhime Shrine at night for Mondo Stone; take Mondo Stone + 8 Magatsu Xandrite to Shiroku Pub at night for Animal Paw | Requires Q66; hand in Animal Paw to Kashiwagi; Magical Armor is the quest reward | Animal Paw is an exchange output shown to the quest giver; whether it is additionally counted as a quest reward remains disputed. Whether Q60's Guardian can serve this exchange or a second fish is needed remains unresolved; do not assume reuse. Exchange repeatability and stock/access conditions need further evidence |
 
 ### 8.4 Shared item and quantity ledger
 
-- **Samegawa Guardian:** Q60's Daidara presentation and Q67's Pub trade are distinct actions. Until consumption/reuse is established, plan them as separate dependencies. With Q15's River Guardian now included as a possible alias, up to three separate fish may be needed if Q15, Q60 and Q67 each consume one; this is a conditional planning scenario, not a verified total.
+- **Samegawa Guardian:** Q15's Sea Rod trade, Q60's Daidara presentation and Q67's Lady-in-White trade are distinct actions. Until consumption/reuse is established, plan them as separate dependencies. With Q15's River Guardian now treated as a strongly supported alias of Samegawa Guardian, up to three separate fish may be needed if Q15's Sea Rod trade, Q60's Daidara presentation and Q67's Lady-in-White trade each consume one; this is a conditional planning scenario, not a verified total.
 - **Magatsu Xandrite:** Q67 needs eight for the Animal Paw exchange. The separate Pub standing-stock table lists other exchanges using this jewel; do not count those as Q67 requirements or assume a single jewel stack is sufficient for multiple purchases.
 - **Power Castle drops:** Q47's eight Power Rocks and Q51's Fine Coal are state-dependent, not freely farmable in any order. The hand-in of Q47 is the safe boundary before Q51 acceptance.
 - **Daidara unlock materials:** Golden Cloth ×6, Thick Hide ×5 or ×10, Power Rock ×8 and Bloody Hide ×8 are not quest hand-in items. They are sold to unlock separate equipment, which must then be purchased and sometimes exchanged before the quest hand-in.
@@ -231,7 +231,7 @@ This pass converts existing quest prose into explicit dependency relationships. 
 
 **Daidara Metalworks:** The material-sale unlock mechanic is demonstrated by Q31 (6 Golden Cloth → Iai Katana), Q34 (Thick Hides → Hard Boots), Q47 (8 Power Rocks → Invincible Mini) and Q66 (8 Bloody Hides → Vidar's Boots). These are quest-linked examples, not a full equipment catalogue. Historical status: the registered megatenDaidaraGolden page was unavailable/offline on 2026-12-03; it re-opened on 2026-12-05. Section 10 now reconciles all quest-linked rows and their prices. The page's full catalogue still needs item-by-item integration and independent/platform verification.
 
-**Shiroku Pub:** The registered megatenShirokuGolden table includes six April 18 exchange options and their jewel requirements; later notes include June 6 exchanges and a June 10 stock-date marker whose item-level inventory remains unresolved. Q67 adds the Guardian → Mondo Stone → Animal Paw route and an eight-Magatsu-Xandrite input. Keep Pub bug-trade evidence (April 19) separate from the jewel-exchange availability claim (April 20). The registered page now exposes all 34 listed exchange outputs, costs and stock markers; section 10 transcribes the table. Availability remains unknown for rows marked '?', and repeatability/quantity limits are not stated.
+**Shiroku Pub:** The registered megatenShirokuGolden table includes six April 18 exchange options and their jewel requirements; later notes include June 6 exchanges and a June 10 stock-date marker whose item-level inventory remains unresolved. Q67 adds the Samegawa Guardian → Lady in White (night) → Mondo Stone → Shiroku Pub (night) → Animal Paw route and an eight-Magatsu-Xandrite input. Keep Pub bug-trade evidence (April 19) separate from the jewel-exchange availability claim (April 20). The registered page now exposes all 34 listed exchange outputs, costs and stock markers; section 10 transcribes the table. Availability remains unknown for rows marked '?', and repeatability/quantity limits are not stated.
 
 **Other shops:** Croco Fur's Cleaning Uniform date/requirement claims remain platform-conflicted; Souzai Daigaku supplies Q54's three Steak Skewers; Junes supplies the Barrier Corn Seedling for Q38; Tanaka's Amazing Commodities lists Inaba Trout offers on June 5 and September 11, with one-set-per-offer rules. These are item-specific examples, not a reconciled full stock/price history. Missing date rows do not prove a shop had no stock.
 
@@ -241,7 +241,7 @@ This crosswalk reuses only sources already registered in SOURCES.md. RPG Site an
 
 ### 8.7 Remaining crosswalk work and classification
 
-**Research gaps:** exact item-drop floors/conditions and repeatability where sources are silent; Q34's five-versus-ten Thick Hide requirement; Q60 Guardian weather/time/consumption and Q15/Q60/Q67 combined count; Q66 Bloody Hide enemy/floor; Q67 exchange repeatability and stock/access conditions; Q38 seedling quantity/yield; item-drop floors for Daidara materials not covered by existing sources; Guardian alias/consumption/repeatability; Pub availability for rows marked '?'; and remaining item-bearing quest claims not yet transcribed into this crosswalk.
+**Research gaps:** exact item-drop floors/conditions and repeatability where sources are silent; Q34's five-versus-ten Thick Hide requirement; Q60 Guardian weather/time/consumption and Q15/Q60/Q67 combined count; Q66 Jotun of Blood floor conflict (RPG Site Heaven 8F; GameRiv Heaven 8–9F); Q67 exchange repeatability and stock/access conditions; Q38 seedling quantity/yield; item-drop floors for Daidara materials not covered by existing sources; Guardian alias/consumption/repeatability; Pub availability for rows marked '?'; and remaining item-bearing quest claims not yet transcribed into this crosswalk.
 
 **Data-integration gaps:** stable item identity/alias links; shared-item dependency edges across quests and equipment; separation of requested item, intermediate exchange input/output, sale-to-unlock material, purchased equipment, hand-in and final reward; and explicit state/order constraints for Q47/Q51 and Q60/Q67. These facts exist in prose but not as a complete relationship model.
 
@@ -282,7 +282,7 @@ Do not confuse an enemy encounter floor with a quest-item drop floor, chest floo
 
 ### 9.3 Shiroku Pub exchange evidence itemized
 
-The existing registered Shiroku Pub page provides the following **partial** exchange inventory. These are inputs for Pub exchange, not quest hand-ins unless a separate quest chain explicitly uses the resulting item.
+The existing registered Shiroku Pub page provides a full listed exchange table of 34 outputs, inputs and stock markers; section 10 transcribes it. These are Pub exchange outputs, not quest hand-ins unless a separate quest chain explicitly uses the resulting item.
 
 | Stock update | Exchange output | Required inputs | Evidence boundary |
 |---|---|---|---|
@@ -386,7 +386,7 @@ The registered Shiroku Pub page now exposes a full exchange table. It lists 34 o
 | October 6 | Water Gun | 5 Sphalerite + 1 Masuda Stone |
 | October 6 | Machine Pistol | 5 Rainbow Quartz + 3 Yazu Stone |
 
-**Q67 is now materially reconciled:** Animal Paw is explicitly listed as a Shiroku Pub exchange output available July 11, costing 8 Magatsu Xandrite + 1 Mondo Stone. Q67's quest route obtains the Mondo Stone by trading a Guardian at the Pub, then exchanges the Mondo Stone and eight Magatsu Xandrite for Animal Paw. The Pub output is therefore available months before Q67's January request; July 11 is a shop-stock date, not the quest acceptance date. Animal Paw is the hand-in item; Magical Armor remains the quest reward.
+**Q67 is now materially reconciled:** Animal Paw is explicitly listed as a Shiroku Pub exchange output available July 11, costing 8 Magatsu Xandrite + 1 Mondo Stone. Q67's quest route obtains the Mondo Stone by trading a Guardian at the Pub, then exchanges the Mondo Stone and eight Magatsu Xandrite for Animal Paw. The Pub output is therefore available months before Q67's January request; July 11 is a shop-stock date, not the quest acceptance date. Animal Paw is the exchange output shown to Kashiwagi; RPG Site includes it in the reward summary while GameRiv/Final Weapon list Magical Armor only.
 
 **Mondo Stone is a shared exchange input:** the table also lists Santa Fan (May 1) and Happy Maracas (availability unknown) with the same 8 Magatsu Xandrite + 1 Mondo Stone cost. A Mondo Stone obtained from a Guardian is therefore not automatically reserved for Animal Paw. If Q67 is a goal, do not spend that Mondo Stone on another output first. The table's availability field does not establish repeatability or unlimited purchase quantity.
 
@@ -404,6 +404,18 @@ The Q15 River Guardian, Q60 Samegawa Guardian and Q67 Pub Guardian may be the sa
 - **Still a research gap:** item-drop enemy/floor conditions for materials without registered claim-level support; Bloody Hide enemy/floor; Q38 seedling yield; Guardian alias/consumption/repeatability; Pub entries marked unknown availability; exact repeatability/stock limits; direct North American Switch confirmation.
 - **Still a data-integration gap:** link the newly accessible Daidara rows to the quest-item nodes, calculate conditional shared-material totals, link the 34 Pub outputs to jewel/bug/Guardian acquisition routes, and preserve shop date versus purchase state.
 - **Still a presentation gap:** surface these dependencies in the existing quest/inventory/shop experience without building a duplicate item catalogue or exposing spoilers outside the user's seven-day boundary.
+
+## 11. Guardian and late quest route correction — 2026-12-05
+
+The already-registered sources now allow a more exact route description and require several earlier provisional statements to be corrected.
+
+- **Guardian identity:** Q60's registered Megami Tensei Wiki page calls the fish the Guardian of the Samegawa River; Q67's registered quest guide calls it a Samegawa Guardian; Q15's route calls it the River Guardian. Treat these as strongly supported source aliases for the same fish, while retaining each source's wording. The unresolved question is consumption/reuse, not whether the names refer to the same river fish.
+- **Q67 Mondo Stone route:** the Guardian is traded to the Lady in White near the Shrine entrance at night for Mondo Stone. The player then takes Mondo Stone and eight Magatsu Xandrite to Shiroku Pub at night for Animal Paw. The Guardian is **not** traded at the Pub. The Pub table lists Animal Paw stock from July 11, with the exact eight-Xandrite + one-Mondo-Stone cost.
+- **Q67 reward field:** RPG Site's quest summary lists Magical Armor and Animal Paw in its reward line, while GameRiv and Final Weapon list Magical Armor as the reward and describe Animal Paw as the acquired weapon shown to Kashiwagi. The working lifecycle is exchange output → show/hand-in action → Magical Armor reward; retain the RPG Site reward-column wording as a source conflict rather than silently treating the canonical field as settled.
+- **Q60 fishing conditions:** RPG Site lists rainy days, December, snowy days or January nights; GameRiv reduces this to rainy day; the registered Megami Tensei Wiki quest page gives the Inaba Jewel Beetle bait and Samegawa River but states no weather restriction. This is a source disagreement, not evidence that any source's omitted conditions are false.
+- **Q66 Bloody Hide source:** RPG Site identifies Jotun of Blood on Heaven 8F; GameRiv lists Heaven 8–9F. Both support eight Bloody Hides and the Daidara Vidar's Boots unlock. Keep the floor band disputed; the enemy itself is no longer an unknown.
+- **Guardian planning quantity:** Q15 trades the River Guardian for Sea Rod; Q60 presents Samegawa Guardian to Daidara for Guardian weapon; Q67 trades Samegawa Guardian to the Lady in White for Mondo Stone. If all three actions consume the fish, a player pursuing all three needs three separate catches. Q60's “show” wording does not establish consumption, and repeatable catch conditions are not fully settled, so three is a conditional plan, not a verified mandatory total.
+
 
 ## Repository checkpoint
 
