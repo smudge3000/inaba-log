@@ -2,7 +2,7 @@
 
 The existing UI now presents monthly date records in a compact seven-column grid and provides a mobile one-hand Combat dock for area and weakness filters. The May view remains a partial May 23–31 grid. The implementation reuses existing calendar records, combat data and filter state; it introduces no new game claims, sources or research classifications. No save schema/localStorage migration was made. The app/cache version is v0.8.29.
 
-**Verification:** GitHub Actions #2652 passed 1116/1116 on implementation commit `5cf68373727f03f0540f26ec9d92177495c77012`; documentation checkpoint #2653 also passed 1116/1116 on exact docs commit `5d3a64e834a31426c964480710f1a5f116e5a06c`. November and December remain closed. v0.8.29 is published as a side-by-side preview at https://smudge3000.github.io/p0gger0n1/preview/v0.8.29/; the production root remains v0.8.25. Preview PR #89 merged as `78b41eb34a22c186ff9d969e376de2652bdf6f5b`, and GitHub Pages deployment #136 [run 47558400996](https://github.com/smudge3000/p0gger0n1/actions/runs/47558400996) succeeded. PR #87 was not changed.
+**Verification:** GitHub Actions #2652 passed 1116/1116 on implementation commit `5cf68373727f03f0540f26ec9d92177495c77012`; documentation checkpoint #2653 also passed 1116/1116 on exact docs commit `5d3a64e834a31426c964480710f1a5f116e5a06c`. November and December remain closed. v0.8.29 is published as a side-by-side preview at https://smudge3000.github.io/p0gger0n1/preview/v0.8.29/; the production root remains v0.8.25. Latest published main commit is `d13870332f83ce3dffcf8af1eaaf1507109de1af`; Pages deployment #146 [run 47562167458](https://github.com/smudge3000/p0gger0n1/actions/runs/47562167458) succeeded. Actions #2677 [run 47562168284](https://github.com/smudge3000/p0gger0n1/actions/runs/47562168284) passed desktop/mobile browser QA, save persistence and offline reload with 30 cached assets and zero uncaught browser errors. Screenshots: [browser QA artifact](https://github.com/smudge3000/p0gger0n1/actions/runs/47562168284/artifacts/15950950575). PR #87 was not changed.
 
 
 ## Daily Plan / Quest Journal usability follow-up — 2026-12-05
@@ -317,3 +317,13 @@ A new chat should read the four core governing files and this ledger, then inspe
 
 
 **Final verification:** GitHub Actions #2641 passed **1110/1110** on the exact final branch HEAD `b9e9f10ee4c0de8094ba44073fd8d91a620f1a39`. The implementation commit also passed as Actions #2640. No deployment was performed.
+
+
+## v0.8.29 deployed preview QA — 2026-12-05
+
+- Side-by-side preview: https://smudge3000.github.io/p0gger0n1/preview/v0.8.29/; production root stays v0.8.25.
+- Published main commit: `d13870332f83ce3dffcf8af1eaaf1507109de1af`; Pages deployment #146 [run 47562167458](https://github.com/smudge3000/p0gger0n1/actions/runs/47562167458) succeeded.
+- Browser QA: Actions #2677 [run 47562168284](https://github.com/smudge3000/p0gger0n1/actions/runs/47562168284) passed desktop/mobile navigation and page checks, date and Rescue Tracker save persistence, 30-asset service-worker cache, offline reload and zero uncaught browser errors.
+- Screenshot artifact: https://github.com/smudge3000/p0gger0n1/actions/runs/47562168284/artifacts/15950950575.
+- Visual note: Calendar still stacks its datebook index and full daily timeline beneath the compact month grid. Consider collapsible secondary sections in a future usability pass.
+- PR #87 remains untouched; the research branch remains separate from main.

@@ -1,6 +1,6 @@
 ## Current site usability checkpoint — 2026-12-05
 
-**TL;DR:** The research branch has the v0.8.29 calendar and mobile Combat improvements, now available as a side-by-side GitHub Pages preview. The production root remains v0.8.25.
+**TL;DR:** v0.8.29 is available as a side-by-side GitHub Pages preview and has passed desktop/mobile browser QA, save-persistence checks and an offline reload. The production root remains v0.8.25.
 
 - App version: **v0.8.29**; service-worker cache: `inaba-web-v0829-month-grid-combat-dock-1`.
 - Calendar months use a seven-column date grid with weekday labels, current/selected states and spoiler-safe date summaries. May remains a partial May 23–31 calendar; no earlier dates are invented.
@@ -8,7 +8,7 @@
 - No game data, research classifications, save schema, localStorage keys or existing player progress were changed. The service-worker cache was bumped with the app version.
 - GitHub Actions **#2652** passed **1116/1116** on the implementation commit `5cf68373727f03f0540f26ec9d92177495c77012`; the follow-up documentation checkpoint was also verified by **#2653**, passing **1116/1116** on exact docs commit `5d3a64e834a31426c964480710f1a5f116e5a06c`: https://github.com/smudge3000/p0gger0n1/actions/runs/47557401002.
 - November and December research are **CLOSED**. This pass does not reopen either month, restart the 69-quest audit or create another item catalogue.
-- Published production root remains **v0.8.25**. v0.8.29 is available as a side-by-side preview at https://smudge3000.github.io/p0gger0n1/preview/v0.8.29/. Preview PR #89 merged as `78b41eb34a22c186ff9d969e376de2652bdf6f5b`; GitHub Pages deployment #136 [run 47558400996](https://github.com/smudge3000/p0gger0n1/actions/runs/47558400996) succeeded. The research branch remains separate; PR #87 is untouched.
+- Published production root remains **v0.8.25**. v0.8.29 is available as a side-by-side preview at https://smudge3000.github.io/p0gger0n1/preview/v0.8.29/. Preview PR #89 introduced the isolated preview; latest published main commit is `d13870332f83ce3dffcf8af1eaaf1507109de1af`, deployed successfully by Pages run #146 [47562167458](https://github.com/smudge3000/p0gger0n1/actions/runs/47562167458). Actions #2677 [run 47562168284](https://github.com/smudge3000/p0gger0n1/actions/runs/47562168284) passed the main smoke suite and browser QA against the actual Pages URL. Desktop/mobile navigation, all requested pages, save persistence, isolated service-worker scope, 30 cached assets and offline reload passed; zero uncaught browser errors. Screenshot artifact: [v0.8.29 browser QA](https://github.com/smudge3000/p0gger0n1/actions/runs/47562168284/artifacts/15950950575). The research branch remains separate; PR #87 is untouched.
 
 # Rescue Tracker usability pass — 2026-12-05
 

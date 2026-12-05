@@ -1,3 +1,10 @@
+## Visual QA follow-up — 2026-12-05
+
+- Desktop and mobile screenshots were captured and reviewed from the deployed v0.8.29 preview.
+- The compact May grid correctly shows May 23–31 only. The page is still tall because the 22-row source-indexed datebook list and full daily timeline remain stacked beneath it. Consider making those secondary sections collapsible or tabbed in a later UI pass; do not remove evidence or date coverage.
+- Mobile Combat dock is visible and usable at a 390px viewport; desktop Combat controls remain visible without the dock.
+- Browser QA passed save persistence and offline reload; 30 assets cached and zero uncaught browser errors.
+
 ## Current site usability checkpoint — 2026-12-05
 
 Branch: `research/full-game-database-foundation`  
@@ -9,7 +16,7 @@ Verification: GitHub Actions [#2652](https://github.com/smudge3000/p0gger0n1/act
 - Added a mobile-only, thumb-reachable Combat dock for dungeon and weakness filters. It uses existing filters/data and hides while the navigation drawer is open.
 - No save schema, localStorage key, game data, source classifications or player progress changed. The app and offline cache versions are synchronized.
 - November and December remain **CLOSED**. This UI pass does not reopen their research or restart quest/item work.
-- The production root remains **v0.8.25**. v0.8.29 is available as a side-by-side preview at https://smudge3000.github.io/p0gger0n1/preview/v0.8.29/. Preview PR #89 merged as `78b41eb34a22c186ff9d969e376de2652bdf6f5b`; GitHub Pages deployment #136 [run 47558400996](https://github.com/smudge3000/p0gger0n1/actions/runs/47558400996) succeeded. The research branch remains separate; PR #87 is untouched.
+- The production root remains **v0.8.25**. v0.8.29 is available as a side-by-side preview at https://smudge3000.github.io/p0gger0n1/preview/v0.8.29/. Latest published main commit: `d13870332f83ce3dffcf8af1eaaf1507109de1af`; GitHub Pages deployment #146 [run 47562167458](https://github.com/smudge3000/p0gger0n1/actions/runs/47562167458) succeeded. Actions #2677 [run 47562168284](https://github.com/smudge3000/p0gger0n1/actions/runs/47562168284) passed desktop/mobile browser QA against the actual Pages URL, including navigation, Calendar, Combat, Daily Plan, Quest Journal, Inventory, Rescue Tracker, save persistence, 30 cached assets and offline reload; zero uncaught browser errors. [Screenshot artifact](https://github.com/smudge3000/p0gger0n1/actions/runs/47562168284/artifacts/15950950575). The research branch remains separate; PR #87 is untouched.
 
 > The older December Phase 2 status snapshots below are historical. Their earlier OPEN/NOT PASSED labels are superseded by the December closure checkpoint and the current CLOSED status above.
 
