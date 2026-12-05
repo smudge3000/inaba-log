@@ -164,3 +164,14 @@ A new chat should read the four core governing files and this ledger, then inspe
 
 
 **Historical-note warning:** The dated 49–70 entries below preserve research history and counts at the time they were written. Their old batch status and next-persona instructions are superseded by the current 226-form checkpoint and section 79. Do not follow those historical next actions.
+
+
+## Persona 4 Golden quest research — full-list audit (2026-12-05)
+
+- **Detailed evidence authority:** [QUEST_RESEARCH_AUDIT.md](QUEST_RESEARCH_AUDIT.md), with canonical quest records in `data/daily-life.js` and source provenance in `SOURCES.md`.
+- **Scope:** all 69 Golden quest IDs (1–69). The roster already exists; do not rebuild it.
+- **Status:** existing-source review complete for this pass; full evidence acceptance remains open because named reward, prerequisite, date, floor and item-route disagreements remain.
+- **Reusable findings:** Q7–15 Fox quest lifecycle; Q47 must be completed and handed in before Q51 is accepted; Q30/Q35/Q36/Q43/Q52 conservative November 16 target; Q53 does not inherit Q52's cutoff without evidence; Q60/Q61/Q66/Q67 have multi-stage acquisition and hand-in requirements.
+- **Newly surfaced discrepancies:** Q21 reward (Antibiotic Gel vs Heal Jelly), Q22 feeding count, Q35/Q40/Q41 reward wording, Q54 feeding duration, Q60 fishing conditions, Q67 intermediate weapon versus quest reward, and Q68 date. Full list and source claims are in the audit.
+- **Source policy:** existing approved English-language sources only. No new source discovery, videos or Japanese-language/Japanese-guidebook-derived evidence. No direct North American Switch capture.
+- **Next action:** do not repeat completed comparisons. Reopen only if new direct Switch evidence is supplied or the user explicitly changes the source policy. No canonical data/UI/tests/save changes during this research-only phase.
