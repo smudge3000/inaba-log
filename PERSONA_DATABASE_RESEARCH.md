@@ -4028,3 +4028,38 @@ The `skills` map is therefore not a fully decoded progression table. The exact s
 **Audit disposition:** the three Fortune forms now have profile-level notes for identity, level, form progression, stats, affinities, natural skills, Social Link skills, bike skills, fusion/card classification and JSON provenance. The resistance strings can be matched to the three forms by the registered profile pages. The stat conflict remains unresolved; `statsm` and the party-specific skill markers remain undecoded because the pinned importer/model supplies no semantics. No direct North American Switch verification is claimed.
 
 **49–70 standalone/form batch status:** 57/57 standalone profiles have reconciliation sections (57–68), and all three Fortune forms have a separate grouped-form audit (section 69). This closes the profile-reconciliation coverage for the 60-form 49–70 inventory, not the full acceptance audit and not the overall level-100 research project. The six other party-member evolution chains listed in section 9.2 remain a separate party-form research task; do not assume their individual progression details are complete.
+
+
+## 70. Reconciled coverage checkpoint and next level-100 queue (2026-12-04)
+
+### 70.1 Current scope accounting
+
+| Scope | Current status |
+|---|---|
+| Pinned standalone Persona identities | 205 / 205 present in the Golden dataset |
+| Levels 1–48 | 113 / 113 carried-forward coverage; preserve existing research and do not restart it |
+| Levels 49–70 standalone Personas | 57 / 57 now have profile-reconciliation sections (57–68) |
+| Fortune party forms in the 49–70 band | 3 / 3 audited as one grouped party chain (section 69) |
+| Levels 71–100 standalone Personas | 35 remain; the pinned Golden dataset's highest base level is 93 |
+| Other party-member evolution chains | 6 chains remain for individual progression audit, separate from the 205 standalone denominator |
+
+The current standalone coverage arithmetic is 113 carried-forward level-1–48 records plus 57 reconciled level-49–70 records = **170 / 205**. The remaining **35** standalone records are the level-71–93 entries in the pinned Golden roster. There are no level-94–100 records in this pinned dataset; do not invent missing Personas to fill the ceiling.
+
+The 57 profile-reconciliation sections are not a declaration that 57 profiles passed final acceptance. They preserve the full known field set, source disagreements and evidence gaps, but a final acceptance pass is still required for unresolved individual-skill inheritance, source/platform limitations and the remaining shared audit criteria. The earlier 19-partial / 39-not-started split in section 55 is a historical checkpoint and should not be repeated as the current task queue without a fresh ledger reconciliation.
+
+### 70.2 Party evolution chains outside the 205 standalone denominator
+
+Section 9.2 identifies seven party-member evolution chains. The Fortune chain is covered in section 69. The remaining six are:
+
+- Jiraiya → Susano-o → Takehaya Susano-o
+- Tomoe → Suzuka Gongen → Haraedo-no-Okami
+- Konohana Sakuya → Amaterasu → Sumeo-Okami
+- Take-Mikazuchi → Rokuten Maoh → Takeji Zaiten
+- Himiko → Kanzeon → Kouzeon
+- Kintoki-Douji → Kamui → Kamui-Moshiri
+
+These are grouped party identities with alternate forms, not additional standalone fusion Personas. Audit their individual form stats, affinities, natural skills, Social Link reward skills, unlock/progression metadata and party-data importer limitations after or alongside the level-71–93 standalone pass. Preserve the user's spoiler boundary: progression conditions and skill metadata only, no scene/dialogue/action/outcome details.
+
+### 70.3 Next exact standalone batch
+
+Continue in ascending base-level order with Ishtar and Vasuki (level 71), then Alice, Atavaka, Michael and Norn (level 72). Reuse the pinned Golden data and existing research. Do not regenerate completed fusion recipes or start any Persona above level 100.
