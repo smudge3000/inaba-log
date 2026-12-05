@@ -23,6 +23,10 @@ This closes December's current research/readiness work with its evidence limitat
 
 # Inaba Log
 
+## Research reuse and current-state index
+
+[RESEARCH_LEDGER.md](RESEARCH_LEDGER.md) is the authoritative navigation index for research status, completed work, unresolved gaps and reuse rules. Consult it before starting searches. Existing detailed research files remain the evidence authority; completed work must be reused rather than repeated unless a documented reason or explicit user request requires a targeted recheck.
+
 ## Active Persona Database Research — all 205
 
 The Persona research target has been expanded from the original level-1–40 foundation to **all 205 Persona 4 Golden Personas at every base level**. The original 90 detailed profiles remain intact; 115 indexed entries are still summary-only in the canonical data. The previous text-only batch of 11 profiles at base levels 41–44 is carried forward as complete and will not be repeated.
