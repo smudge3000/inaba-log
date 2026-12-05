@@ -205,3 +205,28 @@ This second retrieval materially improves Q35, Q37/Q47, Q40, Q41, Q51 and Q54. I
 ### Source-lineage caveat
 
 The Megami Tensei Wiki's general [Quests in Persona 4 index](https://www.megatenwiki.com/wiki/Quests_in_Persona_4) cites the Japanese Dengeki Persona 4 Golden complete guidebook for quest walkthrough material. The individual English quest pages inspected here do not consistently identify their own exact source lineage. Treat those pages as one community-wiki source family with possible shared guidebook lineage, not as independent corroboration from multiple pages. Their English-language text is eligible under the revised policy, but the derivative status and lack of direct Switch capture remain visible. No raw Japanese-language guidebook text was used.
+
+
+## Third targeted source pass — AstraVoy 69-quest reference — 2026-12-05
+
+A new English-language structured reference, [AstraVoy's Persona 4 Golden Quests page](https://astravoy.net/persona-4-golden/quests), was inspected across all 69 entries. It distinguishes first availability from additional requirements and provides quest giver/location, prerequisite, item route, floor and reward fields. It does not identify a platform/build, author or primary-source bibliography, so it is secondary evidence only.
+
+### Material new findings
+
+- **Q21/Q22:** AstraVoy lists Antibiotic Gel and seven daily feeds for Q21; for Q22 it lists 20 different days, or four if using a Guardian each time. Together with the Megami Tensei Wiki's “one initial fish, then 19 more” wording, this gives a coherent 20-fish total interpretation. Antibiotic Gel now has additional support from AstraVoy, GameFAQs Vita, Neoseeker's indexed quest guide and Megami Tensei Wiki; Heal Jelly remains in RPG Site, GameRiv, Steam and Gameplay.tips. Keep the reward disputed pending direct Switch evidence.
+- **Q35:** AstraVoy lists Value Medicine x3, supporting the same reward claim as Megami Tensei Wiki. It states only first availability (July 13), not the deadline; the separate November 23 end-date claim remains uncorroborated.
+- **Q37:** adds exact Gentleman's Tux acquisition floors in Yukiko's Castle (3F–4F and 7F), improving the Q37-to-Q47 prerequisite route.
+- **Q40:** supports three Fashionable Dishes from Sky Balance (Marukyu Striptease 9F–10F), Q34 prerequisite and Picross Rules! plus ¥10,000 reward.
+- **Q41:** AstraVoy says August 9 and Q34 prerequisite; Megami Tensei Wiki says September 2 and other existing sources support September 2. Its Mystical Scarab reward agrees with Megami Tensei Wiki. The date/prerequisite conflict is unresolved and likely requires a claim-level source audit.
+- **Q47:** AstraVoy says October 12, Disco Fan reward, and Power Castle B3–4/B6–7 for eight Power Rocks. Its details field also says “Juli Fan,” so it does not settle the reward-name dispute. Its floor bands agree with the broader B3–7 guides, while the Uruhara Vita guide specifies B6.
+- **Q51:** AstraVoy says October 9 and “Complete #11,” unlike Golden-specific sources saying October 13 and Q24. Since #11 is the original Persona 4 numbering for Acquire Coal, this may be a cross-version ID mistake. Preserve it as a possible version/numbering error, not a Golden prerequisite.
+- **Q52:** AstraVoy says October 9, Q36 prerequisite, Bead Chain and Elegant Mother on Secret Lab B7–8. It adds support for Q36 and Bead Chain, while the date remains October 9 versus October 13.
+- **Q54:** AstraVoy independently describes three separate daily Steak Skewer feeds at the shop where the dog is found. The Rank 5 Understanding gate remains only on the Megami Tensei Wiki page.
+- **Q55:** AstraVoy adds Q42 as a prerequisite claim, supporting the Q42 side alongside Megami Tensei Wiki; Q47 remains in other guides.
+- **Q57:** AstraVoy supports Assault Signal x3, Q46 prerequisite and Angry Table on Heaven 5F–7F; Fire Signal remains in GameFAQs Zoel and GameRiv.
+- **Q60:** AstraVoy confirms Daidara and the Samegawa Guardian but is silent on weather. Do not treat omission as proof that rain is unnecessary.
+- **Q61–Q69:** AstraVoy supplies new date/prerequisite and acquisition claims for the January quest group, including Q61's five-day fish sequence; Q66's Vidar's Boots-to-Animal-Slippers exchange; Q67's eight Magatsu Xandrite plus Mondo Stone/Guardian/Shiroku Pub route; Q68 on January 18 after Q67; and Q69 on January 23. Record these as secondary claims for targeted reconciliation, not verified Switch data.
+
+### Important source-quality warning
+
+AstraVoy has no visible author, platform/build label or primary-source bibliography on this page. Its Q41 August 9/Q34 and Q51 October 9/Q11 claims conflict with better-labelled Golden guides and may reflect indexing or version-numbering errors. The site is useful for identifying missing fields and candidate routes, but its claims are not accepted automatically. No canonical data, UI, tests or save structures were changed.
