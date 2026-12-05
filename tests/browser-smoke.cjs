@@ -7,7 +7,7 @@ const { chromium } = require('playwright');
 const expectedVersion = process.env.INABA_EXPECTED_VERSION || 'v0.8.30';
 const cacheName = process.env.INABA_CACHE_NAME || 'inaba-web-v0830-daily-plan-rescue-polish-1';
 const expectedScope = process.env.INABA_SCOPE_SUFFIX || '/preview/v0.8.30/';
-const url = process.env.INABA_PREVIEW_URL || 'http://127.0.0.1:4173/preview/v0.8.30/';
+const url = process.env.INABA_PREVIEW_URL || 'https://127.0.0.1:4173/preview/v0.8.30/';
 const output = path.resolve('artifacts/browser-qa');
 fs.mkdirSync(output, { recursive: true });
 
@@ -53,7 +53,7 @@ async function goMobile(page, name) {
   const errors = [];
   try {
     // Desktop navigation and core reference pages.
-    const desktop = await browser.newContext({ viewport: { width: 1440, height: 1000 }, serviceWorkers: 'allow' });
+    const desktop = await browser.newContext({ viewport: { width: 1440, height: 1000 }, serviceWorkers: 'allow', ignoreHTTPSErrors: true });
     const page = await desktop.newPage();
     page.setDefaultTimeout(15000);
     page.setDefaultNavigationTimeout(20000);
@@ -141,7 +141,7 @@ async function goMobile(page, name) {
     assert.equal(await page.locator('[data-rescue-stage="preparation"]').first().isChecked(), true, 'rescue checklist persists after reload');
 
     // Mobile layout, one-handed Combat dock, and mobile Calendar.
-    const mobile = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true, serviceWorkers: 'allow' });
+    const mobile = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true, serviceWorkers: 'allow', ignoreHTTPSErrors: true });
     const mobilePage = await mobile.newPage();
     mobilePage.setDefaultTimeout(15000);
     mobilePage.setDefaultNavigationTimeout(20000);
