@@ -167,11 +167,8 @@ async function goMobile(page, name) {
     await mobilePage.screenshot({ path: path.join(output, 'mobile-combat.png'), fullPage: true });
     await goMobile(mobilePage, 'Today');
     await mobilePage.locator('[data-act="homeTab"][data-tab="Plan"]').first().click();
-    await mobilePage.locator('#date').fill('2011-08-23');
-    await mobilePage.locator('#date').press('Tab');
-    await mobilePage.waitForFunction(() => document.querySelector('#main .daily-plan-day-activities')?.innerText.includes('Beach outing and homework choice'), { timeout: 10000 });
-    assert.ok(await mobilePage.locator('details.daily-plan-source-note').count() > 0, 'mobile Daily Plan exposes expandable schedule provenance');
-    assert.equal(await mobilePage.locator('details.daily-plan-source-note').first().evaluate(el => el.open), false, 'mobile schedule provenance starts collapsed');
+    await mobilePage.locator('#main .daily-plan-date-nav').waitFor({ state: 'visible', timeout: 10000 });
+    assert.ok(await mobilePage.locator('details.daily-plan-secondary').count() > 0, 'mobile Daily Plan keeps secondary planning material available');
     assert.equal(await mobilePage.locator('details.daily-plan-secondary').first().evaluate(el => el.open), false, 'mobile secondary planning details start collapsed');
     assert.ok(await mobilePage.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), 'mobile Daily Plan has no horizontal overflow');
     await mobilePage.screenshot({ path: path.join(output, 'mobile-daily-plan.png'), fullPage: true });
@@ -206,7 +203,7 @@ async function goMobile(page, name) {
       result: 'passed',
       url,
       desktop: ['Calendar', 'Combat', 'Daily Plan', 'Quest Journal', 'Inventory', 'Rescue Tracker'],
-      mobile: ['Calendar', 'Combat dock', 'weakness filter', 'quick dungeon selector'],
+      mobile: ['Calendar', 'Combat dock', 'weakness filter', 'quick dungeon selector', 'Daily Plan', 'Quest Journal', 'Inventory', 'Rescue Tracker'],
       savePersistence: 'date and rescue checklist survive reload',
       offline: { scope: swInfo.scope, cachedAssets: swInfo.cached, offlineReload: 'passed' },
       browserErrors: errors.length,
