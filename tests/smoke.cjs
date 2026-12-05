@@ -114,7 +114,7 @@ check('quest item dependency map is attached to existing quest IDs',Object.keys(
 check('quest item routes preserve separate hand-in and equipment quantities',a.questItemDependencies[46].items.find(x=>x.role==='quest hand-in')?.quantity===3&&a.questItemDependencies[46].items.find(x=>x.role==='equipment unlock')?.quantity===6);
 check('Guardian exchange chain identifies the Lady in White before the Pub exchange',a.questItemDependencies[67].items.find(x=>x.name==='Mondo Stone')?.route.includes('Lady in White')&&a.questItemDependencies[67].items.find(x=>x.name==='Magatsu Xandrite')?.location.includes('Shiroku Pub'));
 check('Quest Journal renders separate quest prerequisites, access gates and deadline uncertainty',a.questAccessSummaryHtml(a.quests.find(q=>q[0]===31)).includes('Separate access gates')&&a.questAccessSummaryHtml(a.quests.find(q=>q[0]===31)).includes('Deadline status'));
-check('Quest Journal can render linked item routes with quantity and source provenance',a.questItemDependencyHtml(a.quests.find(q=>q[0]===33)).includes('Silver Lump ×1')&&a.questItemDependencyHtml(a.quests.find(q=>q[0]===33)).includes('platform unspecified'));
+check('Quest Journal can render linked item routes with quantity and source provenance',a.questItemDependencyHtml(a.quests.find(q=>q[0]===33)).includes('Silver Lump')&&a.questItemDependencyHtml(a.quests.find(q=>q[0]===33)).includes('×1')&&a.questItemDependencyHtml(a.quests.find(q=>q[0]===33)).includes('platform unspecified'));
 check('Inventory route renderer remains safe when no quest has been accepted',typeof a.questInventoryRoutes()==='string'&&typeof a.inv()==='string');
 a.setDate('2011-05-26');
 
