@@ -1,3 +1,11 @@
+## Practical guide research readiness audit — 2026-12-05
+
+See [PRACTICAL_GUIDE_RESEARCH_READINESS.md](PRACTICAL_GUIDE_RESEARCH_READINESS.md) for the consolidated status across December, all 69 quests, the 226-form Persona database and remaining research blockers.
+
+**Current disposition:** December remains closed with documented limitations; the 69-quest roster and practical baseline have been reviewed, but named claim conflicts remain; Persona profile research is 226/226 with 0/226 full acceptance. No other monthly workstream is currently open in the governing records. Continue research-only, reuse completed evidence and do not begin broad UI QA or implementation.
+
+---
+
 ## December evidence follow-up — 2026-12-05
 
 The user explicitly requested a narrow continuation of December after its December 4 closure. Reuse of the already-registered Neoseeker FAQ/Walkthrough v1.20 surfaced indexed-only day/night candidate lists for December 8–22 and date mentions for Q56 (Dec8) and Q60–64 (Dec12). The direct page remains inaccessible; the guide's platform/build is unspecified. Candidate-list differences and quest-date conflicts are recorded in SOURCES.md and QUEST_RESEARCH_AUDIT.md.
