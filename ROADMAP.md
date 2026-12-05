@@ -2172,4 +2172,4 @@ The targeted Q1–15 follow-up is documented in QUEST_RESEARCH_AUDIT.md and ITEM
 - Continue the existing item crosswalk from its remaining named gaps. Preserve source/platform uncertainty; do not change canonical records or UI.
 
 
-**Verification:** GitHub Actions #2640 passed **1110/1110** on the exact implementation commit `b455694656e7d2fd9c993cac985c7638c22a959c`. A documentation-only follow-up will be checked on its own exact branch head. No deployment was performed.
+**Final verification:** GitHub Actions #2641 passed **1110/1110** on the exact final branch HEAD `b9e9f10ee4c0de8094ba44073fd8d91a620f1a39`. The implementation commit also passed as Actions #2640. No deployment was performed.

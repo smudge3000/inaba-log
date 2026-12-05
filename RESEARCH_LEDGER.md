@@ -310,4 +310,4 @@ A new chat should read the four core governing files and this ledger, then inspe
 - This is a UI/save-compatibility implementation, not new rescue research or a claim of direct Switch verification. No deployment was performed.
 
 
-**Verification:** GitHub Actions #2640 passed **1110/1110** on the exact implementation commit `b455694656e7d2fd9c993cac985c7638c22a959c`. A documentation-only follow-up will be checked on its own exact branch head. No deployment was performed.
+**Final verification:** GitHub Actions #2641 passed **1110/1110** on the exact final branch HEAD `b9e9f10ee4c0de8094ba44073fd8d91a620f1a39`. The implementation commit also passed as Actions #2640. No deployment was performed.
