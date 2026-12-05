@@ -3704,3 +3704,78 @@ Category compatibility is not proof that an individual skill will be offered in 
 **Audit disposition:** all four profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression. Card and fusion records are reconciled. Atropos's Norn ingredient dependency and Evade Fire ×3/×1.4 disagreement remain explicit; Barong and Melchizedek have category-level inheritance exclusions. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
 
 **Next exact profile range:** continue with Lakshmi and Thor (level 65), then Kartikeya and Trumpeter (level 67). After those, the pinned roster's remaining level-68 entries are Belial, Horus, Seiten Taisei and Seth, followed by Masakado, Surt and Yurlungur (level 69), then Alilat, Hachiman and Tzitzimitl (level 70). Use the pinned roster to verify the order; do not pull higher-level skill-card donors into the Persona queue.
+
+
+## 66. Level 65–67 profile reconciliation — Lakshmi, Thor, Kartikeya and Trumpeter (2026-12-04)
+
+This pass continues from the pinned Golden roster and the approved VelvetCalc/MTWildwood sources. Lakshmi's MTWildwood profile URL was inaccessible in this retrieval pass, so its profile-page corroboration remains thinner than the other three.
+
+### 66.1 Identity, stats, growth and affinities
+
+| Persona | Arcana / level | Inheritance | Base stats (St/Ma/En/Ag/Lu) | Growth steps (St/Ma/En/Ag/Lu) | Eight raw resistance positions |
+|---|---|---|---|---|---|
+| Lakshmi | Aeon / 65 | Ice | 36 / 50 / 37 / 38 / 41 | 10 / 20 / 10 / 10 / 20 | `-wn--n--` |
+| Thor | Chariot / 65 | Electricity | 43 / 39 / 53 / 32 / 35 | 20 / 20 / 15 / 10 / 15 | `s--dwSS-` |
+| Kartikeya | Star / 67 | Electricity | 47 / 39 / 40 / 44 / 38 | 20 / 15 / 15 / 15 / 10 | `---r-SS-` |
+| Trumpeter | Judgement / 67 | Almighty | 40 / 47 / 39 / 45 / 37 | 10 / 20 / 10 / 20 / 15 | `--dr-rn-` |
+
+The pinned Golden records, registered VelvetCalc pages and the accessible MTWildwood P4G pages agree on stats, level, Arcana and seven gameplay affinities for Thor, Kartikeya and Trumpeter. Lakshmi's values agree between the pinned data and VelvetCalc; its MTWildwood profile page was inaccessible, so do not count it as independently corroborated by that site. Growth-step vectors are extracted from the pinned `steps` arrays and are not independently corroborated by profile pages. The eighth raw resistance position is Almighty and remains separate from the seven ordinary affinities.
+
+### 66.2 Natural skill progression and Golden-specific changes
+
+| Persona | Initial skills | Natural learned skills |
+|---|---|---|
+| Lakshmi | Bufudyne; Mabufudyne | 66 Ice Break; 68 Null Dark; 70 Resist Fire; 71 Amrita |
+| Thor | Ziodyne; Deathbound; High Counter | 67 Arms Master; 68 Maziodyne; 69 Null Physical; 70 Thunder Reign |
+| Kartikeya | Maziodyne; Auto-Mataru | 68 High Counter; 69 Myriad Arrows; 70 Growth 2; 75 Primal Force |
+| Trumpeter | Megidola; Ziodyne; Elec Amp | 68 Marakukaja; 69 Cool Breeze; 70 Megidolaon; 73 Debilitate; 74 Heat Riser |
+
+Golden-specific natural-skill changes already documented in section 52.3.1:
+
+- **Trumpeter — Megidola:** SP cost changes from 32 in base P4 to 24 in Golden.
+- **Trumpeter — Megidolaon:** SP cost changes from 60 to 38 in Golden.
+
+No natural skill in Lakshmi, Thor or Kartikeya's listed progression appears in the 17-skill Golden override list.
+
+### 66.3 Skill Card crosswalk
+
+This reuses section 52.4. Chagall-only skills and Shuffle Time-only rows are labelled separately.
+
+| Persona | Card-listed natural skills (price / rank / Chagall donor) | No-card / special acquisition rows |
+|---|---|---|
+| Lakshmi | Bufudyne ¥50,000/R6/Hariti 59; Mabufudyne ¥60,000/R7/Byakko 68; Ice Break ¥15,000/R3/Lakshmi 66; Resist Fire ¥50,000/R5/Mother Harlot 64; Amrita ¥40,000/R5/Scathach 81 | Null Dark: no card row |
+| Thor | Ziodyne ¥50,000/R6/Tam Lin 53; Deathbound ¥60,000/R7/Thor 65; High Counter ¥50,000/R6/Uriel 60; Arms Master ¥120,000/R9/Futsunushi 85; Maziodyne ¥60,000/R7/Kartikeya 67 | Null Physical; Thunder Reign: no card rows |
+| Kartikeya | Maziodyne ¥60,000/R7/Kartikeya 67; Auto-Mataru ¥80,000/R9/Narasimha 53 (also Tanaka Sunday TV); High Counter ¥50,000/R6/Uriel 60; Myriad Arrows ¥70,000/R8/Mahakala 78; Growth 2 ¥40,000/R5/Shiki-Ouji 59 (also Tanaka Sunday TV); Primal Force ¥150,000/R10/Beelzebub 83 | None |
+| Trumpeter | Megidola ¥70,000/R8/Decarabia 50; Ziodyne ¥50,000/R6/Tam Lin 53; Elec Amp ¥80,000/R7/Suparna 83; Marakukaja ¥25,000/R4/Parvati 40; Cool Breeze ¥70,000/R6/Yatagarasu 46; Megidolaon ¥120,000/R10/Metatron 86 | Debilitate ¥200,000/Chagall only/no Shuffle Time rank; Heat Riser ¥200,000/Chagall only/no Shuffle Time rank |
+
+“No-card” means no row in the registered comprehensive card catalogue, not direct North American Switch observation. The two Trumpeter Chagall-only rows are not missing cards.
+
+### 66.4 Fusion, unlock and roster availability
+
+| Persona | Fusion classification | Recipe evidence | Registered roster availability |
+|---|---|---|---|
+| Lakshmi | Normal fusion; added in Golden | 1 two-Persona pair: Kingu + Kaguya; protagonist level 65 minimum | Fusion |
+| Thor | Normal fusion | 223 two-Persona pairs; easiest displayed pair Pale Rider + Kin-Ki; protagonist level 65 minimum | Magatsu Inaba; Hollow Forest |
+| Kartikeya | Normal fusion | 143 two-Persona pairs; easiest displayed pair Niddhoggr + Anubis; protagonist level 67 minimum | Magatsu Mandala; Hollow Forest; Yomotsu Hirasaka |
+| Trumpeter | Fixed six-Persona special fusion | Matador + White Rider + Daisoujou + Pabilsag + Taotie + Taowu; protagonist level 67 minimum | Special fusion |
+
+Lakshmi's only normal recipe requires Kaguya. The pinned Golden unlock map identifies Kaguya as an Aeon Rank-10 reward, so Lakshmi has an indirect Aeon Rank-10 ingredient dependency. Lakshmi itself is not a Social Link reward.
+
+Trumpeter's six ingredients match the registered P4G special-fusion profile pages and the structured recipe data. It is not an ordinary two-Persona fusion and must remain in the special-fusion section.
+
+No other separate Social Link unlock requirement is identified for Thor or Kartikeya in the pinned Golden unlock map. Dungeon labels do not establish exact floors, encounter rates or guaranteed encounter conditions.
+
+### 66.5 Inheritance-category screen and remaining evidence gaps
+
+| Persona | Category-screen result | Interpretation |
+|---|---|---|
+| Lakshmi | 6/6 category-compatible | Category result only |
+| Thor | 7/7 category-compatible | Category result only |
+| Kartikeya | 6/6 category-compatible | Category result only |
+| Trumpeter | 8/8 category-compatible | Category result only |
+
+Category compatibility is not proof that an individual skill will be offered in a particular fusion. Preserve the shared individual-skill inheritance limitation.
+
+**Audit disposition:** Thor, Kartikeya and Trumpeter have matching structured data and two registered profile-page sources for identity, stats, affinities and natural progression. Lakshmi has matching pinned data and VelvetCalc evidence, but the MTWildwood page was inaccessible in this pass. All four have card and fusion requirements reconciled. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
+
+**Next exact profile range:** continue with Belial and Horus (level 68), followed by Seiten Taisei and Seth (level 68), then Masakado, Surt and Yurlungur (level 69), followed by Alilat, Hachiman and Tzitzimitl (level 70). Use the pinned roster for order and keep party-form audits separate.
