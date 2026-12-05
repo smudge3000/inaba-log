@@ -1029,3 +1029,16 @@ The research log now contains a row for all 60 individual forms, including the 5
 ## Persona database final individual acceptance — 2026-12-05
 
 The 226 individual forms now all have profile-level research records: 205 standalone records and 21 party evolution forms. The final review is documented in section 80 of PERSONA_DATABASE_RESEARCH.md. **No profile is yet fully accepted** because named source disagreements and shared evidence gaps remain. These include individual-skill inheritance exceptions, incomplete exact dungeon/floor acquisition evidence, skill-effect and affinity disagreements, party statsm semantics, and the lack of direct North American Switch capture. Do not restart completed profile extraction, recipe generation, card/skill crosswalks or section 79. Continue only when new material evidence is available from an already-approved source or the user supplies direct Switch evidence. Research/documentation only; implementation and tests remain unauthorized.
+
+
+## Persona 4 Golden quest research checkpoint — 2026-12-05
+
+**TL;DR:** All 69 Golden quest IDs are already indexed. The approved English-source review has now been completed for this pass, and the remaining disagreements/gaps are documented. The quest reference is **not fully evidence-accepted** yet.
+
+- Full audit: [QUEST_RESEARCH_AUDIT.md](QUEST_RESEARCH_AUDIT.md).
+- Reuse the existing 69 quest records in `data/daily-life.js`; do not rebuild the roster.
+- High-priority practical warning: finish and hand in Q47 before accepting Q51 because the shared Power Castle drop restriction can block the Q47 material.
+- The Q7–15 Fox quest steps were under-documented and are now recorded as source-reported routes in the audit.
+- Remaining conflicts include reward labels, prerequisites, earliest dates, enemy floors/drop details and late-quest item/reward semantics.
+- Existing English sources only; no new source discovery. No direct North American Switch capture.
+- Research/documentation only. No canonical data, application/UI, tests, save structures, PRs, merges or deployments changed.
