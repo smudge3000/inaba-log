@@ -1,14 +1,15 @@
-# Current quest research checkpoint — 2026-12-05
+# Quest implementation checkpoint — 2026-12-05
 
-**TL;DR:** The 69-quest research is now documented well enough to begin the site phase after the user authorizes that switch. The work did not turn source disagreements into false certainty: dates, prerequisites, deadlines, item routes and platform limits that remain disputed are listed as such.
+**TL;DR:** The first site implementation now connects all 69 existing quest records to structured item/acquisition relationships and surfaces the information in the existing Quest Journal, Daily Plan and Inventory. This extends the existing records; it does not create a second quest or item catalogue.
 
-- Availability and access summary: Q1–22 in the early follow-ups; Q23–69 in the full-list handoff table in [QUEST_RESEARCH_AUDIT.md](QUEST_RESEARCH_AUDIT.md).
-- Item dependencies: all item-bearing quest routes identified in the current registered sources are crosswalked in [ITEM_ACQUISITION_RESEARCH_AUDIT.md](ITEM_ACQUISITION_RESEARCH_AUDIT.md); quiz/dialogue/task-only quests are explicitly marked as no-item cases.
-- Site direction: extend the existing Quest Journal, Daily Plan and Inventory. Do not create a duplicate quest or item catalogue.
-- Evidence limits remain visible: there is no direct North American Switch capture for the full quest guide claims, and named date/prerequisite/reward/floor/consumption disagreements remain unresolved.
-- No new sources were discovered or added. No canonical data, application code, UI, tests, save structures, PRs, merge or deployment changed in this research pass.
+- `data/daily-life.js`: all 69 quest IDs now have an explicit item-dependency classification. The current map contains 76 quest-linked item/acquisition edges, including separate hand-in, material-unlock, equipment-purchase and exchange steps. Quiz/dialogue/task-only cases are explicitly marked as no retained item.
+- `index.html`: Quest Journal now separates quest prerequisites from access gates, distinguishes documented deadline states from unknown deadline evidence, and exposes item quantities, acquisition routes, locations, sources, platform caveats and uncertainty. Daily Plan adds item routes to accepted/collected requests. Inventory adds a quest-linked acquisition route view.
+- `tests/smoke.cjs`: regression coverage checks quest dependency ownership, separate quantities, exchange ordering, deadline/access presentation and inventory rendering.
+- The seven-day future-detail boundary remains in place. Source conflicts and unknown quantities remain visible; no direct North American Switch verification is implied.
+- The previous documentation-only Actions failure was caused by spoiler-name leakage in the public README. The overview wording has been generalized; the next matching Actions run will confirm whether the guard now passes.
 
-The next phase is site implementation only when the user explicitly authorizes the transition. Research files are the evidence authority; use them rather than repeating the 69-quest review.
+The existing research audits remain the evidence authority. Reuse them; do not restart the 69-quest review or duplicate the catalogue.
+
 
 ---
 
