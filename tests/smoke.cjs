@@ -1623,7 +1623,7 @@ check("Today dashboard links to the dedicated Rescue Tracker",a.rescueDashboardC
 
 const juneMonthGrid=a.monthlyCalendarOverview("June",a.juneCalendarData);
 check("June calendar uses a compact seven-column month grid with all 30 date buttons",juneMonthGrid.includes('class="month-grid"')&&juneMonthGrid.includes('class="month-weekdays"')&&(juneMonthGrid.match(/data-act="calendarDate"/g)||[]).length===30&&juneMonthGrid.includes('data-date="2011-06-04"'));
-const mayMonthGrid=a.mayCalendarOverview();
+a.setDate("2011-05-23");const mayCalendarPage=a.calendar();const mayStart=mayCalendarPage.indexOf("May 23–31 · day and night activity index");const mayEnd=mayCalendarPage.indexOf("</section>",mayStart);const mayMonthGrid=mayCalendarPage.slice(mayStart,mayEnd);
 check("Partial May calendar uses the same compact grid without inventing dates before May 23",mayMonthGrid.includes('class="month-grid"')&&(mayMonthGrid.match(/data-act="calendarDate"/g)||[]).length===9&&mayMonthGrid.includes('data-date="2011-05-23"')&&!mayMonthGrid.includes('data-date="2011-05-22"'));
 check("Month-grid dates retain current-date and preview accessibility states",juneMonthGrid.includes('aria-label="')&&juneMonthGrid.includes('aria-pressed="false"')&&juneMonthGrid.includes('month-day-number'));
 spoilerAuditApp.setDate("2011-06-01");spoilerAuditApp.go("Combat");
@@ -1635,12 +1635,6 @@ handlers.change({target:{id:"combatDungeonQuick",value:"Castle"}});
 check("One-hand area selector updates the active dungeon without changing saved progress",spoilerAuditApp.combat().includes('<option value="Castle" selected>Yukiko’s Castle</option>')&&spoilerAuditApp.state.date==="2011-06-01");
 spoilerAuditApp.go("Calendar");
 
-
-const juneMonthGrid=a.monthlyCalendarOverview("June",a.juneCalendarData);
-check("June calendar uses a compact seven-column month grid with all 30 date buttons",juneMonthGrid.includes('class="month-grid"')&&juneMonthGrid.includes('class="month-weekdays"')&&(juneMonthGrid.match(/data-act="calendarDate"/g)||[]).length===30&&juneMonthGrid.includes('data-date="2011-06-04"'));
-const mayMonthGrid=a.mayCalendarOverview();
-check("Partial May calendar uses the same compact grid without inventing dates before May 23",mayMonthGrid.includes('class="month-grid"')&&(mayMonthGrid.match(/data-act="calendarDate"/g)||[]).length===9&&mayMonthGrid.includes('data-date="2011-05-23"')&&!mayMonthGrid.includes('data-date="2011-05-22"'));
-check("Month-grid dates retain current-date and preview accessibility states",juneMonthGrid.includes('aria-label="')&&juneMonthGrid.includes('aria-pressed="false"')&&juneMonthGrid.includes('month-day-number'));
 
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
