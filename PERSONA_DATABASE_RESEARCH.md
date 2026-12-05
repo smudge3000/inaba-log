@@ -4158,3 +4158,103 @@ Category compatibility is not proof that an individual skill will be offered in 
 **Audit disposition:** all six profiles have matching structured data and registered profile-page evidence for identity, stats and natural progression, with four affinity disagreements preserved. Card crosswalks, normal/special fusion classification and the two Rank-10 unlocks are reconciled. No exact dungeon availability is claimed. None is promoted to fully researched status because shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain.
 
 **Next exact profile range:** continue with Arahabaki and Vishnu (level 73), then Kaguya, Odin and Sraosha (level 74), followed by Saturnus and Yoshitsune (level 75). This order is taken from the pinned Golden roster; do not pull high-level skill-card donors into the Persona queue.
+
+
+## 72. Level 73–75 profile reconciliation — Arahabaki, Vishnu, Kaguya, Odin, Sraosha, Saturnus and Yoshitsune (2026-12-04)
+
+This pass continues in ascending base-level order using the pinned Golden data, registered MTWildwood/VelvetCalc P4G pages, Golden unlock data and the pinned special-recipe list. Four Light/Dark resistance disagreements are retained.
+
+### 72.1 Identity, stats, growth and affinities
+
+| Persona | Arcana / level | Inheritance | Base stats (St/Ma/En/Ag/Lu) | Growth steps (St/Ma/En/Ag/Lu) | Eight raw resistance positions |
+|---|---|---|---|---|---|
+| Arahabaki | Hermit / 73 | Physical | 50 / 55 / 62 / 37 / 25 | 15 / 15 / 20 / 10 / 10 | `rww--nn-` |
+| Vishnu | Temperance / 73 | Almighty | 46 / 52 / 34 / 54 / 43 | 15 / 20 / 10 / 20 / 15 | `-wn--nS-` |
+| Kaguya | Aeon / 74 | Light | 37 / 65 / 36 / 44 / 47 | 10 / 20 / 10 / 15 / 15 | `-w--snn-` |
+| Odin | Emperor / 74 | Electricity | 48 / 60 / 42 / 39 / 43 | 15 / 20 / 10 / 10 / 15 | `-w-ndSS-` |
+| Sraosha | Justice / 74 | Light | 57 / 36 / 44 / 62 / 33 | 20 / 10 / 15 / 20 / 10 | `---d-rw-` |
+| Saturnus | Star / 75 | Fire | 50 / 57 / 36 / 43 / 49 | 15 / 20 / 10 / 15 / 15 | `-dw-nSS-` |
+| Yoshitsune | Tower / 75 | Physical | 52 / 39 / 49 / 61 / 34 | 20 / 10 / 10 / 20 / 10 | `ns-r-rS-` |
+
+The pinned Golden records, VelvetCalc P4G pages and MTWildwood P4G sections agree on base stats, level, Arcana and natural skill progression. Growth-step vectors are extracted from the pinned `steps` arrays and are not independently corroborated by profile pages.
+
+**Affinity disagreements — preserve both sources:**
+
+- **Vishnu:** pinned JSON and VelvetCalc show Dark resistance; MTWildwood shows Dark as neutral.
+- **Odin:** pinned JSON and VelvetCalc show Light and Dark resistance; MTWildwood shows both as neutral.
+- **Saturnus:** pinned JSON and VelvetCalc show Light and Dark resistance; MTWildwood shows both as neutral.
+- **Yoshitsune:** pinned JSON and VelvetCalc show Dark resistance; MTWildwood shows Dark as neutral.
+
+The other displayed affinities agree. Do not silently select one source. The pinned JSON and VelvetCalc share the same upstream structured-data lineage and should not be counted as two independent corroborating sources.
+
+### 72.2 Natural skill progression and Golden-specific changes
+
+| Persona | Initial skills | Natural learned skills |
+|---|---|---|
+| Arahabaki | Vicious Strike; Auto-Maraku; Null Fear | 74 Alertness; 76 Tetrakarn; 80 Repel Physical |
+| Vishnu | Megidolaon; Akasha Arts; Mabufudyne | 75 Regenerate 3; 76 God's Hand; 78 Power Charge; 79 Angelic Grace |
+| Kaguya | Hamaon; Mediarahan; Fast Heal | 75 Tetraja; 77 Mahamaon; 78 Hama Boost; 80 Spell Master |
+| Odin | Ziodyne; Magarudyne | 76 Wind Amp; 77 Regenerate 3; 78 Maziodyne; 80 Mind Charge; 81 Panta Rhei |
+| Sraosha | Mahamaon; Brave Blade; Power Charge | 76 Ziodyne; 78 Hama Boost; 80 Megidolaon; 81 Angelic Grace |
+| Saturnus | Agidyne; Maragidyne; Fire Amp | 77 Evade Ice; 79 Growth 3; 81 Spell Master |
+| Yoshitsune | Brave Blade; Power Charge; Ziodyne | 77 Heat Riser; 78 Repel Elec; 79 Elec Amp; 83 Hassou Tobi |
+
+Golden-specific natural-skill changes already documented in section 52.3.1:
+
+- **Vishnu — Megidolaon:** SP cost changes from 60 in base P4 to 38 in Golden.
+- **Sraosha — Mahamaon:** Light instant-kill chance changes from 40% to 60%.
+- **Sraosha — Megidolaon:** SP cost changes from 60 to 38.
+
+No natural skill in Arahabaki, Kaguya, Odin, Saturnus or Yoshitsune's listed progression appears in the 17-skill Golden override list.
+
+### 72.3 Skill Card crosswalk
+
+This reuses section 52.4. No-card entries are distinguished from cards available only through Chagall or Shuffle Time.
+
+| Persona | Card-listed natural skills (price / rank / Chagall donor) | No-card / special acquisition rows |
+|---|---|---|
+| Arahabaki | Vicious Strike ¥50,000/R6/Cybele 64; Auto-Maraku ¥80,000/R9/Setanta 39; Alertness ¥10,000/R2/Saki Mitama 13; Tetrakarn ¥80,000/R9/Arahabaki 76 | Null Fear; Repel Physical: no card rows |
+| Vishnu | Megidolaon ¥120,000/R10/Metatron 86; Akasha Arts ¥80,000/R9/Melchizedek 66; Mabufudyne ¥60,000/R7/Byakko 68; Regenerate 3 ¥90,000/R8/Vishnu 75; God's Hand ¥150,000/R10/Ardha 90; Power Charge ¥90,000/R8/Yoshitsune 75 | Angelic Grace: no card row |
+| Kaguya | Hamaon ¥50,000/R6/Throne 49; Mediarahan ¥100,000/R9/Ishtar 71; Tetraja ¥60,000/R7/Girimehkala 52; Mahamaon ¥60,000/R7/Anubis 64; Hama Boost ¥50,000/R6/Angel 9; Spell Master ¥120,000/R9/Shiva 83 | Fast Heal: no card row |
+| Odin | Ziodyne ¥50,000/R6/Tam Lin 53; Magarudyne ¥60,000/R7/Jatayu 66; Wind Amp ¥80,000/R7/Odin 76; Regenerate 3 ¥90,000/R8/Vishnu 75; Maziodyne ¥60,000/R7/Kartikeya 67; Mind Charge ¥90,000/R8/Alice 77 | Panta Rhei: no card row |
+| Sraosha | Mahamaon ¥60,000/R7/Anubis 64; Brave Blade ¥80,000/R8/Atavaka 74; Power Charge ¥90,000/R8/Yoshitsune 75; Ziodyne ¥50,000/R6/Tam Lin 53; Hama Boost ¥50,000/R6/Angel 9; Megidolaon ¥120,000/R10/Metatron 86 | Angelic Grace: no card row |
+| Saturnus | Agidyne ¥50,000/R6/Mara 62; Maragidyne ¥60,000/R7/Surt 71; Fire Amp ¥80,000/R7/Black Frost 42; Evade Ice ¥50,000/R5/White Rider 62; Growth 3 ¥70,000/R8/Saturnus 79; Spell Master ¥120,000/R9/Shiva 83 | None |
+| Yoshitsune | Brave Blade ¥80,000/R8/Atavaka 74; Power Charge ¥90,000/R8/Yoshitsune 75; Ziodyne ¥50,000/R6/Tam Lin 53; Heat Riser ¥200,000/Chagall only/no Shuffle Time rank; Elec Amp ¥80,000/R7/Suparna 83 | Repel Elec; Hassou Tobi: no card rows |
+
+“No-card” means no row in the registered comprehensive card catalogue, not direct North American Switch observation. Yoshitsune's Heat Riser is Chagall-only and is not a missing card.
+
+### 72.4 Fusion, unlock and roster availability
+
+| Persona | Fusion classification | Recipe evidence | Unlock / availability |
+|---|---|---|---|
+| Arahabaki | Normal fusion | 164 two-Persona pairs; easiest displayed pair Siegfried + Barong; protagonist level 73 minimum | No separate Social Link gate identified |
+| Vishnu | Normal fusion | 88 two-Persona pairs; easiest displayed pair Seth + Alilat; protagonist level 73 minimum | Temperance Rank 10 required |
+| Kaguya | Aeon Rank-10 reward | No normal or fixed special recipe in the pinned fusion chart | Aeon Rank 10 required |
+| Odin | Normal fusion | 131 two-Persona pairs; easiest displayed pair Siegfried + Kartikeya; protagonist level 74 minimum | Emperor Rank 10 required |
+| Sraosha | Normal fusion | 105 two-Persona pairs; easiest displayed pair Barong + Seiten Taisei; protagonist level 74 minimum | Justice Rank 10 required |
+| Saturnus | Normal fusion | 68 two-Persona pairs; easiest displayed pair Barong + Masakado; protagonist level 75 minimum | No separate Social Link gate identified |
+| Yoshitsune | Fixed five-Persona special fusion | Hachiman + Masakado + Hitokoto-Nushi + Okuninushi + Shiki-Ouji; protagonist level 75 minimum | Special fusion |
+
+The pinned Golden unlock map confirms Kaguya as an Aeon Rank-10 reward, Vishnu as Temperance Rank 10, Odin as Emperor Rank 10 and Sraosha as Justice Rank 10. These rank gates do not change their normal-fusion classification. Yoshitsune is a fixed special fusion and must not be assigned a normal two-Persona recipe count.
+
+**Yoshitsune ingredient spelling:** the pinned special recipe and VelvetCalc use “Hitokoto-Nushi”; MTWildwood uses “Hitokotonusi”. Preserve this as a spelling/transliteration variant for the same listed ingredient, not as two separate ingredients.
+
+No exact dungeon floor, Shuffle Time floor or guaranteed encounter route is established in this pass. Do not infer absence from the incomplete high-level acquisition map.
+
+### 72.5 Inheritance-category screen
+
+| Persona | Category-screen result | Interpretation |
+|---|---|---|
+| Arahabaki | 6/6 category-compatible | Category result only |
+| Vishnu | 7/7 category-compatible | Category result only |
+| Kaguya | 7/7 category-compatible | Category result only |
+| Odin | 7/7 category-compatible | Category result only |
+| Sraosha | 7/7 category-compatible | Category result only |
+| Saturnus | 6/6 category-compatible | Category result only |
+| Yoshitsune | 6/7 category-compatible; Ziodyne is blocked by the Physical row | Category result only |
+
+Category compatibility is not proof that an individual skill will be offered in a particular fusion. Preserve Yoshitsune's Ziodyne category exclusion separately from its natural skill progression.
+
+**Audit disposition:** all seven profiles have matching structured data and registered profile-page evidence for identity, stats and natural progression. Four affinity disagreements are preserved. Card crosswalks, normal/special fusion classification, special ingredients and four Rank-10 unlocks are reconciled. No exact dungeon availability is claimed. None is promoted to fully researched status because shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain.
+
+**Next exact profile range:** continue in ascending base-level order with Satan and Scathach (levels 76–79), then Shiva and Suparna (levels 80–81). Use the pinned Golden roster to verify the exact order and include special fusions/forms where applicable.
