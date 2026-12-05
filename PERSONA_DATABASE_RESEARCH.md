@@ -3049,3 +3049,86 @@ The pinned base and Golden demon records are identical for all 187 shared names,
 **Audit disposition:** this pass independently rechecks the first four 49–50 standalone profiles against the pinned structured baseline and the registered English profile pages. It adds no new Persona identities, no new source site, and no recipe regeneration. It does not promote Throne, Yatsufusa, Kali or Ganesha to fully researched status because the shared evidence limitations above remain explicit. The formal batch counts therefore remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding, and 113/205 overall coverage.
 
 **Next exact profile range:** continue the same checklist reconciliation with the level-51–52 profiles Pabilsag, Lachesis, Quetzalcoatl, Skadi and Cerberus. Preserve Yatsufusa's level conflict and all shared limitations; do not start the level-71+ range until the 49–70 batch is actually closed.
+
+
+## 58. Level 51–52 profile reconciliation — Pabilsag, Lachesis, Quetzalcoatl, Skadi and Cerberus (2026-12-04)
+
+This pass continues the ascending 49–70 audit after section 57. It uses the pinned Golden records, registered MTWildwood P4G profile pages, registered VelvetCalc P4G pages, and the existing card, fusion and acquisition crosswalks. No new source site was introduced and no fusion recipe set was regenerated.
+
+### 58.1 Identity, stats, growth and affinities
+
+| Persona | Arcana / level | Inheritance | Base stats (St/Ma/En/Ag/Lu) | Growth steps (St/Ma/En/Ag/Lu) | Eight raw resistance positions |
+|---|---|---|---|---|---|
+| Pabilsag | Emperor / 51 | Physical | 38 / 29 / 30 / 33 / 30 | 20 / 15 / 15 / 10 / 15 | `-nw--wr-` |
+| Lachesis | Fortune / 51 | Wind | 31 / 39 / 25 / 34 / 31 | 15 / 20 / 10 / 20 / 20 | `--swnSS-` |
+| Quetzalcoatl | Aeon / 51 | Wind | 30 / 31 / 31 / 35 / 33 | 10 / 15 / 15 / 15 / 10 | `----snw-` |
+| Skadi | Empress / 52 | Ice | 27 / 37 / 32 / 36 / 31 | 10 / 20 / 15 / 15 / 10 | `-wd-sSS-` |
+| Cerberus | Hierophant / 52 | Fire | 37 / 30 / 32 / 35 / 29 | 20 / 20 / 20 / 20 / 15 | `-rw--SS-` |
+
+The pinned Golden records and the MTWildwood P4G profile sections agree on all five base stats, levels, Arcana and seven gameplay affinities. VelvetCalc also agrees on the profile identity, levels, stats, affinities and natural skill progression. The raw resistance strings retain the eighth Almighty position separately; the profile pages display the seven ordinary affinities.
+
+Growth-step vectors are extracted from the pinned `steps` fields and displayed as percentages by the importer. The profile pages do not independently corroborate those vectors; retain their structured-data provenance.
+
+### 58.2 Natural skill progression and Golden-specific changes
+
+| Persona | Initial skills | Natural learned skills |
+|---|---|---|
+| Pabilsag | Blight; Foolish Whisper | 53 Stagnant Air; 54 Silence Boost; 55 Mudoon; 56 Arrow Rain |
+| Lachesis | Garudyne; Masukukaja | 53 Recarm; 54 Makara Break; 55 Absorb Wind; 56 Red Wall; 57 Resist Exhaust |
+| Quetzalcoatl | Magarula; Masukukaja; Growth 2 | 52 Garudyne; 53 Heat Wave; 55 Mahamaon; 57 Wind Amp |
+| Skadi | Mabufula; Aeon Rain | 54 Bufudyne; 56 Ice Amp; 57 Repel Ice; 59 Repel Fire; 60 Spell Master |
+| Cerberus | Agidyne; Gigantic Fist | 53 Vicious Strike; 54 Maragidyne; 55 Regenerate 2; 57 Fire Amp; 58 Auto-Sukukaja |
+
+The following natural skills have explicit Golden overrides in section 52.3.1:
+
+- **Pabilsag — Blight:** Poison chance rises from 15% in base P4 to 30% in Golden.
+- **Pabilsag — Foolish Whisper:** Silence chance rises from 30% to 40%.
+- **Quetzalcoatl — Mahamaon:** Light instant-kill chance rises from 40% to 60%.
+
+No other natural skill in these five profiles appears in the 17-skill Golden override list. Do not silently apply the base P4 effect values to the three overridden skills.
+
+### 58.3 Skill Card crosswalk
+
+The following per-profile mapping reuses section 52.4. Prices, Shuffle Time ranks and Chagall donors are catalogue fields, not proof of every first-acquisition or repeat-purchase route.
+
+| Persona | Card-listed natural skills | No-card rows in registered catalogue |
+|---|---|---|
+| Pabilsag | Blight ¥70,000/R8/Pabilsag 51; Foolish Whisper ¥15,000/R3/Mada 78; Stagnant Air ¥25,000/R4/Baal Zebul 82; Mudoon ¥50,000/R6/Loa 40; Arrow Rain ¥60,000/R7/Abaddon 55 | Silence Boost |
+| Lachesis | Garudyne ¥50,000/R6/Garuda 57; Masukukaja ¥25,000/R4/Quetzalcoatl 51; Recarm ¥20,000/R3/Queen Mab 26; Makara Break ¥70,000/R8/Lachesis 54; Absorb Wind ¥300,000/R10/Horus 73; Red Wall ¥20,000/R4/Yamata-no-Orochi 34 | Resist Exhaust |
+| Quetzalcoatl | Magarula ¥40,000/R5/Clotho 44; Masukukaja ¥25,000/R4/Quetzalcoatl 51; Growth 2 ¥40,000/R5/Shiki-Ouji 59 (also Tanaka Sunday TV); Garudyne ¥50,000/R6/Garuda 57; Heat Wave ¥40,000/R5/Yatsufusa 51; Mahamaon ¥60,000/R7/Anubis 64; Wind Amp ¥80,000/R7/Odin 76 | None |
+| Skadi | Mabufula ¥40,000/R5/Genbu 40; Aeon Rain ¥50,000/R6/Taowu 56; Bufudyne ¥50,000/R6/Hariti 59; Ice Amp ¥80,000/R7/Skadi 56; Spell Master ¥120,000/R9/Shiva 83 | Repel Ice; Repel Fire |
+| Cerberus | Agidyne ¥50,000/R6/Mara 62; Gigantic Fist ¥60,000/R7/Cerberus 52; Vicious Strike ¥50,000/R6/Cybele 64; Maragidyne ¥60,000/R7/Surt 71; Regenerate 2 ¥60,000/R6/Titania 31; Fire Amp ¥80,000/R7/Black Frost 42; Auto-Sukukaja ¥60,000/R7/Makami 29 | None |
+
+“No-card” means no row in the registered comprehensive card catalogue, not a direct North American Switch observation. Retain the exact source scope for Silence Boost, Resist Exhaust, Repel Ice and Repel Fire.
+
+### 58.4 Fusion, unlock and roster availability
+
+| Persona | Fusion classification | Recipe evidence | Registered roster availability |
+|---|---|---|---|
+| Pabilsag | Normal fusion | 163 two-Persona pairs; easiest displayed pair Kushinada-Hime + Cu Chulainn; protagonist level 51 minimum | Secret Laboratory; Heaven |
+| Lachesis | Normal fusion | 5 two-Persona pairs; easiest displayed pair Clotho + Ananta; protagonist level 51 minimum | Fusion |
+| Quetzalcoatl | Normal fusion; Golden-added Persona | 6 two-Persona pairs; easiest displayed pair Kushinada-Hime + Kingu; protagonist level 51 minimum | Fusion |
+| Skadi | Normal fusion | 244 two-Persona pairs; easiest displayed pair Hokuto Seikun + Thoth; protagonist level 52 minimum | Secret Laboratory; Heaven |
+| Cerberus | Normal fusion | 183 two-Persona pairs; easiest displayed pair Fuu-Ki + Seiryu; protagonist level 52 minimum | Secret Laboratory; Heaven |
+
+The full derived 49–55 normal recipe sets are already recorded in `PERSONA_FUSION_RECIPE_RESEARCH_49_55.md`. The counts above match the registered VelvetCalc page counts; no recipe pairs were regenerated. The pinned Golden unlock map does not list a separate Social Link unlock condition for these five. Quetzalcoatl is explicitly identified by VelvetCalc as new in Golden.
+
+The roster availability labels are dungeon-name metadata only. They do not establish individual floors, encounter rates or guaranteed encounter conditions.
+
+### 58.5 Inheritance-category screen and remaining evidence gaps
+
+| Persona | Category-screen result | Individual-skill inheritance status |
+|---|---|---|
+| Pabilsag | 5/6 category-compatible; Foolish Whisper is category-incompatible under the published Physical row | Category screen only; no complete per-skill exception list |
+| Lachesis | 7/7 category-compatible | Category screen only |
+| Quetzalcoatl | 7/7 category-compatible | Category screen only |
+| Skadi | 7/7 category-compatible | Category screen only |
+| Cerberus | 7/7 category-compatible | Category screen only |
+
+Pabilsag's blocked Foolish Whisper result follows from the published category matrix; it is not an inferred individual-skill exception. For all five profiles, category compatibility is not proof that a particular skill will be offered in a particular fusion.
+
+No new profile-specific source disagreement was found in this pass. The shared limitations remain: no direct North American Switch validation; no exact dungeon floors/encounter conditions; no complete P4G individual-skill inheritance exception list; and no independent source for the structured growth-step vectors. VelvetCalc's fusion data shares provenance with the Fusion Tool; MTWildwood remains the separate profile-page corroboration.
+
+**Audit disposition:** all five profiles have been reconciled against the pinned structured data, profile pages, card crosswalk, category screen, fusion count/recipe evidence and roster acquisition classification. This is not a full completion promotion because the shared evidence limitations remain open. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
+
+**Next exact profile range:** continue with the level-53–54 profiles Raphael, Lilith, Tam Lin, Kin-Ki and Suzaku. Preserve the existing Tam Lin single-source limitation and all shared evidence boundaries.
