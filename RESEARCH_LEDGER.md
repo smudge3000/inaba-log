@@ -1,0 +1,85 @@
+# Research Ledger and Reuse Index
+
+**Purpose:** Make completed research discoverable and reusable so future work does not repeat searches, profile extraction, recipe derivation, skill crosswalks or source comparisons without a concrete reason.
+
+**Authority:** This file is an index and workflow control, not a replacement for detailed evidence. The linked research files remain the evidence authority. If a ledger summary conflicts with detailed, cited evidence, flag the discrepancy and reconcile the ledger from the evidence. Never overwrite detailed provenance with a summary.
+
+## Permanent no-redundant-research rule
+
+Research is performed once, recorded with source provenance, and reused. Before searching, inspect this ledger and the relevant existing evidence. Do not re-research an item merely because a new chat begins, a checkpoint is old, or the user supplies a new prompt. Do not repeat completed profile extraction, recipe derivation, skill crosswalks, source comparisons or other completed checks.
+
+Reopen only when at least one of these applies:
+
+1. The user explicitly asks for a recheck, refresh or independent audit.
+2. A concrete contradiction, omission, arithmetic error, provenance defect or other material issue is identified.
+3. A source has materially changed or become newly accessible and that change could affect a recorded conclusion.
+4. The project scope, platform target, evidence standard or required output has changed.
+5. A previously unresolved item is now actionable because relevant evidence or a prerequisite has become available.
+
+When reopening, state the exact reason and limit the work to the affected claim, field, source or dependency. Preserve the earlier finding and record what changed; do not silently replace history or restart an entire batch.
+
+## Required pre-search procedure
+
+For every research task:
+
+1. Read the current status and relevant category entry in this ledger.
+2. Locate the existing detailed evidence using the file links and section references below.
+3. Classify the requested information as already documented, partially documented, unresolved, or genuinely unresearched.
+4. Reuse documented findings and citations directly. Search only for specific unresolved gaps or a qualifying recheck reason.
+5. Record new evidence in the detailed research file first, including source, platform/version, access date or retrieval limitation, exact claim scope, disagreements and confidence.
+6. Update this ledger only when status, counts, dependencies or the next research action materially change.
+
+Do not search broadly for information already present. Do not discover new sources where the project source policy prohibits it. A source index or search-result snippet is not equivalent to a directly inspected page; preserve that distinction.
+
+## Status definitions
+
+| Status | Meaning | Default action |
+|---|---|---|
+| Not researched | No adequate research has been performed for the defined item | Research if in scope |
+| In progress | Research is actively underway and evidence is incomplete | Continue from the recorded gap |
+| Partially reviewed | Some fields or forms have evidence, but the completion checklist is not satisfied | Fill only missing checklist items |
+| Completed | Required research checklist is supported or explicitly resolved under the project standard | Reuse; do not repeat |
+| Verified | Completed evidence has passed the specified cross-check/verification standard | Reuse; do not repeat |
+| Needs review | A named issue requires targeted investigation | Revisit only that issue |
+
+“Completed” and “Verified” are not interchangeable. Record what was checked, against which sources, and for which fields. A verification date getting older does not by itself make research incomplete. Freshness review is separate and requires a concrete reason.
+
+## Active research register
+
+### Persona database — all 205
+
+- **Detailed evidence authority:** [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md), plus the linked category-specific recipe, skill and fusion research files.
+- **Research specification:** [PERSONA_RESEARCH_SPEC.md](PERSONA_RESEARCH_SPEC.md).
+- **Scope:** all 205 Persona 4 Golden roster entries, including the 23 Arcana Rank-10 reward Personas and seven party-member evolution chains as subsets of the same roster. Preserve grouped rows versus individual forms exactly as the detailed register defines them.
+- **Current overall coverage:** 113/205.
+- **Active batch:** base levels 49–70.
+- **Current corrected batch denominator:** 58 roster rows / 60 individual forms.
+- **Current batch status:** 0 fully researched; 19 partially reviewed roster rows; 39 full row audits not yet started; 41 individual-form audits not yet started, including the two additional Fortune evolution forms.
+- **Roster correction:** Loki is included as a partial row. Do not revert to the superseded 57-row / 59-form count.
+- **Existing work to reuse:** completed profile extraction, recipe derivation, skill crosswalks and source comparisons already recorded in the research log and linked research files. In particular, the existing 49–70 ArcanaFuse/VelvetCalc comparisons, recipe-list derivations, registered-roster crosswalks, source pool checks and inheritance-selection research are not fresh search tasks.
+- **Known unresolved work:** per-skill inheritance evidence and individual exceptions; profile-specific acquisition requirements and prerequisites; incomplete skill-definition details; remaining profile checklist fields; exact reconciliation of all 60 forms against the roster, 23 Rank-10 rewards and seven evolution chains. Consult the latest detailed sections before treating any item as open; this list is a topic index, not permission to redo completed subchecks.
+- **Completion rule:** no profile is complete until every required checklist item is supported or explicitly resolved under the project evidence standard. Category eligibility is not proof that an individual skill transfers.
+
+### Monthly calendar research
+
+- Month closure and date/category evidence remain governed by the detailed monthly research workflow and relevant month records.
+- December 2011 is permanently CLOSED as of 2026-12-04, with documented limitations. Do not reopen it unless the user explicitly asks.
+- Do not use this ledger to reopen any closed month or supersede formal closure records.
+
+## Evidence recording template
+
+For each material new or revisited finding, record:
+
+- **Item / claim:**
+- **Status:** not researched / in progress / partially reviewed / completed / verified / needs review
+- **Existing evidence consulted:** exact file and section
+- **New source evidence:** registered source ID or URL, page/section and claim supported
+- **Platform/version and access limits:**
+- **Disagreement or uncertainty:**
+- **Reason for reopening (if applicable):**
+- **Change to prior finding:**
+- **Remaining gap / next action:**
+
+## Continuation efficiency rule
+
+A new chat should read the four core governing files and this ledger, then inspect only the relevant specification and evidence sections for the requested task. Do not dump or reread a large research log in full when section-level retrieval is sufficient. Search the repository's existing research notes first; use narrow section reads and targeted source checks. The user should not need to restate known project state or authorize reuse of already documented evidence.
