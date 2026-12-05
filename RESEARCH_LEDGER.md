@@ -1,3 +1,15 @@
+## Practical guide research readiness audit — 2026-12-05
+
+- **Consolidated status:** [PRACTICAL_GUIDE_RESEARCH_READINESS.md](PRACTICAL_GUIDE_RESEARCH_READINESS.md).
+- December 2011 remains formally CLOSED with documented limitations; this audit does not reopen its classifications or aggregates.
+- All 69 quest IDs have core records and were reviewed against the current approved source pool. The 43 supplemental guidance records are not the full coverage denominator; 26 baseline-only records contain practical objective fields and should not automatically be labelled missing.
+- Quest evidence remains not fully accepted where named reward, prerequisite, date, quantity, answer or floor claims conflict.
+- Persona research has 226/226 profile-level records and 0/226 full acceptance. Reuse the completed shared-gap and individual-profile audits; reopen only named claims for qualifying new evidence.
+- No other monthly workstream is currently open in the governing roadmap. April/May remain deferred.
+- Current audited head: `d5bed701c43631418bbc13ab6a38fc7a2089f04a`; automatic Actions #2564 failed in its smoke-test step. Do not rerun during research phase or edit the protected documentation assertion.
+
+---
+
 ## Persona Database material-evidence follow-up — 2026-12-04
 
 - Re-opened the already-registered MTWildwood Tam Lin profile page. Its explicit Persona 4 Golden section now loads and directly lists Enduring Soul at level 59, after Evade Physical at level 58.
