@@ -39,6 +39,7 @@ async function go(page, name) {
     // Desktop navigation and core reference pages.
     const desktop = await browser.newContext({ viewport: { width: 1440, height: 1000 }, serviceWorkers: 'allow' });
     const page = await desktop.newPage();
+    page.on('dialog', dialog => dialog.accept());
     page.on('pageerror', error => errors.push('desktop: ' + error.message));
     await openApp(page);
     await go(page, 'Calendar');
@@ -61,7 +62,7 @@ async function go(page, name) {
     await page.screenshot({ path: path.join(output, 'desktop-combat.png') });
     await go(page, 'Today');
     await page.locator('#nav button[data-go="Today"]').click();
-    await page.locator('[data-act="homeTab"][data-tab="Plan"]').click();
+    await page.locator('[data-act="homeTab"][data-tab="Plan"]').first().click();
     assert.ok(await page.locator('#main .daily-plan-date-nav').count() > 0, 'Daily Plan date navigation renders');
     await go(page, 'Quests');
     assert.ok((await page.locator('#main').innerText()).toLowerCase().includes('quest'), 'Quest Journal content renders');
