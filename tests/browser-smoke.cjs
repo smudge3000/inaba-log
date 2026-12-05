@@ -61,16 +61,26 @@ async function goMobile(page, name) {
     await go(page, 'Calendar');
     await page.locator('#main button[data-act="nextmonth"]').click();
     await page.waitForTimeout(500);
-    const calendarDebug = await page.evaluate(() => ({
-      month: document.querySelector('#timelineMonth')?.value,
-      gridCount: document.querySelectorAll('#main .month-grid').length,
-      dayCount: document.querySelectorAll('#main .month-day:not(.month-day-empty)').length,
-      heading: document.querySelector('#main h1')?.textContent,
-      preview: document.querySelector('#main')?.innerText.slice(0, 700)
-    }));
+    const calendarDebug = await page.evaluate(() => {
+      const text = document.querySelector('#main')?.innerText || '';
+      const earlierMayDates = [...document.querySelectorAll('#main [data-date]')].filter(el => /^2011-05-(?:0[1-9]|1[0-9]|2[0-2])$/.test(el.getAttribute('data-date') || '')).length;
+      return {
+        month: document.querySelector('#timelineMonth')?.value,
+        gridCount: document.querySelectorAll('#main .month-grid').length,
+        dayCount: document.querySelectorAll('#main .month-day:not(.month-day-empty)').length,
+        earlierMayDates,
+        gridBeforeTimeline: text.indexOf('May 23–31') >= 0 && text.indexOf('May 23–31') < text.indexOf('Daily timeline'),
+        hasEarlierMayIndex: text.includes('researched datebook index'),
+        heading: document.querySelector('#main h1')?.textContent,
+        preview: text.slice(0, 700)
+      };
+    });
     console.log('Desktop Calendar debug:', JSON.stringify(calendarDebug));
     await page.screenshot({ path: path.join(output, 'desktop-calendar.png'), fullPage: true });
     assert.equal(calendarDebug.dayCount, 9, 'desktop Calendar shows only the supported May 23–31 dates');
+    assert.equal(calendarDebug.earlierMayDates, 0, 'desktop Calendar does not present unsupported earlier-May dates');
+    assert.equal(calendarDebug.gridBeforeTimeline, true, 'desktop Calendar places the supported month grid before the daily timeline');
+    assert.equal(calendarDebug.hasEarlierMayIndex, false, 'desktop Calendar omits the misleading earlier-May date index');
     await go(page, 'Combat');
     assert.equal(await page.locator('.combat-dock').isVisible(), false, 'the mobile Combat dock stays hidden on desktop');
     assert.ok(await page.locator('#enemyq').isVisible(), 'desktop Combat search remains available');
@@ -93,6 +103,7 @@ async function goMobile(page, name) {
     await sourceDisclosure.locator('summary').click();
     assert.equal(await page.locator('details.daily-plan-more-details').first().evaluate(el => el.open), false, 'secondary datebook reference material starts collapsed');
     assert.equal(await page.locator('details.daily-plan-secondary').first().evaluate(el => el.open), false, 'long-term progress/reference material starts collapsed');
+    await page.screenshot({ path: path.join(output, 'desktop-daily-plan.png'), fullPage: true });
     await page.locator('#date').fill('2011-06-01');
     await page.locator('#date').press('Tab');
     await go(page, 'Quests');
@@ -137,6 +148,13 @@ async function goMobile(page, name) {
     await mobilePage.locator('#main button[data-act="nextmonth"]').click();
     await mobilePage.waitForFunction(() => document.querySelectorAll('#main .month-day:not(.month-day-empty)').length === 9);
     assert.equal(await mobilePage.locator('#main .month-day:not(.month-day-empty)').count(), 9, 'mobile Calendar shows only the supported May 23–31 dates');
+    const mobileCalendarDebug = await mobilePage.evaluate(() => {
+      const text = document.querySelector('#main')?.innerText || '';
+      const earlier = [...document.querySelectorAll('#main [data-date]')].filter(el => /^2011-05-(?:0[1-9]|1[0-9]|2[0-2])$/.test(el.getAttribute('data-date') || '')).length;
+      return { earlier, gridBeforeTimeline: text.indexOf('May 23–31') >= 0 && text.indexOf('May 23–31') < text.indexOf('Daily timeline') };
+    });
+    assert.equal(mobileCalendarDebug.earlier, 0, 'mobile Calendar does not present unsupported earlier-May dates');
+    assert.equal(mobileCalendarDebug.gridBeforeTimeline, true, 'mobile Calendar places the supported month grid first');
     await mobilePage.screenshot({ path: path.join(output, 'mobile-calendar.png'), fullPage: true });
     await goMobile(mobilePage, 'Combat');
     assert.equal(await mobilePage.locator('.combat-dock').isVisible(), true, 'mobile Combat dock is visible');
