@@ -448,7 +448,6 @@ function monthlyCalendarCard(d){
  (safeList(x.missables).length?'<h3>Missables &amp; deadlines</h3><ul>'+safeList(x.missables).map(m=>'<li>'+dailyPlanDetailText(m,d,true)+'</li>').join('')+'</ul>':'')+
  '<h3>Planning notes</h3><ul>'+safeList(x.priorities).map(p=>'<li>'+dailyPlanDetailText(p,d)+'</li>').join('')+'</ul>'+
  questCalendarOpportunityHtml(d)+
- questCalendarOpportunityHtml(d)+
  '<p class="small">Within seven days, generic interaction names and details are shown without encounter confirmation. Candidate schedules remain conditional on rank, job, weather, invitations, dungeon-clear and fixed-event requirements. Story/route details remain protected. Choose one activity per time slot.</p>','full');
 }
 
@@ -485,7 +484,6 @@ function mayCalendarCard(d){
  (x.eveningHangouts?.length?'<h3>Optional evening hangouts</h3>'+mayActivityRows(x.eveningHangouts,d):'')+
  '<h3>Important events and one-time interactions</h3>'+mayEventRows(events.map(e=>e[0]==='Classroom answer'&&d>state.date&&!timelineReveal?[e[0],e[1],'Hidden','The answer text stays hidden until this date arrives or you explicitly reveal future details.']:e),d)+
  '<h3>Planning notes</h3><ul>'+x.priorities.filter(p=>!spoilerFar(d)||!hasUnconfirmedCharacterReference(p)).map(p=>'<li>'+dailyPlanDetailText(p,d)+'</li>').join('')+'</ul>'+
- questCalendarOpportunityHtml(d)+
  questCalendarOpportunityHtml(d)+
  '<p class="small">Within seven days, generic interaction names and details are shown without encounter confirmation. Optional hangouts and phone invitations remain separate from regular rank-up availability. Rank, job, dungeon-clear, weather and fixed-event conditions can change availability. Story/route details remain protected. Choose one activity per time slot.</p>','full');
 }
