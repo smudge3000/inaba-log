@@ -4,6 +4,8 @@
 
 The active Persona research target is the **complete 205-Persona Persona 4 Golden roster at every base level**. The original level-1–40 scope is a completed historical foundation, not a cap or final acceptance boundary.
 
+**Authorized level ceiling:** continue the all-roster research only through base level 100. Do not expand beyond level 100 without explicit user approval. The pinned structured baseline documented in `PERSONA_DATABASE_RESEARCH.md` section 56 contains 205 Golden standalone demon records (maximum base level 93) plus seven separate Golden party-data records for the seven party evolution chains. Treat these as distinct source layers and reconcile them against the project's roster/form crosswalk; do not silently change the project denominator or double-count alternate forms.
+
 - Preserve the existing 90 detailed profile records and 115 summary-only index entries.
 - Carry forward the 11 profiles researched in the previous text-only batch at base levels 41–44; do not repeat them.
 - The base-level 48 batch is complete. The active grouped profile research batch covers base levels 49–70; continue it as one research unit and do not repeat the completed 41–48 profiles. Current detailed research notes and coverage are in [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md).
