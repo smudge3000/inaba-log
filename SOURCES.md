@@ -2,6 +2,12 @@
 
 Inaba Log is an unofficial fan-made Persona 4 Golden companion. Data entries are factual game mechanics, short answer labels, and independently summarized activity descriptions; no guide prose or artwork is imported. External sites may reveal future story events.
 
+## Quest-research source policy update — 2026-12-05
+
+The user authorized a controlled expansion for the 69-quest audit. New English-language written sources are now eligible, including independent walkthroughs, community-maintained wikis/reference databases, user-contributed guides and platform-specific written guides. The previous “already-registered sources only” restriction is superseded for quest research only.
+
+Videos, streams, creator playthroughs and video-derived claims remain excluded. Japanese-language and Japanese-guidebook-derived claims remain excluded. Preserve each guide body's actual platform/version label; do not infer platform from hosting or catalogue metadata. Treat wiki and community claims as secondary evidence, track source-family dependence, and do not claim direct North American Switch verification. Reopen only the specific unresolved claims addressed by new evidence. Persona database source restrictions are unchanged.
+
 # December 2011 closure — 2026-12-04
 
 **December is CLOSED for current research purposes, with documented evidence limitations.** The formal research gate and player-facing content-readiness gate are **PASS WITH DOCUMENTED LIMITATIONS**. This is not a claim that every game fact is independently verified on North American Nintendo Switch.
