@@ -2019,3 +2019,13 @@ The existing English P4G inheritance matrix has now been applied to all 383 natu
 ## Persona research update — 2026-12-05 (60-form coverage map)
 
 Section 55 of PERSONA_DATABASE_RESEARCH.md now provides a row for every one of the 60 forms in the 49–70 batch, joining existing profile, progression, card, inheritance, acquisition and recipe evidence to the named remaining blockers. This is an evidence-gap map, not a completion claim. The batch remains 0 complete / 19 partial roster rows / 39 full row audits outstanding / 41 individual-form audits outstanding.
+
+
+## Persona database — final individual acceptance review (2026-12-05)
+
+- **Profile records:** 226/226 individual forms have research records (205 standalone +21 party evolution forms).
+- **Acceptance:** 0/226 fully accepted under the current all-226 completion standard. The remaining named profile exceptions and shared blockers are recorded in PERSONA_DATABASE_RESEARCH.md section 80.
+- **Do not repeat:** profile extraction, recipe generation, skill/card crosswalks or section 79 shared-gap audit.
+- **Open evidence:** individual-skill inheritance exceptions; exact floor/encounter/acquisition evidence for dungeon-listed profiles; profile-specific affinity, skill-effect, acquisition and fusion disagreements; party statsm; and direct North American Switch verification.
+- **Next action:** continue only when material evidence is available from an already-approved source or direct Switch evidence is supplied. No new source discovery.
+- **Boundary:** documentation/research only. No canonical data, application/UI, tests, save structures, PRs, merges or deployments.

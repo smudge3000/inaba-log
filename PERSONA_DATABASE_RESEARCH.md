@@ -4910,3 +4910,91 @@ Continue to preserve the already-recorded profile-specific disagreements and lim
 - **Work boundaries:** no canonical gameplay data, application/UI, tests, fixtures, save structures, PRs, merges or deployments were changed. No normal fusion pairs were regenerated. No new source site, language or video source was introduced.
 
 **Next exact task:** do not repeat this shared audit. Reopen only a named unresolved claim if an already-approved source becomes newly accessible, a concrete source contradiction is found, or direct North American Switch evidence is supplied/authorized. Otherwise preserve the unresolved statuses and wait for the user to authorize any source-policy change or later implementation phase.
+
+
+## 80. Final individual-profile acceptance pass — 2026-12-05
+
+### 80.1 Scope and decision
+
+This is the requested final acceptance review of sections 57–78 against the current all-226 Persona scope and the profile, recipe, acquisition and inheritance requirements in PERSONA_RESEARCH_SPEC.md sections 4, 5, 6 and 14. It reuses the existing detailed records, SOURCES.md provenance and section 79 shared-gap dispositions. It does not repeat profile extraction, recipe generation, card crosswalks, skill crosswalks or the shared audit, and it introduces no source discovery.
+
+**Result: 226/226 individual forms have profile-level research records, but 0/226 are promoted to fully accepted.** This is not a missing-roster problem. The records exist; the following required evidence and source disagreements prevent full acceptance. “Unresolved” means the evidence does not support a safe choice, not that either value is necessarily wrong.
+
+The 205 standalone profiles and 21 party forms have different requirements. Do not apply normal-fusion or inheritance requirements to party-only forms. Do not treat the party records' raw extra fields as decoded profile values.
+
+### 80.2 Shared standalone-profile blockers
+
+These apply across the 205 standalone profiles unless a profile is explicitly fusion-ineligible or the field is otherwise not applicable:
+
+- **Individual-skill inheritance:** the registered English P4G inheritance matrix is category-level. It does not provide a complete P4G individual-skill exception list or prove that a named skill will be offered in a particular fusion. All 205 profiles therefore retain a limitation on individual-skill transfer claims. The Ailment inheritance-type row is absent; Abaddon (7 natural-skill occurrences), Nebiros (7), Yurlungur (6) and Zaou-Gongen (Anima Freeze) cannot be category-screened from this matrix. Do not borrow a row from another game or infer eligibility.
+- **Dungeon acquisition detail:** the profile roster records dungeon-pool names where supported, but the approved English evidence does not establish exact encounter floors, individual Shuffle Time floors, encounter rates or guaranteed acquisition conditions for dungeon-listed profiles. A pool listing is not an exact-floor route. Fusion-only profiles are not affected by this dungeon-pool gap.
+- **First-acquisition semantics:** the skill-card price/rank/Chagall crosswalk is not a complete first-acquisition audit. A Chagall donor is not necessarily the first acquisition route; a missing card row is not proof that a card cannot exist; and donor-level labels must retain their source semantics.
+- **Platform:** no profile in this pass has direct North American Nintendo Switch capture. The evidence pool mixes P4G-labelled pages, Steam-based P4G data, Vita-labelled lists, platform-unspecified references and pinned structured extraction. Keep each label visible; do not describe the set as Switch-verified.
+
+The steps growth vectors are pinned structured-data fields and lack independent profile-page corroboration. They are supplemental to the five base stats in the profile schema and are **not** counted as a separate required-field failure in this acceptance decision.
+
+### 80.3 Standalone profile-specific exceptions
+
+**Identity, skill progression and naming**
+
+- **Yatsufusa:** GameRiv reports base level 40; the pinned Golden data, MTWildwood P4G profile and VelvetCalc report 49. Keep the conflict; no comparable accessible IGN tie-breaker or direct Switch observation resolves it.
+- **Tam Lin:** the level-59 Enduring Soul entry is present in the pinned structured record and the already-registered ArcanaFuse P4G profile, while the MTWildwood P4G progression table stops at Evade Physical at level 58. The level-59 skill therefore has only one registered profile-page witness; the pinned extraction is not independent gameplay corroboration. The broad “Tam Lin is single-source” wording in earlier notes is too imprecise: the unresolved item is specifically the level-59 progression entry and the unavailable VelvetCalc comparison, not a reason to erase the other recorded profile evidence.
+- **Shiki-Ouji:** Null Physical at level 62 appears in the pinned record and MTWildwood; the visible VelvetCalc progression ends at Growth 2 at level 59. Treat this as a page-coverage omission, not evidence that Null Physical is absent.
+- **Helel:** Morning Star at level 94 appears in the pinned record and VelvetCalc; the MTWildwood table stops at Arms Master at level 92. Treat this as a page-coverage omission, not a negative skill finding.
+- **Kingu and Jatayu:** the pinned skill catalogue and VelvetCalc use “Null Confuse”; MTWildwood uses “Null Panic”. Preserve both labels and do not silently rename the structured skill.
+
+**Affinity disagreements**
+
+The following 21 standalone profiles retain Light and/or Dark affinity disagreements between the pinned Golden data/VelvetCalc lineage and the registered MTWildwood P4G profile sections:
+
+- **Ishtar, Atavaka, Michael and Norn** (section 71).
+- **Vishnu, Odin, Saturnus and Yoshitsune** (section 72).
+- **Kohryu, Satan, Baal Zebul, Suparna, Mada and Mahakala** (section 73).
+- **Isis, Scathach, Futsunushi and Shiva** (section 74).
+- **Attis** (section 75).
+- **Ardha and Zaou-Gongen** (section 76).
+
+Do not count the pinned Fusion Tool data and VelvetCalc as two independent witnesses: VelvetCalc records shared upstream data ancestry. Keep the MTWildwood comparison and each source's platform/version scope visible.
+
+**Skill-effect disagreements affecting named profiles**
+
+- **Evade Physical:** MTWildwood describes ×3 Physical evasion; VelvetCalc and the pinned Fusion Tool skill row describe ×1.4. The affected profile records in sections 57–78 are **Tam Lin, Taowu, Alilat and Zaou-Gongen**.
+- **Evade Fire:** MTWildwood describes ×3 Fire evasion; VelvetCalc reports ×1.4. The affected profile records in sections 57–78 are **Atropos and Suparna**, plus **Chie's** max Social Link reward metadata in the party-form audit.
+- **Power Charge:** MTWildwood describes doubling the next Physical attack; VelvetCalc reports ×2.5. The affected standalone profile records in sections 57–78 are **Yatsufusa, Kali, Ganesha, Tam Lin, Kin-Ki, Taowu, Sui-Ki, Mara, Siegfried, Vishnu, Sraosha, Yoshitsune, Magatsu-Izanagi, Mahakala, Futsunushi and Zaou-Gongen**. The party-form records also include **Chie** (natural progression) and **Kanji** (Social Link reward). Preserve the skill-level disagreement wherever the skill appears; do not assign one multiplier to only one Persona.
+
+**Acquisition and fusion disagreements**
+
+- **Hariti:** GameRiv lists Magatsu Inaba only; the registered Golden roster and Vita-labelled GameFAQs pool list Heaven and Magatsu Inaba.
+- **Mother Harlot:** GameRiv lists Heaven and Magatsu Mandala; the Golden roster and Vita-labelled GameFAQs pool list Heaven and Magatsu Inaba. Do not normalize the dungeon names.
+- **Seth:** the Golden roster classifies it as Fusion; the GameFAQs Vita Shuffle Time list includes it. Preserve the platform/source disagreement.
+- **Alilat:** GameRiv lists Yomotsu Hirasaka plus Fusion; the Golden roster lists Fusion only.
+- **Tzitzimitl:** GameRiv lists Yomotsu Hirasaka only; the Golden roster lists Magatsu Mandala, Hollow Forest and Yomotsu Hirasaka.
+- **Yurlungur:** the GameFAQs Vita pool omits it, but that omission is not negative evidence; retain the Golden roster's listed pools and the separate Ailment-inheritance gap.
+- **White Rider, Belial and Hachiman:** retain the source-dependent normal-fusion fallback/count disagreements. In particular, Hachiman's 187 fallback-expanded versus 124 no-fallback count is method-sensitive. Do not regenerate or overwrite the existing recipe pairs.
+- **Loki:** the Fool Rank-10 and protagonist-level gates are recorded, but exact triple-fusion ingredient combinations are not fully transcribed.
+- **Magatsu-Izanagi:** the triple-fusion candidate set remains open. Do not present it as a completed, independently verified recipe set.
+
+**Profile-page coverage limits**
+
+- **Lakshmi:** the MTWildwood profile page was inaccessible in the recorded pass. Its values agree between the pinned data and VelvetCalc, but that does not supply the missing independent MTWildwood page check.
+- **Mada:** the MTWildwood page has a Persona 4 section, not a distinct P4G section. Do not count it as independent P4G corroboration; preserve the P4G-labelled VelvetCalc and pinned-data lineage.
+- **Tam Lin, Shiki-Ouji and Helel:** retain the specific progression/page-coverage qualifications above rather than treating an omitted row as proof of absence.
+- **Atropos:** its only normal-fusion pair is Ananta + Norn. Norn's Fortune Rank-10 gate is an indirect ingredient dependency; it is not an Atropos Social Link reward.
+
+### 80.4 Party-form exceptions
+
+- **All 21 party forms across seven chains:** the pinned party data contains one record per party member, not a decoded record per evolved form. The raw statsm vectors have no decoder in the pinned importer/model and do not map safely to the displayed five-stat lines. Preserve them as raw data; do not label them maximum stats, growth or evolved-form stats.
+- **Sukuna-Hikona, Yamato Takeru and Yamato Sumeragi:** the pinned stat line agrees with the Megami Tensei Wiki P4G base line and conflicts with GameRiv's Sukuna-Hikona line. GameRiv's relative modifiers for later forms do not establish absolute stats for either competing baseline. MTWildwood URLs were inaccessible for this Fortune chain; do not claim its corroboration.
+- **Kamui (Teddie's second form):** the pinned Golden party JSON decodes Ice as null, while the approved P4G profile page lists Ice drain. Preserve both values. The other mapped Kamui affinities and the Kamui-Moshiri third-form row are not part of this specific conflict.
+- **Jiraiya and Tomoe:** GameRiv's older Persona 4 base values differ from the P4G Golden values in the pinned JSON and P4G profile pages. This is a source-version distinction, not an unresolved Golden value; do not overwrite P4G with the older base-game line.
+- Party-specific high-number skill markers are decoded only to their displayed labels and mapped to named Social Link/Bike skills through the approved profile pages. The importer itself does not define their gameplay meaning; retain the raw values and source-based mapping separately.
+
+### 80.5 Final acceptance disposition and next action
+
+- **Profile records:** 226/226 exist and have form-level research notes.
+- **Fully accepted profiles:** 0/226 under the all-226 completion standard. Do not change this status until each applicable required field is supported or explicitly resolved under the registered evidence rules.
+- **Do not reopen completed work:** no profile extraction, fusion-pair generation, card transcription, skill crosswalk or section 79 shared audit is requested or needed again.
+- **No new source discovery:** continue using only the existing approved English-language source pool. If no existing approved page supplies new material evidence, preserve the open items rather than repeating searches.
+- **No implementation:** this pass changes documentation only. No canonical data, application/UI, tests, save structures, PRs, merges or deployments are changed.
+
+The next genuinely useful resolution input is direct, reproducible North American Switch evidence for the named disagreements and fields, or an explicit change to the approved source policy. Until one is available, the correct status is **research records complete; full Persona Database acceptance still blocked by documented evidence gaps**.

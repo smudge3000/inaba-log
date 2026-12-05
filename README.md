@@ -1020,3 +1020,8 @@ The existing English P4G inheritance matrix has been applied to every natural-sk
 ## Persona 49–70 full form coverage map — 2026-12-05
 
 The research log now contains a row for all 60 individual forms, including the 57 standalone Personas and three separate Fortune evolution forms. Each row maps existing profile/progression evidence, Skill Card coverage, inheritance-category screening, acquisition classification and named conflicts. This makes the remaining gaps explicit without falsely marking profiles complete. The batch remains 0 fully researched, with 19 partially reviewed roster rows, 39 full row audits and 41 individual-form audits outstanding. See section 55 of PERSONA_DATABASE_RESEARCH.md.
+
+
+## Persona database final individual acceptance — 2026-12-05
+
+The 226 individual forms now all have profile-level research records: 205 standalone records and 21 party evolution forms. The final review is documented in section 80 of PERSONA_DATABASE_RESEARCH.md. **No profile is yet fully accepted** because named source disagreements and shared evidence gaps remain. These include individual-skill inheritance exceptions, incomplete exact dungeon/floor acquisition evidence, skill-effect and affinity disagreements, party statsm semantics, and the lack of direct North American Switch capture. Do not restart completed profile extraction, recipe generation, card/skill crosswalks or section 79. Continue only when new material evidence is available from an already-approved source or the user supplies direct Switch evidence. Research/documentation only; implementation and tests remain unauthorized.

@@ -1,3 +1,23 @@
+## Persona Database final individual acceptance checkpoint — 2026-12-05
+
+**Branch:** research/full-game-database-foundation  
+**Verified pre-audit HEAD:** 5bb1ff98eba03c48929df9c940f16cb8d839f871  
+**Actions:** #2509 passed on that exact HEAD (run 47468988801).
+
+- The final review of research sections 57–78 against the all-226 specification is recorded in section 80 of PERSONA_DATABASE_RESEARCH.md.
+- **226/226 individual forms have profile-level research records; 0/226 are fully accepted** under the current completion standard. This is an evidence/acceptance gap, not a missing roster.
+- The final register names profile-specific level/skill/affinity/acquisition/fusion disagreements and distinguishes actual conflicts from page omissions and source-version differences.
+- Shared blockers remain: no complete individual-skill inheritance exception list for standalone profiles; no exact floor/encounter/guaranteed route evidence for dungeon-listed profiles; incomplete first-acquisition semantics; no direct North American Switch capture; and the party statsm field remains uninterpreted.
+- Named standalone exceptions include Yatsufusa; Tam Lin; Shiki-Ouji; Helel; Kingu; Jatayu; the 21 affinity-disagreement profiles listed in section 80; the affected Evade Physical/Evade Fire/Power Charge profiles; Abaddon, Nebiros, Yurlungur and Zaou-Gongen for Ailment inheritance; Hariti, Mother Harlot, Seth, Alilat and Tzitzimitl for acquisition disagreements; White Rider, Belial and Hachiman for formula/count disagreements; and Loki/Magatsu-Izanagi for incomplete triple-fusion detail.
+- Party exceptions: all 21 forms retain uninterpreted statsm; the Fortune chain retains its stat disagreement and missing MTWildwood corroboration; Kamui retains the Ice null-versus-drain conflict.
+- Tam Lin's broad “single-source” label is narrowed: the specific level-59 Enduring Soul entry is supported by the ArcanaFuse profile page but omitted from the MTWildwood progression table; the pinned JSON is not an independent gameplay witness.
+- Growth-step vectors remain pinned structured-data values, not independently corroborated, but are supplemental and not counted as a required-field failure by themselves.
+- No new sources were discovered; no extraction, recipe generation, crosswalk or section 79 work was repeated. Documentation only; no canonical data, app/UI, tests, save structures, PRs, merges or deployments changed.
+
+**Next exact action:** wait for direct, reproducible North American Switch evidence for named disputes or explicit authorization to change the source policy. Otherwise preserve the documented unresolved status and do not repeat completed research.
+
+---
+
 ## Persona Database research checkpoint — 2026-12-04
 
 **Scope:** every applicable individual form through base level 100. The full target is **226 individual forms**: 205 standalone Golden records plus 21 party-member evolution forms. The pinned standalone roster reaches base level 93; there are no additional standalone records at levels 94–100 in that snapshot.
