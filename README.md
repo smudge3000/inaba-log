@@ -1,5 +1,8 @@
 ## Quest audit source expansion — 2026-12-05
 
+**Source-lineage note:** English-language community pages that may derive from Japanese guidebooks are eligible only as labelled derivative evidence. Pages from the same source family are not independent corroboration; raw Japanese-language sources and videos remain excluded.
+
+
 The user authorized new English-language written sources for the 69-quest audit. Two targeted passes add claim-level evidence for Q21, Q22, Q35, Q37/Q47, Q40, Q41, Q47/Q51, Q52, Q54, Q55, Q57 and Q60. It strengthens the Q47-before-Q51 warning and adds practical item/giver/acquisition details, but leaves reward, prerequisite, date and floor conflicts visible. No quest data or UI was changed. See [QUEST_RESEARCH_AUDIT.md](QUEST_RESEARCH_AUDIT.md) and [SOURCES.md](SOURCES.md). This source-policy expansion applies to quest research only; video and Japanese-language evidence remain excluded.
 
 ## Persona Database evidence update — 2026-12-04
