@@ -6,7 +6,7 @@ Inaba Log is an unofficial fan-made Persona 4 Golden companion. Data entries are
 
 The user authorized a controlled expansion for the 69-quest audit. New English-language written sources are now eligible, including independent walkthroughs, community-maintained wikis/reference databases, user-contributed guides and platform-specific written guides. The previous “already-registered sources only” restriction is superseded for quest research only.
 
-Videos, streams, creator playthroughs and video-derived claims remain excluded. Japanese-language and Japanese-guidebook-derived claims remain excluded. Preserve each guide body's actual platform/version label; do not infer platform from hosting or catalogue metadata. Treat wiki and community claims as secondary evidence, track source-family dependence, and do not claim direct North American Switch verification. Reopen only the specific unresolved claims addressed by new evidence. Persona database source restrictions are unchanged.
+Videos, streams, creator playthroughs and video-derived claims remain excluded. Raw Japanese-language sources remain excluded. English-language secondary pages that translate or derive from Japanese guidebooks may be used only as explicitly labelled derivative evidence; do not count pages from the same lineage as independent corroboration. Preserve each guide body's actual platform/version label; do not infer platform from hosting or catalogue metadata. Treat wiki and community claims as secondary evidence, track source-family dependence, and do not claim direct North American Switch verification. Reopen only the specific unresolved claims addressed by new evidence. Persona database source restrictions are unchanged.
 
 # December 2011 closure — 2026-12-04
 
@@ -3841,6 +3841,10 @@ The user-authorized quest-only source expansion permits new English-language wri
 | `gamefaqs-returnal-questguide-vita` | [returnal/seihantai, Persona 4 Golden Quest Guide](https://gamefaqs.gamespot.com/ps4/370927-persona-4-golden/faqs/68730) | GameFAQs catalogue is under PS4, but the guide body explicitly labels itself “Quest Guide (VITA)”; updated 2014-02-19. Adds Q36/Oct 13/Bead Chain for Q52 and Q47 as a prerequisite for Q55. |
 | `gameplaytips-p4g-questguide` | [Gameplay.tips — Persona 4 Golden Complete Quest Guide](https://gameplay.tips/guides/7863-persona-4-golden.html) | English written walkthrough dated 2020-06-14; platform/build not stated. Adds Q37 completion context for the Q47 formalwear chain, Q47 Oct 12/Secret Lab B3–7/8 Power Rocks/Juli Fan claims, and other quest route detail. |
 | `steam-wildcloud-all-quests` | [Steam Community — All Quests Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=2131536579) | English user-contributed guide by Wild Cloud and one collaborator; posted 2020-06-15, updated 2020-07-30. Steam hosting does not prove PC capture or a specific build. Adds Q21 Heal Jelly, Q22 19-fish wording, Q47-before-Q51 practical warning, Q55 Q47 prerequisite, Q60 rainy-day/Inaba Jewel Beetle claim and Q61 five-day feeding sequence. |
+
+### Source-lineage clarification
+
+The Megami Tensei Wiki's general [Quests in Persona 4 index](https://www.megatenwiki.com/wiki/Quests_in_Persona_4) cites the Japanese Dengeki Persona 4 Golden complete guidebook, including its quest walkthrough pages. The individual English quest pages inspected here do not consistently identify their own exact source lineage. Therefore, treat the inspected Megami Tensei Wiki quest pages as a **single community-wiki source family with possible shared Japanese-guidebook lineage**, not as independent corroboration from multiple pages. The English-language page text is eligible under the revised policy, but its derivative status and lack of direct Switch capture must remain visible. No raw Japanese-language guidebook text was used.
 
 ### New-source claim reconciliation
 
