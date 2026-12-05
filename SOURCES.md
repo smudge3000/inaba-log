@@ -3736,3 +3736,8 @@ The registered Fusion Tool's P4G configuration enables triple fusion and routes 
 Reverse-searching that exact implementation against the 205 Golden standalone Persona records produced **22,838 unique Loki ingredient triples** after excluding Loki itself, party-evolution forms and element Personas. The lowest combined-level candidate is **Decarabia (46) + Izanagi (1) + Shiki-Ouji (56)**. The 25 lowest combined-base-level candidates are recorded in section 52.5 of PERSONA_DATABASE_RESEARCH.md.
 
 Use the 23×23 Golden chart for this source-defined triple-fusion calculation only; do not replace the existing 24-Arcana normal-fusion chart or use this result to settle White Rider, Belial or Hachiman fallback disputes. The result remains fan-tool algorithm evidence, not direct Switch verification.
+
+
+### P4G Skill Card price/rank/donor transcription — 2026-12-04
+
+The full registered Megami Tensei Wiki Skill Cards catalogue was transcribed against the 145 distinct natural skill names found across the 57 standalone level-49–70 Personas. All **124 matching card rows** now have their Velvet Room price, Shuffle Time rank where available, Chagall donor and donor level recorded in the normalized crosswalk in section 52.4 of PERSONA_DATABASE_RESEARCH.md. The remaining 21 natural skills have no row in that catalogue (which explicitly omits skills without cards). Three card-bearing skills are Shuffle-Time-only; Debilitate and Heat Riser are Chagall-only; Growth 2 and Auto-Mataru have the additional Tanaka TV route. No new source was added.
