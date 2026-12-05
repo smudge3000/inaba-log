@@ -202,3 +202,13 @@ A new chat should read the four core governing files and this ledger, then inspe
 - Q60–64: Neoseeker's indexed December 12 “available today” mention conflicts with RPG Site and Final Weapon, both of which place all five on January 10.
 - Keep the Neoseeker excerpts as source-specific outliers; do not convert them to first-availability dates or alter canonical records. Platform labels and direct-access limitations remain visible.
 - December 4 formal closure remains unchanged. No classifications, aggregates, canonical data, UI, tests, save structures, PRs, merges or deployments changed.
+
+
+### December 17 / 21 candidate-list cross-check — 2026-12-05
+
+- Checked only the two previously identified Neoseeker night-list mismatches against the already-registered `megaten-golden-calendar` source.
+- December 17 night: Neoseeker's indexed-only Tower/Fortune list is partially corroborated by the directly inspected calendar, which lists Tower/Fortune/Hanged Man.
+- December 21 night: Neoseeker's indexed-only Devil/Fortune/Chariot list exactly matches the calendar's night-availability entries.
+- The calendar is Japanese-guidebook-derived and explicitly warns about date and conditional-availability discrepancies. Neoseeker remains indexed-only and inaccessible directly. Neither source is direct North American Switch evidence.
+- This adds positive support for the two Neoseeker lists but does not reconcile them against the existing candidate arrays, establish exhaustiveness, or justify changing candidates/classifications or treating omissions as no-entry.
+- December 4 formal closure remains unchanged. No canonical data, central aggregates, UI, tests or save structures changed.
