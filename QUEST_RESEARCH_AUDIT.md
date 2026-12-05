@@ -277,3 +277,14 @@ The same FAQ provides day and night Arcana candidate lists for December 8–22. 
 The differences are material, but the FAQ's route-specific “People you can talk to” and “Night Encounters” lists do not establish an exhaustive roster. They cannot be used to turn omissions into verified no-entry or to replace the existing candidate lists wholesale. The excerpt provides no ordinary day/night roster for December 23–24. Keep seasonal events separate and preserve the metadata-only boundary.
 
 **Disposition:** add the source-specific candidate and quest-date claims to the evidence record; retain all uncertainty. No canonical quest data, formal December classifications, central aggregates, UI, tests or save structures changed. The 69-quest audit remains evidence-reconciled with these newly surfaced Q56/Q60–64 date questions unresolved.
+
+
+### December date-claim reconciliation — Neoseeker FAQ excerpts (2026-12-05)
+
+A targeted follow-up compared the FAQ's indexed-only positive date mentions against the already-inspected quest guides:
+- **Q56:** Neoseeker FAQ says “available today” on December 8. RPG Site and Final Weapon both date Q56 to November 22; the Vita-labelled GameFAQs walkthrough also places it on November 22. Treat the FAQ date as an outlier, not a first-availability correction.
+- **Q60–64:** Neoseeker FAQ says all five are “available today” on December 12. RPG Site and Final Weapon both list all five as available January 10. Retain the FAQ wording as a conflicting source claim, but do not move the canonical start dates.
+
+The Neoseeker FAQ itself remains inaccessible directly, and its excerpt does not establish platform/build or contributor attribution. RPG Site and Final Weapon are directly inspected secondary English guides with platform/build unstated; the additional GameFAQs corroboration for Q56 is explicitly Vita-labelled. None is direct North American Switch evidence.
+
+**Disposition:** this resolves how to weight the date claims for practical research notes, not a formal Switch verification. Preserve the conflicting Neoseeker excerpt in provenance; do not modify canonical quest records, formal December classifications or closure status.

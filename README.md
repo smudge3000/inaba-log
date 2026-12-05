@@ -1062,3 +1062,8 @@ The 226 individual forms now all have profile-level research records: 205 standa
 ## Quest research checkpoint — 2026-12-05
 
 The 69-quest research audit has completed its fourth targeted written-source comparison. Final Weapon's 2023 English guide adds claim-level evidence for the priority conflicts and a second full-list comparison for Q61–Q69. The evidence is now reconciled as far as the eligible written sources allow, but it is not direct North American Switch verification. Q41, Q47/Q51, Q52, Q55, Q57 and Q60 retain source-specific disagreements. See [QUEST_RESEARCH_AUDIT.md](QUEST_RESEARCH_AUDIT.md) and [SOURCES.md](SOURCES.md). No canonical quest data or application files were changed.
+
+
+## December evidence follow-up — quest-date claims (2026-12-05)
+
+A narrow comparison of already-registered sources found that the Neoseeker FAQ's indexed December 8 Q56 and December 12 Q60–64 “available today” mentions conflict with directly inspected guides. RPG Site and Final Weapon both place Q56 on November 22 and Q60–64 on January 10; a Vita-labelled GameFAQs walkthrough also places Q56 on November 22. Keep Neoseeker's statements as source-specific outliers, not first-availability dates. No canonical quest data or formal December status changed. December 4 closure remains in force, with the documented limitations and separate manual device/accessibility QA follow-up.

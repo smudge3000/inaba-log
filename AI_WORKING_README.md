@@ -2945,3 +2945,10 @@ All 39 individual ArcanaFuse pages for levels 56–70 were opened and compared w
 Conduct the final all-226 gap audit: investigate `statsm` only through approved evidence, seek approved corroboration for the Kamui Ice disagreement, and disposition individual-skill inheritance, encounter/floor and platform gaps. Preserve unsupported values as unresolved.
 
 Documentation-only work is authorized. Do not change canonical data, application code, UI, tests, save structures, PRs or deployments. Do not run tests.
+
+
+## Superseding targeted December evidence note — quest-date claims (2026-12-05)
+
+The Neoseeker FAQ's indexed-only December 8 Q56 and December 12 Q60–64 “available today” claims were checked against existing directly inspected English guides. RPG Site and Final Weapon both place Q56 on November 22 and Q60–64 on January 10; the Vita-labelled GameFAQs walkthrough also places Q56 on November 22. Treat the Neoseeker dates as conflicting source-specific outliers, not first-availability dates. The FAQ remains inaccessible directly and its platform/build is unestablished.
+
+**December 4 closure remains authoritative.** This targeted follow-up does not reopen the month, alter classifications or authorize UI/content work. No canonical data, app code, UI, tests, save structures, PRs, merges or deployments changed. Manual device/accessibility QA remains a separate follow-up. Continue only claim-specific reuse of already-registered sources; do not restart completed work.

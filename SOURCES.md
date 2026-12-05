@@ -3969,3 +3969,14 @@ The already-registered [Neoseeker — Persona 4: Golden FAQ/Walkthrough v1.20](h
 - **Quest-date mentions:** the excerpt says Quest 56 is available on December 8 and Quests 60–64 are available on December 12. These are positive date mentions, not explicit statements of first availability. They differ from existing source-route notes that place Q56–59 in the November 22 cluster and Q60–64 on January 10. Preserve them as source-specific date claims; do not silently convert them into earliest-start dates or alter quest records without further evidence.
 
 No source IDs, formal December classifications, central aggregates, canonical datebook data, UI, tests or save structures were changed by this comparison. Reuse the evidence only for the named December candidate and quest-date claims.
+
+
+## 2026-12-05 — targeted reconciliation of December quest-date mentions
+
+The already-registered Neoseeker FAQ/Walkthrough v1.20 contains a December 8 statement that Quest 56 is “available today” and a December 12 statement that Quests 60–64 are “available today.” The FAQ page remains inaccessible to direct inspection; these are search-indexed excerpts only, with no established platform/build or contributor attribution.
+
+Those positive date mentions conflict with the directly inspected, already-registered English guides:
+- **Q56:** RPG Site lists November 22 (Quest 1 prerequisite); Final Weapon lists November 22 (Quest 3 prerequisite); the Vita-labelled GameFAQs walkthrough also schedules Q56 on November 22. The FAQ's December 8 statement is therefore an outlier, not a supported first-availability date.
+- **Q60–64:** RPG Site and Final Weapon both list January 10 for all five quests. The FAQ's December 12 statement is an outlier against those two directly inspected guides.
+
+**Disposition:** preserve the Neoseeker statements as source-specific positive date claims, but do not treat them as first availability or move any canonical dates. The date agreement among RPG Site and Final Weapon is stronger for Q60–64; Q56 additionally has the Vita-labelled GameFAQs walkthrough. This is secondary written-source reconciliation, not direct North American Switch verification. No source IDs or canonical data were changed.

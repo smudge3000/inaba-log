@@ -2068,3 +2068,8 @@ The existing 69 Golden quest records have been reviewed against the already-appr
 ## Quest research handoff — 2026-12-05
 
 The expanded English-written-source pass has completed its fourth targeted comparison. All 69 quest IDs have been reviewed, and the priority unresolved claims plus Q61–Q69 routes/dates/prerequisites now have a second full-list comparison. The result is **evidence-reconciled, not fully verified**: no direct North American Switch capture exists, and the named date/prerequisite/reward/floor/weather conflicts remain documented. Do not begin canonical data or UI implementation under this research-only authorization. The next project phase remains governed by the separate December closure and player-facing readiness gates; after those pass, the queued player-informed UI/content pass is next, followed later by remaining full-game research. No PR, merge or deployment is authorized.
+
+
+## December evidence follow-up — quest-date claims (2026-12-05)
+
+The Neoseeker FAQ's indexed December 8 Q56 and December 12 Q60–64 “available today” mentions were compared with existing directly inspected guides. RPG Site and Final Weapon both list Q56 on November 22 and Q60–64 on January 10; the Vita-labelled GameFAQs walkthrough also lists Q56 on November 22. Preserve Neoseeker's date mentions as conflicting source-specific claims, not first-availability dates. December 4 closure remains unchanged. No canonical data, classifications, UI, tests, PRs or deployment changed.

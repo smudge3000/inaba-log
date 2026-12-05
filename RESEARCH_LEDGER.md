@@ -193,3 +193,12 @@ A new chat should read the four core governing files and this ledger, then inspe
 - The candidate comparison is not exhaustive and does not justify changing formal date/category statuses. The quest-date mentions are not explicit earliest-availability claims and conflict with other existing route dates; retain them as unresolved source-specific evidence.
 - **December status precedence:** the December 4 closure record remains in force (formal research and player-facing content-readiness gates passed with documented limitations). This user-requested evidence follow-up does not silently reopen the formal closure, alter classifications or authorize UI/content implementation. Manual device/accessibility QA remains outstanding as a separate follow-up.
 - **Next:** continue only claim-specific evidence work against existing registered sources where a concrete gap remains. Do not restart the 69-quest comparison, convert candidate omissions to no-entry, or change canonical data/UI/tests/save structures.
+
+
+### December quest-date claim follow-up — 2026-12-05
+
+- Rechecked only the named Neoseeker FAQ date claims against already-registered, directly inspected quest guides.
+- Q56: Neoseeker's indexed December 8 “available today” mention conflicts with RPG Site, Final Weapon and a Vita-labelled GameFAQs walkthrough, all of which place it on November 22.
+- Q60–64: Neoseeker's indexed December 12 “available today” mention conflicts with RPG Site and Final Weapon, both of which place all five on January 10.
+- Keep the Neoseeker excerpts as source-specific outliers; do not convert them to first-availability dates or alter canonical records. Platform labels and direct-access limitations remain visible.
+- December 4 formal closure remains unchanged. No classifications, aggregates, canonical data, UI, tests, save structures, PRs, merges or deployments changed.
