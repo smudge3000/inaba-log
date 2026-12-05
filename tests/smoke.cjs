@@ -1661,6 +1661,9 @@ sourceRecord.availabilitySource=oldAvailabilitySource;
 sourceRecord.availabilityNotes=oldAvailabilityNotes;
 
 const activityRecord=sourceRecord,oldInteractions=activityRecord.interactions;
+activityRecord.interactions=[["Daily notes","Calendar","Check in-game","No additional fixed activity was independently indexed for this date; absence is not proof that nothing is available."]];
+a.setDate("2011-05-23");
+check("Daily Plan does not promote placeholder no-event notes as real activities",!a.dailyPlanDatebookContent("2011-05-23").includes("<h4>Activities today</h4>"));
 activityRecord.interactions=[["Test activity event","Shichiri Beach","Special event","A date-specific activity."]];
 a.setDate("2011-05-23");
 const activityPlanHtml=a.dailyPlanDatebookContent("2011-05-23");
