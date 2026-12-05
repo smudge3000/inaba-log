@@ -4258,3 +4258,108 @@ Category compatibility is not proof that an individual skill will be offered in 
 **Audit disposition:** all seven profiles have matching structured data and registered profile-page evidence for identity, stats and natural progression. Four affinity disagreements are preserved. Card crosswalks, normal/special fusion classification, special ingredients and four Rank-10 unlocks are reconciled. No exact dungeon availability is claimed. None is promoted to fully researched status because shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain.
 
 **Next exact profile range:** continue with Kohryu and Satan (level 76), then Baal Zebul, Magatsu-Izanagi and Suparna (level 77), followed by Mada and Mahakala (level 78). This order is taken from the pinned Golden roster; preserve fixed special-fusion recipes and Social Link unlocks as separate classifications.
+
+
+## 73. Level 76–78 profile reconciliation — Kohryu, Satan, Baal Zebul, Magatsu-Izanagi, Suparna, Mada and Mahakala (2026-12-04)
+
+This pass covers the next seven records in the pinned Golden roster. It distinguishes fixed special fusions, a Rank-10-gated triple-fusion Persona, and ordinary fusion results with separate Rank-10 unlocks.
+
+### 73.1 Identity, stats, growth and affinities
+
+| Persona | Arcana / level | Inheritance | Base stats (St/Ma/En/Ag/Lu) | Growth steps (St/Ma/En/Ag/Lu) | Eight raw resistance positions |
+|---|---|---|---|---|---|
+| Kohryu | Hierophant / 76 | Electricity | 50 / 53 / 54 / 40 / 38 | 15 / 15 / 15 / 15 / 10 | `---r-nS-` |
+| Satan | Judgement / 76 | Almighty | 45 / 60 / 47 / 40 / 43 | 15 / 20 / 15 / 10 / 10 | `-r--wSr-` |
+| Baal Zebul | Moon / 77 | Ice | 48 / 60 / 49 / 41 / 40 | 15 / 20 / 15 / 10 / 10 | `-wd--Sn-` |
+| Magatsu-Izanagi | Jester / 77 | Dark | 60 / 58 / 55 / 50 / 20 | 20 / 15 / 15 / 15 / 10 | `-----nn-` |
+| Suparna | Sun / 77 | Wind | 48 / 52 / 45 / 55 / 38 | 15 / 15 / 15 / 15 / 10 | `---wnSS-` |
+| Mada | Magician / 78 | Fire | 45 / 63 / 52 / 38 / 43 | 15 / 20 / 15 / 10 / 15 | `-dw--SS-` |
+| Mahakala | Death / 78 | Physical | 58 / 38 / 57 / 49 / 39 | 20 / 10 / 20 / 15 / 10 | `-d-r-Sn-` |
+
+The pinned Golden records, VelvetCalc P4G pages and accessible MTWildwood P4G sections agree on base stats, level, Arcana and natural skill progression. Mada's MTWildwood page has a Persona 4 section rather than a distinct P4G section; use the pinned Golden data and VelvetCalc P4G page as the P4G baseline, and do not count the P4 page as independent P4G corroboration. Growth-step vectors are extracted from the pinned `steps` arrays and are not independently corroborated by profile pages.
+
+**Affinity disagreements — preserve both sources:**
+
+- **Kohryu:** pinned JSON and VelvetCalc show Dark resistance; MTWildwood shows Dark as neutral.
+- **Satan:** pinned JSON and VelvetCalc show Light resistance; MTWildwood shows Light as neutral. Fire Repel, Wind Weak and Dark Repel agree.
+- **Baal Zebul:** pinned JSON and VelvetCalc show Light resistance; MTWildwood shows Light as neutral. Fire Weak, Ice Drain and Dark Null agree.
+- **Suparna:** pinned JSON and VelvetCalc show Light and Dark resistance; MTWildwood shows both as neutral.
+- **Mada:** pinned JSON and VelvetCalc show Light and Dark resistance; its MTWildwood P4 page shows both as neutral. This is also a version-corroboration limitation because that page is not a distinct P4G section.
+- **Mahakala:** pinned JSON and VelvetCalc show Light resistance; MTWildwood shows Light as neutral. Fire Drain, Elec Repel and Dark Null agree.
+
+Magatsu-Izanagi's displayed affinities agree. Do not silently select one source. The pinned JSON and VelvetCalc share the same upstream structured-data lineage and should not be counted as two independent corroborating sources.
+
+### 73.2 Natural skill progression and Golden-specific changes
+
+| Persona | Initial skills | Natural learned skills |
+|---|---|---|
+| Kohryu | Ziodyne; Mediarahan; Samarecarm | 78 Maziodyne; 79 Mind Charge; 80 Elec Amp; 82 Spell Master; 83 Salvation |
+| Satan | Megidolaon; Maragidyne | 77 Regenerate 3; 78 Invigorate 3; 80 Endure Light; 81 Black Viper; 82 Null Wind |
+| Baal Zebul | Mabufudyne; Mamudoon; Old One | 78 Tentarafoo; 79 Maziodyne; 80 Mudo Boost; 82 Stagnant Air |
+| Magatsu-Izanagi | Atom Smasher; Maziodyne; Ghastly Wail | 78 Magarudyne; 80 Megidolaon; 82 Power Charge; 84 Heat Riser; 86 Vorpal Blade |
+| Suparna | Garudyne; Makajam | 79 Evade Ice; 80 Wind Amp; 81 Magarudyne; 82 Evade Fire; 83 Elec Amp |
+| Mada | Agidyne; Fire Boost; Foolish Whisper | 81 Maragidyne; 82 Evade Ice; 83 Ailment Boost; 84 Fire Amp |
+| Mahakala | Agidyne; Myriad Arrows; Power Charge | 80 Mind Charge; 82 Maragidyne; 83 Mamudoon; 84 Fire Amp; 85 Mudo Boost |
+
+Golden-specific natural-skill changes already documented in section 52.3.1:
+
+- **Satan — Megidolaon:** SP cost changes from 60 in base P4 to 38 in Golden.
+- **Baal Zebul — Mamudoon:** Light/Dark instant-kill chance changes from 40% to 60%.
+- **Baal Zebul — Old One:** Enervation chance changes from 30% to 50%.
+- **Magatsu-Izanagi — Megidolaon:** SP cost changes from 60 to 38.
+- **Mada — Foolish Whisper:** Silence chance changes from 30% to 40%.
+- **Mahakala — Mamudoon:** Light/Dark instant-kill chance changes from 40% to 60%.
+
+No natural skill in Kohryu or Suparna's listed progression appears in the 17-skill Golden override list.
+
+### 73.3 Skill Card crosswalk
+
+This reuses section 52.4. Chagall-only and no-card rows remain separate.
+
+| Persona | Card-listed natural skills (price / rank / Chagall donor) | No-card / special acquisition rows |
+|---|---|---|
+| Kohryu | Ziodyne ¥50,000/R6/Tam Lin 53; Mediarahan ¥100,000/R9/Ishtar 71; Samarecarm ¥60,000/R6/Kohryu 76; Maziodyne ¥60,000/R7/Kartikeya 67; Mind Charge ¥90,000/R8/Alice 77; Elec Amp ¥80,000/R7/Suparna 83; Spell Master ¥120,000/R9/Shiva 83 | Salvation: no card row |
+| Satan | Megidolaon ¥120,000/R10/Metatron 86; Maragidyne ¥60,000/R7/Surt 71; Regenerate 3 ¥90,000/R8/Vishnu 75; Invigorate 3 ¥90,000/R8/Satan 78; Endure Light ¥50,000/R6/Belial 71 | Black Viper; Null Wind: no card rows |
+| Baal Zebul | Mabufudyne ¥60,000/R7/Byakko 68; Mamudoon ¥60,000/R7/Nebiros 63; Old One ¥15,000/R3/Alraune 41; Tentarafoo ¥15,000/R3/Leanan Sidhe 43; Maziodyne ¥60,000/R7/Kartikeya 67; Mudo Boost ¥50,000/R6/Mot 50; Stagnant Air ¥25,000/R4/Baal Zebul 82 | None |
+| Magatsu-Izanagi | Maziodyne ¥60,000/R7/Kartikeya 67; Ghastly Wail ¥60,000/R7/Niddhoggr 57; Magarudyne ¥60,000/R7/Jatayu 66; Megidolaon ¥120,000/R10/Metatron 86; Power Charge ¥90,000/R8/Yoshitsune 75; Vorpal Blade ¥150,000/R10/Zaou-Gongen 96 | Atom Smasher: no card row; Heat Riser ¥200,000/Chagall only/no Shuffle Time rank |
+| Suparna | Garudyne ¥50,000/R6/Garuda 57; Makajam ¥15,000/R3/Mothman 33; Evade Ice ¥50,000/R5/White Rider 62; Wind Amp ¥80,000/R7/Odin 76; Magarudyne ¥60,000/R7/Jatayu 66; Evade Fire ¥50,000/R5/Atropos 69; Elec Amp ¥80,000/R7/Suparna 83 | None |
+| Mada | Agidyne ¥50,000/R6/Mara 62; Fire Boost ¥18,000/R3/Hua Po 30; Foolish Whisper ¥15,000/R3/Mada 78; Maragidyne ¥60,000/R7/Surt 71; Evade Ice ¥50,000/R5/White Rider 62; Ailment Boost ¥60,000/R7/Nozuchi 27; Fire Amp ¥80,000/R7/Black Frost 42 | None |
+| Mahakala | Agidyne ¥50,000/R6/Mara 62; Myriad Arrows ¥70,000/R8/Mahakala 78; Power Charge ¥90,000/R8/Yoshitsune 75; Mind Charge ¥90,000/R8/Alice 77; Maragidyne ¥60,000/R7/Surt 71; Mamudoon ¥60,000/R7/Nebiros 63; Fire Amp ¥80,000/R7/Black Frost 42; Mudo Boost ¥50,000/R6/Mot 50 | None |
+
+“No-card” means no row in the registered comprehensive card catalogue, not direct North American Switch observation.
+
+### 73.4 Fusion, unlock and roster availability
+
+| Persona | Fusion classification | Recipe evidence | Unlock / availability |
+|---|---|---|---|
+| Kohryu | Fixed four-Persona special fusion | Byakko + Genbu + Seiryu + Suzaku; protagonist level 76 minimum | Hierophant Rank 10 required |
+| Satan | Normal fusion | 8 two-Persona pairs; protagonist level 76 minimum | No separate Social Link gate identified |
+| Baal Zebul | Normal fusion | 68 two-Persona pairs; easiest displayed pair Hell Biker + Tzitzimitl; protagonist level 77 minimum | No separate Social Link gate identified |
+| Magatsu-Izanagi | Rank-gated triple fusion; not a fixed special recipe | No two-Persona recipe; triple fusion required; exact candidate set not computed in this pass; protagonist level 77 minimum | Jester Rank 10 required |
+| Suparna | Normal fusion | 64 two-Persona pairs; easiest displayed pair Belial + Surt; protagonist level 77 minimum | No separate Social Link gate identified |
+| Mada | Normal fusion | 71 two-Persona pairs; easiest displayed pair Seiten Taisei + Hachiman; protagonist level 78 minimum | Magician Rank 10 required |
+| Mahakala | Fixed six-Persona special fusion | Matador + Daisoujou + Hell Biker + White Rider + Mother Harlot + Trumpeter; protagonist level 78 minimum | Death Rank 10 required |
+
+The pinned special-recipe data confirms Kohryu and Mahakala's fixed ingredients. The pinned unlock map confirms Kohryu (Hierophant), Magatsu-Izanagi (Jester), Mada (Magician) and Mahakala (Death) as Rank-10 unlocks. These unlocks do not convert normal fusion results into special fusion Personas.
+
+Magatsu-Izanagi is not in the fixed `special-recipes.json` list. Its Rank-10 gate and lack of a two-Persona recipe are established, but its triple-fusion candidate set has not been computed or independently Switch-verified. Do not invent a fixed ingredient list.
+
+No exact dungeon floor, Shuffle Time floor or guaranteed encounter route is established in this pass. Do not infer absence from the incomplete high-level acquisition map.
+
+### 73.5 Inheritance-category screen
+
+| Persona | Category-screen result | Interpretation |
+|---|---|---|
+| Kohryu | 8/8 category-compatible | Category result only |
+| Satan | 7/7 category-compatible | Category result only |
+| Baal Zebul | 7/7 category-compatible | Category result only |
+| Magatsu-Izanagi | 8/8 category-compatible | Category result only |
+| Suparna | 7/7 category-compatible | Category result only |
+| Mada | 7/7 category-compatible | Category result only |
+| Mahakala | 6/8 category-compatible; Agidyne and Maragidyne are blocked by the Physical row | Category result only |
+
+Category compatibility is not proof that an individual skill will be offered in a particular fusion. Preserve Mahakala's two Fire-skill exclusions separately from its natural progression.
+
+**Audit disposition:** all seven profiles have structured data and registered profile evidence for identity, stats and natural progression. Six affinity disagreements are preserved, with Mada's P4-only source limitation noted. Card crosswalks, fixed special-fusion ingredients and Rank-10 unlocks are reconciled. Magatsu-Izanagi's triple-fusion candidate set remains open. No exact dungeon availability is claimed. None is promoted to fully researched status because shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain.
+
+**Next exact profile range:** continue in ascending base-level order with Isis and Scathach (level 79), followed by Futsunushi and Shiva (level 80), then Beelzebub and Sraosha's remaining high-level peers at level 81–82. Use the pinned roster to establish the exact sequence and keep special fusions separate from normal fusion.
