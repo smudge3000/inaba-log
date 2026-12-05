@@ -987,3 +987,8 @@ The 55/56 ArcanaFuse-versus-VelvetCalc comparison covers base stats, listed affi
 ## Persona research update — 2026-12-05
 
 The registered English P4G inheritance reference confirms Golden's selectable-skill limits by distinct ingredient-skill count: 0–5 → 1; 6–8 → 2; 9–11 → 3; 12–23 → 4; 24+ → 5. This is a fusion-route rule, not a per-skill eligibility list. The English matrix still omits an Ailment Persona-inheritance row, and no profile completion count changes. The active 49–70 batch remains 0 complete, with 41 individual-form audits outstanding. See section 48 of PERSONA_DATABASE_RESEARCH.md.
+
+
+## Persona 49–70 profile-level card mapping — 2026-12-05
+
+The 124-entry Skill Card price/rank/donor crosswalk is complete, and all 383 natural-skill occurrences across the 57 standalone profiles are now mapped to it: 354 card-listed occurrences and 29 no-card occurrences, with zero unmapped skill names. The three Fortune evolution forms remain separately represented; their blank/— card fields are not treated as proof that no route exists. This closes one profile-checklist field, not the full Persona batch. Current status remains 0 complete, 19 partially reviewed roster rows, 39 row audits outstanding, 41 individual-form audits outstanding and 113/205 overall. See section 53 of PERSONA_DATABASE_RESEARCH.md.

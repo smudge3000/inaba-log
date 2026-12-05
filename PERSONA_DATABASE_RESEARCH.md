@@ -2596,3 +2596,78 @@ The bulk extraction materially advances shared profile, natural-skill, card-pres
 8. Do not begin levels 71–100 or UI/canonical data implementation.
 
 No canonical Persona or skill data modules, application/UI code, tests, test fixtures, save structures, PRs or deployments were changed. No manual tests were run.
+
+
+## 53. Per-Persona natural-skill Skill Card coverage reconciliation — 2026-12-05
+
+The completed normalized 145-skill catalogue crosswalk in section 52.4 was joined back to each of the 57 standalone Golden Persona records in the pinned Fusion Tool snapshot. This closes the previously noted **per-profile natural-skill-to-card presence mapping** for all standalone forms in this batch.
+
+**Reconciled totals:** 383 natural-skill occurrences across 57 standalone Personas; 354 occurrences map to one of the 124 Skill Card catalogue entries; 29 occurrences map to one of the 21 unique natural skills with no row in that catalogue. Every natural skill in all 57 records matched the normalized crosswalk (57/57 profiles, zero unmapped skill names). Counts are occurrences per profile, not unique skills.
+
+| Standalone Persona | Natural-skill entries | Card-listed entries | No-card entries | Natural skills with no catalogue row |
+|---|---:|---:|---:|---|
+| Throne | 7 | 6 | 1 | Resist Dark |
+| Yatsufusa | 8 | 8 | 0 | None |
+| Kali | 6 | 6 | 0 | None |
+| Ganesha | 7 | 7 | 0 | None |
+| Pabilsag | 6 | 5 | 1 | Silence Boost |
+| Lachesis | 7 | 6 | 1 | Resist Exhaust |
+| Quetzalcoatl | 7 | 7 | 0 | None |
+| Skadi | 7 | 5 | 2 | Repel Ice; Repel Fire |
+| Cerberus | 7 | 7 | 0 | None |
+| Raphael | 6 | 6 | 0 | None |
+| Lilith | 6 | 6 | 0 | None |
+| Tam Lin | 8 | 8 | 0 | None |
+| Kin-Ki | 6 | 6 | 0 | None |
+| Suzaku | 7 | 7 | 0 | None |
+| Abaddon | 7 | 6 | 1 | Null Physical |
+| Niddhoggr | 7 | 7 | 0 | None |
+| Kumbhanda | 7 | 7 | 0 | None |
+| Shiki-Ouji | 6 | 5 | 1 | Null Physical |
+| Taowu | 7 | 6 | 1 | Null Enervate |
+| Garuda | 7 | 6 | 1 | Repel Wind |
+| Sui-Ki | 6 | 6 | 0 | None |
+| Uriel | 7 | 6 | 1 | Null Dark |
+| Ananta | 7 | 6 | 1 | Null Exhaust |
+| White Rider | 8 | 8 | 0 | None |
+| Kingu | 7 | 6 | 1 | Null Confuse |
+| Hariti | 6 | 6 | 0 | None |
+| Anubis | 8 | 8 | 0 | None |
+| Mother Harlot | 6 | 6 | 0 | None |
+| Daisoujou | 8 | 7 | 1 | Samsara |
+| Belphegor | 7 | 5 | 2 | Fear Boost; Enervate Boost |
+| Jatayu | 6 | 4 | 2 | Null Confuse; Repel Elec |
+| Jinn | 6 | 5 | 1 | Null Physical |
+| Mara | 6 | 6 | 0 | None |
+| Byakko | 7 | 7 | 0 | None |
+| Chernobog | 7 | 7 | 0 | None |
+| Nebiros | 7 | 6 | 1 | Null Light |
+| Siegfried | 7 | 7 | 0 | None |
+| Cybele | 6 | 6 | 0 | None |
+| Barong | 7 | 7 | 0 | None |
+| Atropos | 6 | 6 | 0 | None |
+| Thor | 7 | 5 | 2 | Null Physical; Thunder Reign |
+| Lakshmi | 6 | 5 | 1 | Null Dark |
+| Melchizedek | 6 | 6 | 0 | None |
+| Hell Biker | 7 | 7 | 0 | None |
+| Kartikeya | 6 | 6 | 0 | None |
+| Trumpeter | 8 | 8 | 0 | None |
+| Belial | 6 | 6 | 0 | None |
+| Horus | 6 | 6 | 0 | None |
+| Seiten Taisei | 7 | 7 | 0 | None |
+| Seth | 6 | 5 | 1 | Null Light |
+| Surt | 7 | 5 | 2 | Ragnarok; Null Ice |
+| Masakado | 6 | 6 | 0 | None |
+| Yurlungur | 6 | 6 | 0 | None |
+| Tzitzimitl | 8 | 6 | 2 | Silence Boost; Repel Elec |
+| Alilat | 6 | 6 | 0 | None |
+| Hachiman | 6 | 6 | 0 | None |
+| Loki | 8 | 6 | 2 | Null Fire; Niflheim |
+
+**Interpretation and limits:**
+- The 124-row crosswalk in section 52.4 remains the authoritative shared lookup for numeric Velvet Room price, Shuffle Time rank, Chagall donor/level and special first-acquisition route notes. This profile table maps each natural-skill occurrence to that shared catalogue without repeating the 124 rows.
+- “No-card” means no row in the registered comprehensive Skill Cards catalogue, which explicitly omits skills without cards. It is not a direct Switch observation and does not establish a separate first-acquisition route.
+- This joins the 57 standalone Persona natural progression records, including Loki, to the existing card catalogue. It does not add the three Fortune party-evolution forms to the 57-record standalone dataset. Their source profiles separately show blank/— Skill Card fields; retain that as source-reported metadata, not proof that every possible card route is impossible.
+- This closes the card-presence mapping field for the 57 standalone profiles. It does **not** close all per-profile acquisition/prerequisite fields, individual inheritance exceptions, profile provenance gaps, direct Switch verification or the overall completion checklist.
+
+**Completion effect:** no profile is promoted to complete. The 49–70 batch remains 58 roster rows / 60 forms, 0 complete, 19 partially reviewed roster rows, 39 full row audits outstanding and 41 individual-form audits outstanding; overall Persona coverage remains 113/205.

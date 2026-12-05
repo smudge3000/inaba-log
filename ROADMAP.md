@@ -2001,3 +2001,8 @@ The 55/56 ArcanaFuse-versus-VelvetCalc comparison covers base stats, listed affi
 ## Persona research checkpoint — 2026-12-05
 
 A registered English P4G inheritance reference was rechecked and the Golden inherited-skill selection limits were recorded in section 48 of PERSONA_DATABASE_RESEARCH.md: 1/2/3/4/5 selectable skills for 0–5/6–8/9–11/12–23/24+ distinct ingredient skills. This clarifies the mechanics needed for worked fusion audits but does not resolve per-skill exceptions or the missing English Ailment inheritance row. No Persona profile is promoted. Continue the existing 49–70 batch only; 71–100 and UI work remain gated behind full 49–70 completion.
+
+
+## Persona research update — 2026-12-05 (profile-level card crosswalk)
+
+The 49–70 evidence log now joins all 383 natural-skill occurrences across the 57 standalone profiles to the completed normalized 145-skill Skill Card catalogue: 354 card-listed occurrences, 29 no-card occurrences and zero unmapped skill names. This closes the per-profile card-presence mapping only. The batch remains 0 complete / 19 partially reviewed rows / 39 full row audits outstanding / 41 individual-form audits outstanding / 113 of 205 overall. Continue the same 49–70 checklist; do not repeat the card crosswalk or recipe derivation, and do not begin levels 71–100 or UI work.
