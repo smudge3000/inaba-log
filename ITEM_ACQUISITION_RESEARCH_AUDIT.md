@@ -220,7 +220,7 @@ This pass converts existing quest prose into explicit dependency relationships. 
 
 ### 8.4 Shared item and quantity ledger
 
-- **Samegawa Guardian:** Q60's Daidara presentation and Q67's Pub trade are distinct actions. Until consumption/reuse is established, plan them as separate dependencies. A two-Guardian requirement is a conditional planning scenario, not a verified total.
+- **Samegawa Guardian:** Q60's Daidara presentation and Q67's Pub trade are distinct actions. Until consumption/reuse is established, plan them as separate dependencies. With Q15's River Guardian now included as a possible alias, up to three separate fish may be needed if Q15, Q60 and Q67 each consume one; this is a conditional planning scenario, not a verified total.
 - **Magatsu Xandrite:** Q67 needs eight for the Animal Paw exchange. The separate Pub standing-stock table lists other exchanges using this jewel; do not count those as Q67 requirements or assume a single jewel stack is sufficient for multiple purchases.
 - **Power Castle drops:** Q47's eight Power Rocks and Q51's Fine Coal are state-dependent, not freely farmable in any order. The hand-in of Q47 is the safe boundary before Q51 acceptance.
 - **Daidara unlock materials:** Golden Cloth ×6, Thick Hide ×5 or ×10, Power Rock ×8 and Bloody Hide ×8 are not quest hand-in items. They are sold to unlock separate equipment, which must then be purchased and sometimes exchanged before the quest hand-in.
@@ -229,9 +229,9 @@ This pass converts existing quest prose into explicit dependency relationships. 
 
 ### 8.5 Equipment and shop evidence reconciliation
 
-**Daidara Metalworks:** The material-sale unlock mechanic is demonstrated by Q31 (6 Golden Cloth → Iai Katana), Q34 (Thick Hides → Hard Boots), Q47 (8 Power Rocks → Invincible Mini) and Q66 (8 Bloody Hides → Vidar's Boots). These are quest-linked examples, not a full equipment catalogue. The registered megatenDaidaraGolden page was unavailable/offline at the last check. Current evidence does not establish every equipment material, quantity, price, stock state or unlock trigger. No full inventory should be inferred from these examples.
+**Daidara Metalworks:** The material-sale unlock mechanic is demonstrated by Q31 (6 Golden Cloth → Iai Katana), Q34 (Thick Hides → Hard Boots), Q47 (8 Power Rocks → Invincible Mini) and Q66 (8 Bloody Hides → Vidar's Boots). These are quest-linked examples, not a full equipment catalogue. Historical status: the registered megatenDaidaraGolden page was unavailable/offline on 2026-12-03; it re-opened on 2026-12-05. Section 10 now reconciles all quest-linked rows and their prices. The page's full catalogue still needs item-by-item integration and independent/platform verification.
 
-**Shiroku Pub:** The registered megatenShirokuGolden table includes six April 18 exchange options and their jewel requirements; later notes include June 6 exchanges and a June 10 stock-date marker whose item-level inventory remains unresolved. Q67 adds the Guardian → Mondo Stone → Animal Paw route and an eight-Magatsu-Xandrite input. Keep Pub bug-trade evidence (April 19) separate from the jewel-exchange availability claim (April 20). The current evidence is a partial exchange catalogue, not a complete dated inventory or repeatability audit.
+**Shiroku Pub:** The registered megatenShirokuGolden table includes six April 18 exchange options and their jewel requirements; later notes include June 6 exchanges and a June 10 stock-date marker whose item-level inventory remains unresolved. Q67 adds the Guardian → Mondo Stone → Animal Paw route and an eight-Magatsu-Xandrite input. Keep Pub bug-trade evidence (April 19) separate from the jewel-exchange availability claim (April 20). The registered page now exposes all 34 listed exchange outputs, costs and stock markers; section 10 transcribes the table. Availability remains unknown for rows marked '?', and repeatability/quantity limits are not stated.
 
 **Other shops:** Croco Fur's Cleaning Uniform date/requirement claims remain platform-conflicted; Souzai Daigaku supplies Q54's three Steak Skewers; Junes supplies the Barrier Corn Seedling for Q38; Tanaka's Amazing Commodities lists Inaba Trout offers on June 5 and September 11, with one-set-per-offer rules. These are item-specific examples, not a reconciled full stock/price history. Missing date rows do not prove a shop had no stock.
 
@@ -241,7 +241,7 @@ This crosswalk reuses only sources already registered in SOURCES.md. RPG Site an
 
 ### 8.7 Remaining crosswalk work and classification
 
-**Research gaps:** exact item-drop floors/conditions and repeatability where sources are silent; Q34's five-versus-ten Thick Hide requirement; Q60 Guardian weather/time/consumption and Q60/Q67 combined count; Q66 Bloody Hide enemy/floor; Q67 exchange repeatability and stock/access conditions; Q38 seedling quantity/yield; full Daidara equipment materials/prices; complete Pub exchange inputs/outputs; and remaining item-bearing quest claims not yet transcribed into this crosswalk.
+**Research gaps:** exact item-drop floors/conditions and repeatability where sources are silent; Q34's five-versus-ten Thick Hide requirement; Q60 Guardian weather/time/consumption and Q15/Q60/Q67 combined count; Q66 Bloody Hide enemy/floor; Q67 exchange repeatability and stock/access conditions; Q38 seedling quantity/yield; item-drop floors for Daidara materials not covered by existing sources; Guardian alias/consumption/repeatability; Pub availability for rows marked '?'; and remaining item-bearing quest claims not yet transcribed into this crosswalk.
 
 **Data-integration gaps:** stable item identity/alias links; shared-item dependency edges across quests and equipment; separation of requested item, intermediate exchange input/output, sale-to-unlock material, purchased equipment, hand-in and final reward; and explicit state/order constraints for Q47/Q51 and Q60/Q67. These facts exist in prose but not as a complete relationship model.
 
@@ -309,6 +309,101 @@ The existing index.html Inventory quick-reference is a ten-row preparation check
 ### 9.5 Updated next batch
 
 Continue with item-bearing Q1–14 and the remaining Q35–36/Q41–43/Q45/Q53/Q55–57/Q65/Q68–69 records, then reconcile all remaining enemy/drop references and shop evidence. Reuse core quest objectives even when no supplemental guidance exists. No source discovery, canonical data change, UI work, test work or save-structure change is authorized.
+
+## 10. Re-opened Daidara and Shiroku tables — 2026-12-05
+
+The previously registered Megami Tensei Wiki pages were re-opened successfully on December 5. This is reuse of the existing authorized source pool, not source discovery. The page tables are English community-maintained, Japanese-guidebook-derived evidence with explicit Persona 4 / Persona 4 Golden distinctions where shown; they are not direct North American Switch capture.
+
+### 10.1 Daidara: quest-linked equipment and exact Golden thresholds
+
+The Daidara page states that equipment unlocks when the player sells Shadow materials; unlocks are based on cumulative parts sold. In Golden the shop remains open at night, applies a 20% discount during bad weather, and carries shop unlocks into New Game Plus. Listed prices below are base table prices; bad-weather discount conditions remain separate.
+
+| Quest dependency | Material sold | Golden unlock | Daidara price | Quest interaction |
+|---|---:|---|---:|---|
+| Q31 | Golden Cloth ×6 | Iai Katana | ¥13,600 | Buy after unlock; trade to artisan apprentice for Cleaning Mop |
+| Q33 | Silver Lump ×4 | Type-98 Gunto | ¥24,000 | Q33 separately needs 1 Silver Lump retained for hand-in |
+| Q34 | Thick Hide ×5 | Hard Boots | ¥21,200 | The table explicitly separates Persona 4 ×10 from Golden ×5; buy after unlock and hand in for Q34 |
+| Q46 | Proof of Passion ×6 | Divine Blouse | ¥35,600 | Q46 separately needs 3 Proof of Passion retained for hand-in |
+| Q47 | Power Rock ×8 | Invincible Mini | ¥40,000 | Buy after unlock and show/hand in for Q47 before accepting Q51 |
+| Q62 | Orichalcum ×4 | Triumph | ¥56,000 | Q62 separately needs 1 Orichalcum retained for hand-in |
+| Q63 | Golden Chains ×4 | Black Targe | ¥58,800 | Q63 separately needs 3 Golden Chains retained for hand-in |
+| Q66 | Bloody Hide ×8 | Vidar's Boots | ¥45,200 | Buy after unlock; trade to apprentice for Animal Slippers before Q66 hand-in |
+
+**Conditional shared-material planning totals** (only if the quest hand-in consumes its retained item and the Daidara sale consumes the sold quantity):
+- Silver Lump: 1 for Q33 + 4 for Type-98 Gunto = **5 total** if both uses are desired.
+- Proof of Passion: 3 for Q46 + 6 for Divine Blouse = **9 total** if both uses are desired.
+- Orichalcum: 1 for Q62 + 4 for Triumph = **5 total** if both uses are desired.
+- Golden Chains: 3 for Q63 + 4 for Black Targe = **7 total** if both uses are desired.
+
+These totals are dependency calculations, not verified guaranteed drop counts or a claim that all four pieces of equipment are mandatory. Keep quest-retained quantities separate from Daidara sale quantities so the player is not instructed to sell a quest hand-in item.
+
+**Thick Hide conflict resolution:** the registered equipment table explicitly gives Persona 4 = 10 and Persona 4 Golden = 5 for Hard Boots. This strongly supports five as the correct Golden unlock threshold and explains why a ten-hide value can appear in cross-version references. hXcHector's ten-hide statement remains recorded as a conflicting guide claim; it is not silently deleted. RPG Site also says five hides and places the drop on Bathhouse 7F–8F, while the core record says 5F–8F and the Bathhouse encounter index does not list Dancing Hand on 8F. Keep encounter floor and item-drop floor separate.
+
+**Culurium is not Tungsten:** Q44's Culurium is a rare requested drop from Steel Machine; the Daidara table separately lists Great Sword at ¥32,000 for Tungsten ×4. Do not map the quest's Culurium request to the Daidara Tungsten unlock.
+
+**Gentleman's Tux:** no matching Gentleman's Tux entry appears in the currently accessible Daidara table. This strengthens the rare Golden chest route as the practical route already retained for Q37; it does not prove that no alternate source exists outside this table.
+
+The full Daidara table contains many additional equipment/material pairs beyond the quest-linked rows above. It is now a source-level catalogue available for later extraction; the current crosswalk intentionally records only material dependencies that intersect the existing quest records. The page does not provide enemy/drop floors for every material, nor direct Switch confirmation.
+
+### 10.2 Shiroku Pub: complete listed exchange table and shared inputs
+
+The registered Shiroku Pub page now exposes a full exchange table. It lists 34 outputs: ten with default/unknown availability, six dated April 18, five May 1, five June 6, four July 11 and four October 6. A question mark in the source's availability column remains unknown; do not invent a stock date.
+
+| Availability | Output | Required inputs |
+|---|---|---|
+| Default | Musashi Shinai | 8 Magatsu Xandrite + 8 Ryugu Stone |
+| Unknown (?) | Spiked Bat | 5 Iolite |
+| Unknown (?) | Skull Rod | 5 Fluorite + 1 Yazu Stone |
+| Unknown (?) | Titanium Club | 1 Ryugu Stone |
+| Unknown (?) | Beach Parasol | 5 Howlite + 1 Yazu Stone |
+| Unknown (?) | Bass | 5 Meteorite + 2 Taisui Stone |
+| Unknown (?) | Happy Maracas | 8 Magatsu Xandrite + 1 Mondo Stone |
+| Unknown (?) | Bowling Pin | 5 Iolite + 1 Kingyou Stone |
+| Unknown (?) | Titanium Wrench | 5 Buffalo Stone + 1 Takou Stone |
+| Unknown (?) | Megaphone | 5 Sunstone + 1 Ryugu Stone |
+| April 18 | Spring Boots | 8 Magatsu Xandrite + 1 Kaiou Stone |
+| April 18 | Inline Skates | 5 Blue Quartz |
+| April 18 | Loose Socks | 5 Blue Quartz + 1 Kingyou Stone |
+| April 18 | Foot-Maces | 5 Blue Quartz + 2 Takou Stone |
+| April 18 | Steel Slippers | 5 Milky Quartz + 1 Ryugu Stone |
+| April 18 | Red-Leaf Gusoku | 5 Angelite + 1 Ryugu Stone |
+| May 1 | Santa Fan | 8 Magatsu Xandrite + 1 Mondo Stone |
+| May 1 | Festival Fan | 5 Smoky Quartz |
+| May 1 | Flying Disc | 5 Smoky Quartz + 1 Kingyou Stone |
+| May 1 | Duchess | 5 Lepidolite + 1 Ryugu Stone |
+| May 1 | Tambourine | 5 Milky Quartz + 1 Taisui Stone |
+| June 6 | Christmas Wreath | 8 Magatsu Xandrite + 1 Kaiou Stone |
+| June 6 | Half-Sized Tatami | 5 Fluorite |
+| June 6 | Bodyboard | 5 Lepidolite + 2 Gyosen Stone |
+| June 6 | Bath Lid | 5 Howlite + 1 Ryugu Stone |
+| June 6 | Big Cymbal | 5 Aurora Quartz + 2 Meguro Stone |
+| July 11 | Animal Paw | 8 Magatsu Xandrite + 1 Mondo Stone |
+| July 11 | Crab Claw | 5 Olive Stone + 2 Takou Stone |
+| July 11 | Cute Assassin | 5 Lemon Quartz + 1 Ryugu Stone |
+| July 11 | Reindeer Hoof | 5 Moonstone + 3 Taisui Stone |
+| October 6 | Rubber Band Gun | 8 Magatsu Xandrite + 1 Kaiou Stone |
+| October 6 | Frost Shot | 5 Rose Quartz + 2 Masuda Stone |
+| October 6 | Water Gun | 5 Sphalerite + 1 Masuda Stone |
+| October 6 | Machine Pistol | 5 Rainbow Quartz + 3 Yazu Stone |
+
+**Q67 is now materially reconciled:** Animal Paw is explicitly listed as a Shiroku Pub exchange output available July 11, costing 8 Magatsu Xandrite + 1 Mondo Stone. Q67's quest route obtains the Mondo Stone by trading a Guardian at the Pub, then exchanges the Mondo Stone and eight Magatsu Xandrite for Animal Paw. The Pub output is therefore available months before Q67's January request; July 11 is a shop-stock date, not the quest acceptance date. Animal Paw is the hand-in item; Magical Armor remains the quest reward.
+
+**Mondo Stone is a shared exchange input:** the table also lists Santa Fan (May 1) and Happy Maracas (availability unknown) with the same 8 Magatsu Xandrite + 1 Mondo Stone cost. A Mondo Stone obtained from a Guardian is therefore not automatically reserved for Animal Paw. If Q67 is a goal, do not spend that Mondo Stone on another output first. The table's availability field does not establish repeatability or unlimited purchase quantity.
+
+**Magatsu Xandrite is shared across multiple Pub outputs:** Musashi Shinai, Happy Maracas, Spring Boots, Santa Fan, Christmas Wreath, Animal Paw and Rubber Band Gun all list eight. Q67's eight are a distinct spend requirement if the player also wants any of those other outputs.
+
+**Ryugu Stone acquisition:** the same registered page says Akihiko accepts one insect per day, in a listed progression of five each of Tatsuhime Ladybug, Yaso Locust, Meiou Cricket, Inaba Jewel Beetle, Daimyo Grasshopper, Heike Stag Beetle and Genji Beetle. The first feeding of each new insect yields a Ryugu Stone; after the Genji Beetle stage, each five Genji Beetles fed yields another Ryugu Stone. This is an acquisition route for several Pub exchange recipes. Q15's Inaba Jewel Beetle and Genji Beetle fishing-bait requirements overlap with this insect-feeding sequence; exact extra bug quantities should be tracked as separate bait versus feeding uses, not assumed to be the same consumed item.
+
+### 10.3 Guardian dependency status after Pub reconciliation
+
+The Q15 River Guardian, Q60 Samegawa Guardian and Q67 Pub Guardian may be the same fish under source-specific English naming, but equivalence is not yet established. Their current actions differ: Q15 trades a River Guardian for Sea Rod, Q60 presents/delivers a Guardian to Daidara for a weapon, and Q67 trades a Guardian for Mondo Stone. If all three actions consume the fish, the conditional plan would require three separate Guardian catches. This is not a verified total: item aliasing, consumption and repeatable catch conditions remain unresolved. Preserve all three edges and do not merge the names or claim one fish can satisfy multiple transactions.
+
+### 10.4 Revised gap classification
+
+- **Resolved at registered-source level:** Daidara's listed quest-linked equipment prices and material thresholds; Golden Hard Boots quantity (five); Pub's listed exchange outputs, inputs and dated stock markers; Animal Paw's July 11 availability and exact exchange cost.
+- **Still a research gap:** item-drop enemy/floor conditions for materials without registered claim-level support; Bloody Hide enemy/floor; Q38 seedling yield; Guardian alias/consumption/repeatability; Pub entries marked unknown availability; exact repeatability/stock limits; direct North American Switch confirmation.
+- **Still a data-integration gap:** link the newly accessible Daidara rows to the quest-item nodes, calculate conditional shared-material totals, link the 34 Pub outputs to jewel/bug/Guardian acquisition routes, and preserve shop date versus purchase state.
+- **Still a presentation gap:** surface these dependencies in the existing quest/inventory/shop experience without building a duplicate item catalogue or exposing spoilers outside the user's seven-day boundary.
 
 ## Repository checkpoint
 
