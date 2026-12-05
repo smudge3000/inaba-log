@@ -3804,3 +3804,14 @@ This is a claim-level recheck of sources already registered above. No source sit
 - **Skill effects:** the existing MTWildwood-versus-VelvetCalc conflicts remain: Evade Physical ×3 versus ×1.4, Evade Fire ×3 versus ×1.4, and Power Charge ×2 versus ×2.5. The Megami Tensei Wiki Kamui P4G page also describes Evade Physical as tripling evasion, supporting the ×3 source side but not providing direct Switch capture.
 
 All claims retain their source-platform limitations. No direct North American Nintendo Switch capture was established.
+
+
+## Full quest-list research audit — 2026-12-05
+
+The existing approved English-language quest references have now been reviewed against all 69 Golden quest records in `data/daily-life.js`. The complete scope, source roles, reusable findings and remaining disagreements are documented in [QUEST_RESEARCH_AUDIT.md](QUEST_RESEARCH_AUDIT.md).
+
+Key practical finding: complete Quest 47's Power Rock collection, shop unlock/purchase and hand-in **before accepting Quest 51**. RPG Site explicitly says the two Power Castle drops cannot be farmed at the same time and accepting Quest 51 blocks the Quest 47 drop.
+
+The audit also records the under-documented Q7–15 Fox quest steps; new discrepancies involving Q21's reward, Q22's feeding count, Q35/Q40/Q41 reward labels, Q54's repeated feeding count, Q60 fishing conditions, Q67 intermediate-item/reward semantics and Q68's date; and the already-known Q47/Q52/Q53/Q55–58 disagreements.
+
+No new source was discovered or added. No direct North American Switch capture was established. Remaining conflicts require direct reproducible Switch evidence or explicit authorization to change the source policy. Do not change canonical quest data/UI during this research-only checkpoint.
