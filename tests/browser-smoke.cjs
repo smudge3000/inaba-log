@@ -175,6 +175,7 @@ async function goMobile(page, name) {
     await mobilePage.locator('[data-act="homeTab"][data-tab="Plan"]').first().click();
     await mobilePage.locator('#main .daily-plan-date-nav').waitFor({ state: 'visible', timeout: 10000 });
     assert.ok(await mobilePage.locator('details.daily-plan-secondary').count() > 0, 'mobile Daily Plan keeps secondary planning material available');
+    assert.equal(await mobilePage.locator('#main h3').filter({ hasText: 'What is happening' }).count(), 0, 'mobile Daily Plan does not show an empty datebook placeholder');
     assert.equal(await mobilePage.locator('details.daily-plan-secondary').first().evaluate(el => el.open), false, 'mobile secondary planning details start collapsed');
     assert.ok(await mobilePage.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), 'mobile Daily Plan has no horizontal overflow');
     await mobilePage.screenshot({ path: path.join(output, 'mobile-daily-plan.png'), fullPage: true });

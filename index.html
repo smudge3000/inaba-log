@@ -395,7 +395,7 @@ function dailyPlanDatebookContent(d){
  const eventHtml=otherEvents.length?dailyPlanEventRows(otherEvents,d):'<p class="small">No other fixed events or one-time interactions indexed for this date.</p>';
  const activityHtml=(otherEvents.length||answerHtml)?'<section class="daily-plan-day-activities"><h4>Activities today</h4>'+(otherEvents.length?eventHtml:'')+answerHtml+'</section>':'';
  const moreHtml='<details class="daily-plan-accordion daily-plan-more-details"><summary>More for this date · reminders, quests and reference notes</summary>'+missables+priorityToday+questLifecycleHtml+triggeredAnswerHtml+socialAnswerHtml+preparationHtml+fox+studyHtml+extrasHtml+jobShiftHtml+usefulToday+coverageHtml+sourceStatus+'</details>';
- return '<section class="daily-plan-section daily-plan-daybook"><div class="daily-plan-section-heading"><div><span class="eyebrow">Selected date</span><h3>What is happening</h3></div><span class="pill">'+(record.partialDatebook?'Partial datebook':'Date-specific entry')+' · '+esc(dateContextLabel)+'</span></div>'+activityHtml+moreHtml+'</section>';
+ return activityHtml?'<section class="daily-plan-section daily-plan-daybook"><div class="daily-plan-section-heading"><div><span class="eyebrow">Selected date</span><h3>What is happening</h3></div><span class="pill">'+(record.partialDatebook?'Partial datebook':'Date-specific entry')+' · '+esc(dateContextLabel)+'</span></div>'+activityHtml+moreHtml+'</section>':moreHtml;
 }
 function dailyPlanProgressContent(d,day){
  const slots=['Afternoon','Evening'];
