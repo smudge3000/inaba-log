@@ -945,7 +945,7 @@ The 49–55 file records all 2,331 normal-fusion pairs for 15 profiles plus Yats
 
 ## ArcanaFuse cross-check — full 49–70 band (2026-12-04)
 
-All 39 level-56–70 individual ArcanaFuse profile pages were checked against VelvetCalc; no discrepancy was observed in base stats, affinities or natural-skill progression. The 38 normal targets' first-listed ArcanaFuse recipe pairs are present in their full derived lists. Across the 49–70 band, 55/56 standalone profiles have two-source combat data; Tam Lin is ArcanaFuse-only. No profile is marked complete.
+All 39 level-56–70 individual ArcanaFuse profile pages were checked against VelvetCalc; no discrepancy was observed in base stats or listed affinities. Natural-skill progression was compared only for the subset explicitly documented in the research log, not all 39. The 38 normal targets' first-listed ArcanaFuse recipe pairs are present in their full derived lists. Across the 49–70 band, 55/56 standalone profiles have two-source base-stat/affinity data; Tam Lin is ArcanaFuse-only. No profile is marked complete.
 
 
 ## Persona 49–70 dungeon-pool cross-check and count correction — 2026-12-04
@@ -956,3 +956,8 @@ The already-registered GameFAQs Vita dungeon guide independently lists all ten r
 ## GameRiv Persona cross-check — 2026-12-04
 
 The already-registered GameRiv all-Personas article adds partial aggregate evidence for the three Fortune evolution forms, but its Sukuna-Hikona base stats conflict with the Megami Tensei Wiki values. It also disagrees with other registered sources on Yatsufusa's level and several dungeon routes (Hariti, Mother Harlot, Tzitzimitl and Alilat). These conflicts are recorded rather than silently resolved. GameRiv is not platform-labelled or direct Switch capture; its article-wide 226-form count does not change the 205 Persona roster denominator. The Fortune forms and all other profiles remain partial. See sections 27.5 and 46 of PERSONA_DATABASE_RESEARCH.md.
+
+
+## Natural-skill source cross-check scope — 2026-12-04
+
+The 55/56 two-source result across levels 49–70 refers to base stats and listed affinities only. Natural-skill progression has been independently compared only for the subsets explicitly named in the research log; the full row-by-row skill comparison remains outstanding. Do not treat the combat-field cross-check as a complete profile audit. See section 47 of PERSONA_DATABASE_RESEARCH.md.

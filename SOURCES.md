@@ -3687,7 +3687,7 @@ The registered English P4G Persona roster now supplies location/progression clas
 
 ## ArcanaFuse individual profile cross-check — 49–70 (2026-12-04)
 
-The registered ArcanaFuse P4G Persona Database / Persona List links to individual profile pages. All 17 level-49–55 pages and all 39 level-56–70 pages were opened. Across the 56 standalone profiles, 55 match VelvetCalc on base stats, listed affinities and visible natural-skill progression; Tam Lin is ArcanaFuse-only because its VelvetCalc profile page remains inaccessible. The 38 normal targets in the 56–70 band and all 15 normal targets in the 49–55 band also have their first-listed ArcanaFuse recipe pair present in the derived full recipe lists. Individual page links are reached from the registered ArcanaFuse Persona List.
+The registered ArcanaFuse P4G Persona Database / Persona List links to individual profile pages. All 17 level-49–55 pages and all 39 level-56–70 pages were opened. Across the 56 standalone profiles, 55 match VelvetCalc on base stats and listed affinities; Tam Lin is ArcanaFuse-only because its VelvetCalc profile page remains inaccessible. Natural-skill progression was compared across sources only for the subset explicitly documented in the research log; do not interpret 55/56 as a complete skill-table cross-check. The 38 normal targets in the 56–70 band and all 15 normal targets in the 49–55 band also have their first-listed ArcanaFuse recipe pair present in the derived full recipe lists. Individual page links are reached from the registered ArcanaFuse Persona List.
 
 
 ## Persona 49–70 GameFAQs dungeon-pool cross-check — 2026-12-04
