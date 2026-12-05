@@ -1,3 +1,18 @@
+## Current UI follow-up — 2026-12-05 (v0.8.30 candidate)
+
+**TL;DR:** The published v0.8.29 preview has passed its browser QA. A focused v0.8.30 usability update is now being prepared on the research branch; it is not deployed or promoted.
+
+- Branch: `research/full-game-database-foundation`.
+- **Branch candidate (not deployed):** v0.8.30.
+- The small dashboard rescue indicator now counts confirmed rescues across the same six records used by the full Rescue Tracker. The dashboard summary also reports total completion and the next dated deadline.
+- Quest item/acquisition descriptions no longer escape already-safe formatted text a second time.
+- Daily Plan date-specific events and one-time activities are surfaced in a short **Activities today** section. Secondary reminders, quest references, source confidence, coverage and longer-term progress are tucked into expandable sections.
+- Afternoon and Evening schedule provenance is available through a collapsed **Schedule source** disclosure.
+- Existing six rescue dates, recommended-date/deadline distinction, seven-day spoiler boundary, source/platform uncertainty and player save data are preserved. No new game claims, research records, save fields, localStorage keys or player-progress migrations were introduced.
+- The published preview remains v0.8.29 at https://smudge3000.github.io/p0gger0n1/preview/v0.8.29/. Production root remains v0.8.25. v0.8.30 has not been published; do not promote it until exact-head smoke/browser QA and visual review pass. PR #87 remains untouched.
+- v0.8.29 browser QA: Actions #2677 passed desktop/mobile navigation, requested pages, save persistence, 30 cached assets and offline reload. Earlier #2673 was superseded by that successful run.
+- v0.8.30 verification is pending the final exact branch head and matching Actions result.
+
 ## Current site usability checkpoint — 2026-12-05
 
 **TL;DR:** v0.8.29 is available as a side-by-side GitHub Pages preview and has passed desktop/mobile browser QA, save-persistence checks and an offline reload. The production root remains v0.8.25.
