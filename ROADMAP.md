@@ -2231,3 +2231,22 @@ The targeted Q1–15 follow-up is documented in QUEST_RESEARCH_AUDIT.md and ITEM
 
 
 **Latest exact-head verification:** GitHub Actions #2712 [run 47565749224](https://github.com/smudge3000/p0gger0n1/actions/runs/47565749224) passed on candidate/docs HEAD `96b34cf7fad5dba425a0ae9379743e3637c0c1a9`: smoke **1126/1126**, preview integrity **24 scripts / 30 offline assets**, and desktop/mobile browser QA succeeded. The run includes the final mobile activity and collapsed-candidate checks.
+
+
+## v0.8.30 preview published — 2026-12-05
+
+- Side-by-side preview is live: https://smudge3000.github.io/p0gger0n1/preview/v0.8.30/
+- Main commit: `235d8b80cdb2b483f3f631b8f3b9240b2a4ab697`; Pages deployment #147 / run `47566848977` succeeded.
+- This was a targeted addition of `preview/v0.8.30/` only. Production root remains v0.8.25; no research-branch merge or PR #87 change.
+- Candidate source verification: Actions #2713 / run `47565923065`, exact candidate/docs HEAD `239c8f31682db028e2385549331c058718058890`, 1126/1126 smoke checks, 24 scripts / 30 offline assets, desktop/mobile browser QA passed.
+- Main push smoke run #2714 / `47566850425` is separate from the candidate verification; record its final result only after it completes.
+
+### Next UI work: hierarchy and interaction, not a redesign
+
+1. **Today / next action:** make the single best next action and its reason obvious, with the next deadline and time remaining nearby.
+2. **Plan the day:** show Afternoon and Evening as distinct decision slots, with recommended candidates, prerequisite warnings and clear check-off controls.
+3. **Plan ahead:** present upcoming deadlines and recommended target dates in a compact timeline or calendar sheet; never conflate recommendations with hard deadlines.
+4. **Track progress:** use small, actionable progress summaries for quests, rescue preparation and other checklists, linking each metric to the underlying rows.
+5. **Keep detail available:** source/provenance, conditional cases and uncertainty remain accessible but secondary; no false certainty from empty indexes or candidate lists.
+
+Accessibility QA is still outstanding for physical touch, keyboard-only use, screen readers, focus order/visibility, target sizes, contrast and reduced motion. Do not treat screenshot review or automated browser checks as a pass for those items.
