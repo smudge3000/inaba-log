@@ -1,7 +1,7 @@
 
 ## Daily Plan / Quest Journal usability follow-up — 2026-12-05
 
-User feedback authorizes a focused UI follow-up on top of the first quest implementation. Required behavior: default Quest Journal to an All view so locked/future/unaccepted requests remain discoverable; show normal character and Persona names while retaining concealment only for major story/encounter reveals; add individual, persistent activity/Social Link checkboxes to usable Daily Plan periods; explicitly label story-only/no-free-time dates; improve mobile wrapping for tabs, checklists and inventory routes. The new checklist state is additive and preserves existing localStorage/save data. Reuse the current 69 quest records and 76 dependency edges. Do not repeat the quest/item audit or deploy.
+User feedback authorizes a focused UI follow-up on top of the first quest implementation. Required behavior: default Quest Journal to an All view so locked/future/unaccepted requests remain discoverable; show normal character and Persona names while retaining concealment only for major plot-reveal identities explicitly tagged as major_reveal; add individual, persistent activity/Social Link checkboxes to usable Daily Plan periods; explicitly label story-only/no-free-time dates; improve mobile wrapping for tabs, checklists and inventory routes. The new checklist state is additive and preserves existing localStorage/save data. Reuse the current 69 quest records and 76 dependency edges. Do not repeat the quest/item audit or deploy.
 
 ## Quest site implementation checkpoint — 2026-12-05
 

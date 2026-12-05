@@ -5,7 +5,7 @@
 The next implementation slice addresses the user's direct usability feedback:
 
 - Make the Quest Journal's default view an **All** tab so every existing quest can be found, including future and locked requests. Keep Open/Accepted/Collected/Completed/Locked filters available.
-- Show ordinary character and Persona names without encounter confirmation. Conceal only identities explicitly classified as major story/encounter reveals; the seven-day future-detail boundary remains separate.
+- Show ordinary character and Persona names without encounter confirmation. Conceal only identities explicitly classified as major plot-reveal identities explicitly tagged as major_reveal; the seven-day future-detail boundary remains separate.
 - Add per-activity and per-Social-Link completion checkboxes to each usable Daily Plan free-time period. Persist them in an additive save field without changing or migrating existing progress.
 - Label story-only days and dates where both free-time periods are unavailable. Do not imply that no activity exists when the date is merely unindexed.
 - Improve mobile layout for Daily Plan checklists, Quest Journal tabs and long inventory acquisition routes.

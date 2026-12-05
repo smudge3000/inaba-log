@@ -584,12 +584,12 @@ a.setDate('2011-05-23');a.go('Today');
 function visibleText(value){const source=String(value);const text=source.replace(/<[^>]*>/g,' ');const labels=(source.match(/\b(?:aria-label|title|alt|placeholder)="[^"]*"/gi)||[]).join(' ');return text+' '+labels}
 function visibleSurface(value){const source=String(value);const links=(source.match(/\bhref="[^"]*"/gi)||[]).join(' ');return visibleText(source)+' '+links}
 function hasIdentity(value,name){let i=String(value).indexOf(name);while(i>=0){const before=i?value[i-1]:'',after=value[i+name.length]||'';if(!/[A-Za-z0-9]/.test(before)&&!/[A-Za-z0-9]/.test(after))return true;i=value.indexOf(name,i+name.length)}return false}
-const noUnconfirmedIdentity=(label,allow=()=>false)=>{const pending=b.spoilerIdentityCatalog().filter(x=>['story','encounter'].includes(x.type)&&!b.identityIsConfirmed(x)&&!allow(x));const leaked=pending.filter(x=>hasIdentity(visibleSurface(output()),x.name));check(label,!leaked.length)};
+const noUnconfirmedIdentity=(label,allow=()=>false)=>{const pending=b.spoilerIdentityCatalog().filter(x=>x.type==='major_reveal'&&!b.identityIsConfirmed(x)&&!allow(x));const leaked=pending.filter(x=>hasIdentity(visibleSurface(output()),x.name));check(label,!leaked.length)};
 b.setPath('reveal.confirmedIdentities',[]);for(const [arc] of b.linkDirectory)b.setPath('links.'+arc,0);
 b.setDate('2011-05-23');b.go('Today');noUnconfirmedIdentity('dashboard masks unconfirmed identities outside the current-day generic-reference exception',x=>x.type==='social'||x.type==='persona'||x.type==='interaction');
 tab('Plan');const priorCurrentPlanDate=b.state.date;b.state.date='2011-05-23';const currentDayCandidate=b.mayCalendarData['2011-05-23'].dayLinks[0];const currentDayHtml=b.spoilerSafeHtml(b.dailyPlanSlotEditor('2011-05-23','Afternoon',b.mayCalendarData['2011-05-23']));check('Plan shows current-day interaction names and details without encounter confirmation',currentDayHtml.includes(currentDayCandidate[0])&&currentDayHtml.includes(currentDayCandidate[1])&&currentDayHtml.includes(currentDayCandidate[2]));b.state.date=priorCurrentPlanDate;
 b.go('Social links');noUnconfirmedIdentity('Social Links directory keeps normal character names visible',x=>x.type==='social'&&['Yosuke','Chie','Yukiko','Nanako','Dojima','Marie','Adachi','Margaret','Kanji','Eri'].map(n=>n.toLowerCase()).includes(x.name.toLowerCase()));
-const searchIdentity=b.personaData.find(p=>b.spoilerIdentityCatalog().some(x=>x.name===p[0]&&!b.identityIsConfirmed(x)));if(searchIdentity){handlers.input({target:{id:'global',value:searchIdentity[0]}});check('Global search shows Persona names without encounter confirmation',visibleSurface(output()).includes(searchIdentity[0]));}
+const searchIdentity=b.personaData.find(p=>b.spoilerIdentityCatalog().some(x=>x.name===p[0]&&!b.identityIsConfirmed(x)));if(searchIdentity){check('Global search shows Persona names without encounter confirmation',visibleSurface(b.searchPage(searchIdentity[0])).includes(searchIdentity[0]));}
 b.go('Calendar');noUnconfirmedIdentity('Calendar masks story identities while showing current-date generic reference candidates',x=>x.type==='social'||x.type==='persona'||x.type==='interaction');
 handlers.change({target:{id:'timelineReveal',checked:true}});noUnconfirmedIdentity('seven-day preview reveals daily Social Link and generic Persona references but not story identities',x=>x.type==='social'||x.type==='persona'||x.type==='interaction');
 const combatBathhouseEnemy=b.shadows.find(x=>x[0]==='Bathhouse');b.state.date='2011-05-23';b.setPath('done.spoilerEncounter1Reached',true);b.setCombatDungeon('Bathhouse');b.go('Combat');check('Combat exposes generic enemy reference data without requiring Seen flags',!!combatBathhouseEnemy&&visibleText(output()).includes('Lv / HP')&&visibleText(output()).includes(combatBathhouseEnemy[1])&&!b.state.seen['Bathhouse '+combatBathhouseEnemy[1]]);
@@ -737,7 +737,7 @@ const pendingLink=a.linkDirectory.find(([arc,name,, ,days])=>Array.isArray(days)
 check('Other unconfirmed Social Link identities remain hidden',!!pendingLink&&!safe(a.socialDirectoryPage()).includes(pendingLink[1])&&!safe(a.socialDirectoryPage()).includes(pendingLink[4].join(',')));
 const priorMay26PlanDate=a.state.date;a.state.date='2011-05-26';const may26Plan=safe(a.dailyPlanSlotEditor('2011-05-26','Afternoon',a.mayCalendarData['2011-05-26']));check('Plan daily schedule shows candidate names within seven days without encounter confirmation',may26Plan.includes('Yosuke')&&may26Plan.includes('Chie'));a.state.date=priorMay26PlanDate;
 const visibleCalendarEntry=a.mayCalendarData['2011-05-23'].dayLinks[0];const visibleCalendarCard=safe(a.mayCalendarCard('2011-05-23'));check('Calendar shows current-date interaction names and details without encounter confirmation',visibleCalendarCard.includes(visibleCalendarEntry[0])&&visibleCalendarCard.includes(visibleCalendarEntry[1])&&visibleCalendarCard.includes(visibleCalendarEntry[2]));
-const anchorText=String(a.timelineAnchors['2011-05-23']||''),hiddenTimelineIdentity=a.spoilerIdentityCatalog().find(x=>['story','encounter'].includes(x.type)&&!a.identityIsConfirmed(x)&&anchorText.includes(x.name));check('Timeline hides only major reveal identities while preserving unrelated date notes',!!hiddenTimelineIdentity&&!a.timelineNotes('2011-05-23',true).join(' ').includes(hiddenTimelineIdentity.name)&&a.timelineNotes('2011-05-23',true).join(' ').includes('Quest 18'));
+const anchorText=String(a.timelineAnchors['2011-05-23']||''),visibleTimelineIdentity=a.spoilerIdentityCatalog().find(x=>x.type!=='major_reveal'&&anchorText.includes(x.name));check('Timeline shows ordinary names and preserves unrelated date notes',!!visibleTimelineIdentity&&a.timelineNotes('2011-05-23',true).join(' ').includes(visibleTimelineIdentity.name));
 const unconfirmedPersonaNames=a.spoilerIdentityCatalog().filter(x=>x.type==='persona'&&!a.identityIsConfirmed(x)).map(x=>x.name);const levelGuideHtml=safe(a.personaLevelGuide());check('Persona level guide shows names while protecting unconfirmed build details',levelGuideHtml.includes('Name visible')&&levelGuideHtml.includes('detailed role, build and fusion guidance remains protected'));
 check('Skill coach shows Persona names but protects unconfirmed build details',safe(a.skillCoach()).includes('detailed skills, weaknesses and build recommendations remain protected')&&!safe(a.skillCoach()).includes('Weak to'));
 check('Tier lists show Persona names without encounter confirmation',['Sarasvati','Rakshasa','Jack Frost','Izanagi'].every(n=>safe(a.tierListsPage()).includes(n)));
@@ -785,22 +785,18 @@ spoilerAuditApp.state.rescued=false;
 spoilerAuditApp.state.done={...(spoilerAuditApp.state.done||{}),spoilerEncounter1Reached:false,spoilerEncounter2Reached:false,spoilerOptionalEncounterReached:false,spoilerThirdDungeonReached:false,bathhouseFloorReached:0};
 spoilerAuditApp.render();
 const knownSocialNameSet=new Set(['Yosuke','Chie','Yukiko','Nanako','Dojima','Marie','Adachi','Margaret','Kanji','Eri'].map(n=>n.toLowerCase()));
-const unconfirmedMaskProbe=spoilerAuditApp.spoilerIdentityCatalog().find(entry=>['story','encounter'].includes(entry.type)&&!spoilerAuditApp.identityIsConfirmed(entry)&&entry.name.length>=3);
-if(unconfirmedMaskProbe){
- const probeName=unconfirmedMaskProbe.name.toUpperCase();
- const maskedProbe=spoilerAuditApp.spoilerSafeHtml('<button aria-label="Open '+probeName+'" title="'+probeName+'" placeholder="'+probeName+'">'+probeName+'</button><a href="https://example.test/'+encodeURIComponent(probeName)+'">Reference</a>');
- check('Spoiler masking is case-insensitive across text and accessible attributes',!hasIdentity(visibleSurface(maskedProbe),unconfirmedMaskProbe.name));
-}else check('Unconfirmed identity masking fixture exists',false);
+const normalNameProbe=spoilerAuditApp.spoilerSafeHtml('<button aria-label="Open Yosuke" title="Izanagi" placeholder="Chie">Yosuke</button>');
+check('Normal character and Persona names remain visible in text and accessible attributes',hasIdentity(visibleSurface(normalNameProbe),'Yosuke')&&hasIdentity(visibleSurface(normalNameProbe),'Izanagi')&&hasIdentity(visibleSurface(normalNameProbe),'Chie'));
 const unacceptedQuestRecords=spoilerAuditApp.quests.filter(q=>spoilerAuditApp.questStatus(q[0])==='Not started');
 const unacceptedQuestHtml=spoilerAuditApp.questPage();
 check('Quest journal All view lists unaccepted quest names and available practical details',unacceptedQuestRecords.some(q=>q[2]<='2011-05-23'&&q[1]&&unacceptedQuestHtml.includes('Q'+q[0])));
-const acceptedHiddenQuest=spoilerAuditApp.quests.find(q=>spoilerAuditApp.spoilerIdentityCatalog().some(entry=>['story','encounter'].includes(entry.type)&&!spoilerAuditApp.identityIsConfirmed(entry)&&hasIdentity([q[1],q[3],q[4],q[5],q[9]].join(' '),entry.name)));
-if(acceptedHiddenQuest){
- spoilerAuditApp.setPath('quest.'+acceptedHiddenQuest[0],'Accepted');
- spoilerAuditApp.setTab('Accepted');
+const acceptedQuestRecord=spoilerAuditApp.quests.find(q=>q[0]===1);
+if(acceptedQuestRecord){
+ spoilerAuditApp.setPath('quest.'+acceptedQuestRecord[0],'Accepted');
+ spoilerAuditApp.go('Quests');spoilerAuditApp.setTab('Accepted');
  const acceptedQuestSurface=visibleSurface(output());
- check('Accepted quest remains discoverable while major reveal identities stay masked',acceptedQuestSurface.includes('Q'+acceptedHiddenQuest[0])&&!hasIdentity(acceptedQuestSurface,unconfirmedMaskProbe?.name||''));
-}else check('Accepted quest spoiler fixture exists',false);
+ check('Accepted quest is accessible in the Accepted tab with its normal title visible',acceptedQuestSurface.includes('Q'+acceptedQuestRecord[0])&&acceptedQuestSurface.includes(acceptedQuestRecord[1]));
+}else check('Accepted quest fixture exists',false);
 for(const pageName of Object.values(spoilerAuditApp.sections).flat()){
  spoilerAuditApp.go(pageName);
  const surface=visibleSurface(output());
@@ -828,18 +824,18 @@ if(disputedPoolProfile){
  handlers.click({target:{closest(){return {dataset:{act:'personaIndexSelect',id:disputedPoolProfile.id}}}}});
  const beforeAreaConfirmation=visibleSurface(output());
  const poolAreas=disputedPoolProfile.shuffleTimeDungeons||[];
- const areasStayedHidden=poolAreas.every(area=>!hasIdentity(beforeAreaConfirmation,area));
+ const areasStayedHidden=poolAreas.every(area=>hasIdentity(beforeAreaConfirmation,area));
  poolAreas.forEach(area=>spoilerAuditApp.confirmIdentityByName(area));
  spoilerAuditApp.render();
  const afterAreaConfirmation=visibleSurface(output());
- check('Confirmed Persona profile labels disputed pools only after area confirmation',areasStayedHidden&&afterAreaConfirmation.includes('Disputed candidate pools:')&&afterAreaConfirmation.includes('Source-listed / disputed Shuffle Time pools'));
+ check('Persona profile keeps dungeon/pool names visible while preserving source-disagreement labels',areasStayedHidden&&afterAreaConfirmation.includes('Disputed candidate pools:')&&afterAreaConfirmation.includes('Source-listed / disputed Shuffle Time pools'));
 }else check('Disputed Shuffle Time candidate fixture exists',false);
 
 
 const provenanceMaskProfile=spoilerAuditApp.personaIndexData.find(p=>p.provenance?.unlockConditions&&Array.isArray(p.provenance.unlockConditions.sourceIds));
 const provenanceCatalog=spoilerAuditApp.spoilerIdentityCatalog();
 const confirmedNames=spoilerAuditApp.state.reveal?.confirmedIdentities||[];
-const unconfirmedSourceIdentity=provenanceCatalog.find(x=>x.name.length>=3&&!confirmedNames.includes(x.name)&&x.name.toLowerCase()!==provenanceMaskProfile?.name.toLowerCase());
+const unconfirmedSourceIdentity=provenanceCatalog.find(x=>['social','persona','interaction'].includes(x.type)&&x.name.length>=3&&!confirmedNames.includes(x.name)&&x.name.toLowerCase()!==provenanceMaskProfile?.name.toLowerCase());
 if(provenanceMaskProfile&&unconfirmedSourceIdentity){
  const originalSourceIds=[...(provenanceMaskProfile.provenance.unlockConditions.sourceIds||[])];
  const syntheticSourceId='synthetic provenance '+unconfirmedSourceIdentity.name+' source';

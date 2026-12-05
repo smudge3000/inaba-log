@@ -60,7 +60,7 @@ If repository documents disagree, identify the conflict and use the newest expli
 ### Player-facing name visibility and Daily Plan interaction — 2026-12-05
 
 - Show ordinary character names and Persona names throughout the site. Do not require encounter confirmation for normal Social Link identities or Persona names.
-- Keep name concealment only for identities specifically tagged as major story/encounter reveals. This is separate from the seven-day boundary for future date-specific activity details.
+- Keep name concealment only for identities specifically tagged as major plot-reveal identities explicitly tagged as major_reveal. This is separate from the seven-day boundary for future date-specific activity details.
 - The Daily Plan should present individual, save-persistent checkboxes for available Social Link and activity candidates in each usable free-time period. Users should not need to type the activity name to track completion.
 - Explicitly label fixed story skips and dates where both free-time periods are unavailable. Do not imply that no activity exists when the date or schedule is merely unindexed.
 - The Quest Journal must provide an all-quests view, including locked and future requests with their names visible unless the name itself is a major reveal. Keep access gates, deadlines, evidence and uncertainty separate.
