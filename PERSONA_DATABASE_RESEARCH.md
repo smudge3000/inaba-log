@@ -3629,3 +3629,78 @@ Category compatibility is not proof that an individual skill will be offered in 
 **Audit disposition:** all four profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression. Card and fusion records are reconciled. Nebiros remains unclassifiable in the category matrix; Cybele's two blocked skills remain category-level exclusions; Loki retains its algorithm-only triple-fusion evidence. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
 
 **Next exact profile range:** continue with Atropos and Barong (level 65), followed by Hell Biker and Melchizedek (level 66). Preserve Loki's unlock/algorithm limitations and Nebiros's Ailment matrix gap.
+
+
+## 65. Level 65–66 profile reconciliation — Atropos, Barong, Hell Biker and Melchizedek (2026-12-04)
+
+This pass continues in ascending base-level order using the pinned Golden data and approved MTWildwood/VelvetCalc P4G profile pages. Atropos's one-pair fusion dependency and its Evade Fire effect discrepancy are retained explicitly.
+
+### 65.1 Identity, stats, growth and affinities
+
+| Persona | Arcana / level | Inheritance | Base stats (St/Ma/En/Ag/Lu) | Growth steps (St/Ma/En/Ag/Lu) | Eight raw resistance positions |
+|---|---|---|---|---|---|
+| Atropos | Fortune / 65 | Wind | 36 / 48 / 36 / 37 / 45 | 15 / 20 / 15 / 15 / 20 | `-w--nSS-` |
+| Barong | Emperor / 65 | Physical | 48 / 44 / 40 / 36 / 34 | 15 / 20 / 15 / 10 / 10 | `---nwSS-` |
+| Hell Biker | Hanged / 66 | Fire | 49 / 40 / 40 / 48 / 28 | 20 / 15 / 20 / 15 / 10 | `-r---wS-` |
+| Melchizedek | Justice / 66 | Recovery | 51 / 46 / 46 / 34 / 28 | 20 / 15 / 15 / 10 / 10 | `-----nw-` |
+
+The pinned Golden records, MTWildwood P4G sections and VelvetCalc P4G pages agree on base stats, level, Arcana and seven gameplay affinities. Growth-step vectors are extracted from the pinned `steps` arrays and are not independently corroborated by the profile pages. The eighth raw resistance position is Almighty and remains separate from the seven ordinary affinities.
+
+### 65.2 Natural skill progression and Golden-specific changes
+
+| Persona | Initial skills | Natural learned skills |
+|---|---|---|
+| Atropos | Garudyne; Wind Boost | 67 Mind Charge; 68 Magarudyne; 69 Evade Fire; 70 Wind Amp |
+| Barong | Ziodyne; Poison Mist; Me Patra | 67 Marakukaja; 69 Invigorate 2; 71 High Counter; 72 Maziodyne |
+| Hell Biker | Agidyne; Aeon Rain | 68 Endure; 69 Mudoon; 70 Maragidyne; 71 Absorb Fire; 73 Fire Amp |
+| Melchizedek | Mediarahan; Hamaon; Akasha Arts | 68 Matarukaja; 69 Mahamaon; 72 God's Hand |
+
+Golden-specific changes already documented in section 52.3.1:
+
+- **Barong — Poison Mist:** Poison chance changes from 30% in base P4 to 50% in Golden.
+- **Melchizedek — Mahamaon:** Light instant-kill chance changes from 40% to 60%.
+
+No natural skill in Atropos or Hell Biker's listed progression appears in the 17-skill Golden override list.
+
+**Atropos — Evade Fire:** MTWildwood describes the skill as tripling Fire evasion, while VelvetCalc reports a ×1.4 Fire-evasion multiplier. Preserve both values as a source disagreement; do not silently substitute the known Evade Physical discrepancy or assume the two effects share one formula.
+
+### 65.3 Skill Card crosswalk
+
+This reuses section 52.4. A Chagall donor is not necessarily the first acquisition route.
+
+| Persona | Card-listed natural skills (price / rank / Chagall donor) |
+|---|---|
+| Atropos | Garudyne ¥50,000/R6/Garuda 57; Wind Boost ¥18,000/R3/Fortuna 41; Mind Charge ¥90,000/R8/Alice 77; Magarudyne ¥60,000/R7/Jatayu 66; Evade Fire ¥50,000/R5/Atropos 69; Wind Amp ¥80,000/R7/Odin 76 |
+| Barong | Ziodyne ¥50,000/R6/Tam Lin 53; Poison Mist ¥15,000/R3/Omoikane 8; Me Patra ¥15,000/R3/Apsaras 6; Marakukaja ¥25,000/R4/Parvati 40; Invigorate 2 ¥60,000/R6/Barong 69; High Counter ¥50,000/R6/Uriel 60; Maziodyne ¥60,000/R7/Kartikeya 67 |
+| Hell Biker | Agidyne ¥50,000/R6/Mara 62; Aeon Rain ¥50,000/R6/Taowu 56; Endure ¥70,000/R7/Ganesha 55; Mudoon ¥50,000/R6/Loa 40; Maragidyne ¥60,000/R7/Surt 71; Absorb Fire ¥300,000/R10/Hell Biker 71; Fire Amp ¥80,000/R7/Black Frost 42 |
+| Melchizedek | Mediarahan ¥100,000/R9/Ishtar 71; Hamaon ¥50,000/R6/Throne 49; Akasha Arts ¥80,000/R9/Melchizedek 66; Matarukaja ¥25,000/R4/Kushinada-Hime 44; Mahamaon ¥60,000/R7/Anubis 64; God's Hand ¥150,000/R10/Ardha 90 |
+
+All listed natural skills have rows in the registered card catalogue. The card crosswalk is not direct Switch observation.
+
+### 65.4 Fusion, unlock and roster availability
+
+| Persona | Fusion classification | Recipe evidence | Registered roster availability |
+|---|---|---|---|
+| Atropos | Normal fusion | 1 two-Persona pair: Ananta + Norn; protagonist level 65 minimum | Fusion |
+| Barong | Normal fusion | 277 two-Persona pairs; easiest displayed pair Ganesha + Lilith; protagonist level 65 minimum | Magatsu Inaba; Hollow Forest |
+| Hell Biker | Normal fusion | 190 two-Persona pairs; easiest displayed pair Abaddon + Garuda; protagonist level 66 minimum | Magatsu Mandala; Hollow Forest; Yomotsu Hirasaka |
+| Melchizedek | Normal fusion | 120 two-Persona pairs; easiest displayed pair Niddhoggr + Belphegor; protagonist level 66 minimum | Magatsu Mandala; Hollow Forest; Yomotsu Hirasaka |
+
+Atropos is not a fixed special-fusion Persona. Its only normal recipe uses Norn. The pinned Golden unlock map identifies Norn as a Fortune Rank-10 reward, so Atropos has an indirect Fortune Rank-10 ingredient dependency. Do not describe Atropos itself as the Social Link reward.
+
+The full derived normal recipe pairs are already recorded in the project recipe research; no pair set was regenerated. Dungeon labels do not establish exact floors, encounter rates or guaranteed encounter conditions.
+
+### 65.5 Inheritance-category screen and remaining evidence gaps
+
+| Persona | Category-screen result | Interpretation |
+|---|---|---|
+| Atropos | 6/6 category-compatible | Category result only |
+| Barong | 4/7 category-compatible; Ziodyne, Poison Mist and Maziodyne are blocked by the Physical row | Category result only |
+| Hell Biker | 7/7 category-compatible | Category result only |
+| Melchizedek | 4/6 category-compatible; Akasha Arts and God's Hand are blocked by the Recovery row | Category result only |
+
+Category compatibility is not proof that an individual skill will be offered in a particular fusion. Preserve the blocked skills separately from the natural skill progression.
+
+**Audit disposition:** all four profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression. Card and fusion records are reconciled. Atropos's Norn ingredient dependency and Evade Fire ×3/×1.4 disagreement remain explicit; Barong and Melchizedek have category-level inheritance exclusions. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
+
+**Next exact profile range:** continue with Lakshmi and Thor (level 65), followed by Horus and Seiten Taisei (level 68). Use the pinned roster to verify the order; do not pull higher-level skill-card donors into the Persona queue.
