@@ -568,9 +568,10 @@ function calendarMonthGrid(rows){
  const cells=rows.map(([d,x])=>{
   const hidden=spoilerFar(d)&&!timelineReveal;
   const events=[...(x.interactions||[]),...(x.phoneInvitations||[]),...(x.invitationTriggers||[]),...(x.dayOffInvites||[]),...(x.optionalOutings||[])].filter(row=>identityCandidateVisible(row,d)).map(e=>dailyPlanReferenceText(e[0],d)).filter(Boolean);
-  const summary=hidden?'Details hidden':events.length?events.slice(0,1).join('')+(events.length>1?' +'+(events.length-1)+' more':''):(x.interactions?.length?'Details hidden':'No named event indexed');
+  const summary=hidden?'Details hidden':events.length?events.join(' · '):(x.interactions?.length?'Details hidden':'No named event indexed');
+  const summaryText=hidden?'Details hidden':events.length?events.map(e=>e.replace(/<[^>]*>/g,'').replace(/&amp;/g,'&')).join(' · '):(x.interactions?.length?'Details hidden':'No named event indexed');
   const current=d===state.date,selected=d===calendarPreview;
-  return '<button type="button" class="month-day'+(current?' month-day-current':'')+(selected?' month-day-selected':'')+'" data-act="calendarDate" data-date="'+esc(d)+'" aria-label="'+esc(dateLabel(d)+': '+summary)+'" aria-pressed="'+selected+'"><span class="month-day-number">'+Number(d.slice(-2))+'</span><span class="month-day-meta">'+esc(summary)+'</span></button>';
+  return '<button type="button" class="month-day'+(current?' month-day-current':'')+(selected?' month-day-selected':'')+'" data-act="calendarDate" data-date="'+esc(d)+'" aria-label="'+esc(dateLabel(d)+': '+summaryText)+'" aria-pressed="'+selected+'"><span class="month-day-number">'+Number(d.slice(-2))+'</span><span class="month-day-meta">'+summary+'</span></button>';
  }).join('');
  return '<div class="month-grid" role="group" aria-label="'+esc(month)+' calendar"><div class="month-weekdays">'+weekdays.map(day=>'<span>'+day+'</span>').join('')+'</div><div class="month-days">'+blanks+cells+'</div></div>';
 }
