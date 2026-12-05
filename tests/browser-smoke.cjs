@@ -42,7 +42,10 @@ async function go(page, name) {
     page.on('pageerror', error => errors.push('desktop: ' + error.message));
     await openApp(page);
     await go(page, 'Calendar');
-    assert.ok(await page.locator('#main .month-grid').count() > 0, 'desktop Calendar renders the compact month grid');
+    await page.locator('#timelineMonth').fill('2011-05');
+    await page.locator('#timelineMonth').press('Tab');
+    await page.waitForFunction(() => document.querySelectorAll('#main .month-day').length === 9);
+    assert.equal(await page.locator('#main .month-day').count(), 9, 'desktop Calendar shows only the supported May 23–31 dates');
     await page.screenshot({ path: path.join(output, 'desktop-calendar.png') });
     await go(page, 'Combat');
     assert.equal(await page.locator('.combat-dock').isVisible(), false, 'the mobile Combat dock stays hidden on desktop');
@@ -89,7 +92,10 @@ async function go(page, name) {
     mobilePage.on('pageerror', error => errors.push('mobile: ' + error.message));
     await openApp(mobilePage);
     await go(mobilePage, 'Calendar');
-    assert.ok(await mobilePage.locator('#main .month-grid').count() > 0, 'mobile Calendar renders the compact month grid');
+    await mobilePage.locator('#timelineMonth').fill('2011-05');
+    await mobilePage.locator('#timelineMonth').press('Tab');
+    await mobilePage.waitForFunction(() => document.querySelectorAll('#main .month-day').length === 9);
+    assert.equal(await mobilePage.locator('#main .month-day').count(), 9, 'mobile Calendar shows only the supported May 23–31 dates');
     await mobilePage.screenshot({ path: path.join(output, 'mobile-calendar.png'), fullPage: true });
     await go(mobilePage, 'Combat');
     assert.equal(await mobilePage.locator('.combat-dock').isVisible(), true, 'mobile Combat dock is visible');
