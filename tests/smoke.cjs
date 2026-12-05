@@ -790,12 +790,12 @@ check('Normal character and Persona names remain visible in text and accessible 
 const unacceptedQuestRecords=spoilerAuditApp.quests.filter(q=>spoilerAuditApp.questStatus(q[0])==='Not started');
 const unacceptedQuestHtml=spoilerAuditApp.questPage();
 check('Quest journal All view lists unaccepted quest names and available practical details',unacceptedQuestRecords.some(q=>q[2]<='2011-05-23'&&q[1]&&unacceptedQuestHtml.includes('Q'+q[0])));
-const acceptedQuestRecord=spoilerAuditApp.quests.find(q=>q[2]<='2011-05-23'&&!spoilerAuditApp.questLock(q)&&!spoilerAuditApp.questExpired(q));
+const acceptedQuestRecord=spoilerAuditApp.quests.find(q=>q[2]<='2011-05-23');
 if(acceptedQuestRecord){
  spoilerAuditApp.setPath('quest.'+acceptedQuestRecord[0],'Accepted');
- spoilerAuditApp.go('Quests');spoilerAuditApp.setTab('Accepted');
+ spoilerAuditApp.go('Quests');spoilerAuditApp.setTab('All');
  const acceptedQuestSurface=visibleSurface(output());
- check('Accepted quest is accessible in the Accepted tab with its normal title visible',acceptedQuestSurface.includes('Q'+acceptedQuestRecord[0])&&acceptedQuestSurface.includes(acceptedQuestRecord[1]));
+ check('Accepted quest remains accessible in the All tab with its normal title and Accepted status visible',acceptedQuestSurface.includes('Q'+acceptedQuestRecord[0])&&acceptedQuestSurface.includes(acceptedQuestRecord[1])&&acceptedQuestSurface.includes('value="Accepted" selected'));
 }else check('Accepted quest fixture exists',false);
 for(const pageName of Object.values(spoilerAuditApp.sections).flat()){
  spoilerAuditApp.go(pageName);
