@@ -60,6 +60,17 @@ If repository documents disagree, identify the conflict and use the newest expli
 - Cite sources and preserve provenance in the repository's established format. Do not invent citations, direct observations, source coverage or verification.
 - Research closure and player-facing walkthrough readiness are separate gates. A month is not complete until both required gates pass under the current project standard.
 
+## 4A. Permanent research reuse and no-redundant-search rule
+
+- Research each fact, profile, recipe, skill crosswalk and source comparison once; preserve its evidence and reuse it. Do not repeat work just because a new chat starts or a checkpoint is old.
+- Before any research search, consult [RESEARCH_LEDGER.md](RESEARCH_LEDGER.md), then inspect the relevant detailed evidence and its cited sources. Classify each requested item as already documented, partial, unresolved or genuinely unresearched before searching.
+- Search only for specific gaps. Do not repeat completed profile extraction, recipe derivation, skill crosswalks, source comparisons or completed audits.
+- Reopen completed work only when the user explicitly requests it, a concrete discrepancy/omission/provenance defect is identified, a material source change could affect the result, or scope/platform/evidence requirements change. Record the exact reason and investigate only the affected claim or dependency.
+- Do not treat an old verification date alone as a reason to repeat research. Freshness review is separate from research completion.
+- Keep detailed cited findings in their existing research files. The ledger is an index and workflow control, not a substitute for evidence. Update it when status, counts, dependencies or next actions materially change.
+- For large research logs, retrieve the relevant headings/sections rather than rereading or reproducing the entire file. Reuse exact existing citations and provenance; never promote search snippets or inaccessible pages into direct verification.
+- A new chat should read the four core governing files plus the ledger, then only the task-relevant specification and evidence sections. Do not require the user to restate documented context.
+
 ## 5. GitHub workflow and change boundaries
 
 - Work in the user-specified repository and branch. Verify the current branch state before writing; never assume an old SHA is still current.
