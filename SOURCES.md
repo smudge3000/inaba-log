@@ -34,7 +34,7 @@ Sources must support the actual player action being presented, not merely a date
 
 ## Item and equipment dependency crosswalk provenance — 2026-12-05
 
-The item/acquisition audit reuses the existing registered source pool only; no source was discovered or added for this workstream. Claim-level provenance is recorded in ITEM_ACQUISITION_RESEARCH_AUDIT.md. Relevant registered source families include:
+The item/acquisition audit reuses the existing registered source pool only; no source was discovered or added for this workstream. The previously inaccessible Daidara page is now directly readable; Q60's registered quest page and RPG Site/GameRiv provide further source-specific Guardian and Q66 details. Claim-level provenance is recorded in ITEM_ACQUISITION_RESEARCH_AUDIT.md. Relevant registered source families include:
 
 - **RPG Site Golden quest guide:** platform/build unstated; practical evidence for material-sale unlock chains, the Q47/Q51 mutually exclusive Power Castle drops, Q54 feeding sequence and Q60 fishing conditions. Guide evidence, not direct Switch capture.
 - **GameRiv Golden quest guide:** platform/build unstated; cross-checks quest items, rewards and Q54/Q60 practical claims. Preserve differences from RPG Site.
