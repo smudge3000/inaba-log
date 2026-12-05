@@ -1596,6 +1596,13 @@ check("Quest Journal All tab makes the full 69-quest set discoverable",allQuestP
 check("Quest Journal includes unaccepted requests without requiring encounter confirmation",a.questIdentityVisible(a.quests.find(q=>q[0]===1))&&allQuestPage.includes("Q1"));
 check("Quest Journal exposes the All filter by default",a.questPage().includes('data-tab="All"'));
 
+
+const dailyCheckKey="Yosuke|Junes (Zoel Vita) / Classroom Building 2F (weekday location references)";
+handlers.change({target:{dataset:{planCheck:"true",planDate:"2011-05-23",planSlot:"Afternoon",planKey:dailyCheckKey},checked:true}});
+check("Daily Plan activity checkbox writes to additive save data",a.state.dailyActivities?.["2011-05-23"]?.Afternoon?.[dailyCheckKey]===true);
+handlers.change({target:{dataset:{planCheck:"true",planDate:"2011-05-23",planSlot:"Afternoon",planKey:dailyCheckKey},checked:false}});
+check("Daily Plan activity checkbox can be unticked without changing existing slot progress",!a.state.dailyActivities?.["2011-05-23"]?.Afternoon?.[dailyCheckKey]&&a.state.slots["2011-05-26"].Afternoon.done);
+check("All 69 quest entries remain discoverable even when a detail contains a protected story identity",a.quests.every(q=>a.questIdentityVisible(q)));
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
