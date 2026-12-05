@@ -1967,3 +1967,8 @@ The 39 level-56–70 ArcanaFuse profile pages were checked against VelvetCalc wi
 ## Persona 49–70 dungeon-pool cross-check — 2026-12-04
 
 The registered GameFAQs Vita dungeon guide corroborates all ten dungeon-location profiles in the 49–55 band and 23 of 27 dungeon-location profiles in the 56–70 band. It lists Seth as a Shuffle Time candidate although the Golden roster says Fusion, and omits Byakko, Chernobog, Yurlungur and Tzitzimitl. These omissions are not negative evidence; the guide is Vita-labelled and does not provide Persona-specific encounter floors. Corrected roster counts: 27 dungeon-location / 12 Fusion-listed for levels 56–70; 37 / 19 across the full 49–70 standalone band. The 0 complete / 18 partial / 39 row audits / 41 individual-form audits / 113-of-205 counts are unchanged. See section 45 of PERSONA_DATABASE_RESEARCH.md. No canonical data or app code changed.
+
+
+## GameRiv Persona cross-check — 2026-12-04
+
+The registered GameRiv all-Personas article adds partial aggregate evidence for the three Fortune forms, but its Sukuna-Hikona base stats conflict with the Megami Tensei Wiki P4G profile. It also conflicts on Yatsufusa's base level and on several acquisition routes: Hariti, Mother Harlot, Tzitzimitl and Alilat. Preserve all disagreements and platform limits; no direct Switch validation is established. The article's 226-form count does not change the 205 roster denominator. No profile is promoted to complete and batch counts remain 0 / 18 / 39 / 41 / 113 of 205. See sections 27.5 and 46 of PERSONA_DATABASE_RESEARCH.md.

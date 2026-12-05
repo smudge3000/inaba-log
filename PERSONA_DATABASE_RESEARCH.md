@@ -1435,7 +1435,7 @@ Sixteen of the 17 standalone profiles at base levels 49–55 now have direct sta
 
 ## 27. Grouped Fortune party-evolution row — three separate level-55 forms (2026-12-04)
 
-The registered Megami Tensei Wiki P4G pages for [Sukuna-Hikona](https://megatenwiki.com/wiki/Sukuna-Hikona_(Persona)), [Yamato Takeru](https://megatenwiki.com/wiki/Yamato_Takeru_(Persona)) and [Yamato Sumeragi](https://megatenwiki.com/wiki/Yamato_Sumeragi) were opened and transcribed separately. They are three individual Persona forms within one grouped roster row; do not merge their affinity profiles or count them as one Persona. The MTWildwood pages attempted for these forms were inaccessible, so this is single-registered-source evidence, not independent corroboration.
+The registered Megami Tensei Wiki P4G pages for [Sukuna-Hikona](https://megatenwiki.com/wiki/Sukuna-Hikona_(Persona)), [Yamato Takeru](https://megatenwiki.com/wiki/Yamato_Takeru_(Persona)) and [Yamato Sumeragi](https://megatenwiki.com/wiki/Yamato_Sumeragi) were opened and transcribed separately. They are three individual Persona forms within one grouped roster row; do not merge their affinity profiles or count them as one Persona. The MTWildwood pages attempted for these forms were inaccessible. A later check of the already-registered GameRiv all-Personas page adds partial aggregate corroboration for their identities and stat-modifier fields, but conflicts with the Megami Tensei Wiki on Sukuna-Hikona's base stats and does not supply complete form skill/affinity profiles; see section 27.5 and section 46.
 
 ### 27.1 Identity, stats and affinities
 
@@ -1493,7 +1493,7 @@ The source also lists these Bike skill rewards separately: rank 1 Bufudyne; rank
 
 ### 27.4 Remaining verification and completion status
 
-The registered P4G pages establish the three forms' visible stats, affinities, initial/natural skills, Social Link skill rewards, Bike skills and progression labels. Remaining limitations: no independent second source page was accessible for these three forms; no direct North American Switch capture; the source's blank Skill Card field does not prove that every possible card route is impossible; no complete card-acquisition crosswalk or separate verification of all evolution prerequisites beyond the page's max-rank / winter labels. Keep the three forms partial until those remaining checklist requirements and the grouped-row count treatment are reconciled. The progression details remain internal research and must not be surfaced as plot/scene text in player-facing UI before the relevant encounter/progression boundary.
+The registered P4G pages establish the three forms' visible stats, affinities, initial/natural skills, Social Link skill rewards, Bike skills and progression labels. GameRiv adds partial aggregate corroboration, but its Sukuna-Hikona base stats conflict with the Megami Tensei Wiki values and it does not provide complete form skill/affinity profiles. No independent individual profile pages were accessible for these three forms; no direct North American Switch capture; the source's blank Skill Card field does not prove that every possible card route is impossible; no complete card-acquisition crosswalk or separate verification of all evolution prerequisites beyond the registered page's max-rank / winter labels. Keep the three forms partial until those remaining checklist requirements and the grouped-row count treatment are reconciled. The progression details remain internal research and must not be surfaced as plot/scene text in player-facing UI before the relevant encounter/progression boundary.
 
 **Completion effect: none.** The grouped row now has separate profile extraction for all three forms, but none is promoted to complete in this checkpoint. Preserve the established counts until the individual-form audit denominator is reconciled: 0 fully researched profiles in this batch, 18 partially reviewed roster rows, 39 row-level full audits and 41 individual-form audits outstanding; overall coverage 113/205.
 
@@ -2035,3 +2035,35 @@ The section 39 roster table contains **27** dungeon-location profiles and **12**
 This cross-check improves source coverage but does not establish individual floor-level Shuffle Time conditions, encounter rates, guaranteed availability, or direct North American Nintendo Switch behavior. The Vita platform label remains explicit. The four omitted profiles and Seth disagreement remain open evidence items.
 
 **Completion effect: none.** No Persona profile is promoted to complete. Counts remain 0 complete, 18 partially reviewed roster rows, 39 row-level audits remaining, 41 individual-form audits remaining and 113/205 overall. No canonical data, application code, UI, tests or save structures changed.
+
+
+### 27.5 Partial aggregate cross-check — GameRiv (2026-12-04)
+
+The already-registered [GameRiv Persona 4 Golden: All Personas and How to Get Them](https://gameriv.com/persona-4-golden-all-personas/) page includes the three Fortune forms as separate entries. It reports Sukuna-Hikona at level 55 with ST 38 / MA 32 / EN 38 / AG 40 / LU 31 and no weakness. For Yamato-Takeru it reports stat modifiers of ST +0 / MA -1 / EN +1 / AG +0 / LU +1; for Yamato Sumeragi it reports +0 to all five stats.
+
+The Megami Tensei Wiki's explicit Golden sections list all three forms at level 55 with STR 32 / MAG 38 / END 32 / AGI 40 / LUK 31. This conflicts with GameRiv's Sukuna-Hikona base values (ST 38 / MA 32 / EN 38 / AG 40 / LU 31). The current section 27 table therefore remains the Megami Tensei Wiki transcription, but the alternate GameRiv values must remain visible as an unresolved source conflict. GameRiv's evolution modifiers are additional source evidence, not proof that the two pages' base-stat systems agree.
+
+GameRiv confirms that it treats the three Fortune forms as separate entries, but it does not provide their full seven affinities, complete initial/natural skill progression, Social Link reward skills or Bike skill progression. This is partial aggregate corroboration only; it does not replace the individual profile checklist or direct North American Switch validation. Do not alter the 205 Persona roster denominator based on GameRiv's article-wide claim of 226 recruitable forms.
+
+**Completion effect: none.** The three forms remain separate and partial. The grouped Fortune row still contributes three individual-form audits; no completion count changes.
+
+
+## 46. GameRiv profile and acquisition cross-check — 49–70 (2026-12-04)
+
+The already-registered [GameRiv Persona 4 Golden: All Personas and How to Get Them](https://gameriv.com/persona-4-golden-all-personas/) article was directly reopened. It presents a 226-form roster and supplies base level, five stats, weaknesses and acquisition-method claims for many Persona entries, including the three Fortune evolution forms. It is an aggregate English-language reference, not a platform-labelled source or direct North American Switch capture. It does not replace the more detailed profile pages, full seven-affinity records, natural-skill tables or recipe files.
+
+### Confirmed source disagreements
+
+- **Yatsufusa level:** GameRiv lists level 40. ArcanaFuse, VelvetCalc and the explicit MTWildwood P4G section list level 49. Keep level 49 as the working value supported by three registered profile sources, but preserve GameRiv's conflicting value. The special-fusion ingredient set is separately recorded in section 23; this level conflict does not change the recipe.
+- **Hariti availability:** GameRiv lists Magatsu Inaba only. The Golden roster and the registered GameFAQs Vita dungeon pool list both Heaven and Magatsu Inaba. The GameFAQs pool directly corroborates the earlier Heaven entry; retain GameRiv's narrower claim as a source discrepancy.
+- **Mother Harlot availability:** GameRiv lists Heaven and Magatsu Mandala; the Golden roster and GameFAQs Vita dungeon pool list Heaven and Magatsu Inaba. Preserve the Magatsu dungeon-name disagreement; do not silently normalize the names.
+- **Tzitzimitl availability:** GameRiv lists Yomotsu Hirasaka only; the Golden roster lists Magatsu Mandala, Hollow Forest and Yomotsu Hirasaka. The GameFAQs Vita dungeon pool does not list Tzitzimitl, and that omission is not negative evidence.
+- **Alilat availability:** GameRiv lists Yomotsu Hirasaka plus Fusion; the Golden roster lists Fusion only. The GameFAQs Vita pool does not list Alilat. Preserve the route disagreement; do not infer a Shuffle Time route from the GameRiv claim without an accessible tie-breaker or direct game evidence.
+
+### Fortune evolution forms
+
+GameRiv separately lists Sukuna-Hikona, Yamato-Takeru and Yamato Sumeragi and provides the stat values/modifiers recorded in section 27.5. This is a second aggregate source for form identity and stat progression, but it conflicts with the Megami Tensei Wiki on Sukuna-Hikona's base stats and does not supply complete seven-affinity or skill-progression evidence. It does not complete any of the three individual form audits.
+
+The source's article-wide count of 226 recruitable forms is not substituted for the canonical 205 Persona roster denominator. The three Fortune forms remain separately tracked within their grouped row.
+
+**Completion effect: none.** No profile is promoted to complete. Counts remain 0 complete, 18 partially reviewed roster rows, 39 row-level audits remaining, 41 individual-form audits remaining and 113/205 overall. No canonical data, application code, UI, tests or save structures changed.
