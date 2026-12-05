@@ -3213,3 +3213,89 @@ Category compatibility is not proof that an individual skill will be offered in 
 **Audit disposition:** Raphael, Lilith, Kin-Ki and Suzaku have profile-page corroboration for stats, affinities and skill progression against the pinned baseline. Tam Lin has profile-page corroboration for stats/affinities and a structured-source-only extra skill. All five have their card and fusion crosswalks reconciled. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
 
 **Next exact profile range:** continue in ascending base-level order with Abaddon, Kumbhanda and Niddhoggr (level 55), followed by Shiki-Ouji and Taowu (level 56). Sui-Ki is level 57 and Yurlungur is level 69 in the pinned Golden roster; do not pull them into this batch. Preserve Tam Lin's source limitation and the shared evidence boundaries.
+
+
+## 60. Level 55–56 profile reconciliation — Abaddon, Kumbhanda, Niddhoggr, Shiki-Ouji and Taowu (2026-12-04)
+
+This pass follows the corrected pinned-roster order. It reuses the registered profile pages, card crosswalk, fusion recipe set and acquisition/inheritance screens. Abaddon’s Ailment inheritance limitation, Shiki-Ouji’s single normal recipe, and Taowu’s Evade Physical disagreement remain explicit.
+
+### 60.1 Identity, stats, growth and affinities
+
+| Persona | Arcana / level | Inheritance | Base stats (St/Ma/En/Ag/Lu) | Growth steps (St/Ma/En/Ag/Lu) | Eight raw resistance positions |
+|---|---|---|---|---|---|
+| Abaddon | Tower / 55 | Ailment | 43 / 27 / 50 / 23 / 29 | 15 / 10 / 20 / 15 / 20 | `-ns--wr-` |
+| Kumbhanda | Jester / 55 | Fire | 37 / 36 / 35 / 44 / 20 | 15 / 15 / 15 / 20 / 10 | `-d--w---` |
+| Niddhoggr | Hermit / 55 | Dark | 23 / 41 / 35 / 31 / 42 | 15 / 20 / 20 / 10 / 15 | `--n--wn-` |
+| Shiki-Ouji | Fool / 56 | Fire | 50 / 29 / 31 / 41 / 24 | 20 / 10 / 15 / 10 / 10 | `-nn-wSS-` |
+| Taowu | Hanged / 56 | Recovery | 40 / 37 / 31 / 38 / 29 | 20 / 15 / 15 / 20 / 10 | `-w-n-wn-` |
+
+The pinned Golden records, MTWildwood P4G profile pages and VelvetCalc pages agree on the five base stats, level, Arcana and seven gameplay affinities. Growth-step vectors are extracted from the pinned `steps` arrays and are not independently corroborated by the profile pages. The eighth raw resistance position is Almighty and remains separate from the seven ordinary affinities.
+
+### 60.2 Natural skill progression and Golden-specific changes
+
+| Persona | Initial skills | Natural learned skills |
+|---|---|---|
+| Abaddon | Old One; Mudoon; Arrow Rain | 56 Agidyne; 57 Endure Light; 60 Tetra Break; 62 Null Physical |
+| Kumbhanda | Agidyne; Auto-Masuku | 56 Alertness; 58 Fire Amp; 59 Resist Elec; 60 Deathbound; 61 Regenerate 2 |
+| Niddhoggr | Mamudoon; Evil Smile | 57 Ghastly Wail; 58 Bufudyne; 59 Stagnant Air; 60 Resist Physical; 61 Ice Boost |
+| Shiki-Ouji | Navas Nebula; Matarunda; Revolution | 58 Apt Pupil; 59 Growth 2; 62 Null Physical |
+| Taowu | Aeon Rain; Dekaja; Matarukaja | 58 Null Enervate; 60 Power Charge; 61 Evade Physical; 62 Absorb Fire |
+
+Golden-specific natural-skill changes already enumerated in section 52.3.1:
+
+- **Abaddon — Old One:** Enervation chance changes from 30% to 50%.
+- **Niddhoggr — Mamudoon:** instant-kill chance changes from 40% to 60%.
+- **Niddhoggr — Evil Smile:** Fear chance changes from 30% to 40%.
+- **Shiki-Ouji — Navas Nebula:** Exhaustion chance changes from 15% to 25%.
+
+No natural skill in Kumbhanda or Taowu's listed progression appears in the 17-skill Golden override list.
+
+**Shiki-Ouji profile coverage note:** the pinned JSON and MTWildwood list Null Physical at level 62. The VelvetCalc profile page's visible natural progression stops at Growth 2 (level 59) and does not show Null Physical. Treat this as a source-page coverage omission/disagreement, not grounds to delete the structured and MTWildwood entry.
+
+### 60.3 Skill Card crosswalk
+
+This reuses section 52.4. A Chagall donor is not necessarily the first acquisition route.
+
+| Persona | Card-listed natural skills (price / rank / Chagall donor) | No-card row |
+|---|---|---|
+| Abaddon | Old One ¥15,000/R3/Alraune 41; Mudoon ¥50,000/R6/Loa 40; Arrow Rain ¥60,000/R7/Abaddon 55; Agidyne ¥50,000/R6/Mara 62; Endure Light ¥50,000/R6/Belial 71; Tetra Break ¥70,000/R8/Sui-Ki 60 | Null Physical |
+| Kumbhanda | Agidyne ¥50,000/R6/Mara 62; Auto-Masuku ¥80,000/R9/Kingu 58; Alertness ¥10,000/R2/Saki Mitama 13; Fire Amp ¥80,000/R7/Black Frost 42; Resist Elec ¥50,000/R5/Kumbhanda 59; Deathbound ¥60,000/R7/Thor 65; Regenerate 2 ¥60,000/R6/Titania 31 | None |
+| Niddhoggr | Mamudoon ¥60,000/R7/Nebiros 63; Evil Smile ¥15,000/R3/Incubus 28; Ghastly Wail ¥60,000/R7/Niddhoggr 57; Bufudyne ¥50,000/R6/Hariti 59; Stagnant Air ¥25,000/R4/Baal Zebul 82; Resist Physical ¥70,000/R6/Jinn 65; Ice Boost ¥18,000/R3/King Frost 26 | None |
+| Shiki-Ouji | Navas Nebula ¥50,000/R6/Pazuzu 41*; Matarunda ¥25,000/R4/Seiryu 47; Revolution ¥25,000/R4/Kali 53; Apt Pupil ¥15,000/R3/Okuninushi 45; Growth 2 ¥40,000/R5/Shiki-Ouji 59 (also Tanaka Sunday TV) | Null Physical |
+| Taowu | Aeon Rain ¥50,000/R6/Taowu 56; Dekaja ¥25,000/R4/Mokoi 14; Matarukaja ¥25,000/R4/Kushinada-Hime 44; Power Charge ¥90,000/R8/Yoshitsune 75; Evade Physical ¥50,000/R5/Alilat 73; Absorb Fire ¥300,000/R10/Hell Biker 71 | Null Enervate |
+
+*The registered card crosswalk preserves a donor-level notation discrepancy for Navas Nebula; use the source note in section 52.4 rather than treating the listed level 41 as independently resolved.*
+
+### 60.4 Fusion, unlock and roster availability
+
+| Persona | Fusion classification | Recipe evidence | Registered roster availability |
+|---|---|---|---|
+| Abaddon | Normal fusion | 6 two-Persona pairs; easiest displayed pair Cu Chulainn + Mara; protagonist level 55 minimum | Fusion |
+| Kumbhanda | Normal fusion; added in Golden | 6 two-Persona pairs; easiest displayed pair Baphomet + Chernobog; protagonist level 55 minimum | Fusion |
+| Niddhoggr | Normal fusion | 183 two-Persona pairs; easiest displayed pair Seiryu + Throne; protagonist level 55 minimum | Heaven |
+| Shiki-Ouji | Normal fusion; one valid pair in the chart | Decarabia + Loki; protagonist level 56 minimum. Loki is a Fool Rank-10 reward, so this sole recipe has an indirect Fool Social Link Rank-10 ingredient dependency | Dungeon pool |
+| Taowu | Normal fusion | 391 two-Persona pairs; easiest displayed pair Raja Naga + Okuninushi; protagonist level 56 minimum | Dungeon pool |
+
+The complete 49–55 normal-fusion recipe set is already recorded in `PERSONA_FUSION_RECIPE_RESEARCH_49_55.md`; no pairs were regenerated. Abaddon and Kumbhanda are among the four low-count full recipe sets whose pair lists match VelvetCalc after ingredient-order normalization. Shiki-Ouji's one-pair result is a normal fusion chart outcome, not a fixed special fusion. Its only pair uses Loki; record the Fool Rank-10 ingredient dependency without misclassifying Shiki-Ouji itself as a Social Link reward.
+
+The dungeon-pool labels do not establish individual floors, encounter rates or guaranteed encounter conditions.
+
+### 60.5 Inheritance-category screen and source limitations
+
+| Persona | Category-screen result | Interpretation |
+|---|---|---|
+| Abaddon | Not available | Ailment inheritance has no row in the registered English P4G inheritance matrix. All seven skill occurrences remain unresolved at category level. |
+| Kumbhanda | 7/7 category-compatible | No individual-skill transfer proof |
+| Niddhoggr | 7/7 category-compatible | No individual-skill transfer proof |
+| Shiki-Ouji | 6/6 category-compatible | No individual-skill transfer proof |
+| Taowu | 6/7 category-compatible; Aeon Rain is blocked by the Recovery row | Category result only; preserve separately from the effect discrepancy below |
+
+**Taowu — Evade Physical:** MTWildwood describes the effect as tripling Physical evasion, while VelvetCalc gives a ×1.4 multiplier. The pinned generic skill record does not settle the discrepancy. Preserve both source values; do not choose one by inference.
+
+**Abaddon — Ailment inheritance:** the English matrix has no Ailment row. Do not borrow a row from another game's chart or infer individual skill eligibility. All seven Abaddon skill occurrences remain unresolved for category compatibility.
+
+**Shiki-Ouji — recipe dependency:** its only normal recipe is Decarabia + Loki. Loki's Fool Rank-10 reward unlock is an ingredient dependency; it is not evidence that Shiki-Ouji itself is a Rank-10 reward.
+
+**Audit disposition:** Kumbhanda and Niddhoggr have matching profile-page and VelvetCalc evidence for stats, affinities and skill progression. Abaddon has the same profile corroboration but its inheritance type remains unclassifiable in the approved matrix. Shiki-Ouji has one page-coverage difference for Null Physical. Taowu has the Evade Physical effect disagreement. All five have card and fusion crosswalks reconciled. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
+
+**Next exact profile range:** continue in ascending order with Garuda and Sui-Ki (level 57), followed by Ananta, Kingu, Uriel and White Rider (level 58). Preserve Abaddon's Ailment-inheritance gap, Shiki-Ouji's one-pair dependency, Taowu's effect conflict and the shared evidence boundaries.
