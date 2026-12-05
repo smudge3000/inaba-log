@@ -3851,3 +3851,99 @@ Category compatibility is not proof that an individual skill will be offered in 
 **Audit disposition:** all four profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression. Card and fusion records are reconciled. Belial's fallback count, Seiten Taisei's Magatsu-Izanagi ingredient dependency and Seth's Vita-versus-Golden acquisition classification remain explicit. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
 
 **Next exact profile range:** continue in ascending base-level order with Masakado, Surt and Yurlungur (level 69), followed by Alilat, Hachiman and Tzitzimitl (level 70). The pinned Golden roster places Ishtar and Vasuki at level 71, outside this 49–70 batch; do not pull them into this closure pass.
+
+
+## 68. Level 69–70 profile reconciliation — Masakado, Surt, Yurlungur, Alilat, Hachiman and Tzitzimitl (2026-12-04)
+
+This pass finishes the 57 standalone Persona records in the 49–70 level band. It uses the pinned Golden data, registered MTWildwood/VelvetCalc P4G pages, and existing card, fusion, acquisition and inheritance crosswalks. The three Fortune party forms remain a separate follow-up audit.
+
+### 68.1 Identity, stats, growth and affinities
+
+| Persona | Arcana / level | Inheritance | Base stats (St/Ma/En/Ag/Lu) | Growth steps (St/Ma/En/Ag/Lu) | Eight raw resistance positions |
+|---|---|---|---|---|---|
+| Masakado | Tower / 69 | Light | 51 / 32 / 45 / 46 / 40 | 20 / 10 / 15 / 15 / 10 | `nn-w-Sw-` |
+| Surt | Magician / 69 | Fire | 41 / 54 / 39 / 40 / 40 | 15 / 20 / 10 / 10 / 15 | `-rw-nSS-` |
+| Yurlungur | Temperance / 69 | Ailment | 41 / 50 / 45 / 43 / 35 | 10 / 20 / 20 / 15 / 10 | `-wd-sSS-` |
+| Alilat | Empress / 70 | Support | 39 / 48 / 49 / 39 / 42 | 15 / 15 / 10 / 10 / 20 | `--nw-SS-` |
+| Hachiman | Hierophant / 70 | Electricity | 33 / 60 / 39 / 38 / 47 | 10 / 20 / 10 / 10 / 20 | `--nn-Sw-` |
+| Tzitzimitl | Priestess / 70 | Electricity | 46 / 56 / 41 / 39 / 35 | 15 / 20 / 15 / 10 / 10 | `---rwSn-` |
+
+The pinned Golden records, MTWildwood P4G sections and VelvetCalc P4G pages agree on base stats, level, Arcana and seven gameplay affinities. Growth-step vectors are extracted from the pinned `steps` arrays and are not independently corroborated by profile pages. The eighth raw resistance position is Almighty and remains separate from the seven ordinary affinities.
+
+### 68.2 Natural skill progression and Golden-specific changes
+
+| Persona | Initial skills | Natural learned skills |
+|---|---|---|
+| Masakado | Mahamaon; Tempest Slash | 71 Myriad Arrows; 73 Hama Boost; 74 Arms Master; 76 Enduring Soul |
+| Surt | Agidyne; Deathbound; High Counter | 71 Maragidyne; 74 Ragnarok; 75 Fire Amp; 76 Null Ice |
+| Yurlungur | Virus Wave; Bufudyne | 71 Growth 3; 72 Mediarahan; 74 Samarecarm; 75 Repel Light |
+| Alilat | Makarakarn; Mabufudyne | 72 Regenerate 3; 73 Evade Physical; 74 Growth 2; 75 Auto-Maraku |
+| Hachiman | Maziodyne; Makarakarn; Matarukaja | 72 Elec Break; 74 Dekunda; 75 Revolution |
+| Tzitzimitl | Ziodyne; Virus Wave; Mustard Bomb | 71 Silence Boost; 72 Dekaja; 73 Regenerate 3; 76 Maziodyne; 77 Repel Elec |
+
+Golden-specific natural-skill changes already documented in section 52.3.1:
+
+- **Masakado — Mahamaon:** Light instant-kill chance changes from 40% in base P4 to 60% in Golden.
+- **Yurlungur — Virus Wave:** Poison chance changes from 25% to 55% in Golden.
+- **Tzitzimitl — Mustard Bomb:** Enervation chance changes from 15% to 25% in Golden.
+
+No natural skill in Surt, Alilat or Hachiman's listed progression appears in the 17-skill Golden override list.
+
+**Alilat — Evade Physical:** MTWildwood describes the skill as tripling Physical evasion, while VelvetCalc reports a ×1.4 multiplier. Preserve both values as a source disagreement; do not silently select one.
+
+### 68.3 Skill Card crosswalk
+
+This reuses section 52.4. Chagall donors and Shuffle Time ranks are catalogue data, not proof of every first-acquisition route.
+
+| Persona | Card-listed natural skills (price / rank / Chagall donor) | No-card row |
+|---|---|---|
+| Masakado | Mahamaon ¥60,000/R7/Anubis 64; Tempest Slash ¥60,000/R7/Masakado 69; Myriad Arrows ¥70,000/R8/Mahakala 78; Hama Boost ¥50,000/R6/Angel 9; Arms Master ¥120,000/R9/Futsunushi 85; Enduring Soul ¥90,000/R8/Attis 84 | None |
+| Surt | Agidyne ¥50,000/R6/Mara 62; Deathbound ¥60,000/R7/Thor 65; High Counter ¥50,000/R6/Uriel 60; Maragidyne ¥60,000/R7/Surt 71; Fire Amp ¥80,000/R7/Black Frost 42 | Ragnarok; Null Ice |
+| Yurlungur | Virus Wave ¥60,000/R7/Tzitzimitl 70; Bufudyne ¥50,000/R6/Hariti 59; Growth 3 ¥70,000/R8/Saturnus 79; Mediarahan ¥100,000/R9/Ishtar 71; Samarecarm ¥60,000/R6/Kohryu 76; Repel Light ¥80,000/R8/Yurlungur 75 | None |
+| Alilat | Makarakarn ¥80,000/R9/Lilith 53; Mabufudyne ¥60,000/R7/Byakko 68; Regenerate 3 ¥90,000/R8/Vishnu 75; Evade Physical ¥50,000/R5/Alilat 73; Growth 2 ¥40,000/R5/Shiki-Ouji 59; Auto-Maraku ¥80,000/R9/Setanta 39 | None |
+| Hachiman | Maziodyne ¥60,000/R7/Kartikeya 67; Makarakarn ¥80,000/R9/Lilith 53; Matarukaja ¥25,000/R4/Kushinada-Hime 44; Elec Break ¥15,000/R3/Hachiman 71; Dekunda ¥25,000/R4/Senri 10; Revolution ¥25,000/R4/Kali 53 | None |
+| Tzitzimitl | Ziodyne ¥50,000/R6/Tam Lin 53; Virus Wave ¥60,000/R7/Tzitzimitl 70; Mustard Bomb ¥50,000/R6/Rangda 51; Dekaja ¥25,000/R4/Mokoi 14; Regenerate 3 ¥90,000/R8/Vishnu 75; Maziodyne ¥60,000/R7/Kartikeya 67 | Silence Boost; Repel Elec |
+
+“No-card” means no row in the registered comprehensive card catalogue, not direct North American Switch observation.
+
+### 68.4 Fusion, unlock and roster availability
+
+| Persona | Fusion classification | Recipe evidence | Registered roster availability |
+|---|---|---|---|
+| Masakado | Normal fusion | 3 two-Persona pairs; easiest displayed pair Mara + Yoshitsune; protagonist level 69 minimum | Fusion |
+| Surt | Normal fusion | 102 two-Persona pairs; easiest displayed pair Byakko + Nebiros; protagonist level 69 minimum | Magatsu Mandala; Hollow Forest; Yomotsu Hirasaka |
+| Yurlungur | Normal fusion | 100 two-Persona pairs; easiest displayed pair Jatayu + Nebiros; protagonist level 69 minimum | Magatsu Mandala; Hollow Forest; Yomotsu Hirasaka |
+| Alilat | Normal fusion | 165 two-Persona pairs; easiest displayed pair Kingu + Byakko; protagonist level 70 minimum | Fusion |
+| Hachiman | Normal fusion | 187 pairs with fallback; 124 without fallback; easiest displayed pair Belphegor + Jatayu; protagonist level 70 minimum | Magatsu Mandala; Hollow Forest; Yomotsu Hirasaka |
+| Tzitzimitl | Normal fusion | 192 two-Persona pairs; easiest displayed pair Ananta + Daisoujou; protagonist level 70 minimum | Magatsu Mandala; Hollow Forest; Yomotsu Hirasaka |
+
+Hachiman's **187 fallback versus 124 no-fallback** counts are method-sensitive. Keep the algorithm mode attached; do not describe the fallback-expanded set as independently Switch-verified. The remaining normal recipe sets are already in the project fusion research; no recipe pairs were regenerated.
+
+The pinned Golden unlock map does not list a separate Social Link reward gate for these six. Dungeon labels do not establish exact floors, encounter rates or guaranteed encounter conditions.
+
+### 68.5 Inheritance-category screen and remaining evidence gaps
+
+| Persona | Category-screen result | Interpretation |
+|---|---|---|
+| Masakado | 6/6 category-compatible | Category result only |
+| Surt | 7/7 category-compatible | Category result only |
+| Yurlungur | Not available | Ailment inheritance has no row in the registered English P4G matrix; all six skill occurrences remain unresolved |
+| Alilat | 6/6 category-compatible | Category result only |
+| Hachiman | 6/6 category-compatible | Category result only |
+| Tzitzimitl | 8/8 category-compatible | Category result only |
+
+Category compatibility is not proof that an individual skill will be offered in a particular fusion. Yurlungur's Ailment inheritance remains unresolved because the matrix has no Ailment row.
+
+### 68.6 Acquisition-source conflicts
+
+- **Alilat:** GameRiv lists Yomotsu Hirasaka plus Fusion; the Golden roster lists Fusion only. The GameFAQs Vita pool does not list Alilat. Preserve the conflict and do not infer a Shuffle Time route from GameRiv without an accessible tie-breaker or direct game evidence.
+- **Tzitzimitl:** GameRiv lists Yomotsu Hirasaka only; the Golden roster lists Magatsu Mandala, Hollow Forest and Yomotsu Hirasaka. The GameFAQs Vita pool omits Tzitzimitl, and that omission is not negative evidence.
+- **Yurlungur:** the GameFAQs Vita pool omits Yurlungur; that omission is not negative evidence. Its Golden roster availability remains Magatsu Mandala, Hollow Forest and Yomotsu Hirasaka.
+- **Hachiman:** preserve the 187 fallback versus 124 no-fallback recipe count distinction.
+- **Alilat:** preserve the Evade Physical ×3 versus ×1.4 effect discrepancy.
+
+The IGN tie-breaker was not available in the existing-source retrieval pass. Do not begin a new source-discovery exercise or claim these acquisition/effect conflicts are resolved.
+
+**Audit disposition:** all six profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression. Card and fusion crosswalks are reconciled. Yurlungur's Ailment inheritance, Alilat/Tzitzimitl's route conflicts, Alilat's Evade Physical multiplier and Hachiman's fallback count remain explicit. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain.
+
+**Next exact task:** the 57 standalone Persona records in the 49–70 band now all have profile-reconciliation sections (57–68). Complete the three Fortune party-form audits — Sukuna-Hikona, Yamato Takeru and Yamato Sumeragi — using the existing section 27/55 notes and party-data fields. Do not treat the three forms as ordinary fusion Personas or apply the standalone inheritance/fusion checklist to them.
