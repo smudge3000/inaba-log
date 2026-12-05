@@ -1689,6 +1689,12 @@ check("Today overview places the next action before the rescue summary",a.today(
 check("Mobile quick navigation provides direct Plan access and selected-state semantics",html.includes('data-act="homeTab" data-tab="Plan" aria-pressed="false"')&&html.includes("btn.setAttribute('aria-pressed',String(tabActive))"));
 check("Reduced-motion preferences are respected",html.includes("@media(prefers-reduced-motion:reduce)"));
 
+
+a.setDate("2011-05-26");
+tab("Overview");
+const nearTermDeadlines=a.today();
+check("Today and Plan surface near-term indexed deadlines with a direct reminder-list link",nearTermDeadlines.includes("Upcoming deadlines and one-time events")&&nearTermDeadlines.includes("May 29")&&nearTermDeadlines.includes("Open full reminder list"));
+
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
