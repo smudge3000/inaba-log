@@ -4363,3 +4363,84 @@ Category compatibility is not proof that an individual skill will be offered in 
 **Audit disposition:** all seven profiles have structured data and registered profile evidence for identity, stats and natural progression. Six affinity disagreements are preserved, with Mada's P4-only source limitation noted. Card crosswalks, fixed special-fusion ingredients and Rank-10 unlocks are reconciled. Magatsu-Izanagi's triple-fusion candidate set remains open. No exact dungeon availability is claimed. None is promoted to fully researched status because shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain.
 
 **Next exact profile range:** continue with Isis and Scathach (level 79), then Futsunushi and Shiva (level 80), followed by Beelzebub (level 81), then Attis and Ongyo-Ki (level 82). The remaining pinned roster entries after those are Metatron (83), Sandalphon (84), Asura (86), Helel (87), Ardha and Zaou-Gongen (90), Izanagi-no-Okami (91) and Lucifer (93). Keep fixed special fusions separate from normal fusion.
+
+
+## 74. Level 79–80 profile reconciliation — Isis, Scathach, Futsunushi and Shiva (2026-12-04)
+
+This pass continues in ascending base-level order. It covers two Rank-10-gated normal-fusion Personas and two fixed special-fusion Personas.
+
+### 74.1 Identity, stats, growth and affinities
+
+| Persona | Arcana / level | Inheritance | Base stats (St/Ma/En/Ag/Lu) | Growth steps (St/Ma/En/Ag/Lu) | Eight raw resistance positions |
+|---|---|---|---|---|---|
+| Isis | Empress / 79 | Recovery | 52 / 48 / 42 / 48 / 54 | 15 / 15 / 15 / 10 / 10 | `--rw-SS-` |
+| Scathach | Priestess / 79 | Ice | 54 / 59 / 37 / 49 / 45 | 10 / 20 / 10 / 20 / 10 | `-wd-nSS-` |
+| Futsunushi | Chariot / 80 | Physical | 59 / 38 / 61 / 44 / 45 | 20 / 10 / 20 / 15 / 15 | `n----Sw-` |
+| Shiva | Tower / 80 | Electricity | 59 / 48 / 44 / 54 / 42 | 20 / 15 / 10 / 20 / 15 | `--dr-SS-` |
+
+The pinned Golden records, VelvetCalc P4G pages and MTWildwood P4G sections agree on base stats, level, Arcana and natural skill progression.
+
+**Affinity disagreements — preserve both sources:**
+
+- **Isis:** pinned JSON and VelvetCalc show Light and Dark resistance; MTWildwood shows both as neutral.
+- **Scathach:** pinned JSON and VelvetCalc show Light and Dark resistance; MTWildwood shows both as neutral.
+- **Futsunushi:** pinned JSON and VelvetCalc show Light resistance; MTWildwood shows Light as neutral. Physical Null and Dark Weak agree.
+- **Shiva:** pinned JSON and VelvetCalc show Light and Dark resistance; MTWildwood shows both as neutral. Ice Drain and Elec Repel agree.
+
+Do not silently select one source. The pinned JSON and VelvetCalc share the same upstream structured-data lineage and should not be counted as two independent corroborating sources. Growth-step vectors are extracted from the pinned `steps` arrays and are not independently corroborated by profile pages.
+
+### 74.2 Natural skill progression and Golden-specific changes
+
+| Persona | Initial skills | Natural learned skills |
+|---|---|---|
+| Isis | Mediarahan; Bufudyne; Tetrakarn | 80 Cool Breeze; 82 Absorb Ice; 83 Mabufudyne; 85 Salvation; 86 Null Elec |
+| Scathach | Mabufudyne; Garudyne | 81 Amrita; 82 Magarudyne; 83 Ice Amp; 84 Wind Amp; 85 Mind Charge |
+| Futsunushi | Primal Force; Power Charge; Matarukaja | 82 Apt Pupil; 83 Null Dizzy; 84 Ali Dance; 85 Arms Master; 86 Firm Stance |
+| Shiva | Ziodyne; Magarudyne; Enduring Soul | 82 Maziodyne; 83 Spell Master; 84 Megidolaon; 87 Pralaya |
+
+Golden-specific natural-skill change in this group:
+
+- **Shiva — Megidolaon:** SP cost changes from 60 in base P4 to 38 in Golden.
+
+No natural skill in Isis, Scathach or Futsunushi's listed progression appears in the 17-skill Golden override list.
+
+### 74.3 Skill Card crosswalk
+
+This reuses section 52.4.
+
+| Persona | Card-listed natural skills (price / rank / Chagall donor) | No-card rows |
+|---|---|---|
+| Isis | Mediarahan ¥100,000/R9/Ishtar 71; Bufudyne ¥50,000/R6/Hariti 59; Tetrakarn ¥80,000/R9/Arahabaki 76; Cool Breeze ¥70,000/R6/Yatagarasu 46; Mabufudyne ¥60,000/R7/Byakko 68 | Absorb Ice; Salvation; Null Elec |
+| Scathach | Mabufudyne ¥60,000/R7/Byakko 68; Garudyne ¥50,000/R6/Garuda 57; Amrita ¥40,000/R5/Scathach 81; Magarudyne ¥60,000/R7/Jatayu 66; Ice Amp ¥80,000/R7/Skadi 56; Wind Amp ¥80,000/R7/Odin 76; Mind Charge ¥90,000/R8/Alice 77 | None |
+| Futsunushi | Primal Force ¥150,000/R10/Beelzebub 83; Power Charge ¥90,000/R8/Yoshitsune 75; Matarukaja ¥25,000/R4/Kushinada-Hime 44; Apt Pupil ¥15,000/R3/Okuninushi 45; Null Dizzy ¥25,000/R4/Raphael 57; Arms Master ¥120,000/R9/Futsunushi 85 | Ali Dance; Firm Stance |
+| Shiva | Ziodyne ¥50,000/R6/Tam Lin 53; Magarudyne ¥60,000/R7/Jatayu 66; Enduring Soul ¥90,000/R8/Attis 84; Maziodyne ¥60,000/R7/Kartikeya 67; Spell Master ¥120,000/R9/Shiva 83; Megidolaon ¥120,000/R10/Metatron 86 | Pralaya |
+
+“No-card” means no row in the registered comprehensive card catalogue, not direct North American Switch observation.
+
+### 74.4 Fusion, unlock and roster availability
+
+| Persona | Fusion classification | Recipe evidence | Unlock / availability |
+|---|---|---|---|
+| Isis | Normal fusion | 90 two-Persona pairs; easiest displayed pair Vasuki + Michael; protagonist level 79 minimum | Empress Rank 10 required |
+| Scathach | Normal fusion | 89 two-Persona pairs; easiest displayed pair Alilat + Michael; protagonist level 79 minimum | Priestess Rank 10 required |
+| Futsunushi | Fixed five-Persona special fusion | Atavaka + Ares + Kin-Ki + Triglav + Neko Shogun; protagonist level 80 minimum | Chariot Rank 10 required |
+| Shiva | Fixed two-Persona special fusion | Rangda + Barong; protagonist level 80 minimum | Tower Rank 10 required |
+
+The pinned special-recipe data confirms Futsunushi and Shiva's fixed ingredients. The pinned unlock map confirms the four Rank-10 requirements. Futsunushi's ingredient order differs between the pinned recipe and MTWildwood, but the five-member set matches.
+
+No exact dungeon floor, Shuffle Time floor or guaranteed encounter route is established in this pass. Do not infer absence from the incomplete high-level acquisition map.
+
+### 74.5 Inheritance-category screen
+
+| Persona | Category-screen result | Interpretation |
+|---|---|---|
+| Isis | 8/8 category-compatible | Category result only |
+| Scathach | 7/7 category-compatible | Category result only |
+| Futsunushi | 8/8 category-compatible | Category result only |
+| Shiva | 7/7 category-compatible | Category result only |
+
+Category compatibility is not proof that an individual skill will be offered in a particular fusion.
+
+**Audit disposition:** all four profiles have matching structured data and registered profile-page evidence for identity, stats and natural progression. Four Light/Dark resistance disagreements are preserved. Card crosswalks, special-fusion ingredients and Rank-10 unlocks are reconciled. No exact dungeon availability is claimed. None is promoted to fully researched status because shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain.
+
+**Next exact profile range:** continue with Beelzebub (level 81), then Attis and Ongyo-Ki (level 82), followed by Metatron (83) and Sandalphon (84). Use the pinned Golden roster to verify the exact order and keep fixed special fusions distinct from normal fusion.
