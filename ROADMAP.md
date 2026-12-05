@@ -1977,3 +1977,8 @@ The registered GameRiv all-Personas article adds partial aggregate evidence for 
 ## Profile cross-check source distinction — 2026-12-04
 
 The 55/56 ArcanaFuse-versus-VelvetCalc comparison covers base stats, listed affinities and visible natural-skill progression across the 56 standalone profiles in levels 49–70. The narrower 38/39 MTWildwood-versus-VelvetCalc comparison covers base stats/affinities, with natural-skill tables compared only for a subset. These are separate source checks; neither completes the full profile checklist. See section 47 of PERSONA_DATABASE_RESEARCH.md.
+
+
+## Persona research checkpoint — 2026-12-05
+
+A registered English P4G inheritance reference was rechecked and the Golden inherited-skill selection limits were recorded in section 48 of PERSONA_DATABASE_RESEARCH.md: 1/2/3/4/5 selectable skills for 0–5/6–8/9–11/12–23/24+ distinct ingredient skills. This clarifies the mechanics needed for worked fusion audits but does not resolve per-skill exceptions or the missing English Ailment inheritance row. No Persona profile is promoted. Continue the existing 49–70 batch only; 71–100 and UI work remain gated behind full 49–70 completion.
