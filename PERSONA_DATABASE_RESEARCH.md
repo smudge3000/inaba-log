@@ -3132,3 +3132,84 @@ No new profile-specific source disagreement was found in this pass. The shared l
 **Audit disposition:** all five profiles have been reconciled against the pinned structured data, profile pages, card crosswalk, category screen, fusion count/recipe evidence and roster acquisition classification. This is not a full completion promotion because the shared evidence limitations remain open. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
 
 **Next exact profile range:** continue with the level-53–54 profiles Raphael, Lilith, Tam Lin, Kin-Ki and Suzaku. Preserve the existing Tam Lin single-source limitation and all shared evidence boundaries.
+
+
+## 59. Level 53–54 profile reconciliation — Raphael, Lilith, Tam Lin, Kin-Ki and Suzaku (2026-12-04)
+
+This pass continues the ascending 49–70 audit using the pinned Golden data and already-approved MTWildwood/VelvetCalc profile pages. Tam Lin retains its previously documented single-profile-source limitation; the JSON extraction is not counted as independent profile corroboration. Existing card, fusion, inheritance and acquisition crosswalks are reused.
+
+### 59.1 Identity, stats, growth and affinities
+
+| Persona | Arcana / level | Inheritance | Base stats (St/Ma/En/Ag/Lu) | Growth steps (St/Ma/En/Ag/Lu) | Eight raw resistance positions |
+|---|---|---|---|---|---|
+| Raphael | Lovers / 53 | Recovery | 32 / 38 / 24 / 33 / 39 | 20 / 20 / 10 / 10 / 20 | `--r--nw-` |
+| Lilith | Devil / 53 | Electricity | 30 / 43 / 30 / 36 / 27 | 15 / 20 / 15 / 15 / 10 | `---r-wn-` |
+| Tam Lin | Sun / 53 | Physical | 45 / 31 / 34 / 39 / 25 | 15 / 20 / 15 / 15 / 10 | `ss-n-nS-` |
+| Kin-Ki | Chariot / 54 | Physical | 41 / 25 / 53 / 23 / 27 | 15 / 10 / 20 / 10 / 10 | `n----SS-` |
+| Suzaku | Temperance / 54 | Fire | 30 / 36 / 31 / 42 / 30 | 10 / 15 / 10 / 20 / 10 | `-rw--SS-` |
+
+The pinned Golden records and the registered P4G profile pages agree on the five base stats, level, Arcana and seven gameplay affinities for all five. Tam Lin's base stats and affinities agree with its single registered profile page. The eighth raw resistance position is Almighty and remains separate from the seven profile-page affinities.
+
+Growth-step vectors are extracted from the pinned `steps` arrays and displayed as percentages by the importer. They are not independently corroborated by the profile pages.
+
+### 59.2 Natural skill progression and Golden-specific changes
+
+| Persona | Initial skills | Natural learned skills |
+|---|---|---|
+| Raphael | Diarahan; Megidola | 55 Masukukaja; 56 Amrita; 57 Null Dizzy; 59 Mediarahan |
+| Lilith | Ziodyne; Makarakarn | 54 Old One; 55 Maziodyne; 56 Elec Break; 57 Ailment Boost |
+| Tam Lin | Ziodyne; Deathbound; High Counter | 54 Auto-Maraku; 55 Power Charge; 56 Elec Amp; 58 Evade Physical; 59 Enduring Soul* |
+| Kin-Ki | Vile Assault; High Counter | 56 Gigantic Fist; 57 Seal Bomb; 59 Revolution; 60 Power Charge |
+| Suzaku | Maragion; Energy Shower | 55 Masukukaja; 56 Agidyne; 58 Resist Ice; 59 Fire Amp; 60 Auto-Masuku |
+
+Golden-specific natural-skill changes already documented in section 52.3.1:
+
+- **Raphael — Megidola:** SP cost changes from 32 in base P4 to 24 in Golden.
+- **Lilith — Old One:** Enervation chance changes from 30% to 50%.
+- **Kin-Ki — Vile Assault:** accuracy changes from 80% to 90%.
+
+No natural skill in Tam Lin or Suzaku's listed progression appears in the 17-skill Golden override list.
+
+**Tam Lin discrepancy:** the pinned `golden-demon-data.json` includes **Enduring Soul at level 59**, while the single registered MTWildwood P4G profile page lists the progression only through **Evade Physical at level 58** and does not list Enduring Soul. The JSON is a structured extraction aid from the Fusion Tool, not an independent gameplay witness. Keep Enduring Soul as a structured-source-only natural-skill entry pending a second approved profile source; do not silently add it to the corroborated page list or delete it from the extracted record. This is the reason the Tam Lin profile remains explicitly single-source/partially unresolved.
+
+### 59.3 Skill Card crosswalk
+
+All listed natural skills have rows in the registered card catalogue. This table reuses section 52.4; prices, ranks and donors are catalogue data and do not prove every acquisition route.
+
+| Persona | Card-listed natural skills (price / rank / Chagall donor) |
+|---|---|
+| Raphael | Diarahan ¥70,000/R6/Kikuri-Hime 52; Megidola ¥70,000/R8/Decarabia 50; Masukukaja ¥25,000/R4/Quetzalcoatl 51; Amrita ¥40,000/R5/Scathach 81; Null Dizzy ¥25,000/R4/Raphael 57; Mediarahan ¥100,000/R9/Ishtar 71 |
+| Lilith | Ziodyne ¥50,000/R6/Tam Lin 53; Makarakarn ¥80,000/R9/Lilith 53; Old One ¥15,000/R3/Alraune 41; Maziodyne ¥60,000/R7/Kartikeya 67; Elec Break ¥15,000/R3/Hachiman 71; Ailment Boost ¥60,000/R7/Nozuchi 27 |
+| Tam Lin | Ziodyne ¥50,000/R6/Tam Lin 53; Deathbound ¥60,000/R7/Thor 65; High Counter ¥50,000/R6/Uriel 60; Auto-Maraku ¥80,000/R9/Setanta 39; Power Charge ¥90,000/R8/Yoshitsune 75; Elec Amp ¥80,000/R7/Suparna 83; Evade Physical ¥50,000/R5/Alilat 73; Enduring Soul ¥90,000/R8/Attis 84 |
+| Kin-Ki | Vile Assault ¥70,000/R8/Kin-Ki 54; High Counter ¥50,000/R6/Uriel 60; Gigantic Fist ¥60,000/R7/Cerberus 52; Seal Bomb ¥25,000/R4/Mithra 31; Revolution ¥25,000/R4/Kali 53; Power Charge ¥90,000/R8/Yoshitsune 75 |
+| Suzaku | Maragion ¥40,000/R5/Pyro Jack 36; Energy Shower ¥50,000/R6/Sati 31; Masukukaja ¥25,000/R4/Quetzalcoatl 51; Agidyne ¥50,000/R6/Mara 62; Resist Ice ¥50,000/R5/Suzaku 58; Fire Amp ¥80,000/R7/Black Frost 42; Auto-Masuku ¥80,000/R9/Kingu 58 |
+
+### 59.4 Fusion, unlock and roster availability
+
+| Persona | Fusion classification | Recipe evidence | Registered roster availability |
+|---|---|---|---|
+| Raphael | Normal fusion | 220 two-Persona pairs; easiest displayed pair Alraune + Clotho; protagonist level 53 minimum | Fusion |
+| Lilith | Normal fusion | 214 two-Persona pairs; easiest displayed pair Hokuto Seikun + Mot; protagonist level 53 minimum | Heaven |
+| Tam Lin | Fixed four-Persona special fusion | Gdon + Phoenix + Narasimha + Yatagarasu; no independent protagonist-level threshold established in the single profile source | Fixed special fusion |
+| Kin-Ki | Normal fusion | 262 two-Persona pairs; easiest displayed pair Gurr + Triglav; protagonist level 54 minimum | Heaven |
+| Suzaku | Normal fusion | 183 two-Persona pairs; easiest displayed pair Narasimha + Kurama Tengu; protagonist level 54 minimum | Heaven |
+
+The full derived 49–55 normal recipe sets remain in `PERSONA_FUSION_RECIPE_RESEARCH_49_55.md`; counts match the registered VelvetCalc pages and were not regenerated. Tam Lin's four ingredients match its registered MTWildwood profile and the pinned special-recipe data. Do not infer a minimum protagonist level for Tam Lin from the level-53 base level alone.
+
+The roster labels are dungeon-name metadata only. They do not establish individual floors, encounter rates or guaranteed encounter conditions. The Golden unlock map does not list a separate Social Link unlock requirement for these five.
+
+### 59.5 Inheritance-category screen and remaining evidence gaps
+
+| Persona | Category-screen result | Individual-skill inheritance status |
+|---|---|---|
+| Raphael | 6/6 category-compatible | Category screen only |
+| Lilith | 6/6 category-compatible | Category screen only |
+| Tam Lin | 7/8 category-compatible; Ziodyne is category-incompatible under the Physical row | Category screen only; natural-skill list also has the source limitation above |
+| Kin-Ki | 6/6 category-compatible | Category screen only |
+| Suzaku | 7/7 category-compatible | Category screen only |
+
+Category compatibility is not proof that an individual skill will be offered in a particular fusion. Preserve Tam Lin's blocked Ziodyne result separately from its profile-source limitation.
+
+**Audit disposition:** Raphael, Lilith, Kin-Ki and Suzaku have profile-page corroboration for stats, affinities and skill progression against the pinned baseline. Tam Lin has profile-page corroboration for stats/affinities and a structured-source-only extra skill. All five have their card and fusion crosswalks reconciled. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
+
+**Next exact profile range:** continue in ascending order with the level-55–56 profiles Abaddon, Sui-Ki, Niddhoggr, Taowu and Yurlungur, preserving Tam Lin's source limitation and the shared evidence boundaries.
