@@ -1,15 +1,16 @@
 ## Persona Database research — current checkpoint (2026-12-05)
 
-**TL;DR:** The structured research now covers all 205 standalone Personas through the level-100 ceiling. The pinned roster's highest base level is 93. Six party-member evolution chains still need their separate form-by-form audit, and shared evidence gaps mean the database must not yet be called fully complete.
+**TL;DR:** The full roster target is **226 individual forms**: 205 standalone Golden Persona records plus 21 party-member evolution forms. The 205 standalone records are reconciled, and all 21 party forms now have source-based profile notes. The database is not yet fully complete because shared evidence gaps and two party-data issues remain.
 
-- Standalone profile-level reconciliation: **205/205** (sections 57–76 of `PERSONA_DATABASE_RESEARCH.md`).
-- Levels 1–48 are preserved; levels 49–70 are reconciled in sections 57–69; levels 71–84 in sections 71–75; the final six level-86–93 records in section 76.
-- Aqiu384 Golden data is pinned at commit `0b207612f6cdcff092e62af16f5c355271a1d892`; file and importer SHAs plus decoding rules are in section 56.
-- Six remaining party evolution chains are outside the 205 standalone count. The pinned importer/model has been audited and does not decode the extra party fields; the next task is source-based form mapping without guessing.
-- Remaining shared limitations: individual-skill inheritance exceptions, exact encounter floors/conditions, direct North American Switch verification and named source disagreements.
+- Standalone structured profiles: **205/205** (research sections 57–76).
+- Party forms: **21/21** across seven three-form chains (Fortune in section 69; the other six chains in section 78).
+- Full individual-form scope: **226/226 profile-level reconciliations**. This is not a full acceptance/completion claim.
+- The pinned Golden dataset's highest standalone base level is 93; all party forms are also below level 100. No records need to be invented for levels 94–100, and no scope beyond level 100 is authorized.
+- Aqiu384 Golden data is pinned at commit `0b207612f6cdcff092e62af16f5c355271a1d892`; file and importer SHAs are in section 56 and section 77.
+- Remaining gaps: `statsm` meaning unresolved; Kamui Ice null-versus-drain conflict; individual-skill inheritance exceptions; exact encounter/floor evidence; direct North American Switch verification.
 - Do not regenerate the 8,178 completed normal-fusion pairs. Do not change canonical data, app/UI, tests, save structures, PRs or deployments.
 
-See [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md) section 76 and [RESEARCH_LEDGER.md](RESEARCH_LEDGER.md) for the next exact task.
+See [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md) sections 56–78 and [RESEARCH_LEDGER.md](RESEARCH_LEDGER.md) for provenance and the next exact audit.
 
 ---
 

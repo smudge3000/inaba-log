@@ -1,10 +1,10 @@
-# Persona Database Research Log — All 205 Personas
+# Persona Database Research Log — All 226 Individual Forms
 
 **Status:** Active research; documentation-only.  
 **Target:** Every one of the 205 Persona 4 Golden Personas, at every base level. The former level-40 boundary is a historical first milestone, not a completion limit.  
 **Canonical data status:** Unchanged. This document records research findings and coverage; it does not itself add profiles, skills, fusion rows or skill-card records to the application's data modules.
 
-**Latest active batch correction (2026-12-05):** section 49 supersedes the earlier 57-row / 59-form count. The 49–70 denominator is now 58 roster rows / 60 individual forms after adding Loki (Fool Rank 10, level 64), which was present in the registered roster and 23-reward crosswalk but omitted from the earlier level-band table. Status: 0 complete, 19 partially reviewed rows, 39 rows awaiting full audit, 41 not-yet-started individual-form audits; overall coverage remains 113/205.
+**Latest full-form checkpoint (2026-12-05):** the correct target is 226 individual forms: 205 standalone Golden demon records plus 21 party-member evolution forms. All 205 standalone records have profile-level structured reconciliation (sections 57–76); all 21 party forms have source-based profile notes (sections 69 and 78). This is not final full-profile acceptance. Remaining gaps: uninterpreted `statsm`, the Kamui Ice null-versus-drain conflict, individual-skill inheritance exceptions, exact encounter/floor evidence and direct North American Switch verification. Do not expand beyond base level 100.
 
 ## 1. Starting inventory and scope
 

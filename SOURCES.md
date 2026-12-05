@@ -3785,3 +3785,8 @@ The existing approved Megami Tensei Wiki P4G profile source was used for the six
 - Teddie: [Kintoki-Douji](https://megatenwiki.com/wiki/Kintoki-Douji), [Kamui](https://megatenwiki.com/wiki/Kamui), [Kamui-Moshiri](https://megatenwiki.com/wiki/Kamui-Moshiri).
 
 The already-approved [GameRiv all-Personas table](https://gameriv.com/persona-4-golden-all-personas/) was also compared for the initial party forms. Its Jiraiya and Tomoe level/stat rows reflect the older Persona 4 base values rather than the P4G-specific values in the pinned Golden JSON and P4G-specific profile sections. Preserve that version-scope discrepancy; do not use the GameRiv values to overwrite Golden records.
+
+
+## Roster denominator reconciliation — 2026-12-05
+
+The pinned Golden demon dataset contains 205 standalone records. The separate party dataset contains seven chain records, each representing three individual forms (21 total). The full research target is therefore 226 individual forms. This agrees with the already-approved [GameRiv P4G compendium count](https://gameriv.com/persona-4-golden-all-personas/), which reports 226 recruitable Personas. Keep the 205 standalone-record denominator separate from the 21 party-form denominator; never count a three-form chain as one individual form or add the seven JSON rows as though each were one form.

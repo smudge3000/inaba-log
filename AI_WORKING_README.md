@@ -2,11 +2,11 @@
 
 ## Current Persona Database Research Directive — 2026-12-05
 
-The active Persona Database target is every applicable standalone Persona through base level 100, including fixed special fusions and applicable alternate/forms. The pinned Golden standalone dataset contains 205 records with a maximum base level of 93; there are no additional standalone records at levels 94–100 in that snapshot. Do not expand beyond level 100 without explicit user approval.
+The active Persona Database target is every applicable individual form through base level 100, including 205 standalone Golden records and 21 party-member evolution forms (226 individual forms total). The highest standalone base level is 93; all party forms are also below level 100. Do not expand beyond level 100 without explicit user approval.
 
-- Preserve all completed research for levels 1–84. The profile-level structured reconciliation now covers **205/205 standalone records** in sections 57–76 of `PERSONA_DATABASE_RESEARCH.md`.
+- Preserve all completed research for levels 1–84. The profile-level structured reconciliation covers **205/205 standalone records** in sections 57–76 and **21/21 party forms** in sections 69 and 78.
 - The Aqiu384 Golden data baseline is pinned at commit `0b207612f6cdcff092e62af16f5c355271a1d892`. File and importer/model SHAs, merge semantics and compact-array decoding rules are in section 56. Do not silently follow upstream `master`.
-- Six party-member evolution chains remain to be audited separately from the 205 standalone denominator. The Fortune chain is already covered. The six remaining party evolution chains now have form-by-form source reconciliation in section 78. The remaining party-specific gaps are uninterpreted `statsm` and the Kamui Ice affinity conflict. Do not infer field meanings or resolve source disagreements silently.
+- All seven party-member evolution chains (21 individual forms) now have source-based form reconciliation. The remaining party-specific gaps are uninterpreted `statsm` and the Kamui Ice affinity conflict. Do not infer field meanings or resolve source disagreements silently.
 - Do not claim the Persona Database is complete until every applicable standalone and party form has been audited against the research requirements. Preserve individual-skill inheritance uncertainty, exact encounter/floor gaps, platform caveats and all source disagreements.
 - Use only English-language sources already registered in `SOURCES.md`, plus the pinned Aqiu384 structured extraction aid. No videos or creator playthroughs. Do not claim direct North American Switch verification without evidence.
 - Keep detailed Persona names, stats, abilities and acquisition spoilers out of ordinary chat progress updates. Give the user simple progress, gaps and the next task.
@@ -2929,6 +2929,6 @@ All 39 individual ArcanaFuse pages for levels 56–70 were opened and compared w
 
 ### Next action
 
-Continue with the six remaining party-member evolution chains after the 205/205 standalone profile-level reconciliation. Decode the pinned Golden party-data fields through the actual importer/model path before recording alternate-form stats, affinities or skills. Preserve shared evidence gaps and do not claim full completion prematurely.
+Conduct the final all-226 gap audit: investigate `statsm` only through approved evidence, seek approved corroboration for the Kamui Ice disagreement, and disposition individual-skill inheritance, encounter/floor and platform gaps. Preserve unsupported values as unresolved.
 
 Documentation-only work is authorized. Do not change canonical data, application code, UI, tests, save structures, PRs or deployments. Do not run tests.

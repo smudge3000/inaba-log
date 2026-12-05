@@ -1,12 +1,10 @@
 ## Persona research checkpoint — 2026-12-05
 
-The full 205-record standalone Persona roster has now received profile-level structured reconciliation through the authorized base-level-100 ceiling. The pinned Golden dataset's maximum base level is 93, so levels 94–100 contain no additional standalone records in this snapshot. This is not final full-profile acceptance: individual-skill inheritance exceptions, exact encounter/floor evidence, direct North American Switch verification and source disagreements remain visible.
+The full research target is **226 individual Persona forms**: 205 standalone Golden demon records plus 21 party-member evolution forms. All 205 standalone records have profile-level structured reconciliation in sections 57–76; all 21 party forms have source-based profile notes in sections 69 and 78. This is not final full-profile acceptance: `statsm`, the Kamui Ice affinity disagreement, individual-skill inheritance exceptions, exact encounter/floor evidence and direct North American Switch verification remain open.
 
-The Aqiu384 data revision, all file/importer SHAs and compact-field decoding rules are recorded in section 56 of `PERSONA_DATABASE_RESEARCH.md`. Sections 57–76 contain the reconciled profile work. The six remaining party-member evolution chains are a separate next audit; the six remaining party evolution chains now have source-based form reconciliation in section 78; `statsm` remains uninterpreted and the Kamui Ice affinity conflict remains open. Reuse existing recipes and crosswalks; do not regenerate the 8,178 completed normal-fusion pairs.
+The pinned Golden dataset's highest standalone base level is 93; all party forms are also below level 100. No records need to be invented for levels 94–100, and no scope beyond level 100 is authorized. Reuse the pinned Aqiu384 revision and existing research; do not regenerate the 8,178 completed normal-fusion pairs.
 
 ---
-
-
 
 # Inaba Log — Full-Game Research Database and Integration Plan
 

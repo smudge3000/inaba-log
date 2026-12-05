@@ -1,10 +1,12 @@
 ## Current Persona Database research track — 2026-12-05
 
-The standalone Persona profile reconciliation has reached **205/205** through the authorized base-level-100 ceiling. The pinned Golden roster's highest base level is 93; there are no additional standalone records at levels 94–100. This is a profile-level reconciliation checkpoint, not a full database-completion claim.
+The authorized target is **226 individual Persona forms**: 205 standalone Golden demon records plus 21 party-member evolution forms. The 205 standalone profiles are reconciled in sections 57–76; all 21 party forms have source-based profile notes in sections 69 and 78. This is profile-level reconciliation, not final full-profile acceptance.
 
-The next active task is the six remaining party-member evolution chains, separate from the 205 standalone denominator. The pinned importer/model audit is complete: it does not decode `statsm`, `sesists`, `sfsists` or the gameplay meaning of B/S skill codes. Use already-approved English P4G profile sources to map each form and compare raw fields only where evidence supports it. Then audit all individual forms for stats, affinities, skills, Social Link reward skills and progression prerequisites. Preserve the already-completed Fortune chain.
+The pinned Golden roster reaches base level 93; no additional standalone records exist at levels 94–100. All party forms are also below level 100. Do not expand the level scope beyond 100.
 
-Reuse section 56's pinned Aqiu384 baseline, section 76's final standalone reconciliation and the existing card/fusion work. Do not restart levels 1–84, regenerate the 8,178 completed normal-fusion pairs, or touch canonical data, application/UI, tests, save structures, PRs or deployments. Do not exceed level 100.
+The next active task is a final all-226 gap audit: investigate `statsm` only through approved source evidence or pinned model code; seek approved corroboration for the Kamui Ice null-versus-drain conflict; disposition individual-skill inheritance exceptions, encounter/floor evidence and platform limitations. Preserve unresolved values where evidence is unavailable.
+
+Reuse section 56's pinned Aqiu384 baseline, sections 76–78 and existing card/fusion research. Do not restart profile research, regenerate the 8,178 completed normal-fusion pairs, or touch canonical data, application/UI, tests, save structures, PRs or deployments.
 
 ---
 
