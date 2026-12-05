@@ -1,4 +1,4 @@
-const CACHE='inaba-web-v0828-quest-calendar-datebook-1';
+const CACHE='inaba-web-v0828-december-recurring-job-candidates-1';
 const ASSETS=['./','./index.html','./data/daily-life.js','./data/late-calendar.js','./data/calendar-date-universe.js','./data/early-calendar-research.js','./data/late-calendar-research.js','./data/social-progression.js','./data/expansion.js','./data/bathhouse.js','./data/persona-index.js','./data/persona-skills.js','./data/persona-fusion.js','./data/may-calendar.js','./data/june-calendar.js','./data/july-calendar.js','./data/august-september-calendar.js','./data/october-november-calendar.js','./data/october-13-category-month-closure-audit.js','./data/november-13-category-month-closure-audit.js','./data/december-13-category-month-closure-audit.js','./data/calendar-coverage-audit.js','./app/strategist.js','./app/coverage.js','./app/social-progression.js','./app/social-plan.js','./lite.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 const base=new URL(self.registration.scope);
 const allowed=new Set(ASSETS.map(p=>new URL(p,base).href));
