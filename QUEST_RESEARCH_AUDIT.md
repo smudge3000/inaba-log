@@ -147,3 +147,40 @@ Until then, keep the affected claims source-conflicted or provisional. Do not fi
 ## Research outcome
 
 **The existing-source quest review is complete for this pass; full evidence acceptance is not.** All 69 IDs have been reviewed against the repository records and the already-approved quest references. The remaining gaps are now named and actionable. No new sources were added, and no canonical data or application files were changed.
+
+
+## New-source supplement — 2026-12-05
+
+The user explicitly changed the quest-audit source policy after the original approved-source pass. This supplement reopens only claims addressed by newly eligible English-language written sources. It does not replace the original claim table or silently settle remaining disagreements. New source details and links are registered in `SOURCES.md`.
+
+### Newly eligible written sources inspected
+
+- **Megami Tensei Wiki (megatenwiki.com):** individual Golden quest pages and enemy/item reference pages. This site was already present elsewhere in the repository's source register, but these quest-specific pages are newly inspected for the quest audit. Pages identify Golden quest numbers separately from original Persona 4 numbers. Community-maintained, English page content; some underlying material is guidebook-derived, so no direct Switch capture is implied.
+- **GameFAQs — Uruhara, Persona 4 Golden Quest Guide v1.3:** the GameFAQs game catalogue labels the page PS4, but the guide body explicitly calls itself a **VITA** guide. Updated 2013-06-11. Treat it as Vita-labelled, not PS4 or Switch evidence.
+- **GameFAQs — returnal/seihantai, Persona 4 Golden Quest Guide:** guide body explicitly labels itself **VITA**, updated 2014-02-19. Treat it as Vita-labelled.
+- **Gameplay.tips — Persona 4 Golden Complete Quest Guide:** dated 2020-06-14; English written walkthrough; no platform/build is stated.
+- **Steam Community — Wild Cloud, All Quests Guide:** English user-contributed guide, posted 2020-06-15 and updated 2020-07-30. Steam hosting does not establish the game platform/build used for the claims.
+- **Megami Tensei Wiki Fandom quest index:** search result was found but direct page access failed. Do not promote its inaccessible content as inspected evidence.
+
+### Claim-level findings added
+
+| Quest | New evidence | Effect on prior finding |
+|---|---|---|
+| Q21 | Megami Tensei Wiki identifies the Golden reward as **Antibiotic Gel**; the Uruhara GameFAQs guide body (Vita) independently lists Antibiotic Gel. Steam's all-quests guide, RPG Site and GameRiv list Heal Jelly. | Antibiotic Gel now has two inspected written-source claims, including a Vita-labelled guide, against the two full Golden guides and Steam guide saying Heal Jelly. The disagreement remains; no reward field is changed. |
+| Q22 | Megami Tensei Wiki says the first fish starts the quest, then the cat needs **19 more fish**, and a Guardian counts as five. Steam's guide says 19 fish and estimates four or five Guardian feeds; RPG Site says seven feedings. | The new wording distinguishes an initial trigger feed from subsequent progress and documents Guardian equivalence, but total-count phrasing still differs. Do not collapse “19 more after the first” into “19 total.” |
+| Q47 | The individual Megami Tensei Wiki page names the Quiet Housewife near Croco Fur, October 13 availability, a Q37 completion/Okina leave-and-return trigger, eight Power Rocks, Daidara sale and Invincible Mini purchase, then hand-in. It warns that accepting Q51 before the TV trip changes the Power Castle drop to Fine Coal and forces another trip. Its Power Castle page lists Golden floors B3, B4, B6 and B7 and says Fine Coal drops after accepting Q51 until hand-in. GameFAQs Vita gives October 12 and B6; Gameplay.tips gives October 12 and B3–7. Reward labels also remain Disco Fan versus Juli Fan across sources. | Strongly reinforces the practical Q47-before-Q51 collection order and adds an exact Q37/Okina trigger claim. October 12/13, floor bands and reward labels remain source-specific conflicts. The new source does not prove Switch behaviour. |
+| Q52 | Megami Tensei Wiki says October 13, younger twin at Samegawa Riverbank, prerequisite Carbon Copy Part 2 (Q36), Branch Headband from Elegant Mothers, reward Bead Chain. The GameFAQs Vita guide also lists Q36, October 13 and Bead Chain. | Adds a second written-source claim for Q36/October 13/Bead Chain against RPG Site's Q28/October 9/Chain Bead claims. Keep the prior disagreement and November 17 planning cutoff separate. |
+| Q55 | Megami Tensei Wiki identifies the Funky Student on Classroom Building 3F, November 12, prerequisite Riddle Senpai Returns! (Q42), and Chewing Soul reward. The Steam guide and GameFAQs Vita guide list Q47 as prerequisite. | Q42 gains another source claim, but Q47 remains the majority claim in the inspected quest guides. Keep the prerequisite unresolved. |
+| Q57 | Megami Tensei Wiki's Golden quest page identifies November 22, Practice Building 2F, prerequisite Desk Refurbishing Part 3, Classy Lumber, and Assault Signal x3. | Adds support for Assault Signal x3 against the Fire Signal wording in GameRiv. Keep the reward label provisional until the source-family and item-name evidence is reconciled. |
+| Q60 | Megami Tensei Wiki identifies Daidara as giver, January 10 availability, Samegawa Guardian as the requested fish, Inaba Jewel Beetle bait, and Daidara's Guardian weapon as reward. It does not state a weather restriction. | Adds a clear item/bait/giver/hand-in route. Its silence on weather is not evidence that rain is unnecessary; preserve the existing weather-condition disagreement. |
+
+### Reusable item and location notes
+
+- **Power Rock (Q47):** Power Castle in Secret Laboratory; the new Golden enemy page lists B3, B4, B6 and B7. Eight are sold to Daidara to unlock the Invincible Mini. The individual quest page says an active Q51 changes the relevant drop to Fine Coal until Q51 is handed in.
+- **Branch Headband (Q52):** Elegant Mother in Secret Laboratory, as stated by the new individual quest page and the existing guides.
+- **Q60 Guardian fish:** use an Inaba Jewel Beetle as bait at Samegawa River; show the fish to Daidara. Do not add a weather requirement from this page alone.
+- **Q22 cat progress:** a Guardian counts as five fish according to the new page; retain the exact “19 more after the first feed” wording.
+
+### Research disposition
+
+The expanded source policy has produced material evidence for Q21, Q22, Q47, Q52, Q55, Q57 and Q60. This is a targeted supplement, not a new complete 69-quest comparison. The remaining quest claims must be researched only where the new written-source pool can add genuinely distinct evidence. Preserve source-family dependence, platform labels and unresolved fields. No canonical quest data, UI, tests or save structures were changed.
