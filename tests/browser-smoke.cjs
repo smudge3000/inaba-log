@@ -116,6 +116,8 @@ async function goMobile(page, name) {
     assert.ok(await page.locator('details.daily-plan-candidate-accordion').count() >= 2, 'Afternoon and Evening candidate lists remain available');
     assert.equal(await page.locator('details.daily-plan-candidate-accordion').evaluateAll(els => els.every(el => el.open)), true, 'Afternoon and Evening activity checklists start expanded');
     assert.ok(await page.locator('[role="progressbar"][aria-label$="activity checklist progress"]').count() > 0, 'activity checklists expose accessible completion progress');
+    const activityCheckboxLabel = await page.locator('[data-plan-check="true"]').first().getAttribute('aria-label');
+    assert.match(activityCheckboxLabel || '', /^Mark .+ complete for .+ \(Afternoon\)$/, 'activity checkboxes identify the activity they complete to assistive technology');
     assert.equal(await page.locator('details.daily-plan-secondary').first().evaluate(el => el.open), false, 'long-term progress/reference material starts collapsed');
     await page.screenshot({ path: path.join(output, 'desktop-daily-plan.png'), fullPage: true });
     await page.locator('#date').fill('2011-06-01');
