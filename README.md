@@ -59,13 +59,15 @@ A one-pass extraction from the already-registered Megaten Fusion Tool repository
 
 [RESEARCH_LEDGER.md](RESEARCH_LEDGER.md) is the authoritative navigation index for research status, completed work, unresolved gaps and reuse rules. Consult it before starting searches. Existing detailed research files remain the evidence authority; completed work must be reused rather than repeated unless a documented reason or explicit user request requires a targeted recheck.
 
-## Active Persona Database Research — all 205
+## Active Persona Database Research — current state (2026-12-05)
 
-The Persona research target has been expanded from the original level-1–40 foundation to **all 205 Persona 4 Golden Personas at every base level**. The original 90 detailed profiles remain intact; 115 indexed entries are still summary-only in the canonical data. The previous text-only batch of 11 profiles at base levels 41–44 is carried forward as complete and will not be repeated.
+The research target is all **205 standalone Persona 4 Golden records** through base level 100. The pinned Golden dataset contains 205 records and reaches base level 93; there are no additional standalone records at levels 94–100 in that snapshot. Do not expand beyond level 100 without approval.
 
-The current research log is [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md). Research coverage is now **113/205**, with **92 remaining**. This includes the 90 canonical profiles, 11 carried-forward text-only profiles from levels 41–44, and 12 newly researched profiles across levels 45–48. The research log records 18 unique missing natural-skill definitions, source-reported recipe counts, and the remaining recipe, card and inheritance work. It also tracks 23 Arcana Rank-10 Social Link reward Personas and seven party-member Persona evolution chains as required subsets of the same 205-Persona target. The active grouped research batch is base levels 49–70. A roster cross-check added Loki (Fool Rank 10, level 64), correcting the batch to 58 roster rows / 60 individual forms. Current status: 0 complete, 19 partially reviewed rows, 39 full audits still to start, and 41 not-yet-started individual-form audits; overall coverage remains 113/205. See section 49 of the research log for Loki's profile, prerequisite and card evidence.
+**Profile-level structured reconciliation: 205/205.** Sections 57–76 of [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md) preserve the completed work for levels 1–84 and reconcile the final six level-86–93 records. This is not a final full-profile acceptance claim. Shared gaps remain for individual-skill inheritance exceptions, exact encounter/floor evidence, direct North American Switch verification and source disagreements.
 
-**This is a documentation/research expansion only.** Canonical data modules and the website remain unchanged until separately authorized. No new sources or videos are permitted; direct North American Switch verification must never be claimed without evidence.
+Six party-member evolution chains remain to be audited separately from the 205 standalone count; the Fortune chain is already covered. The next task is to decode the pinned Golden party-data fields using the actual importer/model path, then audit every form in the six remaining chains. See section 56.6 and the exact handoff in section 76 of the research log.
+
+Reuse the pinned Aqiu384 data revision and all existing profile, skill-card and fusion research. Do not regenerate the 8,178 completed normal-fusion pairs. No canonical data, application/UI, tests, save structures, PRs or deployments are authorized.
 
 
 

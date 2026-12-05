@@ -29,25 +29,16 @@ The corrected denominator is **58 roster rows / 60 individual forms**. Current s
 
 Use [RESEARCH_LEDGER.md](RESEARCH_LEDGER.md) as the starting index before every research task. Reuse completed evidence and source comparisons. Search only for recorded gaps; reopen completed work only for an explicit user request or a concrete, documented reason. Keep detailed evidence in its existing research files and update the ledger when progress materially changes.
 
-## Active next research track — complete Persona Database
+## Active Persona Database Research — current state (2026-12-05)
 
-The next research track is the **full 205-Persona compendium**, not a level-1–40-only milestone. The existing 90 detailed profiles and 115 summary-only entries are retained. The 11 profiles from the prior text-only batch at base levels 41–44 are carried forward as complete and must not be repeated. Current research coverage is **113/205**, with **92 remaining**; 12 additional profiles across levels 45–48 have been researched in the log.
+The research target is all **205 standalone Persona 4 Golden records** through base level 100. The pinned Golden dataset reaches base level 93; no additional standalone records exist at levels 94–100 in that snapshot.
 
-Current progress and detailed notes: [PERSONA_DATABASE_RESEARCH.md](PERSONA_DATABASE_RESEARCH.md). The log includes 23 Arcana Rank-10 Social Link reward Personas and seven party-member Persona evolution chains as required subsets of the same target.
+**Profile-level structured reconciliation: 205/205.** Sections 57–76 of `PERSONA_DATABASE_RESEARCH.md` contain the reconciled standalone profiles. This is not final full-profile acceptance: individual-skill inheritance exceptions, exact encounter/floor evidence, direct North American Switch verification and source disagreements remain open.
 
-Research order:
-1. Continue the active grouped profile research batch covering base levels 49–70. Do not split it into one-level-per-chat tasks or credit partially reviewed profiles as complete.
+The next research task is the six remaining party-member evolution chains, separately from the 205 standalone records. Decode `statsm`, `sesists`, `sfsists` and the party-specific skill encodings from the actual pinned importer/model path before interpreting them. Then audit each individual form's stats, affinities, natural skills, Social Link reward skills and progression prerequisites. The Fortune chain is already covered.
 
-Latest audit correction (2026-12-05): the registered 23-entry Rank-10 reward crosswalk identifies Loki at base level 64, omitted from the earlier 56–70 table. The active batch is now 58 roster rows / 60 individual forms: 0 complete, 19 partially reviewed rows, 39 full audits still to start and 41 not-yet-started individual-form audits. Overall coverage remains 113/205. Loki's partial profile and Fool Rank-10 gate are documented in section 49 of PERSONA_DATABASE_RESEARCH.md.
-2. Capture all stats, affinities, natural skills/learn levels, inheritance type/categories, acquisition and prerequisites.
-3. Expand the natural-skill catalogue and record every skill-card acquisition route, price/rank/donor evidence and source-level semantics.
-4. Complete normal and fixed special recipes for every eligible result across the full 205-Persona roster.
-5. Resolve inheritance categories, restrictions and edge cases; then build source-backed worked inherited-skill chains.
-6. Research remaining fusion mechanics as a separately scoped workstream, including spread types, formula edge cases, special locks and forecast interactions.
+Reuse the pinned Aqiu384 baseline, existing source crosswalks and completed fusion recipes. Do not restart levels 1–84, regenerate the 8,178 completed normal-fusion pairs, change canonical data or app/UI, or alter tests, save structures, PRs or deployments. Do not exceed level 100.
 
-Use only the registered English-language sources. No new sources, videos or creator playthroughs. Preserve source conflicts and platform limitations. Do not claim direct North American Switch verification without evidence. Keep spoilers out of chat progress updates.
-
-This phase authorizes documentation/research notes only. Do not alter canonical data, application/UI code, tests, save structures, PRs or deployments until the user explicitly authorizes implementation.
 
 
 
