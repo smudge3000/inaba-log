@@ -640,7 +640,7 @@ function questItemDependencyHtml(q){
  if(!record.items?.length)return '';
  const rows=record.items.map(item=>{
   const name=dailyPlanDetailText(item.name,q[2]),route=dailyPlanDetailText(item.route,q[2]),location=dailyPlanDetailText(item.location,q[2]);
-  const caveat=item.caveat?'<p class="small"><b>Evidence note:</b> '+esc(dailyPlanDetailText(item.caveat,q[2]))+'</p>':'';
+  const caveat=item.caveat?'<p class="small"><b>Evidence note:</b> '+dailyPlanDetailText(item.caveat,q[2])+'</p>':'';
   const source=item.source||'Registered guide evidence',platform=item.platform||'Platform not established',urls=[];
   if(source.includes('RPG Site'))urls.push('<a href="https://www.rpgsite.net/feature/9890-persona-4-golden-quests-guide-complete-quest-walkthroughs-and-rewards" target="_blank" rel="noopener noreferrer">RPG Site</a>');
   if(source.includes('GameRiv'))urls.push('<a href="https://gameriv.com/persona-4-golden-all-side-quests/" target="_blank" rel="noopener noreferrer">GameRiv</a>');
@@ -653,7 +653,7 @@ function questInventoryRoutes(){
  quests.forEach(q=>{
   const record=questItemDependencies?.[q[0]];
   if(!record?.items?.length||spoilerFar(q[2])||!questIdentityVisible(q))return;
-  record.items.forEach(item=>rows.push('<tr><td>Q'+q[0]+' · '+esc(dailyPlanDetailText(q[1],q[2]))+'</td><td><b>'+esc(dailyPlanDetailText(item.name,q[2]))+'</b><div class="small">'+esc(item.role||'quest item')+'</div></td><td class="num">'+esc(item.quantity)+'</td><td>'+esc(dailyPlanDetailText(item.location,q[2]))+'<div class="small">'+esc(dailyPlanDetailText(item.route,q[2]))+'</div>'+(item.caveat?'<div class="small"><b>Uncertainty:</b> '+esc(dailyPlanDetailText(item.caveat,q[2]))+'</div>':'')+'<div class="small">Source: '+esc(item.source||'registered guide')+' · '+esc(item.platform||'platform unspecified')+'</div></td></tr>'));
+  record.items.forEach(item=>rows.push('<tr><td>Q'+q[0]+' · '+esc(dailyPlanDetailText(q[1],q[2]))+'</td><td><b>'+dailyPlanDetailText(item.name,q[2])+'</b><div class="small">'+esc(item.role||'quest item')+'</div></td><td class="num">'+esc(item.quantity)+'</td><td>'+dailyPlanDetailText(item.location,q[2])+'<div class="small">'+dailyPlanDetailText(item.route,q[2])+'</div>'+(item.caveat?'<div class="small"><b>Uncertainty:</b> '+dailyPlanDetailText(item.caveat,q[2])+'</div>':'')+'<div class="small">Source: '+esc(item.source||'registered guide')+' · '+esc(item.platform||'platform unspecified')+'</div></td></tr>'));
  });
  return rows.length?card('Quest-linked item acquisition routes','<p class="small">Routes are attached to their existing quest records. Quantities for quest hand-ins and optional equipment unlocks are shown as separate uses. Future details beyond the seven-day boundary remain hidden.</p><div class="table-scroll"><table><thead><tr><th>Quest</th><th>Item / use</th><th>Qty</th><th>Acquisition route and evidence</th></tr></thead><tbody>'+rows.join('')+'</tbody></table></div>','full'):card('Quest-linked item acquisition routes','<p class="small">No quest item routes are currently within the visible date window. Later details unlock as the game date approaches.</p>','full');
 }
