@@ -464,3 +464,41 @@ This requires a relationship map connecting quest → prerequisite/access gate �
 ### 12.4 Research status
 
 The item acquisition crosswalk remains partial. The 69-quest source review is complete as a review, but the claim-level availability audit is not: first-listed dates are not uniformly proven earliest acceptance dates; some giver/location labels and non-quest gates need refinement; deadline states and practical step/source coverage are incomplete. Continue only those targeted gaps using sources already registered in `SOURCES.md`. Do not repeat the 69-quest review, discover new sources, modify canonical data or UI, or close this audit prematurely.
+
+
+## 13. Early quest item dependency crosswalk — Q1–15 (2026-12-05)
+
+This batch reuses the existing core quest records and the already-registered RPG Site and GameRiv full quest guides. It records acquisition relationships, not a new item catalogue. All quantities are source-reported; no drop-rate, guaranteed-drop or direct Switch claim is added.
+
+| Quest | Item / role | Quantity | Acquisition route and location | Lifecycle / dependency | Evidence caveat |
+|---|---|---:|---|---|---|
+| Q1 | No requested item; quiz task | 0 | Answer the two questions for the Funky Student, Classroom Building 3F | Reward is 3 Chest Keys | No item acquisition chain. |
+| Q2 | No requested item; repeated interaction | 0 | Speak to the rooftop girl on three separate days | Rainy-day absence is a reported availability condition | Do not represent this as a farmable item route. |
+| Q3 | Mori Ranmaru Shochu; requested pickup | 1 | Interact with the center table in Twisted Shopping District inside the TV World | Return to the Samegawa Flood Plain man; reward ¥4,000 | Fixed pickup route in both registered full guides; not a shop date. |
+| Q4 | Angel Statue; requested enemy drop | 1 | Avenger Knight, Yukiko's Castle | Return to the timid female student in Classroom 2-2; reward 3 Chest Keys | GameRiv: 6–7F; RPG Site: around 7F; core record: 5–7F. Keep floor band source-specific. |
+| Q5 | Demon Statue; requested enemy drop | 1 | Magical Magus, Yukiko's Castle | Return to the Shady Student, Classroom Building 2F; reward 3 Dokudami Tea | GameRiv: 6–7F; RPG Site: around 7F; core record: 5–7F. Keep separate from the Q5 acceptance/expiry conflict. |
+| Q6 | Ritz Wire; requested enemy drop | 1 | Heat Balance, Yukiko's Castle | Return to the boy in Practice Building 1F; reward Olympic Tape | GameRiv: 6–7F; RPG Site: around 7F; core record: 5–7F. Q6 is also a prerequisite for Q33. |
+| Q7 | Letter / ema; quest trigger, not a retained inventory item | 1 interaction | Accept the ema from the Fox at the Shrine; follow the student/report sequence | First Fox request; no consumable item hand-in is recorded | Do not add the ema as an inventory acquisition dependency. |
+| Q8 | Meat Gum; requested hand-in | 1 | Receive from Chie | Give to the woman in the South Shopping District, then report to the Fox | Acquisition is a character handoff, not a shop purchase. |
+| Q9 | Beef Skewer; requested hand-in | 1 | Souzai Daigaku | Feed the dog after the required earlier interactions and return/report through the Fox chain | Keep the multi-day dog progression separate from the single skewer acquisition. Rainy-day restriction is source-reported. |
+| Q10 | Prize Sticker + Tankiriman Sticker; requested hand-ins | 1 each | Prize Sticker: Tanaka's Amazing Commodities. Tankiriman Sticker: Nanako | Give both to the boy at Samegawa Flood Plain and report to the Fox | Two distinct items and sources; do not collapse into one sticker record. |
+| Q11 | Unfinished Model; multi-evening task object | 1 task | Complete the model for the man in North Shopping District across the required evenings | Report to the Fox after completion | The guide describes a task sequence, not an independently acquired drop or shop item. |
+| Q12 | No item hand-in; dialogue/stat gate | 0 | Rooftop girl at school across the listed conversations | Requires the Fox chain to reach Q12; current record notes Understanding, Expression and Courage rank 3 | Keep stat prerequisites separate from quest-item requirements. |
+| Q13 | Red Goldfish; requested hand-in | 1 | Catch through fishing or use the registered Tanaka offer dated June 5 | Give to the Samegawa Flood Plain man after the cat introduction sequence; later return/report | Tanaka stock date precedes the quest's sequential availability; stock date is not quest acceptance date. |
+| Q14 | Round Wallet + Square Wallet; quest objects | 1 each, sequential | Round Wallet: bushes/sign by the riverbank stairs. Square Wallet: lamp post near the Shrine entrance in Shopping District North | Return the first wallet; after the giver rejects it, find and return the second | These are location pickups, not shop purchases. |
+
+### Q15 fishing and bait dependency
+
+Q15 requires two distinct fishing catches and a rod exchange:
+
+1. Catch the River Guardian at Samegawa using Inaba Jewel Beetle bait caught at night.
+2. Show the River Guardian to the old man at the riverbank to obtain the Sea Rod.
+3. Catch the Sea Guardian at Shichiri Beach using Genji Beetle bait caught at night.
+
+The quest also requires scooter access to Shichiri Beach. GameRiv says rainy days increase Guardian appearance frequency; RPG Site's high-level Fox summary does not establish an exclusive weather condition. Keep the rain note as a frequency modifier, not a hard access gate.
+
+The two insect types also appear in the registered Shiroku/Akihiko insect-feeding route for Ryugu Stones. Treat fishing-bait use and insect-feeding use as separate dependency edges. Do not assume an insect used as bait can also be fed to Akihiko, or calculate a combined total, until consumption/reuse is established.
+
+### Crosswalk outcome
+
+This batch adds explicit acquisition relationships for the first item-bearing requests and confirms which Fox tasks are not item pickups. It does not resolve the Q4–6 floor disagreement, prove drop rates/repeatability, or establish direct North American Switch behavior. Continue with the remaining item-bearing records already identified in section 9.5; do not repeat this batch without new evidence.

@@ -248,3 +248,13 @@ A new chat should read the four core governing files and this ledger, then inspe
 - The calendar is Japanese-guidebook-derived and explicitly warns about date and conditional-availability discrepancies. Neoseeker remains indexed-only and inaccessible directly. Neither source is direct North American Switch evidence.
 - This adds positive support for the two Neoseeker lists but does not reconcile them against the existing candidate arrays, establish exhaustiveness, or justify changing candidates/classifications or treating omissions as no-entry.
 - December 4 formal closure remains unchanged. No canonical data, central aggregates, UI, tests or save structures changed.
+
+
+### Quest availability and item-acquisition follow-up — 2026-12-05
+
+- Reused the existing 69-quest review and the already-registered RPG Site and GameRiv guides; no new sources were discovered or added.
+- Added a targeted Q1–6 availability/giver/item-floor reconciliation and clarified that Q7–15 availability is sequential after the preceding Fox request, not a single May 6 acceptance date for all nine.
+- Added the Q1–15 item dependency crosswalk: fixed TV-world pickup, early dungeon drops, character/shop item handoffs, multi-evening task, stat-gated dialogue, wallet pickups, and the two-stage Guardian fishing/rod route.
+- Q4–6 enemy floors remain source-disputed (GameRiv 6–7F; RPG Site around 7F; existing core notes 5–7F). No canonical values changed.
+- Reuse the recorded Q7–15 chain; next item batch should continue only the remaining item-bearing quests, with priority on the records listed in ITEM_ACQUISITION_RESEARCH_AUDIT.md section 9.5.
+- Research/documentation only. No canonical data, application code, UI, tests, save structures, PRs, merges or deployments changed.

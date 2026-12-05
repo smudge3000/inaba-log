@@ -1085,3 +1085,8 @@ The 69-quest research audit has completed its fourth targeted written-source com
 ## December evidence follow-up — quest-date claims (2026-12-05)
 
 A narrow comparison of already-registered sources found that the Neoseeker FAQ's indexed December 8 Q56 and December 12 Q60–64 “available today” mentions conflict with directly inspected guides. RPG Site and Final Weapon both place Q56 on November 22 and Q60–64 on January 10; a Vita-labelled GameFAQs walkthrough also places Q56 on November 22. Keep Neoseeker's statements as source-specific outliers, not first-availability dates. No canonical quest data or formal December status changed. December 4 closure remains in force, with the documented limitations and separate manual device/accessibility QA follow-up.
+
+
+### Quest and item research follow-up
+
+The current research-only quest follow-up reuses the existing 69-quest review and registered sources. Q1–15 now have a targeted availability and item-dependency supplement in the quest and item audit files. This is not a complete quest lifecycle or item catalogue, and no canonical data or site UI has been changed.

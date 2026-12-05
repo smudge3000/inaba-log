@@ -2109,3 +2109,14 @@ The expanded English-written-source pass has completed its fourth targeted compa
 ## December evidence follow-up — quest-date claims (2026-12-05)
 
 The Neoseeker FAQ's indexed December 8 Q56 and December 12 Q60–64 “available today” mentions were compared with existing directly inspected guides. RPG Site and Final Weapon both list Q56 on November 22 and Q60–64 on January 10; the Vita-labelled GameFAQs walkthrough also lists Q56 on November 22. Preserve Neoseeker's date mentions as conflicting source-specific claims, not first-availability dates. December 4 closure remains unchanged. No canonical data, classifications, UI, tests, PRs or deployment changed.
+
+
+## Quest availability and item dependency progress — 2026-12-05
+
+The targeted Q1–15 follow-up is documented in QUEST_RESEARCH_AUDIT.md and ITEM_ACQUISITION_RESEARCH_AUDIT.md. The two already-registered full quest guides were reused; no new source discovery occurred.
+
+- Q1–6: dates and givers are cross-checked; Q2's rainy-day absence is recorded; Q3's TV-world table pickup and Q4–6 enemy-drop routes are linked. Q4–6 floor bands remain source-specific and unresolved.
+- Q7–15: the Fox chain is explicitly sequential after the preceding request. The May 6 marker is the chain start, not a proven same-day availability date for every later request.
+- Item routes now have a first-pass dependency crosswalk for Q1–15, including stickers, fish, bait, fishing rod exchange and location pickups.
+- Remaining: continue the existing crosswalk through the other item-bearing quest records, reconcile non-quest access gates and exact first-availability claims, and classify deadline status without interpreting blanks as “no deadline.”
+- No canonical data, app/UI, tests, save structures, PRs, merge or deployment changed.

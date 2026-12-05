@@ -385,3 +385,33 @@ The research should define, without implementing them in this phase, relationshi
 The existing Quest Journal and Daily Plan should expose these facts in the existing product rather than creating a duplicate catalogue. Player-facing unknowns and disputes must be labelled, and future spoilers must continue to obey the existing reveal boundary.
 
 **Disposition:** the data and UI already expose a meaningful subset, but the mandatory availability/prerequisite/deadline research and site-visibility requirements are **not yet complete**. Continue from these gaps only. No canonical quest data, application code, UI, tests or save structures were changed.
+
+
+## Targeted early-quest availability follow-up — 2026-12-05
+
+This is a claim-specific extension of the completed 69-quest review, using only the already-registered RPG Site and GameRiv guides. It does not restart the roster audit or establish direct North American Switch verification.
+
+### Q1–6: first request-board group
+
+| Quest | Earliest listed date | Giver / location | Item or access requirement | Evidence and caveat |
+|---|---|---|---|---|
+| Q1 | April 18 | Funky Student, Classroom Building 3F | Quiz answers; no acquisition item | RPG Site and GameRiv agree on date, giver and reward. |
+| Q2 | April 25 | Male Student, Classroom 2-2 | Speak to the rooftop girl on three separate days; she is absent on rainy days | Both guides report the rain restriction. Treat each conversation day as a separate progression step. |
+| Q3 | May 1 | Man, Samegawa Flood Plain | Retrieve Mori Ranmaru Shochu from the table in Twisted Shopping District inside the TV World | Both guides support the location and table interaction. This is a fixed world pickup, not a shop-stock date. |
+| Q4 | May 2 | Timid Female Student, Classroom 2-2 | Angel Statue from Avenger Knight in Yukiko's Castle | GameRiv lists 6–7F; RPG Site says around 7F; the existing core note says 5–7F. Preserve the narrower guide claims and existing broader note as a floor disagreement. |
+| Q5 | May 2 | Shady Student, Classroom Building 2F | Demon Statue from Magical Magus in Yukiko's Castle | GameRiv lists 6–7F; RPG Site says around 7F; the existing core note says 5–7F. Keep the separate Q5 acceptance/expiry dispute already recorded. |
+| Q6 | May 2 | Male Student, Practice Building 1F | Ritz Wire from Heat Balance in Yukiko's Castle | GameRiv lists 6–7F; RPG Site says around 7F; the existing core note says 5–7F. Q6 is also a prerequisite for Q33. |
+
+### Q7–15: availability is sequential, not a fixed daily date list
+
+- Q7 begins May 6 at the Shrine with the Fox. Its lifecycle spans separate days and includes the student interaction and later report.
+- Q8–15 become available in sequence after the preceding Fox request is completed. The May 6 date is the start of the chain, not a claim that every later request can be accepted on May 6.
+- The current records already encode Q7–15 prerequisites as Q7 → Q8 → Q9 → Q10 → Q11 → Q12 → Q13 → Q14 → Q15. Reuse that structure; do not duplicate it as a second prerequisite catalogue.
+- Q15 additionally requires scooter access to Shichiri Beach. The River Guardian route uses night-caught Inaba Jewel Beetle bait at Samegawa; showing the River Guardian to the old man yields the Sea Rod. The Sea Guardian is then caught at Shichiri Beach using a night-caught Genji Beetle. GameRiv says Guardians appear more often on rainy days; this is a frequency claim, not an exclusive weather gate.
+- Q8, Q9 and Q13 include separate item-acquisition stages. Q10 needs two stickers from different sources. These are recorded in the item crosswalk section 13.
+
+### Availability interpretation
+
+The two full guides support the dates and locations above, but they are English-language secondary walkthroughs with no direct North American Switch capture. The fixed May 6 start of the Fox chain must not be copied as the individual earliest acceptance date for Q8–15. Preserve the sequential prerequisite state and any separate location/time/weather gate.
+
+Sources rechecked: RPG Site, https://www.rpgsite.net/feature/9890-persona-4-golden-quests-guide-complete-quest-walkthroughs-and-rewards (published 2020-06-17); GameRiv, https://gameriv.com/persona-4-golden-all-side-quests/ (published 2023-01-26, updated 2023-11-23). Both were already registered in SOURCES.md and directly accessible on 2026-12-05.
