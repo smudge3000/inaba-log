@@ -23,7 +23,7 @@ Historical 49–70 checkpoint: this was additional structured evidence, not dire
 ---
 
 
-The corrected denominator is **58 roster rows / 60 individual forms**. Current status remains **0 complete, 19 partial rows, 39 row audits not started and 41 individual-form audits not started**; overall coverage is **historical 113/226 (110/205 standalone + 3/21 party forms)**. Section 50 of PERSONA_DATABASE_RESEARCH.md reconciles Loki, the 23 Rank-10 rewards and seven party-member evolution chains without double-counting. Section 51 records the English-source limit on per-skill inheritance exceptions. Reuse existing profile, recipe, natural-skill and card evidence; continue only outstanding checklist fields. Historical gate superseded by the current handoff: levels 71–93 have since been reconciled. Continue the party evolution-chain audit; the research-only restriction on app/UI changes remains in force.
+Historical 49–70 batch denominator: **58 roster rows / 60 individual forms** (57 standalone +3 Fortune party forms). At that checkpoint, 110/205 standalone +3/21 party forms =113/226 had profile research. All 226 forms now have profile-level reconciliation; the remaining task is the final gap audit for `statsm`, Kamui's Ice affinity, individual-skill inheritance, encounter/floor evidence and platform limitations. Reuse existing evidence; do not restart research or change app/UI under this research-only scope.
 
 ---
 
