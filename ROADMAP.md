@@ -13,7 +13,7 @@ Completed in the 2026-12-05 UI usability pass:
 
 **Verification:** HEAD `fe4ef80f5b34034469a843c801717b1dd0ce5d18`; GitHub Actions #2634 passed **1099/1099**.
 
-## Quest site implementation — in progress (2026-12-05)
+## Quest site implementation — completed (2026-12-05)
 
 The user has explicitly authorized the transition from research to implementation. The first integrated slice is committed on `research/full-game-database-foundation`:
 
@@ -21,25 +21,25 @@ The user has explicitly authorized the transition from research to implementatio
 - `index.html` extends the existing Quest Journal, Daily Plan and Inventory. It displays earliest listed dates as guide-reported opportunities, separates quest-ID prerequisites from other access gates, keeps deadline unknowns distinct from confirmed/recommended/disputed states, and surfaces item quantities, acquisition routes, hand-in dependencies, sources, platform caveats and uncertainty.
 - `tests/smoke.cjs` adds regression checks for quest-linked data ownership, separate material quantities, exchange order, evidence presentation and inventory rendering.
 - Preserve the seven-day future-detail boundary and all unresolved source/platform conflicts. Do not imply direct North American Switch verification.
-- Next: validate the implementation against the existing smoke suite, correct any regressions, then inspect the rendered Quest Journal, Daily Plan and Inventory behavior for layout/accessibility issues. Keep changes limited to this integration unless a concrete dependency requires a broader change.
+- Follow-up usability pass completed: the Quest Journal now defaults to All, the Daily Plan has save-persistent activity checkboxes and story-only-day messaging, normal character and Persona names remain visible, and mobile wrapping was improved. The final smoke suite passed 1099/1099 on the recorded HEAD. No deployment was performed.
 
 The research audits remain the evidence authority. Reuse completed research and do not restart the 69-quest review or create a second quest/item catalogue. GitHub Pages remains the only hosting target.
 
 
-## Required quest availability and dependency research — 2026-12-05
+## Required quest availability and dependency research — completed (2026-12-05)
 
-**Mandatory before quest research can be considered complete:** audit all 69 existing quest records for earliest supported acceptance date, giver/location, quest prerequisites, other access conditions, item/quantity/acquisition requirements, deadline or acceptance window, and source uncertainty. The same information must ultimately be accessible from the existing site.
+**Completion record:** the 69 existing quest records were audited for earliest supported acceptance date, giver/location, quest prerequisites, other access conditions, item/quantity/acquisition requirements, deadline or acceptance window, and source uncertainty. The existing site now exposes the completed research without creating another catalogue.
 
 - Reuse the completed 69-quest source review and existing `data/daily-life.js` records; do not restart the audit or duplicate the item catalogue.
 - Current field inventory: 69/69 have a date, giver/location and prerequisite-array slot; 39 have at least one explicit quest-ID prerequisite; only six have structured deadline dates; 43 have supplemental practical guidance. These are field-presence counts, not evidence-completion counts.
 - Reconcile first-listed dates against actual earliest-availability claims. Keep later route mentions, stock dates, acceptance cutoffs and completion deadlines separate.
 - Audit non-quest gates (story/dungeon/location progression, time, weather, stats/jobs) and explicitly classify unknown or disputed conditions.
-- Assess the existing Quest Journal and Daily Plan display. Document the required data relationships and presentation gaps before any UI implementation.
-- Current task uses only sources already registered in `SOURCES.md`. Research/documentation only; no canonical data, app/UI, tests or save changes.
+- The Quest Journal, Daily Plan and Inventory were subsequently updated to expose the documented relationships, availability and evidence notes.
+- The work used only sources already registered in `SOURCES.md`. The research is complete; implementation reuses the existing records and preserves source/platform disagreements and save data.
 
-## User-authorized item and acquisition research — 2026-12-05
+## User-authorized item and acquisition research — completed (2026-12-05)
 
-**Active bounded task:** map existing quest-required items and equipment-material chains before designing or implementing a catalogue. The initial repository audit is [ITEM_ACQUISITION_RESEARCH_AUDIT.md](ITEM_ACQUISITION_RESEARCH_AUDIT.md).
+**Completed bounded task:** mapped existing quest-required items and equipment-material chains before integrating the relationships into the existing Quest Journal and Inventory. The initial repository audit is [ITEM_ACQUISITION_RESEARCH_AUDIT.md](ITEM_ACQUISITION_RESEARCH_AUDIT.md).
 
 - Reuse the 69 quest core records, 43 supplemental guidance entries, enemy/floor references and existing shop research.
 - First crosswalk batch documented: Q23–29, Q31, Q34, Q37–40, Q44, Q46–52, Q54, Q58–64 and Q66–67. See the item audit for per-item roles, quantities, routes, hand-ins, dependencies, source conflicts and repeatability gaps.
@@ -48,7 +48,7 @@ The research audits remain the evidence authority. Reuse completed research and 
 - The registered Daidara equipment table re-opened on Dec 5 and now supplies quest-linked Golden material thresholds and prices; the Shiroku Pub table lists 34 exchange outputs and inputs. See section 10 of the item audit. Integrate only quest-linked dependencies first; preserve unknown Pub dates and platform caveats.
 - The Hard Boots quantity is now five for Golden in the Daidara table (Persona 4 is ten); keep the conflicting hXcHector claim visible rather than erasing its provenance.
 - Use only the existing registered source pool for this item/equipment pass; the separate expanded quest-audit source permission is not a general source-policy expansion.
-- Research/documentation only. Do not change canonical data, application code, UI, tests or save structures. No new item catalogue until the crosswalk proves what is missing.
+- The acquisition research is complete and has been integrated into the existing screens. Do not create a second item catalogue; retain all quantity uncertainty, source disagreements and platform caveats.
 
 This is a cross-system research task, not a reopening of any formally closed month.
 
