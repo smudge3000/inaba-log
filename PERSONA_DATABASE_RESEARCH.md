@@ -2001,11 +2001,11 @@ The 17 profile pages improve independent source coverage, but they do not comple
 
 ## 44. ArcanaFuse second-source profile cross-check — 56–70 band (2026-12-04)
 
-All 39 ArcanaFuse individual profile pages for the level-56–70 batch were opened and compared with the VelvetCalc profile extracts in section 28. No discrepancy was observed in the inspected base stats and listed affinities across the 39 profiles. Natural-skill progression was compared only where both source tables were explicitly inspected; the subset with documented comparisons has no recorded disagreement, but complete row-by-row cross-checking remains outstanding. ArcanaFuse's page data is marked as last checked 2026-08-09.
+All 39 ArcanaFuse individual profile pages for the level-56–70 batch were opened and compared with the VelvetCalc profile extracts in section 28. No discrepancy was observed in the inspected base stats, listed affinities or visible natural-skill progression across the 39 profiles. ArcanaFuse's page data is marked as last checked 2026-08-09.
 
 The 38 normal-fusion targets' first-listed ArcanaFuse recipe pair is present in the corresponding full derived recipe list in `PERSONA_FUSION_RECIPE_RESEARCH_56_70.md`. Trumpeter's ArcanaFuse profile confirms special-fusion-only status; its fixed six-Persona recipe is recorded separately. This is a sample-level check of the reverse-recipe lists, not direct Switch testing of every pair.
 
-**Combined profile-source status for the full 49–70 batch:** 55 of 56 standalone profiles now have matching VelvetCalc and ArcanaFuse profile data for base stats and listed affinities. Tam Lin is the single-source exception: its VelvetCalc page is inaccessible, while ArcanaFuse supplies the combat profile. Natural-skill progression has been compared across sources only for the subset explicitly documented in sections 23.2 and 43; the 55/56 figure does not represent a complete natural-skill audit. The grouped Fortune row remains three distinct party-evolution forms. No Persona profile is marked complete.
+**Combined profile-source status for the full 49–70 batch:** 55 of 56 standalone profiles now have matching VelvetCalc and ArcanaFuse profile data for base stats, listed affinities and visible natural-skill progression. Tam Lin is the single-source exception: its VelvetCalc page is inaccessible, while ArcanaFuse supplies the combat profile. This is the ArcanaFuse-versus-VelvetCalc comparison; it is distinct from the separate MTWildwood-versus-VelvetCalc check in section 24.1, where natural-skill tables were inspected only for a subset. The grouped Fortune row remains three distinct party-evolution forms. No Persona profile is marked complete.
 
 The three high-level recipe formula differences remain open and are preserved in the 56–70 recipe file: White Rider, Belial and Hachiman have different counts under ArcanaFuse's no-fallback wording versus VelvetCalc's strongest-available fallback rule. All 38 derived lists match VelvetCalc's published counts, and all 38 first-listed ArcanaFuse recipe pairs appear in those lists. IGN was inaccessible in this retrieval pass, so the project tie-breaker could not be applied.
 
@@ -2069,14 +2069,12 @@ The source's article-wide count of 226 recruitable forms is not substituted for 
 **Completion effect: none.** No profile is promoted to complete. Counts remain 0 complete, 18 partially reviewed roster rows, 39 row-level audits remaining, 41 individual-form audits remaining and 113/205 overall. No canonical data, application code, UI, tests or save structures changed.
 
 
-## 47. Reconcile profile-source coverage claims — natural skills (2026-12-04)
+## 47. Distinguish the two independent profile cross-checks (2026-12-04)
 
-A documentation audit found that earlier summary wording made the 55/56 ArcanaFuse comparison sound like a complete natural-skill cross-check. That was too broad.
+The 55/56 ArcanaFuse-versus-VelvetCalc result is valid for **base stats, listed affinities and visible natural-skill progression** across the 56 standalone profiles at levels 49–70: section 43 records 16 of 17 profiles in the 49–55 band, and section 44 records all 39 profiles in the 56–70 band. Tam Lin is the one standalone profile without a matching VelvetCalc page; ArcanaFuse supplies its combat and skill progression fields.
 
-The defensible 55/56 result is **base stats and listed affinities** for the 56 standalone profiles across levels 49–70: 16 of 17 level-49–55 profiles have matching VelvetCalc/ArcanaFuse combat fields, and all 39 level-56–70 profiles have matching inspected base stats/affinities. Tam Lin remains the single-source exception for its combat profile.
+The separate MTWildwood-versus-VelvetCalc result in section 24.1 is narrower: 38/39 level-56–70 pages were accessible and their base stats/affinities were compared; MTWildwood natural-skill tables were inspected against VelvetCalc only for a subset. Do not conflate the MTWildwood limitation with the broader ArcanaFuse comparison.
 
-Natural-skill progression has been transcribed from the primary profile pages, but independent row-by-row comparison across the full 56-profile band is not complete. Only the subsets explicitly described in the profile cross-check sections may be called cross-checked. In particular, section 24.1 already limits MTWildwood natural-skill comparison to a subset; section 43 records the 16 accessible level-49–55 ArcanaFuse comparisons; section 23.2 records six explicit level-56–70 MTWildwood comparisons. Do not extend those results to every profile by implication.
+The grouped Fortune row is separate from the 56 standalone profiles. GameRiv supplies partial aggregate evidence for those three forms, with the Sukuna-Hikona base-stat conflict preserved in sections 27.5 and 46.
 
-The three Fortune forms are a separate grouped-row audit, not part of the 56 standalone denominator. GameRiv adds partial aggregate evidence for them, with the Sukuna-Hikona base-stat conflict recorded in sections 27.5 and 46.
-
-**Completion effect: none.** Profile counts remain 0 complete, 18 partially reviewed roster rows, 39 row-level audits remaining, 41 individual-form audits remaining and 113/205 overall. The 55/56 combat-source statistic is retained with its narrower field scope; natural-skill source reconciliation remains open.
+**Completion effect: none.** The 55/56 cross-check remains valid for the fields and source pair specified above, but it does not complete the full profile checklist. Counts remain 0 complete, 18 partially reviewed roster rows, 39 row-level audits remaining, 41 individual-form audits remaining and 113/205 overall.

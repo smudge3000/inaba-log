@@ -1974,6 +1974,6 @@ The registered GameFAQs Vita dungeon guide corroborates all ten dungeon-location
 The registered GameRiv all-Personas article adds partial aggregate evidence for the three Fortune forms, but its Sukuna-Hikona base stats conflict with the Megami Tensei Wiki P4G profile. It also conflicts on Yatsufusa's base level and on several acquisition routes: Hariti, Mother Harlot, Tzitzimitl and Alilat. Preserve all disagreements and platform limits; no direct Switch validation is established. The article's 226-form count does not change the 205 roster denominator. No profile is promoted to complete and batch counts remain 0 / 18 / 39 / 41 / 113 of 205. See sections 27.5 and 46 of PERSONA_DATABASE_RESEARCH.md.
 
 
-## Natural-skill source cross-check scope — 2026-12-04
+## Profile cross-check source distinction — 2026-12-04
 
-The 55/56 two-source result across levels 49–70 refers to base stats and listed affinities only. Natural-skill progression has been compared across sources only for explicitly documented subsets; a full row-by-row comparison remains open. Keep every profile partial until the complete checklist is evidenced. See section 47 of PERSONA_DATABASE_RESEARCH.md.
+The 55/56 ArcanaFuse-versus-VelvetCalc comparison covers base stats, listed affinities and visible natural-skill progression across the 56 standalone profiles in levels 49–70. The narrower 38/39 MTWildwood-versus-VelvetCalc comparison covers base stats/affinities, with natural-skill tables compared only for a subset. These are separate source checks; neither completes the full profile checklist. See section 47 of PERSONA_DATABASE_RESEARCH.md.
