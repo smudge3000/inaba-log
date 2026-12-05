@@ -80,7 +80,7 @@ async function goMobile(page, name) {
     await page.locator('#nav button[data-go="Today"]').click();
     await page.locator('[data-act="homeTab"][data-tab="Plan"]').first().click();
     assert.ok(await page.locator('#main .daily-plan-date-nav').count() > 0, 'Daily Plan date navigation renders');
-    assert.match(await page.locator('.dash-stats').innerText(), /Rescues\\s+0\\/6/, 'the mini rescue tracker summarizes all six rescues');
+    assert.match(await page.locator('.dash-stats').innerText(), /Rescues\s+0\/6/, 'the mini rescue tracker summarizes all six rescues');
     await page.locator('#date').fill('2011-08-23');
     await page.locator('#date').press('Tab');
     await page.waitForFunction(() => document.querySelector('#main .daily-plan-day-activities')?.innerText.includes('Beach outing and homework choice'), { timeout: 10000 });
@@ -146,6 +146,22 @@ async function goMobile(page, name) {
     await mobilePage.locator('#combatDungeonQuick').selectOption('Castle');
     assert.equal(await mobilePage.locator('#combatDungeonQuick').inputValue(), 'Castle', 'mobile quick dungeon selector changes area');
     await mobilePage.screenshot({ path: path.join(output, 'mobile-combat.png'), fullPage: true });
+    await goMobile(mobilePage, 'Today');
+    await mobilePage.locator('[data-act="homeTab"][data-tab="Plan"]').first().click();
+    await mobilePage.locator('#date').fill('2011-08-23');
+    await mobilePage.locator('#date').press('Tab');
+    await mobilePage.waitForFunction(() => document.querySelector('#main .daily-plan-day-activities')?.innerText.includes('Beach outing and homework choice'), { timeout: 10000 });
+    assert.ok(await mobilePage.locator('details.daily-plan-source-note').count() > 0, 'mobile Daily Plan exposes expandable schedule provenance');
+    assert.equal(await mobilePage.locator('details.daily-plan-source-note').first().evaluate(el => el.open), false, 'mobile schedule provenance starts collapsed');
+    assert.equal(await mobilePage.locator('details.daily-plan-secondary').first().evaluate(el => el.open), false, 'mobile secondary planning details start collapsed');
+    assert.ok(await mobilePage.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), 'mobile Daily Plan has no horizontal overflow');
+    await mobilePage.screenshot({ path: path.join(output, 'mobile-daily-plan.png'), fullPage: true });
+    await goMobile(mobilePage, 'Quests');
+    assert.ok((await mobilePage.locator('#main').innerText()).toLowerCase().includes('quest'), 'mobile Quest Journal renders');
+    await goMobile(mobilePage, 'Inventory');
+    assert.ok((await mobilePage.locator('#main h1').innerText()).toLowerCase().includes('inventory'), 'mobile Inventory renders');
+    await goMobile(mobilePage, 'Rescue Tracker');
+    assert.ok((await mobilePage.locator('#main').innerText()).includes('Upcoming and active rescues'), 'mobile Rescue Tracker renders');
 
     // The deployed service worker caches its complete allow-list and serves the app offline.
     const swInfo = await mobilePage.evaluate(async (cacheName) => {
