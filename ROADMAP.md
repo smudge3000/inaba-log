@@ -2,14 +2,16 @@
 
 ## Daily Plan and Quest Journal usability pass — 2026-12-05
 
-The next implementation slice addresses the user's direct usability feedback:
+Completed in the 2026-12-05 UI usability pass:
 
-- Make the Quest Journal's default view an **All** tab so every existing quest can be found, including future and locked requests. Keep Open/Accepted/Collected/Completed/Locked filters available.
-- Show ordinary character and Persona names without encounter confirmation. Conceal only identities explicitly classified as major plot-reveal identities explicitly tagged as major_reveal; the seven-day future-detail boundary remains separate.
-- Add per-activity and per-Social-Link completion checkboxes to each usable Daily Plan free-time period. Persist them in an additive save field without changing or migrating existing progress.
-- Label story-only days and dates where both free-time periods are unavailable. Do not imply that no activity exists when the date is merely unindexed.
-- Improve mobile layout for Daily Plan checklists, Quest Journal tabs and long inventory acquisition routes.
-- Reuse the current 69 quest records and 76 item/acquisition edges. Do not restart research, duplicate catalogues, alter source disagreements or deploy.
+- The Quest Journal now opens on **All**, making every existing quest discoverable, including future and locked requests. Open/Accepted/Collected/Completed/Locked filters remain available.
+- Ordinary character and Persona names remain visible. Only identities explicitly tagged as major plot reveals are eligible for concealment; the seven-day future-detail boundary remains separate.
+- Individual activity and Social Link checkboxes save in an additive field without changing existing progress.
+- Story-only days and dates with no free-time periods receive explicit explanations. Unindexed dates are not presented as proof that no activity exists.
+- Mobile layout now handles Daily Plan checklists, Quest Journal tabs and long inventory acquisition routes.
+- The current 69 quest records and 76 item/acquisition edges were reused. No audit restart, duplicate catalogue, source-disagreement change or deployment was performed.
+
+**Verification:** HEAD `fe4ef80f5b34034469a843c801717b1dd0ce5d18`; GitHub Actions #2634 passed **1099/1099**.
 
 ## Quest site implementation — in progress (2026-12-05)
 
