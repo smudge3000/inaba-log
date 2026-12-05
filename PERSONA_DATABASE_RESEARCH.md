@@ -2952,3 +2952,100 @@ The structured baseline is now pinned and its relevant standalone Persona, skill
 This does **not** complete the active 49–70 batch. The current reconciled status remains 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding, and 113/205 overall coverage. The next work is to close only the remaining profile checklist fields and named evidence gaps in the existing 49–70 batch. In particular, the structured JSON does not supply dungeon floors, encounter conditions, independent Switch verification, a complete individual-skill inheritance exception list, or full normal recipe-pair evidence for high-count results.
 
 After the 49–70 batch satisfies the full profile checklist, continue in ascending base-level order through the requested level-100 ceiling. Do not begin a new level band by skipping the unfinished 49–70 work. Preserve the existing 1–48 research, all 49–70 evidence, the 23-entry Rank-10 reward crosswalk, and the seven party evolution chains. No canonical data, app/UI, tests, save structures, PRs or deployments are authorized by this research update.
+
+
+## 57. Level 49–50 profile reconciliation — Throne, Yatsufusa, Kali and Ganesha (2026-12-04)
+
+This is a focused reconciliation of the first four standalone profiles in the 49–70 batch against the pinned Golden data and the already-approved profile/card/roster sources. It reuses the existing 49–55 recipe file, 145-skill card crosswalk, inheritance screen and acquisition crosswalk. It does not regenerate recipe pairs or promote any profile to complete.
+
+### 57.1 Consolidated profile facts
+
+| Persona | Arcana / level | Inheritance | Base stats (St/Ma/En/Ag/Lu) | Growth steps (St/Ma/En/Ag/Lu) | Eight raw resistance positions |
+|---|---|---|---|---|---|
+| Throne | Justice / 49 | Light | 37 / 30 / 24 / 37 / 26 | 20 / 10 / 10 / 20 / 10 | `-d---nw-` |
+| Yatsufusa | Hanged / 49 | Fire | 32 / 33 / 27 / 36 / 26 | 20 / 10 / 10 / 20 / 10 | `-d--rnS-` |
+| Kali | Strength / 50 | Ice | 37 / 25 / 36 / 35 / 27 | 20 / 15 / 20 / 20 / 15 | `--nw-Sn-` |
+| Ganesha | Star / 50 | Wind | 38 / 29 / 31 / 27 / 32 | 20 / 10 / 15 / 10 / 15 | `---wnSS-` |
+
+The five stats and seven gameplay affinities agree between the pinned Golden records and the P4G profile sections on MTWildwood. VelvetCalc also agrees on the stats, affinities, levels and skill progressions. The eighth raw resistance position is Almighty and is retained separately; it is normal for all four profiles in this data.
+
+**Growth limitation:** the growth-step vectors above are extracted from the pinned JSON `steps` arrays and rendered by the importer as growth percentages. The profile pages do not independently corroborate these five growth values. Keep them labelled as structured-data extraction, not a second-source verified stat progression.
+
+### 57.2 Natural skill progression and card crosswalk
+
+The initial skills and natural learn levels match the P4G sections on both registered profile sources. Card data below is joined from the existing registered P4G Skill Cards crosswalk in section 52.4; it is not a new card-source discovery.
+
+| Persona | Initial skills | Natural learned skills |
+|---|---|---|
+| Throne | Hamaon; Agidyne; Hama Boost | 51 Mind Charge; 53 Regenerate 2; 54 Resist Dark; 55 Endure Dark |
+| Yatsufusa | Agidyne; Masukukaja; Fire Boost | 51 Heat Wave; 52 Power Charge; 53 Dodge Physical; 54 Maragidyne; 55 Mind Charge |
+| Kali | Bufudyne; Mudoon | 52 Deathbound; 53 Revolution; 54 High Counter; 55 Power Charge |
+| Ganesha | Garudyne; Mustard Bomb; Makarakarn | 52 Power Charge; 54 High Counter; 55 Endure; 56 Magarudyne |
+
+| Natural skill | Card price | Shuffle Time rank | Chagall donor / listed level |
+|---|---:|---:|---|
+| Hamaon | ¥50,000 | 6 | Throne (49) |
+| Agidyne | ¥50,000 | 6 | Mara (62) |
+| Hama Boost | ¥50,000 | 6 | Angel (9) |
+| Mind Charge | ¥90,000 | 8 | Alice (77) |
+| Regenerate 2 | ¥60,000 | 6 | Titania (31) |
+| Resist Dark | No row in registered card catalogue | — | — |
+| Endure Dark | ¥50,000 | 6 | Daisoujou (63) |
+| Masukukaja | ¥25,000 | 4 | Quetzalcoatl (51) |
+| Fire Boost | ¥18,000 | 3 | Hua Po (30) |
+| Heat Wave | ¥40,000 | 5 | Yatsufusa (51) |
+| Power Charge | ¥90,000 | 8 | Yoshitsune (75) |
+| Dodge Physical | ¥15,000 | 3 | Baphomet (50) |
+| Maragidyne | ¥60,000 | 7 | Surt (71) |
+| Bufudyne | ¥50,000 | 6 | Hariti (59) |
+| Mudoon | ¥50,000 | 6 | Loa (40) |
+| Deathbound | ¥60,000 | 7 | Thor (65) |
+| Revolution | ¥25,000 | 4 | Kali (53) |
+| High Counter | ¥50,000 | 6 | Uriel (60) |
+| Garudyne | ¥50,000 | 6 | Garuda (57) |
+| Mustard Bomb | ¥50,000 | 6 | Rangda (51) |
+| Makarakarn | ¥80,000 | 9 | Lilith (53) |
+| Endure | ¥70,000 | 7 | Ganesha (55) |
+| Magarudyne | ¥60,000 | 7 | Jatayu (66) |
+
+These rows reuse the shared card crosswalk; a Chagall donor is not necessarily the first acquisition route. Resist Dark's no-row result is scoped to the registered comprehensive Skill Cards catalogue and is not direct Switch observation.
+
+### 57.3 Fusion, unlock and acquisition classification
+
+| Persona | Fusion classification | Recipe / requirement evidence | Registered roster availability |
+|---|---|---|---|
+| Throne | Normal fusion | 302 two-Persona pairs; easiest displayed pair Pazuzu + Orthrus; protagonist level 49 minimum | Secret Laboratory; Heaven |
+| Yatsufusa | Fixed five-Persona special fusion | Thoth + Orthrus + Makami + Narasimha + Mothman; protagonist level 49 minimum; no normal two-Persona recipe | Fixed special fusion |
+| Kali | Normal fusion | 217 two-Persona pairs; easiest displayed pair Loa + Gabriel; protagonist level 50 minimum | Secret Laboratory; Heaven |
+| Ganesha | Normal fusion | 137 two-Persona pairs; easiest displayed pair Hanuman + Clotho; protagonist level 50 minimum | Secret Laboratory; Heaven |
+
+The full derived normal recipe sets are already in `PERSONA_FUSION_RECIPE_RESEARCH_49_55.md`; this pass does not regenerate them. The three normal-fusion counts match the registered VelvetCalc counts. Yatsufusa's exact five ingredients match both `special-recipes.json` and the two registered P4G profile pages. No separate Social Link unlock gate for these four appears in the pinned Golden unlock map; retain the stated protagonist-level threshold for the three normal/special fusion entries and do not invent further conditions.
+
+The roster classifications above are dungeon-name metadata only. No individual floor, encounter rate or guaranteed encounter condition is established for Throne, Kali or Ganesha.
+
+### 57.4 Inheritance and Golden-specific comparison
+
+| Persona | Category-screen result | Individual-skill inheritance status |
+|---|---|---|
+| Throne | 7/7 category-compatible | No complete P4G per-skill exception list exists in the approved English sources |
+| Yatsufusa | 8/8 category-compatible | Same shared limitation |
+| Kali | 6/6 category-compatible | Same shared limitation |
+| Ganesha | 7/7 category-compatible | Same shared limitation |
+
+A category-pass is not a guarantee that every named skill can be inherited in a particular fusion. Preserve the distinction established in sections 51 and 54.
+
+The pinned base and Golden demon records are identical for all 187 shared names, so these four Persona records have no base-versus-Golden record-field override in this snapshot. Golden skill mechanics are a separate layer. **Mustard Bomb**, naturally learned by Ganesha, has a Golden override: the base P4 value is a 15% Enervation chance and the Golden value is 25%. Do not use the base value for P4G. This is one of the 17 natural-skill Golden overrides already enumerated in section 52.3.1. No corresponding natural-skill override was identified for the other three profiles in this four-Persona set.
+
+### 57.5 Source disagreements and remaining limitations
+
+- **Yatsufusa level:** GameRiv reports level 40, while the registered MTWildwood P4G profile, VelvetCalc profile and pinned Golden data report level 49. Preserve the conflict. The project has not independently verified the value in the North American Switch build.
+- **VelvetCalc provenance:** VelvetCalc states that its fusion data is based on the public-domain Megaten Fusion Tool project. Do not count VelvetCalc and the pinned Fusion Tool as two independent witnesses. MTWildwood supplies the separate profile-page corroboration for the identity, stats, affinities and skill progression.
+- **Direct platform validation:** none of the four profiles has direct North American Switch capture/verification.
+- **Exact encounter floors:** not established by the approved roster or the pinned Persona JSON.
+- **Inheritance exceptions:** the category matrix does not prove individual skill transfer.
+- **Growth values:** sourced from the pinned `steps` fields only; no independent profile-page growth table was found.
+- **Skill-card routes:** the card table's donor/price/rank data is a catalogue crosswalk, not proof of all first-acquisition or repeat-purchase conditions.
+
+**Audit disposition:** this pass independently rechecks the first four 49–50 standalone profiles against the pinned structured baseline and the registered English profile pages. It adds no new Persona identities, no new source site, and no recipe regeneration. It does not promote Throne, Yatsufusa, Kali or Ganesha to fully researched status because the shared evidence limitations above remain explicit. The formal batch counts therefore remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding, and 113/205 overall coverage.
+
+**Next exact profile range:** continue the same checklist reconciliation with the level-51–52 profiles Pabilsag, Lachesis, Quetzalcoatl, Skadi and Cerberus. Preserve Yatsufusa's level conflict and all shared limitations; do not start the level-71+ range until the 49–70 batch is actually closed.
