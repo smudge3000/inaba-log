@@ -1,3 +1,7 @@
+## Persona Database evidence follow-up — 2026-12-04
+
+The registered MTWildwood Tam Lin page now loads and its P4G section lists Enduring Soul at level 59, corroborating the ArcanaFuse profile page for that specific progression entry. See section 80.6 of PERSONA_DATABASE_RESEARCH.md. This does not resolve the remaining shared evidence blockers or change the 0/226 full-acceptance status. No new source discovery or implementation work.
+
 ## Current Persona Database research track — 2026-12-04
 
 The authorized target is **226 individual Persona forms**: 205 standalone Golden demon records plus 21 party-member evolution forms. All 205 standalone profiles have structured profile-level reconciliation in sections 57–76; all 21 party forms have source-based profile notes in sections 69 and 78. This is profile-level research, not final full-profile acceptance.
