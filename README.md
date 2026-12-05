@@ -1175,3 +1175,6 @@ The user-authorized presentation pass is complete on `research/full-game-databas
 **Still outstanding:** physical-device/touch review, keyboard-only traversal and screen-reader QA. These are not represented as completed by the automated browser checks.
 
 The published side-by-side preview remains v0.8.29; production root remains v0.8.25. No deployment, merge or promotion was performed. PR #87 remains untouched. No source discovery, canonical game-data changes or save-schema changes were made in this presentation pass.
+
+
+**Final documentation-head verification:** Actions #2711 [run 47565617655](https://github.com/smudge3000/p0gger0n1/actions/runs/47565617655) also passed on the exact documentation HEAD `9b67d83e78b3189e4f0ad99b01e634ef147c6d19`: smoke **1126/1126**, preview integrity **24 scripts / 30 offline assets**, and desktop/mobile browser QA both succeeded. No application code changed in that documentation-only commit.

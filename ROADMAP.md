@@ -2225,3 +2225,6 @@ The targeted Q1–15 follow-up is documented in QUEST_RESEARCH_AUDIT.md and ITEM
 **Automated verification:** Actions #2710 [run 47565401565](https://github.com/smudge3000/p0gger0n1/actions/runs/47565401565) passed 1126/1126 smoke checks, preview integrity (24 scripts / 30 offline assets), and desktop/mobile browser QA including navigation, Calendar, Combat, Daily Plan, Quest Journal, Inventory, Rescue Tracker, save persistence and offline reload.
 
 **Remaining before any release decision:** manual physical-device/touch review, full keyboard traversal and screen-reader review. The candidate `preview/v0.8.30/` exists only on this research branch. The published preview is still v0.8.29 and production root is v0.8.25. Do not merge the research branch wholesale or deploy without separate user authorization. PR #87 remains untouched.
+
+
+**Final documentation-head verification:** Actions #2711 [run 47565617655](https://github.com/smudge3000/p0gger0n1/actions/runs/47565617655) also passed on the exact documentation HEAD `9b67d83e78b3189e4f0ad99b01e634ef147c6d19`: smoke **1126/1126**, preview integrity **24 scripts / 30 offline assets**, and desktop/mobile browser QA both succeeded. No application code changed in that documentation-only commit.
