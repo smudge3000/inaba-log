@@ -3555,3 +3555,77 @@ Category compatibility is not proof that an individual skill will be offered in 
 **Audit disposition:** all six profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression, with Jatayu's naming difference retained. Card and fusion crosswalks are reconciled. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
 
 **Next exact profile range:** continue in ascending base-level order with Nebiros and Siegfried (level 63), followed by Cybele and Loki (level 64). This sequence is taken from the pinned Golden roster, not from skill-card donor levels. Preserve the shared evidence boundaries and Loki's Fool Rank-10/triple-fusion restrictions.
+
+
+## 64. Level 63–64 profile reconciliation — Nebiros, Siegfried, Cybele and Loki (2026-12-04)
+
+This pass continues in ascending base-level order using the pinned Golden data, registered MTWildwood/VelvetCalc P4G pages, and existing card, fusion, acquisition and inheritance research. Loki's completed triple-fusion algorithm work is reused without regenerating its candidate set.
+
+### 64.1 Identity, stats, growth and affinities
+
+| Persona | Arcana / level | Inheritance | Base stats (St/Ma/En/Ag/Lu) | Growth steps (St/Ma/En/Ag/Lu) | Eight raw resistance positions |
+|---|---|---|---|---|---|
+| Nebiros | Hermit / 63 | Ailment | 38 / 47 / 39 / 40 / 32 | 15 / 20 / 15 / 20 / 10 | `-r-wswn-` |
+| Siegfried | Strength / 63 | Physical | 48 / 36 / 41 / 38 / 33 | 20 / 15 / 20 / 15 / 15 | `n-s-wSS-` |
+| Cybele | Lovers / 64 | Recovery | 41 / 47 / 37 / 39 / 35 | 15 / 20 / 15 / 15 / 20 | `-snw-SS-` |
+| Loki | Fool / 64 | Ice | 48 / 50 / 31 / 47 / 23 | 20 / 15 / 10 / 20 / 10 | `-wd--Sn-` |
+
+The pinned Golden records, MTWildwood P4G sections and VelvetCalc P4G pages agree on base stats, level, Arcana and seven gameplay affinities. Growth-step vectors are extracted from the pinned `steps` arrays and are not independently corroborated by the profile pages. The eighth raw resistance position is Almighty and remains separate from the seven ordinary affinities.
+
+### 64.2 Natural skill progression and Golden-specific changes
+
+| Persona | Initial skills | Natural learned skills |
+|---|---|---|
+| Nebiros | Mamudoon; Agidyne; Dekaja | 65 Mind Charge; 67 Mudo Boost; 69 Null Light; 70 Spell Master |
+| Siegfried | Akasha Arts; Power Charge; Masukukaja | 65 High Counter; 67 Regenerate 3; 68 Rainy Death; 70 God's Hand |
+| Cybele | Mediarama; Vicious Strike; Recarm | 67 Myriad Arrows; 68 Samarecarm; 70 Mediarahan |
+| Loki | Bufudyne; Rakukaja; Sharp Student | 66 Ice Amp; 67 High Counter; 68 Mabufudyne; 69 Null Fire; 70 Niflheim |
+
+Golden-specific natural-skill change in this group:
+
+- **Nebiros — Mamudoon:** Dark instant-kill chance changes from 40% in base P4 to 60% in Golden.
+
+No other natural skill in these four profiles appears in the 17-skill Golden override list.
+
+### 64.3 Skill Card crosswalk
+
+This reuses section 52.4. A Chagall donor is not necessarily the first acquisition route.
+
+| Persona | Card-listed natural skills (price / rank / Chagall donor) | No-card row |
+|---|---|---|
+| Nebiros | Mamudoon ¥60,000/R7/Nebiros 63; Agidyne ¥50,000/R6/Mara 62; Dekaja ¥25,000/R4/Mokoi 14; Mind Charge ¥90,000/R8/Alice 77; Mudo Boost ¥50,000/R6/Mot 50; Spell Master ¥120,000/R9/Shiva 83 | Null Light |
+| Siegfried | Akasha Arts ¥80,000/R9/Melchizedek 66; Power Charge ¥90,000/R8/Yoshitsune 75; Masukukaja ¥25,000/R4/Quetzalcoatl 51; High Counter ¥50,000/R6/Uriel 60; Regenerate 3 ¥90,000/R8/Vishnu 75; Rainy Death ¥70,000/R8/Siegfried 68; God's Hand ¥150,000/R10/Ardha 90 | None |
+| Cybele | Mediarama ¥70,000/R6/Undine 36; Vicious Strike ¥50,000/R6/Cybele 64; Recarm ¥20,000/R3/Queen Mab 26; Myriad Arrows ¥70,000/R8/Mahakala 78; Samarecarm ¥60,000/R6/Kohryu 76; Mediarahan ¥100,000/R9/Ishtar 71 | None |
+| Loki | Bufudyne ¥50,000/R6/Hariti 59; Rakukaja ¥5,000/R1/Shiisaa 22; Sharp Student ¥5,000/R1/Loki 64; Ice Amp ¥80,000/R7/Skadi 56; High Counter ¥50,000/R6/Uriel 60; Mabufudyne ¥60,000/R7/Byakko 68 | Null Fire; Niflheim |
+
+“No-card” means no row in the registered comprehensive card catalogue, not direct North American Switch observation.
+
+### 64.4 Fusion, unlock and roster availability
+
+| Persona | Fusion classification | Recipe evidence | Registered roster availability |
+|---|---|---|---|
+| Nebiros | Normal fusion | 152 two-Persona pairs; easiest displayed pair Abaddon + Kumbhanda; protagonist level 63 minimum | Magatsu Inaba; Hollow Forest |
+| Siegfried | Normal fusion | 265 two-Persona pairs; easiest displayed pair Narasimha + Kin-Ki; protagonist level 63 minimum | Magatsu Inaba; Hollow Forest |
+| Cybele | Normal fusion | 188 two-Persona pairs; easiest displayed pair Lachesis + Sui-Ki; protagonist level 64 minimum | Fusion |
+| Loki | Fool Rank-10 reward; special triple fusion | No two-Persona recipe. Reuse the existing 22,838 algorithm-derived triple-fusion candidates and 25 lowest-level examples; protagonist level 64 minimum; Fool Social Link Rank 10 required | Fool Rank 10 / triple fusion |
+
+The complete derived 49–55 normal recipe set remains in `PERSONA_FUSION_RECIPE_RESEARCH_49_55.md`; no recipe pairs were regenerated. Loki's candidate set is algorithm-derived and is not independent North American Switch verification. Do not present all 22,838 candidates as confirmed in-game recipes.
+
+Cybele is a normal-fusion Persona. Do not apply Ishtar's Lovers Rank-10 gate to Cybele; the Lovers Arcana association alone does not establish that gate.
+
+Nebiros is omitted from the registered GameFAQs Vita Shuffle Time pool list. That omission is not negative evidence and does not override the Golden roster's Magatsu Inaba/Hollow Forest classification.
+
+### 64.5 Inheritance-category screen and remaining evidence gaps
+
+| Persona | Category-screen result | Interpretation |
+|---|---|---|
+| Nebiros | Not available | Ailment inheritance has no row in the registered English P4G matrix; all seven skill occurrences remain unresolved |
+| Siegfried | 7/7 category-compatible | Category result only |
+| Cybele | 4/6 category-compatible; Vicious Strike and Myriad Arrows are blocked by the Recovery row | Category result only |
+| Loki | 8/8 category-compatible | Category result only |
+
+Category compatibility is not proof that an individual skill will be offered in a particular fusion. Nebiros's missing Ailment row is a shared matrix gap, not evidence that its skills cannot be inherited.
+
+**Audit disposition:** all four profiles have matching structured data and registered profile-page evidence for identity, stats, affinities and natural skill progression. Card and fusion records are reconciled. Nebiros remains unclassifiable in the category matrix; Cybele's two blocked skills remain category-level exclusions; Loki retains its algorithm-only triple-fusion evidence. None is promoted to fully researched status because the shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain. Formal batch counts remain unchanged: 0 complete, 19 partially reviewed roster rows, 39 row-level full audits outstanding, 41 individual-form audits outstanding and 113/205 overall coverage.
+
+**Next exact profile range:** continue with Atropos and Barong (level 65), followed by Hell Biker and Melchizedek (level 66). Preserve Loki's unlock/algorithm limitations and Nebiros's Ailment matrix gap.
