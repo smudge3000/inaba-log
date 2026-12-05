@@ -107,6 +107,8 @@ async function goMobile(page, name) {
     assert.equal(await page.locator('details.daily-plan-more-details').first().evaluate(el => el.open), false, 'secondary datebook reference material starts collapsed');
     assert.ok(await page.locator('details.daily-plan-priorities').count() > 0, 'suggested checks remain available in a disclosure');
     assert.equal(await page.locator('details.daily-plan-priorities').first().evaluate(el => el.open), false, 'suggested checks start collapsed');
+    assert.ok(await page.locator('details.daily-plan-candidate-accordion').count() >= 2, 'Afternoon and Evening candidate lists remain available');
+    assert.equal(await page.locator('details.daily-plan-candidate-accordion').evaluateAll(els => els.some(el => el.open)), false, 'Afternoon and Evening candidate lists start collapsed');
     assert.equal(await page.locator('details.daily-plan-secondary').first().evaluate(el => el.open), false, 'long-term progress/reference material starts collapsed');
     await page.screenshot({ path: path.join(output, 'desktop-daily-plan.png'), fullPage: true });
     await page.locator('#date').fill('2011-06-01');
@@ -178,6 +180,7 @@ async function goMobile(page, name) {
     assert.ok(await mobilePage.locator('details.daily-plan-secondary').count() > 0, 'mobile Daily Plan keeps secondary planning material available');
     assert.equal(await mobilePage.locator('#main h3').filter({ hasText: 'What is happening' }).count(), 0, 'mobile Daily Plan does not show an empty datebook placeholder');
     assert.equal(await mobilePage.locator('details.daily-plan-secondary').first().evaluate(el => el.open), false, 'mobile secondary planning details start collapsed');
+    assert.equal(await mobilePage.locator('details.daily-plan-candidate-accordion').evaluateAll(els => els.some(el => el.open)), false, 'mobile Afternoon and Evening candidate lists start collapsed');
     assert.ok(await mobilePage.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), 'mobile Daily Plan has no horizontal overflow');
     await mobilePage.screenshot({ path: path.join(output, 'mobile-daily-plan.png'), fullPage: true });
     await goMobile(mobilePage, 'Quests');
