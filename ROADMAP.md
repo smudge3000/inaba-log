@@ -10,9 +10,9 @@ Reuse section 56's pinned Aqiu384 baseline, section 76's final standalone reconc
 
 # December 2011 closure — 2026-12-04
 
-## Persona 49–70 current evidence gate — 2026-12-04
+## Historical Persona 49–70 evidence checkpoint — 2026-12-04 (superseded 2026-12-05)
 
-## Persona 49–70 structured bulk cross-check — 2026-12-04
+## Historical Persona 49–70 structured cross-check — 2026-12-04
 
 The already-registered Megaten Fusion Tool data repository has now been extracted in one pass for all **57 standalone Personas** in this batch. It contains all 145 distinct natural skill names, with 17 Golden override rows applicable to the batch. The registered full Skill Cards catalogue shows 124 card rows and 21 no-row natural skills; the per-Persona no-card list and the 12 index-only skill definitions are recorded in section 52 of PERSONA_DATABASE_RESEARCH.md. The three fixed special recipes match the existing records.
 
@@ -21,7 +21,7 @@ This is additional structured evidence, not direct Switch verification. The norm
 ---
 
 
-The corrected denominator is **58 roster rows / 60 individual forms**. Current status remains **0 complete, 19 partial rows, 39 row audits not started and 41 individual-form audits not started**; overall coverage is **113/205**. Section 50 of PERSONA_DATABASE_RESEARCH.md reconciles Loki, the 23 Rank-10 rewards and seven party-member evolution chains without double-counting. Section 51 records the English-source limit on per-skill inheritance exceptions. Reuse existing profile, recipe, natural-skill and card evidence; continue only outstanding checklist fields. Do not begin levels 71–100 or UI work until this batch passes.
+The corrected denominator is **58 roster rows / 60 individual forms**. Current status remains **0 complete, 19 partial rows, 39 row audits not started and 41 individual-form audits not started**; overall coverage is **113/205**. Section 50 of PERSONA_DATABASE_RESEARCH.md reconciles Loki, the 23 Rank-10 rewards and seven party-member evolution chains without double-counting. Section 51 records the English-source limit on per-skill inheritance exceptions. Reuse existing profile, recipe, natural-skill and card evidence; continue only outstanding checklist fields. Historical gate superseded by the current handoff: levels 71–93 have since been reconciled. Continue the party evolution-chain audit; the research-only restriction on app/UI changes remains in force.
 
 ---
 
@@ -2001,7 +2001,7 @@ The 55/56 ArcanaFuse-versus-VelvetCalc comparison covers base stats, listed affi
 
 ## Persona research checkpoint — 2026-12-05
 
-A registered English P4G inheritance reference was rechecked and the Golden inherited-skill selection limits were recorded in section 48 of PERSONA_DATABASE_RESEARCH.md: 1/2/3/4/5 selectable skills for 0–5/6–8/9–11/12–23/24+ distinct ingredient skills. This clarifies the mechanics needed for worked fusion audits but does not resolve per-skill exceptions or the missing English Ailment inheritance row. No Persona profile is promoted. Continue the existing 49–70 batch only; 71–100 and UI work remain gated behind full 49–70 completion.
+A registered English P4G inheritance reference was rechecked and the Golden inherited-skill selection limits were recorded in section 48 of PERSONA_DATABASE_RESEARCH.md: 1/2/3/4/5 selectable skills for 0–5/6–8/9–11/12–23/24+ distinct ingredient skills. This clarifies the mechanics needed for worked fusion audits but does not resolve per-skill exceptions or the missing English Ailment inheritance row. No Persona profile is promoted. Historical instruction superseded by the current handoff at the top of this roadmap: levels 71–93 have since been reconciled. Continue with the six remaining party evolution chains.
 
 
 ## Persona research update — 2026-12-05 (profile-level card crosswalk)
