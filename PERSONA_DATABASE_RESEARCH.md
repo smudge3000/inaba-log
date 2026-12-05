@@ -4063,3 +4063,98 @@ These are grouped party identities with alternate forms, not additional standalo
 ### 70.3 Next exact standalone batch
 
 Continue in ascending base-level order with Ishtar and Vasuki (level 71), then Alice, Atavaka, Michael and Norn (level 72). Reuse the pinned Golden data and existing research. Do not regenerate completed fusion recipes or start any Persona above level 100.
+
+
+## 71. Level 71–72 profile reconciliation — Ishtar, Vasuki, Alice, Atavaka, Michael and Norn (2026-12-04)
+
+This begins the final standalone level band using the pinned Golden data and registered MTWildwood/VelvetCalc P4G pages. Ishtar and Norn's Rank-10 unlocks, Alice and Norn's special fusions, and the profile-page affinity disagreements are retained.
+
+### 71.1 Identity, stats, growth and affinities
+
+| Persona | Arcana / level | Inheritance | Base stats (St/Ma/En/Ag/Lu) | Growth steps (St/Ma/En/Ag/Lu) | Eight raw resistance positions |
+|---|---|---|---|---|---|
+| Ishtar | Lovers / 71 | Recovery | 46 / 44 / 33 / 48 / 49 | 10 / 15 / 15 / 20 / 15 | `---nwSS-` |
+| Vasuki | Hanged / 71 | Light | 48 / 47 / 50 / 40 / 35 | 20 / 15 / 20 / 10 / 10 | `--sn-Sw-` |
+| Alice | Death / 72 | Dark | 39 / 56 / 33 / 45 / 44 | 15 / 20 / 10 / 20 / 20 | `-----wr-` |
+| Atavaka | Chariot / 72 | Light | 50 / 41 / 43 / 41 / 48 | 20 / 15 / 15 / 15 / 20 | `n-w--nS-` |
+| Michael | Judgement / 72 | Physical | 45 / 42 / 43 / 48 / 45 | 20 / 15 / 15 / 15 / 20 | `sn--wnS-` |
+| Norn | Fortune / 72 | Wind | 42 / 53 / 31 / 48 / 46 | 15 / 20 / 10 / 20 / 20 | `--swdSS-` |
+
+The pinned Golden records, VelvetCalc P4G pages and MTWildwood P4G sections agree on base stats, level, Arcana and natural skill progression. Growth-step vectors are extracted from the pinned `steps` arrays and are not independently corroborated by profile pages.
+
+**Affinity disagreements — preserve both sources:**
+
+- **Ishtar:** pinned JSON and VelvetCalc show Light and Dark resistance; MTWildwood shows both as neutral.
+- **Atavaka:** pinned JSON and VelvetCalc show Dark resistance; MTWildwood shows Dark as neutral.
+- **Michael:** pinned JSON and VelvetCalc show Dark resistance; MTWildwood shows Dark as neutral.
+- **Norn:** pinned JSON and VelvetCalc show Light and Dark resistance; MTWildwood shows both as neutral.
+
+Other displayed affinities agree. Do not silently select one profile source or treat VelvetCalc and the pinned Fusion Tool JSON as independent provenance.
+
+### 71.2 Natural skill progression and Golden-specific changes
+
+| Persona | Initial skills | Natural learned skills |
+|---|---|---|
+| Ishtar | Mediarahan; Samarecarm; Mutudi | 73 Maziodyne; 75 Amrita; 76 Spell Master; 77 Absorb Wind; 78 Salvation |
+| Vasuki | Hamaon; Virus Wave | 73 Null Poison; 74 High Counter; 75 Evade Wind; 76 Mahamaon; 77 Ziodyne |
+| Alice | Mamudoon; Mudo Boost; Dekunda | 75 Endure Light; 76 Megidola; 77 Mind Charge; 79 Die for Me! |
+| Atavaka | Mahamaon; Diarahan; Amrita | 74 Brave Blade; 75 Megidolaon; 76 Mind Charge; 79 Arms Master |
+| Michael | Vorpal Blade; Megidola; Hamaon | 74 Megidolaon; 75 Mahamaon; 76 Repel Dark; 79 Heaven's Blade |
+| Norn | Magarudyne; Garudyne; Diarahan | 74 Auto-Masuku; 75 Invigorate 3; 76 Wind Amp; 77 Insta-Heal; 79 Debilitate |
+
+Golden-specific natural-skill changes already documented in section 52.3.1:
+
+- **Vasuki — Virus Wave:** Poison chance changes from 25% in base P4 to 55% in Golden.
+- **Alice — Mamudoon:** Dark instant-kill chance changes from 40% to 60%.
+- **Atavaka — Mahamaon:** Light instant-kill chance changes from 40% to 60%.
+- **Michael — Megidola:** SP cost changes from 32 to 24.
+- **Michael — Megidolaon:** SP cost changes from 60 to 38.
+
+No natural skill in Ishtar or Norn's listed progression appears in the 17-skill Golden override list.
+
+### 71.3 Skill Card crosswalk
+
+This reuses section 52.4. Shuffle Time-only and Chagall-only rows are distinguished from skills with no card.
+
+| Persona | Card-listed natural skills (price / rank / Chagall donor) | No-card / special acquisition rows |
+|---|---|---|
+| Ishtar | Mediarahan ¥100,000/R9/Ishtar 71; Samarecarm ¥60,000/R6/Kohryu 76; Maziodyne ¥60,000/R7/Kartikeya 67; Amrita ¥40,000/R5/Scathach 81; Spell Master ¥120,000/R9/Shiva 83; Absorb Wind ¥300,000/R10/Horus 73 | Mutudi; Salvation: no card rows |
+| Vasuki | Hamaon ¥50,000/R6/Throne 49; Virus Wave ¥60,000/R7/Tzitzimitl 70; Null Poison ¥25,000/R4/Shuffle Time only; High Counter ¥50,000/R6/Uriel 60; Evade Wind ¥50,000/R5/Vasuki 75; Mahamaon ¥60,000/R7/Anubis 64; Ziodyne ¥50,000/R6/Tam Lin 53 | None |
+| Alice | Mamudoon ¥60,000/R7/Nebiros 63; Mudo Boost ¥50,000/R6/Mot 50; Dekunda ¥25,000/R4/Senri 10; Endure Light ¥50,000/R6/Belial 71; Megidola ¥70,000/R8/Decarabia 50; Mind Charge ¥90,000/R8/Alice 77 | Die for Me!: no card row |
+| Atavaka | Mahamaon ¥60,000/R7/Anubis 64; Diarahan ¥70,000/R6/Kikuri-Hime 52; Amrita ¥40,000/R5/Scathach 81; Brave Blade ¥80,000/R8/Atavaka 74; Megidolaon ¥120,000/R10/Metatron 86; Mind Charge ¥90,000/R8/Alice 77; Arms Master ¥120,000/R9/Futsunushi 85 | None |
+| Michael | Vorpal Blade ¥150,000/R10/Zaou-Gongen 96; Megidola ¥70,000/R8/Decarabia 50; Hamaon ¥50,000/R6/Throne 49; Megidolaon ¥120,000/R10/Metatron 86; Mahamaon ¥60,000/R7/Anubis 64 | Repel Dark; Heaven's Blade: no card rows |
+| Norn | Magarudyne ¥60,000/R7/Jatayu 66; Garudyne ¥50,000/R6/Garuda 57; Diarahan ¥70,000/R6/Kikuri-Hime 52; Auto-Masuku ¥80,000/R9/Kingu 58; Invigorate 3 ¥90,000/R8/Satan 78; Wind Amp ¥80,000/R7/Odin 76 | Insta-Heal: no card row; Debilitate ¥200,000/Chagall only/no Shuffle Time rank |
+
+“No-card” means no row in the registered comprehensive card catalogue, not direct North American Switch observation. Vasuki's Null Poison is Shuffle Time-only; Norn's Debilitate is Chagall-only.
+
+### 71.4 Fusion, unlock and roster availability
+
+| Persona | Fusion classification | Recipe evidence | Unlock / availability |
+|---|---|---|---|
+| Ishtar | Normal fusion | 155 two-Persona pairs; easiest displayed pair Atropos + Barong; protagonist level 71 minimum | Lovers Rank 10 required |
+| Vasuki | Normal fusion | 74 two-Persona pairs; easiest displayed pair Cybele + Seth; protagonist level 71 minimum | No separate Social Link gate identified |
+| Alice | Fixed two-Persona special fusion | Belial + Nebiros; protagonist level 72 minimum | Special fusion |
+| Atavaka | Normal fusion | 168 two-Persona pairs; easiest displayed pair Baphomet + Thor; protagonist level 72 minimum | No separate Social Link gate identified |
+| Michael | Normal fusion | 4 two-Persona pairs; easiest displayed pair Anubis + Metatron; protagonist level 72 minimum | No separate Social Link gate identified |
+| Norn | Fixed three-Persona special fusion | Clotho + Lachesis + Atropos; protagonist level 72 minimum | Fortune Rank 10 required |
+
+The pinned Golden unlock map confirms Ishtar as a Lovers Rank-10 reward and Norn as a Fortune Rank-10 reward. Ishtar remains a normal-fusion Persona after the unlock; Norn remains a fixed special fusion. Alice is also a fixed special fusion, but has no separate Social Link reward gate in the pinned unlock map.
+
+No exact dungeon floor, Shuffle Time floor or guaranteed encounter route is established in this pass. Do not infer that a Persona is absent from a dungeon because the current high-level acquisition map is incomplete.
+
+### 71.5 Inheritance-category screen
+
+| Persona | Category-screen result | Interpretation |
+|---|---|---|
+| Ishtar | 8/8 category-compatible | Category result only |
+| Vasuki | 6/7 category-compatible; Null Poison is blocked by the Light row | Category result only |
+| Alice | 7/7 category-compatible | Category result only |
+| Atavaka | 7/7 category-compatible | Category result only |
+| Michael | 7/7 category-compatible | Category result only |
+| Norn | 8/8 category-compatible | Category result only |
+
+Category compatibility is not proof that an individual skill will be offered in a particular fusion. Preserve Vasuki's Null Poison exclusion separately from its natural progression.
+
+**Audit disposition:** all six profiles have matching structured data and registered profile-page evidence for identity, stats and natural progression, with four affinity disagreements preserved. Card crosswalks, normal/special fusion classification and the two Rank-10 unlocks are reconciled. No exact dungeon availability is claimed. None is promoted to fully researched status because shared platform, encounter-floor, growth corroboration and individual-skill inheritance limits remain.
+
+**Next exact profile range:** continue in ascending base-level order with Sraosha and Saturnus (level 74–75), then Shiva, Satan and Scathach (levels 76–82). Use the pinned roster for exact order; do not pull high-level skill-card donors into the Persona queue.
