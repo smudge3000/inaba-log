@@ -1636,6 +1636,39 @@ check("One-hand area selector updates the active dungeon without changing saved 
 spoilerAuditApp.go("Calendar");
 
 
+
+const questMarkupCandidate=a.quests.find(q=>a.questItemDependencies?.[q[0]]?.items?.length&&!a.spoilerFar(q[2]));
+const questMarkupHtml=questMarkupCandidate?a.questItemDependencyHtml(questMarkupCandidate):"";
+check("Quest item and acquisition descriptions render safe formatted text instead of escaped HTML",!!questMarkupCandidate&&questMarkupHtml.includes('<span data-visible-identity-name="true">')&&!questMarkupHtml.includes('&lt;span'));
+
+const rescueProgressBeforeUiCheck=JSON.stringify(a.state.rescueProgress||{});
+const legacyRescueBeforeUiCheck=a.state.rescued;
+a.state.rescueProgress={};
+a.state.rescued=false;
+a.setDate("2011-06-01");
+check("Top dashboard rescue indicator summarizes all six tracker records",a.today().includes('<span>Rescues</span><b>0/6</b>'));
+a.saveRescueStage("2011-06-04","rescued",true);
+check("Top dashboard rescue indicator updates from the same saved completion state as the full tracker",a.today().includes('<span>Rescues</span><b>1/6</b>'));
+a.state.rescueProgress=JSON.parse(rescueProgressBeforeUiCheck);
+a.state.rescued=legacyRescueBeforeUiCheck;
+
+const sourceRecord=a.mayCalendarData["2011-05-23"],oldAvailabilitySource=sourceRecord.availabilitySource,oldAvailabilityNotes=sourceRecord.availabilityNotes;
+sourceRecord.availabilitySource="Test schedule source";
+sourceRecord.availabilityNotes="Test schedule note";
+const sourceDisclosure=a.dailyPlanSlotEditor("2011-05-23","Afternoon",sourceRecord);
+check("Afternoon/evening schedule provenance is available in a collapsed disclosure",sourceDisclosure.includes('<details class="daily-plan-accordion daily-plan-source-note"><summary>Schedule source:</summary>')&&!sourceDisclosure.includes('<b>Schedule source:</b>'));
+sourceRecord.availabilitySource=oldAvailabilitySource;
+sourceRecord.availabilityNotes=oldAvailabilityNotes;
+
+const activityRecord=sourceRecord,oldInteractions=activityRecord.interactions;
+activityRecord.interactions=[["Test activity event","Shichiri Beach","Special event","A date-specific activity."]];
+a.setDate("2011-05-23");
+const activityPlanHtml=a.dailyPlanDatebookContent("2011-05-23");
+check("Date-specific activities are promoted above secondary Daily Plan reference material",activityPlanHtml.includes("<h4>Activities today</h4>")&&activityPlanHtml.indexOf("Test activity event")<activityPlanHtml.indexOf("More for this date"));
+activityRecord.interactions=oldInteractions;
+const compactPlanHtml=a.dailyPlanner();
+check("Secondary progress and long-term reference blocks are tucked into a collapsed Daily Plan section",compactPlanHtml.includes("<summary>My progress and longer-term planning</summary>")&&compactPlanHtml.includes("<summary>More for this date · reminders, quests and reference notes</summary>"));
+
 const failed=checks.filter(x=>!x.ok);
 console.log(JSON.stringify({passed:checks.length-failed.length,total:checks.length,failed},null,2));
 if(failed.length)throw Error('Smoke tests failed');
