@@ -1682,6 +1682,7 @@ check("Overview leads with a save-informed next action and reason",overviewActio
 const activitySlotHtml=a.dailyPlanSlotEditor("2011-05-23","Afternoon",a.mayCalendarData["2011-05-23"]);
 check("Daily Plan exposes the activity checklist by default",activitySlotHtml.includes('class="daily-plan-accordion daily-plan-candidate-accordion" open')&&activitySlotHtml.includes("Activity checklist"));
 check("Activity checklist progress has accessible progressbar semantics",activitySlotHtml.includes('role="progressbar"')&&activitySlotHtml.includes('aria-label="Afternoon activity checklist progress"')&&activitySlotHtml.includes("completed"));
+check("Daily Plan activity checkboxes have item-specific accessible names",activitySlotHtml.includes('aria-label="Mark ')&&activitySlotHtml.includes("complete for ")&&activitySlotHtml.includes("(Afternoon)"));
 a.setDate("2011-06-01");
 const rescueDashboard=a.rescueDashboardCard();
 check("Rescue summary includes a labelled progress meter beside its deadline",rescueDashboard.includes('role="progressbar"')&&rescueDashboard.includes('aria-label="Confirmed rescue progress"')&&rescueDashboard.includes("Next deadline"));
