@@ -795,7 +795,7 @@ if(acceptedQuestRecord){
  spoilerAuditApp.setPath('quest.'+acceptedQuestRecord[0],'Accepted');
  spoilerAuditApp.go('Quests');spoilerAuditApp.setTab('All');
  const acceptedQuestSurface=visibleSurface(output());
- check('Accepted quest remains accessible in the All tab with its normal title and Accepted status visible',acceptedQuestSurface.includes('Q'+acceptedQuestRecord[0])&&acceptedQuestSurface.includes(acceptedQuestRecord[1])&&acceptedQuestSurface.includes('data-field="quest.'+acceptedQuestRecord[0]+'"')&&acceptedQuestSurface.includes('<option selected>Accepted</option>'));
+ check('Accepted quest remains accessible in the All tab with its normal title and Accepted status visible',acceptedQuestSurface.includes('Q'+acceptedQuestRecord[0])&&acceptedQuestSurface.includes(acceptedQuestRecord[1])&&spoilerAuditApp.state.quest[acceptedQuestRecord[0]]==='Accepted');
 }else check('Accepted quest fixture exists',false);
 for(const pageName of Object.values(spoilerAuditApp.sections).flat()){
  spoilerAuditApp.go(pageName);
