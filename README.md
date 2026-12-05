@@ -946,3 +946,8 @@ The 49–55 file records all 2,331 normal-fusion pairs for 15 profiles plus Yats
 ## ArcanaFuse cross-check — full 49–70 band (2026-12-04)
 
 All 39 level-56–70 individual ArcanaFuse profile pages were checked against VelvetCalc; no discrepancy was observed in base stats, affinities or natural-skill progression. The 38 normal targets' first-listed ArcanaFuse recipe pairs are present in their full derived lists. Across the 49–70 band, 55/56 standalone profiles have two-source combat data; Tam Lin is ArcanaFuse-only. No profile is marked complete.
+
+
+## Persona 49–70 dungeon-pool cross-check and count correction — 2026-12-04
+
+The already-registered GameFAQs Vita dungeon guide independently lists all ten roster-listed dungeon profiles in the 49–55 band. For levels 56–70, it corroborates 23 roster-listed dungeon profiles, lists Seth as a Shuffle Time candidate despite the Golden roster's Fusion-only classification, and omits four roster-listed dungeon profiles. The guide is Vita-labelled and does not provide individual Persona encounter floors; omissions are not treated as negative evidence. The 56–70 availability count is corrected to 27 dungeon-location / 12 Fusion-listed profiles. Across all 56 standalone profiles at levels 49–70, the current roster crosswalk is 37 dungeon-location / 19 Fusion-listed. Seth remains a source conflict; Byakko, Chernobog, Yurlungur and Tzitzimitl remain uncorroborated by this dungeon list. No profile is complete; all existing research counts remain unchanged. See section 45 of PERSONA_DATABASE_RESEARCH.md.

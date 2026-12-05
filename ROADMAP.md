@@ -1941,7 +1941,7 @@ Category-level inheritance eligibility is mapped for 37/39 profiles from the reg
 
 ## Persona acquisition-route update — 2026-12-04
 
-Source-level availability is mapped for all 39 profiles: 26 dungeon-available, 13 Fusion-listed. Recipe counts/easiest pairs and the fixed Trumpeter special fusion remain in section 22. No floor-level encounter data is supplied by the roster source. Full recipe-pair and direct Switch validation remain open.
+Source-level availability is mapped for all 39 profiles: 27 dungeon-available, 12 Fusion-listed. The registered GameFAQs Vita dungeon guide corroborates 23 of the 27 dungeon-location profiles, lists Seth as a conflicting Shuffle Time candidate, and omits four roster-listed profiles; see section 45 of PERSONA_DATABASE_RESEARCH.md. Recipe counts/easiest pairs and the fixed Trumpeter special fusion remain in section 22. No floor-level encounter data is supplied by the roster source. Full recipe-pair and direct Switch validation remain open.
 
 
 ## Level-56–70 fusion recipe research — 2026-12-04
@@ -1962,3 +1962,8 @@ Full derived recipe pairs are now documented for 15 normal-fusion profiles at le
 ## ArcanaFuse cross-check — full 49–70 band (2026-12-04)
 
 The 39 level-56–70 ArcanaFuse profile pages were checked against VelvetCalc with no observed base-stat, affinity or natural-skill progression discrepancies. All 38 normal targets' first-listed ArcanaFuse recipe pairs appear in the derived lists. Across levels 49–70, 55/56 standalone profiles have two-source combat data; Tam Lin remains single-source. Direct Switch validation and the three recipe-formula conflicts remain open.
+
+
+## Persona 49–70 dungeon-pool cross-check — 2026-12-04
+
+The registered GameFAQs Vita dungeon guide corroborates all ten dungeon-location profiles in the 49–55 band and 23 of 27 dungeon-location profiles in the 56–70 band. It lists Seth as a Shuffle Time candidate although the Golden roster says Fusion, and omits Byakko, Chernobog, Yurlungur and Tzitzimitl. These omissions are not negative evidence; the guide is Vita-labelled and does not provide Persona-specific encounter floors. Corrected roster counts: 27 dungeon-location / 12 Fusion-listed for levels 56–70; 37 / 19 across the full 49–70 standalone band. The 0 complete / 18 partial / 39 row audits / 41 individual-form audits / 113-of-205 counts are unchanged. See section 45 of PERSONA_DATABASE_RESEARCH.md. No canonical data or app code changed.

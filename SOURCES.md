@@ -3688,3 +3688,10 @@ The registered English P4G Persona roster now supplies location/progression clas
 ## ArcanaFuse individual profile cross-check — 49–70 (2026-12-04)
 
 The registered ArcanaFuse P4G Persona Database / Persona List links to individual profile pages. All 17 level-49–55 pages and all 39 level-56–70 pages were opened. Across the 56 standalone profiles, 55 match VelvetCalc on base stats, listed affinities and visible natural-skill progression; Tam Lin is ArcanaFuse-only because its VelvetCalc profile page remains inaccessible. The 38 normal targets in the 56–70 band and all 15 normal targets in the 49–55 band also have their first-listed ArcanaFuse recipe pair present in the derived full recipe lists. Individual page links are reached from the registered ArcanaFuse Persona List.
+
+
+## Persona 49–70 GameFAQs dungeon-pool cross-check — 2026-12-04
+
+The already-registered [GameFAQs Persona 4 Golden 100% Guide (Vita), Dungeons page](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/dungeons) was directly opened on 2026-12-04. It is explicitly Vita-labelled (version 1.00, updated 2024-09-02), not direct North American Switch evidence. Its Heaven and Magatsu Inaba sections list dungeon-wide Shuffle Time Persona pools, but do not assign Persona appearances to individual floors.
+
+The Heaven list corroborates all ten roster-listed dungeon profiles in the 49–55 band. Across the 56–70 interval, the GameFAQs lists name 23 profiles that agree with the roster's dungeon-location classification, plus Seth, which the GameFAQs page lists in Magatsu Inaba while the Megami Tensei Wiki Golden roster classifies as Fusion. The roster-listed dungeon profiles Byakko, Chernobog, Yurlungur and Tzitzimitl are absent from the GameFAQs lists; omission is not treated as proof of no Shuffle Time availability. Preserve the Seth conflict and all platform limits. The existing registered IGN page was not accessible in this retrieval pass, so no tie-breaker is claimed. See section 45 of PERSONA_DATABASE_RESEARCH.md. No new source site or source class was added.

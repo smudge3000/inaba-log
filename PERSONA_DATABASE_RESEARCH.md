@@ -1930,7 +1930,7 @@ The registered English Megami Tensei Wiki page [Personas in Persona 4 Golden](ht
 | Alilat | Fusion |
 | Hachiman | Magatsu Mandala; Hollow Forest; Yomotsu Hirasaka |
 
-**Availability summary:** 26 profiles have at least one roster-listed dungeon location; 13 are listed as Fusion. The roster page does not supply floor-level encounter details, so no floors are inferred. “Fusion” is not treated as “special fusion”: the section22 table shows normal recipe counts for 38 profiles, while Trumpeter alone is recorded as a fixed six-Persona special fusion. Cybele's roster row has no Social Link Rank 10 note; the Lovers Rank 10 note belongs to Ishtar (level 71), outside this batch. The exact normal recipe counts and easiest displayed pairs remain in section 22.
+**Availability summary (count corrected 2026-12-04):** 27 profiles have at least one roster-listed dungeon location; 12 are listed as Fusion. The roster page does not supply floor-level encounter details, so no floors are inferred. “Fusion” is not treated as “special fusion”: the section22 table shows normal recipe counts for 38 profiles, while Trumpeter alone is recorded as a fixed six-Persona special fusion. Cybele's roster row has no Social Link Rank 10 note; the Lovers Rank 10 note belongs to Ishtar (level 71), outside this batch. The exact normal recipe counts and easiest displayed pairs remain in section 22.
 
 This establishes a source-level acquisition route for all 39 profiles: dungeon availability or Fusion, plus the already-recorded normal recipe/easiest pair or fixed special recipe. It does not complete full recipe-pair enumeration, fusion-level gates, Shuffle Time rank details, or direct North American Switch validation. Keep dungeon names as metadata and respect the player's spoiler boundary in any player-facing surface.
 
@@ -2008,3 +2008,30 @@ The 38 normal-fusion targets' first-listed ArcanaFuse recipe pair is present in 
 **Combined profile-source status for the full 49–70 batch:** 55 of 56 standalone profiles now have matching VelvetCalc and ArcanaFuse profile data for stats, affinities and natural skills. Tam Lin is the single-source exception: its VelvetCalc page is inaccessible, while ArcanaFuse supplies the combat profile. The grouped Fortune row remains three distinct party-evolution forms. No Persona profile is marked complete.
 
 The three high-level recipe formula differences remain open and are preserved in the 56–70 recipe file: White Rider, Belial and Hachiman have different counts under ArcanaFuse's no-fallback wording versus VelvetCalc's strongest-available fallback rule. All 38 derived lists match VelvetCalc's published counts, and all 38 first-listed ArcanaFuse recipe pairs appear in those lists. IGN was inaccessible in this retrieval pass, so the project tie-breaker could not be applied.
+
+
+## 45. GameFAQs Vita dungeon-pool cross-check — 49–70 (2026-12-04)
+
+The already-registered [GameFAQs Persona 4 Golden 100% Guide (Vita), Dungeons page](https://gamefaqs.gamespot.com/vita/641695-persona-4-golden/faqs/76145/dungeons) was directly opened and checked against the 49–70 roster. The page identifies itself as a Vita guide (version 1.00, updated 2024-09-02). Its dungeon sections contain dungeon-wide “Shuffle Time Personas” lists, separate from the floor-specific enemy tables.
+
+### Heaven pool — 49–55 band
+
+The guide lists these ten 49–55 dungeon-available profiles in Heaven: Throne, Kali, Ganesha, Pabilsag, Skadi, Cerberus, Lilith, Kin-Ki, Suzaku and Niddhoggr. All ten agree with the registered Golden roster's Heaven availability. The guide does not assign individual Shuffle Time Personas to specific floors.
+
+### 56–70 profile cross-check
+
+Across its Heaven and Magatsu Inaba Shuffle Time lists, the guide names 24 profiles in the 56–70 interval. Twenty-three agree with the roster's dungeon-location classification:
+
+Shiki-Ouji, Taowu, Garuda, Sui-Ki, Uriel, White Rider, Hariti, Mother Harlot, Daisoujou, Belphegor, Jatayu, Jinn, Nebiros, Siegfried, Barong, Thor, Melchizedek, Hell Biker, Kartikeya, Belial, Horus, Surt and Hachiman.
+
+**Source conflict — Seth:** the GameFAQs Magatsu Inaba list includes Seth as a Shuffle Time Persona, while the registered Megami Tensei Wiki Golden roster classifies Seth as Fusion. Preserve both claims. This does not prove that Seth is obtainable through Shuffle Time on North American Switch; the conflict remains unresolved, and the IGN tie-breaker was not available in this retrieval pass.
+
+**Roster-listed dungeon entries absent from these GameFAQs pools:** Byakko, Chernobog, Yurlungur and Tzitzimitl. These omissions are not evidence of ineligibility or Fusion-only status; the guide's pool lists are not treated as exhaustive negative evidence.
+
+### Corrected availability totals and limits
+
+The section 39 roster table contains **27** dungeon-location profiles and **12** Fusion-listed profiles in the 56–70 band, not 26 and 13. Combined with the 49–55 band's 10 dungeon-location and seven Fusion-listed profiles, the 56 standalone profiles across levels 49–70 comprise **37 dungeon-location profiles and 19 Fusion-listed profiles**. The three Fortune evolution forms remain separate non-normal-fusion progression forms.
+
+This cross-check improves source coverage but does not establish individual floor-level Shuffle Time conditions, encounter rates, guaranteed availability, or direct North American Nintendo Switch behavior. The Vita platform label remains explicit. The four omitted profiles and Seth disagreement remain open evidence items.
+
+**Completion effect: none.** No Persona profile is promoted to complete. Counts remain 0 complete, 18 partially reviewed roster rows, 39 row-level audits remaining, 41 individual-form audits remaining and 113/205 overall. No canonical data, application code, UI, tests or save structures changed.
