@@ -48,6 +48,11 @@ The item/acquisition audit reuses the existing registered source pool only; no s
 The crosswalk distinguishes requested/hand-in items, sale-to-unlock materials, purchased equipment, apprentice exchanges, bait, fish, garden inputs/outputs and final rewards. Source-family dependence is not independent corroboration. No direct North American Nintendo Switch observation is claimed. No omission from an incomplete or inaccessible source is treated as proof of item/shop absence.
 
 
+
+### Existing enemy-floor index limits relevant to item acquisition
+
+The registered Persona 4 Golden Wiki dungeon-floor reference is represented in data/bathhouse.js for Steamy Bathhouse. Its ten-floor lists establish encounter presence, rainy-only spawns and chest contents, not quest-item drop tables. The crosswalk compares this index with the existing Q23/Q24/Q26/Q28/Q29/Q34 quest floor claims in ITEM_ACQUISITION_RESEARCH_AUDIT.md. Notable differences: Dancing Hand is listed on Bathhouse 1F, 2F and 5F–7F, while Q34's item route says 5F–8F; Grave Beetle is listed 8F–10F while Q29's item route says 9F–10F. These are encounter-versus-item-floor comparisons, not proof of absent drops. Preserve them as evidence-type distinctions and unresolved floor questions.
+
 ## Full-game calendar date-universe research — 2026-12-02
 
 The canonical research-only definition is `data/calendar-date-universe.js`. The calendar-label envelope is April 11, 2011 through March 20, 2012 inclusive (345 labels). This is not equivalent to 345 independent free-time days: story transitions and automatic time jumps can bypass dates, and daily slots vary by story progress, dungeon clear state, route and other prerequisites.
