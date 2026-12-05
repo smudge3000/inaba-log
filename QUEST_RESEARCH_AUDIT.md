@@ -436,3 +436,69 @@ The Q20–22 chain is sequential even though all three guides place the requests
 **Open claim issues:** Q21's reward remains Antibiotic Gel in the core record and some registered evidence versus Heal Jelly in RPG Site/GameRiv; Q22's fish/feeding count differs between the full guides. Keep these conflicts visible. The sources do not establish direct North American Switch behavior.
 
 Sources rechecked: RPG Site (2020-06-17) and GameRiv (published 2023-01-26, updated 2023-11-23), both already registered in SOURCES.md and directly accessible 2026-12-05.
+
+
+## 8. Full-list availability, access and deadline handoff — Q23–69 (2026-12-05)
+
+This pass fills the remaining player-facing availability summary by reusing the two already-registered full-quest guides. It is a source-normalized handoff, not direct Switch verification and not a claim that every source establishes the first possible acceptance moment. “Listed date” below means the earliest date stated by the consulted full guides unless an existing conflict is called out. A guide's failure to list a cutoff is recorded as **no cutoff stated in these guides**, not proof that the game has no deadline.
+
+| Quest | Listed date / working date | Giver and acceptance location | Prerequisite / separate access condition | Deadline state in consulted guides |
+|---|---|---|---|---|
+| Q23 | Jun 5 | Old Woman, Samegawa Flood Plain | None stated | No cutoff stated |
+| Q24 | Jun 5 | Loud Old Man, North Shopping District | None stated | No cutoff stated |
+| Q25 | Jun 5 (GameRiv) / Jun 7 (RPG Site) | Fussy Housewife, Junes | Gardening must have started; garden seedling and harvest cycle | Date conflict; no cutoff stated |
+| Q26 | Jun 7 | Timid Female Student, Classroom 2-2 | Complete Q4 | No cutoff stated |
+| Q27 | Jul 12 | Timid Female Student, Classroom 2-2 | Complete Q26 | No cutoff stated |
+| Q28 | Jun 8 | Homely Student, Practice Building 2F | Complete Q16 | No cutoff stated |
+| Q29 | Jun 9 onward | Housewife, South Shopping District | No quest prerequisite stated | No cutoff stated |
+| Q30 | Jun 9 | Young Girl, South Shopping District | Find/visit the twin at Samegawa Riverbank | Complete before Nov 17; sources state a completion cutoff, not a separate last-acceptance date |
+| Q31 | Jun 11 | Male Student, Classroom Building 3F | Hospital Janitor job; Okina scooter access and Cleaning Uniform purchase; Mop obtained through apprentice exchange | No cutoff stated |
+| Q32 | Jun 14 | Daidara, weapon shop | Inaba Trout by fishing or the dated Tanaka offer | No cutoff stated |
+| Q33 | Jun 30 | Male Student, Practice Building 1F | Complete Q6 | No cutoff stated |
+| Q34 | Jul 3 | Avid Reader, South Shopping District | Complete Q20 | No cutoff stated |
+| Q35 | Jul 13 | Young Girl, Samegawa Riverbank | Q30 prerequisite is supported by GameRiv; RPG Site does not list it in its short entry | Complete before Nov 17; acceptance cutoff not separately established |
+| Q36 | Aug 22 | Same Young Girl, Samegawa Riverbank | Complete Q35 | Complete before Nov 17; acceptance cutoff not separately established |
+| Q37 | Jul 16 | Woman, Okina City | Scooter access to Okina; Gentleman's Tux from a locked golden chest | No cutoff stated |
+| Q38 | Jul 25 | Daidara, weapon shop | Gardening access; Barrier Corn seedling, planting and harvest | No cutoff stated |
+| Q39 | Aug 22 | Old Man, Samegawa Flood Plain | Obtain Eternal Lamp from Void Quest | No cutoff stated |
+| Q40 | Aug 9 | Avid Reader, South Shopping District | Complete Q34 | No cutoff stated |
+| Q41 | Sep 2 (RPG Site/GameRiv) | Girl in front of Theatre, Okina City | Return to school and ask Ms. Sofue, Classroom Building 2F, then report back; AstraVoy/Final Weapon's Aug 9 + Q34 claim remains a conflicting outlier | No cutoff stated |
+| Q42 | Sep 2 | Funky Student, Classroom Building 3F | Complete Q1 | No cutoff stated |
+| Q43 | Sep 5 | Girl, South Shopping District | Complete Q30; follow-up interaction with twin at Samegawa Riverbank | Complete before Nov 17; acceptance cutoff not separately established |
+| Q44 | Sep 20 | Ms. Sofue, Classroom Building 2F staircase | Complete Q17 | No cutoff stated |
+| Q45 | Sep 26 | Avid Reader, South Shopping District | Complete Q40 | No cutoff stated |
+| Q46 | Sep 28 | Homely Student, Practice Building 2F | Complete Q28 | No cutoff stated |
+| Q47 | Oct 12 (RPG Site/GameRiv) / Oct 13 in other registered listings | Woman, Okina City | Okina access; finish the Power Castle / Daidara material-to-equipment chain before Q51 | No cutoff stated; Q51 acceptance can block the required Power Rock drops |
+| Q48 | Oct 8 (RPG Site/GameRiv) / Oct 12 in other registered listings | Ms. Nakayama, Classroom Building 3F | No quest prerequisite stated | No cutoff stated |
+| Q49 | Oct 8 / Oct 12 conflict | Principal, Classroom Building 3F | No quest prerequisite stated | No cutoff stated |
+| Q50 | Oct 8 / Oct 12 conflict | Female Student, Classroom Building 1F | No quest prerequisite stated | No cutoff stated |
+| Q51 | Oct 9 (RPG Site/GameRiv) / Oct 12–13 in other registered listings | Loud Old Man, North Shopping District | Complete Q24; accepting Q51 blocks Q47's Power Rock drops while active | No cutoff stated; Q47 must be completed first |
+| Q52 | Oct 9 (RPG Site/GameRiv) / Oct 12–13 in other registered listings | Twins, Samegawa Riverbank | Q36 versus Q28 prerequisite conflict remains unresolved | Complete before Nov 17; acceptance cutoff not separately established |
+| Q53 | Oct 31 (RPG Site/GameRiv) / Nov 1 in other registered listings | Twin at Samegawa Riverbank | Complete Q52; multi-location conversation sequence | No cutoff stated; do not inherit Q52's cutoff |
+| Q54 | Nov 1 strongest working date | Woman near Police Station, Okina City | Scooter access; dog interaction/feeding sequence at Souzai Daigaku and North Shopping District; Rank 5 Understanding is reported for the multi-day interaction, not established as acceptance gate | No cutoff stated |
+| Q55 | Nov 12 | Funky Student, Classroom Building 3F | Q42 versus Q47 prerequisite conflict; retain both claims | No cutoff stated |
+| Q56 | Nov 22 (RPG Site/Final Weapon and Vita-labelled guide); Neoseeker Dec 8 mention is later, not first-date proof | Male Student, Classroom 2-2 | Q2 supported by RPG Site/GameRiv; Q1 appears in another registered source | No cutoff stated |
+| Q57 | Nov 22 | Homely Student, Practice Building 2F | Complete Q46 | No cutoff stated; reward/item wording conflict remains |
+| Q58 | Nov 22 | Male Student, Practice Building 1F | Q33 is the stronger Golden prerequisite; Q19 appears in Vita-labelled references | No cutoff stated |
+| Q59 | Nov 22 | Old Man, Samegawa Flood Plain | Complete Q39 | No cutoff stated |
+| Q60 | Jan 10 (RPG Site/GameRiv); Neoseeker Dec 12 mention is not first-date proof | Daidara, weapon shop | Guardian fish; weather/time/date conditions conflict across registered sources | No cutoff stated |
+| Q61 | Jan 10 (RPG Site/GameRiv); Neoseeker Dec 12 mention is not first-date proof | Woman from Q54, Okina City | Complete Q54; feed five different fish on five separate days | No cutoff stated |
+| Q62 | Jan 10 (RPG Site/GameRiv); Neoseeker Dec 12 mention is not first-date proof | Ms. Sofue, Classroom Building 2F staircase | Complete Q44 | No cutoff stated |
+| Q63 | Jan 10 (RPG Site/GameRiv); Neoseeker Dec 12 mention is not first-date proof | Ms. Nakayama, Classroom Building 3F | Complete Q48 | No cutoff stated |
+| Q64 | Jan 10 (RPG Site/GameRiv); Neoseeker Dec 12 mention is not first-date proof | Funky Student, Classroom Building 3F | Complete Q55 | No cutoff stated |
+| Q65 | Jan 16 | Ms. Kashiwagi, Classroom Building 1F | Quiz task; no item acquisition prerequisite stated | No cutoff stated |
+| Q66 | Jan 17 | Ms. Kashiwagi, Classroom Building 1F | Complete Q65; Daidara / apprentice exchange chain | No cutoff stated |
+| Q67 | Jan 18 | Ms. Kashiwagi, Classroom Building 1F | Complete Q66; Guardian → Mondo Stone → Animal Paw exchange chain | No cutoff stated |
+| Q68 | Jan 18 (RPG Site) / Jan 19 (GameRiv) | Ms. Kashiwagi, Classroom Building 1F | Complete Q67 | No cutoff stated |
+| Q69 | Jan 23 | Principal, Classroom Building 3F | Quiz task; no item acquisition prerequisite stated | No cutoff stated |
+
+### Interpretation and closure rules
+
+- Q23–69 now have a source-backed date/giver/location/prerequisite/deadline summary. This is sufficient to begin designing the site presentation and data relationships, but disputed values must remain visible and must not be promoted to Switch-confirmed facts.
+- The full guides explicitly state a before-November-17 **completion** cutoff for Q30, Q35, Q36 and Q43, and Q52 has a matching cutoff in the guides. The existing conservative November 16 target remains a planning recommendation. Do not invent a last acceptance date or claim that every quest in the chain expires at the same stage.
+- Q5's previously recorded acceptance/expiry ambiguity remains separate. The guide sources do not establish a general deadline for the other quests. Use a structured state such as “no cutoff stated in consulted guides” rather than a blank field or “no deadline.”
+- Q25's June 5/June 7 discrepancy, Q41's August/September claim, Q47–52 date/prerequisite conflicts, Q54's access and Understanding conditions, Q55/Q56/Q58 prerequisites, Q57 wording, Q60–64 later-date outliers and Q68's one-day difference remain open as source limitations. The existing conflict register above remains authoritative.
+- The two full guides are Golden-specific written references with platform/build unstated. Their agreement is secondary-source corroboration, not direct North American Switch evidence. Neoseeker's December date mentions remain indexed/later mentions and do not replace the stronger January working dates.
+- No new source was discovered or added. No canonical quest field, app, UI, test or save structure was changed.
+
+Sources reused: [RPG Site's full 69-quest guide](https://www.rpgsite.net/feature/9890-persona-4-golden-quests-guide-complete-quest-walkthroughs-and-rewards) and [GameRiv's full 69-quest guide](https://gameriv.com/persona-4-golden-all-side-quests/), both already listed in SOURCES.md. Rechecked 2026-12-05.
