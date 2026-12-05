@@ -3980,3 +3980,15 @@ Those positive date mentions conflict with the directly inspected, already-regis
 - **Q60–64:** RPG Site and Final Weapon both list January 10 for all five quests. The FAQ's December 12 statement is an outlier against those two directly inspected guides.
 
 **Disposition:** preserve the Neoseeker statements as source-specific positive date claims, but do not treat them as first availability or move any canonical dates. The date agreement among RPG Site and Final Weapon is stronger for Q60–64; Q56 additionally has the Vita-labelled GameFAQs walkthrough. This is secondary written-source reconciliation, not direct North American Switch verification. No source IDs or canonical data were changed.
+
+
+## 2026-12-05 — targeted cross-check of December 17 and 21 night candidates
+
+The already-registered `megaten-golden-calendar` page is directly accessible and its Golden availability matrix can be compared with the indexed-only Neoseeker FAQ/Walkthrough v1.20 excerpt. The calendar's legend defines the table as Social Link day/night availability, while its page-level warning says the schedule is based on the Japanese Persona 4 Golden complete guidebook and may contain date discrepancies or conditional availability.
+
+- **December 17 night:** Neoseeker lists Tower and Fortune. The calendar marks Fortune, Hanged Man and Tower as available at night. This independently supports both positive Neoseeker candidates and adds Hanged Man in the calendar's source-specific list.
+- **December 21 night:** Neoseeker lists Devil, Fortune and Chariot. The calendar marks the same three Arcana at night. This is an exact positive-candidate match between the two references.
+
+This narrows the earlier “no overlap” result against the existing `data/late-calendar-research.js` candidate arrays: the two source lists that previously had no shared candidate are not isolated Neoseeker claims. The registered calendar supplies partial support for December 17 and full positive-list support for December 21. It does **not** reconcile either list against the existing arrays, establish that either guide's candidate list is exhaustive, or prove that omitted candidates are unavailable. Keep the existing datebook candidates and all source-specific differences unchanged.
+
+**Access and provenance:** Neoseeker remains search-indexed only; direct page retrieval is unavailable. The Megami Tensei Wiki calendar was directly inspected, but is explicitly Japanese-guidebook-derived and cautions about date and conditional-availability discrepancies. Both are secondary Golden references, not direct North American Switch evidence. This is positive-availability corroboration only, not proof of a guaranteed appearance or a universal route.
