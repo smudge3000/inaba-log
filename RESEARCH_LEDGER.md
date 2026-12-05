@@ -1,3 +1,17 @@
+## v0.8.30 Daily Plan and Rescue Tracker polish — 2026-12-05
+
+- Continued from the actual research branch HEAD `44eb07a6325a8b733338158a0dba8077bbc6ab9f`, not the stale supplied handoff SHA.
+- Rechecked the earlier browser QA failure #2673: its smoke job passed and browser job failed when the Calendar navigation control was outside the mobile viewport. The later deployed-preview browser QA #2677 passed, so #2673 is superseded rather than an outstanding code defect.
+- Updated the dashboard rescue indicator to show confirmed rescues out of the six existing deadline records, using the same `rescueProgressFor` state as the full Rescue Tracker. The dashboard summary also shows total progress and the next remaining deadline.
+- Fixed double escaping in `questItemDependencyHtml`: `dailyPlanDetailText` already returns safe formatted markup, so the Quest Journal now inserts that result without escaping its tags again.
+- Promoted date-specific interaction/event entries to **Activities today**. School/cooking answer references remain visible there when indexed; secondary reminders, quest references, optional activities, source confidence and coverage details are expandable.
+- Wrapped personal progress, notes, upcoming reminders and longer-term Social Link/level references in a collapsed section.
+- Changed each Afternoon/Evening `Schedule source:` note into its own collapsed disclosure.
+- Bumped the app label and service-worker cache to v0.8.30. No save schema, localStorage key, canonical game data, source classifications or player progress changed.
+- Added smoke assertions for the six-rescue summary, quest markup, source disclosures, visible date-specific activities and collapsed Daily Plan sections.
+- Published preview remains v0.8.29; production root remains v0.8.25. No deployment, promotion, merge or PR #87 change was made.
+- Verification: pending final exact-head Actions result and browser/visual QA.
+
 ## Site usability implementation note — 2026-12-05
 
 The existing UI now presents monthly date records in a compact seven-column grid and provides a mobile one-hand Combat dock for area and weakness filters. The May view remains a partial May 23–31 grid. The implementation reuses existing calendar records, combat data and filter state; it introduces no new game claims, sources or research classifications. No save schema/localStorage migration was made. The app/cache version is v0.8.29.
