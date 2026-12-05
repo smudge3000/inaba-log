@@ -1675,7 +1675,7 @@ const compactPlanHtml=a.dailyPlanner();
 check("Secondary progress and long-term reference blocks are tucked into a collapsed Daily Plan section",compactPlanHtml.includes("<summary>My progress and longer-term planning</summary>")&&compactPlanHtml.includes("<summary>More for this date · reminders, quests and reference notes</summary>"));
 
 
-\n// v0.8.30 player-informed usability: action priority, visible checklists and accessible progress.
+// v0.8.30 player-informed usability: action priority, visible checklists and accessible progress.
 a.setDate("2011-05-23");
 const overviewAction=a.today();
 check("Overview leads with a save-informed next action and reason",overviewAction.includes("Next recommended action")&&overviewAction.includes("next-action-primary")&&overviewAction.includes("data-go="));
