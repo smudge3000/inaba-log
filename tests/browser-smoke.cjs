@@ -31,6 +31,17 @@ async function go(page, name) {
   await button.click();
   await page.locator('#main h1').first().waitFor({ state: 'visible', timeout: 10000 });
 }
+async function goMobile(page, name) {
+  await page.locator('#menuToggle').click();
+  await page.waitForFunction(() => document.body.classList.contains('navopen'));
+  const button = page.locator('#nav button[data-go="' + name + '"]');
+  await button.click({ timeout: 10000 });
+  await page.waitForTimeout(100);
+  if (await page.locator('body').evaluate(el => el.classList.contains('navopen'))) {
+    await page.locator('#menuToggle').click();
+  }
+  await page.locator('#main h1').first().waitFor({ state: 'visible', timeout: 10000 });
+}
 
 (async () => {
   const browser = await chromium.launch({ headless: true });
@@ -99,12 +110,12 @@ async function go(page, name) {
     const mobilePage = await mobile.newPage();
     mobilePage.on('pageerror', error => errors.push('mobile: ' + error.message));
     await openApp(mobilePage);
-    await go(mobilePage, 'Calendar');
+    await goMobile(mobilePage, 'Calendar');
     await mobilePage.locator('#main button[data-act="nextmonth"]').click();
     await mobilePage.waitForFunction(() => document.querySelectorAll('#main .month-day:not(.month-day-empty)').length === 9);
     assert.equal(await mobilePage.locator('#main .month-day:not(.month-day-empty)').count(), 9, 'mobile Calendar shows only the supported May 23–31 dates');
     await mobilePage.screenshot({ path: path.join(output, 'mobile-calendar.png'), fullPage: true });
-    await go(mobilePage, 'Combat');
+    await goMobile(mobilePage, 'Combat');
     assert.equal(await mobilePage.locator('.combat-dock').isVisible(), true, 'mobile Combat dock is visible');
     assert.ok(await mobilePage.locator('#combatDungeonQuick').isVisible(), 'mobile quick dungeon selector is visible');
     const fire = mobilePage.locator('.combat-dock-weaknesses button[data-weakness="Fire"]');
