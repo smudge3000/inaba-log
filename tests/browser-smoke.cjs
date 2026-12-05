@@ -130,6 +130,7 @@ async function goMobile(page, name) {
     // Mobile layout, one-handed Combat dock, and mobile Calendar.
     const mobile = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true, serviceWorkers: 'allow' });
     const mobilePage = await mobile.newPage();
+    mobilePage.on('dialog', dialog => dialog.accept());
     mobilePage.on('pageerror', error => errors.push('mobile: ' + error.message));
     await openApp(mobilePage);
     await goMobile(mobilePage, 'Calendar');
