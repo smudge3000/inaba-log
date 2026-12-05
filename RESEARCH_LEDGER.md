@@ -1,12 +1,13 @@
 ## Item and acquisition research audit — 2026-12-05
 
 - **Detailed audit:** [ITEM_ACQUISITION_RESEARCH_AUDIT.md](ITEM_ACQUISITION_RESEARCH_AUDIT.md).
-- **Current status:** initial repository inventory and evidence-reuse pass completed; full quest-item dependency crosswalk remains open.
+- **Current status:** first quest-item dependency crosswalk batch documented for Q23–29, Q31, Q34, Q37–40, Q44, Q46–52, Q54, Q58–64 and Q66–67. This is partial evidence normalization, not a completed all-item audit.
 - **Existing foundations:** 69 quest core records in `data/daily-life.js`; 43 supplemental `questPracticalGuidance` entries; enemy/floor references; embedded 10-row Inventory quick-reference; shop/datebook research in `SOURCES.md` and `FULL_GAME_RESEARCH_DATABASE.md`.
 - **Important interpretation:** the 26 quests without supplemental guidance are not automatically missing; many have practical acquisition details in their core objective/note fields.
+- **Cross-system findings:** Q31/Q34/Q47/Q66 use materials sold to Daidara to unlock equipment; Q47 must be handed in before Q51 is accepted; Q60/Q67 Guardian reuse remains unresolved; Q64 quiz-answer/reward wording and Q67 requested-item/reward fields need semantic separation.
+- **Open research gaps:** Q34 five-versus-ten Thick Hide; Q38 seedling count/yield; Q60 Guardian consumption/repeatability/weather/time; Q66 Bloody Hide enemy/floor; Q67 exchange repeatability; full Daidara inventory and complete Pub exchange catalogue; remaining item-bearing quest crosswalk rows.
 - **No complete connected item/equipment catalogue exists.** Do not create a duplicate catalogue before reconciling embedded records and canonical ownership.
-- **Named issues:** Q47/Q51 Power Castle drop lock; Q34 Thick Hide quantity conflict; Q60/Q67 Samegawa Guardian reuse/count question; Q64 answer/reward versus supposed item-set wording mismatch; Q67 Animal Paw hand-in versus Magical Armor reward-field mismatch; Daidara's registered full inventory reference was inaccessible in the last recorded check.
-- **Next task:** build a quest-item dependency crosswalk from existing evidence, then audit registered Daidara/Shiroku shop and equipment evidence. No new source discovery for this item/equipment pass.
+- **Next task:** finish the remaining item-bearing quest crosswalk from existing evidence, then reconcile registered Daidara/Shiroku and other shop evidence. No new source discovery for this item/equipment pass.
 - **Change boundary:** research/documentation only. No canonical data, application/UI, tests, save structures, PRs, merges or deployment changed.
 
 ---
