@@ -2006,3 +2006,8 @@ A registered English P4G inheritance reference was rechecked and the Golden inhe
 ## Persona research update — 2026-12-05 (profile-level card crosswalk)
 
 The 49–70 evidence log now joins all 383 natural-skill occurrences across the 57 standalone profiles to the completed normalized 145-skill Skill Card catalogue: 354 card-listed occurrences, 29 no-card occurrences and zero unmapped skill names. This closes the per-profile card-presence mapping only. The batch remains 0 complete / 19 partially reviewed rows / 39 full row audits outstanding / 41 individual-form audits outstanding / 113 of 205 overall. Continue the same 49–70 checklist; do not repeat the card crosswalk or recipe derivation, and do not begin levels 71–100 or UI work.
+
+
+## Persona research update — 2026-12-05 (inheritance-category screen)
+
+The existing English P4G inheritance matrix has now been applied to all 383 natural-skill occurrences across the 57 standalone profiles. It maps 54 profiles, with 345 category-compatible and 18 category-incompatible occurrences. The 20 occurrences on the three Ailment-inheritance profiles remain unresolved because the English matrix has no Ailment row. Individual-skill exceptions remain unsupported by the registered source pool. See section 54 of PERSONA_DATABASE_RESEARCH.md. The batch remains 0 complete / 19 partial rows / 39 row audits / 41 individual-form audits outstanding.

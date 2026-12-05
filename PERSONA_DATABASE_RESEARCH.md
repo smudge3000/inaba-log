@@ -2588,7 +2588,7 @@ The bulk extraction materially advances shared profile, natural-skill, card-pres
 
 1. Do not mark any of the 60 forms complete solely because a structured record exists.
 2. Reuse the completed normalized 145-skill card crosswalk in section 52.4; do not duplicate card price/rank/donor rows in individual profile records.
-3. Keep the three Ailment inheritance profiles unresolved and do not invent individual-skill exceptions.
+3. Reuse section 54's category screen for all 57 standalone profiles. Keep the 20 Ailment-type skill occurrences unresolved and do not invent individual-skill exceptions.
 4. Keep the three normal-fusion fallback disagreements unresolved unless eligible evidence settles them.
 5. Reuse the 22,838 algorithm-derived Loki triple-fusion candidates and the 25 lowest-combined-level examples in section 52.5; direct Switch validation remains unavailable.
 6. Keep exact dungeon floors and encounter conditions open.
@@ -2671,3 +2671,79 @@ The completed normalized 145-skill catalogue crosswalk in section 52.4 was joine
 - This closes the card-presence mapping field for the 57 standalone profiles. It does **not** close all per-profile acquisition/prerequisite fields, individual inheritance exceptions, profile provenance gaps, direct Switch verification or the overall completion checklist.
 
 **Completion effect:** no profile is promoted to complete. The 49–70 batch remains 58 roster rows / 60 forms, 0 complete, 19 partially reviewed roster rows, 39 full row audits outstanding and 41 individual-form audits outstanding; overall Persona coverage remains 113/205.
+
+
+## 54. Per-Persona natural-skill inheritance-category screening — 2026-12-05
+
+The existing English P4G category matrix in section 38.2 was applied to every natural-skill occurrence in the 57 standalone Persona records. Skill categories were taken from the same pinned Fusion Tool `skill-data.json` snapshot already used in section 52; the receiving Persona's inheritance type was taken from `golden-demon-data.json`. The screen uses only the registered English P4G matrix. It does not import general-series exclusive-skill examples or invent profile-specific exceptions.
+
+**Reconciled screen:**
+- 57 standalone profiles and 383 natural-skill occurrences checked.
+- 54 profiles have a corresponding inheritance-type row in the English matrix.
+- Within those 54 profiles, 345 skill occurrences are category-compatible and 18 are category-incompatible under that matrix.
+- Abaddon, Nebiros and Yurlungur account for 20 skill occurrences whose category eligibility remains unresolved because the English matrix has no Ailment Persona-inheritance row.
+- Zero skill names lacked a category in the structured skill database.
+
+| Persona | Inheritance type | Natural-skill entries | Category-compatible | Category-incompatible natural skills |
+|---|---|---:|---:|---|
+| Throne | light | 7 | 7/7 | None |
+| Yatsufusa | fire | 8 | 8/8 | None |
+| Kali | ice | 6 | 6/6 | None |
+| Ganesha | wind | 7 | 7/7 | None |
+| Pabilsag | phys | 6 | 5/6 | Foolish Whisper |
+| Lachesis | wind | 7 | 7/7 | None |
+| Quetzalcoatl | wind | 7 | 7/7 | None |
+| Skadi | ice | 7 | 7/7 | None |
+| Cerberus | fire | 7 | 7/7 | None |
+| Raphael | recovery | 6 | 6/6 | None |
+| Lilith | elec | 6 | 6/6 | None |
+| Tam Lin | phys | 8 | 7/8 | Ziodyne |
+| Kin-Ki | phys | 6 | 6/6 | None |
+| Suzaku | fire | 7 | 7/7 | None |
+| Abaddon | ailment | 7 | Not available | All 7 unresolved: English chart has no Ailment inheritance row |
+| Niddhoggr | dark | 7 | 7/7 | None |
+| Kumbhanda | fire | 7 | 7/7 | None |
+| Shiki-Ouji | fire | 6 | 6/6 | None |
+| Taowu | recovery | 7 | 6/7 | Aeon Rain |
+| Garuda | recovery | 7 | 6/7 | Arrow Rain |
+| Sui-Ki | ice | 6 | 6/6 | None |
+| Uriel | fire | 7 | 7/7 | None |
+| Ananta | phys | 7 | 5/7 | Mabufula; Bufudyne |
+| White Rider | dark | 8 | 6/8 | Hamaon; Mahamaon |
+| Kingu | recovery | 7 | 6/7 | Vicious Strike |
+| Hariti | recovery | 6 | 5/6 | Arrow Rain |
+| Anubis | light | 8 | 7/8 | Mudoon |
+| Mother Harlot | elec | 6 | 6/6 | None |
+| Daisoujou | light | 8 | 8/8 | None |
+| Belphegor | elec | 7 | 7/7 | None |
+| Jatayu | wind | 6 | 6/6 | None |
+| Jinn | fire | 6 | 6/6 | None |
+| Mara | fire | 6 | 6/6 | None |
+| Byakko | ice | 7 | 7/7 | None |
+| Chernobog | dark | 7 | 7/7 | None |
+| Nebiros | ailment | 7 | Not available | All 7 unresolved: English chart has no Ailment inheritance row |
+| Siegfried | phys | 7 | 7/7 | None |
+| Cybele | recovery | 6 | 4/6 | Vicious Strike; Myriad Arrows |
+| Barong | phys | 7 | 4/7 | Ziodyne; Poison Mist; Maziodyne |
+| Atropos | wind | 6 | 6/6 | None |
+| Thor | elec | 7 | 7/7 | None |
+| Lakshmi | ice | 6 | 6/6 | None |
+| Melchizedek | recovery | 6 | 4/6 | Akasha Arts; God's Hand |
+| Hell Biker | fire | 7 | 7/7 | None |
+| Kartikeya | elec | 6 | 6/6 | None |
+| Trumpeter | almighty | 8 | 8/8 | None |
+| Belial | dark | 6 | 6/6 | None |
+| Horus | recovery | 6 | 6/6 | None |
+| Seiten Taisei | phys | 7 | 7/7 | None |
+| Seth | wind | 6 | 6/6 | None |
+| Surt | fire | 7 | 7/7 | None |
+| Masakado | light | 6 | 6/6 | None |
+| Yurlungur | ailment | 6 | Not available | All 6 unresolved: English chart has no Ailment inheritance row |
+| Tzitzimitl | elec | 8 | 8/8 | None |
+| Alilat | support | 6 | 6/6 | None |
+| Hachiman | elec | 6 | 6/6 | None |
+| Loki | ice | 8 | 8/8 | None |
+
+**How to use this table:** a category-compatible result is only a candidate that passes the published category screen. It is not proof that the individual skill has no P4G-specific exception or that the game will offer it in a particular fusion. A category-incompatible result is excluded by the published matrix row. The English source does not publish a complete individual-skill exception list, so no positive per-skill transfer guarantee can be made. The 20 Ailment-type skill occurrences remain wholly unresolved at category level. Golden's manual-selection caps by distinct ingredient-skill count remain in section 48 and must be applied separately to a concrete fusion route.
+
+**Completion effect:** this adds a reproducible category-level screen for 54/57 standalone profiles, but does not close the individual-skill exception audit. No profile is promoted to complete; the 49–70 batch remains 58 roster rows / 60 forms, 0 complete, 19 partially reviewed rows, 39 full row audits outstanding and 41 individual-form audits outstanding. Direct North American Switch validation remains unavailable.

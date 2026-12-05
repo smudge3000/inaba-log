@@ -992,3 +992,8 @@ The registered English P4G inheritance reference confirms Golden's selectable-sk
 ## Persona 49–70 profile-level card mapping — 2026-12-05
 
 The 124-entry Skill Card price/rank/donor crosswalk is complete, and all 383 natural-skill occurrences across the 57 standalone profiles are now mapped to it: 354 card-listed occurrences and 29 no-card occurrences, with zero unmapped skill names. The three Fortune evolution forms remain separately represented; their blank/— card fields are not treated as proof that no route exists. This closes one profile-checklist field, not the full Persona batch. Current status remains 0 complete, 19 partially reviewed roster rows, 39 row audits outstanding, 41 individual-form audits outstanding and 113/205 overall. See section 53 of PERSONA_DATABASE_RESEARCH.md.
+
+
+## Persona 49–70 inheritance-category screening — 2026-12-05
+
+The existing English P4G inheritance matrix has been applied to every natural-skill occurrence in the 57 standalone profiles: 345 of 363 occurrences across the 54 profiles with a matrix row pass category screening; 18 are category-incompatible. The remaining 20 occurrences across Abaddon, Nebiros and Yurlungur are unresolved because the English matrix has no Ailment row. This is not a per-skill exception list or proof of transfer. No profile completion count changes. See section 54 of PERSONA_DATABASE_RESEARCH.md.

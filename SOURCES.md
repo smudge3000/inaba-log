@@ -3751,3 +3751,8 @@ The base `skill-data.json` (467 rows) and `golden-skill-data.json` (53 override 
 ### Persona 49–70 profile-level Skill Card mapping — 2026-12-05
 
 The 124-row Skill Card price/rank/donor crosswalk is complete (section 52.4 of PERSONA_DATABASE_RESEARCH.md). A profile-by-profile join now maps all 383 natural-skill occurrences across the 57 standalone level-49–70 profiles: 354 occurrences have a card row and 29 do not, with zero unmapped natural-skill names. The three Fortune party-evolution forms remain separately source-described with blank/— Skill Card fields; this is not interpreted as proof of impossibility. See section 53. This is source-data reconciliation, not direct North American Switch verification.
+
+
+### Persona 49–70 natural-skill inheritance screening — 2026-12-05
+
+The existing English P4G inheritance matrix was applied to the 383 natural-skill occurrences across the 57 standalone profiles, using the already-pinned structured skill categories and Persona inheritance labels. It maps 54 profiles: 345 skill occurrences pass category eligibility and 18 are excluded by their recipient's matrix row. Abaddon, Nebiros and Yurlungur account for 20 occurrences with unresolved category eligibility because the English matrix has no Ailment Persona-inheritance row. No individual-skill exception list is supplied by the registered English sources, so category-compatible is not a transfer guarantee. See section 54 of PERSONA_DATABASE_RESEARCH.md.
