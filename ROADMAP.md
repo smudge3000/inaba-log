@@ -3,9 +3,10 @@
 **Active bounded task:** map existing quest-required items and equipment-material chains before designing or implementing a catalogue. The initial repository audit is [ITEM_ACQUISITION_RESEARCH_AUDIT.md](ITEM_ACQUISITION_RESEARCH_AUDIT.md).
 
 - Reuse the 69 quest core records, 43 supplemental guidance entries, enemy/floor references and existing shop research.
+- First crosswalk batch documented: Q23–29, Q31, Q34, Q37–40, Q44, Q46–52, Q54, Q58–64 and Q66–67. See the item audit for per-item roles, quantities, routes, hand-ins, dependencies, source conflicts and repeatability gaps.
 - Do not interpret the 26 quests without supplemental objects as empty; many already have route details in their core records.
-- Highest-priority chains: Q31, Q34, Q37–38, Q47/Q51, Q54, Q60–61 and Q66–67.
-- Preserve the Q47-before-Q51 acquisition lock, Q34 quantity disagreement, Q60/Q67 Guardian dependency question, Q64 answer-versus-item guidance mismatch, and Q67 requested-item-versus-reward field mismatch.
+- Preserve the Q47-before-Q51 acquisition lock, Q34 five-versus-ten Thick Hide conflict, Q60/Q67 Guardian dependency, Q38 seedling-count uncertainty, Q66 Bloody Hide source gap, Q64 answer/reward mismatch and Q67 requested-item/reward mismatch.
+- Daidara's material-sale unlock mechanic is established by selected quest chains, but its complete inventory remains unavailable. Shiroku Pub exchange evidence is partial; no full shop catalogue is established.
 - Use only the existing registered source pool for this item/equipment pass; the separate expanded quest-audit source permission is not a general source-policy expansion.
 - Research/documentation only. Do not change canonical data, application code, UI, tests or save structures. No new item catalogue until the crosswalk proves what is missing.
 
